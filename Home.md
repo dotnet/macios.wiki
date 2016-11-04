@@ -37,5 +37,8 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 ### Bindings
 
-iOS, tvOS and watchOS are complete for Xcode 8.1, for macOS
-please take a look at the [Bindings](https://github.com/xamarin/xamarin-macios/wiki/Bindings) document.
+* For Xcode 8.1 iOS, tvOS and watchOS are complete (shipped with XI 10.2) while macOS 10.12.1 is in progress;
+
+* For Xcode 8.2 iOS, tvOS and macOS are in progress, no change are present in the watchOS SDK (as of beta 1);
+
+For more details please take a look at the [Bindings](https://github.com/xamarin/xamarin-macios/wiki/Bindings) document.
