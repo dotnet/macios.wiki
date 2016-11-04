@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.2.99
-releasedate:2016-11-01
+releasedate:2016-11-04
 
 <div class="note">
 	<b>Xcode 8.2 Daily Builds</b>
@@ -26,19 +26,19 @@ Minor API additions were made to:
 
 * AVFoundation [not yet available]
 * CloudKit [not yet available]
-* HomeKit [not yet available]
+* HomeKit [done, up to beta 1]
 * Intents [not yet available]
 * MediaPlayer [not yet available]
 * Messages [not yet available]
 * ModelIO [not yet available]
 * PassKit [done, up to beta 1]
 * Photos [not yet available]
-* ReplayKit [not yet available]
+* ReplayKit [done, up to beta 1]
 * Security [done, up to beta 1]
 * Speech [not yet available]
 * SpriteKit [not yet available]
 * UIKit [done, up to beta 1]
-* VideoSubscriberAccount [not yet available]
+* VideoSubscriberAccount [done, up to beta 1]
 * WatchConnectivity [done, up to beta 1]
 * WatchKit [not yet available]
 
@@ -53,12 +53,12 @@ Minor API additions were made to:
 * MediaPlayer [not yet available]
 * ModelIO [not yet available]
 * Photos [not yet available]
-* ReplayKit [not yet available]
+* ReplayKit [done, up to beta 1]
 * Security [done, up to beta 1]
 * SpriteKit [not yet available]
 * StoreKit [not yet available]
 * UIKit [done, up to beta 1]
-* VideoSubscriberAccount [not yet available]
+* VideoSubscriberAccount [done, up to beta 1]
 
 ### watchOS 3.1.1
 
@@ -66,4 +66,4 @@ There are no API changes in Xcode 8.2 beta 1 wrt watchOS 3.1.1.
 
 ### API diff
 
-This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
+This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick one based on `xcode8.2` and look for the **API diff** link on the left column.
