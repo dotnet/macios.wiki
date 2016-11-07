@@ -31,7 +31,7 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 * [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (that will eventually become C10);
 * [cycle9](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-cycle9/) : our next cycle;
-* [xcode8.2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode8.1/) : our support for Xcode 8.2 and the latest SDK (based on xcode8.2 branch);
+* [xcode8.2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode8.2/) : our support for Xcode 8.2 and the latest SDK (based on xcode8.2 branch);
 
 
 ### Bindings
