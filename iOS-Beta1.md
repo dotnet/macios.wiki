@@ -21,4 +21,4 @@
 - [X] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-iOS-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1098
 - [X] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-iOS-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1115
 - [X] [WatchConnectivity.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchConnectivity-iOS-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1097
-- [ ] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-iOS-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1103
+- [X] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-iOS-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1103

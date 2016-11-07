@@ -4,7 +4,7 @@ version:10.2.99
 releasedate:2016-11-04
 
 <div class="note">
-	<b>Xcode 8.2 Daily Builds</b>
+	<b>Xcode 8.2 Continuous Builds</b>
 	This version of Xamarin.iOS is based on XI 10.2.1 (C8 SR1) and will be released when Xcode 8.2 final version becomes public.
 </div>
 
@@ -40,7 +40,7 @@ Minor API additions were made to:
 * UIKit [done, up to beta 1]
 * VideoSubscriberAccount [done, up to beta 1]
 * WatchConnectivity [done, up to beta 1]
-* WatchKit [not yet available]
+* WatchKit [done, up to beta 1]
 
 ### tvOS 10.1
 
@@ -56,7 +56,7 @@ Minor API additions were made to:
 * ReplayKit [done, up to beta 1]
 * Security [done, up to beta 1]
 * SpriteKit [not yet available]
-* StoreKit [not yet available]
+* StoreKit [done, up to beta 1]
 * UIKit [done, up to beta 1]
 * VideoSubscriberAccount [done, up to beta 1]
 

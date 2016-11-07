@@ -15,7 +15,6 @@ Those resources are exclusively available to help you contributing to the Xamari
 Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracks the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
 * [Xamarin.iOS 10.2.99 (xcode8.2)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.2.99)
-* [Xamarin.iOS 10.3 (cycle 9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.3)
 * [Xamarin.iOS 10.5 (master / C10)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.5)
 
 Found a typo, an undocumented new feature or a missing bug fix reference ? just create a PR and we'll merge it after review.
