@@ -8,7 +8,7 @@
 - [X] [CryptoTokenKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CryptoTokenKit-macOS-Beta1) - no source changes
 - [X] [GameplayKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameplayKit-macOS-Beta1) - no source changes
 - [X] [IOBluetooth.framework](https://github.com/xamarin/xamarin-macios/wiki/IOBluetooth-macOS-Beta1) - no source changes
-- [ ] [IOKit.framework](https://github.com/xamarin/xamarin-macios/wiki/IOKit-macOS-Beta1)
+- [ ] [IOKit.framework](https://github.com/xamarin/xamarin-macios/wiki/IOKit-macOS-Beta1) - Tim
 - [ ] [ImageCaptureCore.framework](https://github.com/xamarin/xamarin-macios/wiki/ImageCaptureCore-macOS-Beta1)
 - [ ] [Intents.framework](https://github.com/xamarin/xamarin-macios/wiki/Intents-macOS-Beta1) - Alex
 - [ ] [Kernel.framework](https://github.com/xamarin/xamarin-macios/wiki/Kernel-macOS-Beta1)
