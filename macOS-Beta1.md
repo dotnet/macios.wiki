@@ -1,7 +1,7 @@
 ### To Bind
 ###### Existing Frameworks
 - [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-macOS-Beta1) - Manuel
-- [ ] [AppKit.framework](https://github.com/xamarin/xamarin-macios/wiki/AppKit-macOS-Beta1)
+- [X] [AppKit.framework](https://github.com/xamarin/xamarin-macios/wiki/AppKit-macOS-Beta1) - Tim
 - [ ] [CloudKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CloudKit-macOS-Beta1) - Manuel
 - [ ] [CoreBluetooth.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreBluetooth-macOS-Beta1) - no source changes
 - [X] [CoreData.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreData-macOS-Beta1) - no source changes
