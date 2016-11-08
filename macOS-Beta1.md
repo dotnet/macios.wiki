@@ -13,7 +13,7 @@
 - [ ] [Intents.framework](https://github.com/xamarin/xamarin-macios/wiki/Intents-macOS-Beta1) - Alex
 - [ ] [Kernel.framework](https://github.com/xamarin/xamarin-macios/wiki/Kernel-macOS-Beta1)
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-macOS-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1138
-- [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-macOS-Beta1) - Vincent
+- [X] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-macOS-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1126
 - [X] [NetworkExtension.framework](https://github.com/xamarin/xamarin-macios/wiki/NetworkExtension-macOS-Beta1) - no source changes
 - [X] [Ruby.framework](https://github.com/xamarin/xamarin-macios/wiki/Ruby-macOS-Beta1) - no source changes
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-macOS-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1100
