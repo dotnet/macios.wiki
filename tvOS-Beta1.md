@@ -7,7 +7,7 @@
 - [X] [GameplayKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameplayKit-tvOS-Beta1) - no source changes
 - [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-tvOS-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1139
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-tvOS-Beta1) - Vincent
-- [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-tvOS-Beta1) - Vincent
+- [X] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-tvOS-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1126
 - [ ] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-tvOS-Beta1) - Alex
 - [X] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-tvOS-Beta1) - no source changes
 - [X] [ReplayKit.framework](https://github.com/xamarin/xamarin-macios/wiki/ReplayKit-tvOS-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1101
