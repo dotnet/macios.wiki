@@ -10,6 +10,6 @@
 - [X] [ImageCaptureCore.framework](https://github.com/xamarin/xamarin-macios/wiki/ImageCaptureCore-macOS-Final)
 - [X] [Kernel.framework](https://github.com/xamarin/xamarin-macios/wiki/Kernel-macOS-Final)
 - [ ] [LocalAuthentication.framework](https://github.com/xamarin/xamarin-macios/wiki/LocalAuthentication-macOS-Final)
-- [ ] [MediaLibrary.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaLibrary-macOS-Final)
-- [ ] [SafariServices.framework](https://github.com/xamarin/xamarin-macios/wiki/SafariServices-macOS-Final)
+- [X] [MediaLibrary.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaLibrary-macOS-Final)
+- [X] [SafariServices.framework](https://github.com/xamarin/xamarin-macios/wiki/SafariServices-macOS-Final)
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-macOS-Final)
