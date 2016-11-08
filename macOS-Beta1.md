@@ -17,4 +17,4 @@
 - [X] [NetworkExtension.framework](https://github.com/xamarin/xamarin-macios/wiki/NetworkExtension-macOS-Beta1) - no source changes
 - [X] [Ruby.framework](https://github.com/xamarin/xamarin-macios/wiki/Ruby-macOS-Beta1) - no source changes
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-macOS-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1100
-- [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-macOS-Beta1) - Vincent
+- [X] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-macOS-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1111
