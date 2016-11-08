@@ -5,7 +5,7 @@
 - [ ] [CloudKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CloudKit-tvOS-Beta1) - Manuel
 - [X] [CoreData.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreData-tvOS-Beta1) - no source changes
 - [X] [GameplayKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameplayKit-tvOS-Beta1) - no source changes
-- [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-tvOS-Beta1) - Vincent
+- [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-tvOS-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1139
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-tvOS-Beta1) - Vincent
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-tvOS-Beta1) - Vincent
 - [ ] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-tvOS-Beta1) - Alex
