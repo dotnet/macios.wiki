@@ -4,8 +4,8 @@
 
 ###### Existing Frameworks
 - [ ] [AppKit.framework](https://github.com/xamarin/xamarin-macios/wiki/AppKit-macOS-Final)
-- [ ] [IOBluetooth.framework](https://github.com/xamarin/xamarin-macios/wiki/IOBluetooth-macOS-Final)
-- [ ] [IOKit.framework](https://github.com/xamarin/xamarin-macios/wiki/IOKit-macOS-Final)
+- [X] [IOBluetooth.framework](https://github.com/xamarin/xamarin-macios/wiki/IOBluetooth-macOS-Final)
+- [X] [IOKit.framework](https://github.com/xamarin/xamarin-macios/wiki/IOKit-macOS-Final)
 - [ ] [IOSurface.framework](https://github.com/xamarin/xamarin-macios/wiki/IOSurface-macOS-Final)
 - [ ] [ImageCaptureCore.framework](https://github.com/xamarin/xamarin-macios/wiki/ImageCaptureCore-macOS-Final)
 - [ ] [Kernel.framework](https://github.com/xamarin/xamarin-macios/wiki/Kernel-macOS-Final)
