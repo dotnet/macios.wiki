@@ -1,0 +1,42 @@
+id:
+title:Xamarin.Mac
+version:3.1.0
+releasedate:2016-11-01
+
+<div class="note">
+	<b>Cycle 10 Daily Builds</b>
+	This version of Xamarin.Mac will ship as part of Xamarin **cycle 10** releases.
+	Some fixes might be backported into `cycle9` and released long before other parts of `master` becomes public.
+</div>
+
+Requirements
+============
+
+- The latest features and API requires Xcode 8.1 and the bundled macOS SDKs;
+- Apple Xcode 8.1 requires a Mac running OSX 10.11.5 (El Capitan) or newer;
+
+What's New
+==========
+
+This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
+using the `master` branch, and include some additional IDE integratin tools.
+
+### macOS 10.12.2
+
+Minor API additions were made to:
+
+* AVFoundation [not yet available]
+* AppKit [done, up to beta 1]
+* CloudKit [not yet available]
+* IOKit [not yet available]
+* ImageCaptureCore [not yet available]
+* Intents [not yet available]
+* Kernel [not yet available]
+* MediaPlayer [done, up to beta 1]
+* ModelIO [done, up to beta 1]
+* Security [not yet available]
+* SpriteKit [done, up to beta 1]
+
+### API diff
+
+This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
