@@ -14,3 +14,9 @@ Bindings
 ###### macOS
 - [macOS 10.12.1 Final](https://github.com/xamarin/xamarin-macios/wiki/macOS-Final)
 - [macOS 10.12.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta1)
+
+### Release Notes
+
+###### Xcode 8.2
+
+- [Xamarin.iOS 10.2.99 (xcode8.2)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.2.99)
