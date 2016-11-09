@@ -17,6 +17,8 @@ Here we keep the initial drafts for release notes based on our main work (on mas
 * [Xamarin.iOS 10.2.99 (xcode8.2)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.2.99)
 * [Xamarin.iOS 10.5 (master / C10)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.5)
 
+* [Xamarin.Mac 3.1 (master / C10)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.1)
+
 Found a typo, an undocumented new feature or a missing bug fix reference ? just create a PR and we'll merge it after review.
 
 Release notes for versions available on our updater channels (alpha / beta or stable) can be found on our web site:
