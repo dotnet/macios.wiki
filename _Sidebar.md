@@ -6,6 +6,8 @@ Bindings
 Tips & tricks
 =============
 
+- [Https debugging with Charles] (https://github.com/xamarin/xamarin-macios/wiki/Debugging-Https-bugs-using-Charles)
+
 ### Sections
 
 ###### iOS
