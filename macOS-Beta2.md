@@ -1,7 +1,7 @@
 ### To Bind
 ###### Existing Frameworks
 - [ ] [AppKit.framework](https://github.com/xamarin/xamarin-macios/wiki/AppKit-macOS-Beta2)
-- [ ] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-macOS-Beta2)
+- [X] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-macOS-Beta2) - No source change
 - [ ] [GSS.framework](https://github.com/xamarin/xamarin-macios/wiki/GSS-macOS-Beta2)
 - [ ] [GameplayKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameplayKit-macOS-Beta2)
 - [ ] [IOKit.framework](https://github.com/xamarin/xamarin-macios/wiki/IOKit-macOS-Beta2)
