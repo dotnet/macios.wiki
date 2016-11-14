@@ -10,13 +10,16 @@ Tips & tricks
 
 ###### iOS
 - [iOS 10.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta1)
+- [iOS 10.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta2)
 
 ###### tvOS
 - [tvOS 10.1 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta1)
+- [tvOS 10.1 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta2)
 
 ###### macOS
 - [macOS 10.12.1 Final](https://github.com/xamarin/xamarin-macios/wiki/macOS-Final)
 - [macOS 10.12.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta1)
+- [macOS 10.12.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta2)
 
 ### Release Notes
 
