@@ -1,6 +1,6 @@
 ### To Bind
 ###### Existing Frameworks
-- [ ] [GSS.framework](https://github.com/xamarin/xamarin-macios/wiki/GSS-iOS-Beta2)
+- [X] [GSS.framework](https://github.com/xamarin/xamarin-macios/wiki/GSS-iOS-Beta2) - No source change
 - [X] [GameplayKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameplayKit-iOS-Beta2) - No source change
 - [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-iOS-Beta2)
 - [ ] [Intents.framework](https://github.com/xamarin/xamarin-macios/wiki/Intents-iOS-Beta2)
