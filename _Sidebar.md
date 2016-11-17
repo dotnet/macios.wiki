@@ -6,6 +6,7 @@ Bindings
 Tips & tricks
 =============
 
+- [Continuous Integration](https://github.com/xamarin/xamarin-macios/wiki/Continuous-Integration)
 - [Https debugging with Charles] (https://github.com/xamarin/xamarin-macios/wiki/Debugging-Https-bugs-using-Charles)
 
 API diffs
