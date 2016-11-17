@@ -5,5 +5,5 @@
 - [X] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-iOS-Beta2) - Alex - https://github.com/xamarin/xamarin-macios/pull/1199
 - [ ] [Intents.framework](https://github.com/xamarin/xamarin-macios/wiki/Intents-iOS-Beta2) - Alex - https://github.com/xamarin/xamarin-macios/pull/1201
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-iOS-Beta2) - Vincent
-- [ ] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS-Beta2) - Vincent
+- [X] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS-Beta2) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1210
 - [X] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-iOS-Beta2) - Alex - https://github.com/xamarin/xamarin-macios/pull/1200
