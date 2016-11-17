@@ -8,13 +8,13 @@ for debugging https calls.
 
 # Getting Started
 
-# Download Charles
+### Download Charles
 
 You can start using Charles with its trial license which will provide you with a copy of the application that limits the amount of time the application will run. Of course, if you do find the software we recommend you to get a license ;)
 
 The application downloads can be found [here](https://www.charlesproxy.com/download).
 
-# Installing the ssl proxy
+### Installing the ssl proxy
 
 Once the application has been installed, it is important to install the Charles
 CA SSL certificate in the iOS Simulators in order to be able to use see the 
@@ -27,7 +27,7 @@ which will do the installation for you.
 
 # Development details
 
-## HttpClient
+### HttpClient
 
 There are several implementations of the HttpClient, each of them might need to be set to use the system proxy in order to be able to sniff the communication.
 
