@@ -8,7 +8,8 @@ Tips & tricks
 
 - [Https debugging with Charles] (https://github.com/xamarin/xamarin-macios/wiki/Debugging-Https-bugs-using-Charles)
 
-### Sections
+API diffs
+==========
 
 ###### iOS
 - [iOS 10.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta1)
@@ -23,7 +24,8 @@ Tips & tricks
 - [macOS 10.12.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta1)
 - [macOS 10.12.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta2)
 
-### Release Notes
+Release Notes
+=============
 
 ###### Xcode 8.2
 
