@@ -18,6 +18,10 @@ Requirements
 What's New
 ==========
 
+- Default settings for release configuration have been updated to better defaults.
+   - The registrar has been set to static to improve application launch times. See [this documentation](https://developer.xamarin.com/guides/ios/advanced_topics/registrar/) for more details. This can be changed back by adding --registrar:dynamic to your Mac Build -> Additional MMP Arguments
+   - Attaching to crashing application with lldb is now disabled by default under release. It often causes prompts to install Xcode components on users machines that can be confusing. his can be changed back by adding --disable-lldb-attach=false to your Mac Build -> Additional MMP Arguments
+
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
 using the `master` branch, and include some additional IDE integratin tools.
 
