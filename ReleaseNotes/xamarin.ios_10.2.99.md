@@ -24,44 +24,52 @@ using the `xcode8.2` branch, and include some additional IDE integratin tools.
 
 Minor API additions were made to:
 
-* AVFoundation [not yet available]
-* CloudKit [not yet available]
-* HomeKit [done, up to beta 1]
-* Intents [not yet available]
-* MediaPlayer [done, up to beta 1]
-* Messages [done, up to beta 1]
-* ModelIO [done, up to beta 1]
-* PassKit [done, up to beta 1]
-* Photos [done, up to beta 1]
-* ReplayKit [done, up to beta 1]
-* Security [done, up to beta 1]
-* SpriteKit [done, up to beta 1]
-* UIKit [done, up to beta 1]
-* VideoSubscriberAccount [done, up to beta 1]
-* WatchConnectivity [done, up to beta 1]
-* WatchKit [done, up to beta 1]
+* AVFoundation [done, up to beta 2]
+* CloudKit [done, up to beta 2]
+* HomeKit [done, up to beta 2]
+* Intents [done, up to beta 2]
+* MediaPlayer [done, up to beta 2]
+* Messages [done, up to beta 2]
+* ModelIO [done, up to beta 2]
+* PassKit [done, up to beta 2]
+* Photos [done, up to beta 2]
+* ReplayKit [done, up to beta 2]
+* Security [done, up to beta 2]
+* SpriteKit [done, up to beta 2]
+* UIKit [done, up to beta 2]
+* VideoSubscriberAccount [done, up to beta 2]
+* WatchConnectivity [done, up to beta 2]
+* WatchKit [done, up to beta 2]
 
 ### tvOS 10.1
 
 Minor API additions were made to:
 
-* AVFoundation [not yet available]
-* AVKit [not yet available]
-* CloudKit [not yet available]
-* HomeKit [done, up to beta 1]
-* MediaPlayer [done, up to beta 1]
-* ModelIO [done, up to beta 1]
-* Photos [done, up to beta 1]
-* ReplayKit [done, up to beta 1]
-* Security [done, up to beta 1]
-* SpriteKit [done, up to beta 1]
-* StoreKit [done, up to beta 1]
-* UIKit [done, up to beta 1]
-* VideoSubscriberAccount [done, up to beta 1]
+* AVFoundation [done, up to beta 2]
+* AVKit [done, up to beta 2]
+* CloudKit [done, up to beta 2]
+* HomeKit [done, up to beta 2]
+* MediaPlayer [done, up to beta 2]
+* ModelIO [done, up to beta 2]
+* Photos [done, up to beta 2]
+* ReplayKit [done, up to beta 2]
+* Security [done, up to beta 2]
+* SpriteKit [done, up to beta 2]
+* StoreKit [done, up to beta 2]
+* UIKit [done, up to beta 2]
+* VideoSubscriberAccount [done, up to beta 2]
 
 ### watchOS 3.1.1
 
-There are no API changes in Xcode 8.2 beta 1 wrt watchOS 3.1.1.
+There are no API changes in Xcode 8.2 beta 2 wrt watchOS 3.1.1.
+
+
+### Bug Fixes
+
+* [44874](https://bugzilla.xamarin.com/show_bug.cgi?id=44874) - [networkextension] Problems with NetworkExtension.NETunnelProviderManager
+* [pr1158](https://github.com/xamarin/xamarin-macios/pull/1158) - [networkextension] Contributed fixes to NEPacketTunnelNetworkSettings and NEPacketTunnelProvider
+* [pr1239](https://github.com/xamarin/xamarin-macios/pull/1158) - [opentk] Deprecated `glGetQueryObjectivEXT` symbol was removed from iOS
+
 
 ### API diff
 
