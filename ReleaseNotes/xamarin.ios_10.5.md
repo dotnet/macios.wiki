@@ -32,6 +32,11 @@ using the `master` branch, and include some additional IDE integratin tools.
 
 We've <a href="https://github.com/xamarin/xamarin-macios/commit/7728c4cd196e605e036ecf531a8bd81072094412">reworked how managed types are registered</a> with the Objective-C runtime, improving executable size and memory usage significantly (for a sample app the executable size decreased by ~200 kb and the memory usage decreased by ~400 kb).
 
+### MSBuild error codes
+
+The **7xxx** range of MT errors is now reserved for MSBuild error codes and we added the first ones. Their description include the task that generated the error as well as, sometimes, troubleshooting steps.  
+_Note: more msbuild error codes to come._
+
 ### Xamarin Analysis
 
 We added a new rule to our project analysis tool which ensures that no IPA is generated in debug mode as it's only needed for distribution.
