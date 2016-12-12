@@ -19,11 +19,13 @@ API diffs
 ###### tvOS
 - [tvOS 10.1 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta1)
 - [tvOS 10.1 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta2)
+- [tvOS 10.1 Final](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Final)
 
 ###### macOS
 - [macOS 10.12.1 Final](https://github.com/xamarin/xamarin-macios/wiki/macOS-Final)
 - [macOS 10.12.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta1)
 - [macOS 10.12.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta2)
+- [macOS 10.12.2 Final](https://github.com/xamarin/xamarin-macios/wiki/macOS12-2-Final)
 
 Release Notes
 =============
