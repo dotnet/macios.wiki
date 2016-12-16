@@ -14,7 +14,6 @@ Those resources are exclusively available to help you contributing to the Xamari
 
 Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracks the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
-* [Xamarin.iOS 10.2.99 (xcode8.2)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.2.99)
 * [Xamarin.iOS 10.5 (master / C10)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.5)
 
 * [Xamarin.Mac 3.1 (master / C10)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.1)
@@ -33,13 +32,12 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 * [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (that will eventually become C10);
 * [cycle9](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-cycle9/) : our next cycle;
-* [xcode8.2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode8.2/) : our support for Xcode 8.2 and the latest SDK (based on xcode8.2 branch);
 
 
 ### Bindings
 
 * For Xcode 8.1 iOS, tvOS and watchOS are complete (shipped with XI 10.2) while macOS 10.12.1 is in progress;
 
-* For Xcode 8.2 iOS, tvOS and macOS are in progress, no change are present in the watchOS SDK (as of beta 1);
+* For Xcode 8.2 iOS, tvOS and watchOS are complete (shipped with XI 10.3) while macOS 10.12.2 is in progress;
 
 For more details please take a look at the [Bindings](https://github.com/xamarin/xamarin-macios/wiki/Bindings) document.
