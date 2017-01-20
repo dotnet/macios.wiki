@@ -32,6 +32,26 @@ using the `master` branch, and include some additional IDE integratin tools.
 
 We've <a href="https://github.com/xamarin/xamarin-macios/commit/7728c4cd196e605e036ecf531a8bd81072094412">reworked how managed types are registered</a> with the Objective-C runtime, improving executable size and memory usage significantly (for a sample app the executable size decreased by ~200 kb and the memory usage decreased by ~400 kb).
 
+### Support for native optimizations of watchOS extensions
+
+We've implemented support for selecting different native optimizations when compiling to bitcode. For a test extension, changing the default (-O2) to -Oz (optimize for size), reduces the app size by 5%.
+
+This option is manually passed as an additional mtouch argument in the project's iOS Build options:
+
+    --llvm-opt=assembly1.dll=<optimization> --llvm-opt=assembly2.dll=<optimization>
+
+or it's possible to change the optimizations for all assemblies at once:
+
+    --llvm-opt=all=<optimization>
+
+Example:
+
+    --llvm-opt=all=-Oz
+ 
+is what showed a 5% app size reduction.
+
+The valid options are the same ones that Clang accepts. Have in mind that some optimizations are not compatible with Mono and may cause the app to break.
+
 ### MSBuild error codes
 
 The **7xxx** range of MT errors is now reserved for MSBuild error codes and we added the first ones. Their description include the task that generated the error as well as, sometimes, troubleshooting steps.  
