@@ -9,19 +9,17 @@ You will find in this page a list of what we will call "sections", composed of a
 ### Sections
 
 ###### iOS
-- [iOS 10.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta1)
-- [iOS 10.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/iOS-Beta2)
+- [iOS 10.3 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/iOS10_3-Beta1)
 
 ###### watchOS
-_No source changes._
+- [watchOS 3.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/watchOS3_2-Beta1)
 
 ###### tvOS
-- [tvOS 10.1 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta1)
-- [tvOS 10.1 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Beta2)
-- [tvOS 10.1 Final](https://github.com/xamarin/xamarin-macios/wiki/tvOS-Final)
+- [tvOS 10.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/tvOS10_2-Beta1)
 
 ###### macOS
 - [macOS 10.12.1 Final](https://github.com/xamarin/xamarin-macios/wiki/macOS-Final)
 - [macOS 10.12.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta1)
 - [macOS 10.12.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta2)
 - [macOS 10.12.2 Final](https://github.com/xamarin/xamarin-macios/wiki/macOS12-2-Final)
+- [macOS 10.12.4 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/macOS10_12_4-Beta1)

@@ -1,0 +1,19 @@
+### To Bind
+###### New Frameworks
+- [ ] Intents.framework *(Added)*
+
+###### Existing Frameworks
+- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-watchOS3_2-Beta1)
+- [ ] [ClockKit.framework](https://github.com/xamarin/xamarin-macios/wiki/ClockKit-watchOS3_2-Beta1)
+- [ ] [CloudKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CloudKit-watchOS3_2-Beta1)
+- [ ] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-watchOS3_2-Beta1)
+- [ ] [CoreData.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreData-watchOS3_2-Beta1)
+- [ ] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-watchOS3_2-Beta1)
+- [ ] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-watchOS3_2-Beta1)
+- [ ] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-watchOS3_2-Beta1)
+- [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-watchOS3_2-Beta1)
+- [ ] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-watchOS3_2-Beta1)
+- [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-watchOS3_2-Beta1)
+- [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-watchOS3_2-Beta1)
+- [ ] [WatchConnectivity.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchConnectivity-watchOS3_2-Beta1)
+- [ ] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-watchOS3_2-Beta1)

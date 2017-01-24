@@ -1,0 +1,28 @@
+### To Bind
+###### New Frameworks
+- [ ] VideoToolbox.framework *(Added)*
+
+###### Existing Frameworks
+- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-tvOS10_2-Beta1)
+- [ ] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-tvOS10_2-Beta1)
+- [ ] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-tvOS10_2-Beta1)
+- [ ] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-tvOS10_2-Beta1)
+- [ ] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-tvOS10_2-Beta1)
+- [ ] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-tvOS10_2-Beta1)
+- [ ] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-tvOS10_2-Beta1)
+- [ ] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-tvOS10_2-Beta1)
+- [ ] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-tvOS10_2-Beta1)
+- [ ] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-tvOS10_2-Beta1)
+- [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-tvOS10_2-Beta1)
+- [ ] [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-tvOS10_2-Beta1)
+- [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-tvOS10_2-Beta1)
+- [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-tvOS10_2-Beta1)
+- [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-tvOS10_2-Beta1)
+- [ ] [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-tvOS10_2-Beta1)
+- [ ] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-tvOS10_2-Beta1)
+- [ ] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-tvOS10_2-Beta1)
+- [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-tvOS10_2-Beta1)
+- [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-tvOS10_2-Beta1)
+- [ ] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-tvOS10_2-Beta1)
+- [ ] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-tvOS10_2-Beta1)
+- [ ] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-tvOS10_2-Beta1)
