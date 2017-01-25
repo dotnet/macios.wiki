@@ -5,7 +5,7 @@
 - [ ] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-iOS10_3-Beta1)
 - [ ] [CallKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CallKit-iOS10_3-Beta1)
 - [ ] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-iOS10_3-Beta1)
-- [ ] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-iOS10_3-Beta1)
+- [X] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-iOS10_3-Beta1) - No source change
 - [ ] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-iOS10_3-Beta1)
 - [ ] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-iOS10_3-Beta1)
 - [ ] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-iOS10_3-Beta1)
