@@ -8,7 +8,7 @@
 - [X] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-iOS10_3-Beta1) - No source change
 - [ ] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-iOS10_3-Beta1) - Alex
 - [X] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-iOS10_3-Beta1) - No source change
-- [ ] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-iOS10_3-Beta1)
+- [ ] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-iOS10_3-Beta1) - Alex
 - [ ] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-iOS10_3-Beta1)
 - [X] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
 - [X] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-iOS10_3-Beta1) - Vincent - No source change
