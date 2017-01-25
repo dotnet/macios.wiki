@@ -3,7 +3,7 @@
 - [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-iOS10_3-Beta1)
 - [X] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-iOS10_3-Beta1) - No source change
 - [ ] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-iOS10_3-Beta1)
-- [X] [CallKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CallKit-iOS10_3-Beta1) - Vincent - Done locally (waiting for bots to PR).
+- [X] [CallKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CallKit-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
 - [ ] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-iOS10_3-Beta1)
 - [X] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-iOS10_3-Beta1) - No source change
 - [ ] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-iOS10_3-Beta1)
@@ -21,7 +21,7 @@
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-iOS10_3-Beta1) - Vincent
 - [ ] [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-iOS10_3-Beta1)
 - [ ] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS10_3-Beta1)
-- [ ] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-iOS10_3-Beta1)
+- [X] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
 - [X] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-iOS10_3-Beta1) - No source change
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-iOS10_3-Beta1)
 - [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-iOS10_3-Beta1) - Vincent
