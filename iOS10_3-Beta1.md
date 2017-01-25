@@ -1,7 +1,7 @@
 ### To Bind
 ###### Existing Frameworks
 - [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-iOS10_3-Beta1)
-- [ ] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-iOS10_3-Beta1)
+- [X] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-iOS10_3-Beta1) - No source change
 - [ ] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-iOS10_3-Beta1)
 - [ ] [CallKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CallKit-iOS10_3-Beta1)
 - [ ] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-iOS10_3-Beta1)
