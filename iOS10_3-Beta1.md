@@ -6,7 +6,7 @@
 - [X] [CallKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CallKit-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
 - [X] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
 - [X] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-iOS10_3-Beta1) - No source change
-- [ ] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-iOS10_3-Beta1) - Alex
+- [X] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-iOS10_3-Beta1) - Alex - Availability changes that we got it right from the beginning 🤜🤛
 - [X] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-iOS10_3-Beta1) - No source change
 - [ ] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-iOS10_3-Beta1) - Alex
 - [ ] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-iOS10_3-Beta1)
