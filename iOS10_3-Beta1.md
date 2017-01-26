@@ -2,15 +2,15 @@
 ###### Existing Frameworks
 - [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-iOS10_3-Beta1)
 - [X] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-iOS10_3-Beta1) - No source change
-- [X] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
-- [X] [CallKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CallKit-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
+- [X] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1561
+- [X] [CallKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CallKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1560
 - [X] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
 - [X] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-iOS10_3-Beta1) - No source change
 - [X] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-iOS10_3-Beta1) - Alex - Availability changes that we got it right 🤜🤛
 - [X] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-iOS10_3-Beta1) - No source change
 - [X] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
 - [ ] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-iOS10_3-Beta1)
-- [X] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
+- [X] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1562
 - [X] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-iOS10_3-Beta1) - Vincent - No source change
 - [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-iOS10_3-Beta1) - Vincent
 - [ ] [Intents.framework](https://github.com/xamarin/xamarin-macios/wiki/Intents-iOS10_3-Beta1) - Alex
@@ -21,7 +21,7 @@
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-iOS10_3-Beta1) - Vincent
 - [ ] [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-iOS10_3-Beta1) - Vincent
 - [X] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
-- [X] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
+- [X] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1563
 - [X] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-iOS10_3-Beta1) - No source change
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-iOS10_3-Beta1)
 - [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-iOS10_3-Beta1) - Vincent
