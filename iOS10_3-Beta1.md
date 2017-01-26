@@ -31,4 +31,4 @@
 - [ ] [VideoToolbox.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoToolbox-iOS10_3-Beta1) - Alex
 - [X] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
 - [X] [WebKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WebKit-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
-- [ ] [iAd.framework](https://github.com/xamarin/xamarin-macios/wiki/iAd-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
+- [X] [iAd.framework](https://github.com/xamarin/xamarin-macios/wiki/iAd-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
