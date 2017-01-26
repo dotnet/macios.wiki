@@ -20,7 +20,7 @@
 - [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-iOS10_3-Beta1)
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-iOS10_3-Beta1) - Vincent
 - [ ] [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-iOS10_3-Beta1)
-- [ ] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS10_3-Beta1)
+- [ ] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS10_3-Beta1) - Alex - Done locally _(waiting for bots to PR)_.
 - [X] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-iOS10_3-Beta1) - Vincent - Done locally _(waiting for bots to PR)_.
 - [X] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-iOS10_3-Beta1) - No source change
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-iOS10_3-Beta1)
