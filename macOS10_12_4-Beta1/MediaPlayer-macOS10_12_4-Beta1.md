@@ -39,16 +39,5 @@ diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform
 +MP_EXTERN NSString *const MPNowPlayingInfoPropertyAssetURL NS_AVAILABLE(10_12_3, 10_3); // NSURL
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayer.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayer.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayer.h	2016-11-05 22:25:05.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayer.h	2017-01-16 05:52:09.000000000 -0500
-@@ -17,6 +17,7 @@
- #import <MediaPlayer/MPMediaQuerySection.h>
- #import <MediaPlayer/MPMoviePlayerController.h>
- #import <MediaPlayer/MPMoviePlayerViewController.h>
-+#import <MediaPlayer/MPMusicPlayerApplicationController.h>
- #import <MediaPlayer/MPMusicPlayerController.h>
- #import <MediaPlayer/MPMusicPlayerQueueDescriptor.h>
- #import <MediaPlayer/MPPlayableContentDataSource.h>
 
 ```

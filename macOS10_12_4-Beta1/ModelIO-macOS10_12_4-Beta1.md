@@ -47,28 +47,9 @@ diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform
   @method childObjectsOfClass:
   @abstract Inspects an asset's hierarchy for objects of the specified class type
   @return returns an NSArray of all objects in the asset matching the requested class
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLMesh.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLMesh.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLMesh.h	2016-10-28 19:02:11.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLMesh.h	2017-01-13 05:19:55.000000000 -0500
-@@ -519,7 +519,6 @@
-                         subdivisionLevels:(unsigned int)subdivisionLevels
-                                 allocator:(nullable id<MDLMeshBufferAllocator>)allocator;
- 
--
- + (instancetype)newBoxWithDimensions:(vector_float3)dimensions
-                             segments:(vector_uint3)segments
-                         geometryType:(MDLGeometryType)geometryType
 diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLObject.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLObject.h
 --- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLObject.h	2016-10-29 03:16:59.000000000 -0400
 +++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLObject.h	2017-01-13 04:05:26.000000000 -0500
-@@ -12,7 +12,6 @@
- NS_ASSUME_NONNULL_BEGIN
- 
- @protocol MDLTransformComponent;
--
- /*!
-  @class MDLObject
-  @abstract Base class for object in a ModelIO asset hierarchy
 @@ -24,6 +23,12 @@
  @interface MDLObject : NSObject<MDLNamed>
  
@@ -130,22 +111,5 @@ diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform
  
  // returns an array of this object's contained objects, aka children
  @property (nonatomic, readonly, retain) NSArray<MDLObject*> *objects;
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLVertexDescriptor.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLVertexDescriptor.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLVertexDescriptor.h	2016-07-30 20:19:10.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLVertexDescriptor.h	2017-01-13 04:05:26.000000000 -0500
-@@ -175,7 +175,12 @@
- 
- /*!
-  @property stride
-- @abstract stride in bytes of each vertex element of in the buffer
-+ @abstract stride in bytes of each vertex element in the buffer. 
-+           - If you store multiple attributes interleaved in the vertex
-+             buffer, the stride will be the sum of sizes of each attribute (and any padding).
-+           - If you store multiple attributes non-interleaved (back to back),
-+             the stride will be the size of an attribute (and all attributes are
-+             required to have the same size).
-  */
- @property (nonatomic, readwrite) NSUInteger stride;
- @end
 
 ```

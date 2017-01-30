@@ -29,10 +29,6 @@ diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform
  @property (readonly, copy, NS_NONATOMIC_IOSONLY) NSString *country;
  @property (readonly, copy, NS_NONATOMIC_IOSONLY) NSString *ISOCountryCode;
  
- /*! Returns a user displayable property name. */
--+ (NSString*)localizedStringForKey:(NSString *)key;
-++ (NSString *)localizedStringForKey:(NSString *)key;
- 
  @end
  
  
@@ -48,17 +44,5 @@ diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform
  
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNPostalAddressFormatter.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNPostalAddressFormatter.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNPostalAddressFormatter.h	2016-08-09 21:59:11.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNPostalAddressFormatter.h	2017-01-16 04:06:32.000000000 -0500
-@@ -2,7 +2,7 @@
- //  CNPostalAddressFormatter.h
- //  Contacts
- //
--//  Copyright (c) 2015 Apple Inc. All rights reserved.
-+//  Copyright (c) 2015–2016 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
 
 ```

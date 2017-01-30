@@ -108,11 +108,4 @@ diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform
  
  /**
   Bitmask to indicate being lit by a set of lights using overlapping lighting categories.
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/SpriteKit.framework/Headers/SKVersion.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/SpriteKit.framework/Headers/SKVersion.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/SpriteKit.framework/Headers/SKVersion.h	2016-10-21 17:09:28.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/SpriteKit.framework/Headers/SKVersion.h	2017-01-16 05:50:33.000000000 -0500
-@@ -1 +1 @@
--#define SK_VERSION 18108000
-+#define SK_VERSION 18109004
-
 ```

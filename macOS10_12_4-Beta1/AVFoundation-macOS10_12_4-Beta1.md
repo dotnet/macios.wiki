@@ -36,20 +36,7 @@ diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVBase.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVBase.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVBase.h	2016-09-12 23:29:48.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVBase.h	2017-01-16 05:14:34.000000000 -0500
-@@ -182,6 +182,10 @@
-    #define AVAILABLE_MAC_OS_X_VERSION_TBD_AND_LATER WEAK_IMPORT_ATTRIBUTE
- #endif
- 
-+#ifndef API_AVAILABLE
-+	#define API_AVAILABLE(...)
-+#endif
-+
- #ifndef NS_AVAILABLE
-     #define NS_AVAILABLE(a, b)
- #endif
+
 diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h
 --- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h	2017-01-17 01:46:03.000000000 -0500
@@ -534,36 +521,4 @@ diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.h	2016-09-22 17:56:50.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.h	2017-01-16 05:14:36.000000000 -0500
-@@ -27,6 +27,7 @@
- #import <AVFoundation/AVAssetReader.h>
- #import <AVFoundation/AVAssetReaderOutput.h>
- #import <AVFoundation/AVAssetResourceLoader.h>
-+#import <AVFoundation/AVContentKeySession.h>
- #import <AVFoundation/AVAssetTrack.h>
- #import <AVFoundation/AVAssetTrackGroup.h>
- #import <AVFoundation/AVAssetTrackSegment.h>
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h	2016-08-05 01:30:16.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h	2017-01-17 01:30:16.000000000 -0500
-@@ -38,12 +38,12 @@
- 	AVQueuedSampleBufferRenderingStatusUnknown,
- 	AVQueuedSampleBufferRenderingStatusRendering,
- 	AVQueuedSampleBufferRenderingStatusFailed
--} NS_AVAILABLE(10_10, 8_0) __TVOS_PROHIBITED;
-+} API_AVAILABLE(macosx(10.10), ios(8.0), tvos(10.2));
- 
--AVF_EXPORT NSString *const AVSampleBufferDisplayLayerFailedToDecodeNotification NS_AVAILABLE(10_10, 8_0) __TVOS_PROHIBITED; // decode failed, see NSError in notification payload
--AVF_EXPORT NSString *const AVSampleBufferDisplayLayerFailedToDecodeNotificationErrorKey NS_AVAILABLE(10_10, 8_0) __TVOS_PROHIBITED; // NSError
-+AVF_EXPORT NSString *const AVSampleBufferDisplayLayerFailedToDecodeNotification API_AVAILABLE(macosx(10.10), ios(8.0), tvos(10.2)); // decode failed, see NSError in notification payload
-+AVF_EXPORT NSString *const AVSampleBufferDisplayLayerFailedToDecodeNotificationErrorKey API_AVAILABLE(macosx(10.10), ios(8.0), tvos(10.2)); // NSError
- 
--NS_CLASS_AVAILABLE(10_8, 8_0) __TVOS_PROHIBITED
-+API_AVAILABLE(macosx(10.10), ios(8.0), tvos(10.2))
- @interface AVSampleBufferDisplayLayer : CALayer
- {
- @private
-
 ```
