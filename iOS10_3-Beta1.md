@@ -1,6 +1,6 @@
 ### To Bind
 ###### Existing Frameworks
-- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-iOS10_3-Beta1)
+- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-iOS10_3-Beta1) - Manuel
 - [X] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-iOS10_3-Beta1) - No source change
 - [X] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1561
 - [X] [CallKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CallKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1560
@@ -9,7 +9,7 @@
 - [X] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-iOS10_3-Beta1) - Alex - Availability changes that we got it right 🤜🤛
 - [X] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-iOS10_3-Beta1) - No source change
 - [X] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1565
-- [ ] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-iOS10_3-Beta1)
+- [ ] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-iOS10_3-Beta1) - Manuel
 - [X] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1562
 - [X] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-iOS10_3-Beta1) - Vincent - No source change
 - [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1584
@@ -17,7 +17,7 @@
 - [X] [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-iOS10_3-Beta1) - No source change
 - [X] [LocalAuthentication.framework](https://github.com/xamarin/xamarin-macios/wiki/LocalAuthentication-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1570
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-iOS10_3-Beta1) - Vincent
-- [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-iOS10_3-Beta1)
+- [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-iOS10_3-Beta1) - Manuel
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-iOS10_3-Beta1) - Vincent
 - [X] [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1576
 - [X] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1571
