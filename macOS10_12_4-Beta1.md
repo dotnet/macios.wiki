@@ -1,26 +1,26 @@
 ### To Bind
 ###### Existing Frameworks
 - [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-macOS10_12_4-Beta1)
-- [ ] [AppKit.framework](https://github.com/xamarin/xamarin-macios/wiki/AppKit-macOS10_12_4-Beta1)
-- [ ] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-macOS10_12_4-Beta1)
-- [ ] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-macOS10_12_4-Beta1)
+- [x] [AppKit.framework](https://github.com/xamarin/xamarin-macios/wiki/AppKit-macOS10_12_4-Beta1)
+- [x] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-macOS10_12_4-Beta1) https://github.com/xamarin/xamarin-macios/pull/1561
+- [x] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-macOS10_12_4-Beta1) https://github.com/xamarin/xamarin-macios/pull/1567
 - [x] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-macOS10_12_4-Beta1) - No Changes
 - [x] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-macOS10_12_4-Beta1) - No Changes
-- [ ] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-macOS10_12_4-Beta1)
+- [x] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-macOS10_12_4-Beta1) https://github.com/xamarin/xamarin-macios/pull/1565
 - [x] [CryptoTokenKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CryptoTokenKit-macOS10_12_4-Beta1) - No Changes
-- [ ] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-macOS10_12_4-Beta1)
+- [x] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-macOS10_12_4-Beta1) https://github.com/xamarin/xamarin-macios/pull/1562
 - [x] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-macOS10_12_4-Beta1) - No Changes
-- [ ] [IOKit.framework](https://github.com/xamarin/xamarin-macios/wiki/IOKit-macOS10_12_4-Beta1)
+- [ ] ~~[IOKit.framework](https://github.com/xamarin/xamarin-macios/wiki/IOKit-macOS10_12_4-Beta1)~~ - IOKit not bound
 - [ ] [Intents.framework](https://github.com/xamarin/xamarin-macios/wiki/Intents-macOS10_12_4-Beta1)
 - [x] [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-macOS10_12_4-Beta1) - No Changes
-- [ ] [Kernel.framework](https://github.com/xamarin/xamarin-macios/wiki/Kernel-macOS10_12_4-Beta1)
-- [ ] [LocalAuthentication.framework](https://github.com/xamarin/xamarin-macios/wiki/LocalAuthentication-macOS10_12_4-Beta1)
+- [ ] ~~[Kernel.framework](https://github.com/xamarin/xamarin-macios/wiki/Kernel-macOS10_12_4-Beta1)~~ - Kernel not bound
+- [x] [LocalAuthentication.framework](https://github.com/xamarin/xamarin-macios/wiki/LocalAuthentication-macOS10_12_4-Beta1)
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-macOS10_12_4-Beta1)
 - [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-macOS10_12_4-Beta1)
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-macOS10_12_4-Beta1)
-- [ ] [SafariServices.framework](https://github.com/xamarin/xamarin-macios/wiki/SafariServices-macOS10_12_4-Beta1)
+- [x] [SafariServices.framework](https://github.com/xamarin/xamarin-macios/wiki/SafariServices-macOS10_12_4-Beta1)
 - [x] [SceneKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SceneKit-macOS10_12_4-Beta1) - No Changes
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-macOS10_12_4-Beta1)
 - [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-macOS10_12_4-Beta1)
 - [x] [VideoToolbox.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoToolbox-macOS10_12_4-Beta1) - No Changes
-- [ ] [WebKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WebKit-macOS10_12_4-Beta1)
+- [x] [WebKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WebKit-macOS10_12_4-Beta1)
