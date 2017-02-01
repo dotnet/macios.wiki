@@ -23,7 +23,7 @@
 - [X] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1571
 - [X] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1563
 - [X] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-iOS10_3-Beta1) - No source change
-- [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-iOS10_3-Beta1)
+- [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-iOS10_3-Beta1) - Sebastien
 - [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-iOS10_3-Beta1) - Vincent
 - [X] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1566
 - [ ] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-iOS10_3-Beta1) - Alex
