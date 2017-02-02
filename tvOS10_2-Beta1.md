@@ -3,8 +3,8 @@
 - [ ] VideoToolbox.framework *(Added)* - Alex
 
 ###### Existing Frameworks
-- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-tvOS10_2-Beta1)
-- [ ] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-tvOS10_2-Beta1)
+- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-tvOS10_2-Beta1) - Manuel
+- [X] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-tvOS10_2-Beta1) - No source change
 - [ ] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-tvOS10_2-Beta1)
 - [ ] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-tvOS10_2-Beta1)
 - [X] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-tvOS10_2-Beta1) - Alex - Availability changes that we got it right 🤜🤛
