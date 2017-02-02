@@ -3,7 +3,7 @@
 - [ ] Intents.framework *(Added)* - Alex
 
 ###### Existing Frameworks
-- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-watchOS3_2-Beta1) - Manuel
+- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-watchOS3_2-Beta1)
 - [ ] [ClockKit.framework](https://github.com/xamarin/xamarin-macios/wiki/ClockKit-watchOS3_2-Beta1)
 - [ ] [CloudKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CloudKit-watchOS3_2-Beta1)
 - [X] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-watchOS3_2-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1567
