@@ -9,7 +9,7 @@
 - [X] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-watchOS3_2-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1567
 - [X] [CoreData.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreData-watchOS3_2-Beta1) - Alex - No API changes
 - [X] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-watchOS3_2-Beta1) - No source change
-- [ ] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-watchOS3_2-Beta1)
+- [X] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-watchOS3_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1562
 - [ ] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-watchOS3_2-Beta1)
 - [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-watchOS3_2-Beta1)
 - [ ] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-watchOS3_2-Beta1)
