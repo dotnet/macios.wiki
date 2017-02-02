@@ -16,4 +16,4 @@
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-watchOS3_2-Beta1)
 - [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-watchOS3_2-Beta1)
 - [ ] [WatchConnectivity.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchConnectivity-watchOS3_2-Beta1)
-- [ ] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-watchOS3_2-Beta1)
+- [ ] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-watchOS3_2-Beta1) - Alex
