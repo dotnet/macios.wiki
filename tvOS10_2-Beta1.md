@@ -18,7 +18,7 @@
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-tvOS10_2-Beta1) - Vincent
 - [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-tvOS10_2-Beta1) - Manuel
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1601
-- [ ] [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-tvOS10_2-Beta1)
+- [X] [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1576
 - [ ] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-tvOS10_2-Beta1)
 - [ ] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-tvOS10_2-Beta1)
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-tvOS10_2-Beta1)
