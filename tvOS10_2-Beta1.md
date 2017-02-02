@@ -25,4 +25,4 @@
 - [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-tvOS10_2-Beta1)
 - [X] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-tvOS10_2-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1566
 - [ ] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-tvOS10_2-Beta1)
-- [ ] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-tvOS10_2-Beta1)
+- [X] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-tvOS10_2-Beta1) - Alex - No source Change
