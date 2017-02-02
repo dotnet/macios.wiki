@@ -6,7 +6,7 @@
 - [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-tvOS10_2-Beta1) - Manuel
 - [X] [Accelerate.framework](https://github.com/xamarin/xamarin-macios/wiki/Accelerate-tvOS10_2-Beta1) - No source change
 - [X] [CFNetwork.framework](https://github.com/xamarin/xamarin-macios/wiki/CFNetwork-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1561
-- [ ] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-tvOS10_2-Beta1)
+- [X] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-tvOS10_2-Beta1) - No source change
 - [X] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-tvOS10_2-Beta1) - Alex - Availability changes that we got it right 🤜🤛
 - [ ] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-tvOS10_2-Beta1)
 - [X] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-tvOS10_2-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1565
