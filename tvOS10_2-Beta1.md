@@ -1,5 +1,5 @@
 ### To Bind
-💚 = Exact same diff as iOS
+💚 = Exact same API diff changes as iOS
 ###### New Frameworks
 - [ ] VideoToolbox.framework *(Added)* - Alex
 
