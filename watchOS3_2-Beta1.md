@@ -1,9 +1,9 @@
 ### To Bind
 ###### New Frameworks
-- [ ] Intents.framework *(Added)*
+- [ ] Intents.framework *(Added)* - Alex
 
 ###### Existing Frameworks
-- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-watchOS3_2-Beta1)
+- [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-watchOS3_2-Beta1) - Manuel
 - [ ] [ClockKit.framework](https://github.com/xamarin/xamarin-macios/wiki/ClockKit-watchOS3_2-Beta1)
 - [ ] [CloudKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CloudKit-watchOS3_2-Beta1)
 - [ ] [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-watchOS3_2-Beta1)
