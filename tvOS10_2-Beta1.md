@@ -23,6 +23,6 @@
 - [ ] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-tvOS10_2-Beta1)
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-tvOS10_2-Beta1)
 - [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-tvOS10_2-Beta1)
-- [ ] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-tvOS10_2-Beta1)
+- [X] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-tvOS10_2-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1566
 - [ ] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-tvOS10_2-Beta1)
 - [ ] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-tvOS10_2-Beta1)
