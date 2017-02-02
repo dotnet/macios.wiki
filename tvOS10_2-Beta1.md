@@ -14,7 +14,7 @@
 - [X] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1562
 - [X] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-tvOS10_2-Beta1) - Vincent - No source change
 - [X] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1584
-- [ ] [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-tvOS10_2-Beta1)
+- [ ] [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-tvOS10_2-Beta1) - No source change
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-tvOS10_2-Beta1)
 - [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-tvOS10_2-Beta1)
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-tvOS10_2-Beta1)
