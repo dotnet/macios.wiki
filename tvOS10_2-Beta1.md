@@ -9,7 +9,7 @@
 - [ ] [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-tvOS10_2-Beta1)
 - [X] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-tvOS10_2-Beta1) - Alex - Availability changes that we got it right 🤜🤛
 - [ ] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-tvOS10_2-Beta1)
-- [ ] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-tvOS10_2-Beta1)
+- [X] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-tvOS10_2-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1565
 - [ ] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-tvOS10_2-Beta1)
 - [ ] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-tvOS10_2-Beta1)
 - [ ] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-tvOS10_2-Beta1)
