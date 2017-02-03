@@ -19,8 +19,8 @@ releasedate:2016-11-01
 Requirements
 ============
 
-- The latest features and API requires Xcode 8.1 and the bundled iOS, tvOS and watchOS SDKs;
-- Apple Xcode 8.1 requires a Mac running OSX 10.11.5 (El Capitan) or newer;
+- The latest features and API requires Xcode 8.2 and the bundled iOS, tvOS and watchOS SDKs;
+- Apple Xcode 8.2 requires a Mac running OSX 10.11.5 (El Capitan) or newer;
 
 What's New
 ==========
