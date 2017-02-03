@@ -24,7 +24,7 @@
 - [X] [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1563
 - [X] [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-iOS10_3-Beta1) - No source change
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-iOS10_3-Beta1) - Sebastien
-- [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1628
+- [X] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1628
 - [X] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1566
 - [ ] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1629
 - [ ] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-iOS10_3-Beta1) - Alex - No source Change
