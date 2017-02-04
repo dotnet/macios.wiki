@@ -26,7 +26,7 @@
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-iOS10_3-Beta1) - Sebastien
 - [X] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1628
 - [X] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1566
-- [ ] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1629
+- [X] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1629
 - [ ] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-iOS10_3-Beta1) - Alex - No source Change
 - [ ] [VideoToolbox.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoToolbox-iOS10_3-Beta1) - Alex
 - [X] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1573
