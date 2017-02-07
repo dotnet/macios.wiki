@@ -14,6 +14,7 @@ Requirements
 
 - The latest features and API requires Xcode 8.3 and the bundled iOS, tvOS and watchOS SDKs;
 - Apple Xcode 8.3 requires a Mac running OSX 10.12.3 (Sierra) or newer;
+- Custom Xamarin Studio, [6.1.5.3](https://bosstoragemirror.blob.core.windows.net/wrench/monodevelop-lion-cycle8-mlaunch-xcode83-fix-clone/77/776f2e6f2c16460204aa92f566caacf2da49259c/XamarinStudio-6.1.5.3.dmg) to deploy on devices.
 
 What's New
 ==========
