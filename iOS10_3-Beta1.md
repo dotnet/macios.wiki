@@ -9,7 +9,7 @@
 - [X] [CoreImage.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreImage-iOS10_3-Beta1) - Alex - Availability changes that we got it right 🤜🤛
 - [X] [CoreMedia.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreMedia-iOS10_3-Beta1) - No source change
 - [X] [CoreVideo.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreVideo-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1565
-- [ ] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-iOS10_3-Beta1) - Manuel
+- [X] [ExternalAccessory.framework](https://github.com/xamarin/xamarin-macios/wiki/ExternalAccessory-iOS10_3-Beta1) - No source change
 - [X] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1562
 - [X] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-iOS10_3-Beta1) - Vincent - No source change
 - [X] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1584
