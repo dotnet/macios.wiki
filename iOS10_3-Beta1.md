@@ -17,7 +17,7 @@
 - [X] [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-iOS10_3-Beta1) - No source change
 - [X] [LocalAuthentication.framework](https://github.com/xamarin/xamarin-macios/wiki/LocalAuthentication-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1570
 - [X] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1627
-- [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-iOS10_3-Beta1) - Manuel
+- [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-iOS10_3-Beta1) - Sebastien
 - [X] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1601
 - [X] [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1576
 - [X] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1571
@@ -27,7 +27,7 @@
 - [X] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1628
 - [X] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1566
 - [X] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1629
-- [ ] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-iOS10_3-Beta1) - Alex - No source Change
+- [X] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-iOS10_3-Beta1) - No source change
 - [ ] [VideoToolbox.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoToolbox-iOS10_3-Beta1) - Alex
 - [X] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1573
 - [X] [WebKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WebKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1574
