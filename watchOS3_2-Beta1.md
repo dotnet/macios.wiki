@@ -6,7 +6,7 @@
 ###### Existing Frameworks
 - [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-watchOS3_2-Beta1)
 - [X] [ClockKit.framework](https://github.com/xamarin/xamarin-macios/wiki/ClockKit-watchOS3_2-Beta1) - No source change
-- [ ] [CloudKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CloudKit-watchOS3_2-Beta1)
+- [X] [CloudKit.framework](https://github.com/xamarin/xamarin-macios/wiki/CloudKit-watchOS3_2-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1659
 - [X] 💚 [Contacts.framework](https://github.com/xamarin/xamarin-macios/wiki/Contacts-watchOS3_2-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1567
 - [X] [CoreData.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreData-watchOS3_2-Beta1) - Alex - No API changes
 - [X] 💚 [CoreFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/CoreFoundation-watchOS3_2-Beta1) - No source change
