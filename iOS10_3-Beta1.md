@@ -28,7 +28,7 @@
 - [X] [StoreKit.framework](https://github.com/xamarin/xamarin-macios/wiki/StoreKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1566
 - [X] [UIKit.framework](https://github.com/xamarin/xamarin-macios/wiki/UIKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1629
 - [X] [VideoSubscriberAccount.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoSubscriberAccount-iOS10_3-Beta1) - No source change
-- [ ] [VideoToolbox.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoToolbox-iOS10_3-Beta1) - Alex
+- [X] [VideoToolbox.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoToolbox-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1669
 - [X] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1573
 - [X] [WebKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WebKit-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1574
 - [X] [iAd.framework](https://github.com/xamarin/xamarin-macios/wiki/iAd-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1572
