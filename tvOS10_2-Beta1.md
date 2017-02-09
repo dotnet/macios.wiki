@@ -1,7 +1,7 @@
 ### To Bind
 💚 = Exact same API diff changes as iOS
 ###### New Frameworks
-- [ ] VideoToolbox.framework *(Added)* - Alex
+- [X] VideoToolbox.framework *(Added)* - Alex - https://github.com/xamarin/xamarin-macios/pull/1669
 
 ###### Existing Frameworks
 - [ ] 💚 [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-tvOS10_2-Beta1) - Manuel
