@@ -1,3 +1,0 @@
-#CryptoTokenKit.framework
-
-Done
