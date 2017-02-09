@@ -16,7 +16,7 @@
 - [ ] ~~[Kernel.framework](https://github.com/xamarin/xamarin-macios/wiki/Kernel-macOS10_12_4-Beta1)~~ - Kernel not bound
 - [x] [LocalAuthentication.framework](https://github.com/xamarin/xamarin-macios/wiki/LocalAuthentication-macOS10_12_4-Beta1)
 - [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-macOS10_12_4-Beta1)
-- [ ] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-macOS10_12_4-Beta1)
+- [X] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-macOS10_12_4-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1666
 - [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-macOS10_12_4-Beta1)
 - [x] [SafariServices.framework](https://github.com/xamarin/xamarin-macios/wiki/SafariServices-macOS10_12_4-Beta1)
 - [x] [SceneKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SceneKit-macOS10_12_4-Beta1) - No Changes

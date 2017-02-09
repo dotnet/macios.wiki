@@ -17,8 +17,8 @@
 - [X] 💚 [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1584
 - [X] 💚 [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-tvOS10_2-Beta1) - No source change
 - [X] 💚 [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-tvOS10_2-Beta1) - No source change
-- [ ] 💚 [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-tvOS10_2-Beta1) - Manuel
-- [ ] 💚 [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1601
+- [X] 💚 [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-tvOS10_2-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1666
+- [X] 💚 [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1601
 - [X] 💚 [OpenGLES.framework](https://github.com/xamarin/xamarin-macios/wiki/OpenGLES-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1576
 - [X] 💚 [Photos.framework](https://github.com/xamarin/xamarin-macios/wiki/Photos-tvOS10_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1563
 - [X] 💚 [QuartzCore.framework](https://github.com/xamarin/xamarin-macios/wiki/QuartzCore-tvOS10_2-Beta1) - No source change
