@@ -15,12 +15,12 @@
 - [x] [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-macOS10_12_4-Beta1) - No Changes
 - [ ] ~~[Kernel.framework](https://github.com/xamarin/xamarin-macios/wiki/Kernel-macOS10_12_4-Beta1)~~ - Kernel not bound
 - [x] [LocalAuthentication.framework](https://github.com/xamarin/xamarin-macios/wiki/LocalAuthentication-macOS10_12_4-Beta1)
-- [ ] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-macOS10_12_4-Beta1)
+- [x] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-macOS10_12_4-Beta1) - https://github.com/xamarin/xamarin-macios/pull/1681
 - [X] [Metal.framework](https://github.com/xamarin/xamarin-macios/wiki/Metal-macOS10_12_4-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1666
-- [ ] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-macOS10_12_4-Beta1)
+- [x] [ModelIO.framework](https://github.com/xamarin/xamarin-macios/wiki/ModelIO-macOS10_12_4-Beta1) - https://github.com/xamarin/xamarin-macios/pull/1681
 - [x] [SafariServices.framework](https://github.com/xamarin/xamarin-macios/wiki/SafariServices-macOS10_12_4-Beta1)
 - [x] [SceneKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SceneKit-macOS10_12_4-Beta1) - No Changes
 - [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-macOS10_12_4-Beta1)
-- [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-macOS10_12_4-Beta1)
+- [x] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-macOS10_12_4-Beta1) - https://github.com/xamarin/xamarin-macios/pull/1681
 - [x] [VideoToolbox.framework](https://github.com/xamarin/xamarin-macios/wiki/VideoToolbox-macOS10_12_4-Beta1) - No Changes
 - [x] [WebKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WebKit-macOS10_12_4-Beta1)
