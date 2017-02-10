@@ -14,7 +14,7 @@
 - [X] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-watchOS3_2-Beta1) - Alex - No source changes, this header was a different than the iOS/tvOS one
 - [ ] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-watchOS3_2-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1644
 - [X] [PassKit.framework](https://github.com/xamarin/xamarin-macios/wiki/PassKit-watchOS3_2-Beta1) - done, no additional change from iOS
-- [ ] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-watchOS3_2-Beta1) - Sebastien
+- [X] [Security.framework](https://github.com/xamarin/xamarin-macios/wiki/Security-watchOS3_2-Beta1) - Sebastien - https://github.com/xamarin/xamarin-macios/pull/1682
 - [ ] [SpriteKit.framework](https://github.com/xamarin/xamarin-macios/wiki/SpriteKit-watchOS3_2-Beta1) - Vincent
 - [X] [WatchConnectivity.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchConnectivity-watchOS3_2-Beta1) - No source change
 - [X] [WatchKit.framework](https://github.com/xamarin/xamarin-macios/wiki/WatchKit-watchOS3_2-Beta1) - done, no additional change from iOS
