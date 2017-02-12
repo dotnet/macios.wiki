@@ -1,30 +1,10 @@
 #AppKit.framework
+## Tim
 
 ``` diff
 diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h
 --- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h	2016-11-28 23:51:03.000000000 -0500
 +++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h	2017-01-16 21:25:27.000000000 -0500
-@@ -62,6 +62,7 @@
- #define NSAppKitVersionNumber10_11_3 1404.34
- #define NSAppKitVersionNumber10_12 1504
- #define NSAppKitVersionNumber10_12_1 1504.60
-+#define NSAppKitVersionNumber10_12_2 1504.76
- 
- 
- /* Modes passed to NSRunLoop */
-diff -ruN /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h
---- /Applications/Xcode82.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode83-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h	2017-01-16 21:25:32.000000000 -0500
-@@ -19,8 +19,7 @@
- };
- 
- @interface NSRulerView : NSView {
--  /*All instance variables are private*/
--  @private
-+@private
-     NSScrollView *_scrollView;
-     NSRulerOrientation _orientation;
- 
 @@ -61,7 +60,7 @@
  
  /**************************** Basic setup ****************************/
