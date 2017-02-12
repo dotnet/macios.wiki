@@ -1,0 +1,105 @@
+#!/usr/bin/env /Library/Frameworks/Mono.framework/Commands/csharp
+
+using System.IO;
+using System.Text;
+
+// They does not change often;
+// I want them always listed in the same order;
+// I want them listed even if there's no change
+string [] platforms = { "iOS", "tvOS", "watchOS", "macOS" };
+
+var args = Environment.GetCommandLineArgs ();
+// first arg is "/Library/Frameworks/Mono.framework/Versions/4.8.0/lib/mono/4.5/csharp.exe"
+// second arg the script itself
+// then comes the ones we care about: the date and the number of weeks
+
+var xcode = args [2];
+
+var betas = new SortedSet<string> ();
+var frameworks = new SortedSet<string> ();
+
+foreach (var beta_dir in Directory.GetDirectories (xcode)) {
+	betas.Add (Path.GetFileName (beta_dir));
+
+	foreach (var platform in Directory.GetDirectories (beta_dir)) {
+		foreach (var framework_dir in Directory.GetFiles (platform)) {
+			var file = Path.GetFileName (framework_dir);
+			var n = file.IndexOf ('-');
+			if (n == -1)
+				continue; // e.g. .DS_Store
+			var fx = file.Substring (0, n);
+			frameworks.Add (fx);
+		}
+	}
+}
+
+StringBuilder table = new StringBuilder ();
+
+table.AppendLine ($"# {xcode} Bindings Status");
+
+table.Append ("| framework |");
+foreach (var platform in platforms)
+	table.Append ($" {platform} |");
+table.AppendLine ();
+
+table.Append ("|");
+for (int i = 0; i < platforms.Length + 1; i++)
+	table.Append (" ------------- |");
+table.AppendLine ();
+
+foreach (var framework in frameworks) {
+	bool complete = true;
+	StringBuilder sb = new StringBuilder ();
+
+	foreach (var platform in platforms) {
+		bool present = false;
+		foreach (var beta in betas) {
+			var name = $"{framework}-{platform}-{xcode}-{beta}.md";
+			var file = Path.Combine (xcode, beta, platform, name);
+			// check if the file exists
+			if (!File.Exists (file))
+				continue;
+			present = true;
+			var empty = true;
+			int n = 0;
+			foreach (var line in File.ReadLines (file)) {
+				// check if the file is complete (PR)
+				if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
+					empty = false;
+					var pr = line.Substring (line.LastIndexOf ('/') + 1);
+					sb.Append ($" [~~{beta}~~]({name}) [PR{pr}]({line}) <br> ");
+					break;
+				}
+				// check if the file was claimed (and by who)
+				if (line.StartsWith ("##", StringComparison.Ordinal)) {
+					empty = false;
+					complete = false;
+					sb.Append ($" [{beta}]({name}) **{line.Substring (2).Trim ()}** <br> ");
+					break;
+				}
+				// we have no found what any marker so this is an unassigned binding
+				if (n++ > 3) {
+					empty = false;
+					complete = false;
+					sb.Append ($" [{beta}]({name}) **unassigned** <br> ");
+					break;
+				}
+			}
+			if (empty)
+				sb.Append ($" {beta} *no change*");
+		}
+
+		if (!present)
+			sb.Append (" -");
+
+		sb.Append (" |");
+	}
+	if (complete)
+		table.Append ($"| {framework} |");
+	else
+		table.Append ($"| **{framework}** |");
+	table.AppendLine (sb.ToString ());
+}
+
+File.WriteAllText (Path.Combine (xcode, "README.md"), table.ToString ());
+Environment.Exit (0);
