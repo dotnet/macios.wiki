@@ -60,31 +60,32 @@ foreach (var framework in frameworks) {
 			present = true;
 			var empty = true;
 			int n = 0;
+			var beta_name = beta.Replace ("beta", "b");
 			foreach (var line in File.ReadLines (file)) {
 				// check if the file is complete (PR)
 				if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
 					empty = false;
 					var pr = line.Substring (line.LastIndexOf ('/') + 1);
-					sb.Append ($" [~~{beta}~~]({name}) [PR{pr}]({line}) <br> ");
+					sb.Append ($" [~~{beta_name}~~]({name}) [PR{pr}]({line}) <br> ");
 					break;
 				}
 				// check if the file was claimed (and by who)
 				if (line.StartsWith ("##", StringComparison.Ordinal)) {
 					empty = false;
 					complete = false;
-					sb.Append ($" [{beta}]({name}) **{line.Substring (2).Trim ()}** <br> ");
+					sb.Append ($" [{beta_name}]({name}) **{line.Substring (2).Trim ()}** <br> ");
 					break;
 				}
 				// we have no found what any marker so this is an unassigned binding
 				if (n++ > 3) {
 					empty = false;
 					complete = false;
-					sb.Append ($" [{beta}]({name}) **???** <br> ");
+					sb.Append ($" [{beta_name}]({name}) **???** <br> ");
 					break;
 				}
 			}
 			if (empty)
-				sb.Append ($" [{beta}]({name}) *no change*");
+				sb.Append ($" [{beta_name}]({name}) *nothing*");
 		}
 
 		if (!present)
