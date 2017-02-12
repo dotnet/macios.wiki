@@ -22,9 +22,7 @@
 | **HomeKit** | [beta1](HomeKit-iOS-xcode8.3-beta1.md) **unassigned** <br>  | [beta1](HomeKit-tvOS-xcode8.3-beta1.md) **unassigned** <br>  | [beta1](HomeKit-watchOS-xcode8.3-beta1.md) **unassigned** <br>  | - |
 | **iAd** | [beta1](iAd-iOS-xcode8.3-beta1.md) **unassigned** <br>  | - | - | - |
 | **Intents** | [beta1](Intents-iOS-xcode8.3-beta1.md) **unassigned** <br>  [~~beta2~~](Intents-iOS-xcode8.3-beta2.md) [PR1686](https://github.com/xamarin/xamarin-macios/pull/1686) <br>  | - | [~~beta2~~](Intents-watchOS-xcode8.3-beta2.md) [PR1686](https://github.com/xamarin/xamarin-macios/pull/1686) <br>  | [beta1](Intents-macOS-xcode8.3-beta1.md) **unassigned** <br>  [beta2](Intents-macOS-xcode8.3-beta2.md) **Alex** <br>  |
-| **IOKit** | - | - | - | [beta1](IOKit-macOS-xcode8.3-beta1.md) **unassigned** <br>  |
 | **JavaScriptCore** | [beta1](JavaScriptCore-iOS-xcode8.3-beta1.md) **unassigned** <br>  | [beta1](JavaScriptCore-tvOS-xcode8.3-beta1.md) **unassigned** <br>  | - | [beta1](JavaScriptCore-macOS-xcode8.3-beta1.md) **unassigned** <br>  |
-| **Kernel** | - | - | - | [beta1](Kernel-macOS-xcode8.3-beta1.md) **unassigned** <br>  |
 | **LocalAuthentication** | [beta1](LocalAuthentication-iOS-xcode8.3-beta1.md) **unassigned** <br>  | - | - | [beta1](LocalAuthentication-macOS-xcode8.3-beta1.md) **unassigned** <br>  |
 | **MediaPlayer** | [beta1](MediaPlayer-iOS-xcode8.3-beta1.md) **unassigned** <br>  | [beta1](MediaPlayer-tvOS-xcode8.3-beta1.md) **unassigned** <br>  | - | [beta1](MediaPlayer-macOS-xcode8.3-beta1.md) **unassigned** <br>  |
 | **Metal** | [beta1](Metal-iOS-xcode8.3-beta1.md) **unassigned** <br>  | [beta1](Metal-tvOS-xcode8.3-beta1.md) **unassigned** <br>  | - | [beta1](Metal-macOS-xcode8.3-beta1.md) **unassigned** <br>  |

@@ -101,5 +101,5 @@ foreach (var framework in frameworks) {
 	table.AppendLine (sb.ToString ());
 }
 
-File.WriteAllText (Path.Combine (xcode, "README.md"), table.ToString ());
+File.WriteAllText (Path.Combine (xcode, $"{xcode}-status.md"), table.ToString ());
 Environment.Exit (0);
