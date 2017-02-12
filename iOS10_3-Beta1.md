@@ -13,7 +13,7 @@
 - [X] [Foundation.framework](https://github.com/xamarin/xamarin-macios/wiki/Foundation-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1562
 - [X] [GameKit.framework](https://github.com/xamarin/xamarin-macios/wiki/GameKit-iOS10_3-Beta1) - Vincent - No source change
 - [X] [HomeKit.framework](https://github.com/xamarin/xamarin-macios/wiki/HomeKit-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1584
-- [ ] [Intents.framework](https://github.com/xamarin/xamarin-macios/wiki/Intents-iOS10_3-Beta1) - Alex
+- [ ] [Intents.framework](https://github.com/xamarin/xamarin-macios/wiki/Intents-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1686
 - [X] [JavaScriptCore.framework](https://github.com/xamarin/xamarin-macios/wiki/JavaScriptCore-iOS10_3-Beta1) - No source change
 - [X] [LocalAuthentication.framework](https://github.com/xamarin/xamarin-macios/wiki/LocalAuthentication-iOS10_3-Beta1) - Alex - https://github.com/xamarin/xamarin-macios/pull/1570
 - [X] [MediaPlayer.framework](https://github.com/xamarin/xamarin-macios/wiki/MediaPlayer-iOS10_3-Beta1) - Vincent - https://github.com/xamarin/xamarin-macios/pull/1627
