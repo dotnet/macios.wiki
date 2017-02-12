@@ -1,7 +1,7 @@
 ### To Bind
 💚 = Exact same API diff changes as iOS
 ###### New Frameworks
-- [ ] Intents.framework *(Added)* - Alex
+- [ ] Intents.framework *(Added)* - Alex - https://github.com/xamarin/xamarin-macios/pull/1686
 
 ###### Existing Frameworks
 - [ ] [AVFoundation.framework](https://github.com/xamarin/xamarin-macios/wiki/AVFoundation-watchOS3_2-Beta1) - Manuel
