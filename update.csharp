@@ -35,8 +35,6 @@ foreach (var beta_dir in Directory.GetDirectories (xcode)) {
 
 StringBuilder table = new StringBuilder ();
 
-table.AppendLine ($"# {xcode} Bindings Status");
-
 table.Append ("| framework |");
 foreach (var platform in platforms)
 	table.Append ($" {platform} |");
@@ -54,8 +52,8 @@ foreach (var framework in frameworks) {
 	foreach (var platform in platforms) {
 		bool present = false;
 		foreach (var beta in betas) {
-			var name = $"{framework}-{platform}-{xcode}-{beta}.md";
-			var file = Path.Combine (xcode, beta, platform, name);
+			var name = $"{framework}-{platform}-{xcode}-{beta}";
+			var file = Path.Combine (xcode, beta, platform, name + ".md");
 			// check if the file exists
 			if (!File.Exists (file))
 				continue;
@@ -81,12 +79,12 @@ foreach (var framework in frameworks) {
 				if (n++ > 3) {
 					empty = false;
 					complete = false;
-					sb.Append ($" [{beta}]({name}) **unassigned** <br> ");
+					sb.Append ($" [{beta}]({name}) **???** <br> ");
 					break;
 				}
 			}
 			if (empty)
-				sb.Append ($" {beta} *no change*");
+				sb.Append ($" [{beta}]({name}) *no change*");
 		}
 
 		if (!present)
@@ -101,5 +99,5 @@ foreach (var framework in frameworks) {
 	table.AppendLine (sb.ToString ());
 }
 
-File.WriteAllText (Path.Combine (xcode, $"{xcode}-status.md"), table.ToString ());
+File.WriteAllText (Path.Combine (xcode, $"{xcode}-Bindings-Status.md"), table.ToString ());
 Environment.Exit (0);
