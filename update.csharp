@@ -85,7 +85,7 @@ foreach (var framework in frameworks) {
 				}
 			}
 			if (empty)
-				sb.Append ($" [{beta_name}]({name}) *nothing* <br> ");
+				sb.Append ($" [~~{beta_name}~~]({name}) *nothing* <br> ");
 		}
 
 		if (!present)
