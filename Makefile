@@ -6,8 +6,6 @@ include $(TOP)/Make.config
 XCODE_OLD=/Applications/Xcode83-beta1.app
 XCODE_NEW=/Applications/Xcode83-beta2.app
 
-MACOS_SDK_SUBVERSION=.4
-
 WIKI=.
 #SUFFIX=beta1
 SUFFIX=beta2
