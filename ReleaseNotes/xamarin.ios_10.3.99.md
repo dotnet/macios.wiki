@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.3.99
-releasedate:2017-02-07
+releasedate:2017-02-13
 
 <div class="note">
 	<b>Xcode8.3 Daily Builds</b>
@@ -27,28 +27,28 @@ using the `xcode8.3` branch, and include some additional IDE integration tools.
 Current bindings status:
 
 * AVFoundation (not done)
-* CFNetwork (beta1 complete)
-* CallKit (beta1 complete)
-* Contacts (beta1 complete)
-* CoreVideo (beta1 complete)
-* Foundation (beta1 complete)
-* HomeKit (beta1 complete)
+* CFNetwork (beta2 complete)
+* CallKit (beta2 complete)
+* Contacts (beta2 complete)
+* CoreVideo (beta2 complete)
+* Foundation (beta2 complete)
+* HomeKit (beta2 complete)
 * Intents (not done)
-* LocalAuthentication (beta1 complete)
-* MediaPlayer (beta1 complete)
-* Metal (not done)
-* ModelIO (beta1 complete)
-* OpenGLES (beta1 complete)
-* PassKit (beta1 complete)
-* Photos (beta1 complete)
-* Security (not done)
-* SpriteKit (beta1 complete)
-* StoreKit (beta1 complete)
-* UIKit (beta1 complete)
-* VideoToolbox (beta1 complete)
-* WatchKit (beta1 complete)
-* WebKit (beta1 complete)
-* iAd (beta1 complete)
+* LocalAuthentication (beta2 complete)
+* MediaPlayer (beta2 complete)
+* Metal (beta2 complete)
+* ModelIO (beta2 complete)
+* OpenGLES (beta2 complete)
+* PassKit (beta2 complete)
+* Photos (beta2 complete)
+* Security (beta2 complete)
+* SpriteKit (beta2 complete)
+* StoreKit (beta2 complete)
+* UIKit (beta2 complete)
+* VideoToolbox (beta2 complete)
+* WatchKit (beta2 complete)
+* WebKit (beta2 complete)
+* iAd (beta2 complete)
 
 ### tvOS 10.2
 
@@ -57,18 +57,18 @@ The biggest change to tvOS is the inclusion of the `VideoToolbox.framework`.
 Current bindings status:
 
 * AVFoundation (not done)
-* CFNetwork (beta1 complete)
-* CoreVideo (beta1 complete)
-* HomeKit (beta1 complete)
-* Metal (not done)
-* ModelIO (not done)
-* OpenGLES (beta1 complete)
-* Photos (beta1 complete)
-* Security (not done)
+* CFNetwork (beta2 complete)
+* CoreVideo (beta2 complete)
+* HomeKit (beta2 complete)
+* Metal (beta2 complete)
+* ModelIO (beta2 complete)
+* OpenGLES (beta2 complete)
+* Photos (beta2 complete)
+* Security (beta2 complete)
 * SpriteKit (not done)
-* StoreKit (beta1 complete)
-* UIKit (not done)
-* VideoToolbox **new in 10.2** (enabled, beta1 complete)
+* StoreKit (beta2 complete)
+* UIKit (beta2 complete)
+* VideoToolbox **new in 10.2** (enabled, beta2 complete)
 
 
 ### watchOS 3.2
@@ -78,16 +78,15 @@ The biggest change to watchOS is the support for Siri extensions using the `Inte
 Current bindings status:
 
 * AVFoundation (not done)
-* CloudKit (not done)
-* Contacts (beta1 complete)
-* Foundation (beta1 complete)
+* CloudKit (beta2 complete)
+* Contacts (beta2 complete)
+* Foundation (beta2 complete)
 * HomeKit (not done)
 * Intents **new in 3.2** (not enabled, not done)
-* PassKit (beta1 complete)
-* Security (not done)
+* PassKit (beta2 complete)
+* Security (beta2 complete)
 * SpriteKit (not done)
-* WatchConnectivity (not done)
-* WatchKit (not done)
+* WatchKit (beta2 complete)
 
 
 ### API diff

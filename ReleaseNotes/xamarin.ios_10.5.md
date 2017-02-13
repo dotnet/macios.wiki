@@ -1,17 +1,17 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.5.0
-releasedate:2016-11-01
+releasedate:2017-02-10
 
 <div class="note">
-	<b>Master / Cycle 10 Daily Builds</b>
-	This version of Xamarin.iOS will ship as part of Xamarin **cycle 10** releases.
+	<b>Master Daily Builds</b>
+	This version of Xamarin.iOS will ship as part of Xamarin **dev15.1** releases.
 	Some fixes might be backported into `cycle9` and released long before other parts of `master` becomes public.
 </div>
 
 <div class="note">
 	<b>Mono TLS Removal:</b>
-	This version of Xamarin.iOS (C10) does <b>not</b> ship with the old Mono (managed) SSL/TLS provider, which
+	This version of Xamarin.iOS does <b>not</b> ship with the old Mono (managed) SSL/TLS provider, which
 	only supported the SSLv3 and TLSv1 standards. TLS support (up to version 1.2) is provided by the 
 	newer AppleTLS provider (already the default since XI 9.8 / C7).
 </div>
@@ -50,12 +50,11 @@ Example:
  
 is what showed a 5% app size reduction.
 
-The valid options are the same ones that Clang accepts. Have in mind that some optimizations are not compatible with Mono and may cause the app to break.
+The valid options are the same ones that `clang` accepts. Have in mind that some optimizations are not compatible with Mono and may cause the application to break.
 
 ### MSBuild error codes
 
-The **7xxx** range of MT errors is now reserved for MSBuild error codes and we added the first ones. Their description include the task that generated the error as well as, sometimes, troubleshooting steps.  
-_Note: more msbuild error codes to come._
+The **7xxx** range of errors is now reserved for MSBuild errors and we started documenting the first ones. Their description include the task that generated the error as well as some troubleshooting steps when applicable. 
 
 ### Xamarin Analysis
 
