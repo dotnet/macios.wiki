@@ -13,6 +13,8 @@ Tips & tricks
 API diffs
 ==========
 
+[Bindings Status](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status) **[New Workflow]**
+
 ###### iOS
 - [iOS 10.3 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/iOS10_3-Beta1)
 - [iOS 10.3 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/iOS10_3-Beta2)
