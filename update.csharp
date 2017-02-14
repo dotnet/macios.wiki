@@ -49,6 +49,7 @@ foreach (var framework in frameworks) {
 	bool complete = true;
 	StringBuilder sb = new StringBuilder ();
 
+	var fx_empty = true;
 	foreach (var platform in platforms) {
 		bool present = false;
 		foreach (var beta in betas) {
@@ -64,7 +65,7 @@ foreach (var framework in frameworks) {
 			foreach (var line in File.ReadLines (file)) {
 				// check for an URL
 				if (line.StartsWith ("https://", StringComparison.Ordinal)) {
-					empty = false;
+					fx_empty = empty = false;
 					// check for a PR
 					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
 						var pr = line.Substring (line.LastIndexOf ('/') + 1);
@@ -85,14 +86,14 @@ foreach (var framework in frameworks) {
 				}
 				// check if the file was claimed (and by who)
 				if (line.StartsWith ("##", StringComparison.Ordinal)) {
-					empty = false;
+					fx_empty = empty = false;
 					complete = false;
 					sb.Append ($" [{beta_name}]({name}) **{line.Substring (2).Trim ()}** <br> ");
 					break;
 				}
 				// we have no found what any marker so this is an unassigned binding
 				if (n++ > 3) {
-					empty = false;
+					fx_empty = empty = false;
 					complete = false;
 					sb.Append ($" [{beta_name}]({name}) **???** <br> ");
 					break;
@@ -107,12 +108,19 @@ foreach (var framework in frameworks) {
 
 		sb.Append (" |");
 	}
-	if (complete)
+	if (fx_empty)
+		table.Append ($"| ~~{framework}~~ |");
+	else if (complete)
 		table.Append ($"| {framework} |");
 	else
 		table.Append ($"| **{framework}** |");
 	table.AppendLine (sb.ToString ());
 }
+
+table.AppendLine ("### Legend");
+table.AppendLine ("* There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);");
+table.AppendLine ("* The bindings are not complete for frameworks in **bold**;");
+table.AppendLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations;")
 
 File.WriteAllText (Path.Combine (xcode, $"{xcode}-Bindings-Status.md"), table.ToString ());
 Environment.Exit (0);
