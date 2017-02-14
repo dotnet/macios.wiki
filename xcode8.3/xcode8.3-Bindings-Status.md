@@ -1,7 +1,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Accelerate | [~~b1~~](Accelerate-iOS-xcode8.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode8.3-beta1) *nothing* <br>  | - | - |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode8.3-beta1) **Tim** <br>  |
+| AppKit | - | - | - | [~~b1~~](AppKit-macOS-xcode8.3-beta1) [PR1602](https://github.com/xamarin/xamarin-macios/pull/1602) <br>  |
 | AudioToolbox | [~~b2~~](AudioToolbox-iOS-xcode8.3-beta2) [PR1667](https://github.com/xamarin/xamarin-macios/pull/1667) <br>  | [~~b2~~](AudioToolbox-tvOS-xcode8.3-beta2) [PR1667](https://github.com/xamarin/xamarin-macios/pull/1667) <br>  | - | [~~b2~~](AudioToolbox-macOS-xcode8.3-beta2) [PR1667](https://github.com/xamarin/xamarin-macios/pull/1667) <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode8.3-beta1) **Manuel** <br>  | [b1](AVFoundation-tvOS-xcode8.3-beta1) **Manuel** <br>  | [b1](AVFoundation-watchOS-xcode8.3-beta1) **Manuel** <br>  | [b1](AVFoundation-macOS-xcode8.3-beta1) **Manuel** <br>  |
 | CallKit | [~~b1~~](CallKit-iOS-xcode8.3-beta1) [PR1560](https://github.com/xamarin/xamarin-macios/pull/1560) <br>  | - | - | - |
