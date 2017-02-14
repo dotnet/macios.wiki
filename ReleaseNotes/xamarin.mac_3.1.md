@@ -41,6 +41,19 @@ Minor API additions were made to:
 * Security [not yet available]
 * SpriteKit [done, up to beta 1]
 
+### mmp warnings
+
+We've added support for treating mmp warnings as errors, as well as ignoring mmp warnings.
+
+This support is modeled after the same feature in the C# compiler, and can be
+configured by passing the following options as an additional mmp argument
+in the project's Mac Build options:
+
+* `--nowarn` will disable all warnings.
+* `--nowarn:2013,2014` will disable the warnings MM2013 and MM2014.
+* `--warnaserror` will report all warnings as errors.
+* `--warnaserror:2013,2014` will make the warnings MM2013 and MM2014 show up as errors.
+
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.

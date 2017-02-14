@@ -106,6 +106,19 @@ CAScroll [] SupportedScrollModes { get; set; }
 
 Please see our [[BindAs] documentation](https://github.com/xamarin/xamarin-macios/blob/master/docs/website/binding_types_reference_guide.md#bindasattribute) to see supported conversion types.
 
+### mtouch warnings
+
+We've added support for treating mtouch warnings as errors, as well as ignoring mtouch warnings.
+
+This support is modeled after the same feature in the C# compiler, and can be
+configured by passing the following options as an additional mtouch argument
+in the project's iOS Build options:
+
+* `--nowarn` will disable all warnings.
+* `--nowarn:30,32` will disable the warnings MT0030 and MT0032.
+* `--warnaserror` will report all warnings as errors.
+* `--warnaserror:30,32` will make the warnings MT0030 and MT0032 show up as errors.
+
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
