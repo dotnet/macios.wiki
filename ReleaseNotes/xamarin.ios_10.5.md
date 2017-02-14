@@ -62,7 +62,7 @@ We added a new rule to our project analysis tool which ensures that no IPA is ge
 
 *As a reminder you can run the Xamarin Analysis rules from Xamarin Studio's menu bar by selecting Project > Run Code Analysis.*
 
-## Binding NSValue, NSNumber and NSString to a better type
+### Binding NSValue, NSNumber and NSString to a better type
 
 The `[BindAs]` attribute allows binding `NSNumber`, `NSValue` and `NSString`(enums) into more accurate C# types. The attribute can be used to create better, more accurate, .NET API over the native API.
 
