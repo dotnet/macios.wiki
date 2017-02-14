@@ -62,11 +62,25 @@ foreach (var framework in frameworks) {
 			int n = 0;
 			var beta_name = beta.Replace ("beta", "b");
 			foreach (var line in File.ReadLines (file)) {
-				// check if the file is complete (PR)
-				if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
+				// check for an URL
+				if (line.StartsWith ("https://", StringComparison.Ordinal)) {
 					empty = false;
-					var pr = line.Substring (line.LastIndexOf ('/') + 1);
-					sb.Append ($" [~~{beta_name}~~]({name}) [PR{pr}]({line}) <br> ");
+					// check for a PR
+					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
+						var pr = line.Substring (line.LastIndexOf ('/') + 1);
+						sb.Append ($" [~~{beta_name}~~]({name}) [PR{pr}]({line}) <br> ");
+						break;
+					}
+					complete = false;
+					// check for a bug report
+					if (line.StartsWith ("https://bugzilla.xamarin.com/show_bug.cgi?id=", StringComparison.Ordinal)) {
+						var bug = line.Substring (line.LastIndexOf ('=') + 1);
+						sb.Append ($" [{beta_name}]({name}) [#{bug}]({line}) <br> ");
+					}
+					// check for a trello card
+					if (line.StartsWith ("https://trello.com", StringComparison.Ordinal)) {
+						sb.Append ($" [{beta_name}]({name}) [trello]({line}) <br> ");
+					}
 					break;
 				}
 				// check if the file was claimed (and by who)
