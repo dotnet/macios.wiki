@@ -40,4 +40,4 @@
 | VideoToolbox | [~~b1~~](VideoToolbox-iOS-xcode8.3-beta1) [PR1669](https://github.com/xamarin/xamarin-macios/pull/1669) <br>  | [~~b1~~](VideoToolbox-tvOS-xcode8.3-beta1) [PR1669](https://github.com/xamarin/xamarin-macios/pull/1669) <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode8.3-beta1) [PR1669](https://github.com/xamarin/xamarin-macios/pull/1669) <br>  |
 | WatchConnectivity | - | - | [~~b1~~](WatchConnectivity-watchOS-xcode8.3-beta1) *nothing* <br>  | - |
 | WatchKit | [~~b1~~](WatchKit-iOS-xcode8.3-beta1) [PR1573](https://github.com/xamarin/xamarin-macios/pull/1573) <br>  | - | [~~b1~~](WatchKit-watchOS-xcode8.3-beta1) [PR1573](https://github.com/xamarin/xamarin-macios/pull/1573) <br>  | - |
-| **WebKit** | [~~b1~~](WebKit-iOS-xcode8.3-beta1) [PR1574](https://github.com/xamarin/xamarin-macios/pull/1574) <br>  | - | - | [b1](WebKit-macOS-xcode8.3-beta1) **???** <br>  |
+| WebKit | [~~b1~~](WebKit-iOS-xcode8.3-beta1) [PR1574](https://github.com/xamarin/xamarin-macios/pull/1574) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode8.3-beta1) [PR1574](https://github.com/xamarin/xamarin-macios/pull/1574) <br>  |
