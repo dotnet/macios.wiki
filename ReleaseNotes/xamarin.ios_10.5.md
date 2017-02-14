@@ -62,6 +62,50 @@ We added a new rule to our project analysis tool which ensures that no IPA is ge
 
 *As a reminder you can run the Xamarin Analysis rules from Xamarin Studio's menu bar by selecting Project > Run Code Analysis.*
 
+## Binding NSValue, NSNumber and NSString to a better type
+
+The `[BindAs]` attribute allows binding `NSNumber`, `NSValue` and `NSString`(enums) into more accurate C# types. The attribute can be used to create better, more accurate, .NET API over the native API.
+
+You can decorate methods (on return value), parameters and properties with [BindAs]. The only restriction is that your member **must not** be inside a `[Protocol]` or `[Model]` interface.
+
+For example:
+
+```
+[return: BindAs (typeof (bool?))]
+[Export ("shouldDrawAt:")]
+NSNumber ShouldDraw ([BindAs (typeof (CGRect))] NSValue rect);
+```
+
+Would output:
+
+```
+[Export ("shouldDrawAt:")]
+bool? ShouldDraw (CGRect rect) { ... }
+```
+
+Internally we will do the `bool?` <-> `NSNumber` and `CGRect` <-> `NSValue` conversions.
+
+[BindAs] also supports arrays of `NSNumber` `NSValue` and `NSString`(enums).
+
+For example:
+
+```
+[BindAs (typeof (CAScroll []))]
+[Export ("supportedScrollModes")]
+NSString [] SupportedScrollModes { get; set; }
+```
+
+Would output:
+
+```
+[Export ("supportedScrollModes")]
+CAScroll [] SupportedScrollModes { get; set; }
+```
+
+`CAScroll` is a `NSString` backed enum, we will fetch the right `NSString` value and handle the type conversion.
+
+Please see our [[BindAs] documentation](https://github.com/xamarin/xamarin-macios/blob/master/docs/website/binding_types_reference_guide.md#bindasattribute) to see supported conversion types.
+
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
