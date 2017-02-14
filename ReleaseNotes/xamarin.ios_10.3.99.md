@@ -26,13 +26,15 @@ using the `xcode8.3` branch, and include some additional IDE integration tools.
 
 Current bindings status:
 
+* AudioToolbox (beta2 complete)
 * AVFoundation (not done)
-* CFNetwork (beta2 complete)
 * CallKit (beta2 complete)
+* CFNetwork (beta2 complete)
 * Contacts (beta2 complete)
 * CoreVideo (beta2 complete)
 * Foundation (beta2 complete)
 * HomeKit (beta2 complete)
+* iAd (beta2 complete)
 * Intents (not done)
 * LocalAuthentication (beta2 complete)
 * MediaPlayer (beta2 complete)
@@ -48,7 +50,6 @@ Current bindings status:
 * VideoToolbox (beta2 complete)
 * WatchKit (beta2 complete)
 * WebKit (beta2 complete)
-* iAd (beta2 complete)
 
 ### tvOS 10.2
 
@@ -56,9 +57,11 @@ The biggest change to tvOS is the inclusion of the `VideoToolbox.framework`.
 
 Current bindings status:
 
+* AudioToolbox (beta2 complete)
 * AVFoundation (not done)
 * CFNetwork (beta2 complete)
 * CoreVideo (beta2 complete)
+* Foundation (beta2 complete)
 * HomeKit (beta2 complete)
 * Metal (beta2 complete)
 * ModelIO (beta2 complete)
@@ -73,7 +76,7 @@ Current bindings status:
 
 ### watchOS 3.2
 
-The biggest change to watchOS is the support for Siri extensions using the `Intents.framework`. This is the first use of application extensions inside watchOS.
+The biggest change to watchOS is the support for SiriKit using the `Intents.framework`. This is the first use of application extensions inside watchOS.
 
 Current bindings status:
 
@@ -81,7 +84,7 @@ Current bindings status:
 * CloudKit (beta2 complete)
 * Contacts (beta2 complete)
 * Foundation (beta2 complete)
-* HomeKit (not done)
+* HomeKit (beta2 complete)
 * Intents **new in 3.2** (not enabled, not done)
 * PassKit (beta2 complete)
 * Security (beta2 complete)
