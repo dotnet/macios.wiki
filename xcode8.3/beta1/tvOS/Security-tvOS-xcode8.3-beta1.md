@@ -1,2 +1,2 @@
 #Security.framework
-https://bugzilla.xamarin.com/show_bug.cgi?id=52505
+https://github.com/xamarin/xamarin-macios/pull/1695
