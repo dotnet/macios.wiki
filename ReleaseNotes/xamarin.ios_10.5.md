@@ -1,12 +1,12 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.5.0
-releasedate:2017-02-10
+releasedate:2017-02-15
 
 <div class="note">
 	<b>Master Daily Builds</b>
 	This version of Xamarin.iOS will ship as part of Xamarin **dev15.1** releases.
-	Some fixes might be backported into `cycle9` and released long before other parts of `master` becomes public.
+	Some fixes might be backported into `cycle9` and released before other parts of `master` becomes public.
 </div>
 
 <div class="note">
@@ -30,13 +30,13 @@ using the `master` branch, and include some additional IDE integratin tools.
 
 ### Memory usage and executable size improvements
 
-We've <a href="https://github.com/xamarin/xamarin-macios/commit/7728c4cd196e605e036ecf531a8bd81072094412">reworked how managed types are registered</a> with the Objective-C runtime, improving executable size and memory usage significantly (for a sample app the executable size decreased by ~200 kb and the memory usage decreased by ~400 kb).
+We have <a href="https://github.com/xamarin/xamarin-macios/commit/7728c4cd196e605e036ecf531a8bd81072094412">reworked how managed types are registered</a> with the Objective-C runtime, improving executable size and memory usage significantly (for a sample application the executable size decreased by ~200 kb and the memory usage decreased by ~400 kb).
 
-### Support for native optimizations of watchOS extensions
+### Control over native optimizations of watchOS applications
 
-We've implemented support for selecting different native optimizations when compiling to bitcode. For a test extension, changing the default (-O2) to -Oz (optimize for size), reduces the app size by 5%.
+We are now providing *optional* control over the `clang` compiler optimizations used to generate **bitcode**. For a basic test, changing the default `-O2` to `-Oz` (optimize for size) reduces the application size by approximatively 5%.
 
-This option is manually passed as an additional mtouch argument in the project's iOS Build options:
+This option is manually passed as an additional `mtouch` argument in the project's iOS Build options:
 
     --llvm-opt=assembly1.dll=<optimization> --llvm-opt=assembly2.dll=<optimization>
 
@@ -44,13 +44,13 @@ or it's possible to change the optimizations for all assemblies at once:
 
     --llvm-opt=all=<optimization>
 
-Example:
+For example:
 
     --llvm-opt=all=-Oz
  
-is what showed a 5% app size reduction.
+is what showed a 5% application size reduction.
 
-The valid options are the same ones that `clang` accepts. Have in mind that some optimizations are not compatible with Mono and may cause the application to break.
+The valid options are the same ones that `clang` accepts. Keep in mind that `clang` optimization options are vast and some are not compatible with Mono and may break the application at runtime.
 
 ### MSBuild error codes
 
@@ -62,11 +62,11 @@ We added a new rule to our project analysis tool which ensures that no IPA is ge
 
 *As a reminder you can run the Xamarin Analysis rules from Xamarin Studio's menu bar by selecting Project > Run Code Analysis.*
 
-### Binding NSValue, NSNumber and NSString to a better type
+### Binding NSValue, NSNumber and NSString to better managed types
 
-The `[BindAs]` attribute allows binding `NSNumber`, `NSValue` and `NSString`(enums) into more accurate C# types. The attribute can be used to create better, more accurate, .NET API over the native API.
+The `[BindAs]` attribute allows binding `NSNumber`, `NSValue` and `NSString` (enums) into more accurate C# types. The attribute can be used to create nicer .NET API over the native API.
 
-You can decorate methods (on return value), parameters and properties with [BindAs]. The only restriction is that your member **must not** be inside a `[Protocol]` or `[Model]` interface.
+You can decorate properties and methods (on return value and parameters) with `[BindAs]` attributes. The only restriction is that your member **must not** be inside a `[Protocol]` or `[Model]` interface.
 
 For example:
 
@@ -83,9 +83,9 @@ Would output:
 bool? ShouldDraw (CGRect rect) { ... }
 ```
 
-Internally we will do the `bool?` <-> `NSNumber` and `CGRect` <-> `NSValue` conversions.
+Internally the generated code will do the required `bool?` <-> `NSNumber` and `CGRect` <-> `NSValue` conversions.
 
-[BindAs] also supports arrays of `NSNumber` `NSValue` and `NSString`(enums).
+The `[BindAs]` attribute also supports arrays of `NSNumber` `NSValue` and `NSString` (enums).
 
 For example:
 
@@ -108,7 +108,7 @@ Please see our [[BindAs] documentation](https://github.com/xamarin/xamarin-macio
 
 ### mtouch warnings
 
-We've added support for treating mtouch warnings as errors, as well as ignoring mtouch warnings.
+We've added support for treating `mtouch` warnings as errors, as well as ignoring `mtouch` warnings.
 
 This support is modeled after the same feature in the C# compiler, and can be
 configured by passing the following options as an additional mtouch argument
