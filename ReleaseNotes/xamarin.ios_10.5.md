@@ -106,6 +106,24 @@ CAScroll [] SupportedScrollModes { get; set; }
 
 Please see our [[BindAs] documentation](https://github.com/xamarin/xamarin-macios/blob/master/docs/website/binding_types_reference_guide.md#bindasattribute) to see supported conversion types.
 
+### Single object strong notifications support 
+
+When [Binding Notifications](https://developer.xamarin.com/guides/cross-platform/macios/binding/objective-c-libraries/#Binding_Notifications) we generate a nested class `MyClass.Notifications` that holds strongly typed notifications. In the past it was only possible to observe a notification posted to all objects.
+
+```
+var token = MyClass.Notifications.ObserverDidStart ((notification) => {
+    Console.WriteLine ("Observed the 'DidStart' event!");
+});
+```
+
+But now it is possible to observe a specific object notifications by using the provided overload. 
+
+```
+var token = MyClass.Notifications.ObserverDidStart (objectToObserve, (notification) => { 
+    Console.WriteLine ("Observed the 'DidStart' event on objectToObserve!");
+});
+```
+
 ### mtouch warnings
 
 We've added support for treating `mtouch` warnings as errors, as well as ignoring `mtouch` warnings.
