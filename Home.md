@@ -12,7 +12,7 @@ Those resources are exclusively available to help you contributing to the Xamari
 
 ### Release Notes
 
-Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracks the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
+Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracked the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
 * [Xamarin.iOS 10.3.99 (xcode8.3)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.3.99)
 
@@ -20,9 +20,9 @@ Here we keep the initial drafts for release notes based on our main work (on mas
 
 * [Xamarin.Mac 3.1 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.1)
 
-Found a typo, an undocumented new feature or a missing bug fix reference ? just create a PR and we'll merge it after review.
+Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
 
-Release notes for versions available on our updater channels (alpha / beta or stable) can be found on our web site:
+Release notes for published versions (alpha / beta or stable channels) can be found on our web site:
 
 * [Xamarin.iOS Release Notes](https://developer.xamarin.com/releases/ios/)
 * [Xamarin.Mac Release Notes](https://developer.xamarin.com/releases/mac/)
@@ -39,6 +39,6 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 ### Bindings
 
-* We are currently binding API added in Xcode 8.3 in the `xcode8.3` branch;
+When a new version of Xcode comes out, we run a **diff tool** to see the changes. The results then becomes *wiki pages* and these are the documents we use to add or update our bindings. As changes can be pretty massive, we need to **split the work** between Xamarin.iOS team members, and now, our lovely contributors.
 
-For more details please take a look at the [Bindings](https://github.com/xamarin/xamarin-macios/wiki/Bindings) document.
+* We are currently binding API added in [Xcode 8.3](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status) in the `[xcode8.3](https://github.com/xamarin/xamarin-macios/tree/xcode8.3)` branch;
