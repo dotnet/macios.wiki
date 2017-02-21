@@ -98,3 +98,12 @@ Current bindings status:
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick one based on `xcode8.3` and look for the **API diff** link on the left column.
+
+Breaking Changes
+----------------
+
+Xcode 8.3 beta 3 contains some **breaking changes** from Apple.
+
+- Apple swapped the values of HomeKit's `HMCharacteristicValueContactState` enum. `None` => `Detected`; `Detected` => `None`.
+
+If you used this enum then you might need to adapt your code.
