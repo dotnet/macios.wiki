@@ -137,6 +137,57 @@ in the project's iOS Build options:
 * `--warnaserror` will report all warnings as errors.
 * `--warnaserror:30,32` will make the warnings MT0030 and MT0032 show up as errors.
 
+
+### Miscellaneous Enhancements
+
+**Performance**
+
+* [49087](https://bugzilla.xamarin.com/show_bug.cgi?id=49087) - [mtouch] Speed up marking types referenced in attributes
+* [51298](https://bugzilla.xamarin.com/show_bug.cgi?id=51298) - [msbuild] Parallelized codesigning of *.dylibs and frameworks
+* [PR1011](https://github.com/xamarin/xamarin-macios/pull/1011) - [msbuild] Do not process `mscorlib.dll` in UnpackLibraryResources
+
+**Tools**
+
+* [28106](https://bugzilla.xamarin.com/show_bug.cgi?id=28106) - [msbuild] Added support for `<Link>`'d ImageAsset project files
+* [43165](https://bugzilla.xamarin.com/show_bug.cgi?id=43165) - [generator] Allow the use of `[Async]` attribute on [Abstract] decorated methods
+* [43995](https://bugzilla.xamarin.com/show_bug.cgi?id=43995) - [generator] Support `[Sealed]` attribute on types (not just methods)
+* [46285](https://bugzilla.xamarin.com/show_bug.cgi?id=46285) - [generator] Allow identical (numeric) values in smart enums
+* [46292](https://bugzilla.xamarin.com/show_bug.cgi?id=46292) - [generator] Copy `[Obsolete]` attributes on smart enums
+* [52241](https://bugzilla.xamarin.com/show_bug.cgi?id=52241) - [mtouch][watchos] Automatically enable bitcode if LLVM is enabled
+* [PR1249](https://github.com/xamarin/xamarin-macios/pull/1249) - [generator] Optimize smart enums support to reduce the required metadata
+* [PR1446](https://github.com/xamarin/xamarin-macios/pull/1446) - [generator] Remove internal `*Wrapper.ctor(IntPtr)` constructors
+* [PR1557](https://github.com/xamarin/xamarin-macios/pull/1557) - [msbuild] Added `ProcessEnums` property for ObjC binding projects
+* [PR1707](https://github.com/xamarin/xamarin-macios/pull/1707) - [generator] Have `[WrapAttribute]` optionally generate virtual members when `IsVirtual=true`
+
+**API**
+
+* [33163](https://bugzilla.xamarin.com/show_bug.cgi?id=33163) - [uikit] Add convenience constructors for `UISegmentedControl`
+* [39789](https://bugzilla.xamarin.com/show_bug.cgi?id=39789) - [foundation] Add a number of missing `[Flags]` in various enums
+
+**Better error/warnings reporting**
+
+* [PR1174](https://github.com/xamarin/xamarin-macios/pull/1174) - [generator] Improve warning about missing `[CCallback]` or `[BlockCallback]` attributes
+* [PR1188](https://github.com/xamarin/xamarin-macios/pull/1188) - [msbuild] Log warnings and errors for the ibtool --link stage as well
+* [PR1507](https://github.com/xamarin/xamarin-macios/pull/1507) - [linker] Less general MT2001 errors in favor of precise (step/metadata) MT2xxx errors
+* [40835](https://bugzilla.xamarin.com/show_bug.cgi?id=40835) - [mtouch] Improve enable managed linker error message (MT0091)
+* [46552](https://bugzilla.xamarin.com/show_bug.cgi?id=46552) - [mtouch][watchos] Make MT2015 (invalid `HttpMessageHandler`) a warning
+* [51212](https://bugzilla.xamarin.com/show_bug.cgi?id=51212) - [generator] Provide a better error than BI0000 for `TypeloadException` in NeedStret
+
+**External Contributions**
+
+* [PR1545](https://github.com/xamarin/xamarin-macios/pull/1545) - [msbuild] Recognize networkextension extensions (and avoid build warning)
+
+
+### Bug Fixes
+
+* [25499](https://bugzilla.xamarin.com/show_bug.cgi?id=25499) - [msbuild] Fixed EmbedMobileProvision to lookup provisions by name/uuid correctly
+* [39535](https://bugzilla.xamarin.com/show_bug.cgi?id=39535) - [mtouch] Update .mdb files even if the corresponding assembly didn't change
+* [46626](https://bugzilla.xamarin.com/show_bug.cgi?id=46626) - [corefoundation] Store strings in the exception data when converting `CFError` to `CFException`
+* [50407](https://bugzilla.xamarin.com/show_bug.cgi?id=50407) - [foundation] Fix `NSFormatter.IsPartialStringValid`
+* [51514](https://bugzilla.xamarin.com/show_bug.cgi?id=51514) - [generator] Missing `[Wrap]` from protocol/interface when parent has a `[Wrap]` itself 
+* [52279](https://bugzilla.xamarin.com/show_bug.cgi?id=52279) - [corefoundation] Fix `CallbackDelegate` signature to be 32bits safe (enum)
+
+
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
