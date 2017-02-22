@@ -39,6 +39,6 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 ### Bindings
 
-When a new version of Xcode comes out, we run a **diff tool** to see the changes. The results then becomes *wiki pages* and these are the documents we use to add or update our bindings. As changes can be pretty massive, we need to **split the work** between Xamarin.iOS team members, and now, our lovely contributors.
+When a new version of Xcode comes out, we run a **diff tool** to see the changes. The results then becomes *wiki pages* and these are the documents we use to add or update our bindings. As changes can be pretty massive, we need to **split the work** between Xamarin.iOS team members and our lovely contributors.
 
-* We are currently binding API added in [Xcode 8.3](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status) in the `[xcode8.3](https://github.com/xamarin/xamarin-macios/tree/xcode8.3)` branch;
+* We are currently binding API added in [Xcode 8.3](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status) in the [`xcode8.3`](https://github.com/xamarin/xamarin-macios/tree/xcode8.3) branch;

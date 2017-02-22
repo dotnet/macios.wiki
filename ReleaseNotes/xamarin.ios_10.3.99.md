@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.3.99
-releasedate:2017-02-20
+releasedate:2017-02-22
 
 <div class="note">
 	<b>Xcode8.3 Daily Builds</b>
@@ -33,10 +33,10 @@ Current bindings status:
 * Contacts (beta3 complete)
 * CoreVideo (beta3 complete)
 * Foundation (beta3 complete)
-* HomeKit (beta2 complete)
+* HomeKit (beta3 complete)
 * iAd (beta3 complete)
 * ImageIO (beta3 complete)
-* Intents (beta2 complete)
+* Intents (beta3 complete)
 * LocalAuthentication (beta3 complete)
 * MediaPlayer (beta3 complete)
 * Metal (beta3 complete)
@@ -63,7 +63,7 @@ Current bindings status:
 * CFNetwork (beta3 complete)
 * CoreVideo (beta3 complete)
 * Foundation (beta3 complete)
-* HomeKit (beta2 complete)
+* HomeKit (beta3 complete)
 * ImageIO (beta3 complete)
 * Metal (beta3 complete)
 * ModelIO (beta3 complete)
@@ -86,9 +86,9 @@ Current bindings status:
 * CloudKit (beta3 complete)
 * Contacts (beta3 complete)
 * Foundation (beta3 complete)
-* HomeKit (beta2 complete)
+* HomeKit (beta3 complete)
 * ImageIO (beta3 complete)
-* Intents **new in 3.2** (not enabled, beta2 complete)
+* Intents **new in 3.2** (not enabled, beta3 complete)
 * PassKit (beta3 complete)
 * Security (beta3 complete)
 * SpriteKit (beta3 complete)
