@@ -14,9 +14,9 @@ Those resources are exclusively available to help you contributing to the Xamari
 
 Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracked the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
-* [Xamarin.iOS 10.3.99 (xcode8.3)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.3.99)
+* [Xamarin.iOS 10.5.99 (xcode8.3)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.5.99)
 
-* [Xamarin.iOS 10.5 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.5)
+* [Xamarin.iOS 10.7 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.7)
 
 * [Xamarin.Mac 3.1 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.1)
 
@@ -33,7 +33,6 @@ Release notes for published versions (alpha / beta or stable channels) can be fo
 You can now download Xamarin.iOS and Xamarin.Mac packages directly from our build bots. They are provided **as-is** and **no** QA or other validations were done on those builds (e.g. builds that failed internal tests are also published)
 
 * [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (that will eventually become our next release);
-* [cycle9](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-cycle9/) : our work in progress release;
 * [xcode8.3](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode8.3/) : our upcoming release supporting Xcode 8.3 SDK;
 
 

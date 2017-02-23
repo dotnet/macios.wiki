@@ -1,7 +1,7 @@
 Bindings
 ========
 
-- [README](https://github.com/xamarin/xamarin-macios/wiki/Bindings)
+- [xcode8.3 Status](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status)
 
 Tips & tricks
 =============
@@ -10,30 +10,9 @@ Tips & tricks
 - [Https debugging with Charles] (https://github.com/xamarin/xamarin-macios/wiki/Debugging-Https-bugs-using-Charles)
 - [Debugging on watchOS devices] (https://github.com/xamarin/xamarin-macios/wiki/Debugging-on-watchOS-device)
 
-API diffs
-==========
-
-[Bindings Status](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status) **[New Workflow]**
-
-###### iOS
-- [iOS 10.3 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/iOS10_3-Beta1)
-- [iOS 10.3 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/iOS10_3-Beta2)
-
-###### watchOS
-- [watchOS 3.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/watchOS3_2-Beta1)
-- [watchOS 3.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/watchOS3_2-Beta2)
-
-###### tvOS
-- [tvOS 10.2 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/tvOS10_2-Beta1)
-- [tvOS 10.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/tvOS10_2-Beta2)
-
-###### macOS
-- [macOS 10.12.2 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/macOS-Beta2)
-- [macOS 10.12.4 Beta 1](https://github.com/xamarin/xamarin-macios/wiki/macOS10_12_4-Beta1)
-- [macOS 10.12.4 Beta 2](https://github.com/xamarin/xamarin-macios/wiki/macOS10_12_4-Beta2)
-
 Release Notes
 =============
 
-- [xamarin.ios_10.5.md (master / C10)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.5)
+- [Xamarin.iOS 10.5.99 (xcode8.3)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.5.99)
+- [xamarin.ios_10.7.md (master / C10)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.7)
 - [Xamarin.Mac 3.1 (master / C10)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.1)
