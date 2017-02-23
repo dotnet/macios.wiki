@@ -1,12 +1,11 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:10.5.0
-releasedate:2017-02-15
+version:10.7.0
+releasedate:2017-02-23
 
 <div class="note">
 	<b>Master Daily Builds</b>
 	This version of Xamarin.iOS will ship as part of Xamarin **dev15.1** releases.
-	Some fixes might be backported into `cycle9` and released before other parts of `master` becomes public.
 </div>
 
 <div class="note">
