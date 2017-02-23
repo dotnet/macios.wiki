@@ -1,20 +1,20 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:10.3.99
-releasedate:2017-02-22
+version:10.5.99
+releasedate:2017-02-23
 
 <div class="note">
 	<b>Xcode8.3 Daily Builds</b>
 	This version of Xamarin.iOS will ship when Apple release the final version of Xcode 8.3.
-	It is based on the current stable version of Xamarin.iOS (10.3.1).
+	It is based on the current stable version of Xamarin.iOS (10.4.0).
 </div>
 
 Requirements
 ============
 
 - The latest features and API requires Xcode 8.3 and the bundled iOS, tvOS and watchOS SDKs;
-- Apple Xcode 8.3 requires a Mac running OSX 10.12.3 (Sierra) or newer;
-- Custom Xamarin Studio [6.1.5.3](https://bosstoragemirror.blob.core.windows.net/wrench/monodevelop-lion-cycle8-mlaunch-xcode83-fix-clone/77/776f2e6f2c16460204aa92f566caacf2da49259c/XamarinStudio-6.1.5.3.dmg) needed to deploy applications on devices.
+- Apple Xcode 8.3 requires a Mac running OSX 10.12 (Sierra) or newer;
+- Xamarin Studio 6.2.x (stable) is needed to deploy on devices;
 
 What's New
 ==========
