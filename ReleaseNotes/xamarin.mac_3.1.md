@@ -5,9 +5,17 @@ releasedate:2016-11-01
 
 <div class="note">
 	<b>Cycle 10 Daily Builds</b>
-	This version of Xamarin.Mac will ship as part of Xamarin **cycle 10** releases.
+	This version of Xamarin.Mac will ship as part of Xamarin ** dev15.1** releases.
 	Some fixes might be backported into `cycle9` and released long before other parts of `master` becomes public.
 </div>
+
+<div class="note">
+	<b>Mono TLS Removal:</b>
+	This version of Xamarin.Mac does <b>not</b> ship with the old Mono (managed) SSL/TLS provider, which
+	only supported the SSLv3 and TLSv1 standards. TLS support (up to version 1.2) is provided by the 
+	newer AppleTLS provider (already the default since XM 2.4 / C7).
+</div>
+
 
 Requirements
 ============
