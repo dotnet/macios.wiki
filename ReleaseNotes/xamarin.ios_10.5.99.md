@@ -27,7 +27,7 @@ using the `xcode8.3` branch, and include some additional IDE integration tools.
 Current bindings status:
 
 * AudioToolbox (beta3 complete)
-* AVFoundation (not done)
+* AVFoundation (beta3 complete)
 * CallKit (beta3 complete)
 * CFNetwork (beta3 complete)
 * Contacts (beta3 complete)
@@ -59,7 +59,7 @@ The biggest change to tvOS is the inclusion of the `VideoToolbox.framework`.
 Current bindings status:
 
 * AudioToolbox (beta3 complete)
-* AVFoundation (not done)
+* AVFoundation (beta3 complete)
 * CFNetwork (beta3 complete)
 * CoreVideo (beta3 complete)
 * Foundation (beta3 complete)
@@ -78,17 +78,18 @@ Current bindings status:
 
 ### watchOS 3.2
 
-The biggest change to watchOS is the support for SiriKit using the `Intents.framework`. This is the first use of application extensions inside watchOS.
+The biggest change to watchOS is the support for SiriKit using the `Intents.framework`. This is the first use of application extensions inside watchOS and the tooling to support it is not yet complete. In the mean time please use the following [instructions]() to manually copy the SiriKit extension inside the watch application.
+
 
 Current bindings status:
 
-* AVFoundation (not done)
+* AVFoundation (beta3 complete)
 * CloudKit (beta3 complete)
 * Contacts (beta3 complete)
 * Foundation (beta3 complete)
 * HomeKit (beta3 complete)
 * ImageIO (beta3 complete)
-* Intents **new in 3.2** (not enabled, beta3 complete)
+* Intents **new in 3.2** (enabled, beta3 complete)
 * PassKit (beta3 complete)
 * Security (beta3 complete)
 * SpriteKit (beta3 complete)
