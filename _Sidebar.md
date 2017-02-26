@@ -14,5 +14,5 @@ Release Notes
 =============
 
 - [Xamarin.iOS 10.5.99 (xcode8.3)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.5.99)
-- [Xamarin.iOS 10.7 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.7)
-- [Xamarin.Mac 3.1 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.1)
+- [Xamarin.iOS 10.9 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.9)
+- [Xamarin.Mac 3.2 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.2)
