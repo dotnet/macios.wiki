@@ -20,6 +20,10 @@ What's New
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
 using the `master` branch, and include some additional IDE integratin tools.
 
+### Miscellaneous Enhancements
+
+* [33504](https://bugzilla.xamarin.com/show_bug.cgi?id=33504) - [uikit] Add == and != operators on UIEdgeInsets
+
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
