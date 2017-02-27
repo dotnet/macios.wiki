@@ -18,7 +18,7 @@ Here we keep the initial drafts for release notes based on our main work (on mas
 
 * [Xamarin.iOS 10.9 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.9)
 
-* [Xamarin.Mac 3.2 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.2)
+* [Xamarin.Mac 3.3 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.3)
 
 Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
 
