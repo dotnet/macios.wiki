@@ -78,7 +78,7 @@ Current bindings status:
 
 ### watchOS 3.2
 
-The biggest change to watchOS is the support for SiriKit using the `Intents.framework`. This is the first use of application extensions inside watchOS and the tooling to support it is not yet complete. In the mean time please use the following [instructions]() to manually copy the SiriKit extension inside the watch application.
+The biggest change to watchOS is the support for SiriKit using the `Intents.framework`. This is the first use of application extensions inside watchOS and the tooling to support it is not yet complete. In the mean time please use the following [instructions](https://github.com/dalexsoto/XamarinSiriWatchExtension) to manually copy the SiriKit extension inside the watch application.
 
 
 Current bindings status:
