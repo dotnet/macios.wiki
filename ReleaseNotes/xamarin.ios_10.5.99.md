@@ -108,3 +108,4 @@ Xcode 8.3 beta 3 contains some **breaking changes** from Apple.
 - Apple swapped the values of HomeKit's `HMCharacteristicValueContactState` enum. `None` => `Detected`; `Detected` => `None`.
 
 If you used this enum then you might need to adapt your code.
+Keep in mind that [constants](https://msdn.microsoft.com/en-us/library/sbbt4032.aspx#Anchor_0), including enum values, are converted to numeric literals at compile time. You might have to recompile existing assemblies using the incorrect values.
