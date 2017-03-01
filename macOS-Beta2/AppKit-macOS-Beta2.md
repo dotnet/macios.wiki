@@ -1,3 +1,0 @@
-#AppKit.framework
-
-Done
