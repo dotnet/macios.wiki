@@ -1,7 +1,7 @@
 id:
 title:Xamarin.Mac
-version:3.1.0
-releasedate:2017-02-27
+version:3.3.0
+releasedate:2017-03-01
 
 <div class="note">
 	<b>Master Daily Builds</b>
