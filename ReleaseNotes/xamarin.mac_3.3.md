@@ -19,7 +19,7 @@ What's New
 ==========
 
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
-using the `master` branch, and include some additional IDE integratin tools.
+using the `master` branch, and include some additional IDE integration tools.
 
 ### API diff
 

@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.9.0
-releasedate:2017-03-01
+releasedate:2017-03-03
 
 <div class="note">
 	<b>Master Daily Builds</b>
@@ -18,7 +18,7 @@ What's New
 ==========
 
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
-using the `master` branch, and include some additional IDE integratin tools.
+using the `master` branch, and include some additional IDE integration tools.
 
 ### Miscellaneous Enhancements
 
@@ -26,6 +26,7 @@ using the `master` branch, and include some additional IDE integratin tools.
 
 * [33504](https://bugzilla.xamarin.com/show_bug.cgi?id=33504) [uikit] Add == and != operators on UIEdgeInsets
 * [33997](https://bugzilla.xamarin.com/show_bug.cgi?id=33997) [coregraphics] Add missing [Flags] on CGGradientDrawingOptions
+* [43628](https://bugzilla.xamarin.com/show_bug.cgi?id=43628) [coregraphics] Add bindings for CGRect.Null and CGRect.Infinite
 
 ### API diff
 
