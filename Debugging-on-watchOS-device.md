@@ -38,11 +38,11 @@ Logs to fetch when filing a bug
 
    * If using watchOS 3, you might also want to capture the device log by invoking mlaunch directly and redirecting to a file (because there will be *a lot* of output once the sysdiagnose profile is installed):
 
-            /Library/Frameworks/Xamarin.iOS.framework/Versions/Current/bin/mlaunch --logdev --devname "Name of device (UUID works as well)" > mylog.txt
+         /Library/Frameworks/Xamarin.iOS.framework/Versions/Current/bin/mlaunch --logdev --devname "Name of device (UUID works as well)" > mylog.txt
 
    * You can get the name of the device by executing:
 
-            /Library/Frameworks/Xamarin.iOS.framework/Versions/Current/bin/mlaunch --listdev
+         /Library/Frameworks/Xamarin.iOS.framework/Versions/Current/bin/mlaunch --listdev
 
 * Reproduce again (you'll get *a lot* of output in the Application Output if things are working correctly).
 
