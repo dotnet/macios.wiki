@@ -31,3 +31,8 @@ using the `master` branch, and include some additional IDE integration tools.
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
+
+Breaking Changes
+----------------
+
+Due to change in underlying C# compiler the projects with manually removed System.dll assembly reference will have to re-add this reference back if any type from System.dll assembly is used in XI project.
