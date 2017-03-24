@@ -1,4 +1,4 @@
-[HOME](https://github.com/xamarin/xamarin-macios/wiki)
+- [HOME](https://github.com/xamarin/xamarin-macios/wiki)
 
 Bindings
 ========
