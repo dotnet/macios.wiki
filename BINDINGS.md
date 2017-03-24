@@ -186,7 +186,7 @@ We have to be careful with Objective-C categories that contains static members l
 @end
 ```
 
-These members must be inlined directly in the [interface definition](https://github.com/xamarin/maccore/blob/master/src/contacts.cs#L153-L172) instead of creating their own category interface definition. So we avoid creating ugly API such as: `(new CNContact()).GetPredicateForContacts ("Foo");`
+These members must be inlined directly in the [interface definition](https://github.com/xamarin/maccore/blob/master/src/contacts.cs#L153-L172) instead of creating their own category interface definition. So we avoid creating ugly API such as: `(null as CNContact).GetPredicateForContacts ("Foo");`
 
 ### When to use [Model] Attribute
 
