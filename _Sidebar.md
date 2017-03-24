@@ -3,6 +3,7 @@
 Bindings
 ========
 
+- [README](https://github.com/xamarin/xamarin-macios/wiki/BINDINGS)
 - [xcode8.3 Status](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status)
 
 Tips & tricks
