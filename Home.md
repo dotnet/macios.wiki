@@ -34,13 +34,13 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 * [xcode8.3](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode8.3/) : our upcoming release supporting Xcode 8.3 SDK (likely XI 10.6);
 * [d15-1](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-1/) : our upcoming release branch (XI 10.8 and XM 3.2);
-* [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 10.9 and XM 3.9) that will eventually become the next releases;
+* [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 10.9 and XM 3.3) that will eventually become the next releases;
 
 
 ### Bindings
 
 This [document](https://github.com/xamarin/xamarin-macios/wiki/BINDINGS) regroups different advice that are useful when writing bindings and explain our release process and tools.
 
-When a new version of Xcode comes out, we run a **diff tool** to see the changes. The results then becomes *wiki pages* and these are the documents we use to add or update our bindings. As changes can be pretty massive, we need to **split the work** between Xamarin iOS/macOS team members and our lovely contributors.
+When a new version of Xcode comes out, we run a [diff tool](https://github.com/xamarin/xamarin-macios/wiki/xcode-diff.csharp) to see the changes. The results then becomes *wiki pages* and these are the documents we use to add or update our bindings. As changes can be pretty massive, we need to **split the work** between Xamarin iOS/macOS team members and our lovely contributors.
 
 * We are currently binding API added in [Xcode 8.3](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status) in the [`xcode8.3`](https://github.com/xamarin/xamarin-macios/tree/xcode8.3) branch;
