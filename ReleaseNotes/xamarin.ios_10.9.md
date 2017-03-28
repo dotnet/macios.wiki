@@ -22,6 +22,10 @@ using the `master` branch, and include some additional IDE integration tools.
 
 ### Miscellaneous Enhancements
 
+**Generator**
+
+We've changed the generator to use IKVM instead of System.Reflection as the engine used to inspect IL. This means that we can remove several tricks we've had to do for the generator to work; the two main benefits are that the Xamarin.iOS package is now somewhat smaller, and that it's now possible to debug the generator itself using Xamarin Studio.
+
 **API**
 
 * [33504](https://bugzilla.xamarin.com/show_bug.cgi?id=33504) [uikit] Add == and != operators on UIEdgeInsets
