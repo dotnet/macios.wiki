@@ -21,7 +21,7 @@ What's New
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
 using the `master` branch, and include some additional IDE integration tools.
 
-###Assembly Registration Event
+### Assembly Registration Event
 
 During startup the Xamarin.Mac runtime must register all NSObject based classes with the Cocoa runtime. You can read about some detail [here](https://developer.xamarin.com/guides/ios/advanced_topics/registrar/#Registration_of_managed_classes_and_methods).
 
