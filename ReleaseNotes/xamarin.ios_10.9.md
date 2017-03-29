@@ -20,6 +20,11 @@ What's New
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
 using the `master` branch, and include some additional IDE integration tools.
 
+### Xamarin Analysis
+
+We added a new rule to our project analysis tool which ensures that the supported architecture for `release | device` is 64 bit compatible (includes ARM64). This is important as Apple does not accept 32 bits only iOS apps in the AppStore.
+
+*As a reminder you can run the Xamarin Analysis rules from Xamarin Studio's menu bar by selecting Project > Run Code Analysis.*
 
 Breaking Changes
 ----------------
