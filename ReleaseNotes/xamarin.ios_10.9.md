@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.9.0
-releasedate:2017-03-03
+releasedate:2017-03-29
 
 <div class="note">
 	<b>Master Daily Builds</b>
@@ -11,8 +11,8 @@ releasedate:2017-03-03
 Requirements
 ============
 
-- The latest features and API requires Xcode 8.2 and the bundled iOS, tvOS and watchOS SDKs;
-- Apple Xcode 8.2 requires a Mac running OSX 10.11.5 (El Capitan) or newer;
+- The latest features and API requires Xcode 8.3 and the bundled iOS, tvOS and watchOS SDKs;
+- Apple Xcode 8.3 requires a Mac running OSX 10.12 (Sierra) or newer;
 
 What's New
 ==========
@@ -20,23 +20,38 @@ What's New
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
 using the `master` branch, and include some additional IDE integration tools.
 
-### Miscellaneous Enhancements
-
-**Generator**
-
-We've changed the generator to use IKVM instead of System.Reflection as the engine used to inspect IL. This means that we can remove several tricks we've had to do for the generator to work; the two main benefits are that the Xamarin.iOS package is now somewhat smaller, and that it's now possible to debug the generator itself using Xamarin Studio, which makes it much easier to work on the generator.
-
-**API**
-
-* [33504](https://bugzilla.xamarin.com/show_bug.cgi?id=33504) [uikit] Add == and != operators on UIEdgeInsets
-* [33997](https://bugzilla.xamarin.com/show_bug.cgi?id=33997) [coregraphics] Add missing [Flags] on CGGradientDrawingOptions
-* [43628](https://bugzilla.xamarin.com/show_bug.cgi?id=43628) [coregraphics] Add bindings for CGRect.Null and CGRect.Infinite
-
-### API diff
-
-This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
 
 Breaking Changes
 ----------------
 
-Due to change in underlying C# compiler the projects with manually removed System.dll assembly reference will have to re-add this reference back if any type from System.dll assembly is used in XI project.
+The new version of Mono (shipping in sync) changed it's C# compiler to use Roslyn, providing all C# 7 features on macOS. Projects that manually removed the `System.dll` assembly reference will have to add it back if any type from it was used inside the project.
+
+
+### Binding Generator
+
+The generator now uses `IKVM.Reflection` instead of `System.Reflection` as its introspection engine. This allowed us to remove several tricks required to have the generator work on several platforms. This is largely an invisible change for most developers, unless you notice the smaller tool size, since the generated code remains identical. The main benefit is that it is now possible to debug the generator using Xamarin Studio, which makes it much easier to work and contribute on.
+
+Other generator improvements are:
+
+* The command-line tools (`btouch`, `btv`, `bwatch` and `bmac`) now support `nowarn` and `warnaserror` arguments;
+* `[Async]` methods inside `[Protocol]` are turned into extension methods, so the interface does not include them (it must match the protocol), but the nice async version remains available to developers;
+* `[Async]` members from internal `BaseWrapper`-derived types are now longer generated, since they are not reachable;
+* [53076](https://bugzilla.xamarin.com/show_bug.cgi?id=53076) Remove `[Async]` members from `[Model]` types, they are not part of the protocol - but the extensions methods (mentioned earlier) are available to file the gap;
+* [42742](https://bugzilla.xamarin.com/show_bug.cgi?id=42742) The `[Advice]` attributes are now copied into the generated code - making available for the IDE to suggest better alternatives;
+* [52570](https://bugzilla.xamarin.com/show_bug.cgi?id=52570) A warning is reported when a `[Static]` method is used inside a `[Category]` - since they are extension methods (already `static`) the resulting API is hard to use;
+* [42855](https://bugzilla.xamarin.com/show_bug.cgi?id=42855) A warning is reported when a `[Protocol]`-decorated type has a `[BaseType]` but no `[Model]` - the interface for the protocol cannot inherit from a concrete type (like the `[Model]` would);
+   
+   
+### Miscellaneous Enhancements
+
+**API**
+
+* [33504](https://bugzilla.xamarin.com/show_bug.cgi?id=33504) [uikit] Add `==` and `!=` operators on `UIEdgeInsets`
+* [33997](https://bugzilla.xamarin.com/show_bug.cgi?id=33997) [coregraphics] Add missing `[Flags]` on `CGGradientDrawingOptions`
+* [43628](https://bugzilla.xamarin.com/show_bug.cgi?id=43628) [coregraphics] Add bindings for `CGRect.Null` and `CGRect.Infinite`
+* Several new `*Async` methods were added across all framework and platforms (see API diff);
+
+
+### API diff
+
+This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick on based on `master` and look for the **API diff** link on the left column.
