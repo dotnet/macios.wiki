@@ -20,6 +20,13 @@ What's New
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
 using the `master` branch, and is based on Mono 5.0.
 
+### Xamarin Analysis
+
+We added a new rule to our project analysis tool which recommends the use of the float 32 option on device. Not using it leads to hefty performance cost, specially on mobile, where double precision math is measurably slower.  
+_Note that .NET uses double precision internally, even for float, so enabling this option affects precision and, possibly, compatibility._
+
+*As a reminder you can run the Xamarin Analysis rules from Xamarin Studio's menu bar by selecting Project > Run Code Analysis.*
+
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `master` and look for the **API diff** link on the left column.
