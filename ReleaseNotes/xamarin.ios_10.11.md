@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.11.0
-releasedate:2017-03-29
+releasedate:2017-05-10
 
 <div class="note">
 	<b>Master Daily Builds</b>
@@ -19,6 +19,10 @@ What's New
 
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
 using the `master` branch, and is based on Mono 5.0.
+
+### Mono Embeddinator-4000 support
+
+Our tooling has been updated to allow the creation of standalone frameworks when used in conjunction with the new [Embeddinator-4000](https://mono.github.io/Embeddinator-4000/) tool. This means you can now use Xamarin.iOS to create native frameworks reusable from Objective-C applications, even your managed subclasses of `NSObject` will be available.
 
 ### Xamarin Analysis
 
