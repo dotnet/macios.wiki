@@ -30,9 +30,7 @@ Release notes for published versions (alpha / beta or stable channels) can be fo
 
 You can now download Xamarin.iOS and Xamarin.Mac packages directly from our build bots. They are provided **as-is** and **no** QA or other validations were done on those builds (e.g. builds that failed internal tests are also published)
 
-* [d15-1](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-1/) : our upcoming release branch (XI 10.8 and XM 3.2);
-
-* [d15-2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-2/) : our upcoming release branch (XI 10.10 and XM 3.4);
+* [d15-2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-2/) : our current stable release branch (XI 10.10 and XM 3.4);
 
 * [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 10.11 and XM 3.5) that will eventually become the next releases;
 
