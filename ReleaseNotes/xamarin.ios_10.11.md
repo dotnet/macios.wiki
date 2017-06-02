@@ -31,6 +31,10 @@ _Note that .NET uses double precision internally, even for float, so enabling th
 
 *As a reminder you can run the Xamarin Analysis rules from Xamarin Studio's menu bar by selecting Project > Run Code Analysis.*
 
+### Symbolication of the Mono runtime
+
+We're now shipping debug symbols (dSYM) for the Mono runtime when it's used for incremental builds (libmonosgen-2.0.dylib). This means that crash reports for apps built using incremental builds will symbolicate better.
+
 ### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `master` and look for the **API diff** link on the left column.
