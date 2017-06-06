@@ -22,7 +22,7 @@
 | **CoreAudioKit** | [b1](CoreAudioKit-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreAudioKit-macOS-xcode9-beta1) **???** <br>  |
 | **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-macOS-xcode9-beta1) **???** <br>  |
 | **CoreData** | [b1](CoreData-iOS-xcode9-beta1) **???** <br>  | [b1](CoreData-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreData-macOS-xcode9-beta1) **???** <br>  |
-| **CoreFoundation** | [b1](CoreFoundation-iOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode9-beta1) **???** <br>  |
+| **CoreFoundation** | ~~[b1]~~(CoreFoundation-iOS-xcode9-beta1) nothing <br>  | [b1](CoreFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode9-beta1) **???** <br>  |
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode9-beta1) **???** <br>  |
 | **CoreImage** | [b1](CoreImage-iOS-xcode9-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode9-beta1) **???** <br>  |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode9-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreLocation-macOS-xcode9-beta1) **???** <br>  |
