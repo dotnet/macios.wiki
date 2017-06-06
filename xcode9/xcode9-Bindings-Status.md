@@ -78,7 +78,7 @@
 | **ModelIO** | [b1](ModelIO-iOS-xcode9-beta1) **???** <br>  | [b1](ModelIO-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ModelIO-macOS-xcode9-beta1) **???** <br>  |
 | **MultipeerConnectivity** | [b1](MultipeerConnectivity-iOS-xcode9-beta1) **???** <br>  | [b1](MultipeerConnectivity-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MultipeerConnectivity-macOS-xcode9-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode9-beta1) **???** <br>  |
-| **NotificationCenter** | - | - | - | [b1](NotificationCenter-macOS-xcode9-beta1) **???** <br>  |
+| ~~NotificationCenter~~ | - | - | - | [b1](NotificationCenter-macOS-xcode9-beta1) nothing <br>  |
 | **OpenGLES** | [b1](OpenGLES-iOS-xcode9-beta1) **???** <br>  | [b1](OpenGLES-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **PassKit** | [b1](PassKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode9-beta1) **???** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
