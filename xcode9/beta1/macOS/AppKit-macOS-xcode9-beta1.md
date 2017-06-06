@@ -1918,20 +1918,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (BOOL)applicationShouldHandleReopen:(NSApplication *)sender hasVisibleWindows:(BOOL)flag;
  - (nullable NSMenu *)applicationDockMenu:(NSApplication *)sender;
 @@ -417,12 +420,12 @@
- 
- @interface NSApplication(NSServicesMenu)
- @property (nullable, strong) NSMenu *servicesMenu;
--- (void)registerServicesMenuSendTypes:(NSArray<NSString *> *)sendTypes returnTypes:(NSArray<NSString *> *)returnTypes;
-+- (void)registerServicesMenuSendTypes:(NSArray<NSPasteboardType> *)sendTypes returnTypes:(NSArray<NSPasteboardType> *)returnTypes;
- @end
- 
- @protocol NSServicesMenuRequestor <NSObject>
- @optional
--- (BOOL)writeSelectionToPasteboard:(NSPasteboard *)pboard types:(NSArray<NSString *> *)types;
-+- (BOOL)writeSelectionToPasteboard:(NSPasteboard *)pboard types:(NSArray<NSPasteboardType> *)types;
- - (BOOL)readSelectionFromPasteboard:(NSPasteboard *)pboard;
- @end
- 
 @@ -430,34 +433,22 @@
  @property (nullable, strong) id servicesProvider;
  @end
@@ -6913,13 +6899,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 @@ -141,12 +142,12 @@
  /* These return union of all the types registered with NSImageRep.
  */
- + (NSArray<NSString *> *)imageUnfilteredFileTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageUnfilteredTypes instead");
--+ (NSArray<NSString *> *)imageUnfilteredPasteboardTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageUnfilteredTypes instead");
-++ (NSArray<NSPasteboardType> *)imageUnfilteredPasteboardTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageUnfilteredTypes instead");
- + (NSArray<NSString *> *)imageFileTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageTypes instead");
--+ (NSArray<NSString *> *)imagePasteboardTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageTypes instead");
-++ (NSArray<NSPasteboardType> *)imagePasteboardTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageTypes instead");
- 
 -+ (NSArray<NSString *> *)imageTypes NS_AVAILABLE_MAC(10_5);
 -+ (NSArray<NSString *> *)imageUnfilteredTypes NS_AVAILABLE_MAC(10_5);
 +@property (class, readonly, copy) NSArray<NSString *> *imageTypes NS_AVAILABLE_MAC(10_5);
@@ -7388,8 +7367,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -+ (NSArray<Class> *)registeredImageRepClasses;
 +@property (class, readonly, copy) NSArray<Class> *registeredImageRepClasses;
  + (nullable Class)imageRepClassForFileType:(NSString *)type NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageRepClassForType: instead");
--+ (nullable Class)imageRepClassForPasteboardType:(NSString *)type NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageRepClassForType: instead");
-++ (nullable Class)imageRepClassForPasteboardType:(NSPasteboardType)type NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageRepClassForType: instead");
  + (nullable Class)imageRepClassForType:(NSString *)type NS_AVAILABLE_MAC(10_5);
  + (nullable Class)imageRepClassForData:(NSData *)data;
  	
@@ -7397,15 +7374,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /* Implemented by subclassers to indicate what data types they can deal with.
  */
  + (NSArray<NSString *> *)imageUnfilteredFileTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageUnfilteredTypes instead");
--+ (NSArray<NSString *> *)imageUnfilteredPasteboardTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageUnfilteredTypes instead");
-++ (NSArray<NSPasteboardType> *)imageUnfilteredPasteboardTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageUnfilteredTypes instead");
  
  /* These expand the unfiltered lists returned by imageUnfilteredFileTypes and imageUnfilteredPasteboardTypes.
  */
  + (NSArray<NSString *> *)imageFileTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageTypes instead");
--+ (NSArray<NSString *> *)imagePasteboardTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageTypes instead");
-++ (NSArray<NSPasteboardType> *)imagePasteboardTypes NS_DEPRECATED_MAC(10_0, 10_10, "Use +imageTypes instead");
- 
  
  /* Implemented by subclassers to indicate what UTI-identified data types they can deal with.
  */
@@ -9367,41 +9339,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  */
  
 @@ -19,29 +19,31 @@
- @protocol NSPasteboardWriting;
- /* Standard Pasteboard Types */
- 
--APPKIT_EXTERN NSString *const NSPasteboardTypeString	 		NS_AVAILABLE_MAC(10_6); // Replaces NSStringPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypePDF			NS_AVAILABLE_MAC(10_6); // Replaces NSPDFPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeTIFF	 		NS_AVAILABLE_MAC(10_6); // Replaces NSTIFFPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypePNG	 		NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString *const NSPasteboardTypeRTF	 		NS_AVAILABLE_MAC(10_6); // Replaces NSRTFPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeRTFD	 		NS_AVAILABLE_MAC(10_6); // Replaces NSRTFDPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeHTML	 		NS_AVAILABLE_MAC(10_6); // Replaces NSHTMLPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeTabularText 		NS_AVAILABLE_MAC(10_6); // Replaces NSTabularTextPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeFont 			NS_AVAILABLE_MAC(10_6); // Replaces NSFontPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeRuler 			NS_AVAILABLE_MAC(10_6); // Replaces NSRulerPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeColor 			NS_AVAILABLE_MAC(10_6); // Replaces NSColorPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeSound 			NS_AVAILABLE_MAC(10_6); // Replaces NSSoundPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeMultipleTextSelection 	NS_AVAILABLE_MAC(10_6); // Replaces NSMultipleTextSelectionPboardType
--APPKIT_EXTERN NSString *const NSPasteboardTypeTextFinderOptions		NS_AVAILABLE_MAC(10_7); // Replaces NSPasteboardTypeFindPanelSearchOptions
-+typedef NSString * NSPasteboardType NS_EXTENSIBLE_STRING_ENUM;
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeString	 		NS_AVAILABLE_MAC(10_6); // Replaces NSStringPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypePDF			NS_AVAILABLE_MAC(10_6); // Replaces NSPDFPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeTIFF	 		NS_AVAILABLE_MAC(10_6); // Replaces NSTIFFPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypePNG	 		NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeRTF	 		NS_AVAILABLE_MAC(10_6); // Replaces NSRTFPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeRTFD	 		NS_AVAILABLE_MAC(10_6); // Replaces NSRTFDPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeHTML	 		NS_AVAILABLE_MAC(10_6); // Replaces NSHTMLPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeTabularText 		NS_AVAILABLE_MAC(10_6); // Replaces NSTabularTextPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeFont 			NS_AVAILABLE_MAC(10_6); // Replaces NSFontPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeRuler 			NS_AVAILABLE_MAC(10_6); // Replaces NSRulerPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeColor 			NS_AVAILABLE_MAC(10_6); // Replaces NSColorPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeSound 			NS_AVAILABLE_MAC(10_6); // Replaces NSSoundPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeMultipleTextSelection 	NS_AVAILABLE_MAC(10_6); // Replaces NSMultipleTextSelectionPboardType
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeTextFinderOptions		NS_AVAILABLE_MAC(10_7); // Replaces NSPasteboardTypeFindPanelSearchOptions
- 
- 
- /* Standard Pasteboard Names */
  
 -APPKIT_EXTERN NSString *NSGeneralPboard;
 -APPKIT_EXTERN NSString *NSFontPboard;
@@ -9420,20 +9357,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 @@ -50,10 +52,21 @@
  } NS_ENUM_AVAILABLE_MAC(10_12);
  
- 
-+/* Pasteboard Reading Options
-+ These options can be used for both the -readObjectsForClasses:options: and -canReadObjectForClasses:options: methods, unless otherwise specified.  The currently available options allow for customization of how NSURLs are read from the pasteboard.
-+ */
-+typedef NSString * NSPasteboardReadingOptionKey NS_STRING_ENUM;
-+/* Option for reading NSURLs to restrict the results to file URLs only.  The value for this key is an NSNumber with a boolean value.
-+ */
-+APPKIT_EXTERN NSPasteboardReadingOptionKey const NSPasteboardURLReadingFileURLsOnlyKey NS_AVAILABLE_MAC(10_6);
-+/* Option for reading NSURLs to restrict the results to URLs with contents that conform to any of the provided UTI types.  If the content type of a URL cannot be determined, it will not be considered to match.  The value for this key is an array of UTI type strings.
-+ */
-+APPKIT_EXTERN NSPasteboardReadingOptionKey const NSPasteboardURLReadingContentsConformToTypesKey NS_AVAILABLE_MAC(10_6);
-+
-+
- /* An NSPasteboard can contain multiple items.  Any object that implements the NSPasteboardWriting and NSPasteboardReading protocols can be written and read on the pasteboard directly.  This allows common pasteboard classes such as URLs, colors, images, strings, attributed strings, and sounds to be written and read without an intermediary object.  The custom classes of an application can also implement these protocols for use with the pasteboard.
+  /* An NSPasteboard can contain multiple items.  Any object that implements the NSPasteboardWriting and NSPasteboardReading protocols can be written and read on the pasteboard directly.  This allows common pasteboard classes such as URLs, colors, images, strings, attributed strings, and sounds to be written and read without an intermediary object.  The custom classes of an application can also implement these protocols for use with the pasteboard.
  */
  
 -
@@ -9482,77 +9406,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  
  /* The following methods all operate on what is conceptually the first item on the pasteboard.  They accept UTIs and pboard type strings.  In a future release they may take only UTIs.
-@@ -126,60 +139,48 @@
- 
- /* This method is the equivalent of calling -clearContents, implicitly writing the first pasteboard item, and then calling -addTypes:owner: to promise types for the first pasteboard item.  In general, this method should not be used with -writeObjects: since -writeObjects: will always write additional items to the pasteboard, and will not affect items already on the pasteboard, including the item implicitly created by this method.
- */
--- (NSInteger)declareTypes:(NSArray<NSString *> *)newTypes owner:(nullable id)newOwner;
-+- (NSInteger)declareTypes:(NSArray<NSPasteboardType> *)newTypes owner:(nullable id)newOwner;
- 
- /* This method adds promises for the specified types to the first pasteboard item.  If the data for those types is provided immediately, the owner can be nil.  If the data for the added types will be provided lazily when requested from the pasteboard, an owner object must be provided that implements the -pasteboard:provideDataForType: method of the NSPasteboardOwner informal protocol.
- */
--- (NSInteger)addTypes:(NSArray<NSString *> *)newTypes owner:(nullable id)newOwner;
-+- (NSInteger)addTypes:(NSArray<NSPasteboardType> *)newTypes owner:(nullable id)newOwner;
- 
- /* These methods provide information about the types available from the entire pasteboard.
- */
--@property (nullable, readonly, copy) NSArray<NSString *> *types;
--- (nullable NSString *)availableTypeFromArray:(NSArray<NSString *> *)types;
-+@property (nullable, readonly, copy) NSArray<NSPasteboardType> *types;
-+- (nullable NSPasteboardType)availableTypeFromArray:(NSArray<NSPasteboardType> *)types;
- 
- /* These methods set data for the specified type on the first pasteboard item.
- */
--- (BOOL)setData:(nullable NSData *)data forType:(NSString *)dataType;
--- (BOOL)setPropertyList:(id)plist forType:(NSString *)dataType;
--- (BOOL)setString:(NSString *)string forType:(NSString *)dataType;
-+- (BOOL)setData:(nullable NSData *)data forType:(NSPasteboardType)dataType;
-+- (BOOL)setPropertyList:(id)plist forType:(NSPasteboardType)dataType;
-+- (BOOL)setString:(NSString *)string forType:(NSPasteboardType)dataType;
- 
- /* These methods return a best representation of all items on the pasteboard for the requested type.  For almost all data types, this simply means returning the data for the first item on the pasteboard that contains that type.  For standard text data types such as string, RTF, and RTFD, the text data from each item will be returned as one combined result separated by newlines.
- */
--- (nullable NSData *)dataForType:(NSString *)dataType;
--- (nullable id)propertyListForType:(NSString *)dataType;
--- (nullable NSString *)stringForType:(NSString *)dataType;
-+- (nullable NSData *)dataForType:(NSPasteboardType)dataType;
-+- (nullable id)propertyListForType:(NSPasteboardType)dataType;
-+- (nullable NSString *)stringForType:(NSPasteboardType)dataType;
- 
- 
- @end
- 
- 
- @interface NSPasteboard(FilterServices)
--+ (NSArray<NSString *> *)typesFilterableTo:(NSString *)type;
-++ (NSArray<NSPasteboardType> *)typesFilterableTo:(NSPasteboardType)type;
- 
- + (NSPasteboard *)pasteboardByFilteringFile:(NSString *)filename;
--+ (NSPasteboard *)pasteboardByFilteringData:(NSData *)data ofType:(NSString *)type;
-++ (NSPasteboard *)pasteboardByFilteringData:(NSData *)data ofType:(NSPasteboardType)type;
- + (NSPasteboard *)pasteboardByFilteringTypesInPasteboard:(NSPasteboard *)pboard;
- @end
- 
- 
- @interface NSObject(NSPasteboardOwner)
--- (void)pasteboard:(NSPasteboard *)sender provideDataForType:(NSString *)type;
-+- (void)pasteboard:(NSPasteboard *)sender provideDataForType:(NSPasteboardType)type;
- - (void)pasteboardChangedOwner:(NSPasteboard *)sender;
- @end
- 
- 
--/* Pasteboard Reading Options
--These options can be used for both the -readObjectsForClasses:options: and -canReadObjectForClasses:options: methods, unless otherwise specified.  The currently available options allow for customization of how NSURLs are read from the pasteboard.
--*/
--
--/* Option for reading NSURLs to restrict the results to file URLs only.  The value for this key is an NSNumber with a boolean value.
--*/ 
--APPKIT_EXTERN NSString *const NSPasteboardURLReadingFileURLsOnlyKey NS_AVAILABLE_MAC(10_6);
--
--/* Option for reading NSURLs to restrict the results to URLs with contents that conform to any of the provided UTI types.  If the content type of a URL cannot be determined, it will not be considered to match.  The value for this key is an array of UTI type strings.
--*/ 
--APPKIT_EXTERN NSString *const NSPasteboardURLReadingContentsConformToTypesKey NS_AVAILABLE_MAC(10_6);
--
  /*** NSPasteboardWriting and NSPasteboardReading Protocols ***/
  
  
@@ -9567,7 +9420,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @optional
  /* Returns options for writing data of a type to a pasteboard.  Use the pasteboard argument to provide different options based on the pasteboard name, if desired.  Do not perform other pasteboard operations in the method implementation.
   */
--- (NSPasteboardWritingOptions)writingOptionsForType:(NSString *)type pasteboard:(NSPasteboard *)pasteboard;
+    -/* Pasteboard Reading Options
 +- (NSPasteboardWritingOptions)writingOptionsForType:(NSPasteboardType)type pasteboard:(NSPasteboard *)pasteboard;
  
  
@@ -15004,135 +14857,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* This notification is sent whenever the views bounds change and the frame does not.  That is, it is sent whenever the view's bounds are translated, scaled or rotated, but NOT when the bounds change as a result of, for example, setFrameSize:.
   */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSViewController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSViewController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSViewController.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSViewController.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,11 +1,12 @@
- /*
- 	NSViewController.h
- 	Application Kit
--	Copyright (c) 2006-2016, Apple Inc.
-+	Copyright (c) 2006-2017, Apple Inc.
- 	All rights reserved.
- */
- 
- #import <Foundation/NSArray.h>
-+#import <AppKit/NSNib.h>
- #import <AppKit/NSNibDeclarations.h>
- #import <AppKit/NSResponder.h>
- #import <AppKit/NSPopover.h>
-@@ -44,7 +45,7 @@
- NS_CLASS_AVAILABLE(10_5, NA)
- @interface NSViewController : NSResponder <NSCoding, NSSeguePerforming, NSUserInterfaceItemIdentification> {
- @private
--    NSString *_nibName;
-+    NSNibName _nibName;
-     NSBundle *_nibBundle;
-     id _representedObject;
-     NSString *_title;
-@@ -65,13 +66,13 @@
- 
- On 10.10 and higher, a nil nibName can be used, and NSViewController will automatically attempt to load a view with the same class name. See loadView for more information.
- */
--- (nullable instancetype)initWithNibName:(nullable NSString *)nibNameOrNil bundle:(nullable NSBundle *)nibBundleOrNil NS_DESIGNATED_INITIALIZER;
-+- (instancetype)initWithNibName:(nullable NSNibName)nibNameOrNil bundle:(nullable NSBundle *)nibBundleOrNil NS_DESIGNATED_INITIALIZER;
- 
- - (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- /* Return the name of the nib to be loaded to instantiate the view. The default implementation returns whatever value was passed to the initializer.
- */
--@property (nullable, copy, readonly) NSString *nibName;
-+@property (nullable, copy, readonly) NSNibName nibName;
- 
- /* Return the bundle that the nib will be loaded from. The default implementation returns whatever value was passed to the initializer.
- */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSVisualEffectView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSVisualEffectView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSVisualEffectView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSVisualEffectView.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSVisualEffectView.h
-     Application Kit
--    Copyright (c) 2014-2016, Apple Inc.
-+    Copyright (c) 2014-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -60,7 +60,7 @@
-     CALayer *_maskLayer;
-     CALayer *_clearCopyLayer;
-     CALayer *_backdropLayer;
--    CALayer *_backdropLayerForMask;
-+    CALayer *_backdropLayerForMask __unused;
-     
-     unsigned int _dirty:1;
-     unsigned int _hasMask:1;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,34 +1,35 @@
- /*
-     NSWindow.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
- #import <Foundation/NSArray.h>
-+#import <Foundation/NSDate.h>
- #import <Foundation/NSDictionary.h>
- #import <Foundation/NSGeometry.h>
--#import <AppKit/NSApplication.h>
--#import <AppKit/NSResponder.h>
--#import <AppKit/NSGraphics.h>
-+
- #import <AppKit/AppKitDefines.h>
--#import <Foundation/NSDate.h>
--#import <ApplicationServices/ApplicationServices.h>
--#import <AppKit/NSUserInterfaceValidation.h>
--#import <AppKit/NSUserInterfaceItemIdentification.h>
- #import <AppKit/NSAnimation.h>
- #import <AppKit/NSAppearance.h>
-+#import <AppKit/NSApplication.h>
-+#import <AppKit/NSGraphics.h>
-+#import <AppKit/NSPasteboard.h>
-+#import <AppKit/NSResponder.h>
-+#import <AppKit/NSUserInterfaceItemIdentification.h>
-+#import <AppKit/NSUserInterfaceValidation.h>
- 
--#define NSWINDOW_TRACK_EVENTS_DECLARES_NULLABILITY APPKIT_SWIFT_SDK_EPOCH_AT_LEAST(3)
-+#import <ApplicationServices/ApplicationServices.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--@class NSButton, NSButtonCell, NSColor, NSImage, NSPasteboard, NSScreen, NSNotification, NSText, NSView, NSMutableSet, NSSet, NSDate, NSToolbar, NSGraphicsContext, NSURL, NSColorSpace, NSDockTile, NSViewController, NSTitlebarAccessoryViewController, NSWindowAuxiliary, NSEvent, NSWindowController;
--
-+@class NSButton, NSButtonCell, NSColor, NSImage, NSScreen, NSNotification, NSText, NSView, NSMutableSet, NSSet, NSDate, NSToolbar, NSGraphicsContext, NSURL, NSColorSpace, NSDockTile, NSViewController, NSTitlebarAccessoryViewController, NSWindowAuxiliary, NSEvent, NSWindowController, NSWindowTab, NSWindowTabGroup;
-+    
- @protocol NSWindowDelegate;
- 
--#define NSAppKitVersionNumberWithCustomSheetPosition 686.0
--#define NSAppKitVersionNumberWithDeferredWindowDisplaySupport		1019.0
-+static const NSAppKitVersion NSAppKitVersionNumberWithCustomSheetPosition = 686.0;
-+static const NSAppKitVersion NSAppKitVersionNumberWithDeferredWindowDisplaySupport = 1019.0;
- 
- typedef NS_OPTIONS(NSUInteger, NSWindowStyleMask) {
-     NSWindowStyleMaskBorderless = 0,
-@@ -63,11 +64,8 @@
- };
- 
- // Additional NSModalResponse values
--enum {
--    NSModalResponseOK = 1,
--    NSModalResponseCancel	= 0
--} NS_ENUM_AVAILABLE_MAC(10_9);
--
-+static const NSModalResponse NSModalResponseOK = 1;
-+static const NSModalResponse NSModalResponseCancel = 0;
- 
- /* used with NSRunLoop's performSelector:target:argument:order:modes: */
- enum {
+
 @@ -126,7 +124,7 @@
  
  
@@ -15187,9 +14912,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  }  NS_ENUM_AVAILABLE_MAC(10_12);
  
  
-+typedef NSString * NSWindowFrameAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSWindowTabbingIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+
  @interface NSWindow : NSResponder <NSAnimatablePropertyContainer, NSUserInterfaceValidations, NSUserInterfaceItemIdentification, NSAppearanceCustomization, NSAccessibilityElement, NSAccessibility>
  {
      /*All instance variables are private*/
@@ -15320,24 +15042,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @property (readonly, copy) NSString *stringWithSavedFrame;
  - (void)setFrameFromString:(NSString *)string;
--- (void)saveFrameUsingName:(NSString *)name;
-+- (void)saveFrameUsingName:(NSWindowFrameAutosaveName)name;
  // Set force=YES to use setFrameUsingName on a non-resizable window
--- (BOOL)setFrameUsingName:(NSString *)name force:(BOOL)force;
--- (BOOL)setFrameUsingName:(NSString *)name;
--- (BOOL)setFrameAutosaveName:(NSString *)name;
--@property (readonly, copy) NSString *frameAutosaveName;
--+ (void)removeFrameUsingName:(NSString *)name;
--
--
 -- (void)cacheImageInRect:(NSRect)rect;
 -- (void)restoreCachedImage;
 -- (void)discardCachedImage;
-+- (BOOL)setFrameUsingName:(NSWindowFrameAutosaveName)name force:(BOOL)force;
-+- (BOOL)setFrameUsingName:(NSWindowFrameAutosaveName)name;
-+- (BOOL)setFrameAutosaveName:(NSWindowFrameAutosaveName)name;
-+@property (readonly, copy) NSWindowFrameAutosaveName frameAutosaveName;
-++ (void)removeFrameUsingName:(NSWindowFrameAutosaveName)name;
  
  /* NOTE: minSize/contentMinSize and maxSize/contentMaxSize are ignored when using autolayout.
   */
@@ -15387,8 +15095,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -/* Windows with the same tabbingIdentifier will have the ability to be tabbed together when a window is being shown. This allows aggregation of similiar windows. By default, the tabbingIdentifier will be generated based on inherit window properties, such as the window class name, the delegate class name, the window controller class name, and some additional state. Windows can be explicilty made to group together by using the same tabbingIdentifier. 
 +/* Windows with the same tabbingIdentifier will have the ability to be tabbed together when a window is being shown. This allows aggregation of similar windows. By default, the tabbingIdentifier will be generated based on inherit window properties, such as the window class name, the delegate class name, the window controller class name, and some additional state. Windows can be explicitly made to group together by using the same tabbingIdentifier.
   */
--@property (copy) NSString *tabbingIdentifier NS_AVAILABLE_MAC(10_12);
-+@property (copy) NSWindowTabbingIdentifier tabbingIdentifier NS_AVAILABLE_MAC(10_12);
  
  /* Actions that can be called to perform various tabbed window behaviors. UI that is hooked up to these items can be automatically validated by calling NSWindow's validateUserInterfaceItem.
   */
@@ -15451,56 +15157,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (NSSize)windowWillResize:(NSWindow *)sender toSize:(NSSize)frameSize;
  - (NSRect)windowWillUseStandardFrame:(NSWindow *)window defaultFrame:(NSRect)newFrame;
 @@ -819,12 +823,10 @@
- */
- - (void)windowDidFailToExitFullScreen:(NSWindow *)window NS_AVAILABLE_MAC(10_7);
- 
--
- /* Windows entering the version browser will be resized to the size returned by this method. If either dimension of the returned size is larger than the maxPreferredFrameSize, the window will also be scaled down to ensure it fits properly in the version browser. Returned sizes larger than maxAllowedSize will be constrained to that size. If this method is not implemented, the version browser will use -window:willUseStandardFrame: to determine the resulting window frame size.
- */
- - (NSSize)window:(NSWindow *)window willResizeForVersionBrowserWithMaxPreferredSize:(NSSize)maxPreferredFrameSize maxAllowedSize:(NSSize)maxAllowedFrameSize NS_AVAILABLE_MAC(10_7);
- 
--
- /* Method called by -[NSWindow encodeRestorableStateWithCoder:] to give the delegate a chance to encode any additional state into the NSCoder.  This state is available in the NSCoder passed to restoreWindowWithIdentifier:state:handler: . See the header NSWindowRestoration.h for more information.
- */
- - (void)window:(NSWindow *)window willEncodeRestorableState:(NSCoder *)state NS_AVAILABLE_MAC(10_7);
-@@ -853,16 +855,16 @@
- - (void)windowDidChangeBackingProperties:(NSNotification *)notification NS_AVAILABLE_MAC(10_7); // added in 10.7.3
- - (void)windowWillBeginSheet:(NSNotification *)notification;
- - (void)windowDidEndSheet:(NSNotification *)notification;
--- (void)windowWillStartLiveResize:(NSNotification *)notification    NS_AVAILABLE_MAC(10_6);
--- (void)windowDidEndLiveResize:(NSNotification *)notification   NS_AVAILABLE_MAC(10_6);
--- (void)windowWillEnterFullScreen:(NSNotification *)notification   NS_AVAILABLE_MAC(10_7);
--- (void)windowDidEnterFullScreen:(NSNotification *)notification   NS_AVAILABLE_MAC(10_7);
--- (void)windowWillExitFullScreen:(NSNotification *)notification   NS_AVAILABLE_MAC(10_7);
--- (void)windowDidExitFullScreen:(NSNotification *)notification   NS_AVAILABLE_MAC(10_7);
--- (void)windowWillEnterVersionBrowser:(NSNotification *)notification   NS_AVAILABLE_MAC(10_7);
--- (void)windowDidEnterVersionBrowser:(NSNotification *)notification   NS_AVAILABLE_MAC(10_7);
--- (void)windowWillExitVersionBrowser:(NSNotification *)notification   NS_AVAILABLE_MAC(10_7);
--- (void)windowDidExitVersionBrowser:(NSNotification *)notification   NS_AVAILABLE_MAC(10_7);
-+- (void)windowWillStartLiveResize:(NSNotification *)notification NS_AVAILABLE_MAC(10_6);
-+- (void)windowDidEndLiveResize:(NSNotification *)notification NS_AVAILABLE_MAC(10_6);
-+- (void)windowWillEnterFullScreen:(NSNotification *)notification NS_AVAILABLE_MAC(10_7);
-+- (void)windowDidEnterFullScreen:(NSNotification *)notification NS_AVAILABLE_MAC(10_7);
-+- (void)windowWillExitFullScreen:(NSNotification *)notification NS_AVAILABLE_MAC(10_7);
-+- (void)windowDidExitFullScreen:(NSNotification *)notification NS_AVAILABLE_MAC(10_7);
-+- (void)windowWillEnterVersionBrowser:(NSNotification *)notification NS_AVAILABLE_MAC(10_7);
-+- (void)windowDidEnterVersionBrowser:(NSNotification *)notification NS_AVAILABLE_MAC(10_7);
-+- (void)windowWillExitVersionBrowser:(NSNotification *)notification NS_AVAILABLE_MAC(10_7);
-+- (void)windowDidExitVersionBrowser:(NSNotification *)notification NS_AVAILABLE_MAC(10_7);
- - (void)windowDidChangeOcclusionState:(NSNotification *)notification NS_AVAILABLE_MAC(10_9);
- @end
- 
-@@ -915,11 +917,15 @@
- /* NSUnscaledWindowMask is deprecated and has no effect. The scale factor for a window backing store is dynamic and dependent on the screen it is placed on.
-  */
- enum {
--    NSUnscaledWindowMask		= 1 << 11
--} NS_ENUM_DEPRECATED_MAC(10_0, 10_9);
-+    NSUnscaledWindowMask NS_ENUM_DEPRECATED_MAC(10_0, 10_9) = 1 << 11
-+};
- 
- @interface NSWindow(NSDeprecated)
- 
 +- (void)cacheImageInRect:(NSRect)rect NS_DEPRECATED_MAC(10_0, 10_13, "This method shouldn’t be used as it doesn’t work in all drawing situations; instead, a subview should be used that implements the desired drawing behavior");
 +- (void)restoreCachedImage NS_DEPRECATED_MAC(10_0, 10_13, "This method shouldn’t be used as it doesn’t work in all drawing situations; instead, a subview should be used that implements the desired drawing behavior");
 +- (void)discardCachedImage NS_DEPRECATED_MAC(10_0, 10_13, "This method shouldn’t be used as it doesn’t work in all drawing situations; instead, a subview should be used that implements the desired drawing behavior");
@@ -15516,103 +15172,12 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 - */
 --(BOOL)canBeVisibleOnAllSpaces NS_DEPRECATED_MAC(10_5, 10_5);
 --(void)setCanBeVisibleOnAllSpaces:(BOOL)flag NS_DEPRECATED_MAC(10_5, 10_5);
--
- /* This method is deprecated and should not be used by applications targeting Mac OS X 10.7 or later.
-  The implementation of this method will always return 1.0.  Please use -convertRectToBacking: and -backingScaleFactor instead.
-  */
- - (CGFloat)userSpaceScaleFactor NS_DEPRECATED_MAC(10_4, 10_7, "Use -convertRectToBacking: and -backingScaleFactor instead");
  
--- (void)useOptimizedDrawing:(BOOL)flag NS_DEPRECATED_MAC(10_0, 10_10, "This method does not do nothing");
-+- (void)useOptimizedDrawing:(BOOL)flag NS_DEPRECATED_MAC(10_0, 10_10, "This method does not do anything and should not be called.");
- 
- /* canStoreColor has not been needed or used in a while and is deprecated. */
--- (BOOL)canStoreColor NS_DEPRECATED_MAC(10_0, 10_10, "This method does not do anything");
-+- (BOOL)canStoreColor NS_DEPRECATED_MAC(10_0, 10_10, "This method does not do anything and should not be called.");
- 
- @end
- 
- /* Deprecated legacy style mask constants. Prefer to use NSWindowStyleMask values instead.
-  */
--static const NSWindowStyleMask NSBorderlessWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskBorderless", macosx(10.0, 10.12)) = NSWindowStyleMaskBorderless;
--static const NSWindowStyleMask NSTitledWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskTitled", macosx(10.0, 10.12)) = NSWindowStyleMaskTitled;
--static const NSWindowStyleMask NSClosableWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskClosable", macosx(10.0, 10.12)) = NSWindowStyleMaskClosable;
--static const NSWindowStyleMask NSMiniaturizableWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskMiniaturizable", macosx(10.0, 10.12)) = NSWindowStyleMaskMiniaturizable;
--static const NSWindowStyleMask NSResizableWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskResizable", macosx(10.0, 10.12)) = NSWindowStyleMaskResizable;
--static const NSWindowStyleMask NSTexturedBackgroundWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskTexturedBackground", macosx(10.0, 10.12)) = NSWindowStyleMaskTexturedBackground;
--static const NSWindowStyleMask NSUnifiedTitleAndToolbarWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskUnifiedTitleAndToolbar", macosx(10.0, 10.12)) = NSWindowStyleMaskUnifiedTitleAndToolbar;
--static const NSWindowStyleMask NSFullScreenWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskFullScreen", macosx(10.0, 10.12)) = NSWindowStyleMaskFullScreen;
--static const NSWindowStyleMask NSFullSizeContentViewWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskFullSizeContentView", macosx(10.0, 10.12)) = NSWindowStyleMaskFullSizeContentView;
--static const NSWindowStyleMask NSUtilityWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskUtilityWindow", macosx(10.0, 10.12)) = NSWindowStyleMaskUtilityWindow;
--static const NSWindowStyleMask NSDocModalWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskDocModalWindow", macosx(10.0, 10.12)) = NSWindowStyleMaskDocModalWindow;
--static const NSWindowStyleMask NSNonactivatingPanelMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskNonactivatingPanel", macosx(10.0, 10.12)) = NSWindowStyleMaskNonactivatingPanel;
--static const NSWindowStyleMask NSHUDWindowMask API_DEPRECATED_WITH_REPLACEMENT("NSWindowStyleMaskHUDWindow", macosx(10.0, 10.12)) = NSWindowStyleMaskHUDWindow;
-+static const NSWindowStyleMask NSBorderlessWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskBorderless", 10.0, 10.12) = NSWindowStyleMaskBorderless;
-+static const NSWindowStyleMask NSTitledWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskTitled", 10.0, 10.12) = NSWindowStyleMaskTitled;
-+static const NSWindowStyleMask NSClosableWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskClosable", 10.0, 10.12) = NSWindowStyleMaskClosable;
-+static const NSWindowStyleMask NSMiniaturizableWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskMiniaturizable", 10.0, 10.12) = NSWindowStyleMaskMiniaturizable;
-+static const NSWindowStyleMask NSResizableWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskResizable", 10.0, 10.12) = NSWindowStyleMaskResizable;
-+static const NSWindowStyleMask NSTexturedBackgroundWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskTexturedBackground", 10.0, 10.12) = NSWindowStyleMaskTexturedBackground;
-+static const NSWindowStyleMask NSUnifiedTitleAndToolbarWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskUnifiedTitleAndToolbar", 10.0, 10.12) = NSWindowStyleMaskUnifiedTitleAndToolbar;
-+static const NSWindowStyleMask NSFullScreenWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskFullScreen", 10.0, 10.12) = NSWindowStyleMaskFullScreen;
-+static const NSWindowStyleMask NSFullSizeContentViewWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskFullSizeContentView", 10.0, 10.12) = NSWindowStyleMaskFullSizeContentView;
-+static const NSWindowStyleMask NSUtilityWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskUtilityWindow", 10.0, 10.12) = NSWindowStyleMaskUtilityWindow;
-+static const NSWindowStyleMask NSDocModalWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskDocModalWindow", 10.0, 10.12) = NSWindowStyleMaskDocModalWindow;
-+static const NSWindowStyleMask NSNonactivatingPanelMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskNonactivatingPanel", 10.0, 10.12) = NSWindowStyleMaskNonactivatingPanel;
-+static const NSWindowStyleMask NSHUDWindowMask NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSWindowStyleMaskHUDWindow", 10.0, 10.12) = NSWindowStyleMaskHUDWindow;
- 
- 
- NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowController.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,13 +1,15 @@
- /*
-     NSWindowController.h
-     Application Kit
--    Copyright (c) 1997-2016, Apple Inc.
-+    Copyright (c) 1997-2017, Apple Inc.
-     All rights reserved.
- */
- 
- #import <AppKit/NSResponder.h>
-+#import <AppKit/NSNib.h>
- #import <AppKit/NSNibDeclarations.h>
- #import <AppKit/NSStoryboardSegue.h>
-+#import <AppKit/NSWindow.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -16,10 +18,10 @@
- @interface NSWindowController : NSResponder <NSCoding, NSSeguePerforming> {
- @private
-     NSWindow *_window;
--    NSString *_windowNibName;
-+    NSNibName _windowNibName;
-     NSDocument *_document;
-     NSArray *_topLevelObjects;
--    id _owner;
-+    __weak id _owner;
-     struct __wcFlags {
-         unsigned int shouldCloseDocument:1;
-         unsigned int shouldCascade:1;
-@@ -42,8 +44,8 @@
- 
- /* Instances initialized with the "Name" methods will eventually locate their nib file in the file's owner's class' bundle or in the app's +mainBundle using standard NSBundle API.  Use the "Path" method if your nib file is at a fixed location (which is not inside one of those bundles).
-  */
--- (instancetype)initWithWindowNibName:(NSString *)windowNibName;	// self is the owner
--- (instancetype)initWithWindowNibName:(NSString *)windowNibName owner:(id)owner; // The owner is NOT retained
-+- (instancetype)initWithWindowNibName:(NSNibName)windowNibName;	// self is the owner
-+- (instancetype)initWithWindowNibName:(NSNibName)windowNibName owner:(id)owner; // The owner is NOT retained
- - (instancetype)initWithWindowNibPath:(NSString *)windowNibPath owner:(id)owner;
- 
- // -----------------------------------------------------------------------------
+
 @@ -52,19 +54,19 @@
- 
- /* If -initWithWindowNibPath:owner: was used to initialize the instance, this gives the last path component with its extension stripped off.  If -initWithWindowNibName:[owner:] was used this just gives that name.
- */
--@property(nullable, copy, readonly) NSString *windowNibName;
-+@property(nullable, copy, readonly) NSNibName windowNibName;
- 
  /* The full path of the nib.  If -initWithWindowNibPath:owner: was used to initialize the instance, the path is just returned.  If -initWithWindowNibName:[owner:] was used this locates the nib in the file's owner's class' bundle or in the app's mainBundle and returns the full path (or nil if it cannot be located).  Subclasses can override this to augment the search behavior, but probably ought to call super first.
  */
  @property(nullable, copy, readonly) NSString *windowNibPath;
@@ -15633,33 +15198,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowRestoration.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowRestoration.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowRestoration.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowRestoration.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSWindowRestoration.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
-@@ -25,7 +25,7 @@
-  Note that the receiver may invoke the completion handler before or after the method returns, and on any queue.  If you plan to invoke the completion handler after the method returns, you must copy the completion handler via the -copy method, and -release it after you invoke it.  It is not necessary or recommended for implementations of this method to order restored windows onscreen (for example, the window may have been minimized, in which case it will not be ordered onscreen).
-  
-  */
--+ (void)restoreWindowWithIdentifier:(NSString *)identifier state:(NSCoder *)state completionHandler:(void (^)(NSWindow * __nullable, NSError * __nullable))completionHandler NS_AVAILABLE_MAC(10_7);
-++ (void)restoreWindowWithIdentifier:(NSUserInterfaceItemIdentifier)identifier state:(NSCoder *)state completionHandler:(void (^)(NSWindow * __nullable, NSError * __nullable))completionHandler NS_AVAILABLE_MAC(10_7);
- @end
- 
- /* NSDocumentController implements the NSWindowRestoration protocol.  It is set as the restoration class for document windows.  You may subclass it and override the restoreWindowWithIdentifier:state:completionHandler: method to control how documents are restored. */
-@@ -40,7 +40,7 @@
-  
-  Unlike the class-level counterpart, this method returns BOOL.  A YES return means that the window is recognized and that the completion handler will be called (or has already been called).  A NO return means that the window was not recognized and the completion handler will not be called.  If you override this and return YES, it is important that the completion handler be called, even if the window you pass to it is nil; otherwise the app will never finish restoring its state.
- */
--- (BOOL)restoreWindowWithIdentifier:(NSString *)identifier state:(NSCoder *)state completionHandler:(void (^)(NSWindow * __nullable, NSError * __nullable))completionHandler NS_AVAILABLE_MAC(10_7);
-+- (BOOL)restoreWindowWithIdentifier:(NSUserInterfaceItemIdentifier)identifier state:(NSCoder *)state completionHandler:(void (^)(NSWindow * __nullable, NSError * __nullable))completionHandler NS_AVAILABLE_MAC(10_7);
- 
- @end
- 
+
 @@ -69,10 +69,15 @@
  
  @interface NSResponder (NSRestorableState)
@@ -15690,8 +15229,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  If your document has variable or optional windows, you may override this to create the requested window, and then call the completion handler with it.  This allows you to use the default document reopening behavior, but intervene at the point of creating the windows.  The parameters are the same as in the class method +restoreWindowWithIdentifier:state:completionHandler:. 
  */
--- (void)restoreDocumentWindowWithIdentifier:(NSString *)identifier state:(NSCoder *)state completionHandler:(void (^)(NSWindow * __nullable, NSError * __nullable))completionHandler NS_AVAILABLE_MAC(10_7);
-+- (void)restoreDocumentWindowWithIdentifier:(NSUserInterfaceItemIdentifier)identifier state:(NSCoder *)state completionHandler:(void (^)(NSWindow * __nullable, NSError * __nullable))completionHandler NS_AVAILABLE_MAC(10_7);
  
  /* NSDocument implements the NSRestorableState methods, even though it itself is not an NSResponder. */
  - (void)encodeRestorableStateWithCoder:(NSCoder *)coder NS_AVAILABLE_MAC(10_7);
@@ -15703,18 +15240,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowScripting.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowScripting.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowScripting.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowScripting.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSWindowScripting.h
-         AppKit Framework
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowTab.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowTab.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowTab.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowTab.h	2017-05-25 22:46:19.000000000 -0400
@@ -15826,31 +15352,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSWorkspace.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -38,6 +38,14 @@
-     NSExclude10_4ElementsIconCreationOption	    = 1 << 2
- };
- 
-+
-+/* The following keys can be used in the configuration dictionary of the launchApplicationAtURL:, openURL:, and openURL:withApplicationAtURL: methods.  Each key is optional, and if omitted, default behavior is applied. */
-+typedef NSString * NSWorkspaceLaunchConfigurationKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSWorkspaceLaunchConfigurationKey const NSWorkspaceLaunchConfigurationAppleEvent NS_AVAILABLE_MAC(10_6); //the first NSAppleEventDescriptor to send to the new app.  If an instance of the app is already running, this is sent to that app.
-+APPKIT_EXTERN NSWorkspaceLaunchConfigurationKey const NSWorkspaceLaunchConfigurationArguments NS_AVAILABLE_MAC(10_6); //an NSArray of NSStrings, passed to the new app in the argv parameter.  Ignored if a new instance is not launched.
-+APPKIT_EXTERN NSWorkspaceLaunchConfigurationKey const NSWorkspaceLaunchConfigurationEnvironment NS_AVAILABLE_MAC(10_6); //an NSDictionary, mapping NSStrings to NSStrings, containing environment variables to set for the new app.  Ignored if a new instance is not launched.
-+APPKIT_EXTERN NSWorkspaceLaunchConfigurationKey const NSWorkspaceLaunchConfigurationArchitecture NS_AVAILABLE_MAC(10_6); //an NSNumber containing an NSBundleExecutableArchitecture (from NSBundle.h).  Ignored if a new instance is not launched.
-+
- @interface NSWorkspace : NSObject {
-   /*All instance variables are private*/
-   @private
-@@ -50,7 +58,7 @@
+
  }
  
  /* Get the shared instance of NSWorkspace.  This method will create an instance of NSWorkspace if it has not been created yet.  You should not attempt to instantiate instances of NSWorkspace yourself, and you should not attempt to subclass NSWorkspace. */
@@ -15859,134 +15361,5 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* Returns the NSNotificationCenter for this NSWorkspace.  All notifications in this header file must be registered on this notification center.  If you register on other notification centers, you will not receive the notifications. */
  @property (readonly, strong) NSNotificationCenter *notificationCenter;
-@@ -69,15 +77,15 @@
- 
- /* Launches the app at the given URL.  If the app is successfully launched, a reference to the new running app is returned.  If the app is already running, and NSWorkspaceLaunchNewInstance is not specified, then a reference to the existing app is returned.  If the app could not be launched, nil is returned and an NSError is returned by reference.
- 
--  The configuration dictionary can be used to pass additional options to the app.  Possible keys are listed later in this file (search for NSWorkspaceLaunchConfiguration). The configuration dictionary may be empty, in which case default behavior applies.
-+  The configuration dictionary can be used to pass additional options to the app. The configuration dictionary may be empty, in which case default behavior applies.
- */
--- (nullable NSRunningApplication *)launchApplicationAtURL:(NSURL *)url options:(NSWorkspaceLaunchOptions)options configuration:(NSDictionary<NSString *, id> *)configuration error:(NSError **)error NS_AVAILABLE_MAC(10_6);
-+- (nullable NSRunningApplication *)launchApplicationAtURL:(NSURL *)url options:(NSWorkspaceLaunchOptions)options configuration:(NSDictionary<NSWorkspaceLaunchConfigurationKey, id> *)configuration error:(NSError **)error NS_AVAILABLE_MAC(10_6);
- 
- /* Opens the given URL in an the application that claims it. An NSRunningApplication instance representing the app that the URL was opened in is returned. If the app could not be launched or no app claims the URL, nil is returned and an NSError is returned by reference. The options and configuration parameters are the same as those in launchApplicationAtURL:options:configuration:error:. */
--- (nullable NSRunningApplication *)openURL:(NSURL *)url options:(NSWorkspaceLaunchOptions)options configuration:(NSDictionary<NSString *, id> *)configuration error:(NSError **)error NS_AVAILABLE_MAC(10_10);
-+- (nullable NSRunningApplication *)openURL:(NSURL *)url options:(NSWorkspaceLaunchOptions)options configuration:(NSDictionary<NSWorkspaceLaunchConfigurationKey, id> *)configuration error:(NSError **)error NS_AVAILABLE_MAC(10_10);
- 
- /* Opens the given URLs in the application at applicationURL. Returns the NSRunningApplication for the app the URLs were opened in. If the app could not be launched, nil is returned and an NSError is returned by reference. The options and configuration parameters are the same as those in launchApplicationAtURL:options:configuration:error:. */
--- (nullable NSRunningApplication *)openURLs:(NSArray<NSURL *> *)urls withApplicationAtURL:(NSURL *)applicationURL options:(NSWorkspaceLaunchOptions)options configuration:(NSDictionary<NSString *, id> *)configuration error:(NSError **)error NS_AVAILABLE_MAC(10_10);
-+- (nullable NSRunningApplication *)openURLs:(NSArray<NSURL *> *)urls withApplicationAtURL:(NSURL *)applicationURL options:(NSWorkspaceLaunchOptions)options configuration:(NSDictionary<NSWorkspaceLaunchConfigurationKey, id> *)configuration error:(NSError **)error NS_AVAILABLE_MAC(10_10);
- 
- /* This currently does the same thing as launchApplication:.  Its use is discouraged. */
- - (BOOL)launchApplication:(NSString *)appName showIcon:(BOOL)showIcon autolaunch:(BOOL)autolaunch;
-@@ -214,6 +222,22 @@
- @end
- 
- 
-+/* The following keys may be specified or returned in the options dictionary for setDesktopImageURL:forScreen:options:error: and desktopImageURLForScreen:options:. */
-+typedef NSString * NSWorkspaceDesktopImageOptionKey NS_STRING_ENUM;
-+
-+/* The value is an NSNumber containing an NSImageScaling.  If this is not specified, NSImageScaleProportionallyUpOrDown is used.  Note: NSImageScaleProportionallyDown is not currently supported.
-+ */
-+APPKIT_EXTERN NSWorkspaceDesktopImageOptionKey const NSWorkspaceDesktopImageScalingKey NS_AVAILABLE_MAC(10_6);
-+
-+/* The value is an NSNumber containing a BOOL, which affects the interpretation of Proportional scaling types.  A NO value will make the image fully visible, but there may be empty space on the sides or top and bottom.  A YES value will cause the image to fill the entire screen, but the image may be clipped.  If this is not specified, NO is assumed.  Non-proportional scaling types ignore this value.
-+ */
-+APPKIT_EXTERN NSWorkspaceDesktopImageOptionKey const NSWorkspaceDesktopImageAllowClippingKey NS_AVAILABLE_MAC(10_6);
-+
-+/* The value is an NSColor, which is used to fill any empty space around the image.  If not specified, a default value is used.  Currently, only colors that use or can be converted to use NSCalibratedRGBColorSpace are supported, and any alpha value is ignored.
-+ */
-+APPKIT_EXTERN NSWorkspaceDesktopImageOptionKey const NSWorkspaceDesktopImageFillColorKey NS_AVAILABLE_MAC(10_6);
-+
-+
- /* Desktop images */
- @interface NSWorkspace (NSDesktopImages)
- 
-@@ -221,7 +245,7 @@
- 
-   You should normally NOT present a user interface for picking the options.  Instead, just choose appropriate defaults and allow the user to adjust them in the System Preference Pane.
-  */
--- (BOOL)setDesktopImageURL:(NSURL *)url forScreen:(NSScreen *)screen options:(NSDictionary<NSString *, id> *)options error:(NSError **)error NS_AVAILABLE_MAC(10_6);
-+- (BOOL)setDesktopImageURL:(NSURL *)url forScreen:(NSScreen *)screen options:(NSDictionary<NSWorkspaceDesktopImageOptionKey, id> *)options error:(NSError **)error NS_AVAILABLE_MAC(10_6);
- 
- /* Returns the URL for the desktop image for the given screen.
-  */
-@@ -229,24 +253,10 @@
- 
- /* Returns the options dictionary for the desktop image for the given screen.
-  */
--- (nullable NSDictionary<NSString *, id> *)desktopImageOptionsForScreen:(NSScreen *)screen NS_AVAILABLE_MAC(10_6);
-+- (nullable NSDictionary<NSWorkspaceDesktopImageOptionKey, id> *)desktopImageOptionsForScreen:(NSScreen *)screen NS_AVAILABLE_MAC(10_6);
- 
- @end
- 
--/* The following keys may be specified or returned in the options dictionary for setDesktopImageURL:forScreen:options:error: and desktopImageURLForScreen:options:. */
--
--/* The value is an NSNumber containing an NSImageScaling.  If this is not specified, NSImageScaleProportionallyUpOrDown is used.  Note: NSImageScaleProportionallyDown is not currently supported.
-- */
--APPKIT_EXTERN NSString * const NSWorkspaceDesktopImageScalingKey NS_AVAILABLE_MAC(10_6);
--
--/* The value is an NSNumber containing a BOOL, which affects the interpretation of Proportional scaling types.  A NO value will make the image fully visible, but there may be empty space on the sides or top and bottom.  A YES value will cause the image to fill the entire screen, but the image may be clipped.  If this is not specified, NO is assumed.  Non-proportional scaling types ignore this value.
-- */
--APPKIT_EXTERN NSString * const NSWorkspaceDesktopImageAllowClippingKey NS_AVAILABLE_MAC(10_6);
--
--/* The value is an NSColor, which is used to fill any empty space around the image.  If not specified, a default value is used.  Currently, only colors that use or can be converted to use NSCalibratedRGBColorSpace are supported, and any alpha value is ignored.
-- */
--APPKIT_EXTERN NSString * const NSWorkspaceDesktopImageFillColorKey NS_AVAILABLE_MAC(10_6);
--
- 
- /* Application notifications */
- 
-@@ -307,15 +317,8 @@
- APPKIT_EXTERN NSNotificationName const NSWorkspaceActiveSpaceDidChangeNotification NS_AVAILABLE_MAC(10_6);
- 
- 
--/* The following keys can be used in the configuration dictionary of the launchApplicationAtURL:, openURL:, and openURL:withApplicationAtURL: methods.  Each key is optional, and if omitted, default behavior is applied. */
--
--APPKIT_EXTERN NSString * const NSWorkspaceLaunchConfigurationAppleEvent NS_AVAILABLE_MAC(10_6); //the first NSAppleEventDescriptor to send to the new app.  If an instance of the app is already running, this is sent to that app.
--APPKIT_EXTERN NSString * const NSWorkspaceLaunchConfigurationArguments NS_AVAILABLE_MAC(10_6); //an NSArray of NSStrings, passed to the new app in the argv parameter.  Ignored if a new instance is not launched.
--APPKIT_EXTERN NSString * const NSWorkspaceLaunchConfigurationEnvironment NS_AVAILABLE_MAC(10_6); //an NSDictionary, mapping NSStrings to NSStrings, containing environment variables to set for the new app.  Ignored if a new instance is not launched.
--APPKIT_EXTERN NSString * const NSWorkspaceLaunchConfigurationArchitecture NS_AVAILABLE_MAC(10_6); //an NSNumber containing an NSBundleExecutableArchitecture (from NSBundle.h).  Ignored if a new instance is not launched.
--
--
- /* Everything remaining in this header is deprecated and should not be used. */
-+typedef NSString * NSWorkspaceFileOperationName NS_DEPRECATED_MAC(10_0, 10_11) NS_STRING_ENUM;
- 
- @interface NSWorkspace (NSDeprecated)
- - (BOOL)openTempFile:(NSString *)fullPath NS_DEPRECATED_MAC(10_0, 10_6);
-@@ -360,22 +363,22 @@
- /* Performs the given file operation, blocking until complete.  source should be the directory containing the file(s).  For operations that require a destination, such as Move and Copy, destination should be the destination directory; otherwise it should be nil.  files is an array of file names that are in the source directory.
-  A value is returned by reference in the tag parameter, either 0 for success, or -1 for failure.  tag may be NULL.
-  */
--- (BOOL)performFileOperation:(NSString *)operation source:(NSString *)source destination:(NSString *)destination files:(NSArray *)files tag:(nullable NSInteger *)tag NS_DEPRECATED_MAC(10_0, 10_11);
-+- (BOOL)performFileOperation:(NSWorkspaceFileOperationName)operation source:(NSString *)source destination:(NSString *)destination files:(NSArray *)files tag:(nullable NSInteger *)tag NS_DEPRECATED_MAC(10_0, 10_11);
- 
- @end
- 
- /* Possible values for operation in performFileOperation:...
-  */
--APPKIT_EXTERN NSString * NSWorkspaceMoveOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSFileManager moveItemAtURL:toURL:error:] instead.");
--APPKIT_EXTERN NSString * NSWorkspaceCopyOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSFileManager copyItemAtURL:toURL:error:] instead.");
--APPKIT_EXTERN NSString * NSWorkspaceLinkOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSFileManager linkItemAtURL:toURL:error:] instead.");
--APPKIT_EXTERN NSString * NSWorkspaceCompressOperation NS_DEPRECATED_MAC(10_0, 10_11, "This operation is unimplemented.");
--APPKIT_EXTERN NSString * NSWorkspaceDecompressOperation NS_DEPRECATED_MAC(10_0, 10_11, "This operation is unimplemented.");
--APPKIT_EXTERN NSString * NSWorkspaceEncryptOperation NS_DEPRECATED_MAC(10_0, 10_11, "This operation is unimplemented.");
--APPKIT_EXTERN NSString * NSWorkspaceDecryptOperation NS_DEPRECATED_MAC(10_0, 10_11, "This operation is unimplemented.");
--APPKIT_EXTERN NSString * NSWorkspaceDestroyOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSFileManager removeItemAtURL:error:] instead.");
--APPKIT_EXTERN NSString * NSWorkspaceRecycleOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSWorkspace recycleURLs:completionHandler:] instead.");
--APPKIT_EXTERN NSString * NSWorkspaceDuplicateOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSWorkspace duplicateURLs:completionHandler:] instead.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceMoveOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSFileManager moveItemAtURL:toURL:error:] instead.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceCopyOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSFileManager copyItemAtURL:toURL:error:] instead.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceLinkOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSFileManager linkItemAtURL:toURL:error:] instead.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceCompressOperation NS_DEPRECATED_MAC(10_0, 10_11, "This operation is unimplemented.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceDecompressOperation NS_DEPRECATED_MAC(10_0, 10_11, "This operation is unimplemented.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceEncryptOperation NS_DEPRECATED_MAC(10_0, 10_11, "This operation is unimplemented.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceDecryptOperation NS_DEPRECATED_MAC(10_0, 10_11, "This operation is unimplemented.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceDestroyOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSFileManager removeItemAtURL:error:] instead.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceRecycleOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSWorkspace recycleURLs:completionHandler:] instead.");
-+APPKIT_EXTERN NSWorkspaceFileOperationName NSWorkspaceDuplicateOperation NS_DEPRECATED_MAC(10_0, 10_11, "Use -[NSWorkspace duplicateURLs:completionHandler:] instead.");
- 
- APPKIT_EXTERN NSNotificationName NSWorkspaceDidPerformFileOperationNotification NS_DEPRECATED_MAC(10_0, 10_11);	//	@"NSOperationNumber"
- 
 
 ```
