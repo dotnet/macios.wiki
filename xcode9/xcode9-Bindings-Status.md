@@ -5,23 +5,23 @@
 | **AddressBook** | [b1](AddressBook-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](AddressBook-macOS-xcode9-beta1) **???** <br>  |
 | **AdSupport** | [b1](AdSupport-iOS-xcode9-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode9-beta1) **chamons** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
+| **ARKit** | [b1](ARKit-iOS-xcode9-beta1) **mandel** <br>  | - | - | - |
 | **AssetsLibrary** | [b1](AssetsLibrary-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode9-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode9-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode9-beta1) **???** <br>  |
 | **AudioVideoBridging** | - | - | - | [b1](AudioVideoBridging-macOS-xcode9-beta1) **???** <br>  |
 | **Automator** | - | - | - | [b1](Automator-macOS-xcode9-beta1) **???** <br>  |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode9-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode9-beta1) **???** <br>  |
+| **AVFoundation** | [b1](AVFoundation-iOS-xcode9-beta1) **mandel** <br>  | [b1](AVFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode9-beta1) **???** <br>  |
 | **AVKit** | [b1](AVKit-iOS-xcode9-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode9-beta1) **???** <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode9-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode9-beta1) **???** <br>  |
 | **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode9-beta1) **???** <br>  | - |
-| **CloudKit** | [b1](CloudKit-iOS-xcode9-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode9-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode9-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode9-beta1) **???** <br>  |
+| **CloudKit** | [b1](CloudKit-iOS-xcode9-beta1) **mandel** <br>  | [b1](CloudKit-tvOS-xcode9-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode9-beta1) **mandel** <br>  | [b1](CloudKit-macOS-xcode9-beta1) **???** <br>  |
 | **ColorSync** | - | - | - | [b1](ColorSync-macOS-xcode9-beta1) **???** <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode9-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode9-beta1) **???** <br>  | [b1](Contacts-macOS-xcode9-beta1) **???** <br>  |
 | **CoreAudio** | [b1](CoreAudio-iOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-macOS-xcode9-beta1) **???** <br>  |
 | **CoreAudioKit** | [b1](CoreAudioKit-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreAudioKit-macOS-xcode9-beta1) **???** <br>  |
 | **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-macOS-xcode9-beta1) **???** <br>  |
-| **CoreData** | [b1](CoreData-iOS-xcode9-beta1) **???** <br>  | [b1](CoreData-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreData-macOS-xcode9-beta1) **???** <br>  |
+| **CoreData** | [b1](CoreData-iOS-xcode9-beta1) **mandel** <br>  | [b1](CoreData-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreData-macOS-xcode9-beta1) **???** <br>  |
 | **CoreFoundation** | [~~b1~~](CoreFoundation-iOS-xcode9-beta1) nothing <br>  | [b1](CoreFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode9-beta1) **???** <br>  |
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode9-beta1) **???** <br>  |
 | **CoreImage** | [b1](CoreImage-iOS-xcode9-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode9-beta1) **???** <br>  |
@@ -72,8 +72,8 @@
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  |
 | **Messages** | [b1](Messages-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **MessageUI** | [b1](MessageUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **Metal** | [b1](Metal-iOS-xcode9-beta1) **???** <br>  | [b1](Metal-tvOS-xcode9-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode9-beta1) **???** <br>  |
-| **MetalKit** | [b1](MetalKit-iOS-xcode9-beta1) **???** <br>  | [b1](MetalKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MetalKit-macOS-xcode9-beta1) **???** <br>  |
+| **Metal** | [b1](Metal-iOS-xcode9-beta1) **mandel** <br>  | [b1](Metal-tvOS-xcode9-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode9-beta1) **???** <br>  |
+| **MetalKit** | [b1](MetalKit-iOS-xcode9-beta1) **mandel** <br>  | [b1](MetalKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MetalKit-macOS-xcode9-beta1) **???** <br>  |
 | **MetalPerformanceShaders** | [b1](MetalPerformanceShaders-iOS-xcode9-beta1) **???** <br>  | [b1](MetalPerformanceShaders-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MetalPerformanceShaders-macOS-xcode9-beta1) **???** <br>  |
 | **ModelIO** | [b1](ModelIO-iOS-xcode9-beta1) **???** <br>  | [b1](ModelIO-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ModelIO-macOS-xcode9-beta1) **???** <br>  |
 | **MultipeerConnectivity** | [b1](MultipeerConnectivity-iOS-xcode9-beta1) **???** <br>  | [b1](MultipeerConnectivity-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MultipeerConnectivity-macOS-xcode9-beta1) **???** <br>  |
