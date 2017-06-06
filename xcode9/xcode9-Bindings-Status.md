@@ -91,7 +91,7 @@
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode9-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode9-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode9-beta1) **???** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode9-beta1) **???** <br>  | - | - |
-| **Ruby** | - | - | - | [b1](Ruby-macOS-xcode9-beta1) **???** <br>  |
+| ~~Ruby~~ | - | - | - | [b1](Ruby-macOS-xcode9-beta1) not bound <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode9-beta1) **???** <br>  |
 | **SceneKit** | [b1](SceneKit-iOS-xcode9-beta1) **vincent** <br>  | [b1](SceneKit-tvOS-xcode9-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode9-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode9-beta1) **???** <br>  |
 | **ScreenSaver** | - | - | - | [b1](ScreenSaver-macOS-xcode9-beta1) **???** <br>  |
