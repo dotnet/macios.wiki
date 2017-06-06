@@ -87,7 +87,7 @@
 | ~~PubSub~~ | - | - | - | [b1](PubSub-macOS-xcode9-beta1) nothing <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | ~~Python~~ | - | - | - | [b1](Python-macOS-xcode9-beta1) nothing <br>  |
-| **QTKit** | - | - | - | [b1](QTKit-macOS-xcode9-beta1) **???** <br>  |
+| ~~QTKit~~ | - | - | - | [b1](QTKit-macOS-xcode9-beta1) nothing <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode9-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode9-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode9-beta1) **???** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode9-beta1) **???** <br>  | - | - |
