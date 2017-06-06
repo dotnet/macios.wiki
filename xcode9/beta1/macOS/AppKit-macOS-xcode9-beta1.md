@@ -12015,112 +12015,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
  /* Overridden methods from NSViewController. These require a call to super if overriden by a subclass */
  - (void)viewDidLoad NS_REQUIRES_SUPER;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewItem.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSSplitViewItem.h
-     Application Kit
--    Copyright (c) 2014-2016, Apple Inc.
-+    Copyright (c) 2014-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -73,7 +73,7 @@
-  * \param viewController The view controller used to set the viewController property
-  * \return An autoreleased SplitViewItem that acts as a sidebar.
-  */
--+ (instancetype)sidebarWithViewController:(NSViewController *)viewController NS_SWIFT_NAME(init(sidebarWithViewController:)) NS_AVAILABLE_MAC(10_11);
-++ (instancetype)sidebarWithViewController:(NSViewController *)viewController NS_AVAILABLE_MAC(10_11);
- 
- /*!
-  * Creates a split view item representing a content list for the provided ViewController, akin to Mail's message list, Note's note list.
-@@ -84,7 +84,7 @@
-  * \param viewController The view controller used to set the viewController property
-  * \return An autoreleased SplitViewItem that acts as a content list.
-  */
--+ (instancetype)contentListWithViewController:(NSViewController *)viewController NS_SWIFT_NAME(init(contentListWithViewController:)) NS_AVAILABLE_MAC(10_11);
-++ (instancetype)contentListWithViewController:(NSViewController *)viewController NS_AVAILABLE_MAC(10_11);
- 
- /// The standard behavior type of the receiver. See initializers for descriptions of each behavior.
- @property (readonly) NSSplitViewItemBehavior behavior NS_AVAILABLE_MAC(10_11);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStackView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStackView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStackView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStackView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSStackView.h
-  Application Kit
-- Copyright (c) 2012-2016, Apple Inc.
-+ Copyright (c) 2012-2017, Apple Inc.
-  All rights reserved.
-  */
- 
-@@ -81,7 +81,7 @@
-  - clippingResistancePriority
-  - detachedViews
-  */
--typedef float NSStackViewVisibilityPriority NS_AVAILABLE_MAC(10_9);
-+typedef float NSStackViewVisibilityPriority _NS_TYPED_EXTENSIBLE_ENUM NS_AVAILABLE_MAC(10_9);
- 
- static const NSStackViewVisibilityPriority NSStackViewVisibilityPriorityMustHold NS_AVAILABLE_MAC(10_9) = 1000; //Maximum, default - the view will never be detached
- static const NSStackViewVisibilityPriority NSStackViewVisibilityPriorityDetachOnlyIfNecessary NS_AVAILABLE_MAC(10_9) = 900;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusBar.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusBar.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusBar.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusBar.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSStatusBar.h
-         Application Kit
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -27,7 +27,7 @@
-     NSInteger      _registeredForNote;
- }
- 
--+ (NSStatusBar*)systemStatusBar;
-+@property (class, readonly, strong) NSStatusBar *systemStatusBar;
- 
- - (NSStatusItem*)statusItemWithLength:(CGFloat)length;
- - (void)removeStatusItem:(NSStatusItem*)item;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusBarButton.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusBarButton.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusBarButton.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusBarButton.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSStatusBarButton.h
-     Application Kit
--    Copyright (c) 1997-2016, Apple Inc.
-+    Copyright (c) 1997-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSStatusItem.h
-     Application Kit
--    Copyright (c) 1997-2016, Apple Inc.
-+    Copyright (c) 1997-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -10,6 +10,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+typedef NSString * NSStatusItemAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+
- @class NSAttributedString;
- @class NSStatusBarButton;
- @class NSStatusBar;
+
 @@ -44,7 +46,7 @@
  
  /*  The status bar that the receiver is displayed in.
@@ -12128,63 +12027,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -@property (readonly, assign) NSStatusBar *statusBar;
 +@property (readonly, weak) NSStatusBar *statusBar;
  
- /*  The amount of space in the status bar that should be allocated to the receiver. \c NSVariableStatusItemLength will adjust the length to the size of the status item's contents and \c NSSquareStatusItemLength will keep the length the same as the status bar's height.
-  */
-@@ -68,7 +70,7 @@
- 
- /*  Specifies a unique name for persisting visibility information. If none is specified, one is automatically chosen. Apps with multiple status bar items should set an autosave after creation. Setting to nil resets the automatically chosen name and clears saved information.
-  */
--@property (null_resettable, copy) NSString *autosaveName NS_AVAILABLE_MAC(10_12);
-+@property (null_resettable, copy) NSStatusItemAutosaveName autosaveName NS_AVAILABLE_MAC(10_12);
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStepper.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStepper.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStepper.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStepper.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSStepper.h
-         Application Kit
--        Copyright (c) 2000-2016, Apple Inc.
-+        Copyright (c) 2000-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStepperCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStepperCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStepperCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStepperCell.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSStepperCell.h
-         Application Kit
--        Copyright (c) 2000-2016, Apple Inc.
-+        Copyright (c) 2000-2017, Apple Inc.
-         All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSStoryboard.h
-         Application Kit
--        Copyright (c) 2013-2016, Apple Inc.
-+        Copyright (c) 2013-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -9,6 +9,9 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+typedef NSString * NSStoryboardName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSStoryboardSceneIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+
- NS_CLASS_AVAILABLE_MAC(10_10)
- @interface NSStoryboard : NSObject {
- @private
+
 @@ -18,14 +21,17 @@
      };
  }
@@ -12192,201 +12039,8 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +/* The main UI storyboard for the application, specified by the "NSMainStoryboardFile" key in its Info.plist */
 +@property (class, readonly, strong, nullable) NSStoryboard *mainStoryboard NS_AVAILABLE_MAC(10_13);
 +
- /* This method instantiates a storyboard to represent the file with 'name' in the given bundle. The bundle argument is used to resolve resource references, typically to images, in the archived controllers. The bundle argument can be nil indicating that the main bundle should be used. */
--+ (instancetype)storyboardWithName:(NSString *)name bundle:(nullable NSBundle *)storyboardBundleOrNil;
-++ (instancetype)storyboardWithName:(NSStoryboardName)name bundle:(nullable NSBundle *)storyboardBundleOrNil;
- 
- /* Every storyboard may have an initial view or window controller. Each invocation of this method instantiates an instance of the initial controller. The developer chooses the initial controller in an inspector within Interface Builder. */
- - (nullable id)instantiateInitialController;
- 
- /* Controllers in Interface Builder have an optional identifier within the storyboard. That identifier is set from the inspector in Interface Builder. The identifiers are optional, meaning that the developer only has to assign an identifier to a controller if they want to be able to manually invoke this method from code. */
--- (id)instantiateControllerWithIdentifier:(NSString *)identifier;
-+- (id)instantiateControllerWithIdentifier:(NSStoryboardSceneIdentifier)identifier;
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboardSegue.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboardSegue.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboardSegue.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboardSegue.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSStoryboardSegue.h
-         Application Kit
--        Copyright (c) 2013-2016, Apple Inc.
-+        Copyright (c) 2013-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -9,6 +9,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+typedef NSString * NSStoryboardSegueIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+
- NS_CLASS_AVAILABLE_MAC(10_10)
- @interface NSStoryboardSegue : NSObject {
- @private
-@@ -20,13 +22,13 @@
- }
- 
- // Convenience constructor for returning a segue that performs a handler block in its -perform method.
--+ (instancetype)segueWithIdentifier:(NSString *)identifier source:(id)sourceController destination:(id)destinationController performHandler:(void (^)(void))performHandler;
-++ (instancetype)segueWithIdentifier:(NSStoryboardSegueIdentifier)identifier source:(id)sourceController destination:(id)destinationController performHandler:(void (^)(void))performHandler;
- 
- /* This is the designated initializer for NSStoryboardSegue. If a developer implements a NSStoryboardSegue subclass, they can override this method to perform init-time logic. When a segue starts, a new instance of NSStoryboardSegue will be created with this method, and then perform will subsequently be invoked. */
--- (instancetype)initWithIdentifier:(NSString *)identifier source:(id)sourceController destination:(id)destinationController NS_DESIGNATED_INITIALIZER;
-+- (instancetype)initWithIdentifier:(NSStoryboardSegueIdentifier)identifier source:(id)sourceController destination:(id)destinationController NS_DESIGNATED_INITIALIZER;
- 
- /* NSStoryboardSegue instances have optional identifiers that can be assigned in Interface Builder. These identifiers can be used in overrides of -[NSViewController prepareForSegue:sender:] to differentiate segues. */
--@property (nullable, readonly, copy) NSString *identifier;
-+@property (nullable, readonly, copy) NSStoryboardSegueIdentifier identifier;
- 
- /* Subclasses of NSStoryboardSegue can use this property to access the source view or window controller that is being segued away from. */
- @property (readonly, strong) id sourceController;
-@@ -49,11 +51,11 @@
- 
- /* Performs the identified Segue created from this WindowController. Throws exception if identifier is nil or not associated with the receiver.
-  */
--- (void)performSegueWithIdentifier:(NSString *)identifier sender:(nullable id)sender NS_AVAILABLE_MAC(10_10);
-+- (void)performSegueWithIdentifier:(NSStoryboardSegueIdentifier)identifier sender:(nullable id)sender NS_AVAILABLE_MAC(10_10);
- 
- /* Invoked immediately prior to initiating a segue. Return NO to prevent the segue from firing. The default implementations in NSViewController and NSWindowController return YES. This method is invoked when -performSegueWithIdentifier:sender: is used.
-  */
--- (BOOL)shouldPerformSegueWithIdentifier:(NSString *)identifier sender:(nullable id)sender NS_AVAILABLE_MAC(10_10);
-+- (BOOL)shouldPerformSegueWithIdentifier:(NSStoryboardSegueIdentifier)identifier sender:(nullable id)sender NS_AVAILABLE_MAC(10_10);
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStringDrawing.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStringDrawing.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStringDrawing.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStringDrawing.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,6 +1,6 @@
- /*
-         NSStringDrawing.h
--        Copyright (c) 1994-2015, Apple Inc.  All rights reserved.
-+        Copyright (c) 1994-2017, Apple Inc.  All rights reserved.
- */
- 
- #import <Foundation/NSString.h>
-@@ -24,17 +24,17 @@
- @property CGFloat minimumScaleFactor;
- 
- // actual scale factor used by the last drawing call where minimum scale factor was specified
--@property(readonly) CGFloat actualScaleFactor;
-+@property (readonly) CGFloat actualScaleFactor;
- 
- // bounds of the string drawn by the previous invocation of drawWithRect:options:context:
--@property(readonly) NSRect totalBounds;
-+@property (readonly) NSRect totalBounds;
- 
- @end
- 
- @interface NSString(NSStringDrawing)
--- (NSSize)sizeWithAttributes:(nullable NSDictionary<NSString *, id> *)attrs NS_AVAILABLE(10_0, 7_0);
--- (void)drawAtPoint:(NSPoint)point withAttributes:(nullable NSDictionary<NSString *, id> *)attrs NS_AVAILABLE(10_0, 7_0);
--- (void)drawInRect:(NSRect)rect withAttributes:(nullable NSDictionary<NSString *, id> *)attrs NS_AVAILABLE(10_0, 7_0);
-+- (NSSize)sizeWithAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs NS_AVAILABLE(10_0, 7_0);
-+- (void)drawAtPoint:(NSPoint)point withAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs NS_AVAILABLE(10_0, 7_0);
-+- (void)drawInRect:(NSRect)rect withAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs NS_AVAILABLE(10_0, 7_0);
- @end
- 
+
  @interface NSAttributedString(NSStringDrawing)
-@@ -57,8 +57,8 @@
- // NOTE: All of the following methods will default to drawing on a baseline, limiting drawing to a single line.
- // To correctly draw and size multi-line text, pass NSStringDrawingUsesLineFragmentOrigin in the options parameter.
- @interface NSString (NSExtendedStringDrawing)
--- (void)drawWithRect:(NSRect)rect options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSString *, id> *)attributes context:(nullable NSStringDrawingContext *)context NS_AVAILABLE(10_11, 7_0);
--- (NSRect)boundingRectWithSize:(NSSize)size options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSString *, id> *)attributes context:(nullable NSStringDrawingContext *)context NS_AVAILABLE(10_11, 7_0);
-+- (void)drawWithRect:(NSRect)rect options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attributes context:(nullable NSStringDrawingContext *)context NS_AVAILABLE(10_11, 7_0);
-+- (NSRect)boundingRectWithSize:(NSSize)size options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attributes context:(nullable NSStringDrawingContext *)context NS_AVAILABLE(10_11, 7_0);
- @end
- 
- @interface NSAttributedString (NSExtendedStringDrawing)
-@@ -69,9 +69,9 @@
- /************************ Deprecated ************************/
- // Following NSStringDrawing methods are soft deprecated starting with OS X 10.11. It will be officially deprecated in a future release. Use corresponding API with NSStringDrawingContext instead
- @interface NSString (NSStringDrawingDeprecated)
--- (void)drawWithRect:(NSRect)rect options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSString *, id> *)attributes; // Use -drawWithRect:options:attributes:context: instead
-+- (void)drawWithRect:(NSRect)rect options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attributes; // Use -drawWithRect:options:attributes:context: instead
- 
--- (NSRect)boundingRectWithSize:(NSSize)size options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSString *, id> *)attributes; // Use -boundingRectWithSize:options:attributes:context: instead
-+- (NSRect)boundingRectWithSize:(NSSize)size options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attributes; // Use -boundingRectWithSize:options:attributes:context: instead
- @end
- 
- @interface NSAttributedString (NSStringDrawingDeprecated)
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabView.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSTabView.h
-         Application Kit
--        Copyright (c) 2000-2016, Apple Inc.
-+        Copyright (c) 2000-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -9,13 +9,14 @@
- #import <AppKit/NSView.h>
- #import <AppKit/NSCell.h>
- #import <AppKit/NSLayoutConstraint.h>
-+#import <AppKit/NSApplication.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSFont, NSTabViewItem;
- @protocol NSTabViewDelegate;
- 
--#define NSAppKitVersionNumberWithDirectionalTabs 631.0
-+static const NSAppKitVersion NSAppKitVersionNumberWithDirectionalTabs = 631.0;
- 
- // Use tabPosition and tabViewBorderType instead
- typedef NS_ENUM(NSUInteger, NSTabViewType) {
-@@ -47,30 +48,30 @@
- @private
-     	/* Persistent properties */
-     
--    id	_tabViewItems;                          	// array of NSTabViewItem
--    NSTabViewItem	*_selectedTabViewItem;		// nil only if _tabViewItems is empty
--    NSFont		*_font;				// font use to display the tab label
-+    id                           _tabViewItems;                 // array of NSTabViewItem
-+    NSTabViewItem	        *_selectedTabViewItem;		// nil only if _tabViewItems is empty
-+    NSFont		        *_font;				// font use to display the tab label
-     struct __NSTabViewTypeFlags {
-         unsigned int tabViewBorderType:3;
-         unsigned int tabPosition:5;
-         unsigned int reserved:24;
-     } _typeFlags;
--    BOOL		_allowTruncatedLabels;
--    id                  _delegate;
-+    BOOL		         _allowTruncatedLabels;
-+    __weak id<NSTabViewDelegate> _delegate;
- 
-     	/* Non-Persistent properties */
- 
--    BOOL		_tabViewUnusedBOOL1 __unused;
-+    BOOL		         _tabViewUnusedBOOL1 __unused;
-     
--    BOOL		_drawsBackground;		// YES if we draw the background when borderless
--    NSTabViewItem	*_pressedTabViewItem;		// using during tracking
--    NSInteger		_endTabWidth;			// Width of the end tab. It depends on the font used.
--    NSInteger		_maxOverlap;			// Maximum tab overlap. Function of _enTabWidth
--    CGFloat		_tabHeight;			// Cache height of tabs
--    NSTabViewItem	*_tabViewItemWithKeyView;	// the tabViewItem with the keyView "outline"
--    NSView 		*_originalNextKeyView;		// Original nextKeyView of the tabView. Needed to restore the keyViewLoop.
-+    BOOL		         _drawsBackground;		// YES if we draw the background when borderless
-+    NSTabViewItem	        *_pressedTabViewItem;		// using during tracking
-+    NSInteger		         _endTabWidth;			// Width of the end tab. It depends on the font used.
-+    NSInteger		         _maxOverlap;			// Maximum tab overlap. Function of _enTabWidth
-+    CGFloat		         _tabHeight;			// Cache height of tabs
-+    NSTabViewItem	        *_tabViewItemWithKeyView;	// the tabViewItem with the keyView "outline"
-+    NSView 		        *_originalNextKeyView;		// Original nextKeyView of the tabView. Needed to restore the keyViewLoop.
- #if __LP64__
--    NSLayoutConstraint  *_tabViewMinimumSizeConstraint; // Width constraint for the tab view based on its minimum size
-+    NSLayoutConstraint          *_tabViewMinimumSizeConstraint; // Width constraint for the tab view based on its minimum size
- #endif
-     
-     struct __NSTabViewDelegateRespondTo {
 @@ -135,7 +136,7 @@
  
  	/* Delegate */
@@ -12396,73 +12050,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  	/* Hit testing */
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabViewController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabViewController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabViewController.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabViewController.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTabViewController.h
-     Application Kit
--    Copyright (c) 2014-2016, Apple Inc.
-+    Copyright (c) 2014-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -103,14 +103,14 @@
- 
- /* Implemented methods from NSToolbarDelegate. These require a call to super if overriden by a subclass. */
- /* NSTabViewController will create a toolbar item for each of its tabViewItems. The toolbar item's identifier will be the same as the tab view item's; similarly, the toolbar item's label, image, and toolTip are bound to those of the corresponding tab view item. */
--- (nullable NSToolbarItem *)toolbar:(NSToolbar *)toolbar itemForItemIdentifier:(NSString *)itemIdentifier willBeInsertedIntoToolbar:(BOOL)flag NS_REQUIRES_SUPER;
-+- (nullable NSToolbarItem *)toolbar:(NSToolbar *)toolbar itemForItemIdentifier:(NSToolbarItemIdentifier)itemIdentifier willBeInsertedIntoToolbar:(BOOL)flag NS_REQUIRES_SUPER;
- 
- /* NSTabViewController returns the identifiers for the toolbar items corresponding to its tabViewItems. Overriding these allows additional items to be added to the toolbar. For example, adding NSToolbarFlexibleSpaceItemIdentifier to the beginning and end will center the TabViewController's toolbar items. If a subclass adds custom identifiers, -toolbar:itemForItemIdentifier:willBeInsertedIntoToolbar: must be overridden to return a toolbar item for that identifer. */
--- (NSArray<NSString *> *)toolbarDefaultItemIdentifiers:(NSToolbar *)toolbar NS_REQUIRES_SUPER;
--- (NSArray<NSString *> *)toolbarAllowedItemIdentifiers:(NSToolbar *)toolbar NS_REQUIRES_SUPER;
-+- (NSArray<NSToolbarItemIdentifier> *)toolbarDefaultItemIdentifiers:(NSToolbar *)toolbar NS_REQUIRES_SUPER;
-+- (NSArray<NSToolbarItemIdentifier> *)toolbarAllowedItemIdentifiers:(NSToolbar *)toolbar NS_REQUIRES_SUPER;
- 
- /* NSTabViewController returns all toolbar item identifiers corresponding to its tabViewItems. */
--- (NSArray<NSString *> *)toolbarSelectableItemIdentifiers:(NSToolbar *)toolbar NS_REQUIRES_SUPER;
-+- (NSArray<NSToolbarItemIdentifier> *)toolbarSelectableItemIdentifiers:(NSToolbar *)toolbar NS_REQUIRES_SUPER;
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabViewItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabViewItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabViewItem.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabViewItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTabViewItem.h
-     Application Kit
--    Copyright (c) 2000-2016, Apple Inc.
-+    Copyright (c) 2000-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -25,7 +25,7 @@
-     id			_identifier;
-     NSString		*__label;			// the label
-     NSView		*_view;				// view to be displayed
--    NSView		*__initialFirstResponder;	// initial first responder for that view
-+    __weak NSView	*__initialFirstResponder;	// initial first responder for that view
-     NSColor		*__color;			// the color of the tab. By default [NSColor controlColor]
-     NSTabView		*_tabView;			// back pointer to the tabView. Could be nil.
- 
-@@ -64,6 +64,7 @@
- /// Get and set the image for this tab view item. The image may only be used in certain tab view styles and options.  The default value is nil.
- @property (nullable, strong) NSImage *image NS_AVAILABLE_MAC(10_10);
- @property (nullable, strong) NSView *view;
-+
- /*! The view controller wrapped by the tab view item. This property must be set if the tab view item will be added to an NSTabViewController, but can also be used if the tab view item is added to an NSTabView. 
-  * If this is set, the tab view item will forward \c -view calls onto the viewController. Setting a viewController will also set the following properties on the tab view item: \c -identifier from the address of the viewController, \c -label from the viewController's title, and \c -image based on the classname as the view controller.
-  * An image named "ViewControllerClassName-TabViewItem" will be searched for first, followed by "ViewControllerClassName". It will search first using +[NSImage imageNamed:], then in \c viewController.nibBundle, and lastly in the bundle containing the view controller's class.
 @@ -71,13 +72,10 @@
   */
  @property (nullable, strong) NSViewController *viewController NS_AVAILABLE_MAC(10_10);
  
--
--
--
  @property (readonly) NSTabState tabState;
  @property (nullable, readonly) NSTabView *tabView;
  
@@ -12471,49 +12062,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* The following methods provide support for tooltips on the tabs a tab view.  The default behavior is to use the label as a tooltip if the label is truncated due to insufficient space; this automatic tooltip is never returned by the toolTip method.  If you explicitly set a non-nil tooltip, this default behavior is suppressed, and the given tooltip will be used whether or not the label is truncated.
  */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableCellView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableCellView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableCellView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableCellView.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTableCellView.h
-     Application Kit
--    Copyright (c) 2009-2016, Apple Inc.
-+    Copyright (c) 2009-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableColumn.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableColumn.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableColumn.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableColumn.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTableColumn.h
-     Application Kit
--    Copyright (c) 1995-2016, Apple Inc.
-+    Copyright (c) 1995-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -27,7 +27,7 @@
-     CGFloat	_width;
-     CGFloat	_minWidth;
-     CGFloat	_maxWidth;
--    NSTableView *_tableView;
-+    __weak NSTableView *_tableView;
-     NSCell	*_headerCell;
-     NSCell	*_dataCell;
-     struct __colFlags {
-@@ -45,14 +45,14 @@
- 
- /* Designated initializer for NSTableColumns. Prior to 10.7, the parameter type was 'id', but it is now an 'NSString *'. See also -setIdentifier: and -identifier, and NSUserInterfaceItemIdentification.
-  */
--- (instancetype)initWithIdentifier:(NSString *)identifier NS_DESIGNATED_INITIALIZER;
-+- (instancetype)initWithIdentifier:(NSUserInterfaceItemIdentifier)identifier NS_DESIGNATED_INITIALIZER;
- - (instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- /* Gets and sets the string identifier associated with the NSTableColumn. 'identifier' will be copied. Prior to 10.7, the type was 'id', but was changed to 'NSString *' for NSUserInterfaceItemIdentification.
-  */
 -@property (copy) NSString *identifier;
 +@property (copy) NSUserInterfaceItemIdentifier identifier;
  
@@ -12522,142 +12074,18 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* Gets and sets the current width of the NSTableColumn. The default for is 100.0. Calling setWidth: with a width that is less than the minWidth or larger than the maxWidth will automatically be constrained to minWidth or maxWidth as appropriate.
   */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderCell.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSTableHeaderCell.h
-         Application Kit
--        Copyright (c) 1995-2016, Apple Inc.
-+        Copyright (c) 1995-2017, Apple Inc.
-         All rights reserved.
- */
- #import <AppKit/NSTextFieldCell.h>
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderView.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderView.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTableHeaderView.h
-     Application Kit
--    Copyright (c) 1995-2016, Apple Inc.
-+    Copyright (c) 1995-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -16,7 +16,7 @@
- 
- @interface NSTableHeaderView : NSView {
-     /* All instance variables are private */ 
--    NSTableView	*_tableView;
-+    __weak NSTableView *_tableView;
-     NSInteger _resizedColumn;
-     NSInteger _draggedColumn;
-     NSInteger _pressedColumn;
+
 @@ -35,7 +35,7 @@
      id _viewDataX;
  }
  
 -@property (nullable, assign) NSTableView *tableView;
 +@property (nullable, weak) NSTableView *tableView;
- 
- // Returns -1 if there is no column being dragged
- @property (readonly) NSInteger draggedColumn;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableRowView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableRowView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableRowView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableRowView.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTableRowView.h
-     Application Kit
--    Copyright (c) 2008-2016, Apple Inc.
-+    Copyright (c) 2008-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -15,6 +15,8 @@
-  */
- NS_ASSUME_NONNULL_BEGIN
- 
-+@class NSLayoutConstraint;
-+
- NS_CLASS_AVAILABLE(10_7, NA)
- @interface NSTableRowView : NSView <NSAccessibilityRow> {
- @private
-@@ -27,7 +29,7 @@
-     CGFloat _dropOperationIndentation;
- 
-     NSColor *_backgroundColor;
--    CGFloat _selectionAlpha;
-+    NSMutableDictionary<NSNumber *, NSArray<NSLayoutConstraint *> *> *_columnConstraints;
- 
-     unsigned int _targetForDropOperation:1;
-     unsigned int _groupRowStyle:2;
-@@ -49,8 +51,11 @@
-     unsigned int _checkingFontRefColor:1;
-     unsigned int _forDeletion:1;
-     unsigned int _emphasizedForDropOperation:1;
-+    unsigned int _keyViewLoopIsDirty:1;
-+    unsigned int _hasSelectionAlpha:1;
-+    unsigned int _hasLayoutChangedListener:1;
- #if !__LP64__    
--    unsigned int _reserved2:7;
-+    unsigned int _reserved2:4 __unused;
- #endif
- }
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTableView.h
-     Application Kit
--    Copyright (c) 1995-2016, Apple Inc.
-+    Copyright (c) 1995-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -158,6 +158,8 @@
-     NSTableRowActionEdgeTrailing, // Action buttons that appear on the trailing (or right) edge of an NSTableRowView
- } NS_ENUM_AVAILABLE_MAC(10_11);
- 
-+typedef NSString * NSTableViewAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+
- @interface NSTableView : NSControl <NSUserInterfaceValidations, NSTextViewDelegate, NSDraggingSource, NSAccessibilityTable>
- {
-     /* All instance variables are private */
-@@ -181,12 +183,12 @@
-     NSColor             *_gridColor;
-     id                  _rowDataX;
-     id                  _reserved3;
--    SEL                 _reserved4;
-+    NSIndexSet          *_oldSelection;
-     SEL                 _doubleAction;
-     NSRect              _rectOfLastColumn;
-     NSInteger           _lastCachedRectColumn;
--    NSRect              _rectOfLastRow NS_DEPRECATED_MAC(10_0, 10_7); // UNUSED and will be removed
--    NSInteger           _lastCachedRectRow NS_DEPRECATED_MAC(10_0, 10_7); // UNUSED and will be removed
-+    NSRect              _unused2;
-+    NSInteger           _unused3;
-     _TvFlags            _tvFlags;
-     id                  _reserved;
- }
-@@ -286,11 +288,11 @@
- 
- /* Returns the first index of the NSTableColumn instance with the -identifier that isEqual to 'identifier'. Returns -1 if 'identifier' can not be found. In 10.7, the identifier was changed from NSString to id.
-  */
--- (NSInteger)columnWithIdentifier:(NSString *)identifier;
-+- (NSInteger)columnWithIdentifier:(NSUserInterfaceItemIdentifier)identifier;
- 
- /* Returns the first NSTableColumn instance with the -identifier that isEqual to 'identifier'. Returns nil if 'identifier' can not be found. In 10.7, the identifier was changed from NSString to id.
-  */
--- (nullable NSTableColumn *)tableColumnWithIdentifier:(NSString *)identifier;
-+- (nullable NSTableColumn *)tableColumnWithIdentifier:(NSUserInterfaceItemIdentifier)identifier;
- 
- /* Causes the table to tile in size appropriate for the content. This method will be called automatically when necessary, and generally does not need to be called.
-  */
+
 @@ -340,7 +342,7 @@
  
  /* Support for highlightable column header, for use with row selection.
@@ -12667,38 +12095,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  #pragma mark -
  #pragma mark ***** Drag and Drop *****
-@@ -460,7 +462,7 @@
- /*
-  * Persistence methods
-  */
--@property (nullable, copy) NSString *autosaveName;
-+@property (nullable, copy) NSTableViewAutosaveName autosaveName;
- 
- /* On Mac OS 10.4 and higher, the NSTableColumn width and location is saved. On Mac OS 10.5 and higher, the NSTableColumn 'isHidden' state is also saved. The 'autosaveName' must be set for 'autosaveTableColumns' to take effect.
- */
-@@ -519,7 +521,7 @@
- 
- /* View Based TableView: Returns an autoreleased view with a particular 'identifier'. Typically the 'identifier' is associated with a particular "cell view" in IB. The TableView will automatically instantiate the embedded view with the provided owner. This method will typically be called by the delegate in -viewForTableColumn:row:, but it can also be overridden to provide custom views for a particular 'identifier'. This method may also return a reused view with the same 'identifier' that was no longer available on screen. 'identifier' can not be nil. Note that 'owner' will get an 'awakeFromNib:' call each time the object is instantiated.
-  */ 
--- (nullable __kindof NSView *)makeViewWithIdentifier:(NSString *)identifier owner:(nullable id)owner NS_AVAILABLE_MAC(10_7);
-+- (nullable __kindof NSView *)makeViewWithIdentifier:(NSUserInterfaceItemIdentifier)identifier owner:(nullable id)owner NS_AVAILABLE_MAC(10_7);
- 
- /* Enumerates all available NSTableRowViews. This includes all views in the -visibleRect, however, it may also include ones that are "in flight" due to animations or other various attributes of the table.
-  */
-@@ -587,11 +589,11 @@
- 
- /* View Based TableView: Registers (or associates) the 'nib' with 'identifier' so the table can instantiate views from it when a view with 'identifier' is requested. Generally, this means one calls -makeViewWithIdentifier:'identifier' owner:, and there was no NIB created at design time for this particular table view that could be found. This allows dynamic loading of nibs that can be associated with the table. To remove a previously associated NIB for a given identifier, pass in 'nil' for the nib value.
-  */
--- (void)registerNib:(nullable NSNib *)nib forIdentifier:(NSString *)identifier NS_AVAILABLE_MAC(10_8);
-+- (void)registerNib:(nullable NSNib *)nib forIdentifier:(NSUserInterfaceItemIdentifier)identifier NS_AVAILABLE_MAC(10_8);
- 
- /* View Based TableView: Returns a dictionary of all registered nibs. The keys are the identifier, and the value is the NSNib that is registered.
-  */
--@property (nullable, readonly, copy) NSDictionary<NSString *, NSNib *> *registeredNibsByIdentifier NS_AVAILABLE_MAC(10_8);
-+@property (nullable, readonly, copy) NSDictionary<NSUserInterfaceItemIdentifier, NSNib *> *registeredNibsByIdentifier NS_AVAILABLE_MAC(10_8);
- 
- /* View Based TableView: The subclass can implement this method to be alerted when a new 'rowView' has been added to the table. At this point, the subclass can choose to add in extra views, or modify any properties on 'rowView'. Be sure to call 'super'.
-  */
 @@ -609,6 +611,11 @@
   */
  @property NSUserInterfaceLayoutDirection userInterfaceLayoutDirection; // NS_AVAILABLE_MAC(10_12);
@@ -12711,65 +12107,13 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @end
  
  #pragma mark -
-@@ -652,7 +659,7 @@
- - (BOOL)tableView:(NSTableView *)tableView shouldEditTableColumn:(nullable NSTableColumn *)tableColumn row:(NSInteger)row;
- 
- /* Optional - Tool Tip Support
-- When the user pauses over a cell, the value returned from this method will be displayed in a tooltip.  'point' represents the current mouse location in view coordinates.  If you don't want a tooltip at that location, return nil or the empty string.  On entry, 'rect' represents the proposed active area of the tooltip.  By default, rect is computed as [cell drawingRectForBounds:cellFrame].  To control the default active area, you can modify the 'rect' parameter.
-+ When the user pauses over a cell, the value returned from this method will be displayed in a tooltip.  'point' represents the current mouse location in view coordinates.  If you don't want a tooltip at that location, return an empty string.  On entry, 'rect' represents the proposed active area of the tooltip.  By default, rect is computed as [cell drawingRectForBounds:cellFrame].  To control the default active area, you can modify the 'rect' parameter.
-  */
- - (NSString *)tableView:(NSTableView *)tableView toolTipForCell:(NSCell *)cell rect:(NSRectPointer)rect tableColumn:(nullable NSTableColumn *)tableColumn row:(NSInteger)row mouseLocation:(NSPoint)mouseLocation;
- 
-@@ -755,7 +762,7 @@
- APPKIT_EXTERN NSNotificationName NSTableViewSelectionIsChangingNotification;
- 
- // The NSTableViewRowViewKey is the key that View Based TableView uses to identify the NIB containing the template row view. You can specify a custom row view (without any code) by associating this key with the appropriate NIB name in IB.
--APPKIT_EXTERN NSString * const NSTableViewRowViewKey NS_AVAILABLE_MAC(10_7); // @"NSTableViewRowViewKey"
-+APPKIT_EXTERN NSUserInterfaceItemIdentifier const NSTableViewRowViewKey NS_AVAILABLE_MAC(10_7); // @"NSTableViewRowViewKey"
- 
- #pragma mark -
- 
-@@ -767,7 +774,7 @@
- 
- - (NSInteger)numberOfRowsInTableView:(NSTableView *)tableView;
- 
--/* This method is required for the "Cell Based" TableView, and is optional for the "View Based" TableView. If implemented in the latter case, the value will be set to the view at a given row/column if the view responds to -setObjectValue: (such as NSControl and NSTableCellView).
-+/* This method is required for the "Cell Based" TableView, and is optional for the "View Based" TableView. If implemented in the latter case, the value will be set to the view at a given row/column if the view responds to -setObjectValue: (such as NSControl and NSTableCellView). Note that NSTableCellView does not actually display the objectValue, and its value is to be used for bindings. See NSTableCellView.h for more information.
-  */
- - (nullable id)tableView:(NSTableView *)tableView objectValueForTableColumn:(nullable NSTableColumn *)tableColumn row:(NSInteger)row;
- 
+
 @@ -813,7 +820,7 @@
  
  /* Dragging Destination Support - NSTableView data source objects can support file promised drags by adding NSFilesPromisePboardType to the pasteboard in tableView:writeRowsWithIndexes:toPasteboard:.  NSTableView implements -namesOfPromisedFilesDroppedAtDestination: to return the results of this data source method.  This method should returns an array of filenames for the created files (filenames only, not full paths).  The URL represents the drop location.  For more information on file promise dragging, see documentation on the NSDraggingSource protocol and -namesOfPromisedFilesDroppedAtDestination:.
  */
 -- (NSArray<NSString *> *)tableView:(NSTableView *)tableView namesOfPromisedFilesDroppedAtDestination:(NSURL *)dropDestination forDraggedRowsWithIndexes:(NSIndexSet *)indexSet;
 +- (NSArray<NSString *> *)tableView:(NSTableView *)tableView namesOfPromisedFilesDroppedAtDestination:(NSURL *)dropDestination forDraggedRowsWithIndexes:(NSIndexSet *)indexSet NS_DEPRECATED_MAC(10_0, 10_13, "Use NSFilePromiseReceiver objects instead");
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableViewRowAction.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableViewRowAction.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableViewRowAction.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableViewRowAction.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTableViewRowAction.h
-     Application Kit
--    Copyright (c) 2014-2016, Apple Inc.
-+    Copyright (c) 2014-2017, Apple Inc.
-     All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSText.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
  
 @@ -50,18 +50,17 @@
  
@@ -12836,124 +12180,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +    NSOtherTextMovement = 0
 +};
 +
- /* Additional values to be added to NSWritingDirectionLeftToRight or NSWritingDirectionRightToLeft, when used with NSWritingDirectionAttributeName */
- enum {
-     NSTextWritingDirectionEmbedding NS_DEPRECATED_MAC(10_0, 10_11, "Use NSWritingDirectionEmbedding instead")     = (0 << 1),
-     NSTextWritingDirectionOverride NS_DEPRECATED_MAC(10_0, 10_11, "Use NSWritingDirectionOverride instead")      = (1 << 1)
- };
- 
--static const NSTextAlignment NSLeftTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentLeft", macosx(10.0, 10.12))  = NSTextAlignmentLeft;
--static const NSTextAlignment NSRightTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentRight", macosx(10.0, 10.12))  = NSTextAlignmentRight;
--static const NSTextAlignment NSCenterTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentCenter", macosx(10.0, 10.12))  = NSTextAlignmentCenter;
--static const NSTextAlignment NSJustifiedTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentJustified", macosx(10.0, 10.12))  = NSTextAlignmentJustified;
--static const NSTextAlignment NSNaturalTextAlignment API_DEPRECATED_WITH_REPLACEMENT("NSTextAlignmentNatural", macosx(10.0, 10.12))  = NSTextAlignmentNatural;
-+static const NSTextAlignment NSLeftTextAlignment NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSTextAlignmentLeft", 10.0, 10.12)  = NSTextAlignmentLeft;
-+static const NSTextAlignment NSRightTextAlignment NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSTextAlignmentRight", 10.0, 10.12)  = NSTextAlignmentRight;
-+static const NSTextAlignment NSCenterTextAlignment NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSTextAlignmentCenter", 10.0, 10.12)  = NSTextAlignmentCenter;
-+static const NSTextAlignment NSJustifiedTextAlignment NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSTextAlignmentJustified", 10.0, 10.12)  = NSTextAlignmentJustified;
-+static const NSTextAlignment NSNaturalTextAlignment NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSTextAlignmentNatural", 10.0, 10.12)  = NSTextAlignmentNatural;
- 
- NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAlternatives.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAlternatives.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAlternatives.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAlternatives.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSTextAlternatives.h
- 	Application Kit
--	Copyright (c) 2011-2016, Apple Inc.
-+	Copyright (c) 2011-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,6 +1,6 @@
- /*
-         NSTextAttachment.h
--        Copyright (c) 1994-2015, Apple Inc.
-+        Copyright (c) 1994-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -61,13 +61,13 @@
- /**************************** Content properties ****************************/
- 
- // These two properties define the contents for the text attachment.  Modifying these properties have a side effect of invalidating -image and -fileWrapper properties. -fileType is an UTI describing the format for -contents.
--@property(nullable, copy) NSData *contents NS_AVAILABLE(10_11, 7_0);
--@property(nullable, copy) NSString *fileType NS_AVAILABLE(10_11, 7_0);
-+@property (nullable, copy) NSData *contents NS_AVAILABLE(10_11, 7_0);
-+@property (nullable, copy) NSString *fileType NS_AVAILABLE(10_11, 7_0);
- 
- /**************************** Rendering/layout properties ****************************/
- 
- // Image representing the text attachment contents. Modifying this property invalidates -contents, -fileType, and -FileWrapper properties.
--@property(nullable, strong) NSImage *image NS_AVAILABLE(10_11, 7_0);
-+@property (nullable, strong) NSImage *image NS_AVAILABLE(10_11, 7_0);
- 
- // Defines the layout bounds of the receiver's graphical representation in the text coordinate system.  The origin is at the glyph location on the text baseline.  The default value is CGRectZero.
- @property NSRect bounds NS_AVAILABLE(10_11, 7_0);
-@@ -76,7 +76,7 @@
- /**************************** Non-image contents properties ****************************/
- 
- // Optionally, NSTextAttachment can be associated with a file wrapper. Modifying this property has a side effect of invalidating -image, -contents, and fileType properties.
--@property(nullable, strong) NSFileWrapper *fileWrapper;
-+@property (nullable, strong) NSFileWrapper *fileWrapper;
- 
- // The cell which handles user interaction. By default an instance of NSTextAttachmentCell is used.
- @property (nullable, strong) id <NSTextAttachmentCell> attachmentCell;
-@@ -102,7 +102,7 @@
- - (BOOL)trackMouse:(NSEvent *)theEvent inRect:(NSRect)cellFrame ofView:(nullable NSView *)controlView untilMouseUp:(BOOL)flag;
- - (NSSize)cellSize;
- - (NSPoint)cellBaselineOffset;
--@property(nullable, assign) NSTextAttachment *attachment;
-+@property (nullable, assign) NSTextAttachment *attachment;
- 
- // Sophisticated cells should implement these in addition to the simpler methods, above.  The class NSTextAttachmentCell implements them to simply call the simpler methods; more complex conformers should implement the simpler methods to call these.
- - (void)drawWithFrame:(NSRect)cellFrame inView:(nullable NSView *)controlView characterIndex:(NSUInteger)charIndex;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContainer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContainer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContainer.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContainer.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSTextContainer.h
-         Application Kit
--        Copyright (c) 1994-2015, Apple Inc.
-+        Copyright (c) 1994-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -43,7 +43,7 @@
- 
- // Accessor for the NSLayoutManager object owning the receiver.
- // Avoid assigning a layout manager directly through this property.  Adding a text container to a layout manager through -[NSLayoutManager addTextContainer:] will use the property for assigning the new layout manager.
--@property(nullable, assign) NSLayoutManager *layoutManager;
-+@property (nullable, assign) NSLayoutManager *layoutManager;
- 
- // This method should be used instead of the primitive -setLayoutManager: if you need to replace a container's layoutManager with a new one leaving the rest of the web intact.  All the NSTextContainers on the old NSLayoutManager get transferred to the new one.  This method deals with all the work of making sure the containers don't get deallocated and removing the old layoutManager from the text storage and replacing it with the new one.
- - (void)replaceLayoutManager:(NSLayoutManager *)newLayoutManager NS_AVAILABLE(10_0, 9_0);
-@@ -55,7 +55,7 @@
- @property NSSize size NS_AVAILABLE(10_11, 7_0);
- 
- // Default value : empty array  An array of NSBezierPath representing the exclusion paths inside the receiver's bounding rect.
--@property(copy) NSArray<NSBezierPath *> *exclusionPaths NS_AVAILABLE(10_11, 7_0);
-+@property (copy) NSArray<NSBezierPath *> *exclusionPaths NS_AVAILABLE(10_11, 7_0);
- 
- // Default value: NSLineBreakByWordWrapping  The line break mode defines the behavior of the last line inside the text container.
- @property NSLineBreakMode lineBreakMode NS_AVAILABLE(10_11, 7_0);
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextField.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextField.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextField.h	2016-11-28 23:51:07.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextField.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSTextField.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
 @@ -31,7 +31,7 @@
  @property (getter=isEditable) BOOL editable;
  @property (getter=isSelectable) BOOL selectable;
@@ -12963,136 +12193,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (BOOL)textShouldBeginEditing:(NSText *)textObject;
  - (BOOL)textShouldEndEditing:(NSText *)textObject;
  - (void)textDidBeginEditing:(NSNotification *)notification;
-@@ -55,7 +55,7 @@
- 
- @end
- 
--#pragma mark NSTextField Touch Bar Item Properties
-+#pragma mark NSTextField NSTouchBar Properties
- @interface NSTextField (NSTouchBar)
- 
- @property (getter=isAutomaticTextCompletionEnabled) BOOL automaticTextCompletionEnabled NS_AVAILABLE_MAC(10_12_2);
-@@ -70,14 +70,14 @@
-  @param stringValue The title text to display in the field.
-  @return An initialized text field object.
-  */
--+ (instancetype)labelWithString:(NSString *)stringValue NS_SWIFT_NAME(init(labelWithString:)) NS_AVAILABLE_MAC(10_12);
-++ (instancetype)labelWithString:(NSString *)stringValue NS_AVAILABLE_MAC(10_12);
- 
- /*!
-  Creates a wrapping, non-editable, selectable text field that displays text in the default system font.
-  @param stringValue The title text to display in the field.
-  @return An initialized text field object.
-  */
--+ (instancetype)wrappingLabelWithString:(NSString *)stringValue NS_SWIFT_NAME(init(wrappingLabelWithString:)) NS_AVAILABLE_MAC(10_12);
-++ (instancetype)wrappingLabelWithString:(NSString *)stringValue NS_AVAILABLE_MAC(10_12);
- 
- /*!
-  Creates a non-editable, non-selectable text field that displays attributed text.
-@@ -85,14 +85,14 @@
-  @param attributedStringValue The attributed string to display in the field.
-  @return An initialized text field object.
-  */
--+ (instancetype)labelWithAttributedString:(NSAttributedString *)attributedStringValue NS_SWIFT_NAME(init(labelWithAttributedString:)) NS_AVAILABLE_MAC(10_12);
-++ (instancetype)labelWithAttributedString:(NSAttributedString *)attributedStringValue NS_AVAILABLE_MAC(10_12);
- 
- /*!
-  Creates a non-wrapping editable text field.
-- @param stringValue The initial contents of the text field, or nil for an initially empty text field.
-+ @param stringValue The initial contents of the text field, or empty string for an initially empty text field.
-  @return An initialized text field object.
-  */
--+ (instancetype)textFieldWithString:(nullable NSString *)stringValue NS_AVAILABLE_MAC(10_12);
-++ (instancetype)textFieldWithString:(NSString *)stringValue NS_AVAILABLE_MAC(10_12);
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFieldCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFieldCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFieldCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFieldCell.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSTextFieldCell.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFinder.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFinder.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFinder.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFinder.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSTextFinder.h
-         Application Kit
--        Copyright (c) 2003-2016, Apple Inc.
-+        Copyright (c) 2003-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -36,8 +36,9 @@
- 
- /* Values for communicating NSTextFinder search options via pasteboard. Use the NSPasteboardTypeTextFinderOptions type.
- */
--APPKIT_EXTERN NSString * const NSTextFinderCaseInsensitiveKey NS_AVAILABLE_MAC(10_7);       // BOOL
--APPKIT_EXTERN NSString * const NSTextFinderMatchingTypeKey NS_AVAILABLE_MAC(10_7);          // NSNumber containing NSTextFinderMatchingType
-+typedef NSString * NSPasteboardTypeTextFinderOptionKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSPasteboardTypeTextFinderOptionKey const NSTextFinderCaseInsensitiveKey NS_AVAILABLE_MAC(10_7);       // BOOL
-+APPKIT_EXTERN NSPasteboardTypeTextFinderOptionKey const NSTextFinderMatchingTypeKey NS_AVAILABLE_MAC(10_7);          // NSNumber containing NSTextFinderMatchingType
- 
- typedef NS_ENUM(NSInteger, NSTextFinderMatchingType) {
-     NSTextFinderMatchingTypeContains = 0,
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputClient.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputClient.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputClient.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputClient.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSTextInputClient.h
- 	Application Kit
--	Copyright (c) 2006-2016, Apple Inc.
-+	Copyright (c) 2006-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
-@@ -9,6 +9,7 @@
- #import <Foundation/NSArray.h>
- #import <Foundation/NSRange.h>
- #import <Foundation/NSGeometry.h>
-+#import <Foundation/NSAttributedString.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -50,7 +51,7 @@
- 
- /* Returns an array of attribute names recognized by the receiver.
- */
--- (NSArray<NSString *> *)validAttributesForMarkedText;
-+- (NSArray<NSAttributedStringKey> *)validAttributesForMarkedText;
- 
- /* Returns the first logical rectangular area for range. The return value is in the screen coordinate. The size value can be negative if the text flows to the left. If non-NULL, actuallRange contains the character range corresponding to the returned area.
- */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputContext.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputContext.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputContext.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputContext.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSTextInputContext.h
- 	Application Kit
--	Copyright (c) 2008-2016, Apple Inc.
-+	Copyright (c) 2008-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -14,6 +14,8 @@
- 
- @class NSEvent;
- 
-+typedef NSString * NSTextInputSourceIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+
- NS_CLASS_AVAILABLE(10_6, NA)
- @interface NSTextInputContext : NSObject {
- @private
+
 @@ -59,7 +61,7 @@
  
  /* The current activated text input context object. The Cocoa Text Input system communicates primarily with the client of the activated input context via the NSTextInputClient protocol.
@@ -13100,49 +12204,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -+ (nullable NSTextInputContext *)currentInputContext;
 +@property (class, readonly, nullable, strong) NSTextInputContext *currentInputContext;
  
- /* The designated initializer.
-  */
-@@ -106,17 +108,17 @@
- 
- /* The array of keyboard text input source identifier strings available to the receiver.
-  */
--@property(nullable, readonly) NSArray<NSString *> *keyboardInputSources;
-+@property(nullable, readonly) NSArray<NSTextInputSourceIdentifier> *keyboardInputSources;
- 
- /* The identifier string for the selected keyboard text input source.
-  */
--@property(nullable, copy) NSString *selectedKeyboardInputSource;
-+@property(nullable, copy) NSTextInputSourceIdentifier selectedKeyboardInputSource;
- 
- 
- /**** Text Input source attributes ****/
- /* Returns the display name for inputSourceIdentifier.
-  */
--+ (nullable NSString *)localizedNameForInputSource:(NSString *)inputSourceIdentifier;
-++ (nullable NSString *)localizedNameForInputSource:(NSTextInputSourceIdentifier)inputSourceIdentifier;
- @end
- 
  /**** Notifications ****/
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,16 +1,35 @@
- /*
--        NSTextList.h
--        Copyright (c) 2004-2016, Apple Inc.
--        All rights reserved.
-+    NSTextList.h
-+    Copyright (c) 2004-2017, Apple Inc.
-+    All rights reserved.
- 
--        Class to represent text lists.
-+    Class to represent text lists.
- */
- 
- #import <Foundation/NSObject.h>
--
-+#import <AppKit/AppKitDefines.h>
- 
+
  NS_ASSUME_NONNULL_BEGIN
  
 +typedef NSString * NSTextListMarkerFormat NS_EXTENSIBLE_STRING_ENUM;
@@ -13164,177 +12230,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +APPKIT_EXTERN NSTextListMarkerFormat const NSTextListMarkerUppercaseRoman NS_AVAILABLE_MAC(10_13);
 +APPKIT_EXTERN NSTextListMarkerFormat const NSTextListMarkerDecimal NS_AVAILABLE_MAC(10_13);
 +
- typedef NS_OPTIONS(NSUInteger, NSTextListOptions) {
-     NSTextListPrependEnclosingMarker = (1 << 0)
- };
-@@ -23,8 +42,8 @@
-     void *_listSecondary;
- }
- 
--- (instancetype)initWithMarkerFormat:(NSString *)format options:(NSUInteger)mask;
--@property (readonly, copy) NSString *markerFormat;
-+- (instancetype)initWithMarkerFormat:(NSTextListMarkerFormat)format options:(NSUInteger)mask;
-+@property (readonly, copy) NSTextListMarkerFormat markerFormat;
- @property (readonly) NSTextListOptions listOptions;
- - (NSString *)markerForItemNumber:(NSInteger)itemNum;
- @property NSInteger startingItemNumber NS_AVAILABLE_MAC(10_6);
-@@ -32,4 +51,3 @@
- @end
- 
- NS_ASSUME_NONNULL_END
--
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorage.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorage.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorage.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorage.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,10 +1,11 @@
- /*
-         NSTextStorage.h
--        Copyright (c) 1994-2015, Apple Inc.
-+        Copyright (c) 1994-2017, Apple Inc.
-         All rights reserved.
- */
- 
- #import <Foundation/NSObject.h>
-+#import <Foundation/NSNotification.h>
- #import <AppKit/NSAttributedString.h>
- 
- @class NSArray, NSLayoutManager, NSNotification;
-@@ -14,8 +15,8 @@
- NS_ASSUME_NONNULL_BEGIN
- 
- typedef NS_OPTIONS(NSUInteger, NSTextStorageEditActions) {
--    NSTextStorageEditedAttributes = (1 << 0),
--    NSTextStorageEditedCharacters = (1 << 1)
-+    NSTextStorageEditedAttributes NS_ENUM_AVAILABLE(10_0, 7_0) = (1 << 0),
-+    NSTextStorageEditedCharacters NS_ENUM_AVAILABLE(10_0, 7_0) = (1 << 1)
- } NS_ENUM_AVAILABLE(10_11, 7_0);
- 
- 
-@@ -52,7 +53,7 @@
- /**************************** Layout manager ****************************/
- 
- // NSLayoutManager objects owned by the receiver.
--@property(readonly, copy) NSArray<NSLayoutManager *> *layoutManagers;
-+@property (readonly, copy) NSArray<NSLayoutManager *> *layoutManagers;
- 
- // Adds aLayoutManager to the receiver.  Sends -[NSLayoutManager setTextStorage:] to aLayoutManager with the receiver.
- - (void)addLayoutManager:(NSLayoutManager *)aLayoutManager;
-@@ -65,18 +66,18 @@
- // These methods return information about the editing status. Especially useful when there are outstanding beginEditing calls or during processEditing...
- 
- // The NSTextStorageEditActions mask indicating that there are pending changes for attributes, characters, or both.
--@property(readonly) NSTextStorageEditActions editedMask;
-+@property (readonly) NSTextStorageEditActions editedMask;
- 
- // The range for pending changes. {NSNotFound, 0} when there is no pending changes.
--@property(readonly) NSRange editedRange;
-+@property (readonly) NSRange editedRange;
- 
- // The length delta for the pending changes.
--@property(readonly) NSInteger changeInLength;
-+@property (readonly) NSInteger changeInLength;
- 
- 
- /**************************** Delegate ****************************/
- 
 -@property(nullable, assign) id <NSTextStorageDelegate> delegate;
 +@property (nullable, weak) id <NSTextStorageDelegate> delegate;
- 
- 
- /**************************** Edit management ****************************/
-@@ -91,7 +92,7 @@
- /**************************** Attribute fixing ****************************/
- 
- // Indicates if the receiver fixes invalidated attributes lazily.  The concrete UIKit subclass fixes attributes lazily by default.  The abstract class (hence, all custom subclasses) is not lazy.
--@property(readonly) BOOL fixesAttributesLazily;
-+@property (readonly) BOOL fixesAttributesLazily;
- 
- // Notes the range of attributes that requires validation.  If the NSTextStorage is not lazy this just calls fixAttributesInRange:.  If it is lazy this instead just records the range needing fixing in order to do it later.
- - (void)invalidateAttributesInRange:(NSRange)range;
-@@ -117,8 +118,8 @@
- 
- /**** Notifications ****/
- 
--APPKIT_EXTERN NSNotificationName NSTextStorageWillProcessEditingNotification NS_AVAILABLE(10_0, 7_0);
--APPKIT_EXTERN NSNotificationName NSTextStorageDidProcessEditingNotification NS_AVAILABLE(10_0, 7_0);
-+APPKIT_EXTERN NSNotificationName  NSTextStorageWillProcessEditingNotification NS_AVAILABLE(10_0, 7_0);
-+APPKIT_EXTERN NSNotificationName  NSTextStorageDidProcessEditingNotification NS_AVAILABLE(10_0, 7_0);
- 
- /**** Deprecations ****/
- // NSTextStorageEditedOptions is deprecated along with -[NSLayoutManager textStorage:edited:range:changeInLength:invalidatedRange:. Use NSTextStorageEditActions.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorageScripting.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorageScripting.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorageScripting.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorageScripting.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSTextStorageScripting.h
-         AppKit Framework
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextTable.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextTable.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextTable.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextTable.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,6 +1,6 @@
- /*
-         NSTextTable.h
--        Copyright (c) 2004-2016, Apple Inc.
-+        Copyright (c) 2004-2017, Apple Inc.
-         All rights reserved.
- 
-         Classes to represent text tables and other text blocks.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h	2016-11-28 23:51:07.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSTextView.h
-         Application Kit
--        Copyright (c) 1994-2016, Apple Inc.
-+        Copyright (c) 1994-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -17,6 +17,8 @@
- #import <AppKit/NSNibDeclarations.h>
- #import <AppKit/NSTextFinder.h>
- #import <AppKit/NSLayoutManager.h>
-+#import <AppKit/NSSpellChecker.h>
-+#import <AppKit/NSPasteboard.h>
- #import <Foundation/NSArray.h>
- #import <Foundation/NSDictionary.h>
- #import <Foundation/NSTextCheckingResult.h>
-@@ -229,22 +231,22 @@
- // To implement new mechanisms that cause data to be read from the pasteboard you can call preferredPasteboardTypeFromArray:restrictedToTypesFromArray: and readSelectionFromPasteboard:type:.
- 
- // Returns an array of pasteboard types that can be provided from the current selection.  Overriders should copy the result from super and add their own new types.
--@property (readonly, copy) NSArray<NSString *> *writablePasteboardTypes;
-+@property (readonly, copy) NSArray<NSPasteboardType> *writablePasteboardTypes;
- 
- // Invoked automatically to write a single type to the pasteboard.  The type will already have been declared to the pasteboard so this should merely write the data using the appropriate set method on the pasteboard.
--- (BOOL)writeSelectionToPasteboard:(NSPasteboard *)pboard type:(NSString *)type;
-+- (BOOL)writeSelectionToPasteboard:(NSPasteboard *)pboard type:(NSPasteboardType)type;
- 
- // Declares all the types to the pasteboard then calls writeSelectionToPasteboard:type: for each type in the array.
--- (BOOL)writeSelectionToPasteboard:(NSPasteboard *)pboard types:(NSArray<NSString *> *)types;
-+- (BOOL)writeSelectionToPasteboard:(NSPasteboard *)pboard types:(NSArray<NSPasteboardType> *)types;
- 
- // Returns an array of types that could be read currently in order of preference.  Subclassers should take care to consider the "preferred" part of the semantics of this method.  Figure out where your new type should fit into the preferred order.  The preferred order should usually be from the richest types down to the less rich.  The default array will start with RTFD, RTF, strings, files, images, colors and so on.  The ordering list really starts to lose significance after the first few elements.  If the new format you are supporting is richer than RTFD, put it at the head of the list, otherwise try to find the right place for it, but don't count on the actual contents of the list you get from super either.
--@property (readonly, copy) NSArray<NSString *> *readablePasteboardTypes;
-+@property (readonly, copy) NSArray<NSPasteboardType> *readablePasteboardTypes;
- 
- // Returns the most preferred type from the available types array that it is currently possible to read.  If allowedTypes is provided then only those types will be considered regardless of whether others could currently be read.  You should not have to override this to support new types.
--- (nullable NSString *)preferredPasteboardTypeFromArray:(NSArray<NSString *> *)availableTypes restrictedToTypesFromArray:(nullable NSArray<NSString *> *)allowedTypes;
-+- (nullable NSPasteboardType)preferredPasteboardTypeFromArray:(NSArray<NSPasteboardType> *)availableTypes restrictedToTypesFromArray:(nullable NSArray<NSPasteboardType> *)allowedTypes;
- 
- // Invoked automatically to read a specific type from the pasteboard.  The type will already have been by the preferredPasteboardTypeFromArray:restrictedToTypesFromArray: method so this should merely read the data using the appropriate accessor method on the pasteboard.
--- (BOOL)readSelectionFromPasteboard:(NSPasteboard *)pboard type:(NSString *)type;
-+- (BOOL)readSelectionFromPasteboard:(NSPasteboard *)pboard type:(NSPasteboardType)type;
- 
- // Part of the services mechanism.  This is implemented such that you should not need to override it to support new types.  It should not be necessary to call this.
- - (BOOL)readSelectionFromPasteboard:(NSPasteboard *)pboard;
+
 @@ -253,7 +255,7 @@
  + (void)registerForServices;
  
@@ -13342,51 +12240,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -- (nullable id)validRequestorForSendType:(NSString *)sendType returnType:(NSString *)returnType;
 +- (nullable id)validRequestorForSendType:(nullable NSPasteboardType)sendType returnType:(nullable NSPasteboardType)returnType;
  
- // These methods are like paste: (from NSResponder) but they restrict the acceptable type of the pasted data.  They are suitable as menu actions for appropriate "Paste As" submenu commands.
- - (void)pasteAsPlainText:(nullable id)sender;
-@@ -270,10 +272,10 @@
- - (nullable NSImage *)dragImageForSelectionWithEvent:(NSEvent *)event origin:(nullable NSPointPointer)origin;
- 
- // Must be overridden to support new drag types in addition to adding support for reading and writing the type.  Override it to call super, then make a copy of the result and add your own new types before returning the copy.  You should probably never need to call this except to message super in an override.
--@property (readonly, copy) NSArray<NSString *> *acceptableDragTypes;
-+@property (readonly, copy) NSArray<NSPasteboardType> *acceptableDragTypes;
- 
- // This is called by draggingEntered:... and draggingUpdated:...  It should return the drag operation constant appropriate to the current situation or NSDragOperationNone.  It can also do any other auxiliary stuff like drawing a ghost to indicate where the dragged thing will go when it is dropped.  Be aware that this is called over and over so if you're going to draw a ghost or something avoid doing it over and over unless you need to.  Any state you set up in this method that needs to be cleared can be cleared by overriding the next method.  You should probably never need to call this except to message super in an override.  Clients should override this method rather than draggingEntered:... and draggingUpdated:... to control the drag operation.  Clients overriding this method must message super to get the standard drag insertion indicator.
--- (NSDragOperation)dragOperationForDraggingInfo:(id <NSDraggingInfo>)dragInfo type:(NSString *)type;
-+- (NSDragOperation)dragOperationForDraggingInfo:(id <NSDraggingInfo>)dragInfo type:(NSPasteboardType)type;
- 
- // If you set up persistent state that should go away when the drag operation finishes, you can clean it up here.  Such state is usually set up in -dragOperationForDraggingInfo:type:.  You should probably never need to call this except to message super in an override.
- - (void)cleanUpAfterDragOperation;
-@@ -295,17 +297,17 @@
- @property NSSelectionGranularity selectionGranularity;
- 
- // Selected text attributes are applied as temporary attributes to selected text.  Candidates include those attributes that do not affect layout.
--@property (copy) NSDictionary<NSString *, id> *selectedTextAttributes;
-+@property (copy) NSDictionary<NSAttributedStringKey, id> *selectedTextAttributes;
- 
- @property (copy) NSColor *insertionPointColor;
- 
- - (void)updateInsertionPointStateAndRestartTimer:(BOOL)restartFlag;
- 
- // Marked text attributes are applied as temporary attributes to selected text.  Candidates include those attributes that do not affect layout.
--@property (nullable, copy) NSDictionary<NSString *, id> *markedTextAttributes;
-+@property (nullable, copy) NSDictionary<NSAttributedStringKey, id> *markedTextAttributes;
- 
- // Link text attributes are applied as temporary attributes to any text with a link attribute.  Candidates include those attributes that do not affect layout.  Default attributes are blue color, single underline, and the pointing hand cursor.
--@property (nullable, copy) NSDictionary<NSString *, id> *linkTextAttributes;
-+@property (nullable, copy) NSDictionary<NSAttributedStringKey, id> *linkTextAttributes;
- 
- // If set, then text with a link attribute will automatically be treated as if it had an implicit tooltip attribute with the same value as the link attribute.  An explicit tooltip attribute will take precedence over this implicit one.  The textView:willDisplayToolTip:forCharacterAtIndex: delegate method affects these tooltips as it does any other.
- @property BOOL displaysLinkToolTips NS_AVAILABLE_MAC(10_5);
-@@ -332,7 +334,7 @@
- // May be called or overridden to control setting of spelling and grammar indicators.  Values are those listed for NSSpellingStateAttributeName.  Calls the delegate method textView:shouldSetSpellingState:range:.
- - (void)setSpellingState:(NSInteger)value range:(NSRange)charRange NS_AVAILABLE_MAC(10_5);
- 
--@property (copy) NSDictionary<NSString *, id> *typingAttributes;
-+@property (copy) NSDictionary<NSAttributedStringKey, id> *typingAttributes;
- 
- // These multiple-range methods supersede the corresponding single-range methods.  For the first method, the affectedRanges argument obeys the same restrictions as the argument to setSelectedRanges:, and the replacementStrings array should either be nil (for attribute-only changes) or have the same number of elements as affectedRanges.  For the remaining three methods, the return values obey the same restrictions as that for selectedRanges, except that they will be nil if the corresponding change is not permitted, where the corresponding single-range methods return (NSNotFound, 0).
- - (BOOL)shouldChangeTextInRanges:(NSArray<NSValue *> *)affectedRanges replacementStrings:(nullable NSArray<NSString *> *)replacementStrings;
 @@ -370,7 +372,7 @@
  
  /*************************** NSText methods ***************************/
@@ -13396,17 +12249,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (getter=isEditable) BOOL editable;
  @property (getter=isSelectable) BOOL selectable;
  @property (getter=isRichText) BOOL richText;
-@@ -419,8 +421,8 @@
- @property NSTextCheckingTypes enabledTextCheckingTypes NS_AVAILABLE_MAC(10_6);
- 
- // These two methods usually would not be called directly, since NSTextView itself will call them as needed, but they can be overridden.
--- (void)checkTextInRange:(NSRange)range types:(NSTextCheckingTypes)checkingTypes options:(NSDictionary<NSString *, id> *)options NS_AVAILABLE_MAC(10_6);
--- (void)handleTextCheckingResults:(NSArray<NSTextCheckingResult *> *)results forRange:(NSRange)range types:(NSTextCheckingTypes)checkingTypes options:(NSDictionary<NSString *, id> *)options orthography:(NSOrthography *)orthography wordCount:(NSInteger)wordCount NS_AVAILABLE_MAC(10_6);
-+- (void)checkTextInRange:(NSRange)range types:(NSTextCheckingTypes)checkingTypes options:(NSDictionary<NSTextCheckingOptionKey, id> *)options NS_AVAILABLE_MAC(10_6);
-+- (void)handleTextCheckingResults:(NSArray<NSTextCheckingResult *> *)results forRange:(NSRange)range types:(NSTextCheckingTypes)checkingTypes options:(NSDictionary<NSTextCheckingOptionKey, id> *)options orthography:(NSOrthography *)orthography wordCount:(NSInteger)wordCount NS_AVAILABLE_MAC(10_6);
- 
- - (void)orderFrontSubstitutionsPanel:(nullable id)sender NS_AVAILABLE_MAC(10_6);
- 
+
 @@ -460,27 +462,27 @@
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenField.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenField.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenField.h	2016-10-10 22:25:11.000000000 -0400
