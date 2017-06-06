@@ -1,3 +1,11 @@
+After a review of this file, there is nothing that needs to be bound
+for the iOS 11.0 beta.   
+
+The changes change the style of macros used to declare in which 
+version a particular API was introduced, copyright notices and a handful
+of constants in CFURL that we do not surface in CoreFoundation (they
+are instead surfaced in Foundation).
+
 #CoreFoundation.framework
 
 ``` diff
