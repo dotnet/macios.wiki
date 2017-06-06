@@ -84,7 +84,7 @@
 | **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **Photos** | [b1](Photos-iOS-xcode9-beta1) **???** <br>  | [b1](Photos-tvOS-xcode9-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode9-beta1) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](PhotosUI-macOS-xcode9-beta1) **???** <br>  |
-| **PubSub** | - | - | - | [b1](PubSub-macOS-xcode9-beta1) **???** <br>  |
+| ~~PubSub~~ | - | - | - | [b1](PubSub-macOS-xcode9-beta1) nothing <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **Python** | - | - | - | [b1](Python-macOS-xcode9-beta1) **???** <br>  |
 | **QTKit** | - | - | - | [b1](QTKit-macOS-xcode9-beta1) **???** <br>  |
