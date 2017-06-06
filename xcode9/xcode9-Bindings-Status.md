@@ -50,7 +50,7 @@
 | **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode9-beta1) **???** <br>  |
 | **GLKit** | [b1](GLKit-iOS-xcode9-beta1) **???** <br>  | [b1](GLKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GLKit-macOS-xcode9-beta1) **???** <br>  |
-| ~~GSS~~ | - | - | - | [b1](GSS-macOS-xcode9-beta1) **trisi** <br>  |
+| ~~GSS~~ | - | - | - | [b1](GSS-macOS-xcode9-beta1) nothing <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **???** <br>  | - |
