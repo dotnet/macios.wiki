@@ -1,4 +1,5 @@
 #AudioVideoBridging.framework
+## not bound
 
 ``` diff
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AudioVideoBridging.framework/Headers/AVBInterface.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AudioVideoBridging.framework/Headers/AVBInterface.h
