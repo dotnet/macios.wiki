@@ -94,7 +94,7 @@
 | ~~Ruby~~ | - | - | - | [b1](Ruby-macOS-xcode9-beta1) not bound <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode9-beta1) **???** <br>  |
 | **SceneKit** | [b1](SceneKit-iOS-xcode9-beta1) **vincent** <br>  | [b1](SceneKit-tvOS-xcode9-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode9-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode9-beta1) **???** <br>  |
-| **ScreenSaver** | - | - | - | [b1](ScreenSaver-macOS-xcode9-beta1) **???** <br>  |
+| ~~ScreenSaver~~ | - | - | - | ~~[b1](ScreenSaver-macOS-xcode9-beta1)~~ not bound <br>  |
 | **Security** | [b1](Security-iOS-xcode9-beta1) **???** <br>  | [b1](Security-tvOS-xcode9-beta1) **???** <br>  | [b1](Security-watchOS-xcode9-beta1) **???** <br>  | [b1](Security-macOS-xcode9-beta1) **???** <br>  |
 | ~~SecurityFoundation~~ | - | - | - | [b1](SecurityFoundation-macOS-xcode9-beta1) nothing <br>  |
 | **SecurityInterface** | - | - | - | [b1](SecurityInterface-macOS-xcode9-beta1) **???** <br>  |
