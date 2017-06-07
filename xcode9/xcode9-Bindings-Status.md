@@ -56,7 +56,7 @@
 | **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **vincent** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **ImageCaptureCore** | - | - | - | [b1](ImageCaptureCore-macOS-xcode9-beta1) **???** <br>  |
+| ~~ImageCaptureCore~~ | - | - | - | ~~[b1](ImageCaptureCore-macOS-xcode9-beta1)~~ not bound <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode9-beta1) **???** <br>  |
 | **IMServicePlugIn** | - | - | - | [b1](IMServicePlugIn-macOS-xcode9-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode9-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9-beta1) **???** <br>  | [b1](Intents-macOS-xcode9-beta1) **???** <br>  |
