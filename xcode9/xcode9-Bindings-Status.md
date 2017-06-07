@@ -44,7 +44,7 @@
 | **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ExternalAccessory-macOS-xcode9-beta1) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| ~~FinderSync~~ | - | - | - | [b1](FinderSync-macOS-xcode9-beta1) **Risi (Locally)** <br>  |
+| FinderSync | - | - | - | [b1](FinderSync-macOS-xcode9-beta1) **risi** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode9-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode9-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode9-beta1) **???** <br>  | [b1](Foundation-macOS-xcode9-beta1) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode9-beta1) **???** <br>  | [b1](GameController-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode9-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9-beta1) **???** <br>  |
@@ -68,7 +68,7 @@
 | ~~Kernel~~ | - | - | - | [b1](Kernel-macOS-xcode9-beta1) Not bound <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9-beta1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
-| **MediaLibrary** | - | - | - | [b1](MediaLibrary-macOS-xcode9-beta1) **Risi** <br>  |
+| MediaLibrary | - | - | - | [b1](MediaLibrary-macOS-xcode9-beta1) **Risi (Locally)** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  |
 | **Messages** | [b1](Messages-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **MessageUI** | [b1](MessageUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
