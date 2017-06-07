@@ -36,7 +36,7 @@
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreTelephony-macOS-xcode9-beta1) **???** <br>  |
 | **CoreText** | [b1](CoreText-iOS-xcode9-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreText-macOS-xcode9-beta1) **???** <br>  |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode9-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreVideo-macOS-xcode9-beta1) **???** <br>  |
-| **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode9-beta1) **???** <br>  |
+| ~~CoreWLAN~~ | - | - | - | ~~[b1](CoreWLAN-macOS-xcode9-beta1)~~ nothing <br>  |
 | **CryptoTokenKit** | - | - | - | [b1](CryptoTokenKit-macOS-xcode9-beta1) **???** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode9-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **EventKit** | [b1](EventKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode9-beta1) **???** <br>  | [b1](EventKit-macOS-xcode9-beta1) **???** <br>  |
