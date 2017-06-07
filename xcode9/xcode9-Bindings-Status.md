@@ -44,7 +44,7 @@
 | **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ExternalAccessory-macOS-xcode9-beta1) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| ~~FinderSync~~ | - | - | - | [b1](FinderSync-macOS-xcode9-beta1) **risi** <br>  |
+| ~~FinderSync~~ | - | - | - | [b1](FinderSync-macOS-xcode9-beta1) **Risi (Locally)** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode9-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode9-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode9-beta1) **???** <br>  | [b1](Foundation-macOS-xcode9-beta1) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode9-beta1) **???** <br>  | [b1](GameController-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode9-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9-beta1) **???** <br>  |
