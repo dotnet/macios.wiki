@@ -68,7 +68,7 @@
 | ~~Kernel~~ | - | - | - | [b1](Kernel-macOS-xcode9-beta1) Not bound <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9-beta1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
-| **MediaLibrary** | - | - | - | [b1](MediaLibrary-macOS-xcode9-beta1) **???** <br>  |
+| **MediaLibrary** | - | - | - | [b1](MediaLibrary-macOS-xcode9-beta1) **Risi** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  |
 | **Messages** | [b1](Messages-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **MessageUI** | [b1](MessageUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
