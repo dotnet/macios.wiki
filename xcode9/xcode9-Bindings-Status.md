@@ -61,7 +61,7 @@
 | ~~IMServicePlugIn~~ | - | - | - | ~~[b1](IMServicePlugIn-macOS-xcode9-beta1)~~ not bound <br>  |
 | **Intents** | [b1](Intents-iOS-xcode9-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9-beta1) **???** <br>  | [b1](Intents-macOS-xcode9-beta1) **???** <br>  |
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **IOBluetooth** | - | - | - | [b1](IOBluetooth-macOS-xcode9-beta1) **???** <br>  |
+| ~~IOBluetooth~~ | - | - | - | ~~[b1](IOBluetooth-macOS-xcode9-beta1)~~ not bound <br>  |
 | ~~IOKit~~ | - | - | - | [b1](IOKit-macOS-xcode9-beta1) not bound <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode9-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode9-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode9-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode9-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode9-beta1) **???** <br>  |
