@@ -6,7 +6,7 @@
 | ~~AdSupport~~ | [~~b1~~](AdSupport-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](AdSupport-tvOS-xcode9-beta1) *nothing* <br>  | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode9-beta1) **chamons** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode9-beta1) **vincent** <br>  | - | - | - |
-| **AssetsLibrary** | [b1](AssetsLibrary-iOS-xcode9-beta1) **???** <br>  | - | - | - |
+| ~~AssetsLibrary~~ | [~~b1~~](AssetsLibrary-iOS-xcode9-beta1) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode9-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode9-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode9-beta1) **???** <br>  |
 | **AudioVideoBridging** | - | - | - | [b1](AudioVideoBridging-macOS-xcode9-beta1) **???** <br>  |
 | **Automator** | - | - | - | [b1](Automator-macOS-xcode9-beta1) **???** <br>  |
