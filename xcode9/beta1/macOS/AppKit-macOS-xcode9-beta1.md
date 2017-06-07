@@ -807,52 +807,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  */
 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewTransitionLayout.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewTransitionLayout.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewTransitionLayout.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewTransitionLayout.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSCollectionViewTransitionLayout.h
-     Application Kit
--    Copyright (c) 2015-2016, Apple Inc.
-+    Copyright (c) 2015-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -9,6 +9,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+typedef NSString * NSCollectionViewTransitionLayoutAnimatedKey NS_EXTENSIBLE_STRING_ENUM;
-+
- NS_CLASS_AVAILABLE_MAC(10_11)
- @interface NSCollectionViewTransitionLayout : NSCollectionViewLayout
- #ifndef __OBJC2__
-@@ -43,8 +45,8 @@
- // Designated initializer
- - (instancetype)initWithCurrentLayout:(NSCollectionViewLayout *)currentLayout nextLayout:(NSCollectionViewLayout *)newLayout;
- 
--- (void)updateValue:(CGFloat)value forAnimatedKey:(NSString *)key;
--- (CGFloat)valueForAnimatedKey:(NSString *)key;
-+- (void)updateValue:(CGFloat)value forAnimatedKey:(NSCollectionViewTransitionLayoutAnimatedKey)key;
-+- (CGFloat)valueForAnimatedKey:(NSCollectionViewTransitionLayoutAnimatedKey)key;
- 
- @end
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h	2016-11-28 23:51:04.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h	2017-05-25 22:46:18.000000000 -0400
 @@ -1,50 +1,67 @@
- /*
- 	NSColor.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
- /* NSColors store colors. Often the only NSColor message you send is the "set" method, which makes the receiver the current color in the drawing context. There is usually no need to dive in and get the individual components (for instance, red, green, blue) that make up a color.
- 
 -An NSColor may be in one of several fixed number of "named" color spaces. Different named color spaces have different ways of getting at the components which define colors in that color space:
 -
 -  NSDeviceCMYKColorSpace	Cyan, magenta, yellow, black, and alpha components
