@@ -32,7 +32,7 @@
 | **CoreML** | [b1](CoreML-iOS-xcode9-beta1) **mandel** <br>  | [b1](CoreML-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreML-macOS-xcode9-beta1) **???** <br>  |
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode9-beta1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode9-beta1) **???** <br>  | - |
 | **CoreNFC** | [b1](CoreNFC-iOS-xcode9-beta1) **???** <br>  | [b1](CoreNFC-tvOS-xcode9-beta1) **???** <br>  | - | - |
-| **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode9-beta1) **???** <br>  | [b1](CoreSpotlight-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreSpotlight-macOS-xcode9-beta1) **???** <br>  |
+| **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode9-beta1) **mandel** <br>  | [b1](CoreSpotlight-tvOS-xcode9-beta1) **mandel** <br>  | - | [b1](CoreSpotlight-macOS-xcode9-beta1) **mandel** <br>  |
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreTelephony-macOS-xcode9-beta1) **???** <br>  |
 | **CoreText** | [b1](CoreText-iOS-xcode9-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreText-macOS-xcode9-beta1) **???** <br>  |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode9-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreVideo-macOS-xcode9-beta1) **???** <br>  |
