@@ -811,209 +811,35 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h	2016-11-28 23:51:04.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h	2017-05-25 22:46:18.000000000 -0400
 @@ -1,50 +1,67 @@
--An NSColor may be in one of several fixed number of "named" color spaces. Different named color spaces have different ways of getting at the components which define colors in that color space:
--
--  NSDeviceCMYKColorSpace	Cyan, magenta, yellow, black, and alpha components
--  NSDeviceWhiteColorSpace	White and alpha components
--  NSDeviceRGBColorSpace		Red, green, blue, and alpha components
--				Hue, saturation, brightness, and alpha components
--  NSCalibratedWhiteColorSpace	White and alpha components
--  NSCalibratedRGBColorSpace	Red, green, blue, and alpha components
--				Hue, saturation, brightness, and alpha components
--  NSNamedColorSpace		Catalog name, color name components
--  NSCustomColorSpace		Color space specified using NSColorSpace, with appropriate number of CGFloat components
--
--The named color space NSCustomColorSpace allows flexibility of using an arbitrary color space (specified via an NSColorSpace), and is the way to get colors in sRGB or P3 colorspaces.  These color spaces are preferred over the historical "calibrated" color spaces. Create NSCustomColorSpace colors with +colorSpaceWithColorSpace:components:count:, or the likes of colorWithSRGBRed:green:blue:alpha:.
-+ There are three types of NSColors: Component based, pattern, and catalog.  Different types of NSColors provide different ways of getting at the values that define the colors:
-  
--Alpha component defines opacity on devices which support it (1.0 == full opacity). On other devices the alpha is ignored when the color is used.
-+     NSColorTypeComponentBased  Colors which have a color space (specified as NSColorSpace) and appropriate number of CGFloat components.
-+     NSColorTypePattern         Colors that draw a pattern, specified as an NSImage.
-+     NSColorTypeCatalog         Color with a catalog name and a color name. These colors can be dynamic and have multiple underlying color values.
-+                                Calling set will choose the right underlying implementation.
- 
--It's illegal to ask a color for components that are not defined for its colorspace. If you need to ask a color for a certain set of components (for instance, you need to know the RGB components of a color you got from the color panel), you should first convert the color to the appropriate colorspace using colorUsingColorSpace:, or the appropriate named colorspace using  colorUsingColorSpaceName:.  If the color is already in the specified colorspace, you get the same color back; otherwise a conversion occurs. You might also get back nil if the specified conversion cannot be done.
-+ It's illegal to ask a color for components or other information that are not valid for the color's type. If you need to ask a color for a certain set of components, use methods such as colorUsingType: or colorUsingColorSpace: to first convert the color, and assuming you do not get back nil, then ask for the appropriate component.  If the color is already the specified type or in the specified color space, you get the same color back; otherwise a conversion occurs.
-+ 
-+ So, to get the colorSpace of an arbitrary color whose type you don't know:
-+ 
-+    NSColorSpace *colorSpace = [color colorUsingType:NSColorTypeComponentBased].colorSpace;
-+ 
-+ To get the sRGB red component of a color:
-+ 
-+    NSColor *sRGBColor = color.colorUsingColorSpace(NSColorSpace.sRGBColorSpace);
-+    CGFloat red = sRGBColor ? sRGBColor.redComponent : someFallBackValue;
-+ 
-+ From the above example it's important to note that the explicitly named component accessors such as redComponent, cyanComponent, whiteComponent don't work on all component based colors.  For example, only component-based colors whose color space has an RGB model will respond to red/blue/greenComponent, so hence the conversion above. Instead of doing a conversion, you could also validate the color you have with something like:
-+ 
-+    if ((color.type == NSColorTypeComponentBased) && (color.colorSpace.colorSpaceModel == NSColorSpaceModelRGB)) red = color.redComponent;
-+ 
-+ But very often doing a conversion is a better approach since it will let you extract the value you want from any color, as long as conversion is possible.
-+ 
-+ All colors have an alphaComponent property, which defines opacity (1.0 == full opacity).  For some color types 1.0 is the only valid value.
-+ 
-+ Note that prior to 10.13, NSColor used its colorSpaceName property to distinguish different types of colors, rather than type. The name colorSpaceName is a bit misleading since the value doesn't literally correspond to the name of an NSColorSpace. Like type, colors with different colorSpaceName values provide different ways of getting at the components:  NSNamedColorSpace corresponds to NSColorTypeCatalog, NSPatternColorSpace corresponds to NSColorTypePattern, and NSCustomColorSpace corresponds to NSColorTypeComponentBased. There are five other colorSpaceName values which all also correspond to color type of NSColorTypeComponentBased: NSDeviceWhiteColorSpace, NSCalibratedWhiteColorSpace, NSDeviceRGBColorSpace, NSCalibratedRGBColorSpace, NSDeviceCMYKColorSpace.  In new code where possible use type instead of colorSpaceName.
- 
--Subclassers of NSColor need to implement the methods colorSpaceName, set, the various methods which return the components for that color space, and the NSCoding protocol. Some other methods such as colorWithAlphaComponent:, isEqual:, colorUsingColorSpaceName:device:, and CGColor may also be implemented if they make sense for the colorspace. If isEqual: is overridden, so should hash (because if [a isEqual:b] then [a hash] == [b hash]). Mutable subclassers (if any) should also implement copyWithZone: to a true copy.
--*/
-+ Subclassers of NSColor need to implement the methods type, set, setFill, setStroke, the accessors appropriate for the color's type, and the NSCoding protocol. In code that needs to run prior to 10.13, colorSpaceName should also be implemented.  Some other methods such as colorWithAlphaComponent:, isEqual:, colorUsingType:, colorUsingColorSpaceName:, and CGColor may also be implemented if needed. If isEqual: is overridden, so should hash (because if [a isEqual:b] then [a hash] == [b hash]). Mutable subclassers (if any) should also implement copyWithZone: to a true copy.
-+ */
- 
- #import <Foundation/NSObject.h>
- #import <Foundation/NSArray.h>
- #import <Foundation/NSDictionary.h>
- #import <Foundation/NSGeometry.h>
- #import <AppKit/AppKitDefines.h>
-+#import <AppKit/NSApplication.h>
- #import <AppKit/NSCell.h>
-+#import <AppKit/NSColorList.h>
- #import <AppKit/NSPasteboard.h>
--#import <QuartzCore/CIColor.h>
-+#import <CoreImage/CIColor.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSImage, NSColorSpace;
- 
--#define NSAppKitVersionNumberWithPatternColorLeakFix 641.0
-+static const NSAppKitVersion NSAppKitVersionNumberWithPatternColorLeakFix = 641.0;
- 
--// By default class properties are enabled and available for Swift 3 and ObjC apps
--#define NSCOLOR_USE_CLASS_PROPERTIES APPKIT_SWIFT_SDK_EPOCH_AT_LEAST(2)
-+/* Enum to distinguish types of colors. The color type of a color determines which properties are valid for that color; it's an exception-raising error to use properties that are not valid for a color.
-+ */
 +typedef NS_ENUM(NSInteger, NSColorType) {
 +    NSColorTypeComponentBased,  // Colors with colorSpace, and floating point color components
 +    NSColorTypePattern,         // Colors with patternImage
 +    NSColorTypeCatalog          // Colors with catalogNameComponent and colorNameComponent; these colors may have device and appearance specific representations
 +};
  
- 
- @interface NSColor : NSObject <NSCopying, NSSecureCoding, NSPasteboardReading, NSPasteboardWriting>
-@@ -53,40 +70,42 @@
- - (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- 
--/* Create colors with arbitrary colorspace. The colorspace should be component-based, and the number of components in the provided array should match the number dictated by the specified colorspace, plus one for alpha (supply 1.0 for opaque colors); otherwise an exception will be raised.
-+/* Create component-based colors with arbitrary colorspace. The colorspace should be component-based, and the number of components in the provided array should match the number dictated by the specified colorspace, plus one for alpha (supply 1.0 for opaque colors); otherwise an exception will be raised.
- */
- + (NSColor *)colorWithColorSpace:(NSColorSpace *)space components:(const CGFloat *)components count:(NSInteger)numberOfComponents;
- 
- 
--/* Create NSCustomColorSpace colors in the sRGB, GenericGamma22Gray, or P3 colorspaces.
-+/* Create component-based colors in the sRGB, GenericGamma22Gray, or P3 colorspaces.
- */
- + (NSColor *)colorWithSRGBRed:(CGFloat)red green:(CGFloat)green blue:(CGFloat)blue alpha:(CGFloat)alpha  NS_AVAILABLE_MAC(10_7);
- + (NSColor *)colorWithGenericGamma22White:(CGFloat)white alpha:(CGFloat)alpha  NS_AVAILABLE_MAC(10_7);
- + (NSColor *)colorWithDisplayP3Red:(CGFloat)red green:(CGFloat)green blue:(CGFloat)blue alpha:(CGFloat)alpha NS_AVAILABLE_MAC(10_12);
- 
- 
-+/* Create component-based colors that are compatible with sRGB colorspace; these methods are effectively same as colorWithSRGBRed:... or colorWithGenericGamma22White:..., but provided for easier reuse of code that uses UIColor on iOS.  If red, green, blue, or saturation, brightness, or white values are outside of the 0..1 range, these will create colors in the extended sRGB (or for colorWithWhite:alpha:, extendedGenericGamma22GrayColorSpace) color spaces. This behavior is compatible with iOS UIColor.
-+ */
-++ (NSColor *)colorWithWhite:(CGFloat)white alpha:(CGFloat)alpha NS_AVAILABLE_MAC(10_9);
-++ (NSColor *)colorWithRed:(CGFloat)red green:(CGFloat)green blue:(CGFloat)blue alpha:(CGFloat)alpha NS_AVAILABLE_MAC(10_9);
-++ (NSColor *)colorWithHue:(CGFloat)hue saturation:(CGFloat)saturation brightness:(CGFloat)brightness alpha:(CGFloat)alpha NS_AVAILABLE_MAC(10_9);
-+
-+
- /* Create a RGB-based color using HSB component values. An exception will be raised if the color model of the provided color space is not RGB.
-  */
- + (NSColor *)colorWithColorSpace:(NSColorSpace *)space hue:(CGFloat)hue saturation:(CGFloat)saturation brightness:(CGFloat)brightness alpha:(CGFloat)alpha NS_AVAILABLE_MAC(10_12);
- 
- 
--/* Create NSCustomColorSpace colors that are compatible with sRGB colorspace; these variants are provided for easier reuse of code that uses UIColor on iOS. It's typically better to specify the colorspace explicitly with one of the above methods.
-- 
--If red, green, blue, or saturation, brightness, or white values are outside of the 0..1 range, these will create colors in the extended sRGB (or for colorWithWhite:alpha:, extendedGenericGamma22GrayColorSpace) color spaces. This behavior is compatible with iOS UIColor.
--*/
--+ (NSColor *)colorWithWhite:(CGFloat)white alpha:(CGFloat)alpha NS_AVAILABLE_MAC(10_9);
--+ (NSColor *)colorWithRed:(CGFloat)red green:(CGFloat)green blue:(CGFloat)blue alpha:(CGFloat)alpha NS_AVAILABLE_MAC(10_9);
--+ (NSColor *)colorWithHue:(CGFloat)hue saturation:(CGFloat)saturation brightness:(CGFloat)brightness alpha:(CGFloat)alpha NS_AVAILABLE_MAC(10_9);
- 
-+/* Look up and return catalog colors from standard color catalogs, or from NSColorList whose name matches the specified catalog name.
-+ */
-++ (nullable NSColor *)colorWithCatalogName:(NSColorListName)listName colorName:(NSColorName)colorName;
- 
--/* Create NSCalibratedWhiteColorSpace or NSCalibratedRGBColorSpace colors.  In general colors in sRGB or P3 color spaces should be preferred.
-+/* Create catalog colors from values stored with the given name in the Asset Catalog of the specified bundle.  To look in the main bundle, use the method without the bundle argument, or specify a nil bundle argument.
-  */
--+ (NSColor *)colorWithCalibratedWhite:(CGFloat)white alpha:(CGFloat)alpha;
--+ (NSColor *)colorWithCalibratedRed:(CGFloat)red green:(CGFloat)green blue:(CGFloat)blue alpha:(CGFloat)alpha;
--+ (NSColor *)colorWithCalibratedHue:(CGFloat)hue saturation:(CGFloat)saturation brightness:(CGFloat)brightness alpha:(CGFloat)alpha;
+
 ++ (nullable NSColor *)colorNamed:(NSColorName)name bundle:(nullable NSBundle *)bundle NS_AVAILABLE_MAC(10_13);
 ++ (nullable NSColor *)colorNamed:(NSColorName)name NS_AVAILABLE_MAC(10_13);
  
  
--/* Create colors in various device color spaces.
-+/* Create component-based colors in various device color spaces.
-  */
- + (NSColor *)colorWithDeviceWhite:(CGFloat)white alpha:(CGFloat)alpha;
- + (NSColor *)colorWithDeviceRed:(CGFloat)red green:(CGFloat)green blue:(CGFloat)blue alpha:(CGFloat)alpha;
 @@ -94,13 +113,39 @@
- + (NSColor *)colorWithDeviceCyan:(CGFloat)cyan magenta:(CGFloat)magenta yellow:(CGFloat)yellow black:(CGFloat)black alpha:(CGFloat)alpha;
- 
- 
--/* Create named colors from standard color catalogs (such as Pantone).
-+/* Create component-based colors in NSCalibratedWhiteColorSpace or NSCalibratedRGBColorSpace color spaces. In general it's best to avoid these methods, since sRGB or P3 colors are preferred over the calibrated (aka "generic") color spaces.
-+ */
-++ (NSColor *)colorWithCalibratedWhite:(CGFloat)white alpha:(CGFloat)alpha;
-++ (NSColor *)colorWithCalibratedRed:(CGFloat)red green:(CGFloat)green blue:(CGFloat)blue alpha:(CGFloat)alpha;
-++ (NSColor *)colorWithCalibratedHue:(CGFloat)hue saturation:(CGFloat)saturation brightness:(CGFloat)brightness alpha:(CGFloat)alpha;
-+
-+
-+/* Create pattern colors that paint with the specified image.
-  */
--+ (nullable NSColor *)colorWithCatalogName:(NSString *)listName colorName:(NSString *)colorName;
-++ (NSColor *)colorWithPatternImage:(NSImage *)image;
-+
-+
- 
 +/* Return the type of the color, which in turn determines which accessors are valid for this color. It's an exception-raising error to use properties that are not valid for a color; so, before using a given accessor on a color, call colorUsingType: to convert the color to the appropriate type. Or, if wanting to use colorSpace-specific accessors such as redComponent, convert to the desired colorSpace with colorUsingColorSpace:.
 + 
 + Note that as of macOS 10.13, the new APIs type and colorUsingType: replace colorSpaceName and colorUsingColorSpaceName: as the funnel APIs for determining the type of color.  In code destined to run on 10.13 and newer systems, subclassers are encouraged to implement these two rather than the older colorSpaceName based methods.
 + */
 +@property (readonly) NSColorType type NS_AVAILABLE_MAC(10_13);
  
--#if NSCOLOR_USE_CLASS_PROPERTIES
--/* Some convenience methods to create colors in the calibrated color spaces...
 +/* Convert the color to a color of different type; return nil if conversion is not possible.
 + */
 +- (nullable NSColor *)colorUsingType:(NSColorType)type NS_AVAILABLE_MAC(10_13);
-+
-+
-+/* colorUsingColorSpace: will convert existing color to a new color space, if the receiver can be represented as a component-based color.  This method will return the receiver if its colorspace is already the same as the one specified.  Will return nil if conversion is not possible.
-+ 
-+ This method is highly recommended before using any specialized component accessors such as redComponent, cyanComponent, etc, since these will raise an exception if the color is not in an appropriate color space.
-+ */
-+- (nullable NSColor *)colorUsingColorSpace:(NSColorSpace *)space;
-+
-+
-+
-+/* Some convenience methods to create standard colors. Do not make any assumptions about the actual color spaces used: For applications built against the 10.13 SDK these return colors in the sRGB or genericGamma22GrayColorSpace color spaces, while in older apps they use calibrated color spaces.
-  */
- @property (class, strong, readonly) NSColor *blackColor;        /* 0.0 white */
- @property (class, strong, readonly) NSColor *darkGrayColor;     /* 0.333 white */
+
 @@ -118,6 +163,11 @@
- @property (class, strong, readonly) NSColor *brownColor;        /* 0.6, 0.4, 0.2 RGB */
- @property (class, strong, readonly) NSColor *clearColor;        /* 0.0 white, 0.0 alpha */
- 
-+
-+/* The following are system "meta" colors that are used for drawing user interface elements. Many of these colors are implemented as dynamic catalog colors whose values may vary between releases, and even between different appearances in an app (for instance when used in a light or dark appearance in a window, or when used in a Touch Bar).  Do not make assumptions about the color spaces or actual colors used.
-+ 
-+ If you do need to extract a CGColor (to use with a layer, say), always do it as lazily/late as possible, and update it whenever needed.  If you do need to extract color components, always convert to the desired color space first as described at the top of this file.
-+ */
- @property (class, strong, readonly) NSColor *controlShadowColor;            // Dark border for controls
- @property (class, strong, readonly) NSColor *controlDarkShadowColor;        // Darker border for controls
- @property (class, strong, readonly) NSColor *controlColor;                  // Control face and old window background color
-@@ -162,13 +212,26 @@
  @property (class, strong, readonly) NSColor *alternateSelectedControlColor;      // Similar to selectedControlColor; for use in lists and tables
  @property (class, strong, readonly) NSColor *alternateSelectedControlTextColor;  // Similar to selectedControlTextColor; see alternateSelectedControlColor
  
-+@property (class, strong, readonly) NSColor *scrubberTexturedBackgroundColor NS_AVAILABLE_MAC(10_12_2); // Patterned background color for use in NSScrubber
-+
  @property (class, strong, readonly) NSArray<NSColor *> *controlAlternatingRowBackgroundColors;  // Standard colors for alternating colored rows in tables and lists (for instance, light blue/white; don't assume just two colors)
  
--@property (class, readonly) NSControlTint currentControlTint;   // returns current system control tint
  
--#endif // NSCOLOR_USE_CLASS_PROPERTIES
 +/* Some colors that are used by system elements and applications. Like the above dynamic system colors, these return catalog colors whose values may vary between different appearances and releases.  Do not make assumptions about the color spaces or actual colors used.
 + */
 +@property (class, strong, readonly) NSColor *systemRedColor NS_AVAILABLE_MAC(10_10);
@@ -1026,21 +852,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +@property (class, strong, readonly) NSColor *systemPurpleColor NS_AVAILABLE_MAC(10_10);
 +@property (class, strong, readonly) NSColor *systemGrayColor NS_AVAILABLE_MAC(10_10);
  
--@property (class, strong, readonly) NSColor *scrubberTexturedBackgroundColor NS_AVAILABLE_MAC(10_12_2); // Patterned background color for use in NSScrubber
-+
 +
 +@property (class, readonly) NSControlTint currentControlTint;   // returns current system control tint
  
  + (NSColor *)colorForControlTint:(NSControlTint)controlTint;	// pass in valid tint to get rough color matching. returns default if invalid tint
  
-@@ -176,6 +239,7 @@
- - (nullable NSColor *)shadowWithLevel:(CGFloat)val;	// val = 0 => receiver, val = 1 => shadowColor
- 
- 
-+
- /* Set the color: Sets the fill and stroke colors in the current drawing context. If the color doesn't know about alpha, it's set to 1.0. Should be implemented by subclassers.
- */
- - (void)set;
 @@ -185,26 +249,6 @@
  - (void)setFill;
  - (void)setStroke;
@@ -1068,94 +884,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  
  /* Blend using the NSCalibratedRGB color space. Both colors are converted into the calibrated RGB color space, and they are blended by taking fraction of color and 1 - fraction of the receiver. The result is in the calibrated RGB color space. If the colors cannot be converted into the calibrated RGB color space the blending fails and nil is returned.
-@@ -219,54 +263,62 @@
- 
- /*** Methods to get various components of colors. Not all of the methods apply to all colors; if called, they raise. ***/
- 
--/* Get the catalog and color name of standard colors from catalogs. These colors are special colors which are usually looked up on each device by their name.
-+/* Get the catalog and color name of standard colors from catalogs. Valid only on colors whose type is NSColorTypeCatalog. These colors are special colors which can have different device or appearance specific underlying colors.
- */
--@property (readonly, copy) NSString *catalogNameComponent;
--@property (readonly, copy) NSString *colorNameComponent;
-+@property (readonly, copy) NSColorListName catalogNameComponent;
-+@property (readonly, copy) NSColorName colorNameComponent;
- 
- /* Return localized versions of the above.
- */
- @property (readonly, copy) NSString *localizedCatalogNameComponent;
- @property (readonly, copy) NSString *localizedColorNameComponent;
- 
--/* Get the red, green, or blue components of NSCalibratedRGB or NSDeviceRGB colors.  Starting in 10.7, it's also possible to call these on NSCustomColorSpace colors with color spaces with RGB model. 
--*/
--@property (readonly) CGFloat redComponent;
--@property (readonly) CGFloat greenComponent;
--@property (readonly) CGFloat blueComponent;
--- (void)getRed:(nullable CGFloat *)red green:(nullable CGFloat *)green blue:(nullable CGFloat *)blue alpha:(nullable CGFloat *)alpha;
-+/* Get the red, green, or blue components of NSColorTypeComponentBased colors whose colorSpace model is RGB.  Raise for other types of colors.  To call these safely on unknown colors, you can use code like:
-+ 
-+    NSColor *sRGBColor = color.colorUsingColorSpace(NSColorSpace.sRGBColorSpace);
-+    CGFloat red = sRGBColor ? sRGBColor.redComponent : someFallBackValue;
-+ */
-+@property (readonly) CGFloat redComponent;          // Valid only on component based colors whose colorSpace model is NSColorSpaceModelRGB.
-+@property (readonly) CGFloat greenComponent;        // Valid only on component based colors whose colorSpace model is NSColorSpaceModelRGB.
-+@property (readonly) CGFloat blueComponent;         // Valid only on component based colors whose colorSpace model is NSColorSpaceModelRGB.
-+- (void)getRed:(nullable CGFloat *)red green:(nullable CGFloat *)green blue:(nullable CGFloat *)blue alpha:(nullable CGFloat *)alpha;           // Valid only on component based colors whose colorSpace model is NSColorSpaceModelRGB.
- 
--/* Get the components of NSCalibratedRGB or NSDeviceRGB colors as hue, saturation, or brightness. Starting in 10.7, it's also possible to call these on NSCustomColorSpace colors with color spaces with RGB model. 
-+/* Get the components of NSCalibratedRGB or NSDeviceRGB colors as hue, saturation, or brightness.  Raise for other types of colors.
- */
--@property (readonly) CGFloat hueComponent;
--@property (readonly) CGFloat saturationComponent;
--@property (readonly) CGFloat brightnessComponent;
--- (void)getHue:(nullable CGFloat *)hue saturation:(nullable CGFloat *)saturation brightness:(nullable CGFloat *)brightness alpha:(nullable CGFloat *)alpha;
-+@property (readonly) CGFloat hueComponent;          // Valid only on component based colors whose colorSpace model is NSColorSpaceModelRGB.
-+@property (readonly) CGFloat saturationComponent;   // Valid only on component based colors whose colorSpace model is NSColorSpaceModelRGB.
-+@property (readonly) CGFloat brightnessComponent;   // Valid only on component based colors whose colorSpace model is NSColorSpaceModelRGB.
-+- (void)getHue:(nullable CGFloat *)hue saturation:(nullable CGFloat *)saturation brightness:(nullable CGFloat *)brightness alpha:(nullable CGFloat *)alpha;     // Valid only on component based colors whose colorSpace model is NSColorSpaceModelRGB.
- 
- 
--/* Get the white component of NSCalibratedWhite or NSDeviceWhite colors. Starting in 10.7, it's possible to call these on NSCustomColorSpace colors with color spaces with grayscale model. 
-+/* Get the white component of NSCalibratedWhite or NSDeviceWhite colors, or NSCustomColorSpace colors with color spaces with grayscale model.  Raise for other types of colors.
- */
--@property (readonly) CGFloat whiteComponent;
--- (void)getWhite:(nullable CGFloat *)white alpha:(nullable CGFloat *)alpha;
-+@property (readonly) CGFloat whiteComponent;        // Valid only on component based colors whose colorSpace model is NSColorSpaceModelGray.
-+- (void)getWhite:(nullable CGFloat *)white alpha:(nullable CGFloat *)alpha;     // Valid only on component based colors whose colorSpace model is NSColorSpaceModelGray.
- 
- 
--/* Get the CMYK components of NSDeviceCMYK colors.  Starting in 10.7, it's possible to call these on NSCustomColorSpace colors with color spaces with CMYK model. 
-+/* Get the CMYK components of NSDeviceCMYK colors, or NSCustomColorSpace colors with color spaces with CMYK model.   Raise for other types of colors.
- */
--@property (readonly) CGFloat cyanComponent;
--@property (readonly) CGFloat magentaComponent;
--@property (readonly) CGFloat yellowComponent;
--@property (readonly) CGFloat blackComponent;
--- (void)getCyan:(nullable CGFloat *)cyan magenta:(nullable CGFloat *)magenta yellow:(nullable CGFloat *)yellow black:(nullable CGFloat *)black alpha:(nullable CGFloat *)alpha;
-+@property (readonly) CGFloat cyanComponent;         // Valid only on component based colors whose colorSpace model is NSColorSpaceModelCMYK.
-+@property (readonly) CGFloat magentaComponent;      // Valid only on component based colors whose colorSpace model is NSColorSpaceModelCMYK.
-+@property (readonly) CGFloat yellowComponent;       // Valid only on component based colors whose colorSpace model is NSColorSpaceModelCMYK.
-+@property (readonly) CGFloat blackComponent;        // Valid only on component based colors whose colorSpace model is NSColorSpaceModelCMYK.
-+- (void)getCyan:(nullable CGFloat *)cyan magenta:(nullable CGFloat *)magenta yellow:(nullable CGFloat *)yellow black:(nullable CGFloat *)black alpha:(nullable CGFloat *)alpha;         // Valid only on component based colors whose colorSpace model is NSColorSpaceModelCMYK.
- 
- 
--/* For colors with custom colorspace; get the colorspace and individual floating point components, including alpha. Note that all these methods will work for other NSColors which have floating point components. They will raise exceptions otherwise, like other existing colorspace-specific methods.
-+/* In colors with type == NSColorTypeComponentBased, return the colorspace and individual floating point components, including alpha.  Like other colorspace-specific methods these will raise exceptions on other color types.
- */
- @property (readonly, strong) NSColorSpace *colorSpace;
- @property (readonly) NSInteger numberOfComponents;
- - (void)getComponents:(CGFloat *)components;
- 
- 
--/* Get the alpha component. For colors which do not have alpha components, this will return 1.0 (opaque).
-+/* Return the image used for the pattern color. Will raise exception for colors other than type == NSColorTypePattern.
-+ */
-+@property (readonly, strong) NSImage *patternImage;
-+
-+
-+/* Get the alpha component. Valid on all colors; for colors which do not have alpha components, this will return 1.0 (opaque).
- */
- @property (readonly) CGFloat alphaComponent;
- 
 @@ -277,11 +329,6 @@
  - (void)writeToPasteboard:(NSPasteboard *)pasteBoard;
  
@@ -1163,228 +891,25 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -/* Pattern methods. Note that colorWithPatternImage: mistakenly returns a non-autoreleased color in 10.1.x and earlier. This has been fixed in (NSAppKitVersionNumber >= NSAppKitVersionNumberWithPatternColorLeakFix), for apps linked post-10.1.x.
 -*/
 -+ (NSColor *)colorWithPatternImage:(NSImage*)image;
--@property (readonly, strong) NSImage *patternImage; 
 -
  /* Draws the color and adorns it to indicate the type of color. Used by colorwells, swatches, and other UI objects that need to display colors. Implementation in NSColor simply draws the color (with an indication of transparency if the color isn't fully opaque); subclassers can draw more stuff as they see fit.
  */
  - (void)drawSwatchInRect:(NSRect)rect;
-@@ -289,17 +336,35 @@
- 
- /* Convert to and from CGColorRef.
- */
--+ (nullable NSColor *)colorWithCGColor:(CGColorRef)cgColor NS_AVAILABLE_MAC(10_8);   // May return nil
--@property (readonly) CGColorRef CGColor NS_RETURNS_INNER_POINTER NS_AVAILABLE_MAC(10_8);      // Returns an autoreleased CGColor. This will never be NULL, although the return value may be an approximation in some cases, so there isn't guaranteed round-trip fidelity.
-++ (nullable NSColor *)colorWithCGColor:(CGColorRef)cgColor NS_AVAILABLE_MAC(10_8);          // May return nil
-+@property (readonly) CGColorRef CGColor NS_RETURNS_INNER_POINTER NS_AVAILABLE_MAC(10_8);    // Returns an autoreleased CGColor. This will never be NULL, although the return value may be an approximation in some cases, so there isn't guaranteed round-trip fidelity.
- 
- 
- /* Global flag for determining whether an application supports alpha.  This flag is consulted when an application imports alpha (through color dragging, for instance). The value of this flag also determines whether the color panel has an opacity slider. This value is YES by default, indicating that the opacity components of imported colors will be set to 1.0. If an application wants alpha, it can either set the "NSIgnoreAlpha" default to NO or call the set method below.
- 
- This method provides a global approach to removing alpha which might not always be appropriate. Applications which need to import alpha sometimes should set this flag to NO and explicitly make colors opaque in cases where it matters to them.
- */
--#if NSCOLOR_USE_CLASS_PROPERTIES
- @property (class) BOOL ignoresAlpha;
--#endif
-+
-+
+
 +/* Get the color space name of the color. Note that here "color space name" doesn't refer to the name of an NSColorSpace, but rather an older way to distinguish the color type of different types of colors, as described at the top of this file. Should be implemented by subclassers for code destined to run on 10.12 or earlier. Newer code can choose to implement type instead.  This method will be deprecated in the near future.
 + */
 +@property (readonly, copy) NSColorSpaceName colorSpaceName;
 +
-+
-+/* Convert the color to a color of another color space name. This may return nil if the specified conversion cannot be done. The abstract implementation of this method returns the receiver if the specified name matches that of the receiver; otherwise it returns nil. Subclassers who can convert themselves to other color space names override this method to do something better.
-+ 
-+ The device description argument allows the color to specialize itself for the given device.  Device descriptions can be obtained from windows, screens, and printers with the "deviceDescription" method.
-+ 
-+ If device is nil then the current device (as obtained from the currently lockFocus'ed view's window or, if printing, the current printer) is used. The method without the device: argument passes nil for the device.
-+ 
-+ If colorSpaceName is nil, then the most appropriate color space is used.
-+ 
-+ These methods will be deprecated in the near future. colorUsingType: and colorUsingColorSpace: are the preferred ways to convert colors into other types or color spaces.
-+ */
+
 +- (nullable NSColor *)colorUsingColorSpaceName:(nullable NSColorSpaceName)name device:(nullable NSDictionary<NSDeviceDescriptionKey, id> *)deviceDescription;
 +- (nullable NSColor *)colorUsingColorSpaceName:(NSColorSpaceName)name;
 +
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorList.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorList.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorList.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorList.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSColorList.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -20,6 +20,9 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+typedef NSString * NSColorListName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSColorName NS_EXTENSIBLE_STRING_ENUM;
-+
- @class NSColor, NSBundle;
- 
- @interface NSColorList : NSObject <NSSecureCoding> {
-@@ -49,40 +52,40 @@
- 
- /* Returns all color lists in the user's color list path, including those added at runtime. Creating a named color list and saving with writeToFile:nil will add it to this list; removeFile will remove it from this list. (That is what happens as the user creates and destroys color lists in the color panel.)
- */
--+ (NSArray<NSColorList *> *)availableColorLists;
-+@property (class, readonly, copy) NSArray<NSColorList *> *availableColorLists;
- 
- /* Returns the named color list from availableColorLists
- */
--+ (nullable NSColorList *)colorListNamed:(NSString *)name;
-++ (nullable NSColorList *)colorListNamed:(NSColorListName)name;
- 
- /* Creates a color list; specify @"" if you don't want a name. NOTE that this does not add the color list to availableColorLists until the color list is saved into the user's path with writeToFile:nil.
- */
--- (instancetype)initWithName:(NSString *)name;			
--- (nullable instancetype)initWithName:(NSString *)name fromFile:(nullable NSString *)path;	/* Load initial contents */
-+- (instancetype)initWithName:(NSColorListName)name;
-+- (nullable instancetype)initWithName:(NSColorListName)name fromFile:(nullable NSString *)path;	/* Load initial contents */
- 
- /* Name of the color list
- */
--@property (nullable, readonly, copy) NSString *name;
-+@property (nullable, readonly, copy) NSColorListName name;
- 
- /* If key already exists, sets the corresponding color. Otherwise inserts the color at the end.
- */
--- (void)setColor:(NSColor *)color forKey:(NSString *)key;
-+- (void)setColor:(NSColor *)color forKey:(NSColorName)key;
- 
- /* Inserts color at the specified location. If a color by the same key is already in the list but at a different location it is removed from there.
- */
--- (void)insertColor:(NSColor *)color key:(NSString *)key atIndex:(NSUInteger)loc;
-+- (void)insertColor:(NSColor *)color key:(NSColorName)key atIndex:(NSUInteger)loc;
- 
- /* No-op if key doesn't exist.
- */
--- (void)removeColorWithKey:(NSString *)key;
-+- (void)removeColorWithKey:(NSColorName)key;
- 
- /* Returns nil if key doesn't exist.
- */
--- (nullable NSColor *)colorWithKey:(NSString *)key;
-+- (nullable NSColor *)colorWithKey:(NSColorName)key;
- 
- /* Use this array to get count of colors and enumerate them according to the ordering specified when inserting.
- */
--@property (readonly, copy) NSArray<NSString *> *allKeys;
-+@property (readonly, copy) NSArray<NSColorName> *allKeys;
- 
- /* Depends on the source of the colorlist file
- */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPanel.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPanel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPanel.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPanel.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSColorPanel.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -51,7 +51,7 @@
-     id			_opacitySlider;
-     id			_opacityText;
-     id			_opacityView;
--    id			_modalButtons;
-+    id            _modalButtons;
-     id			_pickerView;
-     id			_customViewsList;
-     id			_customPickerList;
-@@ -74,12 +74,12 @@
-     BOOL		_continuous;
-     BOOL		_allowColorSetting;
-     BOOL		_stillInitializing;
--    BOOL                _reserved5;
-+    BOOL                _hasModalAppearance;
-     id			_opacityTextController;
- }
- 
--+ (NSColorPanel *)sharedColorPanel;
--+ (BOOL)sharedColorPanelExists;
-+@property (class, readonly, strong) NSColorPanel *sharedColorPanel;
-+@property (class, readonly) BOOL sharedColorPanelExists;
- + (BOOL)dragColor:(NSColor *)color withEvent:(NSEvent *)event fromView:(NSView *)sourceView;
- + (void)setPickerMask:(NSColorPanelOptions)mask;
- + (void)setPickerMode:(NSColorPanelMode)mode;
-@@ -108,15 +108,15 @@
- APPKIT_EXTERN NSNotificationName NSColorPanelColorDidChangeNotification;
- 
- 
--static const NSColorPanelMode NSNoModeColorPanel NS_AVAILABLE_MAC(10_5) /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeNone", macosx(10.5, 10.12))*/ = NSColorPanelModeNone;
--static const NSColorPanelMode NSGrayModeColorPanel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeGray", macosx(10.0, 10.12))*/ = NSColorPanelModeGray;
--static const NSColorPanelMode NSRGBModeColorPanel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeRGB", macosx(10.0, 10.12))*/ = NSColorPanelModeRGB;
--static const NSColorPanelMode NSCMYKModeColorPanel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeCMYK", macosx(10.0, 10.12))*/ = NSColorPanelModeCMYK;
--static const NSColorPanelMode NSHSBModeColorPanel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeHSB", macosx(10.0, 10.12))*/ = NSColorPanelModeHSB;
--static const NSColorPanelMode NSCustomPaletteModeColorPanel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeCustomPalette", macosx(10.0, 10.12))*/ = NSColorPanelModeCustomPalette;
--static const NSColorPanelMode NSColorListModeColorPanel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeColorList", macosx(10.0, 10.12))*/ = NSColorPanelModeColorList;
--static const NSColorPanelMode NSWheelModeColorPanel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeWheel", macosx(10.0, 10.12))*/ = NSColorPanelModeWheel;
--static const NSColorPanelMode NSCrayonModeColorPanel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorPanelModeCrayon", macosx(10.0, 10.12))*/ = NSColorPanelModeCrayon;
-+static const NSColorPanelMode NSNoModeColorPanel NS_AVAILABLE_MAC(10_5) /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeNone", 10.5, 10.12)*/ = NSColorPanelModeNone;
-+static const NSColorPanelMode NSGrayModeColorPanel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeGray", 10.0, 10.12)*/ = NSColorPanelModeGray;
-+static const NSColorPanelMode NSRGBModeColorPanel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeRGB", 10.0, 10.12)*/ = NSColorPanelModeRGB;
-+static const NSColorPanelMode NSCMYKModeColorPanel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeCMYK", 10.0, 10.12)*/ = NSColorPanelModeCMYK;
-+static const NSColorPanelMode NSHSBModeColorPanel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeHSB", 10.0, 10.12)*/ = NSColorPanelModeHSB;
-+static const NSColorPanelMode NSCustomPaletteModeColorPanel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeCustomPalette", 10.0, 10.12)*/ = NSColorPanelModeCustomPalette;
-+static const NSColorPanelMode NSColorListModeColorPanel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeColorList", 10.0, 10.12)*/ = NSColorPanelModeColorList;
-+static const NSColorPanelMode NSWheelModeColorPanel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeWheel", 10.0, 10.12)*/ = NSColorPanelModeWheel;
-+static const NSColorPanelMode NSCrayonModeColorPanel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorPanelModeCrayon", 10.0, 10.12)*/ = NSColorPanelModeCrayon;
- 
- NS_ASSUME_NONNULL_END
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPicker.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPicker.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPicker.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPicker.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSColorPicker.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPickerTouchBarItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPickerTouchBarItem.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPickerTouchBarItem.h	2016-11-28 23:51:08.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPickerTouchBarItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSColorPickerTouchBarItem.h
-  Application Kit
-- Copyright (c) 2016-2016, Apple Inc.
-+ Copyright (c) 2016-2017, Apple Inc.
-  All rights reserved.
- */
- 
-@@ -9,7 +9,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--@class NSViewController, NSColor, NSImage, NSString, NSColorList;
-+@class NSViewController, NSColor, NSImage, NSString, NSColorList, NSColorSpace;
- 
- NS_CLASS_AVAILABLE_MAC(10_12_2)
- @interface NSColorPickerTouchBarItem : NSTouchBarItem {
-@@ -25,7 +25,7 @@
-     NSImage *_buttonImage;
-     NSColorList *_colorList;
-     id _autounbinder;
--    id _colorPickerReserved __unused;
-+    NSArray<NSColorSpace *> *_allowedColorSpaces;
-     signed char _showsAlpha:1;
-     signed char _supportsPressAndHoldVariants:1;
-     signed char _enabled:1;
 @@ -51,6 +51,9 @@
  /// Whether or not the picker should allow picking a color with non-1.0 alpha. Defaults to `!NSColor.ignoresAlpha`.
  @property BOOL showsAlpha;
@@ -1395,103 +920,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /// The color list displayed in the list color picker. Defaults to the standard system color list. Setting a custom color list will disable the additional tints/shades that appear on long-press.
  @property (strong, null_resettable) NSColorList *colorList;
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPicking.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPicking.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPicking.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorPicking.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSColorPicking.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorSpace.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorSpace.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorSpace.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorSpace.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSColorSpace.h
- 	Application Kit
--	Copyright (c) 2004-2016, Apple Inc.
-+	Copyright (c) 2004-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -15,9 +15,6 @@
- 
- @class NSData;
- 
--// By default class properties are enabled and available for Swift 3 and ObjC apps
--#define NSCOLORSPACE_USE_CLASS_PROPERTIES APPKIT_SWIFT_SDK_EPOCH_AT_LEAST(2)
--
- 
- typedef NS_ENUM(NSInteger, NSColorSpaceModel) {
-     NSColorSpaceModelUnknown = -1,
-@@ -66,7 +63,6 @@
- @property (readonly) NSColorSpaceModel colorSpaceModel;
- @property (nullable, readonly, copy) NSString *localizedName;	// Will return nil if no localized name
- 
--#if NSCOLORSPACE_USE_CLASS_PROPERTIES
- @property (class, strong, readonly) NSColorSpace *sRGBColorSpace NS_AVAILABLE_MAC(10_5);
- @property (class, strong, readonly) NSColorSpace *genericGamma22GrayColorSpace NS_AVAILABLE_MAC(10_6);             // The grayscale color space with gamma 2.2, compatible with sRGB
- 
-@@ -83,7 +79,6 @@
- @property (class, strong, readonly) NSColorSpace *deviceRGBColorSpace;		// NSColorSpace corresponding to Cocoa color space name NSDeviceRGBColorSpace
- @property (class, strong, readonly) NSColorSpace *deviceGrayColorSpace;		// NSColorSpace corresponding to Cocoa color space name NSDeviceWhiteColorSpace
- @property (class, strong, readonly) NSColorSpace *deviceCMYKColorSpace;		// NSColorSpace corresponding to Cocoa color space name NSDeviceCMYKColorSpace
--#endif
- 
- /* Return the list of color spaces available on the system that are displayed by the color panel, in the order they are displayed in the color panel. Doesn't return arbitrary color spaces which may have been created on the fly, or spaces without user displayable names. Pass model==NSUnknownColorSpaceModel to get all color spaces. Empty array is returned if no color spaces are available for the specified model.
- */
-@@ -92,14 +87,14 @@
- @end
- 
- 
--static const NSColorSpaceModel NSUnknownColorSpaceModel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorSpaceModelUnknown", macosx(10.0, 10.12))*/ = NSColorSpaceModelUnknown;
--static const NSColorSpaceModel NSGrayColorSpaceModel    /*API_DEPRECATED_WITH_REPLACEMENT("NSColorSpaceModelGray", macosx(10.0, 10.12))*/ = NSColorSpaceModelGray;
--static const NSColorSpaceModel NSRGBColorSpaceModel     /*API_DEPRECATED_WITH_REPLACEMENT("NSColorSpaceModelRGB", macosx(10.0, 10.12))*/ = NSColorSpaceModelRGB;
--static const NSColorSpaceModel NSCMYKColorSpaceModel    /*API_DEPRECATED_WITH_REPLACEMENT("NSColorSpaceModelCMYK", macosx(10.0, 10.12))*/ = NSColorSpaceModelCMYK;
--static const NSColorSpaceModel NSLABColorSpaceModel     /*API_DEPRECATED_WITH_REPLACEMENT("NSColorSpaceModelLAB", macosx(10.0, 10.12))*/ = NSColorSpaceModelLAB;
--static const NSColorSpaceModel NSDeviceNColorSpaceModel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorSpaceModelDeviceN", macosx(10.0, 10.12))*/ = NSColorSpaceModelDeviceN;
--static const NSColorSpaceModel NSIndexedColorSpaceModel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorSpaceModelIndexed", macosx(10.0, 10.12))*/ = NSColorSpaceModelIndexed;
--static const NSColorSpaceModel NSPatternColorSpaceModel /*API_DEPRECATED_WITH_REPLACEMENT("NSColorSpaceModelPatterned", macosx(10.0, 10.12))*/ = NSColorSpaceModelPatterned;
-+static const NSColorSpaceModel NSUnknownColorSpaceModel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorSpaceModelUnknown", 10.0, 10.12)*/ = NSColorSpaceModelUnknown;
-+static const NSColorSpaceModel NSGrayColorSpaceModel    /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorSpaceModelGray", 10.0, 10.12)*/ = NSColorSpaceModelGray;
-+static const NSColorSpaceModel NSRGBColorSpaceModel     /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorSpaceModelRGB", 10.0, 10.12)*/ = NSColorSpaceModelRGB;
-+static const NSColorSpaceModel NSCMYKColorSpaceModel    /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorSpaceModelCMYK", 10.0, 10.12)*/ = NSColorSpaceModelCMYK;
-+static const NSColorSpaceModel NSLABColorSpaceModel     /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorSpaceModelLAB", 10.0, 10.12)*/ = NSColorSpaceModelLAB;
-+static const NSColorSpaceModel NSDeviceNColorSpaceModel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorSpaceModelDeviceN", 10.0, 10.12)*/ = NSColorSpaceModelDeviceN;
-+static const NSColorSpaceModel NSIndexedColorSpaceModel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorSpaceModelIndexed", 10.0, 10.12)*/ = NSColorSpaceModelIndexed;
-+static const NSColorSpaceModel NSPatternColorSpaceModel /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSColorSpaceModelPatterned", 10.0, 10.12)*/ = NSColorSpaceModelPatterned;
- 
- 
- NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorWell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorWell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorWell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorWell.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSColorWell.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBox.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBox.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBox.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBox.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSComboBox.h
- 	Application Kit
--	Copyright (c) 1996-2016, Apple Inc.
-+	Copyright (c) 1996-2017, Apple Inc.
- 	All rights reserved.
- */
- 
 @@ -65,10 +65,10 @@
  
  @property BOOL completes;
@@ -1505,86 +937,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* These methods can only be used when usesDataSource is NO */
  - (void)addItemWithObjectValue:(id)object;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBoxCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBoxCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBoxCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBoxCell.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSComboBoxCell.h
- 	Application Kit
--	Copyright (c) 1996-2016, Apple Inc.
-+	Copyright (c) 1996-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSControl.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSControl.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSControl.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSControl.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSControl.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -154,8 +154,7 @@
- // Use formatters instead.  See -[NSControl formatter] and -[NSControl setFormatter:].
- - (void)setFloatingPointFormat:(BOOL)autoRange left:(NSUInteger)leftDigits right:(NSUInteger)rightDigits NS_DEPRECATED_MAC(10_0, 10_0);
- 
--+ (void)setCellClass:(nullable Class)factoryId;
--+ (nullable Class)cellClass;
-+@property (class, nullable) Class cellClass;
- 
- @property (nullable, strong) __kindof NSCell *cell;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSController.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSController.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSController.h
- 	Application Kit
--	Copyright (c) 2002-2016, Apple Inc.
-+	Copyright (c) 2002-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
+
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,18 +1,19 @@
- /*
- 	NSCursor.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
- #import <Foundation/NSObject.h>
- #import <Foundation/NSGeometry.h>
-+#import <AppKit/NSApplication.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSColor, NSEvent, NSImage;
- 
--#define NSAppKitVersionNumberWithCursorSizeSupport 682.0
-+static const NSAppKitVersion NSAppKitVersionNumberWithCursorSizeSupport = 682.0;
- 
- @interface NSCursor : NSObject <NSCoding> {
-     /*All instance variables are private*/
-@@ -28,7 +29,7 @@
- 
- /* Returns the application's current cursor. This is not necessarily the cursor that is currently being displayed on the system. If you need the currently displayed cursor, use currentSystemCursor.
- */
--+ (NSCursor *)currentCursor;
-+@property (class, readonly, strong) NSCursor *currentCursor;
- 
- /* Returns an NSCursor whose image and hot spot match those of the cursor that is currently being displayed on the system, regardless of which application set that cursor. For example, this allows an inactive application to examine the image and hot spot of a cursor set by the active application. This API doesn't care whether the cursor is hidden; it will return an NSCursor whose image matches the cursor you would see if it were visible.
-  
 @@ -36,26 +37,26 @@
   
   This method returns nil if the currently displayed cursor could not be fetched.
@@ -1592,45 +949,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -+ (nullable NSCursor *)currentSystemCursor NS_AVAILABLE_MAC(10_6);
 +@property (class, readonly, nullable, strong) NSCursor *currentSystemCursor NS_AVAILABLE_MAC(10_6);
  
--+ (NSCursor *)arrowCursor;
--+ (NSCursor *)IBeamCursor;
--+ (NSCursor *)pointingHandCursor;
--+ (NSCursor *)closedHandCursor;
--+ (NSCursor *)openHandCursor;
--+ (NSCursor *)resizeLeftCursor;
--+ (NSCursor *)resizeRightCursor;
--+ (NSCursor *)resizeLeftRightCursor;
--+ (NSCursor *)resizeUpCursor;
--+ (NSCursor *)resizeDownCursor;
--+ (NSCursor *)resizeUpDownCursor;
--+ (NSCursor *)crosshairCursor;
--+ (NSCursor *)disappearingItemCursor;
--+ (NSCursor *)operationNotAllowedCursor NS_AVAILABLE_MAC(10_5);
--+ (NSCursor *)dragLinkCursor NS_AVAILABLE_MAC(10_6);
--+ (NSCursor *)dragCopyCursor NS_AVAILABLE_MAC(10_6);
--+ (NSCursor *)contextualMenuCursor NS_AVAILABLE_MAC(10_6);
--+ (NSCursor *)IBeamCursorForVerticalLayout NS_AVAILABLE_MAC(10_7);
-+@property (class, readonly, strong) NSCursor *arrowCursor;
-+@property (class, readonly, strong) NSCursor *IBeamCursor;
-+@property (class, readonly, strong) NSCursor *pointingHandCursor;
-+@property (class, readonly, strong) NSCursor *closedHandCursor;
-+@property (class, readonly, strong) NSCursor *openHandCursor;
-+@property (class, readonly, strong) NSCursor *resizeLeftCursor;
-+@property (class, readonly, strong) NSCursor *resizeRightCursor;
-+@property (class, readonly, strong) NSCursor *resizeLeftRightCursor;
-+@property (class, readonly, strong) NSCursor *resizeUpCursor;
-+@property (class, readonly, strong) NSCursor *resizeDownCursor;
-+@property (class, readonly, strong) NSCursor *resizeUpDownCursor;
-+@property (class, readonly, strong) NSCursor *crosshairCursor;
-+@property (class, readonly, strong) NSCursor *disappearingItemCursor;
-+@property (class, readonly, strong) NSCursor *operationNotAllowedCursor NS_AVAILABLE_MAC(10_5);
-+@property (class, readonly, strong) NSCursor *dragLinkCursor NS_AVAILABLE_MAC(10_6);
-+@property (class, readonly, strong) NSCursor *dragCopyCursor NS_AVAILABLE_MAC(10_6);
-+@property (class, readonly, strong) NSCursor *contextualMenuCursor NS_AVAILABLE_MAC(10_6);
-+@property (class, readonly, strong) NSCursor *IBeamCursorForVerticalLayout NS_AVAILABLE_MAC(10_7);
- 
- - (instancetype)initWithImage:(NSImage *)newImage hotSpot:(NSPoint)point NS_DESIGNATED_INITIALIZER;
- - (instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
 @@ -72,12 +73,12 @@
  - (void)push;
  - (void)pop;
@@ -1650,104 +968,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCustomImageRep.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCustomImageRep.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCustomImageRep.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCustomImageRep.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSCustomImageRep.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCustomTouchBarItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCustomTouchBarItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCustomTouchBarItem.h	2016-11-28 23:51:08.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCustomTouchBarItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSCustomTouchBarItem.h
-  Application Kit
-- Copyright (c) 2015-2016, Apple Inc.
-+ Copyright (c) 2015-2017, Apple Inc.
-  All rights reserved.
- */
- 
-@@ -17,20 +17,21 @@
-     NSString *_customizationLabel;
-     NSInteger _preferredPopoverTransposerPriority;
-     Class _preferredPopoverTransposerClass;
-+    CGFloat _preferredZOrder;
- #if !__OBJC2__
--    void *_customTouchBarItemReserved[4] __unused;
-+    void *_customTouchBarItemReserved[3] __unused;
- #endif /* !__OBJC2__ */
- }
- 
- /*
--    A view to be displayed in the touch bar in the location corresponding to this item. 
-+    A view to be displayed in the NSTouchBar in the location corresponding to this item.
-     By default, the getter for this property will return this item's view controller's view. If this property is set explicitly, the view controller will be set to nil.
-     This property is archived.
- */
- @property (readwrite, strong) __kindof NSView *view;
- 
- /*
--    A view controller whose view is to be displayed in the touch bar in the location corresponding to this item.
-+    A view controller whose view is to be displayed in the NSTouchBar in the location corresponding to this item.
-     By default, this property is nil. When set, this item's view property will automatically return the view associated with this view controller.
-     This property is archived.
- */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDataAsset.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDataAsset.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDataAsset.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDataAsset.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSDataAsset.h
- 	Application Kit
--	Copyright (c) 2015-2016, Apple Inc.
-+	Copyright (c) 2015-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -9,6 +9,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+typedef NSString * NSDataAssetName NS_EXTENSIBLE_STRING_ENUM;
-+
- /* An NSDataAsset instance provides access to a data entry in an asset catalog such as Images.xcassets. Data entries and image entries in asset catalogs do not share the same namespace. For example, if an asset catalog contains an image entry named @"foo" but no data entry named @"foo", [[NSDataAsset alloc] initWithName:@"foo"] will return nil.
- */
- 
-@@ -19,12 +21,12 @@
- - (instancetype)init NS_UNAVAILABLE;
- 
- /// Equivalent to -initWithName:name bundle:[NSBundle mainBundle];
--- (nullable instancetype)initWithName:(NSString *)name;
-+- (nullable instancetype)initWithName:(NSDataAssetName)name;
- /// Create a data asset with the given name from the given bundle. Returns nil if the asset was not found.
--- (nullable instancetype)initWithName:(NSString *)name bundle:(NSBundle *)bundle NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithName:(NSDataAssetName)name bundle:(NSBundle *)bundle NS_DESIGNATED_INITIALIZER;
- 
- /// The name used to reference the data asset
--@property (readonly, copy) NSString *name;
-+@property (readonly, copy) NSDataAssetName name;
- /// The data for this asset, as stored in the asset catalog
- @property (readonly, copy) NSData *data;
- /// The Uniform Type Identifier for this data object.
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSDatePicker.h
- 	Application Kit
--	Copyright (c) 2004-2016, Apple Inc.
-+	Copyright (c) 2004-2017, Apple Inc.
- 	All rights reserved.
- */
- 
 @@ -59,7 +59,7 @@
  
  #pragma mark *** Delegate ***
@@ -1760,24 +983,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePickerCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePickerCell.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePickerCell.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePickerCell.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSDatePickerCell.h
- 	Application Kit
--	Copyright (c) 2004-2016, Apple Inc.
-+	Copyright (c) 2004-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -54,7 +54,7 @@
-         unsigned int forcesLeadingZeroes:1;
-         unsigned int wrapsDateComponentArithmetic:1;
-     } _dcFlags;
--    id _delegate;
-+    __weak id<NSDatePickerCellDelegate> _delegate;
-     NSCalendar *_calendar;
-     NSLocale *_locale;
-     NSTimeZone *_timeZone;
+
 @@ -110,7 +110,7 @@
  
  #pragma mark *** Delegate ***
@@ -1787,50 +993,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDictionaryController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDictionaryController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDictionaryController.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDictionaryController.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSDictionaryController.h
- 	Application Kit
--	Copyright (c) 2002-2016, Apple Inc.
-+	Copyright (c) 2002-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDockTile.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDockTile.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDockTile.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDockTile.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,16 +1,16 @@
- /*
- 	NSDockTile.h
- 	Application Kit
--	Copyright (c) 2006-2016, Apple Inc.
-+	Copyright (c) 2006-2017, Apple Inc.
- 	All rights reserved.
- */
- 
- #import <Foundation/NSGeometry.h>
- #import <Foundation/NSObject.h>
- #import <Foundation/NSString.h>
-+#import <AppKit/NSApplication.h>
- 
--#define NSAppKitVersionNumberWithDockTilePlugInSupport 1001.0
--
-+static const NSAppKitVersion NSAppKitVersionNumberWithDockTilePlugInSupport = 1001.0;
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -19,7 +19,7 @@
- NS_CLASS_AVAILABLE(10_5, NA)
- @interface NSDockTile : NSObject {
-     @private
--    id _owner;
-+    __weak id _owner;
-     void *_dockContextRef;
-     NSView *_contentView;
-     NSView *_frameView;
 @@ -56,7 +56,7 @@
  
  /* -owner will return NSApp for the application dock tile, or the NSWindow for a mini window dock tile.
@@ -1843,69 +1009,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocument.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocument.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocument.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocument.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,19 +1,21 @@
- /*
- 	NSDocument.h
- 	Application Kit
--	Copyright (c) 1997-2016, Apple Inc.
-+	Copyright (c) 1997-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-+#import <AppKit/NSNib.h>
- #import <AppKit/NSNibDeclarations.h>
- #import <AppKit/NSUserInterfaceValidation.h>
- #import <Foundation/NSArray.h>
- #import <Foundation/NSDictionary.h>
- #import <Foundation/NSFilePresenter.h>
-+#import <AppKit/NSPrintInfo.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--@class NSData, NSDate, NSError, NSFileWrapper, NSMenuItem, NSPageLayout, NSPrintInfo, NSPrintOperation, NSSavePanel, NSUndoManager, NSURL, NSView, NSWindow, NSWindowController;
-+@class NSData, NSDate, NSError, NSFileWrapper, NSMenuItem, NSPageLayout, NSPrintInfo, NSPrintOperation, NSSavePanel, NSSharingService, NSSharingServicePicker, NSUndoManager, NSURL, NSView, NSWindow, NSWindowController;
- 
- typedef NS_ENUM(NSUInteger, NSDocumentChangeType) {
- 
-@@ -458,13 +460,13 @@
-  
- AppKit invokes this method at a variety of times, and not always on the main thread. For example, -autosaveWithImplicitCancellability:completionHandler: invokes this as part of determining whether the autosaving will be an NSAutosaveInPlaceOperation instead of an NSAutosaveElsewhereOperation. For another example, -canCloseDocumentWithDelegate:shouldCloseSelector:contextInfo: and NSDocumentController's machinery for handling unsaved changes at application termination time both invoke this as part of determining whether alerts about unsaved changes should be presented to the user.
- */
--+ (BOOL)autosavesInPlace NS_AVAILABLE_MAC(10_7);
-+@property(class, readonly) BOOL autosavesInPlace NS_AVAILABLE_MAC(10_7);
- 
- /* Return YES if the receiving subclass of NSDocument supports Mac OS 10.7 version preservation, NO otherwise. The default implementation of this method returns [self autosavesInPlace]. You can override it and return NO to declare that NSDocument should not preserve old document versions.
- 
- Returning NO from this method will disable version browsing and -revertDocumentToSaved:, which rely on version preservation when autosaving in place. Returning YES from this method when +autosavesInPlace returns NO will result in undefined behavior.
-  */
--+ (BOOL)preservesVersions NS_AVAILABLE_MAC(10_7);
-+@property(class, readonly) BOOL preservesVersions NS_AVAILABLE_MAC(10_7);
- 
- /* The action of the Browse Saved Versions menu item in a document-based application. The default implementation causes the document's main window, specified by [self windowForSheet], to enter the Versions browser.
- */
-@@ -482,7 +484,7 @@
- 
- AppKit invokes this method at a variety of times. For example, when -updateChangeCount is called with NSChangeDone (without NSChangeDiscardable), NSDocument will the next autosave to use NSAutosaveAsOperation and return the document into a draft.
- */
--+ (BOOL)autosavesDrafts NS_AVAILABLE_MAC(10_8);
-+@property(class, readonly) BOOL autosavesDrafts NS_AVAILABLE_MAC(10_8);
- 
- /* Return the document type that should be used for an autosave operation. The default implementation just returns [self fileType].
- */
-@@ -633,11 +635,11 @@
- 
- For backward binary compatibility with Mac OS 10.3 and earlier, the default implementation of this method invokes [self printShowingPrintPanel:showPrintPanel] if -printShowingPrintPanel: is overridden. When doing this it uses private functionality to arrange for 1) the print settings to take effect despite the fact that the override of -printShowingPrintPanel: can't possibly know about them, and 2) getting notified when the print operation has been completed, so it can message the delegate at the correct time. Correct messaging of the delegate is necessary for correct handling of the Print Apple event.
- */
--- (void)printDocumentWithSettings:(NSDictionary<NSString *, id> *)printSettings showPrintPanel:(BOOL)showPrintPanel delegate:(nullable id)delegate didPrintSelector:(nullable SEL)didPrintSelector contextInfo:(nullable void *)contextInfo;
-+- (void)printDocumentWithSettings:(NSDictionary<NSPrintInfoAttributeKey, id> *)printSettings showPrintPanel:(BOOL)showPrintPanel delegate:(nullable id)delegate didPrintSelector:(nullable SEL)didPrintSelector contextInfo:(nullable void *)contextInfo;
- 
- /* Create a print operation that can be run to print the document's current contents, and return it if successful. If not successful, return nil after setting *outError to an NSError that encapsulates the reason why the print operation could not be created. The NSPrintInfo attributes in the passed-in printSettings dictionary should be added to a copy of the document's print info, and the resulting print info should be used for the operation. The default implementation of this method does nothing. You must override it to enable printing in your application.
- */
--- (nullable NSPrintOperation *)printOperationWithSettings:(NSDictionary<NSString *, id> *)printSettings error:(NSError **)outError;
-+- (nullable NSPrintOperation *)printOperationWithSettings:(NSDictionary<NSPrintInfoAttributeKey, id> *)printSettings error:(NSError **)outError;
- 
- /* Run a print operation, possibly with printing UI presented document-modally. When printing is completed, regardless of success or failure, or has been cancelled, send the message selected by didRunSelector to the delegate, with the contextInfo as the last argument. The method selected by didRunSelector must have the same signature as:
- 
 @@ -655,6 +657,28 @@
   */
  @property (readonly, strong) NSPrintOperation *PDFPrintOperation NS_AVAILABLE_MAC(10_9);
@@ -1935,15 +1038,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  #pragma mark *** Change Management ***
  
  /* Return YES if the document has changes that have not been saved, NO otherwise, primarily determined by the history of previous invocations of -updateChangeCount:. The default implementation of this method returns NO immediately after invocation of -updateChangeCount:NSChangeCleared. It will then return YES if subsequent invocations of -updateChangeCount: have recorded a situation in which the document has changes that have not been saved. Also, it will always return YES after invocation of -updateChangeCount:NSChangeReadOtherContents, until the next invocation of -updateChangeCount:NSChangeCleared. (-updateChangeCount:NSChangeAutosaved has no effect on what the default implementation of this method returns.) Lastly, because NSDocument implements Cocoa Bindings' NSEditorRegistration informal protocol, the default implementation will return YES whenever there are registered key-value binding editors.
-@@ -713,7 +737,7 @@
- 
- /* Return the name of the nib to be used by -makeWindowControllers. The default implementation returns nil. You can override this method to return the name of a nib in your application's resources; the class of the file's owner in that nib must match the class of this object, and the window outlet of the file's owner should be connected to a window. Virtually every subclass of NSDocument has to override either -makeWindowControllers or -windowNibName.
- */
--@property (nullable, readonly, copy) NSString *windowNibName;
-+@property (nullable, readonly, copy) NSNibName windowNibName;
- 
- /* Be notified that a window controller will or did load a nib with this document as the nib file's owner. The default implementations of these methods do nothing. You can override these methods to do additional setup during the creation of the document's user interface, especially when there's no other reason to create a custom subclass of NSWindowController, so you're not, and you're simply overriding -windowNibName instead of -makeWindowControllers.
- */
 @@ -767,11 +791,11 @@
  
  /* Return the names of the types for which this class can be instantiated for the application to play the Editor or Viewer role. The default implementation of this method returns information derived from the application's Info.plist. You must typically override it in document classes that are dynamically loaded from plugins. NSDocumentController uses this method when presenting an open panel and when trying to figure the NSDocument subclass to instantiate when opening a particular type of document.
@@ -1970,15 +1064,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentController.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSDocumentController.h
- 	Application Kit
--	Copyright (c) 1997-2016, Apple Inc.
-+	Copyright (c) 1997-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 @@ -29,7 +29,7 @@
      1) Instantiate your NSDocumentController subclass in the application's main nib, or
      2) Allocate and initialize an instance of your subclass in your application delegate's applicationWillFinishLaunching: method.
@@ -1988,15 +1074,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* The designated initializer. The first instance of NSDocumentController to be allocate and initialized during application launch is used as the shared document controller.
  */
-@@ -105,7 +105,7 @@
- */
- - (void)beginOpenPanelWithCompletionHandler:(void (^)(NSArray<NSURL *> * __nullable))completionHandler NS_AVAILABLE_MAC(10_8);
- 
--/* Present an open panel, which may or may not be application-modal, to the user, specifying a list of UTIs for openable files. Invoke the completion handler with NSOKButton or NSCancelButton depending on how the user dismisses the panel.
-+/* Present an open panel, which will always be non-modal, to the user, specifying a list of UTIs for openable files. Invoke the completion handler with NSOKButton or NSCancelButton depending on how the user dismisses the panel.
- 
- You typically would not invoke this method directly. You can override it though if you need to customize the open panel before it gets displayed.
- */
+
 @@ -193,6 +193,20 @@
  */
  - (nullable __kindof NSDocument *)duplicateDocumentWithContentsOfURL:(NSURL *)url copying:(BOOL)duplicateByCopying displayName:(nullable NSString *)displayNameOrNil error:(NSError **)outError NS_AVAILABLE_MAC(10_7);
@@ -2018,39 +1096,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  #pragma mark *** Error Presentation ***
  
  /* Methods that are declared by NSResponder and also implemented by NSDocumentController, even though for historical reasons NSDocumentController is not a subclass of NSResponder. NSDocumentController's default implementations are equivalent to NSResponder's while treating the application object as the "next responder" and forwarding error presentation messages to it.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentScripting.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentScripting.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentScripting.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentScripting.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSDocumentScripting.h
-         AppKit Framework
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDragging.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDragging.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDragging.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDragging.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSDragging.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -12,6 +12,8 @@
- #import <Foundation/NSGeometry.h>
- #import <limits.h>
- 
-+#import <AppKit/NSPasteboard.h>
-+
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSDraggingItem, NSDraggingSession, NSImage, NSPasteboard, NSView, NSWindow;
 @@ -77,7 +79,7 @@
  - (nullable id)draggingSource;
  - (NSInteger)draggingSequenceNumber;
@@ -2060,15 +1109,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* Controls the dragging formation while the drag is over this destination. The default value is the current drag formation. */
  @property NSDraggingFormation draggingFormation NS_AVAILABLE_MAC(10_7);
-@@ -96,7 +98,7 @@
- 
- /* Enumerate through each dragging item. Any changes made to the properties of the draggingItem are reflected in the drag and are automatically removed when the drag exits. Classes in the provided array must implement the NSPasteboardReading protocol. Cocoa classes that implement this protocol include NSImage, NSString, NSURL, NSColor, NSAttributedString, and NSPasteboardItem. For every item on the pasteboard, each class in the provided array will be queried for the types it can read using -readableTypesForPasteboard:. An instance will be created of the first class found in the provided array whose readable types match a conforming type contained in that pasteboard item. If an Instance is created from the pasteboard item data, it is placed into an NSDraggingItem along with the dragging properties of that item such as the dragging image. The NSDraggingItem is then passed as a parameter to the provided block. Additional search options, such as restricting the search to file URLs with particular content types, can be specified with a search options dictionary.  See the comments for the Pasteboard Reading Options keys in NSPasteboard.h for a full description. Note: all coordinate properties in the NSDraggingItem are in the coordinate system of view. If view is nil, the screen coordinate space is used.
- */
--- (void)enumerateDraggingItemsWithOptions:(NSDraggingItemEnumerationOptions)enumOpts forView:(nullable  NSView *)view classes:(NSArray<Class> *)classArray searchOptions:(NSDictionary<NSString *, id> *)searchOptions usingBlock:(void (^)(NSDraggingItem *draggingItem, NSInteger idx, BOOL *stop))block NS_AVAILABLE_MAC(10_7);
-+- (void)enumerateDraggingItemsWithOptions:(NSDraggingItemEnumerationOptions)enumOpts forView:(nullable  NSView *)view classes:(NSArray<Class> *)classArray searchOptions:(NSDictionary<NSPasteboardReadingOptionKey, id> *)searchOptions usingBlock:(void (^)(NSDraggingItem *draggingItem, NSInteger idx, BOOL *stop))block NS_AVAILABLE_MAC(10_7);
- 
- @property (readonly) NSSpringLoadingHighlight springLoadingHighlight NS_AVAILABLE_MAC(10_11);
- 
+
 @@ -119,7 +121,7 @@
  - (BOOL)performDragOperation:(id <NSDraggingInfo>)sender;
  - (void)concludeDragOperation:(nullable id <NSDraggingInfo>)sender;
@@ -2091,101 +1132,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (NSDragOperation)draggingSourceOperationMaskForLocal:(BOOL)flag NS_DEPRECATED_MAC(10_0, 10_7, "Use -draggingSession:sourceOperationMaskForDraggingContext: instead");
  - (void)draggedImage:(null_unspecified NSImage *)image beganAt:(NSPoint)screenPoint NS_DEPRECATED_MAC(10_0, 10_7, "Use -draggingSession:willBeginAtPoint: instead");
  - (void)draggedImage:(null_unspecified NSImage *)image endedAt:(NSPoint)screenPoint operation:(NSDragOperation)operation NS_DEPRECATED_MAC(10_0, 10_7, "Use -draggingSession:endedAtPoint:operation: instead");
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDraggingItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDraggingItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDraggingItem.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDraggingItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSDraggingItem.h
- 	Application Kit
--	Copyright (c) 2010-2016, Apple Inc.
-+	Copyright (c) 2010-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -16,26 +16,27 @@
- @protocol NSPasteboardWriting;
- 
- 
--APPKIT_EXTERN NSString * const NSDraggingImageComponentIconKey NS_AVAILABLE_MAC(10_7);
--APPKIT_EXTERN NSString * const NSDraggingImageComponentLabelKey NS_AVAILABLE_MAC(10_7);
-+typedef NSString * NSDraggingImageComponentKey NS_EXTENSIBLE_STRING_ENUM;
-+APPKIT_EXTERN NSDraggingImageComponentKey const NSDraggingImageComponentIconKey NS_AVAILABLE_MAC(10_7);
-+APPKIT_EXTERN NSDraggingImageComponentKey const NSDraggingImageComponentLabelKey NS_AVAILABLE_MAC(10_7);
- 
- NS_CLASS_AVAILABLE(10_7, NA)
- @interface NSDraggingImageComponent : NSObject {
- @private
--    NSString *_key;
-+    NSDraggingImageComponentKey _key;
-     id	_contents;
-     NSRect _frame;
- }
- 
--+ (NSDraggingImageComponent *)draggingImageComponentWithKey:(NSString *)key;
-++ (NSDraggingImageComponent *)draggingImageComponentWithKey:(NSDraggingImageComponentKey)key;
- 
- /* Designated initializer */
--- (instancetype)initWithKey:(NSString *)key NS_DESIGNATED_INITIALIZER;
-+- (instancetype)initWithKey:(NSDraggingImageComponentKey)key NS_DESIGNATED_INITIALIZER;
- - (instancetype)init NS_UNAVAILABLE;
- 
- /* key must be unique for each component in an NSDraggingItem. You can create your own named components, but the following names have special meaning. NSDraggingImageComponentIconKey is an image of the item being dragged. NSDraggingImageComponentLabelKey represents a textual label associate with the item, for example, a file name.
- */
--@property (copy) NSString *key;
-+@property (copy) NSDraggingImageComponentKey key;
- 
- /* An object providing the image contents of the component, typically you set an NSImage, but may be anything CALayer accepts.
- */
-@@ -62,7 +63,7 @@
- 
- /* The designated initializer. When creating an NSDraggingItem the pasteboardWriter must implement the NSPasteboardWriting protocol.
- */
--- (instancetype)initWithPasteboardWriter:(id <NSPasteboardWriting>) pasteboardWriter NS_DESIGNATED_INITIALIZER;
-+- (instancetype)initWithPasteboardWriter:(id <NSPasteboardWriting>)pasteboardWriter NS_DESIGNATED_INITIALIZER;
- - (instancetype)init NS_UNAVAILABLE;
- 
- /* When you create an NSDraggingItem, item is the pasteboardWriter passed to initWithPasteboardWriter. However, when enumerating dragging items in an NSDraggingSession or NSDraggingInfo object, item is not the original pasteboardWriter. It is an instance of one of the classes provided to the enumeration method.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDraggingSession.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDraggingSession.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDraggingSession.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDraggingSession.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSDraggingSession.h
- 	Application Kit
--	Copyright (c) 2010-2016, Apple Inc.
-+	Copyright (c) 2010-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -72,7 +72,7 @@
- 
- /* Enumerate through each dragging item. Any changes made to the properties of the draggingItem are reflected in the drag when the destination is not overriding them. Classes in the provided array must implement the NSPasteboardReading protocol. Cocoa classes that implement this protocol include NSImage, NSString, NSURL, NSColor, NSAttributedString, and NSPasteboardItem. For every item on the pasteboard, each class in the provided array will be queried for the types it can read using -readableTypesForPasteboard:. An instance will be created of the first class found in the provided array whose readable types match a conforming type contained in that pasteboard item. If an Instance is created from the pasteboard item data, it is placed into an NSDraggingItem along with the dragging properties of that item such as the drag image. The NSDraggingItem is then passed as a parameter to the provided block. Additional search options, such as restricting the search to file URLs with particular content types, can be specified with a search options dictionary.  See the comments for the Pasteboard Reading Options keys in NSPasteboard.h for a full description. Note: all coordinate properties in the NSDraggingItem are in the coordinate system of view. If view is nil, the screen coordinate space is used.
- */
--- (void)enumerateDraggingItemsWithOptions:(NSDraggingItemEnumerationOptions)enumOpts forView:(nullable NSView *)view classes:(NSArray<Class> *)classArray searchOptions:(NSDictionary<NSString *, id> *)searchOptions usingBlock:(void (NS_NOESCAPE ^)(NSDraggingItem *draggingItem, NSInteger idx, BOOL *stop))block;
-+- (void)enumerateDraggingItemsWithOptions:(NSDraggingItemEnumerationOptions)enumOpts forView:(nullable NSView *)view classes:(NSArray<Class> *)classArray searchOptions:(NSDictionary<NSPasteboardReadingOptionKey, id> *)searchOptions usingBlock:(void (NS_NOESCAPE ^)(NSDraggingItem *draggingItem, NSInteger idx, BOOL *stop))block;
- @end
- 
  
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDrawer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDrawer.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDrawer.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDrawer.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,8 +1,8 @@
- /*
--        NSDrawer.h
--        Application Kit
--        Copyright (c) 1999-2016, Apple Inc.
--        All rights reserved.
-+    NSDrawer.h
-+    Application Kit
-+    Copyright (c) 1999-2017, Apple Inc.
-+    All rights reserved.
- */
- 
- #import <CoreFoundation/CFDate.h>
-@@ -23,15 +23,16 @@
- @protocol NSDrawerDelegate;
- 
+
  typedef NS_ENUM(NSUInteger, NSDrawerState) {
 -    NSDrawerClosedState			= 0,
 -    NSDrawerOpeningState 		= 1,
@@ -2199,18 +1150,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +NS_CLASS_DEPRECATED_MAC(10_0, 10_13, "Drawers are deprecated; consider using NSSplitViewController")
  @interface NSDrawer : NSResponder <NSAccessibilityElement, NSAccessibility>
- {
--    /*All instance variables are private*/
-+    /* All instance variables are private */
-     NSDrawerState 	_drawerState;
-     NSDrawerState	_drawerNextState;
-     NSRectEdge 		_drawerEdge;
 @@ -82,42 +83,29 @@
- 
- @end
- 
--@interface NSWindow(Drawers)
-+@interface NSWindow(NSDrawers)
  
 -@property (nullable, readonly, copy) NSArray<NSDrawer *> *drawers;
 +@property (nullable, readonly, copy) NSArray<NSDrawer *> *drawers NS_DEPRECATED_MAC(10_0, 10_13, "Drawers are deprecated; consider using NSSplitViewController");
@@ -2251,251 +1191,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  NS_ASSUME_NONNULL_END
  
--/* Note that the size of a drawer is determined partly by its content, partly by
--the size of its parent window.  The size in the direction of the drawer's motion
--is determined by the drawer's content size, and may be manually changed by the
--user within the limits determined by the min and max content sizes (programmatic
--changes are not so limited.)  The size in the transverse direction is determined
--by the size of the parent window, combined with the drawer's leading and trailing
--offsets.  For finer control over the size of the drawer in the transverse direction,
--listen for the parent window's NSWindowDidResizeNotification and then reset the
--leading and/or trailing offsets accordingly.  The one overriding restriction is
--that a drawer can never be larger than its parent, and the sizes of both drawer
--and parent are constrained by this. */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEPSImageRep.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEPSImageRep.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEPSImageRep.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEPSImageRep.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSEPSImageRep.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSErrors.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSErrors.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSErrors.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSErrors.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSErrors.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h	2016-11-28 23:51:04.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSEvent.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSEvent.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -62,29 +62,29 @@
- #endif
- };
- 
--static const NSEventType NSLeftMouseDown 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeLeftMouseDown", macosx(10.0, 10.12)) = NSEventTypeLeftMouseDown;
--static const NSEventType NSLeftMouseUp 		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeLeftMouseUp", macosx(10.0, 10.12)) = NSEventTypeLeftMouseUp;
--static const NSEventType NSRightMouseDown 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeRightMouseDown", macosx(10.0, 10.12)) = NSEventTypeRightMouseDown;
--static const NSEventType NSRightMouseUp		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeRightMouseUp", macosx(10.0, 10.12)) = NSEventTypeRightMouseUp;
--static const NSEventType NSMouseMoved 		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeMouseMoved", macosx(10.0, 10.12)) = NSEventTypeMouseMoved;
--static const NSEventType NSLeftMouseDragged	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeLeftMouseDragged", macosx(10.0, 10.12)) = NSEventTypeLeftMouseDragged;
--static const NSEventType NSRightMouseDragged 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeRightMouseDragged", macosx(10.0, 10.12)) = NSEventTypeRightMouseDragged;
--static const NSEventType NSMouseEntered 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeMouseEntered", macosx(10.0, 10.12)) = NSEventTypeMouseEntered;
--static const NSEventType NSMouseExited 		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeMouseExited", macosx(10.0, 10.12)) = NSEventTypeMouseExited;
--static const NSEventType NSKeyDown 		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeKeyDown", macosx(10.0, 10.12)) = NSEventTypeKeyDown;
--static const NSEventType NSKeyUp 		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeKeyUp", macosx(10.0, 10.12)) = NSEventTypeKeyUp;
--static const NSEventType NSFlagsChanged 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeFlagsChanged", macosx(10.0, 10.12)) = NSEventTypeFlagsChanged;
--static const NSEventType NSAppKitDefined 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeAppKitDefined", macosx(10.0, 10.12)) = NSEventTypeAppKitDefined;
--static const NSEventType NSSystemDefined 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeSystemDefined", macosx(10.0, 10.12)) = NSEventTypeSystemDefined;
--static const NSEventType NSApplicationDefined	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeApplicationDefined", macosx(10.0, 10.12)) = NSEventTypeApplicationDefined;
--static const NSEventType NSPeriodic 		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypePeriodic", macosx(10.0, 10.12)) = NSEventTypePeriodic;
--static const NSEventType NSCursorUpdate 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeCursorUpdate", macosx(10.0, 10.12)) = NSEventTypeCursorUpdate;
--static const NSEventType NSScrollWheel 		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeScrollWheel", macosx(10.0, 10.12)) = NSEventTypeScrollWheel;
--static const NSEventType NSTabletPoint 		API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeTabletPoint", macosx(10.0, 10.12)) = NSEventTypeTabletPoint;
--static const NSEventType NSTabletProximity 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeTabletProximity", macosx(10.0, 10.12)) = NSEventTypeTabletProximity;
--static const NSEventType NSOtherMouseDown	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeOtherMouseDown", macosx(10.0, 10.12)) = NSEventTypeOtherMouseDown;
--static const NSEventType NSOtherMouseUp 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeOtherMouseUp", macosx(10.0, 10.12)) = NSEventTypeOtherMouseUp;
--static const NSEventType NSOtherMouseDragged 	API_DEPRECATED_WITH_REPLACEMENT("NSEventTypeOtherMouseDragged", macosx(10.0, 10.12)) = NSEventTypeOtherMouseDragged;
-+static const NSEventType NSLeftMouseDown 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeLeftMouseDown", 10.0, 10.12) = NSEventTypeLeftMouseDown;
-+static const NSEventType NSLeftMouseUp 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeLeftMouseUp", 10.0, 10.12) = NSEventTypeLeftMouseUp;
-+static const NSEventType NSRightMouseDown 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeRightMouseDown", 10.0, 10.12) = NSEventTypeRightMouseDown;
-+static const NSEventType NSRightMouseUp		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeRightMouseUp", 10.0, 10.12) = NSEventTypeRightMouseUp;
-+static const NSEventType NSMouseMoved 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeMouseMoved", 10.0, 10.12) = NSEventTypeMouseMoved;
-+static const NSEventType NSLeftMouseDragged	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeLeftMouseDragged", 10.0, 10.12) = NSEventTypeLeftMouseDragged;
-+static const NSEventType NSRightMouseDragged 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeRightMouseDragged", 10.0, 10.12) = NSEventTypeRightMouseDragged;
-+static const NSEventType NSMouseEntered 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeMouseEntered", 10.0, 10.12) = NSEventTypeMouseEntered;
-+static const NSEventType NSMouseExited 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeMouseExited", 10.0, 10.12) = NSEventTypeMouseExited;
-+static const NSEventType NSKeyDown 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeKeyDown", 10.0, 10.12) = NSEventTypeKeyDown;
-+static const NSEventType NSKeyUp 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeKeyUp", 10.0, 10.12) = NSEventTypeKeyUp;
-+static const NSEventType NSFlagsChanged 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeFlagsChanged", 10.0, 10.12) = NSEventTypeFlagsChanged;
-+static const NSEventType NSAppKitDefined 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeAppKitDefined", 10.0, 10.12) = NSEventTypeAppKitDefined;
-+static const NSEventType NSSystemDefined 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeSystemDefined", 10.0, 10.12) = NSEventTypeSystemDefined;
-+static const NSEventType NSApplicationDefined	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeApplicationDefined", 10.0, 10.12) = NSEventTypeApplicationDefined;
-+static const NSEventType NSPeriodic 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypePeriodic", 10.0, 10.12) = NSEventTypePeriodic;
-+static const NSEventType NSCursorUpdate 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeCursorUpdate", 10.0, 10.12) = NSEventTypeCursorUpdate;
-+static const NSEventType NSScrollWheel 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeScrollWheel", 10.0, 10.12) = NSEventTypeScrollWheel;
-+static const NSEventType NSTabletPoint 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeTabletPoint", 10.0, 10.12) = NSEventTypeTabletPoint;
-+static const NSEventType NSTabletProximity 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeTabletProximity", 10.0, 10.12) = NSEventTypeTabletProximity;
-+static const NSEventType NSOtherMouseDown	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeOtherMouseDown", 10.0, 10.12) = NSEventTypeOtherMouseDown;
-+static const NSEventType NSOtherMouseUp 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeOtherMouseUp", 10.0, 10.12) = NSEventTypeOtherMouseUp;
-+static const NSEventType NSOtherMouseDragged 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventTypeOtherMouseDragged", 10.0, 10.12) = NSEventTypeOtherMouseDragged;
- 
- 
- // For APIs introduced in Mac OS X 10.6 and later, this type is used with NS*Mask constants to indicate the events of interest.
-@@ -132,30 +132,30 @@
-     
- };
- 
--static const NSEventMask NSLeftMouseDownMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskLeftMouseDown", macosx(10.0, 10.12)) = NSEventMaskLeftMouseDown;
--static const NSEventMask NSLeftMouseUpMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskLeftMouseUp", macosx(10.0, 10.12)) = NSEventMaskLeftMouseUp;
--static const NSEventMask NSRightMouseDownMask	 	API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskRightMouseDown", macosx(10.0, 10.12)) = NSEventMaskRightMouseDown;
--static const NSEventMask NSRightMouseUpMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskRightMouseUp", macosx(10.0, 10.12)) = NSEventMaskRightMouseUp;
--static const NSEventMask NSMouseMovedMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskMouseMoved", macosx(10.0, 10.12)) = NSEventMaskMouseMoved;
--static const NSEventMask NSLeftMouseDraggedMask 	API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskLeftMouseDragged", macosx(10.0, 10.12)) = NSEventMaskLeftMouseDragged;
--static const NSEventMask NSRightMouseDraggedMask 	API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskRightMouseDragged", macosx(10.0, 10.12)) = NSEventMaskRightMouseDragged;
--static const NSEventMask NSMouseEnteredMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskMouseEntered", macosx(10.0, 10.12)) = NSEventMaskMouseEntered;
--static const NSEventMask NSMouseExitedMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskMouseExited", macosx(10.0, 10.12)) = NSEventMaskMouseExited;
--static const NSEventMask NSKeyDownMask 			API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskKeyDown", macosx(10.0, 10.12)) = NSEventMaskKeyDown;
--static const NSEventMask NSKeyUpMask 			API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskKeyUp", macosx(10.0, 10.12)) = NSEventMaskKeyUp;
--static const NSEventMask NSFlagsChangedMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskFlagsChanged", macosx(10.0, 10.12)) = NSEventMaskFlagsChanged;
--static const NSEventMask NSAppKitDefinedMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskAppKitDefined", macosx(10.0, 10.12)) = NSEventMaskAppKitDefined;
--static const NSEventMask NSSystemDefinedMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskSystemDefined", macosx(10.0, 10.12)) = NSEventMaskSystemDefined;
--static const NSEventMask NSApplicationDefinedMask 	API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskApplicationDefined", macosx(10.0, 10.12)) = NSEventMaskApplicationDefined;
--static const NSEventMask NSPeriodicMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskPeriodic", macosx(10.0, 10.12)) = NSEventMaskPeriodic;
--static const NSEventMask NSCursorUpdateMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskCursorUpdate", macosx(10.0, 10.12)) = NSEventMaskCursorUpdate;
--static const NSEventMask NSScrollWheelMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskScrollWheel", macosx(10.0, 10.12)) = NSEventMaskScrollWheel;
--static const NSEventMask NSTabletPointMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskTabletPoint", macosx(10.0, 10.12)) = NSEventMaskTabletPoint;
--static const NSEventMask NSTabletProximityMask	 	API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskTabletProximity", macosx(10.0, 10.12)) = NSEventMaskTabletProximity;
--static const NSEventMask NSOtherMouseDownMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskOtherMouseDown", macosx(10.0, 10.12)) = NSEventMaskOtherMouseDown;
--static const NSEventMask NSOtherMouseUpMask 		API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskOtherMouseUp", macosx(10.0, 10.12)) = NSEventMaskOtherMouseUp;
--static const NSEventMask NSOtherMouseDraggedMask 	API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskOtherMouseDragged", macosx(10.0, 10.12)) = NSEventMaskOtherMouseDragged;
--static const NSEventMask NSAnyEventMask			API_DEPRECATED_WITH_REPLACEMENT("NSEventMaskAny", macosx(10.0, 10.12)) = NSUIntegerMax;
-+static const NSEventMask NSLeftMouseDownMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskLeftMouseDown", 10.0, 10.12) = NSEventMaskLeftMouseDown;
-+static const NSEventMask NSLeftMouseUpMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskLeftMouseUp", 10.0, 10.12) = NSEventMaskLeftMouseUp;
-+static const NSEventMask NSRightMouseDownMask	 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskRightMouseDown", 10.0, 10.12) = NSEventMaskRightMouseDown;
-+static const NSEventMask NSRightMouseUpMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskRightMouseUp", 10.0, 10.12) = NSEventMaskRightMouseUp;
-+static const NSEventMask NSMouseMovedMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskMouseMoved", 10.0, 10.12) = NSEventMaskMouseMoved;
-+static const NSEventMask NSLeftMouseDraggedMask 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskLeftMouseDragged", 10.0, 10.12) = NSEventMaskLeftMouseDragged;
-+static const NSEventMask NSRightMouseDraggedMask 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskRightMouseDragged", 10.0, 10.12) = NSEventMaskRightMouseDragged;
-+static const NSEventMask NSMouseEnteredMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskMouseEntered", 10.0, 10.12) = NSEventMaskMouseEntered;
-+static const NSEventMask NSMouseExitedMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskMouseExited", 10.0, 10.12) = NSEventMaskMouseExited;
-+static const NSEventMask NSKeyDownMask 			NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskKeyDown", 10.0, 10.12) = NSEventMaskKeyDown;
-+static const NSEventMask NSKeyUpMask 			NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskKeyUp", 10.0, 10.12) = NSEventMaskKeyUp;
-+static const NSEventMask NSFlagsChangedMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskFlagsChanged", 10.0, 10.12) = NSEventMaskFlagsChanged;
-+static const NSEventMask NSAppKitDefinedMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskAppKitDefined", 10.0, 10.12) = NSEventMaskAppKitDefined;
-+static const NSEventMask NSSystemDefinedMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskSystemDefined", 10.0, 10.12) = NSEventMaskSystemDefined;
-+static const NSEventMask NSApplicationDefinedMask 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskApplicationDefined", 10.0, 10.12) = NSEventMaskApplicationDefined;
-+static const NSEventMask NSPeriodicMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskPeriodic", 10.0, 10.12) = NSEventMaskPeriodic;
-+static const NSEventMask NSCursorUpdateMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskCursorUpdate", 10.0, 10.12) = NSEventMaskCursorUpdate;
-+static const NSEventMask NSScrollWheelMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskScrollWheel", 10.0, 10.12) = NSEventMaskScrollWheel;
-+static const NSEventMask NSTabletPointMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskTabletPoint", 10.0, 10.12) = NSEventMaskTabletPoint;
-+static const NSEventMask NSTabletProximityMask	 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskTabletProximity", 10.0, 10.12) = NSEventMaskTabletProximity;
-+static const NSEventMask NSOtherMouseDownMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskOtherMouseDown", 10.0, 10.12) = NSEventMaskOtherMouseDown;
-+static const NSEventMask NSOtherMouseUpMask 		NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskOtherMouseUp", 10.0, 10.12) = NSEventMaskOtherMouseUp;
-+static const NSEventMask NSOtherMouseDraggedMask 	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskOtherMouseDragged", 10.0, 10.12) = NSEventMaskOtherMouseDragged;
-+static const NSEventMask NSAnyEventMask			NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventMaskAny", 10.0, 10.12) = NSUIntegerMax;
- 
- #if __LP64__
- NS_INLINE NSEventMask NSEventMaskFromType(NSEventType type) { return (1UL << type); }
-@@ -178,15 +178,15 @@
-     NSEventModifierFlagDeviceIndependentFlagsMask    = 0xffff0000UL
- };
- 
--static const NSEventModifierFlags NSAlphaShiftKeyMask         API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagCapsLock", macosx(10.0, 10.12)) = NSEventModifierFlagCapsLock;
--static const NSEventModifierFlags NSShiftKeyMask              API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagShift", macosx(10.0, 10.12)) = NSEventModifierFlagShift;
--static const NSEventModifierFlags NSControlKeyMask            API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagControl", macosx(10.0, 10.12)) = NSEventModifierFlagControl;
--static const NSEventModifierFlags NSAlternateKeyMask          API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagOption", macosx(10.0, 10.12)) = NSEventModifierFlagOption;
--static const NSEventModifierFlags NSCommandKeyMask            API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagCommand", macosx(10.0, 10.12)) = NSEventModifierFlagCommand;
--static const NSEventModifierFlags NSNumericPadKeyMask         API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagNumericPad", macosx(10.0, 10.12)) = NSEventModifierFlagNumericPad;
--static const NSEventModifierFlags NSHelpKeyMask               API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagHelp", macosx(10.0, 10.12)) = NSEventModifierFlagHelp;
--static const NSEventModifierFlags NSFunctionKeyMask           API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagFunction", macosx(10.0, 10.12)) = NSEventModifierFlagFunction;
--static const NSEventModifierFlags NSDeviceIndependentModifierFlagsMask    API_DEPRECATED_WITH_REPLACEMENT("NSEventModifierFlagDeviceIndependentFlagsMask", macosx(10.0, 10.12)) = NSEventModifierFlagDeviceIndependentFlagsMask;
-+static const NSEventModifierFlags NSAlphaShiftKeyMask         NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagCapsLock", 10.0, 10.12) = NSEventModifierFlagCapsLock;
-+static const NSEventModifierFlags NSShiftKeyMask              NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagShift", 10.0, 10.12) = NSEventModifierFlagShift;
-+static const NSEventModifierFlags NSControlKeyMask            NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagControl", 10.0, 10.12) = NSEventModifierFlagControl;
-+static const NSEventModifierFlags NSAlternateKeyMask          NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagOption", 10.0, 10.12) = NSEventModifierFlagOption;
-+static const NSEventModifierFlags NSCommandKeyMask            NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagCommand", 10.0, 10.12) = NSEventModifierFlagCommand;
-+static const NSEventModifierFlags NSNumericPadKeyMask         NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagNumericPad", 10.0, 10.12) = NSEventModifierFlagNumericPad;
-+static const NSEventModifierFlags NSHelpKeyMask               NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagHelp", 10.0, 10.12) = NSEventModifierFlagHelp;
-+static const NSEventModifierFlags NSFunctionKeyMask           NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagFunction", 10.0, 10.12) = NSEventModifierFlagFunction;
-+static const NSEventModifierFlags NSDeviceIndependentModifierFlagsMask    NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventModifierFlagDeviceIndependentFlagsMask", 10.0, 10.12) = NSEventModifierFlagDeviceIndependentFlagsMask;
- 
- /* pointer types for NSEventTypeTabletProximity events or mouse events with subtype NSEventSubtypeTabletProximity*/
- typedef NS_ENUM(NSUInteger, NSPointingDeviceType) {        
-@@ -196,10 +196,10 @@
-     NSPointingDeviceTypeEraser      = NX_TABLET_POINTER_ERASER
- };
- 
--static const NSPointingDeviceType NSUnknownPointingDevice     API_DEPRECATED_WITH_REPLACEMENT("NSPointingDeviceTypeUnknown", macosx(10.0, 10.12)) = NSPointingDeviceTypeUnknown;
--static const NSPointingDeviceType NSPenPointingDevice         API_DEPRECATED_WITH_REPLACEMENT("NSPointingDeviceTypePen", macosx(10.0, 10.12)) = NSPointingDeviceTypePen;
--static const NSPointingDeviceType NSCursorPointingDevice      API_DEPRECATED_WITH_REPLACEMENT("NSPointingDeviceTypeCursor", macosx(10.0, 10.12)) = NSPointingDeviceTypeCursor;
--static const NSPointingDeviceType NSEraserPointingDevice      API_DEPRECATED_WITH_REPLACEMENT("NSPointingDeviceTypeEraser", macosx(10.0, 10.12)) = NSPointingDeviceTypeEraser;
-+static const NSPointingDeviceType NSUnknownPointingDevice     NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPointingDeviceTypeUnknown", 10.0, 10.12) = NSPointingDeviceTypeUnknown;
-+static const NSPointingDeviceType NSPenPointingDevice         NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPointingDeviceTypePen", 10.0, 10.12) = NSPointingDeviceTypePen;
-+static const NSPointingDeviceType NSCursorPointingDevice      NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPointingDeviceTypeCursor", 10.0, 10.12) = NSPointingDeviceTypeCursor;
-+static const NSPointingDeviceType NSEraserPointingDevice      NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPointingDeviceTypeEraser", 10.0, 10.12) = NSPointingDeviceTypeEraser;
- 
- /* button masks for NSEventTypeTabletPoint events or mouse events with subtype NSEventSubtypeTabletPoint */
- typedef NS_OPTIONS(NSUInteger, NSEventButtonMask) {
-@@ -208,9 +208,9 @@
-     NSEventButtonMaskPenUpperSide          = NX_TABLET_BUTTON_PENUPPERSIDEMASK
- };
- 
--static const NSEventButtonMask NSPenTipMask                API_DEPRECATED_WITH_REPLACEMENT("NSEventButtonMaskPenTip", macosx(10.0, 10.12)) = NSEventButtonMaskPenTip;
--static const NSEventButtonMask NSPenLowerSideMask          API_DEPRECATED_WITH_REPLACEMENT("NSEventButtonMaskPenLowerSide", macosx(10.0, 10.12)) = NSEventButtonMaskPenLowerSide;
--static const NSEventButtonMask NSPenUpperSideMask          API_DEPRECATED_WITH_REPLACEMENT("NSEventButtonMaskPenUpperSide", macosx(10.0, 10.12)) = NSEventButtonMaskPenUpperSide;
-+static const NSEventButtonMask NSPenTipMask                NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventButtonMaskPenTip", 10.0, 10.12) = NSEventButtonMaskPenTip;
-+static const NSEventButtonMask NSPenLowerSideMask          NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventButtonMaskPenLowerSide", 10.0, 10.12) = NSEventButtonMaskPenLowerSide;
-+static const NSEventButtonMask NSPenUpperSideMask          NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventButtonMaskPenUpperSide", 10.0, 10.12) = NSEventButtonMaskPenUpperSide;
- 
- typedef NS_OPTIONS(NSUInteger, NSEventPhase) {
-     NSEventPhaseNone        = 0, // event not associated with a phase.
-@@ -251,17 +251,17 @@
-     NSEventSubtypeTouch  NS_ENUM_AVAILABLE_MAC(10_6)             = NX_SUBTYPE_MOUSE_TOUCH
- };
- 
--static const NSEventSubtype NSWindowExposedEventType            API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeWindowExposed", macosx(10.0, 10.12)) = NSEventSubtypeWindowExposed;
--static const NSEventSubtype NSApplicationActivatedEventType     API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeApplicationActivated", macosx(10.0, 10.12)) = NSEventSubtypeApplicationActivated;
--static const NSEventSubtype NSApplicationDeactivatedEventType   API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeApplicationDeactivated", macosx(10.0, 10.12)) = NSEventSubtypeApplicationDeactivated;
--static const NSEventSubtype NSWindowMovedEventType              API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeWindowMoved", macosx(10.0, 10.12)) = NSEventSubtypeWindowMoved;
--static const NSEventSubtype NSScreenChangedEventType            API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeScreenChanged", macosx(10.0, 10.12)) = NSEventSubtypeScreenChanged;
-+static const NSEventSubtype NSWindowExposedEventType            NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeWindowExposed", 10.0, 10.12) = NSEventSubtypeWindowExposed;
-+static const NSEventSubtype NSApplicationActivatedEventType     NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeApplicationActivated", 10.0, 10.12) = NSEventSubtypeApplicationActivated;
-+static const NSEventSubtype NSApplicationDeactivatedEventType   NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeApplicationDeactivated", 10.0, 10.12) = NSEventSubtypeApplicationDeactivated;
-+static const NSEventSubtype NSWindowMovedEventType              NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeWindowMoved", 10.0, 10.12) = NSEventSubtypeWindowMoved;
-+static const NSEventSubtype NSScreenChangedEventType            NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeScreenChanged", 10.0, 10.12) = NSEventSubtypeScreenChanged;
- static const NSEventSubtype NSAWTEventType                      NS_ENUM_DEPRECATED_MAC(10_10, 10_12, "This subtype no longer exists") = (NSEventSubtype)16;
--static const NSEventSubtype NSPowerOffEventType             API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypePowerOff", macosx(10.0, 10.12)) = NSEventSubtypePowerOff;
--static const NSEventSubtype NSMouseEventSubtype             API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeMouseEvent", macosx(10.0, 10.12)) = NSEventSubtypeMouseEvent;
--static const NSEventSubtype NSTabletPointEventSubtype       API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeTabletPoint", macosx(10.0, 10.12)) = NSEventSubtypeTabletPoint;
--static const NSEventSubtype NSTabletProximityEventSubtype   API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeTabletProximity", macosx(10.0, 10.12)) = NSEventSubtypeTabletProximity;
--static const NSEventSubtype NSTouchEventSubtype             API_DEPRECATED_WITH_REPLACEMENT("NSEventSubtypeTouch", macosx(10.0, 10.12)) = NSEventSubtypeTouch;
-+static const NSEventSubtype NSPowerOffEventType             NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypePowerOff", 10.0, 10.12) = NSEventSubtypePowerOff;
-+static const NSEventSubtype NSMouseEventSubtype             NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeMouseEvent", 10.0, 10.12) = NSEventSubtypeMouseEvent;
-+static const NSEventSubtype NSTabletPointEventSubtype       NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeTabletPoint", 10.0, 10.12) = NSEventSubtypeTabletPoint;
-+static const NSEventSubtype NSTabletProximityEventSubtype   NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeTabletProximity", 10.0, 10.12) = NSEventSubtypeTabletProximity;
-+static const NSEventSubtype NSTouchEventSubtype             NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSEventSubtypeTouch", 10.0, 10.12) = NSEventSubtypeTouch;
- 
- 
- // NSPressureBehavior - The pressure gesture behavior that describes how a pressure gesture behaves and progresses
-@@ -322,7 +322,7 @@
-     id _WSTimestamp;
-     NSTimeInterval _timestamp;
-     NSInteger _windowNumber;
--    NSWindow *_window;
-+    __weak NSWindow *_window;
-     NSGraphicsContext* _context;
-     union {
-         struct {
 @@ -409,7 +409,7 @@
  @property (readonly) NSEventType type;
  @property (readonly) NSEventModifierFlags modifierFlags;
@@ -2505,85 +1204,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (readonly) NSInteger windowNumber;
  @property (nullable, readonly, strong) NSGraphicsContext *context NS_DEPRECATED_MAC(10_0, 10_12, "This method always returns nil. If you need access to the current drawing context, use [NSGraphicsContext currentContext] inside of a draw operation.");
  
-@@ -488,8 +488,7 @@
- 
- /* Enable or disable coalescing of mouse movement events, including mouse moved, mouse dragged, and tablet events.  Coalescing is enabled by default.
- */
--+ (void)setMouseCoalescingEnabled:(BOOL)flag NS_AVAILABLE_MAC(10_5);
--+ (BOOL)isMouseCoalescingEnabled NS_AVAILABLE_MAC(10_5);
-+@property (class, getter=isMouseCoalescingEnabled) BOOL mouseCoalescingEnabled NS_AVAILABLE_MAC(10_5);
- 
- 
- /* This message is valid for events of type NSEventTypeMagnify, on 10.5.2 or later */
-@@ -574,7 +573,7 @@
- 
- /* Returns the user's preference about using gesture scrolls as a way to track fluid swipes. This value is determined by the Mouse / Trackpad preference panel for the current user. Generally, NSScrollView will check this for you. However, if your app is not using an NSScrollView, or your NSResponder can receive scrollWheel messages without first being sent to an NSScrollView, then you should check this preference before calling -trackSwipeEventWithOptions:dampenAmountThresholdMin:max:usingHandler:
- */
--+ (BOOL)isSwipeTrackingFromScrollEventsEnabled NS_AVAILABLE_MAC(10_7);
-+@property (class, readonly, getter=isSwipeTrackingFromScrollEventsEnabled) BOOL swipeTrackingFromScrollEventsEnabled NS_AVAILABLE_MAC(10_7);
- 
- /* This method allows easy tracking and UI feedback of scroll events as fluid swipes. Fluid swipes are tracked not only to the end of the physical gesture phase by the user, but also to the completion of any UI animation that should be performed. Using this method allows your implementation to maintain a consistent fluid feel with other applications. Any gesture amount outside of the supplied minimum and maximum dampen amount is pre-dampened for you to provide an elastic feel.
- 
-@@ -601,20 +600,20 @@
- + (nullable NSEvent *)otherEventWithType:(NSEventType)type location:(NSPoint)location modifierFlags:(NSEventModifierFlags)flags timestamp:(NSTimeInterval)time windowNumber:(NSInteger)wNum context:(nullable NSGraphicsContext* __unused)unusedPassNil subtype:(short)subtype data1:(NSInteger)d1 data2:(NSInteger)d2;
- 
- // global mouse coordinates
--+ (NSPoint)mouseLocation;
-+@property (class, readonly) NSPoint mouseLocation;
- 
- /* modifier keys currently down.  This returns the state of devices combined with synthesized events at the moment, independent of which events have been delivered via the event stream. */
--+ (NSEventModifierFlags)modifierFlags NS_AVAILABLE_MAC(10_6);
-+@property (class, readonly) NSEventModifierFlags modifierFlags NS_AVAILABLE_MAC(10_6);
- 
- /* mouse buttons currently down.  Returns indices of the mouse buttons currently down.  1 << 0 corresponds to leftMouse, 1 << 1 to rightMouse, and 1 << n, n >= 2 to other mouse buttons.  This returns the state of devices combined with synthesized events at the moment, independent of which events have been delivered via the event stream, so this method is not suitable for tracking. */
--+ (NSUInteger)pressedMouseButtons NS_AVAILABLE_MAC(10_6);
-+@property (class, readonly) NSUInteger pressedMouseButtons NS_AVAILABLE_MAC(10_6);
- 
- /* the time in which a second click must occur in order to be considered a doubleClick.  This is a system value so overrides will have no effect. */
--+ (NSTimeInterval)doubleClickInterval   NS_AVAILABLE_MAC(10_6);
-+@property (class, readonly) NSTimeInterval doubleClickInterval   NS_AVAILABLE_MAC(10_6);
- /* the time for which a key must be held down in order to generate the first key repeat event.  This is a system value so overrides will have no effect. */
--+ (NSTimeInterval)keyRepeatDelay        NS_AVAILABLE_MAC(10_6);
-+@property (class, readonly) NSTimeInterval keyRepeatDelay        NS_AVAILABLE_MAC(10_6);
- /* the time between subsequent key repeat events.  This is a system value so overrides will have no effect. */
--+ (NSTimeInterval)keyRepeatInterval     NS_AVAILABLE_MAC(10_6);
-+@property (class, readonly) NSTimeInterval keyRepeatInterval     NS_AVAILABLE_MAC(10_6);
- 
- /*
-    API for monitoring events in other processes, or in your own process. For either +addGlobal or +addLocal, pass an event mask specifying which events you wish to monitor, and a block that will be called with the event to monitor.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFilePromiseProvider.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFilePromiseProvider.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFilePromiseProvider.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFilePromiseProvider.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFilePromiseProvider.h
- 	Application Kit
--	Copyright (c) 2015-2016, Apple Inc.
-+	Copyright (c) 2015-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -22,7 +22,7 @@
-     NSString *_fileType;
-     NSArray<NSString *> *_reservedA;
-     id _reservedB;
--    id <NSFilePromiseProviderDelegate> _delegate;
-+    __weak id <NSFilePromiseProviderDelegate> _delegate;
-     id _userInfo;
-     NSURL *_destinationURL;
-     NSInteger _dragggingSequenceNumber;
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFilePromiseReceiver.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFilePromiseReceiver.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFilePromiseReceiver.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFilePromiseReceiver.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFilePromiseReceiver.h
- 	Application Kit
--	Copyright (c) 2015-2016, Apple Inc.
-+	Copyright (c) 2015-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 @@ -37,7 +37,7 @@
  
  /* A view must register what types it accepts via -registerForDraggedTypes:. Use this class method to get the file promise drag types that NSFilePromiseReceiver can accept, in order to register a view to accept promised files.
@@ -2593,162 +1217,22 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* The UTI of the file types promised (Note: The count of fileTypes should tell you the number of promised files, however, that is not guaranteed. Historically, some legacy file promisers only list each unique fileType once and write one or more files per type.
   */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFileWrapper.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFileWrapper.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFileWrapper.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFileWrapper.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSFileWrapper.h
-         Application Kit
--        Copyright (c) 1995-2016, Apple Inc.
-+        Copyright (c) 1995-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFileWrapperExtensions.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFileWrapperExtensions.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFileWrapperExtensions.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFileWrapperExtensions.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFileWrapperExtensions.h
- 	Application Kit
--	Copyright (c) 2002-2016, Apple Inc.
-+	Copyright (c) 2002-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFont.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFont.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFont.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFont.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFont.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -9,41 +9,17 @@
- #import <Foundation/NSString.h> // for NSStringEncoding
- #import <AppKit/AppKitDefines.h>
- #import <AppKit/NSCell.h> // for NSControlSize
-+#import <AppKit/NSFontDescriptor.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSFontDescriptor, NSAffineTransform, NSGraphicsContext;
- 
--/********* NSGlyph *********/
--/* This is the Application Kit glyph ID.
--*/
--typedef unsigned int NSGlyph;
--
--enum {
--    NSControlGlyph = 0x00FFFFFF, // An NSGlyph value representing control characters (i.e. tab, line breaks, etc)
--    NSNullGlyph = 0x0 // An NSGlyph value representing glyphs removed by the layout process
--};
--
- /********* Font Matrix *********/
- /* This is a font matrix value representing [1 0 0 1 0 0].
- */
- APPKIT_EXTERN const CGFloat * NSFontIdentityMatrix;
- 
--/********* Glyph packing *********/
--/* Other glyph packing modes are deprecated.
--*/
--typedef NS_ENUM(NSUInteger, NSMultibyteGlyphPacking) {
--    NSNativeShortGlyphPacking = 5
--};
--
--/********* Screen Font Rendering Mode *********/
--typedef NS_ENUM(NSUInteger, NSFontRenderingMode) {
--    NSFontDefaultRenderingMode = 0, // Determines the actual mode based on the user preference settings
--    NSFontAntialiasedRenderingMode = 1, // Antialiased, floating-point advancements rendering mode (synonym to printerFont)
--    NSFontIntegerAdvancementsRenderingMode = 2, // integer advancements rendering mode
--    NSFontAntialiasedIntegerAdvancementsRenderingMode = 3 // Antialiased, integer advancements rendering mode
--};
--
- NS_AUTOMATED_REFCOUNT_WEAK_UNAVAILABLE
- @interface NSFont : NSObject <NSCopying, NSSecureCoding> {
-     /* All instance variables are private */
-@@ -98,14 +74,14 @@
- 
- /* Following two factory methods return system font with NSFontWeightTrait. Returns the system font object corresponding to fontSize and weight. +monospacedDigitSystemFontOfSize:weight: always return a system font instance with monospaced digit glyphs. It's recommended to use the symbolic weight values declared in NSFontDescriptor.h. Due to sophisticated system font weight matching logic underneath, it's recommended to use this factory method all the time when getting non-standard weight system fonts instead of transforming existing instances via methods like -[NSFontManager convertFont:toSize]. When asked for a missing weight for the running version of OS X, this method returns the nearest heavier weight available if the application is linked against the current or older SDK; otherwise, it returns the nearest lighter weight available.
- */
--+ (NSFont *)systemFontOfSize:(CGFloat)fontSize weight:(CGFloat)weight NS_AVAILABLE_MAC(10_11);
--+ (NSFont *)monospacedDigitSystemFontOfSize:(CGFloat)fontSize weight:(CGFloat)weight NS_AVAILABLE_MAC(10_11);
-++ (NSFont *)systemFontOfSize:(CGFloat)fontSize weight:(NSFontWeight)weight NS_AVAILABLE_MAC(10_11);
-++ (NSFont *)monospacedDigitSystemFontOfSize:(CGFloat)fontSize weight:(NSFontWeight)weight NS_AVAILABLE_MAC(10_11);
- 
- /* UI font size settings
- */
--+ (CGFloat)systemFontSize; // size of the standard System font.
--+ (CGFloat)smallSystemFontSize; // size of standard small System font.
--+ (CGFloat)labelFontSize;	// size of the standard Label Font.
-+@property (class, readonly) CGFloat systemFontSize; // size of the standard System font.
-+@property (class, readonly) CGFloat smallSystemFontSize; // size of standard small System font.
-+@property (class, readonly) CGFloat labelFontSize; // size of the standard Label Font.
- 
- + (CGFloat)systemFontSizeForControlSize:(NSControlSize)controlSize;
- 
-@@ -121,7 +97,6 @@
- /********* Glyph coverage *********/
- @property (readonly) NSUInteger numberOfGlyphs;
- @property (readonly) NSStringEncoding mostCompatibleStringEncoding;
--- (NSGlyph)glyphWithName:(NSString *)name;
- @property (readonly, strong) NSCharacterSet *coveredCharacterSet;
- 
- /********* Font instance-wide metrics *********/
+
 @@ -142,24 +117,18 @@
- @property (getter=isFixedPitch, readonly) BOOL fixedPitch;
  
- /********* Glyph metrics *********/
--- (NSRect)boundingRectForGlyph:(NSGlyph)glyph;
--- (NSSize)advancementForGlyph:(NSGlyph)glyph;
 +/********* Glyph metrics *********/
 +- (NSRect)boundingRectForCGGlyph:(CGGlyph)glyph NS_AVAILABLE_MAC(10_13);
 +- (NSSize)advancementForCGGlyph:(CGGlyph)glyph NS_AVAILABLE_MAC(10_13);
  
- // bulk query
--- (void)getBoundingRects:(NSRectArray)bounds forGlyphs:(const NSGlyph *)glyphs count:(NSUInteger)glyphCount;
--- (void)getAdvancements:(NSSizeArray)advancements forGlyphs:(const NSGlyph *)glyphs count:(NSUInteger)glyphCount;
--- (void)getAdvancements:(NSSizeArray)advancements forPackedGlyphs:(const void *)packedGlyphs length:(NSUInteger)length; // only supports NSNativeShortGlyphPacking
 +- (void)getBoundingRects:(NSRectArray)bounds forCGGlyphs:(const CGGlyph *)glyphs count:(NSUInteger)glyphCount NS_AVAILABLE_MAC(10_13);
 +- (void)getAdvancements:(NSSizeArray)advancements forCGGlyphs:(const CGGlyph *)glyphs count:(NSUInteger)glyphCount NS_AVAILABLE_MAC(10_13);
  
- /********* NSGraphicsContext-related *********/
- - (void)set;
- - (void)setInContext:(NSGraphicsContext *)graphicsContext;
- 
--/********* Rendering mode *********/
--@property (readonly, copy) NSFont *printerFont;
--@property (readonly, copy) NSFont *screenFont; // Same as screenFontWithRenderingMode:NSFontDefaultRenderingMode
--- (NSFont *)screenFontWithRenderingMode:(NSFontRenderingMode)renderingMode;
--@property (readonly) NSFontRenderingMode renderingMode;
--
- /********* Vertical mode *********/
- /* Returns a vertical version of the receiver if such a configuration is supported.  Returns the receiver if no vertical variant available.  A vertical font applies appropriate rotation to the text matrix in -setInContext:, returns vertical metrics, and enables the vertical glyph substitution feature by default. */
- @property (readonly, copy) NSFont *verticalFont NS_AVAILABLE_MAC(10_7);
-@@ -168,11 +137,6 @@
- @property (getter=isVertical, readonly) BOOL vertical NS_AVAILABLE_MAC(10_7);
- @end
- 
--/********* Glyph packing *********/
--/* Take a buffer of NSGlyphs, of some given length, and a packing type, and a place to put some packed glyphs.  Pack up the NSGlyphs according to the NSMultibyteGlyphPacking, null-terminate the bytes, and then put them into the output buffer.  Return the count of bytes output, including the null-terminator.  The output buffer (packedGlyphs) provided by the caller is guaranteed to be at least "count*4+1" bytes long. This function only supports NSNativeShortGlyphPacking on Mac OS X.
--*/
--APPKIT_EXTERN NSInteger NSConvertGlyphsToPackedGlyphs(NSGlyph * __nonnull glBuf, NSInteger count, NSMultibyteGlyphPacking packing, char * __nonnull packedGlyphs);
--
- /********* Notifications *********/
- /* This notification is posted when the antialias threshold is changed by the user.
- */
-@@ -182,10 +146,50 @@
- */
- APPKIT_EXTERN NSNotificationName NSFontSetChangedNotification;
- 
--NS_ASSUME_NONNULL_END
--
- 
+  
  /********* Deprecated API *********/
 +// NSGlyph and related API are soft deprecated. They will be formally deprecated in a future version. Use CGGlyph-based TextKit API instead
 +typedef unsigned int NSGlyph; // Use CGGlyph instead
@@ -2859,38 +1343,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontCollection.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontCollection.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontCollection.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontCollection.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFontCollection.h
- 	Application Kit
--	Copyright (c) 2010-2016, Apple Inc.
-+	Copyright (c) 2010-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -33,6 +33,22 @@
- 
- 
- /*
-+ Matching options
-+ */
-+typedef NSString * NSFontCollectionMatchingOptionKey NS_STRING_ENUM;
-+// NSNumber BOOL specifying whether disabled fonts should be included in the list of matching descriptors (YES) or not (NO). When unspecified, CoreText assumes NO. This option is intended only for font management applications. This option will make descriptor matching slower.
-+APPKIT_EXTERN NSFontCollectionMatchingOptionKey const NSFontCollectionIncludeDisabledFontsOption NS_AVAILABLE_MAC(10_7);
-+
-+// NSNumber BOOL controlling whether more than one copy of a font with the same PostScript name should be included in the list of matching descriptors
-+APPKIT_EXTERN NSFontCollectionMatchingOptionKey const NSFontCollectionRemoveDuplicatesOption NS_AVAILABLE_MAC(10_7);
-+
-+// NSNumber BOOL specifying that auto-activation should not be used to find missing fonts
-+APPKIT_EXTERN NSFontCollectionMatchingOptionKey const NSFontCollectionDisallowAutoActivationOption NS_AVAILABLE_MAC(10_7);
-+
-+
-+typedef NSString * NSFontCollectionName NS_EXTENSIBLE_STRING_ENUM;
-+
-+/*
-  NSFontCollection - immutable font list
-  */
- NS_CLASS_AVAILABLE(10_7, NA)
+
 @@ -45,7 +61,7 @@
  + (NSFontCollection *)fontCollectionWithDescriptors:(NSArray<NSFontDescriptor *> *)queryDescriptors;
  
@@ -2903,46 +1356,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 @@ -63,22 +79,22 @@
   */
  
- // Make the font collection visible by giving it a name
--+ (BOOL)showFontCollection:(NSFontCollection *)collection withName:(NSString *)name visibility:(NSFontCollectionVisibility)visibility error:(NSError **)error;
-++ (BOOL)showFontCollection:(NSFontCollection *)collection withName:(NSFontCollectionName)name visibility:(NSFontCollectionVisibility)visibility error:(NSError **)error;
- 
- // Remove font collection from view (for a persistent collection, deletes the named font collection from disk)
--+ (BOOL)hideFontCollectionWithName:(NSString *)name visibility:(NSFontCollectionVisibility)visibility error:(NSError **)error;
-++ (BOOL)hideFontCollectionWithName:(NSFontCollectionName)name visibility:(NSFontCollectionVisibility)visibility error:(NSError **)error;
- 
- // Rename named collection
--+ (BOOL)renameFontCollectionWithName:(NSString *)name visibility:(NSFontCollectionVisibility)visibility toName:(NSString *)name error:(NSError **)error;
-++ (BOOL)renameFontCollectionWithName:(NSFontCollectionName)name visibility:(NSFontCollectionVisibility)visibility toName:(NSFontCollectionName)name error:(NSError **)error;
- 
- // Named collections visible to this process (array of NSString)
 -+ (NSArray<NSString *> *)allFontCollectionNames;
 +@property (class, readonly, copy) NSArray<NSFontCollectionName> *allFontCollectionNames;
  
- // Return the specified named collection
--+ (nullable NSFontCollection *)fontCollectionWithName:(NSString *)name;
-++ (nullable NSFontCollection *)fontCollectionWithName:(NSFontCollectionName)name;
- 
- // Return the specified named collection with specified visibility
--+ (nullable NSFontCollection *)fontCollectionWithName:(NSString *)name visibility:(NSFontCollectionVisibility)visibility;
-++ (nullable NSFontCollection *)fontCollectionWithName:(NSFontCollectionName)name visibility:(NSFontCollectionVisibility)visibility;
- 
- /*
-  Descriptor matching
-@@ -94,11 +110,11 @@
- // These are determined at runtime as (matching queryDescriptors - matching exclusionDescriptors).
- // options may be nil or a dictionary containing any combination of {NSFontCollectionIncludeDisabledFontsOption, NSFontCollectionRemoveDuplicatesOption, NSFontCollectionDisallowAutoActivationOption}.
- @property (nullable, readonly, copy) NSArray<NSFontDescriptor *> *matchingDescriptors;
--- (nullable NSArray<NSFontDescriptor *> *)matchingDescriptorsWithOptions:(nullable NSDictionary<NSString *, NSNumber *> *)options;
-+- (nullable NSArray<NSFontDescriptor *> *)matchingDescriptorsWithOptions:(nullable NSDictionary<NSFontCollectionMatchingOptionKey, NSNumber *> *)options;
- 
- // Return a list of matching descriptors for a particular family
- - (nullable NSArray<NSFontDescriptor *> *)matchingDescriptorsForFamily:(NSString *)family;
--- (nullable NSArray<NSFontDescriptor *> *)matchingDescriptorsForFamily:(NSString *)family options:(nullable NSDictionary<NSString *, NSNumber *> *)options;
-+- (nullable NSArray<NSFontDescriptor *> *)matchingDescriptorsForFamily:(NSString *)family options:(nullable NSDictionary<NSFontCollectionMatchingOptionKey, NSNumber *> *)options;
- 
- @end
- 
+
 @@ -112,16 +128,16 @@
  + (NSMutableFontCollection *)fontCollectionWithDescriptors:(NSArray<NSFontDescriptor *> *)queryDescriptors;
  
@@ -2954,127 +1371,20 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  + (NSMutableFontCollection *)fontCollectionWithLocale:(NSLocale *)locale;
  
  // Return the specified named collection
--+ (nullable NSMutableFontCollection *)fontCollectionWithName:(NSString *)name;
-++ (nullable NSMutableFontCollection *)fontCollectionWithName:(NSFontCollectionName)name;
- 
- // Return the specified named collection with specified visibility
--+ (nullable NSMutableFontCollection *)fontCollectionWithName:(NSString *)name visibility:(NSFontCollectionVisibility)visibility;
-++ (nullable NSMutableFontCollection *)fontCollectionWithName:(NSFontCollectionName)name visibility:(NSFontCollectionVisibility)visibility;
- 
- @property (nullable, copy) NSArray<NSFontDescriptor *> *queryDescriptors;
  
 @@ -136,18 +152,6 @@
  @end
  
  /*
-- Matching options
-- */
--// NSNumber BOOL specifying whether disabled fonts should be included in the list of matching descriptors (YES) or not (NO). When unspecified, CoreText assumes NO. This option is intended only for font management applications. This option will make descriptor matching slower.
--APPKIT_EXTERN NSString * const NSFontCollectionIncludeDisabledFontsOption NS_AVAILABLE_MAC(10_7);
--
--// NSNumber BOOL controlling whether more than one copy of a font with the same PostScript name should be included in the list of matching descriptors
--APPKIT_EXTERN NSString * const NSFontCollectionRemoveDuplicatesOption NS_AVAILABLE_MAC(10_7);
--
--// NSNumber BOOL specifying that auto-activation should not be used to find missing fonts
--APPKIT_EXTERN NSString * const NSFontCollectionDisallowAutoActivationOption NS_AVAILABLE_MAC(10_7);
--
--/*
+
   NSFontCollectionDidChangeNotification
   
   This notification is sent to the local notification center when a named, persistent collection is modified.
-@@ -156,15 +160,17 @@
- APPKIT_EXTERN NSNotificationName const NSFontCollectionDidChangeNotification NS_AVAILABLE_MAC(10_7);
- 
- // Notification user info dictionary keys
--APPKIT_EXTERN NSString * const NSFontCollectionActionKey NS_AVAILABLE_MAC(10_7);			// NSString: action taken
--APPKIT_EXTERN NSString * const NSFontCollectionNameKey NS_AVAILABLE_MAC(10_7);			// NSString: current name of affected collection
--APPKIT_EXTERN NSString * const NSFontCollectionOldNameKey NS_AVAILABLE_MAC(10_7);		// NSString: for NSFontCollectionWasRenamed, previous name of affected collection
--APPKIT_EXTERN NSString * const NSFontCollectionVisibilityKey NS_AVAILABLE_MAC(10_7);		// NSNumber: visibility of affected collection
-+typedef NSString * NSFontCollectionUserInfoKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSFontCollectionUserInfoKey const NSFontCollectionActionKey NS_AVAILABLE_MAC(10_7);			// NSString: action taken
-+APPKIT_EXTERN NSFontCollectionUserInfoKey const NSFontCollectionNameKey NS_AVAILABLE_MAC(10_7);			// NSString: current name of affected collection
-+APPKIT_EXTERN NSFontCollectionUserInfoKey const NSFontCollectionOldNameKey NS_AVAILABLE_MAC(10_7);		// NSString: for NSFontCollectionWasRenamed, previous name of affected collection
-+APPKIT_EXTERN NSFontCollectionUserInfoKey const NSFontCollectionVisibilityKey NS_AVAILABLE_MAC(10_7);		// NSNumber: visibility of affected collection
- 
- // Values for NSFontCollectionAction
--APPKIT_EXTERN NSString * const NSFontCollectionWasShown NS_AVAILABLE_MAC(10_7);
--APPKIT_EXTERN NSString * const NSFontCollectionWasHidden NS_AVAILABLE_MAC(10_7);
--APPKIT_EXTERN NSString * const NSFontCollectionWasRenamed NS_AVAILABLE_MAC(10_7);
-+typedef NSString * NSFontCollectionActionTypeKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSFontCollectionActionTypeKey const NSFontCollectionWasShown NS_AVAILABLE_MAC(10_7);
-+APPKIT_EXTERN NSFontCollectionActionTypeKey const NSFontCollectionWasHidden NS_AVAILABLE_MAC(10_7);
-+APPKIT_EXTERN NSFontCollectionActionTypeKey const NSFontCollectionWasRenamed NS_AVAILABLE_MAC(10_7);
- 
- /*
-  Standard named collections
-@@ -172,10 +178,10 @@
-  Standard mutable collection names -- these names are included in the list of allFontCollectionNames -- they have special meaning to the
-  Cocoa font system and should not be hidden or renamed.
-  */
--APPKIT_EXTERN NSString * const NSFontCollectionAllFonts NS_AVAILABLE_MAC(10_7);		// All fonts in the system
--APPKIT_EXTERN NSString * const NSFontCollectionUser NS_AVAILABLE_MAC(10_7);			// Per-user unmodifiable collection
--APPKIT_EXTERN NSString * const NSFontCollectionFavorites NS_AVAILABLE_MAC(10_7);		// Collection of the user's preferred font descriptors
--APPKIT_EXTERN NSString * const NSFontCollectionRecentlyUsed NS_AVAILABLE_MAC(10_7);	// Collection automatically maintained by NSFontManager
-+APPKIT_EXTERN NSFontCollectionName const NSFontCollectionAllFonts NS_AVAILABLE_MAC(10_7);		// All fonts in the system
-+APPKIT_EXTERN NSFontCollectionName const NSFontCollectionUser NS_AVAILABLE_MAC(10_7);			// Per-user unmodifiable collection
-+APPKIT_EXTERN NSFontCollectionName const NSFontCollectionFavorites NS_AVAILABLE_MAC(10_7);		// Collection of the user's preferred font descriptors
-+APPKIT_EXTERN NSFontCollectionName const NSFontCollectionRecentlyUsed NS_AVAILABLE_MAC(10_7);	// Collection automatically maintained by NSFontManager
- 
- NS_ASSUME_NONNULL_END
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFontDescriptor.h
- 	Application Kit
--	Copyright (c) 2003-2016, Apple Inc.
-+	Copyright (c) 2003-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -21,46 +21,40 @@
- */
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef uint32_t NSFontSymbolicTraits;
--
--/* Font appearance info (upper 16 bits of NSFontSymbolicTraits */
--/*!
--    @enum NSFontFamilyClass
--    @abstract Stylistic class values.
--    @discussion NSFontFamilyClass classifies certain stylistic qualities of the font. These values correspond closely to the font class values in the OpenType 'OS/2' table. The class values are bundled in the upper four bits of the NSFontSymbolicTraits and can be accessed via NSFontFamilyClassMask. For specific meaning of each identifier, refer to the OpenType specification.
-- */
--enum {
--    NSFontUnknownClass = 0 << 28,
--    NSFontOldStyleSerifsClass = 1 << 28,
--    NSFontTransitionalSerifsClass = 2 << 28,
--    NSFontModernSerifsClass = 3 << 28,
--    NSFontClarendonSerifsClass = 4 << 28,
--    NSFontSlabSerifsClass = 5 << 28,
--    NSFontFreeformSerifsClass = 7 << 28,
--    NSFontSansSerifClass = 8 << 28,
--    NSFontOrnamentalsClass = 9 << 28,
--    NSFontScriptsClass = 10 << 28,
--    NSFontSymbolicClass = 12 << 28
--};	
--typedef uint32_t NSFontFamilyClass;
--
--enum {
--    NSFontFamilyClassMask = 0xF0000000
--};
--
--/* Typeface info (lower 16 bits of NSFontSymbolicTraits */
--enum {
--    NSFontItalicTrait = (1 << 0),
--    NSFontBoldTrait = (1 << 1),
--    NSFontExpandedTrait = (1 << 5), // expanded and condensed traits are mutually exclusive
--    NSFontCondensedTrait = (1 << 6),
--    NSFontMonoSpaceTrait = (1 << 10), // Use fixed-pitch glyphs if available. May have multiple glyph advances (most CJK glyphs may contain two spaces)
--    NSFontVerticalTrait = (1 << 11), // Use vertical glyph variants and metrics
--    NSFontUIOptimizedTrait = (1 << 12) // Synthesize appropriate attributes for UI rendering such as control titles if necessary
--};
+
+@@ -21,46 +21,40 
 +typedef NS_OPTIONS(uint32_t, NSFontDescriptorSymbolicTraits) {
 +    NSFontDescriptorTraitItalic = 1u << 0,
 +    NSFontDescriptorTraitBold = 1u << 1,
@@ -3118,38 +1428,12 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (nullable, readonly, copy) NSAffineTransform *matrix;
 -@property (readonly) NSFontSymbolicTraits symbolicTraits;
 +@property (readonly) NSFontDescriptorSymbolicTraits symbolicTraits;
+
 +/* YES indicates that any fonts matching the descriptor needs to be downloaded prior to instantiating a font. To ensure that the matching fonts are available before use, use NSFontAssetRequest to download. NO indicates that the descriptor is not available for download, has already been downloaded, or is backed by an installed font.
 + */
 +@property (readonly) BOOL requiresFontAssetRequest NS_AVAILABLE_MAC(10_13);
  
--- (nullable id)objectForKey:(NSString *)attribute;
-+- (nullable id)objectForKey:(NSFontDescriptorAttributeName)attribute;
- 
--@property (readonly, copy) NSDictionary<NSString *, id> *fontAttributes;
-+@property (readonly, copy) NSDictionary<NSFontDescriptorAttributeName, id> *fontAttributes;
- 
- /* Instantiation */
--+ (NSFontDescriptor *)fontDescriptorWithFontAttributes:(nullable NSDictionary<NSString *, id> *)attributes;
-++ (NSFontDescriptor *)fontDescriptorWithFontAttributes:(nullable NSDictionary<NSFontDescriptorAttributeName, id> *)attributes;
- + (NSFontDescriptor *)fontDescriptorWithName:(NSString *)fontName size:(CGFloat)size;
- + (NSFontDescriptor *)fontDescriptorWithName:(NSString *)fontName matrix:(NSAffineTransform *)matrix;
- 
--- (instancetype)initWithFontAttributes:(nullable NSDictionary<NSString *, id> *)attributes;
-+- (instancetype)initWithFontAttributes:(nullable NSDictionary<NSFontDescriptorAttributeName, id> *)attributes;
- /* Instance conversion */
- /* Returns "normalized" font descriptors matching the receiver. mandatoryKeys is an NSSet instance containing keys that are required to be identical in order to be matched. mandatoryKeys can be nil.
- */
--- (NSArray<NSFontDescriptor *> *)matchingFontDescriptorsWithMandatoryKeys:(nullable NSSet<NSString *> *)mandatoryKeys;
-+- (NSArray<NSFontDescriptor *> *)matchingFontDescriptorsWithMandatoryKeys:(nullable NSSet<NSFontDescriptorAttributeName> *)mandatoryKeys;
- 
- /* Returns a "normalized" font descriptor matching the receiver. It is the first element returned from -matchingFontDescriptorsWithMandatoryKeys:. mandatoryKeys is an NSSet instance containing keys that are required to be identical in order to be matched. mandatoryKeys can be nil.
-  */
--- (nullable NSFontDescriptor *)matchingFontDescriptorWithMandatoryKeys:(nullable NSSet<NSString *> *)mandatoryKeys NS_AVAILABLE_MAC(10_5);
-+- (nullable NSFontDescriptor *)matchingFontDescriptorWithMandatoryKeys:(nullable NSSet<NSFontDescriptorAttributeName> *)mandatoryKeys NS_AVAILABLE_MAC(10_5);
- 
--- (NSFontDescriptor *)fontDescriptorByAddingAttributes:(NSDictionary<NSString *, id> *)attributes; // the new attributes take precedence over the existing ones in the receiver
 -- (NSFontDescriptor *)fontDescriptorWithSymbolicTraits:(NSFontSymbolicTraits)symbolicTraits;
-+- (NSFontDescriptor *)fontDescriptorByAddingAttributes:(NSDictionary<NSFontDescriptorAttributeName, id> *)attributes; // the new attributes take precedence over the existing ones in the receiver
 +- (NSFontDescriptor *)fontDescriptorWithSymbolicTraits:(NSFontDescriptorSymbolicTraits)symbolicTraits;
  - (NSFontDescriptor *)fontDescriptorWithSize:(CGFloat)newPointSize;
  - (NSFontDescriptor *)fontDescriptorWithMatrix:(NSAffineTransform *)matrix;
@@ -3158,115 +1442,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* Predefined font attributes not defined in NSAttributedString.h */
  
--APPKIT_EXTERN NSString * NSFontFamilyAttribute;
--APPKIT_EXTERN NSString * NSFontNameAttribute;
--APPKIT_EXTERN NSString * NSFontFaceAttribute;
--APPKIT_EXTERN NSString * NSFontSizeAttribute; 
--APPKIT_EXTERN NSString * NSFontVisibleNameAttribute; 
--
--APPKIT_EXTERN NSString * NSFontMatrixAttribute                  ; // An NSAffineTransform instance. (default: identity matrix)
--APPKIT_EXTERN NSString * NSFontVariationAttribute               ; // An NSDictionary instance describing variation axis (default: supplied by font)
--APPKIT_EXTERN NSString * NSFontCharacterSetAttribute            ; // An NSCharacterSet instance representing a set of Unicode characters covered by the font. (default: supplied by font)
--APPKIT_EXTERN NSString * NSFontCascadeListAttribute             ; // An NSArray instance. Each member of the array is a sub-descriptor. (default: the system default cascading list for user's locale)
--APPKIT_EXTERN NSString * NSFontTraitsAttribute                  ; // An NSDictionary instance fully describing font traits. (default: supplied by font)
--APPKIT_EXTERN NSString * NSFontFixedAdvanceAttribute            ; // A float represented as an NSNumber. The value overrides glyph advancement specified by the font. (default: 0.0)
--APPKIT_EXTERN NSString * NSFontFeatureSettingsAttribute          NS_AVAILABLE_MAC(10_5); // An array of dictionaries representing non-default font feature settings. Each dictionary contains NSFontFeatureTypeIdentifierKey and NSFontFeatureSelectorIdentifierKey.
--
--APPKIT_EXTERN NSString * NSFontColorAttribute 			NS_DEPRECATED_MAC(10_3, 10_4); // This attribute is obsolete. Use NSForegroundColorAttributeName instead.
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontFamilyAttribute;
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontNameAttribute;
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontFaceAttribute;
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontSizeAttribute;
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontVisibleNameAttribute;
-+
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontMatrixAttribute                  ; // An NSAffineTransform instance. (default: identity matrix)
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontVariationAttribute               ; // An NSDictionary instance describing variation axis (default: supplied by font)
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontCharacterSetAttribute            ; // An NSCharacterSet instance representing a set of Unicode characters covered by the font. (default: supplied by font)
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontCascadeListAttribute             ; // An NSArray instance. Each member of the array is a sub-descriptor. (default: the system default cascading list for user's locale)
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontTraitsAttribute                  ; // An NSDictionary instance fully describing font traits. (default: supplied by font)
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontFixedAdvanceAttribute            ; // A float represented as an NSNumber. The value overrides glyph advancement specified by the font. (default: 0.0)
-+APPKIT_EXTERN NSFontDescriptorAttributeName NSFontFeatureSettingsAttribute          NS_AVAILABLE_MAC(10_5); // An array of dictionaries representing non-default font feature settings. Each dictionary contains NSFontFeatureTypeIdentifierKey and NSFontFeatureSelectorIdentifierKey.
- 
- /* Font traits keys */
- /* This key is used with a trait dictionary to get the symbolic traits value as an NSNumber.
- */
--APPKIT_EXTERN NSString * NSFontSymbolicTrait;
-+APPKIT_EXTERN NSFontDescriptorTraitKey NSFontSymbolicTrait;
- 
- /* This key is used with a trait dictionary to get the normalized weight value as an NSNumber. The valid value range is from -1.0 to 1.0. The value of 0.0 corresponds to the regular or medium font weight.
- */
--APPKIT_EXTERN NSString * NSFontWeightTrait;
-+APPKIT_EXTERN NSFontDescriptorTraitKey NSFontWeightTrait;
- 
- /* This key is used with a trait dictionary to get the relative inter-glyph spacing value as an NSNumber. The valid value range is from -1.0 to 1.0. The value of 0.0 corresponds to the regular glyph spacing.
- */
--APPKIT_EXTERN NSString * NSFontWidthTrait;
-+APPKIT_EXTERN NSFontDescriptorTraitKey NSFontWidthTrait;
- 
- /* This key is used with a trait dictionary to get the relative slant angle value as an NSNumber. The valid value range is from -1.0 to 1.0. The value or 0.0 corresponds to 0 degree clockwise rotation from the vertical and 1.0 corresponds to 30 degrees clockwise rotation.
- */
--APPKIT_EXTERN NSString * NSFontSlantTrait;
-+APPKIT_EXTERN NSFontDescriptorTraitKey NSFontSlantTrait;
- 
- /* Font variation keys */
- /* This key is used with a variation axis dictionary to get the axis identifier value as an NSNumber.
- */
--APPKIT_EXTERN NSString * NSFontVariationAxisIdentifierKey;
-+APPKIT_EXTERN NSFontDescriptorVariationKey NSFontVariationAxisIdentifierKey;
- 
- /* This key is used with a variation axis dictionary to get the  minimum axis value as an NSNumber.
- */
--APPKIT_EXTERN NSString * NSFontVariationAxisMinimumValueKey;
-+APPKIT_EXTERN NSFontDescriptorVariationKey NSFontVariationAxisMinimumValueKey;
- 
- /* This key is used with a variation axis dictionary to get the maximum axis value as an NSNumber.
- */
--APPKIT_EXTERN NSString * NSFontVariationAxisMaximumValueKey;
-+APPKIT_EXTERN NSFontDescriptorVariationKey NSFontVariationAxisMaximumValueKey;
- 
- /* This key is used with a variation axis dictionary to get the default axis value as an NSNumber.
- */
--APPKIT_EXTERN NSString * NSFontVariationAxisDefaultValueKey;
-+APPKIT_EXTERN NSFontDescriptorVariationKey NSFontVariationAxisDefaultValueKey;
- 
- /* This key is used with a variation axis dictionary to get the localized variation axis name.
- */
--APPKIT_EXTERN NSString * NSFontVariationAxisNameKey;
-+APPKIT_EXTERN NSFontDescriptorVariationKey NSFontVariationAxisNameKey;
- 
- /* Font feature keys */
- /* A number object specifying font feature type such as ligature, character shape, etc. Refer to ATS/SFNTLayoutTypes.h for predefined feature types.
-  */
--APPKIT_EXTERN NSString * NSFontFeatureTypeIdentifierKey NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSFontDescriptorFeatureKey NSFontFeatureTypeIdentifierKey NS_AVAILABLE_MAC(10_5);
- 
- /* A number object specifying font feature selector such as common ligature off, traditional character shape, etc. Refer to ATS/SFNTLayoutTypes.h for predefined feature selectors.
-  */
--APPKIT_EXTERN NSString * NSFontFeatureSelectorIdentifierKey NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSFontDescriptorFeatureKey NSFontFeatureSelectorIdentifierKey NS_AVAILABLE_MAC(10_5);
- 
  /* Font weight trait */
  /* Predefined symbolic weight values used for NSFontWeightTrait and +[NSFont systemFontOfSize:weight:].
   */
--APPKIT_EXTERN const CGFloat NSFontWeightUltraLight NS_AVAILABLE_MAC(10_11);
--APPKIT_EXTERN const CGFloat NSFontWeightThin NS_AVAILABLE_MAC(10_11);
--APPKIT_EXTERN const CGFloat NSFontWeightLight NS_AVAILABLE_MAC(10_11);
--APPKIT_EXTERN const CGFloat NSFontWeightRegular NS_AVAILABLE_MAC(10_11);
--APPKIT_EXTERN const CGFloat NSFontWeightMedium NS_AVAILABLE_MAC(10_11);
--APPKIT_EXTERN const CGFloat NSFontWeightSemibold NS_AVAILABLE_MAC(10_11);
--APPKIT_EXTERN const CGFloat NSFontWeightBold NS_AVAILABLE_MAC(10_11);
--APPKIT_EXTERN const CGFloat NSFontWeightHeavy NS_AVAILABLE_MAC(10_11);
--APPKIT_EXTERN const CGFloat NSFontWeightBlack NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightUltraLight NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightThin NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightLight NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightRegular NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightMedium NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightSemibold NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightBold NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightHeavy NS_AVAILABLE_MAC(10_11);
-+APPKIT_EXTERN const NSFontWeight NSFontWeightBlack NS_AVAILABLE_MAC(10_11);
-+
+
 +// Deprecated
 +typedef uint32_t NSFontSymbolicTraits; // Deprecated. Use NSFontDescriptorSymbolicTraits instead
 +typedef uint32_t NSFontFamilyClass; // Deprecated. Use NSFontDescriptorSymbolicTraits instead
@@ -3306,15 +1485,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontManager.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontManager.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontManager.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontManager.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFontManager.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 @@ -87,7 +87,7 @@
  
  + (void)setFontPanelFactory:(nullable Class)factoryId;
@@ -3327,15 +1498,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontPanel.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontPanel.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontPanel.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontPanel.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFontPanel.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 @@ -12,8 +12,22 @@
  @class NSFontPanel, NSMutableDictionary, NSFontManager, NSMutableArray, NSTableView, NSFontDescriptor, NSFont;
  
@@ -3365,9 +1528,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  }
  
 -+ (NSFontPanel *)sharedFontPanel;
--+ (BOOL)sharedFontPanelExists;
 +@property (class, readonly, strong) NSFontPanel *sharedFontPanel;
-+@property (class, readonly) BOOL sharedFontPanelExists;
  
  @property (nullable, strong) NSView *accessoryView;
  - (void)setPanelFont:(NSFont *)fontObj isMultiple:(BOOL)flag;
@@ -3379,42 +1540,12 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  enum {
      NSFontPanelFaceModeMask = 1 << 0,
      NSFontPanelSizeModeMask = 1 << 1,
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSForm.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSForm.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSForm.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSForm.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSForm.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFormCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFormCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFormCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFormCell.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSFormCell.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGestureRecognizer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGestureRecognizer.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGestureRecognizer.h	2016-11-28 23:51:04.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGestureRecognizer.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSGestureRecognizer.h
-     Application Kit
--    Copyright (c) 2013-2016, Apple Inc.
-+    Copyright (c) 2013-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
 @@ -57,7 +57,7 @@
       -(void)handleGesture;
       -(void)handleGesture:(NSGestureRecognizer*)gestureRecognizer;
@@ -3424,15 +1555,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
  
  @property (nullable, weak) id target;
-@@ -146,7 +146,7 @@
- - (void)reset;
- 
- // same behavior as the equivalent delegate methods, but can be used by subclasses to define class-wide prevention rules
--// for example, a NSTapGestureRecognizer never prevents another NSTapGestureRecognizer with a higher tap count
-+// for example, a NSTapGestureRecognizer never prevents another NSClickGestureRecognizer with a higher click count
- - (BOOL)canPreventGestureRecognizer:(NSGestureRecognizer *)preventedGestureRecognizer;
- - (BOOL)canBePreventedByGestureRecognizer:(NSGestureRecognizer *)preventingGestureRecognizer;
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGlyphGenerator.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGlyphGenerator.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGlyphGenerator.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGlyphGenerator.h	2017-05-25 22:46:18.000000000 -0400
@@ -3465,15 +1588,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGlyphInfo.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGlyphInfo.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGlyphInfo.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGlyphInfo.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,6 +1,6 @@
--/*	
-+/*
- 	NSGlyphInfo.h
--	Copyright (c) 2002-2016, Apple Inc.
-+	Copyright (c) 2002-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 @@ -9,6 +9,19 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -3526,136 +1641,15 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (readonly) NSCharacterCollection characterCollection;
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGradient.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGradient.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGradient.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGradient.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSGradient.h
- 	Application Kit
--	Copyright (c) 2006-2016, Apple Inc.
-+	Copyright (c) 2006-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphics.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphics.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphics.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphics.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSGraphics.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -12,23 +12,21 @@
- 
- @class NSColor, NSView;
- 
--/*=== CONSTANTS ===*/
--/* operation types for composite operators */
--/* Constants moved from dpsOpenStep.h */
-+/* Operation types for composite operators */
- typedef NS_ENUM(NSUInteger, NSCompositingOperation) {
-     /* Porter-Duff compositing operations */
-     /* http://www.w3.org/TR/2014/CR-compositing-1-20140220/#porterduffcompositingoperators */
-     NSCompositingOperationClear,
--    NSCompositingOperationCopy,		
--    NSCompositingOperationSourceOver,	
--    NSCompositingOperationSourceIn,	
--    NSCompositingOperationSourceOut,	
--    NSCompositingOperationSourceAtop,	
--    NSCompositingOperationDestinationOver,	
--    NSCompositingOperationDestinationIn,	
--    NSCompositingOperationDestinationOut,	
--    NSCompositingOperationDestinationAtop,	
--    NSCompositingOperationXOR,		
-+    NSCompositingOperationCopy,
-+    NSCompositingOperationSourceOver,
-+    NSCompositingOperationSourceIn,
-+    NSCompositingOperationSourceOut,
-+    NSCompositingOperationSourceAtop,
-+    NSCompositingOperationDestinationOver,
-+    NSCompositingOperationDestinationIn,
-+    NSCompositingOperationDestinationOut,
-+    NSCompositingOperationDestinationAtop,
-+    NSCompositingOperationXOR,
-     NSCompositingOperationPlusDarker,
-     NSCompositingOperationHighlight NS_DEPRECATED_MAC(10_0, 10_0, "Use NSCompositingOperationSourceOver instead"),
-     NSCompositingOperationPlusLighter,
+
 @@ -56,45 +54,48 @@
  };
  
  
--static const NSCompositingOperation NSCompositeClear API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationClear", macosx(10.0, 10.12)) = NSCompositingOperationClear;
--static const NSCompositingOperation NSCompositeCopy API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationCopy", macosx(10.0, 10.12)) = NSCompositingOperationCopy;
--static const NSCompositingOperation NSCompositeSourceOver API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationSourceOver", macosx(10.0, 10.12)) = NSCompositingOperationSourceOver;
--static const NSCompositingOperation NSCompositeSourceIn API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationSourceIn", macosx(10.0, 10.12)) = NSCompositingOperationSourceIn;
--static const NSCompositingOperation NSCompositeSourceOut API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationSourceOut", macosx(10.0, 10.12)) = NSCompositingOperationSourceOut;
--static const NSCompositingOperation NSCompositeSourceAtop API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationSourceAtop", macosx(10.0, 10.12)) = NSCompositingOperationSourceAtop;
--static const NSCompositingOperation NSCompositeDestinationOver API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationDestinationOver", macosx(10.0, 10.12)) = NSCompositingOperationDestinationOver;
--static const NSCompositingOperation NSCompositeDestinationIn API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationDestinationIn", macosx(10.0, 10.12)) = NSCompositingOperationDestinationIn;
--static const NSCompositingOperation NSCompositeDestinationOut API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationDestinationOut", macosx(10.0, 10.12)) = NSCompositingOperationDestinationOut;
--static const NSCompositingOperation NSCompositeDestinationAtop API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationDestinationAtop", macosx(10.0, 10.12)) = NSCompositingOperationDestinationAtop;
--static const NSCompositingOperation NSCompositeXOR API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationXOR", macosx(10.0, 10.12)) = NSCompositingOperationXOR;
--static const NSCompositingOperation NSCompositePlusDarker API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationPlusDarker", macosx(10.0, 10.12)) = NSCompositingOperationPlusDarker;
--static const NSCompositingOperation NSCompositeHighlight NS_DEPRECATED_MAC(10_0, 10_0, "Use NSCompositingOperationHighlight instead") = NSCompositingOperationHighlight;
--static const NSCompositingOperation NSCompositePlusLighter API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationPlusLighter", macosx(10.0, 10.12)) = NSCompositingOperationPlusLighter;
--static const NSCompositingOperation NSCompositeMultiply	API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationMultiply", macosx(10.0, 10.12)) = NSCompositingOperationMultiply;
--static const NSCompositingOperation NSCompositeScreen API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationScreen", macosx(10.0, 10.12)) = NSCompositingOperationScreen;
--static const NSCompositingOperation NSCompositeOverlay API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationOverlay", macosx(10.0, 10.12)) = NSCompositingOperationOverlay;
--static const NSCompositingOperation NSCompositeDarken API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationDarken", macosx(10.0, 10.12)) = NSCompositingOperationDarken;
--static const NSCompositingOperation NSCompositeLighten API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationLighten", macosx(10.0, 10.12)) = NSCompositingOperationLighten;
--static const NSCompositingOperation NSCompositeColorDodge API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationColorDodge", macosx(10.0, 10.12)) = NSCompositingOperationColorDodge;
--static const NSCompositingOperation NSCompositeColorBurn API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationColorBurn", macosx(10.0, 10.12)) = NSCompositingOperationColorBurn;
--static const NSCompositingOperation NSCompositeSoftLight API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationSoftLight", macosx(10.0, 10.12)) = NSCompositingOperationSoftLight;
--static const NSCompositingOperation NSCompositeHardLight API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationHardLight", macosx(10.0, 10.12)) = NSCompositingOperationHardLight;
--static const NSCompositingOperation NSCompositeDifference API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationDifference", macosx(10.0, 10.12)) = NSCompositingOperationDifference;
--static const NSCompositingOperation NSCompositeExclusion API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationExclusion", macosx(10.0, 10.12)) = NSCompositingOperationExclusion;
--
--static const NSCompositingOperation NSCompositeHue API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationHue", macosx(10.0, 10.12)) = NSCompositingOperationHue;
--static const NSCompositingOperation NSCompositeSaturation API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationSaturation", macosx(10.0, 10.12)) = NSCompositingOperationSaturation;
--static const NSCompositingOperation NSCompositeColor API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationColor", macosx(10.0, 10.12)) = NSCompositingOperationColor;
--static const NSCompositingOperation NSCompositeLuminosity API_DEPRECATED_WITH_REPLACEMENT("NSCompositingOperationLuminosity", macosx(10.0, 10.12)) = NSCompositingOperationLuminosity;
-+static const NSCompositingOperation NSCompositeClear NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationClear", 10.0, 10.12) = NSCompositingOperationClear;
-+static const NSCompositingOperation NSCompositeCopy NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationCopy", 10.0, 10.12) = NSCompositingOperationCopy;
-+static const NSCompositingOperation NSCompositeSourceOver NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationSourceOver", 10.0, 10.12) = NSCompositingOperationSourceOver;
-+static const NSCompositingOperation NSCompositeSourceIn NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationSourceIn", 10.0, 10.12) = NSCompositingOperationSourceIn;
-+static const NSCompositingOperation NSCompositeSourceOut NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationSourceOut", 10.0, 10.12) = NSCompositingOperationSourceOut;
-+static const NSCompositingOperation NSCompositeSourceAtop NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationSourceAtop", 10.0, 10.12) = NSCompositingOperationSourceAtop;
-+static const NSCompositingOperation NSCompositeDestinationOver NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationDestinationOver", 10.0, 10.12) = NSCompositingOperationDestinationOver;
-+static const NSCompositingOperation NSCompositeDestinationIn NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationDestinationIn", 10.0, 10.12) = NSCompositingOperationDestinationIn;
-+static const NSCompositingOperation NSCompositeDestinationOut NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationDestinationOut", 10.0, 10.12) = NSCompositingOperationDestinationOut;
-+static const NSCompositingOperation NSCompositeDestinationAtop NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationDestinationAtop", 10.0, 10.12) = NSCompositingOperationDestinationAtop;
-+static const NSCompositingOperation NSCompositeXOR NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationXOR", 10.0, 10.12) = NSCompositingOperationXOR;
-+static const NSCompositingOperation NSCompositePlusDarker NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationPlusDarker", 10.0, 10.12) = NSCompositingOperationPlusDarker;
-+static const NSCompositingOperation NSCompositeHighlight NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationSourceOver", 10.0, 10.0) = NSCompositingOperationHighlight;
-+static const NSCompositingOperation NSCompositePlusLighter NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationPlusLighter", 10.0, 10.12) = NSCompositingOperationPlusLighter;
-+static const NSCompositingOperation NSCompositeMultiply	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationMultiply", 10.0, 10.12) = NSCompositingOperationMultiply;
-+static const NSCompositingOperation NSCompositeScreen NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationScreen", 10.0, 10.12) = NSCompositingOperationScreen;
-+static const NSCompositingOperation NSCompositeOverlay NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationOverlay", 10.0, 10.12) = NSCompositingOperationOverlay;
-+static const NSCompositingOperation NSCompositeDarken NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationDarken", 10.0, 10.12) = NSCompositingOperationDarken;
-+static const NSCompositingOperation NSCompositeLighten NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationLighten", 10.0, 10.12) = NSCompositingOperationLighten;
-+static const NSCompositingOperation NSCompositeColorDodge NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationColorDodge", 10.0, 10.12) = NSCompositingOperationColorDodge;
-+static const NSCompositingOperation NSCompositeColorBurn NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationColorBurn", 10.0, 10.12) = NSCompositingOperationColorBurn;
-+static const NSCompositingOperation NSCompositeSoftLight NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationSoftLight", 10.0, 10.12) = NSCompositingOperationSoftLight;
-+static const NSCompositingOperation NSCompositeHardLight NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationHardLight", 10.0, 10.12) = NSCompositingOperationHardLight;
-+static const NSCompositingOperation NSCompositeDifference NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationDifference", 10.0, 10.12) = NSCompositingOperationDifference;
-+static const NSCompositingOperation NSCompositeExclusion NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationExclusion", 10.0, 10.12) = NSCompositingOperationExclusion;
-+
-+static const NSCompositingOperation NSCompositeHue NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationHue", 10.0, 10.12) = NSCompositingOperationHue;
-+static const NSCompositingOperation NSCompositeSaturation NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationSaturation", 10.0, 10.12) = NSCompositingOperationSaturation;
-+static const NSCompositingOperation NSCompositeColor NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationColor", 10.0, 10.12) = NSCompositingOperationColor;
-+static const NSCompositingOperation NSCompositeLuminosity NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSCompositingOperationLuminosity", 10.0, 10.12) = NSCompositingOperationLuminosity;
- 
- 
- 
- 
--/* types of window backing store */
-+/* Types of window backing stores.
-+ */
  typedef NS_ENUM(NSUInteger, NSBackingStoreType) {
 -    NSBackingStoreRetained	 = 0,
 -    NSBackingStoreNonretained	 = 1,
@@ -3668,39 +1662,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  };
  
  /* ways to order windows */
-@@ -129,21 +130,22 @@
- } NS_ENUM_AVAILABLE_MAC(10_5);
  
- 
-+typedef NSString * NSColorSpaceName NS_STRING_ENUM;
- /* Predefined colorspace names.
- */
--APPKIT_EXTERN NSString *NSCalibratedWhiteColorSpace;	/* 1.0 == white */
--APPKIT_EXTERN NSString *NSCalibratedRGBColorSpace;
--APPKIT_EXTERN NSString *NSDeviceWhiteColorSpace;	/* 1.0 == white */
--APPKIT_EXTERN NSString *NSDeviceRGBColorSpace;
--APPKIT_EXTERN NSString *NSDeviceCMYKColorSpace;
--APPKIT_EXTERN NSString *NSNamedColorSpace;		/* Used for "catalog" colors */
--APPKIT_EXTERN NSString *NSPatternColorSpace;
--APPKIT_EXTERN NSString *NSCustomColorSpace;		/* Used to indicate a custom gstate in images */
-+APPKIT_EXTERN NSColorSpaceName NSCalibratedWhiteColorSpace;	/* 1.0 == white */
-+APPKIT_EXTERN NSColorSpaceName NSCalibratedRGBColorSpace;
-+APPKIT_EXTERN NSColorSpaceName NSDeviceWhiteColorSpace;	/* 1.0 == white */
-+APPKIT_EXTERN NSColorSpaceName NSDeviceRGBColorSpace;
-+APPKIT_EXTERN NSColorSpaceName NSDeviceCMYKColorSpace;
-+APPKIT_EXTERN NSColorSpaceName NSNamedColorSpace;		/* Used for "catalog" colors */
-+APPKIT_EXTERN NSColorSpaceName NSPatternColorSpace;
-+APPKIT_EXTERN NSColorSpaceName NSCustomColorSpace;		/* Used to indicate a custom gstate in images */
- 
- /* Prefer colorspaces where 1.0 means white.
-  */
--APPKIT_EXTERN NSString *NSCalibratedBlackColorSpace     /* 1.0 == black */ NS_DEPRECATED_MAC(10_0, 10_6);	
--APPKIT_EXTERN NSString *NSDeviceBlackColorSpace 	/* 1.0 == black */ NS_DEPRECATED_MAC(10_0, 10_6);
-+APPKIT_EXTERN NSColorSpaceName NSCalibratedBlackColorSpace     /* 1.0 == black */ NS_DEPRECATED_MAC(10_0, 10_6);
-+APPKIT_EXTERN NSColorSpaceName NSDeviceBlackColorSpace 	/* 1.0 == black */ NS_DEPRECATED_MAC(10_0, 10_6);
- 
- 
- /* NSWindowDepth defines the values used in setting window depth limits. "0" indicates default depth. Window depths should not be made persistent as they will not be the same across systems. Use the functions NSBitsPerSampleFromDepth(), NSColorSpaceFromDepth(), NSBitsPerPixelFromDepth(), and NSPlanarFromDepth() to extract info from an NSWindowDepth 
 @@ -152,20 +154,18 @@
  
  On Mac OS X 10.6 and later, you can pass one of the explicit bit depths below to -[NSWindow setDepthLimit:].  NSWindowDepthTwentyfourBitRGB is the default.
@@ -3713,252 +1675,12 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  } NS_ENUM_AVAILABLE_MAC(10_6);
  
 -typedef int NSWindowDepth;
--
--APPKIT_EXTERN NSWindowDepth NSBestDepth (NSString *colorSpace, NSInteger bps, NSInteger bpp, BOOL planar, BOOL * __nullable exactMatch);
-+APPKIT_EXTERN NSWindowDepth NSBestDepth (NSColorSpaceName colorSpace, NSInteger bps, NSInteger bpp, BOOL planar, BOOL * __nullable exactMatch);
- APPKIT_EXTERN BOOL NSPlanarFromDepth (NSWindowDepth depth);
--APPKIT_EXTERN NSString * __nullable NSColorSpaceFromDepth (NSWindowDepth depth);
-+APPKIT_EXTERN NSColorSpaceName __nullable NSColorSpaceFromDepth (NSWindowDepth depth);
- APPKIT_EXTERN NSInteger NSBitsPerSampleFromDepth(NSWindowDepth depth);
- APPKIT_EXTERN NSInteger NSBitsPerPixelFromDepth(NSWindowDepth depth);
--APPKIT_EXTERN NSInteger NSNumberOfColorComponents(NSString *colorSpaceName);
-+APPKIT_EXTERN NSInteger NSNumberOfColorComponents(NSColorSpaceName colorSpaceName);
- APPKIT_EXTERN const NSWindowDepth *NSAvailableWindowDepths (void); /* 0 terminated */
- 
- 
-@@ -179,18 +179,19 @@
- /* Approximate color gamut for use by NSScreen and NSWindow
-  */
- typedef NS_ENUM(NSInteger, NSDisplayGamut) {
--    NSDisplayGamutSRGB NS_SWIFT_NAME(sRGB) = 1,
--    NSDisplayGamutP3 NS_SWIFT_NAME(p3)
-+    NSDisplayGamutSRGB = 1,
-+    NSDisplayGamutP3 
- } NS_ENUM_AVAILABLE_MAC(10_12);
- 
- /* Keys for deviceDescription dictionaries.
- */
--APPKIT_EXTERN NSString *NSDeviceResolution;		/* NSValue containing NSSize, basically dpi */
--APPKIT_EXTERN NSString *NSDeviceColorSpaceName;	/* NSString */
--APPKIT_EXTERN NSString *NSDeviceBitsPerSample;		/* NSValue containing int */
--APPKIT_EXTERN NSString *NSDeviceIsScreen;		/* "YES" or not there */
--APPKIT_EXTERN NSString *NSDeviceIsPrinter;		/* "YES" or not there */
--APPKIT_EXTERN NSString *NSDeviceSize;			/* NSValue containing NSSize */
-+typedef NSString * NSDeviceDescriptionKey NS_EXTENSIBLE_STRING_ENUM;
-+APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceResolution;		/* NSValue containing NSSize, basically dpi */
-+APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceColorSpaceName;	/* NSString */
-+APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceBitsPerSample;		/* NSValue containing int */
-+APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceIsScreen;		/* "YES" or not there */
-+APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceIsPrinter;		/* "YES" or not there */
-+APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceSize;			/* NSValue containing NSSize */
- 
- 
+  
  /* Graphics functions
-@@ -214,7 +215,7 @@
- APPKIT_EXTERN void NSDrawButton(NSRect rect, NSRect clipRect);
- APPKIT_EXTERN void NSEraseRect(NSRect rect);
- APPKIT_EXTERN NSColor * __nullable NSReadPixel(NSPoint passedPoint);
--APPKIT_EXTERN void NSDrawBitmap(NSRect rect, NSInteger width, NSInteger height, NSInteger bps, NSInteger spp, NSInteger bpp, NSInteger bpr, BOOL isPlanar, BOOL hasAlpha, NSString *colorSpaceName, const unsigned char *const __nullable data[5]);
-+APPKIT_EXTERN void NSDrawBitmap(NSRect rect, NSInteger width, NSInteger height, NSInteger bps, NSInteger spp, NSInteger bpp, NSInteger bpr, BOOL isPlanar, BOOL hasAlpha, NSColorSpaceName colorSpaceName, const unsigned char *const __nullable data[__nonnull 5]);
- 
- APPKIT_EXTERN void NSHighlightRect(NSRect rect) NS_DEPRECATED_MAC(10_0, 10_0);
- APPKIT_EXTERN void NSBeep(void);
-@@ -266,10 +267,10 @@
- APPKIT_EXTERN void NSShowAnimationEffect(NSAnimationEffect animationEffect, NSPoint centerLocation, NSSize size, __nullable id animationDelegate, __nullable SEL didEndSelector, void * __nullable contextInfo);
- 
- /* NSCountWindows, NSWindowList, NSCountWindowsForContext, and NSWindowListForContext are deprecated on Mac OS 10.6 and later.  Use +[NSWindow windowNumbersWithOptions:] instead */
--APPKIT_EXTERN void NSCountWindows(NSInteger *count) NS_DEPRECATED_MAC(10_0, 10_6, "Use +[Window windowNumbersWithOptions:] instead");
--APPKIT_EXTERN void NSWindowList(NSInteger size, NSInteger list[]) NS_DEPRECATED_MAC(10_0, 10_6, "Use +[Window windowNumbersWithOptions:] instead");
--APPKIT_EXTERN void NSCountWindowsForContext(NSInteger context, NSInteger *count) NS_DEPRECATED_MAC(10_0, 10_6, "Use +[Window windowNumbersWithOptions:] instead");
--APPKIT_EXTERN void NSWindowListForContext(NSInteger context, NSInteger size, NSInteger list[]) NS_DEPRECATED_MAC(10_0, 10_6, "Use +[Window windowNumbersWithOptions:] instead");
-+APPKIT_EXTERN void NSCountWindows(NSInteger *count) NS_DEPRECATED_MAC(10_0, 10_6, "Use +[NSWindow windowNumbersWithOptions:] instead");
-+APPKIT_EXTERN void NSWindowList(NSInteger size, NSInteger list[__nonnull]) NS_DEPRECATED_MAC(10_0, 10_6, "Use +[NSWindow windowNumbersWithOptions:] instead");
-+APPKIT_EXTERN void NSCountWindowsForContext(NSInteger context, NSInteger *count) NS_DEPRECATED_MAC(10_0, 10_6, "Use +[NSWindow windowNumbersWithOptions:] instead");
-+APPKIT_EXTERN void NSWindowListForContext(NSInteger context, NSInteger size, NSInteger list[__nonnull]) NS_DEPRECATED_MAC(10_0, 10_6, "Use +[NSWindow windowNumbersWithOptions:] instead");
- /* This method does nothing, and is deprecated */
- APPKIT_EXTERN void NSCopyBits(NSInteger srcGState, NSRect srcRect, NSPoint destPoint) NS_DEPRECATED_MAC(10_0, 10_10);
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphicsContext.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphicsContext.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphicsContext.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphicsContext.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSGraphicsContext.h
-         Application Kit
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -20,14 +20,14 @@
- @class NSBitmapImageRep;
- 
- /* Attributes that can be passed to graphicsContextWithAttributes: method */
--APPKIT_EXTERN NSString * NSGraphicsContextDestinationAttributeName; // Can be an instance of NSWindow, NSMutableData, NSBitmapImageRep, or NSURL.
--
--// Attributes for NSMutableData or NSURL destinations
--APPKIT_EXTERN NSString * NSGraphicsContextRepresentationFormatAttributeName; // Specifies destination file format
-+typedef NSString * NSGraphicsContextAttributeKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSGraphicsContextAttributeKey NSGraphicsContextDestinationAttributeName; // Can be an instance of NSWindow, NSMutableData, NSBitmapImageRep, or NSURL.
-+APPKIT_EXTERN NSGraphicsContextAttributeKey NSGraphicsContextRepresentationFormatAttributeName; // Specifies destination file format. Used only for NSMutableData or NSURL destinations
- 
- // Supported file format
--APPKIT_EXTERN NSString * NSGraphicsContextPSFormat;
--APPKIT_EXTERN NSString * NSGraphicsContextPDFFormat;
-+typedef NSString * NSGraphicsContextRepresentationFormatName NS_STRING_ENUM;
-+APPKIT_EXTERN NSGraphicsContextRepresentationFormatName NSGraphicsContextPSFormat;
-+APPKIT_EXTERN NSGraphicsContextRepresentationFormatName NSGraphicsContextPDFFormat;
- 
- typedef NS_ENUM(NSUInteger, NSImageInterpolation) {
-    NSImageInterpolationDefault = 0,
-@@ -41,7 +41,7 @@
- }
- 
- // Instantiates from an appropriate concrete subclass depending on NSGraphicsContextDestinationAttributeName attribute
--+ (nullable NSGraphicsContext *)graphicsContextWithAttributes:(NSDictionary<NSString *, id> *)attributes;
-++ (nullable NSGraphicsContext *)graphicsContextWithAttributes:(NSDictionary<NSGraphicsContextAttributeKey, id> *)attributes;
- 
- // Convenience cover method for [NSGraphicsContext graphicsContextWithAttributes:[NSDictionary dictionaryWithObject:<NSWindow instance> forKey:NSGraphicsContextDestinationAttributeName]]
- + (NSGraphicsContext *)graphicsContextWithWindow:(NSWindow *)window;
-@@ -55,8 +55,7 @@
- + (NSGraphicsContext *)graphicsContextWithCGContext:(CGContextRef)graphicsPort flipped:(BOOL)initialFlippedState NS_AVAILABLE_MAC(10_10);
- 
- // Setting and identifying the current context in the thread
--+ (nullable NSGraphicsContext *)currentContext;
--+ (void)setCurrentContext:(nullable NSGraphicsContext *)context;
-+@property (class, nullable, strong) NSGraphicsContext *currentContext;
- 
- // Convenience cover method for [[NSGraphicsContext currentContext] isDrawingToScreen]
- + (BOOL)currentContextDrawingToScreen;
-@@ -68,7 +67,7 @@
- + (void)restoreGraphicsState;
- 
- // Returns attributes used to create this instance
--@property (nullable, readonly, copy) NSDictionary<NSString *, id> *attributes;
-+@property (nullable, readonly, copy) NSDictionary<NSGraphicsContextAttributeKey, id> *attributes;
- 
- // Testing the drawing destination
- @property (getter=isDrawingToScreen, readonly) BOOL drawingToScreen;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGridView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGridView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGridView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGridView.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSGridView.h
- 	Application Kit
--	Copyright (c) 2015-2016, Apple Inc.
-+	Copyright (c) 2015-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
-@@ -57,10 +57,11 @@
-     NSMutableArray *_rows;
-     NSMapTable *_cellTable;
-     NSInteger _currentConstraintGeneration;
--    
-+#if !__OBJC2__
-     id  _reserved __unused;
-     id  _reserved2 __unused;
-     id  _reserved3 __unused;
-+#endif
- }
- 
- - (instancetype)initWithFrame:(NSRect)frameRect NS_DESIGNATED_INITIALIZER;
-@@ -116,10 +117,11 @@
-     NSGridView *_owningGridView;
-     NSMutableArray <NSGridCell*> *_cells;
-     NSLayoutYAxisAnchor* _top;
--    
-+#if !__OBJC2__
-     id  _reserved __unused;
-     id  _reserved2 __unused;
-     id  _reserved3 __unused;
-+#endif
-     
-     NSGridCellPlacement _yPlacement;
-     NSGridRowAlignment _rowAlignment;
-@@ -157,9 +159,11 @@
-     NSGridView *_owningGridView;
-     NSLayoutXAxisAnchor *_leading;
-     
-+#if !__OBJC2__
-     id  _reserved __unused;
-     id  _reserved2 __unused;
-     id  _reserved3 __unused;
-+#endif
-     
-     NSInteger _hasContentInGeneration;
-     NSGridCellPlacement _xPlacement;
-@@ -189,15 +193,17 @@
- NS_CLASS_AVAILABLE_MAC(10_12)
- @interface NSGridCell : NSObject <NSCoding> {
- @private
--    NSGridRow *_row;
--    NSGridColumn *_column;
-+    __weak NSGridRow *_row;
-+    __weak NSGridColumn *_column;
-     NSView  *_contentView;
-     NSGridCell *_headOfMergedCell;
-     NSArray<NSLayoutConstraint*> *_customPlacementConstraints;
-     
-+#if !__OBJC2__
-     id  _reserved __unused;
-     id  _reserved2 __unused;
-     id  _reserved3 __unused;
-+#endif
-     
-     NSGridCellPlacement _xPlacement;
-     NSGridCellPlacement _yPlacement;
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGroupTouchBarItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGroupTouchBarItem.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGroupTouchBarItem.h	2016-11-28 23:51:04.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGroupTouchBarItem.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,11 +1,13 @@
- /*
-  NSGroupTouchBarItem.h
-  Application Kit
-- Copyright (c) 2015-2016, Apple Inc.
-+ Copyright (c) 2015-2017, Apple Inc.
-  All rights reserved.
- */
- 
- #import <AppKit/NSTouchBarItem.h>
-+#import <AppKit/NSUserInterfaceLayout.h>
-+#import <AppKit/NSUserInterfaceCompression.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -14,20 +16,41 @@
- @private
-     NSTouchBar *_groupTouchBar;
-     NSString *_customizationLabel;
-+    NSUserInterfaceLayoutDirection _groupUserInterfaceLayoutDirection;
-+    struct __gtbiFlags {
-+        unsigned int hasAutomaticLayoutDirection:1;
-+        unsigned int reserved:31;
-+    } _gtbiFlags;
-+    id _private;
- #if !__OBJC2__
--    void *_groupTouchBarItemReserved[4] __unused;
-+    void *_groupTouchBarItemReserved[1] __unused;
- #endif /* !__OBJC2__ */
- }
- 
- /*
--    Returns an autoreleased NSGroupTouchBarItem with a groupTouchBar built from the given items array. Customization is not enabled by default when creating a NSGroupTouchBarItem this way.
-+    Returns an autoreleased NSGroupTouchBarItem whose groupTouchBar is built from the given items array.
-+    Customization is not enabled by default when creating an NSGroupTouchBarItem this way.
- */
--+ (NSGroupTouchBarItem *)groupItemWithIdentifier:(NSTouchBarItemIdentifier)identifier items:(NSArray<NSTouchBarItem *> *)items;
-++ (instancetype)groupItemWithIdentifier:(NSTouchBarItemIdentifier)identifier items:(NSArray<NSTouchBarItem *> *)items;
- 
- /*
--    A touch bar, presented seamlessly as part of the touch bar this item is hosted in.
--    This touch bar may have its own principal item, and can be customized (or not) per the normal touch bar customization rules.
--    By default this is an empty touch bar that cannot be customized. This property is archived.
-+    Creates a NSGroupTouchBarItem with the allowed compression options provided in the order AppKit defines.
-+    Default order: BreakEqualWidths, ReduceMetrics, HideText, HideImages.
-+    This should only be used with standard options provided by AppKit. Custom options need to be added using the prioritizedCompressionOptions property.
-+ */
+
 ++ (instancetype)groupItemWithIdentifier:(NSTouchBarItemIdentifier)identifier items:(NSArray<NSTouchBarItem *> *)items allowedCompressionOptions:(NSUserInterfaceCompressionOptions *)allowedCompressionOptions NS_AVAILABLE_MAC(10_13);
 +
 +/*
@@ -3968,11 +1690,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 + */
 ++ (instancetype)alertStyleGroupItemWithIdentifier:(NSTouchBarItemIdentifier)identifier NS_AVAILABLE_MAC(10_13);
 +
-+/*
-+    An NSTouchBar, presented seamlessly as part of the NSTouchBar this item is hosted in.
-+    The NSTouchBar may have its own principal item, and can be customized (or not) per the normal customization rules.
-+    By default this is an empty bar that cannot be customized. This property is archived.
- */
  @property (strong) NSTouchBar *groupTouchBar;
  
 @@ -36,6 +59,38 @@
@@ -4017,15 +1734,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHapticFeedback.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHapticFeedback.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHapticFeedback.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHapticFeedback.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-    NSHapticFeedback.h
-    Application Kit
--   Copyright (c) 2015-2016, Apple Inc.
-+   Copyright (c) 2015-2017, Apple Inc.
-    All rights reserved.
- */
- 
 @@ -33,7 +33,7 @@
  @interface NSHapticFeedbackManager : NSObject
  /* The most appropriate feedback performer for the current input device, accessibility settings and user preferences. Note: This device may change during the life of your application. Always request the defaultPerformer when you need perform feedback.
@@ -4035,135 +1743,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHelpManager.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHelpManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHelpManager.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHelpManager.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSHelpManager.h
- 	Application Kit
--	Copyright (c) 1995-2016, Apple Inc.
-+	Copyright (c) 1995-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -16,6 +16,10 @@
- 
- @class NSAttributedString, NSWindow;
- 
-+typedef NSString * NSHelpBookName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSHelpAnchorName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSHelpManagerContextHelpKey NS_EXTENSIBLE_STRING_ENUM;
-+
- @interface NSHelpManager : NSObject
- {
-     /*All instance variables are private*/
-@@ -28,9 +32,8 @@
-     NSBundle		*_helpBundle;
- }
- 
--+ (NSHelpManager *)sharedHelpManager;
--+ (void)setContextHelpModeActive:(BOOL)active;
--+ (BOOL)isContextHelpModeActive;
-+@property (class, readonly, strong) NSHelpManager *sharedHelpManager;
-+@property (class, getter=isContextHelpModeActive) BOOL contextHelpModeActive;
- 
- - (void)setContextHelp:(NSAttributedString *)attrString forObject:(id)object;
- - (void)removeContextHelpForObject:(id)object;
-@@ -38,8 +41,8 @@
- 
- - (BOOL)showContextHelpForObject:(id)object locationHint:(NSPoint)pt;
- 
--- (void)openHelpAnchor:(NSString *)anchor inBook:(nullable NSString *)book;
--- (void)findString:(NSString *)query inBook:(nullable NSString *)book;
-+- (void)openHelpAnchor:(NSHelpAnchorName)anchor inBook:(nullable NSHelpBookName)book;
-+- (void)findString:(NSString *)query inBook:(nullable NSHelpBookName)book;
- 
- /* Register one or more help books in the given bundle.  The main bundle is automatically registered by -openHelpAnchor:inBook: and -findString:inBook:.  You can use -registerBooksInBundle: to register help books in a plugin bundle, for example.  The Info.plist in the bundle should contain a help book directory path, which specifies one or more folders containing help books.  Returns NO if the bundle doesn't contain any help books or if registration fails.  Returns YES on successful registration. */
- - (BOOL)registerBooksInBundle:(NSBundle *)bundle NS_AVAILABLE_MAC(10_6);
-@@ -58,7 +61,7 @@
- //
- 
- @interface NSBundle(NSBundleHelpExtension)
--- (nullable NSAttributedString *)contextHelpForKey:(NSString *)key;	/* return nil if not found */
-+- (nullable NSAttributedString *)contextHelpForKey:(NSHelpManagerContextHelpKey)key;	/* return nil if not found */
- @end
- 
- //
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2016-11-28 23:51:05.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSImage.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -16,13 +16,16 @@
- #import <AppKit/NSLayoutConstraint.h>
- #import <ApplicationServices/ApplicationServices.h>
- 
--#define NS_IMAGE_DECLARES_DESIGNATED_INITIALIZERS APPKIT_SWIFT_SDK_EPOCH_AT_LEAST(2)
--
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSColor, NSImageRep, NSGraphicsContext, NSURL;
- @protocol NSImageDelegate;
- 
-+typedef NSString * NSImageName NS_EXTENSIBLE_STRING_ENUM;
-+
-+APPKIT_EXTERN NSImageHintKey const NSImageHintCTM NS_AVAILABLE_MAC(10_6); // value is NSAffineTransform
-+APPKIT_EXTERN NSImageHintKey const NSImageHintInterpolation NS_AVAILABLE_MAC(10_6); // value is NSNumber with NSImageInterpolation enum value
-+APPKIT_EXTERN NSImageHintKey const NSImageHintUserInterfaceLayoutDirection NS_AVAILABLE_MAC(10_12); // value is NSNumber with NSUserInterfaceLayoutDirection enum value
- 
- typedef NS_ENUM(NSUInteger, NSImageLoadStatus) {
-     NSImageLoadStatusCompleted,
-@@ -50,7 +53,7 @@
- @interface NSImage : NSObject <NSCopying, NSCoding, NSSecureCoding, NSPasteboardReading, NSPasteboardWriting>
- {
-     /*All instance variables are private*/
--    NSString *_name;
-+    NSImageName _name;
-     NSSize _size;
-     struct __imageFlags {
- 	unsigned int scalable:1;
-@@ -80,12 +83,10 @@
-     _NSImageAuxiliary *_imageAuxiliary;
- }
- 
--+ (nullable NSImage *)imageNamed:(NSString *)name;	/* If this finds & creates the image, only name is saved when archived */
-++ (nullable NSImage *)imageNamed:(NSImageName)name;	/* If this finds & creates the image, only name is saved when archived */
- 
--#if NS_IMAGE_DECLARES_DESIGNATED_INITIALIZERS
- - (instancetype)initWithSize:(NSSize)size NS_DESIGNATED_INITIALIZER;
- - (instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
--#endif
- 
- - (nullable instancetype)initWithData:(NSData *)data;			/* When archived, saves contents */
- - (nullable instancetype)initWithContentsOfFile:(NSString *)fileName;	/* When archived, saves contents */
-@@ -102,8 +103,8 @@
- + (NSImage *)imageWithSize:(NSSize)size flipped:(BOOL)drawingHandlerShouldBeCalledWithFlippedContext drawingHandler:(BOOL (^)(NSRect dstRect))drawingHandler NS_AVAILABLE_MAC(10_8);
- 
- @property NSSize size;
--- (BOOL)setName:(nullable NSString *)string;
--- (nullable NSString *)name;
-+- (BOOL)setName:(nullable NSImageName)string;
-+- (nullable NSImageName)name;
- @property (copy) NSColor *backgroundColor;
- @property BOOL usesEPSOnResolutionMismatch;
- @property BOOL prefersColorMatch;
-@@ -112,7 +113,7 @@
- 
- - (void)drawAtPoint:(NSPoint)point fromRect:(NSRect)fromRect operation:(NSCompositingOperation)op fraction:(CGFloat)delta;
- - (void)drawInRect:(NSRect)rect fromRect:(NSRect)fromRect operation:(NSCompositingOperation)op fraction:(CGFloat)delta;
--- (void)drawInRect:(NSRect)dstSpacePortionRect fromRect:(NSRect)srcSpacePortionRect operation:(NSCompositingOperation)op fraction:(CGFloat)requestedAlpha respectFlipped:(BOOL)respectContextIsFlipped hints:(nullable NSDictionary<NSString *, id> *)hints NS_AVAILABLE_MAC(10_6);
-+- (void)drawInRect:(NSRect)dstSpacePortionRect fromRect:(NSRect)srcSpacePortionRect operation:(NSCompositingOperation)op fraction:(CGFloat)requestedAlpha respectFlipped:(BOOL)respectContextIsFlipped hints:(nullable NSDictionary<NSImageHintKey, id> *)hints NS_AVAILABLE_MAC(10_6);
- - (BOOL)drawRepresentation:(NSImageRep *)imageRep inRect:(NSRect)rect;
- 
- /* This is exactly equivalent to calling -[image drawInRect:rect fromRect:NSZeroRect operation:NSCompositeSourceOver fraction:1 respectFlipped:YES hints:nil].
+
 @@ -141,12 +142,12 @@
  /* These return union of all the types registered with NSImageRep.
  */
@@ -4173,461 +1756,16 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +@property (class, readonly, copy) NSArray<NSString *> *imageUnfilteredTypes NS_AVAILABLE_MAC(10_5);
  
  + (BOOL)canInitWithPasteboard:(NSPasteboard *)pasteboard;
- 
-@@ -208,15 +209,15 @@
-  
-  The CGImageRef returned is guaranteed to live as long as the current autorelease pool.  The caller should not release the CGImage.  This is the standard Cocoa convention, but people may not realize that it applies to CFTypes.
-  */
--- (nullable CGImageRef)CGImageForProposedRect:(nullable NSRect *)proposedDestRect context:(nullable NSGraphicsContext *)referenceContext hints:(nullable NSDictionary<NSString *, id> *)hints NS_AVAILABLE_MAC(10_6) CF_RETURNS_NOT_RETAINED;
-+- (nullable CGImageRef)CGImageForProposedRect:(nullable NSRect *)proposedDestRect context:(nullable NSGraphicsContext *)referenceContext hints:(nullable NSDictionary<NSImageHintKey, id> *)hints NS_AVAILABLE_MAC(10_6) CF_RETURNS_NOT_RETAINED;
- 
- /* Select best representation.  The parameters have the same meaning and behavior as in -CGImageForProposedRect:context:hints:.
-  */
--- (nullable NSImageRep *)bestRepresentationForRect:(NSRect)rect context:(nullable NSGraphicsContext *)referenceContext hints:(nullable NSDictionary<NSString *, id> *)hints NS_AVAILABLE_MAC(10_6);
-+- (nullable NSImageRep *)bestRepresentationForRect:(NSRect)rect context:(nullable NSGraphicsContext *)referenceContext hints:(nullable NSDictionary<NSImageHintKey, id> *)hints NS_AVAILABLE_MAC(10_6);
- 
- /* Answers the question, "If you were to draw the image in the passed destination rect in the passed context respecting the passed flippedness with the passed hints, would the test rect in the context intersect a non-transparent portion of the image?"
-  */
--- (BOOL)hitTestRect:(NSRect)testRectDestSpace withImageDestinationRect:(NSRect)imageRectDestSpace context:(nullable NSGraphicsContext *)context hints:(nullable NSDictionary<NSString *, id> *)hints flipped:(BOOL)flipped NS_AVAILABLE_MAC(10_6);
-+- (BOOL)hitTestRect:(NSRect)testRectDestSpace withImageDestinationRect:(NSRect)imageRectDestSpace context:(nullable NSGraphicsContext *)context hints:(nullable NSDictionary<NSImageHintKey, id> *)hints flipped:(BOOL)flipped NS_AVAILABLE_MAC(10_6);
- 
- - (CGFloat)recommendedLayerContentsScale:(CGFloat)preferredContentsScale NS_AVAILABLE_MAC(10_7);
- - (id)layerContentsForContentsScale:(CGFloat)layerContentsScale NS_AVAILABLE_MAC(10_7);
-@@ -226,10 +227,6 @@
- 
- @end
- 
--APPKIT_EXTERN NSString * const NSImageHintCTM NS_AVAILABLE_MAC(10_6); // value is NSAffineTransform
--APPKIT_EXTERN NSString * const NSImageHintInterpolation NS_AVAILABLE_MAC(10_6); // value is NSNumber with NSImageInterpolation enum value
--APPKIT_EXTERN NSString * const NSImageHintUserInterfaceLayoutDirection NS_AVAILABLE_MAC(10_12); // value is NSNumber with NSUserInterfaceLayoutDirection enum value
--
- @protocol NSImageDelegate <NSObject>
- @optional
- 
-@@ -242,12 +239,12 @@
- @end
- 
- @interface NSBundle(NSBundleImageExtension)
--- (nullable NSImage *)imageForResource:(NSString *)name NS_AVAILABLE_MAC(10_7); /* May return nil if no file found */
-+- (nullable NSImage *)imageForResource:(NSImageName)name NS_AVAILABLE_MAC(10_7); /* May return nil if no file found */
- 
- /* Neither of the following methods can return images with multiple representations in different files (for example, MyImage.png and MyImage@2x.png.) The above method is generally prefered.
-  */
--- (nullable NSString *)pathForImageResource:(NSString *)name;	/* May return nil if no file found */
--- (nullable NSURL *)URLForImageResource:(NSString *)name NS_AVAILABLE_MAC(10_6); /* May return nil if no file found */
-+- (nullable NSString *)pathForImageResource:(NSImageName)name;	/* May return nil if no file found */
-+- (nullable NSURL *)URLForImageResource:(NSImageName)name NS_AVAILABLE_MAC(10_6); /* May return nil if no file found */
- @end
- 
- @interface NSImage (NSDeprecated)
 @@ -294,195 +291,198 @@
-   
-  The string value of each symbol is the same as the constant name without the "ImageName" part.  For example, NSImageNameBonjour is @"NSBonjour".  This is documented so that images can be used by name in Interface Builder.
-  */
--APPKIT_EXTERN NSString * const NSImageNameQuickLookTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameBluetoothTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameIChatTheaterTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameSlideshowTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameQuickLookTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameBluetoothTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameIChatTheaterTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameSlideshowTemplate NS_AVAILABLE_MAC(10_5);
- 
- /*  This image is appropriate on an 'action' button.  An action button is a popup that has the same contents as the contextual menu for a related control.
-  */
--APPKIT_EXTERN NSString * const NSImageNameActionTemplate NS_AVAILABLE_MAC(10_5); 
-+APPKIT_EXTERN NSImageName const NSImageNameActionTemplate NS_AVAILABLE_MAC(10_5); 
- 
- /*  This image can be used as a badge for a 'smart' item.  In 10.5, this and the 'action' image are both gears.  Please avoid using a gear for other situations, and if you do, use custom art.
-  */
--APPKIT_EXTERN NSString * const NSImageNameSmartBadgeTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameSmartBadgeTemplate NS_AVAILABLE_MAC(10_5);
- 
- /* These images are intended for use in a segmented control for switching view interfaces for another part of the window.
-  */
--APPKIT_EXTERN NSString * const NSImageNameIconViewTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameListViewTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameColumnViewTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameFlowViewTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameIconViewTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameListViewTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameColumnViewTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameFlowViewTemplate NS_AVAILABLE_MAC(10_5);
- 
--APPKIT_EXTERN NSString * const NSImageNamePathTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNamePathTemplate NS_AVAILABLE_MAC(10_5);
- 
- /* Place this image to the right of invalid data.  For example, use it if the user tries to commit a form when it's missing a required name field.
-  */
--APPKIT_EXTERN NSString * const NSImageNameInvalidDataFreestandingTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameLockLockedTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameLockUnlockedTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameInvalidDataFreestandingTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameLockLockedTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameLockUnlockedTemplate NS_AVAILABLE_MAC(10_5);
- 
- /* Use these images for "go forward" or "go back" functions, as seen in Safari's toolbar.  These images will automatically mirror when the user interface layout direction is right to left.
-  */
--APPKIT_EXTERN NSString * const NSImageNameGoForwardTemplate NS_AVAILABLE_MAC(10_12);
--APPKIT_EXTERN NSString * const NSImageNameGoBackTemplate NS_AVAILABLE_MAC(10_12);
-+APPKIT_EXTERN NSImageName const NSImageNameGoForwardTemplate NS_AVAILABLE_MAC(10_12);
-+APPKIT_EXTERN NSImageName const NSImageNameGoBackTemplate NS_AVAILABLE_MAC(10_12);
- 
- /* These images are like GoForward and GoBack except that they always point in the specified direction regardless of layout direction.  See also the right and left facing triangle images.
-  */
--APPKIT_EXTERN NSString * const NSImageNameGoRightTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameGoLeftTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameGoRightTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameGoLeftTemplate NS_AVAILABLE_MAC(10_5);
- 
- /* Prefer the GoForward and GoBack or GoLeft and GoRight images for situations where they apply.  These generic triangles aren't endorsed for any particular use, but you can use them if you don't have any better art.
-  */
--APPKIT_EXTERN NSString * const NSImageNameRightFacingTriangleTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameLeftFacingTriangleTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameRightFacingTriangleTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameLeftFacingTriangleTemplate NS_AVAILABLE_MAC(10_5);
- 
--APPKIT_EXTERN NSString * const NSImageNameAddTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameRemoveTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameRevealFreestandingTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameFollowLinkFreestandingTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameEnterFullScreenTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameExitFullScreenTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameStopProgressTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameStopProgressFreestandingTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameRefreshTemplate NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameRefreshFreestandingTemplate NS_AVAILABLE_MAC(10_5);
--
--APPKIT_EXTERN NSString * const NSImageNameBonjour NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameComputer NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameFolderBurnable NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameFolderSmart NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameFolder NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameNetwork NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameAddTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameRemoveTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameRevealFreestandingTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameFollowLinkFreestandingTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameEnterFullScreenTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameExitFullScreenTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameStopProgressTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameStopProgressFreestandingTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameRefreshTemplate NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameRefreshFreestandingTemplate NS_AVAILABLE_MAC(10_5);
-+
-+APPKIT_EXTERN NSImageName const NSImageNameBonjour NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameComputer NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameFolderBurnable NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameFolderSmart NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameFolder NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameNetwork NS_AVAILABLE_MAC(10_5);
- 
- /* NSImageNameDotMac will continue to work for the forseeable future, and will return the same image as NSImageNameMobileMe.
-  */
--APPKIT_EXTERN NSString * const NSImageNameDotMac NS_DEPRECATED_MAC(10_5, 10_7);
--APPKIT_EXTERN NSString * const NSImageNameMobileMe NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameDotMac NS_DEPRECATED_MAC(10_5, 10_7);
-+APPKIT_EXTERN NSImageName const NSImageNameMobileMe NS_AVAILABLE_MAC(10_6);
- 
- /* This image is appropriate as a drag image for multiple items.
-  */
--APPKIT_EXTERN NSString * const NSImageNameMultipleDocuments NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameMultipleDocuments NS_AVAILABLE_MAC(10_5);
- 
- /* These images are intended for use in toolbars in preference windows.
-  */
--APPKIT_EXTERN NSString * const NSImageNameUserAccounts NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNamePreferencesGeneral NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameAdvanced NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameUserAccounts NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNamePreferencesGeneral NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameAdvanced NS_AVAILABLE_MAC(10_5);
- 
- /* These images are intended for use in other toolbars.
-  */
--APPKIT_EXTERN NSString * const NSImageNameInfo NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameFontPanel NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameColorPanel NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameInfo NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameFontPanel NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameColorPanel NS_AVAILABLE_MAC(10_5);
- 
- /* These images are appropriate for use in sharing or permissions interfaces.
-  */
--APPKIT_EXTERN NSString * const NSImageNameUser NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameUserGroup NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSImageNameEveryone NS_AVAILABLE_MAC(10_5);  
--APPKIT_EXTERN NSString * const NSImageNameUserGuest NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameUser NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameUserGroup NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSImageName const NSImageNameEveryone NS_AVAILABLE_MAC(10_5);  
-+APPKIT_EXTERN NSImageName const NSImageNameUserGuest NS_AVAILABLE_MAC(10_6);
- 
- /* These images are the default state images used by NSMenuItem.  Drawing these outside of menus is discouraged.
- */
--APPKIT_EXTERN NSString * const NSImageNameMenuOnStateTemplate NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameMenuMixedStateTemplate NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameMenuOnStateTemplate NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameMenuMixedStateTemplate NS_AVAILABLE_MAC(10_6);
- 
- /* The name @"NSApplicationIcon" has been available since Mac OS X 10.0.  The symbol NSImageNameApplicationIcon is new in 10.6.
-  */
--APPKIT_EXTERN NSString * const NSImageNameApplicationIcon NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameApplicationIcon NS_AVAILABLE_MAC(10_6);
- 
--APPKIT_EXTERN NSString * const NSImageNameTrashEmpty NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameTrashFull NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameHomeTemplate NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameBookmarksTemplate NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameCaution NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameStatusAvailable NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameStatusPartiallyAvailable NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameStatusUnavailable NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameStatusNone NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSImageNameShareTemplate NS_AVAILABLE_MAC(10_8);
--
--/* These images are appropriate for use only in Touch Bar items.
-- */
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAddDetailTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAddTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAlarmTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAudioInputMuteTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAudioInputTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAudioOutputMuteTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAudioOutputVolumeHighTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAudioOutputVolumeLowTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAudioOutputVolumeMediumTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarAudioOutputVolumeOffTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarBookmarksTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarColorPickerFill NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarColorPickerFont NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarColorPickerStroke NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarCommunicationAudioTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarCommunicationVideoTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarComposeTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarDeleteTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarDownloadTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarEnterFullScreenTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarExitFullScreenTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarFastForwardTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarFolderCopyToTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarFolderMoveToTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarFolderTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarGetInfoTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarGoBackTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarGoDownTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarGoForwardTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarGoUpTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarHistoryTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarIconViewTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarListViewTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarMailTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarNewFolderTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarNewMessageTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarOpenInBrowserTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarPauseTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarPlayheadTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarPlayPauseTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarPlayTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarQuickLookTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarRecordStartTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarRecordStopTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarRefreshTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarRewindTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarRotateLeftTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarRotateRightTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSearchTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarShareTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSidebarTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSkipAhead15SecondsTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSkipAhead30SecondsTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSkipAheadTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSkipBack15SecondsTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSkipBack30SecondsTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSkipBackTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSkipToEndTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSkipToStartTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarSlideshowTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTagIconTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextBoldTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextBoxTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextCenterAlignTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextItalicTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextJustifiedAlignTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextLeftAlignTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextListTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextRightAlignTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextStrikethroughTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarTextUnderlineTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarUserAddTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarUserGroupTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarUserTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTrashEmpty NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameTrashFull NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameHomeTemplate NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameBookmarksTemplate NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameCaution NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameStatusAvailable NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameStatusPartiallyAvailable NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameStatusUnavailable NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameStatusNone NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSImageName const NSImageNameShareTemplate NS_AVAILABLE_MAC(10_8);
-+
-+/* These images are appropriate for use only in NSTouchBarItems.
-+ */
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAddDetailTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAddTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAlarmTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAudioInputMuteTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAudioInputTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAudioOutputMuteTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAudioOutputVolumeHighTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAudioOutputVolumeLowTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAudioOutputVolumeMediumTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarAudioOutputVolumeOffTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarBookmarksTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarColorPickerFill NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarColorPickerFont NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarColorPickerStroke NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarCommunicationAudioTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarCommunicationVideoTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarComposeTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarDeleteTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarDownloadTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarEnterFullScreenTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarExitFullScreenTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarFastForwardTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarFolderCopyToTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarFolderMoveToTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarFolderTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarGetInfoTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarGoBackTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarGoDownTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarGoForwardTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarGoUpTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarHistoryTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarIconViewTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarListViewTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarMailTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarNewFolderTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarNewMessageTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarOpenInBrowserTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarPauseTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarPlayPauseTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarPlayTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarQuickLookTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarRecordStartTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarRecordStopTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarRefreshTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarRewindTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarRotateLeftTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarRotateRightTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSearchTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarShareTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSidebarTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSkipAhead15SecondsTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSkipAhead30SecondsTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSkipAheadTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSkipBack15SecondsTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSkipBack30SecondsTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSkipBackTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSkipToEndTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSkipToStartTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarSlideshowTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTagIconTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextBoldTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextBoxTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextCenterAlignTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextItalicTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextJustifiedAlignTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextLeftAlignTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextListTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextRightAlignTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextStrikethroughTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarTextUnderlineTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarUserAddTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarUserGroupTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarUserTemplate NS_AVAILABLE_MAC(10_12_2);
- 
- /* If you have a volume indicator, use NSImageNameTouchBarAudioOutputVolume{Off,Low,Medium,High}Template, which align the speaker correctly.  For volume controls, use NSImageNameTouchBarVolume{Down,Up}Template.
-  */
--APPKIT_EXTERN NSString * const NSImageNameTouchBarVolumeDownTemplate NS_AVAILABLE_MAC(10_12_2);
--APPKIT_EXTERN NSString * const NSImageNameTouchBarVolumeUpTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarVolumeDownTemplate NS_AVAILABLE_MAC(10_12_2);
-+APPKIT_EXTERN NSImageName const NSImageNameTouchBarVolumeUpTemplate NS_AVAILABLE_MAC(10_12_2);
-+
+
 +/* If you have an NSTouchBarItem with a seekable media control, NSImageNameTouchBarPlayheadTemplate is suitable for use in displaying the playhead.
 + */
 +APPKIT_EXTERN NSImageName const NSImageNameTouchBarPlayheadTemplate NS_AVAILABLE_MAC(10_12_2);
  
- NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageCell.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSImageCell.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageRep.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageRep.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageRep.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageRep.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSImageRep.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -13,6 +13,7 @@
- #import <AppKit/AppKitDefines.h>
- #import <AppKit/NSGraphics.h>
- #import <AppKit/NSColorSpace.h>
-+#import <AppKit/NSPasteboard.h>
- #import <AppKit/NSUserInterfaceLayout.h>
- #import <ApplicationServices/ApplicationServices.h>
- 
-@@ -20,6 +21,8 @@
- 
- @class NSPasteboard, NSGraphicsContext, NSURL;
- 
-+typedef NSString * NSImageHintKey NS_STRING_ENUM;
-+
- /* NSImageRepMatchesDevice indicates the value is variable, depending on the output device. It can be passed in (or received back) as the value of bitsPerSample, pixelsWide, and pixelsHigh.
- */
- enum {
-@@ -46,7 +49,7 @@
-         unsigned int internalLayoutDirection:2;
- 	unsigned int gsaved:14;
-     } _repFlags;
--    NSString *_colorSpaceName;
-+    NSColorSpaceName _colorSpaceName;
-     NSSize _size;
-     int _pixelsWide;
-     int _pixelsHigh;
-@@ -60,14 +63,14 @@
- - (BOOL)draw;
- - (BOOL)drawAtPoint:(NSPoint)point;
- - (BOOL)drawInRect:(NSRect)rect;
--- (BOOL)drawInRect:(NSRect)dstSpacePortionRect fromRect:(NSRect)srcSpacePortionRect operation:(NSCompositingOperation)op fraction:(CGFloat)requestedAlpha respectFlipped:(BOOL)respectContextIsFlipped hints:(nullable NSDictionary<NSString *, id> *)hints NS_AVAILABLE_MAC(10_6);
-+- (BOOL)drawInRect:(NSRect)dstSpacePortionRect fromRect:(NSRect)srcSpacePortionRect operation:(NSCompositingOperation)op fraction:(CGFloat)requestedAlpha respectFlipped:(BOOL)respectContextIsFlipped hints:(nullable NSDictionary<NSImageHintKey, id> *)hints NS_AVAILABLE_MAC(10_6);
- 
- /* Methods to return info about the image. NSImageRep provides storage for all of these; however, it's illegal to set them in some subclasses.
- */
- @property NSSize size;
- @property (getter=hasAlpha) BOOL alpha;
- @property (getter=isOpaque) BOOL opaque;
--@property (copy) NSString *colorSpaceName;
-+@property (copy) NSColorSpaceName colorSpaceName;
- @property NSInteger bitsPerSample;
- @property NSInteger pixelsWide;
- @property NSInteger pixelsHigh;
+
 @@ -80,9 +83,9 @@
  */
  + (void)registerImageRepClass:(Class)imageRepClass;
@@ -4668,404 +1806,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSImageView.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInputManager.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInputManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInputManager.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInputManager.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSInputManager.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInputServer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInputServer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInputServer.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInputServer.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSInputServer.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -67,7 +67,7 @@
-     id _delegate;
- }
- 
--- initWithDelegate:(null_unspecified id)delegate name:(null_unspecified NSString *)name NS_DEPRECATED_MAC(10_0, 10_6);
-+- (instancetype) initWithDelegate:(null_unspecified id)delegate name:(null_unspecified NSString *)name NS_DEPRECATED_MAC(10_0, 10_6);
- @end
- 
- NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInterfaceStyle.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInterfaceStyle.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInterfaceStyle.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSInterfaceStyle.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSInterfaceStyle.h
-         Application Kit
--        Copyright (c) 1995-2016, Apple Inc.
-+        Copyright (c) 1995-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -9,11 +9,11 @@
- #import <AppKit/AppKitDefines.h>
- 
- enum {
--    NSNoInterfaceStyle = 0,    // Default value for a window's interfaceStyle
--    NSNextStepInterfaceStyle = 1, 
--    NSWindows95InterfaceStyle = 2,
--    NSMacintoshInterfaceStyle = 3
--} NS_ENUM_DEPRECATED_MAC(10_0, 10_8);
-+    NSNoInterfaceStyle NS_ENUM_DEPRECATED_MAC(10_0, 10_8) = 0,    // Default value for a window's interfaceStyle
-+    NSNextStepInterfaceStyle NS_ENUM_DEPRECATED_MAC(10_0, 10_8) = 1,
-+    NSWindows95InterfaceStyle NS_ENUM_DEPRECATED_MAC(10_0, 10_8) = 2,
-+    NSMacintoshInterfaceStyle NS_ENUM_DEPRECATED_MAC(10_0, 10_8) = 3
-+};
- typedef NSUInteger NSInterfaceStyle NS_DEPRECATED_MAC(10_0, 10_8); // Deprecated in 10.8
- 
- APPKIT_EXTERN NSInterfaceStyle NSInterfaceStyleForKey(NSString *key, NSResponder *responder) NS_DEPRECATED_MAC(10_0, 10_8);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSItemProvider.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSItemProvider.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSItemProvider.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSItemProvider.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSItemProvider.h
- 	Application Kit
--	Copyright (c) 2014-2016, Apple Inc.
-+	Copyright (c) 2014-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSKeyValueBinding.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSKeyValueBinding.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSKeyValueBinding.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSKeyValueBinding.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSKeyValueBinding.h
- 	Application Kit
--	Copyright (c) 2002-2016, Apple Inc.
-+	Copyright (c) 2002-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
-@@ -21,25 +21,29 @@
- 
- APPKIT_EXTERN BOOL NSIsControllerMarker(__nullable id object);
- 
-+typedef NSString * NSBindingName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSBindingOption NS_STRING_ENUM;
-+
- // keys for the returned dictionary of -infoForBinding:
--APPKIT_EXTERN NSString * NSObservedObjectKey;
--APPKIT_EXTERN NSString * NSObservedKeyPathKey;
--APPKIT_EXTERN NSString * NSOptionsKey;
-+typedef NSString * NSBindingInfoKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSBindingInfoKey NSObservedObjectKey;
-+APPKIT_EXTERN NSBindingInfoKey NSObservedKeyPathKey;
-+APPKIT_EXTERN NSBindingInfoKey NSOptionsKey;
- 
- @interface NSObject (NSKeyValueBindingCreation)
- 
--+ (void)exposeBinding:(NSString *)binding;    // bindings specified here will be exposed automatically in -exposedBindings (unless implementations explicitly filter them out, for example in subclasses)
--@property (readonly, copy) NSArray<NSString *> *exposedBindings;   // for a new key exposed through this method, the default implementation simply falls back to key-value coding
--- (nullable Class)valueClassForBinding:(NSString *)binding;    // optional - mostly for matching transformers
-++ (void)exposeBinding:(NSBindingName)binding;    // bindings specified here will be exposed automatically in -exposedBindings (unless implementations explicitly filter them out, for example in subclasses)
-+@property (readonly, copy) NSArray<NSBindingName> *exposedBindings;   // for a new key exposed through this method, the default implementation simply falls back to key-value coding
-+- (nullable Class)valueClassForBinding:(NSBindingName)binding;    // optional - mostly for matching transformers
- 
- /* Bindings are considered to be a property of the object which is bound (the object the following two methods are sent to) and all information related to bindings should be retained by the object; all standard bindings on AppKit objects (views, cells, table columns, controllers) unbind their bindings automatically when they are released, but if you create key-value bindings for other kind of objects, you need to make sure that you remove those bindings when you release them (observed objects don't retain their observers, so controllers/model objects might continue referencing and messaging the objects that was bound to them).
- */
--- (void)bind:(NSString *)binding toObject:(id)observable withKeyPath:(NSString *)keyPath options:(nullable NSDictionary<NSString *, id> *)options;    // placeholders and value transformers are specified in options dictionary
--- (void)unbind:(NSString *)binding;
-+- (void)bind:(NSBindingName)binding toObject:(id)observable withKeyPath:(NSString *)keyPath options:(nullable NSDictionary<NSBindingOption, id> *)options;    // placeholders and value transformers are specified in options dictionary
-+- (void)unbind:(NSBindingName)binding;
- 
- /* Returns a dictionary with information about a binding or nil if the binding is not bound (this is mostly for use by subclasses which want to analyze the existing bindings of an object) - the dictionary contains three key/value pairs: NSObservedObjectKey: object bound, NSObservedKeyPathKey: key path bound, NSOptionsKey: dictionary with the options and their values for the bindings.
- */
--- (nullable NSDictionary<NSString *, id> *)infoForBinding:(NSString *)binding;
-+- (nullable NSDictionary<NSBindingInfoKey, id> *)infoForBinding:(NSBindingName)binding;
- 
- /* Returns an array of NSAttributeDescriptions that describe the options for aBinding. The descriptions are used by Interface Builder to build the options editor UI of the bindings inspector. Each binding may have multiple options. The options and attribute descriptions have 3 properties in common: 
- 
-@@ -50,15 +54,15 @@
- - The default value shown in the options editor comes from the attribute description's defaultValue.*/
- 
- 
--- (NSArray<NSAttributeDescription *> *)optionDescriptionsForBinding:(NSString *)binding NS_AVAILABLE_MAC(10_5);
-+- (NSArray<NSAttributeDescription *> *)optionDescriptionsForBinding:(NSBindingName)binding NS_AVAILABLE_MAC(10_5);
- 
- 
- @end
- 
- @interface NSObject (NSPlaceholders)
- 
--+ (void)setDefaultPlaceholder:(nullable id)placeholder forMarker:(nullable id)marker withBinding:(NSString *)binding;    // marker can be nil or one of NSMultipleValuesMarker, NSNoSelectionMarker, NSNotApplicableMarker
--+ (nullable id)defaultPlaceholderForMarker:(nullable id)marker withBinding:(NSString *)binding;    // marker can be nil or one of NSMultipleValuesMarker, NSNoSelectionMarker, NSNotApplicableMarker
-++ (void)setDefaultPlaceholder:(nullable id)placeholder forMarker:(nullable id)marker withBinding:(NSBindingName)binding;    // marker can be nil or one of NSMultipleValuesMarker, NSNoSelectionMarker, NSNotApplicableMarker
-++ (nullable id)defaultPlaceholderForMarker:(nullable id)marker withBinding:(NSBindingName)binding;    // marker can be nil or one of NSMultipleValuesMarker, NSNoSelectionMarker, NSNotApplicableMarker
- 
- @end
- 
-@@ -95,113 +99,113 @@
- @end
- 
- // constants for binding names
--APPKIT_EXTERN NSString * NSAlignmentBinding;
--APPKIT_EXTERN NSString * NSAlternateImageBinding;
--APPKIT_EXTERN NSString * NSAlternateTitleBinding;
--APPKIT_EXTERN NSString * NSAnimateBinding;
--APPKIT_EXTERN NSString * NSAnimationDelayBinding;
--APPKIT_EXTERN NSString * NSArgumentBinding;
--APPKIT_EXTERN NSString * NSAttributedStringBinding;
--APPKIT_EXTERN NSString * NSContentArrayBinding;
--APPKIT_EXTERN NSString * NSContentArrayForMultipleSelectionBinding;
--APPKIT_EXTERN NSString * NSContentBinding;
--APPKIT_EXTERN NSString * NSContentDictionaryBinding		NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * NSContentHeightBinding;
--APPKIT_EXTERN NSString * NSContentObjectBinding;
--APPKIT_EXTERN NSString * NSContentObjectsBinding;
--APPKIT_EXTERN NSString * NSContentSetBinding;
--APPKIT_EXTERN NSString * NSContentValuesBinding;
--APPKIT_EXTERN NSString * NSContentWidthBinding;
--APPKIT_EXTERN NSString * NSCriticalValueBinding;
--APPKIT_EXTERN NSString * NSDataBinding;
--APPKIT_EXTERN NSString * NSDisplayPatternTitleBinding;
--APPKIT_EXTERN NSString * NSDisplayPatternValueBinding;
--APPKIT_EXTERN NSString * NSDocumentEditedBinding;
--APPKIT_EXTERN NSString * NSDoubleClickArgumentBinding;
--APPKIT_EXTERN NSString * NSDoubleClickTargetBinding;
--APPKIT_EXTERN NSString * NSEditableBinding;
--APPKIT_EXTERN NSString * NSEnabledBinding;
--APPKIT_EXTERN NSString * NSExcludedKeysBinding		NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * NSFilterPredicateBinding;
--APPKIT_EXTERN NSString * NSFontBinding;
--APPKIT_EXTERN NSString * NSFontBoldBinding;
--APPKIT_EXTERN NSString * NSFontFamilyNameBinding;
--APPKIT_EXTERN NSString * NSFontItalicBinding;
--APPKIT_EXTERN NSString * NSFontNameBinding;
--APPKIT_EXTERN NSString * NSFontSizeBinding;
--APPKIT_EXTERN NSString * NSHeaderTitleBinding;
--APPKIT_EXTERN NSString * NSHiddenBinding;
--APPKIT_EXTERN NSString * NSImageBinding;
--APPKIT_EXTERN NSString * NSIncludedKeysBinding		NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * NSInitialKeyBinding		NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * NSInitialValueBinding		NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * NSIsIndeterminateBinding;
--APPKIT_EXTERN NSString * NSLabelBinding;
--APPKIT_EXTERN NSString * NSLocalizedKeyDictionaryBinding		NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * NSManagedObjectContextBinding;
--APPKIT_EXTERN NSString * NSMaximumRecentsBinding;
--APPKIT_EXTERN NSString * NSMaxValueBinding;
--APPKIT_EXTERN NSString * NSMaxWidthBinding;
--APPKIT_EXTERN NSString * NSMinValueBinding;
--APPKIT_EXTERN NSString * NSMinWidthBinding;
--APPKIT_EXTERN NSString * NSMixedStateImageBinding;
--APPKIT_EXTERN NSString * NSOffStateImageBinding;
--APPKIT_EXTERN NSString * NSOnStateImageBinding;
--APPKIT_EXTERN NSString * NSPositioningRectBinding            NS_AVAILABLE_MAC(10_7);
--APPKIT_EXTERN NSString * NSPredicateBinding;
--APPKIT_EXTERN NSString * NSRecentSearchesBinding;
--APPKIT_EXTERN NSString * NSRepresentedFilenameBinding;
--APPKIT_EXTERN NSString * NSRowHeightBinding;
--APPKIT_EXTERN NSString * NSSelectedIdentifierBinding;
--APPKIT_EXTERN NSString * NSSelectedIndexBinding;
--APPKIT_EXTERN NSString * NSSelectedLabelBinding;
--APPKIT_EXTERN NSString * NSSelectedObjectBinding;
--APPKIT_EXTERN NSString * NSSelectedObjectsBinding;
--APPKIT_EXTERN NSString * NSSelectedTagBinding;
--APPKIT_EXTERN NSString * NSSelectedValueBinding;
--APPKIT_EXTERN NSString * NSSelectedValuesBinding;
--APPKIT_EXTERN NSString * NSSelectionIndexesBinding;
--APPKIT_EXTERN NSString * NSSelectionIndexPathsBinding;
--APPKIT_EXTERN NSString * NSSortDescriptorsBinding;
--APPKIT_EXTERN NSString * NSTargetBinding;
--APPKIT_EXTERN NSString * NSTextColorBinding;
--APPKIT_EXTERN NSString * NSTitleBinding;
--APPKIT_EXTERN NSString * NSToolTipBinding;
--APPKIT_EXTERN NSString * NSTransparentBinding		NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * NSValueBinding;
--APPKIT_EXTERN NSString * NSValuePathBinding;
--APPKIT_EXTERN NSString * NSValueURLBinding;
--APPKIT_EXTERN NSString * NSVisibleBinding;
--APPKIT_EXTERN NSString * NSWarningValueBinding;
--APPKIT_EXTERN NSString * NSWidthBinding;
-+APPKIT_EXTERN NSBindingName NSAlignmentBinding;
-+APPKIT_EXTERN NSBindingName NSAlternateImageBinding;
-+APPKIT_EXTERN NSBindingName NSAlternateTitleBinding;
-+APPKIT_EXTERN NSBindingName NSAnimateBinding;
-+APPKIT_EXTERN NSBindingName NSAnimationDelayBinding;
-+APPKIT_EXTERN NSBindingName NSArgumentBinding;
-+APPKIT_EXTERN NSBindingName NSAttributedStringBinding;
-+APPKIT_EXTERN NSBindingName NSContentArrayBinding;
-+APPKIT_EXTERN NSBindingName NSContentArrayForMultipleSelectionBinding;
-+APPKIT_EXTERN NSBindingName NSContentBinding;
-+APPKIT_EXTERN NSBindingName NSContentDictionaryBinding		NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSBindingName NSContentHeightBinding;
-+APPKIT_EXTERN NSBindingName NSContentObjectBinding;
-+APPKIT_EXTERN NSBindingName NSContentObjectsBinding;
-+APPKIT_EXTERN NSBindingName NSContentSetBinding;
-+APPKIT_EXTERN NSBindingName NSContentValuesBinding;
-+APPKIT_EXTERN NSBindingName NSContentWidthBinding;
-+APPKIT_EXTERN NSBindingName NSCriticalValueBinding;
-+APPKIT_EXTERN NSBindingName NSDataBinding;
-+APPKIT_EXTERN NSBindingName NSDisplayPatternTitleBinding;
-+APPKIT_EXTERN NSBindingName NSDisplayPatternValueBinding;
-+APPKIT_EXTERN NSBindingName NSDocumentEditedBinding;
-+APPKIT_EXTERN NSBindingName NSDoubleClickArgumentBinding;
-+APPKIT_EXTERN NSBindingName NSDoubleClickTargetBinding;
-+APPKIT_EXTERN NSBindingName NSEditableBinding;
-+APPKIT_EXTERN NSBindingName NSEnabledBinding;
-+APPKIT_EXTERN NSBindingName NSExcludedKeysBinding		NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSBindingName NSFilterPredicateBinding;
-+APPKIT_EXTERN NSBindingName NSFontBinding;
-+APPKIT_EXTERN NSBindingName NSFontBoldBinding;
-+APPKIT_EXTERN NSBindingName NSFontFamilyNameBinding;
-+APPKIT_EXTERN NSBindingName NSFontItalicBinding;
-+APPKIT_EXTERN NSBindingName NSFontNameBinding;
-+APPKIT_EXTERN NSBindingName NSFontSizeBinding;
-+APPKIT_EXTERN NSBindingName NSHeaderTitleBinding;
-+APPKIT_EXTERN NSBindingName NSHiddenBinding;
-+APPKIT_EXTERN NSBindingName NSImageBinding;
-+APPKIT_EXTERN NSBindingName NSIncludedKeysBinding		NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSBindingName NSInitialKeyBinding		NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSBindingName NSInitialValueBinding		NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSBindingName NSIsIndeterminateBinding;
-+APPKIT_EXTERN NSBindingName NSLabelBinding;
-+APPKIT_EXTERN NSBindingName NSLocalizedKeyDictionaryBinding		NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSBindingName NSManagedObjectContextBinding;
-+APPKIT_EXTERN NSBindingName NSMaximumRecentsBinding;
-+APPKIT_EXTERN NSBindingName NSMaxValueBinding;
-+APPKIT_EXTERN NSBindingName NSMaxWidthBinding;
-+APPKIT_EXTERN NSBindingName NSMinValueBinding;
-+APPKIT_EXTERN NSBindingName NSMinWidthBinding;
-+APPKIT_EXTERN NSBindingName NSMixedStateImageBinding;
-+APPKIT_EXTERN NSBindingName NSOffStateImageBinding;
-+APPKIT_EXTERN NSBindingName NSOnStateImageBinding;
-+APPKIT_EXTERN NSBindingName NSPositioningRectBinding            NS_AVAILABLE_MAC(10_7);
-+APPKIT_EXTERN NSBindingName NSPredicateBinding;
-+APPKIT_EXTERN NSBindingName NSRecentSearchesBinding;
-+APPKIT_EXTERN NSBindingName NSRepresentedFilenameBinding;
-+APPKIT_EXTERN NSBindingName NSRowHeightBinding;
-+APPKIT_EXTERN NSBindingName NSSelectedIdentifierBinding;
-+APPKIT_EXTERN NSBindingName NSSelectedIndexBinding;
-+APPKIT_EXTERN NSBindingName NSSelectedLabelBinding;
-+APPKIT_EXTERN NSBindingName NSSelectedObjectBinding;
-+APPKIT_EXTERN NSBindingName NSSelectedObjectsBinding;
-+APPKIT_EXTERN NSBindingName NSSelectedTagBinding;
-+APPKIT_EXTERN NSBindingName NSSelectedValueBinding;
-+APPKIT_EXTERN NSBindingName NSSelectedValuesBinding;
-+APPKIT_EXTERN NSBindingName NSSelectionIndexesBinding;
-+APPKIT_EXTERN NSBindingName NSSelectionIndexPathsBinding;
-+APPKIT_EXTERN NSBindingName NSSortDescriptorsBinding;
-+APPKIT_EXTERN NSBindingName NSTargetBinding;
-+APPKIT_EXTERN NSBindingName NSTextColorBinding;
-+APPKIT_EXTERN NSBindingName NSTitleBinding;
-+APPKIT_EXTERN NSBindingName NSToolTipBinding;
-+APPKIT_EXTERN NSBindingName NSTransparentBinding		NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSBindingName NSValueBinding;
-+APPKIT_EXTERN NSBindingName NSValuePathBinding;
-+APPKIT_EXTERN NSBindingName NSValueURLBinding;
-+APPKIT_EXTERN NSBindingName NSVisibleBinding;
-+APPKIT_EXTERN NSBindingName NSWarningValueBinding;
-+APPKIT_EXTERN NSBindingName NSWidthBinding;
- 
- // constants for binding options
--APPKIT_EXTERN NSString * NSAllowsEditingMultipleValuesSelectionBindingOption;
--APPKIT_EXTERN NSString * NSAllowsNullArgumentBindingOption;
--APPKIT_EXTERN NSString * NSAlwaysPresentsApplicationModalAlertsBindingOption;
--APPKIT_EXTERN NSString * NSConditionallySetsEditableBindingOption;
--APPKIT_EXTERN NSString * NSConditionallySetsEnabledBindingOption;
--APPKIT_EXTERN NSString * NSConditionallySetsHiddenBindingOption;
--APPKIT_EXTERN NSString * NSContinuouslyUpdatesValueBindingOption;
--APPKIT_EXTERN NSString * NSCreatesSortDescriptorBindingOption;
--APPKIT_EXTERN NSString * NSDeletesObjectsOnRemoveBindingsOption;
--APPKIT_EXTERN NSString * NSDisplayNameBindingOption;
--APPKIT_EXTERN NSString * NSDisplayPatternBindingOption;
--APPKIT_EXTERN NSString * NSContentPlacementTagBindingOption		NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * NSHandlesContentAsCompoundValueBindingOption;
--APPKIT_EXTERN NSString * NSInsertsNullPlaceholderBindingOption;
--APPKIT_EXTERN NSString * NSInvokesSeparatelyWithArrayObjectsBindingOption;
--APPKIT_EXTERN NSString * NSMultipleValuesPlaceholderBindingOption;
--APPKIT_EXTERN NSString * NSNoSelectionPlaceholderBindingOption;
--APPKIT_EXTERN NSString * NSNotApplicablePlaceholderBindingOption;
--APPKIT_EXTERN NSString * NSNullPlaceholderBindingOption;
--APPKIT_EXTERN NSString * NSRaisesForNotApplicableKeysBindingOption;
--APPKIT_EXTERN NSString * NSPredicateFormatBindingOption;
--APPKIT_EXTERN NSString * NSSelectorNameBindingOption;
--APPKIT_EXTERN NSString * NSSelectsAllWhenSettingContentBindingOption;
--APPKIT_EXTERN NSString * NSValidatesImmediatelyBindingOption;
--APPKIT_EXTERN NSString * NSValueTransformerNameBindingOption;
--APPKIT_EXTERN NSString * NSValueTransformerBindingOption;
-+APPKIT_EXTERN NSBindingOption NSAllowsEditingMultipleValuesSelectionBindingOption;
-+APPKIT_EXTERN NSBindingOption NSAllowsNullArgumentBindingOption;
-+APPKIT_EXTERN NSBindingOption NSAlwaysPresentsApplicationModalAlertsBindingOption;
-+APPKIT_EXTERN NSBindingOption NSConditionallySetsEditableBindingOption;
-+APPKIT_EXTERN NSBindingOption NSConditionallySetsEnabledBindingOption;
-+APPKIT_EXTERN NSBindingOption NSConditionallySetsHiddenBindingOption;
-+APPKIT_EXTERN NSBindingOption NSContinuouslyUpdatesValueBindingOption;
-+APPKIT_EXTERN NSBindingOption NSCreatesSortDescriptorBindingOption;
-+APPKIT_EXTERN NSBindingOption NSDeletesObjectsOnRemoveBindingsOption;
-+APPKIT_EXTERN NSBindingOption NSDisplayNameBindingOption;
-+APPKIT_EXTERN NSBindingOption NSDisplayPatternBindingOption;
-+APPKIT_EXTERN NSBindingOption NSContentPlacementTagBindingOption		NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSBindingOption NSHandlesContentAsCompoundValueBindingOption;
-+APPKIT_EXTERN NSBindingOption NSInsertsNullPlaceholderBindingOption;
-+APPKIT_EXTERN NSBindingOption NSInvokesSeparatelyWithArrayObjectsBindingOption;
-+APPKIT_EXTERN NSBindingOption NSMultipleValuesPlaceholderBindingOption;
-+APPKIT_EXTERN NSBindingOption NSNoSelectionPlaceholderBindingOption;
-+APPKIT_EXTERN NSBindingOption NSNotApplicablePlaceholderBindingOption;
-+APPKIT_EXTERN NSBindingOption NSNullPlaceholderBindingOption;
-+APPKIT_EXTERN NSBindingOption NSRaisesForNotApplicableKeysBindingOption;
-+APPKIT_EXTERN NSBindingOption NSPredicateFormatBindingOption;
-+APPKIT_EXTERN NSBindingOption NSSelectorNameBindingOption;
-+APPKIT_EXTERN NSBindingOption NSSelectsAllWhenSettingContentBindingOption;
-+APPKIT_EXTERN NSBindingOption NSValidatesImmediatelyBindingOption;
-+APPKIT_EXTERN NSBindingOption NSValueTransformerNameBindingOption;
-+APPKIT_EXTERN NSBindingOption NSValueTransformerBindingOption;
- 
- NS_ASSUME_NONNULL_END
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutAnchor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutAnchor.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutAnchor.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutAnchor.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,16 +1,16 @@
- /*
-  NSLayoutAnchor.h
-  Application Kit
-- Copyright (c) 2015-2016, Apple Inc.
-+ Copyright (c) 2015-2017, Apple Inc.
-  All rights reserved.
-  */
- 
- #import <Foundation/NSGeometry.h>
--#import <Foundation/NSObject.h>
-+#import <Foundation/NSArray.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--@class NSLayoutConstraint;
-+@class NSLayoutConstraint, NSLayoutDimension;
- 
- /*
-  An NSLayoutAnchor represents an edge or dimension of a layout item.  Its concrete subclasses allow concise creation of constraints.  The idea is that instead of invoking +[NSLayoutConstraint constraintWithItem: attribute: relatedBy: toItem: attribute: multiplier: constant:] directly, you can instead do something like this:
+
 @@ -42,16 +42,32 @@
  - (NSLayoutConstraint*)constraintEqualToAnchor:(NSLayoutAnchor<AnchorType>*)anchor constant:(CGFloat)c;
  - (NSLayoutConstraint*)constraintGreaterThanOrEqualToAnchor:(NSLayoutAnchor<AnchorType>*)anchor constant:(CGFloat)c;
@@ -5098,71 +1843,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +- (NSLayoutDimension *)anchorWithOffsetToAnchor:(NSLayoutYAxisAnchor *)otherAnchor NS_AVAILABLE(10_12, 10_0);
  @end
  
- 
-@@ -76,6 +92,7 @@
- - (NSLayoutConstraint*)constraintEqualToAnchor:(NSLayoutDimension*)anchor multiplier:(CGFloat)m constant:(CGFloat)c;
- - (NSLayoutConstraint*)constraintGreaterThanOrEqualToAnchor:(NSLayoutDimension*)anchor multiplier:(CGFloat)m constant:(CGFloat)c;
- - (NSLayoutConstraint*)constraintLessThanOrEqualToAnchor:(NSLayoutDimension*)anchor multiplier:(CGFloat)m constant:(CGFloat)c;
-+
- @end
- 
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSLayoutConstraint.h
- 	Application Kit
--	Copyright (c) 2009-2016, Apple Inc.
-+	Copyright (c) 2009-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -37,7 +37,7 @@
-     NSLayoutAttributeCenterX,
-     NSLayoutAttributeCenterY,
-     NSLayoutAttributeLastBaseline,
--    NSLayoutAttributeBaseline NS_SWIFT_UNAVAILABLE("Use '.lastBaseline' instead") = NSLayoutAttributeLastBaseline,
-+    NSLayoutAttributeBaseline = NSLayoutAttributeLastBaseline,
-     NSLayoutAttributeFirstBaseline NS_ENUM_AVAILABLE_MAC(10_11),
-     
-     NSLayoutAttributeNotAnAttribute = 0
-@@ -53,7 +53,7 @@
-     NSLayoutFormatAlignAllTrailing = (1 << NSLayoutAttributeTrailing),
-     NSLayoutFormatAlignAllCenterX = (1 << NSLayoutAttributeCenterX),
-     NSLayoutFormatAlignAllCenterY = (1 << NSLayoutAttributeCenterY),
--    NSLayoutFormatAlignAllBaseline NS_SWIFT_UNAVAILABLE("Use '.alignAllLastBaseline' instead") = (1 << NSLayoutAttributeBaseline),
-+    NSLayoutFormatAlignAllBaseline = (1 << NSLayoutAttributeBaseline),
-     NSLayoutFormatAlignAllLastBaseline = NSLayoutFormatAlignAllBaseline,
-     NSLayoutFormatAlignAllFirstBaseline NS_ENUM_AVAILABLE_MAC(10_11) = (1 << NSLayoutAttributeFirstBaseline),
-     
-@@ -94,7 +94,7 @@
- 
- /* Where AppKit's use of priority levels interacts with the user's use, we must define the priority levels involved.  Note that most of the time there is no interaction.  The use of priority levels is likely to be local to one sub-area of the window that is under the control of one author.  
-  */
--typedef float NSLayoutPriority NS_AVAILABLE_MAC(10_7);
-+typedef float NSLayoutPriority _NS_TYPED_EXTENSIBLE_ENUM NS_AVAILABLE_MAC(10_7);
- 
- static const NSLayoutPriority NSLayoutPriorityRequired NS_AVAILABLE_MAC(10_7) = 1000; // a required constraint.  Do not exceed this.
- static const NSLayoutPriority NSLayoutPriorityDefaultHigh NS_AVAILABLE_MAC(10_7) = 750; // this is the priority level with which a button resists compressing its content.  Note that it is higher than NSLayoutPriorityWindowSizeStayPut.  Thus dragging to resize a window will not make buttons clip.  Rather the window frame is constrained.
-@@ -104,13 +104,14 @@
- static const NSLayoutPriority NSLayoutPriorityDefaultLow NS_AVAILABLE_MAC(10_7) = 250; // this is the priority level at which a button hugs its contents horizontally.
- static const NSLayoutPriority NSLayoutPriorityFittingSizeCompression NS_AVAILABLE_MAC(10_7) = 50; // When you issue -[NSView fittingSize], the smallest size that is large enough for the view's contents is computed.  This is the priority level with which the view wants to be as small as possible in that computation.  It's quite low.  It is generally not appropriate to make a constraint at exactly this priority.  You want to be higher or lower.
- 
-+
- NS_CLASS_AVAILABLE(10_7, NA)
- @interface NSLayoutConstraint : NSObject <NSAnimatablePropertyContainer>
- {
-     @private
-     id _container;
--    id _firstItem;
--    id _secondItem;
-+    __weak id _firstItem;
-+    __weak id _secondItem;
-     CGFloat _constant;
-     CGFloat _loweredConstant;
-     id _markerAndPositiveExtraVar;
+    
 @@ -159,9 +160,9 @@
   firstItem.firstAttribute {==,<=,>=} secondItem.secondAttribute * multiplier + constant
   Access to these properties is not recommended. Use the `firstAnchor` and `secondAnchor` properties instead.
@@ -5175,41 +1859,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (readonly) NSLayoutAttribute secondAttribute;
  
  /* accessors
-@@ -191,7 +192,7 @@
- 
- /* Name a constraint by setting its identifier. The identifier is output in the constraint's description. Identifiers starting with NS are reserved by the system.
-  */
--@property (nullable, copy) NSString *identifier;
-+@property (nullable, copy) NSString * identifier;
- 
- @end
- 
-@@ -225,7 +226,6 @@
- @property (readonly, strong) NSLayoutYAxisAnchor *firstBaselineAnchor NS_AVAILABLE(10_11, 9_0);
- @property (readonly, strong) NSLayoutYAxisAnchor *lastBaselineAnchor NS_AVAILABLE(10_11, 9_0);
- 
--
- @property (readonly, copy) NSArray<NSLayoutConstraint *> *constraints NS_AVAILABLE_MAC(10_7);	// This property is deprecated and should be avoided.  Instead, create IB outlets or otherwise maintain references to constraints you need to reference directly.
- 
- - (void)addConstraint:(NSLayoutConstraint *)constraint NS_AVAILABLE_MAC(10_7);	// This method is deprecated and should be avoided.  Instead, set NSLayoutConstraint's active property to YES.
-@@ -271,7 +271,7 @@
- 
- /* constraint based layout engages lazily when someone tries to use it.  If you do all of your constraint set up in -updateConstraints, you might never even receive updateConstraints if no one makes a constraint.  To fix this chicken and egg problem, override this method to return YES if your view needs the window to use constraint based layout.  
-  */
--+ (BOOL)requiresConstraintBasedLayout NS_AVAILABLE_MAC(10_7);
-+@property (class, readonly) BOOL requiresConstraintBasedLayout NS_AVAILABLE_MAC(10_7);
- 
- @end
- 
-@@ -321,7 +321,7 @@
-  
-  Note that not all views have an intrinsicContentSize.  A horizontal slider has an intrinsic height, but no intrinsic width - the slider artwork has no intrinsic best width.  A horizontal NSSlider returns (NSViewNoIntrinsicMetric, <slider height>) for intrinsicContentSize.  An NSBox returns (NSViewNoIntrinsicMetric, NSViewNoIntrinsicMetric).  The _intrinsic_ content size is concerned only with data that is in the view itself, not in other views.
-  */
--APPKIT_EXTERN const CGFloat NSViewNoInstrinsicMetric NS_SWIFT_UNAVAILABLE("Use 'NSViewNoIntrinsicMetric' instead"); // Deprecated. Use NSViewNoIntrinsicMetric.
-+APPKIT_EXTERN const CGFloat NSViewNoInstrinsicMetric; // Deprecated. Use NSViewNoIntrinsicMetric.
- APPKIT_EXTERN const CGFloat NSViewNoIntrinsicMetric NS_AVAILABLE_MAC(10_11); // -1
- 
- @property (readonly) NSSize intrinsicContentSize NS_AVAILABLE_MAC(10_7);
+
 @@ -383,7 +383,7 @@
  @interface NSWindow (NSConstraintBasedLayoutDebugging)
  /* This draws a visual representation of the given constraints in the receiver window.  It's a nice way to understand exactly what a collection of constraints specifies.  
@@ -5219,119 +1869,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutGuide.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutGuide.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutGuide.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutGuide.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,14 +1,14 @@
- /*
- 	NSLayoutGuide.h
- 	Application Kit
--	Copyright (c) 2015-2016, Apple Inc.
-+	Copyright (c) 2015-2017, Apple Inc.
- 	All rights reserved.
-  */
  
- #import <AppKit/NSView.h>
- #import <AppKit/NSLayoutConstraint.h>
- #import <AppKit/NSLayoutAnchor.h>
--
-+#import <AppKit/NSUserInterfaceItemIdentification.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- @class NSISVariable;
-@@ -19,32 +19,31 @@
- @interface NSLayoutGuide : NSObject <NSCoding, NSUserInterfaceItemIdentification>
- {
-     @private
--    NSView       *_owningView;
-+    id            _owningView;
-     NSString     *_identifier;
-     NSISVariable *_minYVariable;
-     NSISVariable *_minXVariable;
-     NSISVariable *_widthVariable;
-     NSISVariable *_heightVariable;
--    NSLayoutXAxisAnchor *_left;
--    NSLayoutXAxisAnchor *_right;
--    NSLayoutXAxisAnchor *_leading;
--    NSLayoutXAxisAnchor *_trailing;
--    NSLayoutYAxisAnchor *_top;
--    NSLayoutYAxisAnchor *_bottom;
--    NSLayoutDimension   *_width;
--    NSLayoutDimension   *_height;
--    NSLayoutXAxisAnchor *_centerX;
--    NSLayoutYAxisAnchor *_centerY;
-+    __weak NSLayoutXAxisAnchor *_left;
-+    __weak NSLayoutXAxisAnchor *_right;
-+    __weak NSLayoutXAxisAnchor *_leading;
-+    __weak NSLayoutXAxisAnchor *_trailing;
-+    __weak NSLayoutYAxisAnchor *_top;
-+    __weak NSLayoutYAxisAnchor *_bottom;
-+    __weak NSLayoutDimension   *_width;
-+    __weak NSLayoutDimension   *_height;
-+    __weak NSLayoutXAxisAnchor *_centerX;
-+    __weak NSLayoutYAxisAnchor *_centerY;
-     
-     NSRect  _frame;
-     id _aux;
-     id  _reserved2 __unused;
- 
-     unsigned int    _shouldBeArchived:1;
--    unsigned int    _weakHelper:1;
-     unsigned int    _frameNeedsUpdate:1;
-     unsigned int    _frameIsObserved:1;
--    unsigned int    _reservedFlags:28 __unused;
-+    unsigned int    _reservedFlags:29 __unused;
- }
- 
- 
-@@ -55,7 +54,7 @@
- @property (weak, nullable) NSView *owningView;
- 
- // For ease of debugging.  'NS' prefix is reserved for system-created layout guides.
--@property (copy) NSString *identifier;
-+@property (copy) NSUserInterfaceItemIdentifier identifier;
- 
- 
- /* 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSLayoutManager.h
-         Application Kit
--        Copyright (c) 1994-2015, Apple Inc.
-+        Copyright (c) 1994-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -51,7 +51,7 @@
- 
- @protocol NSTextLayoutOrientationProvider
- // A property describing the receiver's layout orientation.  This property defines the default value for the range of string laid out in the receiver in absence of explicit NSVerticalGlyphFormAttributeName attribute.  For example, when NSTextLayoutOrientationVertical, the default value for NSVerticalGlyphFormAttributeName is 1.  When rendering into the receiver, the Text System assumes the coordinate system is appropriately rotated.
--@property(readonly) NSTextLayoutOrientation layoutOrientation NS_AVAILABLE(10_7, 7_0);
-+@property (readonly) NSTextLayoutOrientation layoutOrientation NS_AVAILABLE(10_7, 7_0);
- @end
- 
- typedef NS_ENUM(NSInteger, NSTypesetterBehavior) {
-@@ -179,7 +179,7 @@
- 
- // Accessor for the NSTextStorage object owning the receiver.
- // Avoid assigning a text storage directly through this property.  Adding a layout manager to a text storage through -[NSTextStorage addLayoutManager:] will use the property for assigning the new text storage.
--@property(nullable, assign) NSTextStorage *textStorage;
-+@property (nullable, assign) NSTextStorage *textStorage;
- 
- // This method should be used instead of the primitive -setTextStorage: if you need to replace a NSLayoutManager's NSTextStorage with a new one, leaving all related objects intact.  This method deals with all the work of making sure the NSLayoutManager doesn't get deallocated and transferring all the NSLayoutManagers on the old NSTextStorage to the new one.
- - (void)replaceTextStorage:(NSTextStorage *)newTextStorage;
-@@ -188,7 +188,7 @@
- /**************************** Text containers ****************************/
- 
- // NSTextContainer objects owner by the receiver.
--@property(readonly) NSArray<NSTextContainer *> *textContainers;
-+@property (readonly) NSArray<NSTextContainer *> *textContainers;
- 
- // Add a container to the end of the array.  Must invalidate layout of all glyphs after the previous last container (i.e., glyphs that were not previously laid out because they would not fit anywhere).
- - (void)addTextContainer:(NSTextContainer *)container;
+
 @@ -208,7 +208,7 @@
  
  /**************************** Delegate ****************************/
@@ -5339,54 +1881,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -@property(nullable, assign) id <NSLayoutManagerDelegate> delegate;
 +@property (nullable, weak) id <NSLayoutManagerDelegate> delegate;
  
- 
- /*********************** Global layout manager options ***********************/
-@@ -229,7 +229,7 @@
- @property BOOL allowsNonContiguousLayout NS_AVAILABLE(10_5, 7_0);
- 
- // Even if non-contiguous layout is allowed, it may not always be used, and there may not always be layout holes.  This method returns YES if there might currently be non-contiguous portions of the text laid out.
--@property(readonly) BOOL hasNonContiguousLayout NS_AVAILABLE(10_5, 7_0);
-+@property (readonly) BOOL hasNonContiguousLayout NS_AVAILABLE(10_5, 7_0);
- 
- // These methods allow you to set/query whether the NSLayoutManager will lay out text in the background, i.e. on the main thread when it is idle.  The default is YES, but this should be set to NO whenever the layout manager is being accessed from other threads.
- @property BOOL backgroundLayoutEnabled;
-@@ -241,7 +241,7 @@
- 
- /*********************** Typesetter ***********************/
- // By default an NSLayoutManager uses the shared default typesetter.  Setting the typesetter invalidates all glyphs in the NSLayoutManager.  It can't just invalidate layout because the typesetter may have contributed to the actual glyphs as well (e.g. hyphenation).
--@property(strong) __kindof NSTypesetter *typesetter;
-+@property (strong) __kindof NSTypesetter *typesetter;
- 
- // Specifies the typesetter behavior (compatibility setting) value for the layout manager.  The default is determined by the version of AppKit against which the application is linked.
- @property NSTypesetterBehavior typesetterBehavior;
-@@ -283,12 +283,12 @@
- /************************ Get glyphs and glyph properties ************************/
- 
- // Returns the total number of glyphs.  If non-contiguous layout is not enabled, this will force generation of glyphs for all characters.
--@property(readonly) NSUInteger numberOfGlyphs;
-+@property (readonly) NSUInteger numberOfGlyphs;
- 
- // If non-contiguous layout is not enabled, these will cause generation of all glyphs up to and including glyphIndex.  The first CGGlyphAtIndex variant returns kCGFontIndexInvalid if the requested index is out of the range (0, numberOfGlyphs), and optionally returns a flag indicating whether the requested index is in range.  The second CGGlyphAtIndex variant raises a NSRangeError if the requested index is out of range.
- - (CGGlyph)CGGlyphAtIndex:(NSUInteger)glyphIndex isValidIndex:(nullable BOOL *)isValidIndex NS_AVAILABLE(10_11,7_0);
- - (CGGlyph)CGGlyphAtIndex:(NSUInteger)glyphIndex NS_AVAILABLE(10_11,7_0);
--- (BOOL)isValidGlyphIndex:(NSUInteger)glyphIndex NS_AVAILABLE(10_11,7_0);
-+- (BOOL)isValidGlyphIndex:(NSUInteger)glyphIndex API_AVAILABLE(macosx(10.0), ios(7.0), watchos(2.0), tvos(9.0));
- 
- // If non-contiguous layout is not enabled, this will cause generation of all glyphs up to and including glyphIndex.  It will return the glyph property associated with the glyph at the specified index.
- - (NSGlyphProperty)propertyForGlyphAtIndex:(NSUInteger)glyphIndex NS_AVAILABLE(10_5, 7_0);
-@@ -351,9 +351,9 @@
- - (NSRect)lineFragmentUsedRectForGlyphAtIndex:(NSUInteger)glyphIndex effectiveRange:(nullable NSRangePointer)effectiveGlyphRange withoutAdditionalLayout:(BOOL)flag NS_AVAILABLE(10_0, 9_0);
- 
- // Return info about the extra line fragment.  The extra line fragment is used for displaying the line at the end of document when the last character in the document causes a line or paragraph break.  Since the extra line is not associated with any glyph inside the layout manager, the information is handed separately from other line fragment rects.  Typically the extra line fragment is placed in the last document content text container along with other normal line fragment rects.  Line fragment rects and line fragment used rects are always in container coordinates.
--@property(readonly) NSRect extraLineFragmentRect;
--@property(readonly) NSRect extraLineFragmentUsedRect;
--@property(nullable, readonly) NSTextContainer *extraLineFragmentTextContainer;
-+@property (readonly) NSRect extraLineFragmentRect;
-+@property (readonly) NSRect extraLineFragmentUsedRect;
-+@property (nullable, readonly) NSTextContainer *extraLineFragmentTextContainer;
- 
- 
- // Returns the location for the given glyph within its line fragment.  If this glyph does not have an explicit location set for it (i.e., it is part of (but not first in) a sequence of nominally spaced characters), the location is calculated by glyph advancements from the location of the most recent preceding glyph with a location set.  Glyph locations are relative to their line fragment rect's origin.  This will cause glyph generation and layout for the line fragment containing the specified glyph, or if non-contiguous layout is not enabled, up to and including that line fragment.
 @@ -418,7 +418,7 @@
  - (void)drawGlyphsForGlyphRange:(NSRange)glyphsToShow atPoint:(NSPoint)origin;
  
@@ -5489,19 +1983,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicator.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicator.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicator.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicator.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,19 +1,31 @@
- /*
--    NSLevelIndicatorCell.h
-+    NSLevelIndicator.h
-     Application Kit
--    Copyright (c) 2004-2016, Apple Inc.
-+    Copyright (c) 2004-2017, Apple Inc.
-     All rights reserved.
- */
- 
- #import <AppKit/NSControl.h>
- #import <AppKit/NSLevelIndicatorCell.h>
- 
+
 +typedef NS_ENUM(NSInteger, NSLevelIndicatorPlaceholderVisibility) {
 +    /* Placeholders are always displayed for standalone indicators. For level indicators inside a table view, placeholders draw only in the selected row and while the control is being edited. */
 +    NSLevelIndicatorPlaceholderVisibilityAutomatic = 0,
@@ -5513,30 +1995,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +    NSLevelIndicatorPlaceholderVisibilityWhileEditing = 2
 +};
  
- @interface NSLevelIndicator : NSControl {
- }
- 
- @property NSLevelIndicatorStyle levelIndicatorStyle NS_AVAILABLE_MAC(10_10);
- 
-+#pragma mark Value Thresholds
-+
- @property double minValue;
- 
- @property double maxValue;
-@@ -22,6 +34,8 @@
- 
- @property double criticalValue;
- 
-+#pragma mark Tick Marks
-+
- @property NSTickMarkPosition tickMarkPosition;
- 
- @property NSInteger numberOfTickMarks;
-@@ -31,5 +45,34 @@
- - (double)tickMarkValueAtIndex:(NSInteger)index;
- - (NSRect)rectOfTickMarkAtIndex:(NSInteger)index;
- 
--@end
 +#pragma mark Custom Colors
 +
 +/*! Sets the fill color used by Continuous and Discrete Capacity indicators when drawing the "normal" state, and by the Rating indicator when drawing stars. The default value is a system-defined color which may vary between level indicator styles and OS releases. */
@@ -5572,18 +2030,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicatorCell.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicatorCell.h	2017-05-25 22:46:18.000000000 -0400
 @@ -1,25 +1,24 @@
- /*
-     NSLevelIndicatorCell.h
-     Application Kit
--    Copyright (c) 2004-2016, Apple Inc.
-+    Copyright (c) 2004-2017, Apple Inc.
-     All rights reserved.
- */
- 
- #import <AppKit/NSActionCell.h>
- #import <AppKit/NSSliderCell.h>
- 
--
  NS_ASSUME_NONNULL_BEGIN
  
  typedef NS_ENUM(NSUInteger, NSLevelIndicatorStyle) {
@@ -5597,39 +2043,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +    NSLevelIndicatorStyleRating
  };
  
- @interface NSLevelIndicatorCell : NSActionCell {
--  @private
-+@private
-     double _value;
-     double _minValue;
-     double _maxValue;
-@@ -28,17 +27,19 @@
-     int    _numberOfTickMarks;
-     int    _numberOfMajorTickMarks;
-     struct {
--	unsigned int indicatorStyle:4;
-+        unsigned int indicatorStyle:4;
-         unsigned int tickMarkPosition:1;
-         unsigned int selectable:1;
--	unsigned int ratingPlaceholder:1;
--	unsigned int reserved:25;
-+        unsigned int placeholderVisibility:2;
-+        unsigned int tieredCapacity:1;
-+        unsigned int inTableView:1;
-+        unsigned int reserved:22;
-     } _liFlags;
-     NSRect _cellFrame;
--    int    _reserved1;
--    int    _reserved2;
--    int    _reserved3;
--    int    _reserved4;
-+    id     _aux;
-+    id     _core;
-+    int    _reserved1 __unused;
-+    int    _reserved2 __unused;
- }
- 
- - (instancetype)initWithLevelIndicatorStyle:(NSLevelIndicatorStyle)levelIndicatorStyle;
 @@ -62,9 +63,13 @@
  - (NSRect)rectOfTickMarkAtIndex:(NSInteger)index;
  - (double)tickMarkValueAtIndex:(NSInteger)index;
@@ -5645,120 +2058,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +static const NSLevelIndicatorStyle NSRatingLevelIndicatorStyle = NSLevelIndicatorStyleRating;
 +
  NS_ASSUME_NONNULL_END
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMagnificationGestureRecognizer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMagnificationGestureRecognizer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMagnificationGestureRecognizer.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMagnificationGestureRecognizer.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSMagnificationGestureRecognizer.h
-     Application Kit
--    Copyright (c) 2013-2016, Apple Inc.
-+    Copyright (c) 2013-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSMatrix.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -45,29 +45,25 @@
-     unsigned int	refusesFirstResponder:1;
-     unsigned int	useSimpleTrackingMode:1;
-     unsigned int	checkForSimpleTrackingMode:1;
--    unsigned int	liveResizeImageCacheingEnabled:1;
--    unsigned int 	hasCachedSubclassIsSafeForLiveResize:1;
--    unsigned int	subclassIsSafeForLiveResize:1;
--    unsigned int 	tmpAllowNonVisibleCellsToBecomeFirstResponder:1;
--    unsigned int 	needsRedrawBeforeFirstLiveResizeCache:1;
--    unsigned int        browserOptimizationsEnabled:1;
--    unsigned int        drawingContextMenuHighlight:1;
-+    unsigned int	reservedMatrix2:3;
-+    unsigned int	tmpAllowNonVisibleCellsToBecomeFirstResponder:1;
-+    unsigned int	reservedMatrix3:1;
-+    unsigned int	browserOptimizationsEnabled:1;
-+    unsigned int	drawingContextMenuHighlight:1;
-     unsigned int	drawingContextMenuHighlightOnAllSelectedRows:1;
--    unsigned int      autorecalculatesCellSize:1;
--    unsigned int       cellSizeNeedsAutorecalc:1;
-+    unsigned int	autorecalculatesCellSize:1;
-+    unsigned int	cellSizeNeedsAutorecalc:1;
-     unsigned int	reservedMatrix:2;
- #else
-     unsigned int	reservedMatrix:2;
--    unsigned int       cellSizeNeedsAutorecalc:1;
--    unsigned int      autorecalculatesCellSize:1;
-+    unsigned int	cellSizeNeedsAutorecalc:1;
-+    unsigned int	autorecalculatesCellSize:1;
-     unsigned int	drawingContextMenuHighlightOnAllSelectedRows:1;
--    unsigned int        drawingContextMenuHighlight:1;
--    unsigned int        browserOptimizationsEnabled:1;
--    unsigned int 	needsRedrawBeforeFirstLiveResizeCache:1;
--    unsigned int 	tmpAllowNonVisibleCellsToBecomeFirstResponder:1;
--    unsigned int	subclassIsSafeForLiveResize:1;
--    unsigned int 	hasCachedSubclassIsSafeForLiveResize:1;
--    unsigned int	liveResizeImageCacheingEnabled:1;
-+    unsigned int	drawingContextMenuHighlight:1;
-+    unsigned int	browserOptimizationsEnabled:1;
-+    unsigned int	reservedMatrix3:1;
-+    unsigned int	tmpAllowNonVisibleCellsToBecomeFirstResponder:1;
-+    unsigned int	reservedMatrix2:3;
-     unsigned int	checkForSimpleTrackingMode:1;
-     unsigned int	useSimpleTrackingMode:1;
-     unsigned int	refusesFirstResponder:1;
-@@ -97,25 +93,25 @@
- @interface NSMatrix : NSControl <NSUserInterfaceValidations>
- {
-     /*All instance variables are private*/
--    id                  _reserved2;
--    SEL                 _reserved3;
--    SEL                 _doubleAction;
--    SEL                 _errorAction;
--    id                  _delegate;
--    id                  _selectedCell;
--    NSInteger           _selectedRow;
--    NSInteger           _selectedCol;
--    NSInteger           _numRows;
--    NSInteger           _numCols;
--    NSSize              _cellSize;
--    NSSize              _intercell;
--    id                  _font;
--    id                  _protoCell;
--    id                  _cellClass;
--    NSColor             *_backgroundColor;
--    id                  _private;
--    NSMutableArray	*_cells;
--    _MFlags              _mFlags;
-+    id                          _reserved2;
-+    SEL                         _reserved3;
-+    SEL                         _doubleAction;
-+    SEL                         _errorAction;
-+    __weak id                   _delegate;
-+    id                          _selectedCell;
-+    NSInteger                   _selectedRow;
-+    NSInteger                   _selectedCol;
-+    NSInteger                   _numRows;
-+    NSInteger                   _numCols;
-+    NSSize                      _cellSize;
-+    NSSize                      _intercell;
-+    id                          _font;
-+    id                          _protoCell;
-+    id                          _cellClass;
-+    NSColor                    *_backgroundColor;
-+    id                          _private;
-+    NSMutableArray	       *_cells;
-+    _MFlags                     _mFlags;
- }
- 
- 
+
 @@ -186,7 +182,7 @@
  - (BOOL)performKeyEquivalent:(NSEvent *)event;
  - (BOOL)sendAction;
@@ -5780,15 +2084,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMediaLibraryBrowserController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMediaLibraryBrowserController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMediaLibraryBrowserController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMediaLibraryBrowserController.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /* 
-     NSMediaLibraryBrowserController.h
-     Application Kit
--    Copyright (c) 2012-2016, Apple Inc.
-+    Copyright (c) 2012-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
 @@ -48,7 +48,7 @@
  @property NSRect frame;
  @property NSMediaLibrary mediaLibraries;
@@ -5801,15 +2097,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenu.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenu.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenu.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenu.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSMenu.h
-  Application Kit
-- Copyright (c) 1996-2016, Apple Inc.
-+ Copyright (c) 1996-2017, Apple Inc.
-  All rights reserved.
- */
- 
+
 @@ -122,7 +122,7 @@
  /* Returns the first item in the menu that matches the given property, or -1 if no item in the menu matches. */
  - (NSInteger)indexOfItemWithTitle:(NSString *)title;
@@ -5831,37 +2119,15 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuItem.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuItem.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuItem.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSMenuItem.h
-         Application Kit
--        Copyright (c) 1996-2016, Apple Inc.
-+        Copyright (c) 1996-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -69,8 +69,7 @@
-     } _miFlags;
- }
- 
--+ (void)setUsesUserKeyEquivalents:(BOOL)flag;
--+ (BOOL)usesUserKeyEquivalents;
-+@property (class) BOOL usesUserKeyEquivalents;
- 
- + (NSMenuItem *)separatorItem;
- 
+
 @@ -99,11 +98,12 @@
  
  @property (readonly, copy) NSString *userKeyEquivalent;
  
--- (void)setTitleWithMnemonic:(NSString *)stringWithAmpersand;
-+/* By default, when a menu item is hidden, its key equivalent is ignored. By setting this property to YES, you allow a hidden item's key equivalent to be considered when searching for a menu item that matches a key event. This is useful to provide a keyboard shortcut when it's not necessary to have a visible menu item in the menubar. Note that Apple HI guidelines generally recommend that keyboard shortcuts should be clearly indicated in a menu, so this property should be used only rarely. */
 +@property BOOL allowsKeyEquivalentWhenHidden NS_AVAILABLE_MAC(10_13);
  
  @property (nullable, strong) NSImage *image;
  
--@property NSInteger state;
-+@property NSControlStateValue state;
  @property (null_resettable, strong) NSImage *onStateImage; // checkmark by default
  @property (nullable, strong) NSImage *offStateImage; // none by default
  @property (null_resettable, strong) NSImage *mixedStateImage; // horizontal line by default?
@@ -5873,92 +2139,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuItemCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuItemCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuItemCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuItemCell.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSMenuItemCell.h
-         Application Kit
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenuView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSMenuView.h
-         Application Kit
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovie.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovie.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovie.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovie.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSMovie.h
-         Application Kit
--        Copyright (c) 2000-2016, Apple Inc.
-+        Copyright (c) 2000-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovieView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovieView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovieView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovieView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,6 +1,6 @@
- /*
-         NSMovieView.h
--        Copyright (c) 1998-2016, Apple Inc. All rights reserved.
-+        Copyright (c) 1998-2017, Apple Inc. All rights reserved.
- */
- 
- // Please note that NSMovie and NSMovieView are deprecated. NSMovieView does not exist in 64-bit.
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNib.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNib.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNib.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNib.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSNib.h
- 	Application Kit
--	Copyright (c) 2003-2016, Apple Inc.
-+	Copyright (c) 2003-2017, Apple Inc.
- 	All rights reserved.
- 
- NSNib serves as a wrapper around a single InterfaceBuilder nib.  When an NSNib instance is created from a nib file, all of the data needed to instantiate the nib (the object graph as well as images and sounds that might be in the nib bundle) are read from the disk, however the nib is not instantiated until you call one of the instantiation methods.
-@@ -19,6 +19,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+typedef NSString * NSNibName NS_EXTENSIBLE_STRING_ENUM;
-+
- @class NSIBObjectData;
- 
- @interface NSNib : NSObject <NSCoding> {
-@@ -34,7 +36,7 @@
-         unsigned int _reserved:29;
-     } _flags;
-     NSString *_path;
--    id reserved2 __unused;
-+    id _reusableDecoder;
- }
- 
- 
-@@ -43,7 +45,7 @@
- // The resulting bundle is used for locating resources such as images and localized
- // strings.
- //
--- (nullable instancetype)initWithNibNamed:(NSString *)nibName bundle:(nullable NSBundle *)bundle;
-+- (nullable instancetype)initWithNibNamed:(NSNibName)nibName bundle:(nullable NSBundle *)bundle;
- 
- // Initializes an instance with nib data and specified bundle for locating resources
- // such as images and localized strings. If bundle is nil, the main bundle is assumed.
+
 @@ -57,7 +59,7 @@
  // objects should be strong (retain) to demonstrate ownership and prevent deallocation.
  // Alternatively, one may hold a strong reference to the top level objects array.
@@ -5968,60 +2153,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibConnector.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibConnector.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibConnector.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibConnector.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSNibConnector.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibControlConnector.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibControlConnector.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibControlConnector.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibControlConnector.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSNibControlConnector.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibDeclarations.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibDeclarations.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibDeclarations.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibDeclarations.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSNibDeclarations.h
-         Application Kit
--        Copyright (c) 1996-2016, Apple Inc.
-+        Copyright (c) 1996-2017, Apple Inc.
-         All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibLoading.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibLoading.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibLoading.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibLoading.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,12 +1,13 @@
- /*
- 	NSNibLoading.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
- #import <Foundation/NSArray.h>
- #import <Foundation/NSBundle.h>
-+#import <AppKit/NSNib.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
+
 @@ -14,7 +15,7 @@
  
  @interface NSBundle(NSNibLoading)
@@ -6031,100 +2167,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
      /* Load a nib from this bundle with the specified file name and owner. Upon success, the method returns YES and the optional out-parameter topLevelObjects is populated with the top level objects of the nib. The objects adhere to the standard Cocoa memory management rules and are autoreleased. IBOutlet properties to top level objects should be strong (retain) to demonstrate ownership and prevent deallocation. Alternatively, one may hold a strong reference to the top level objects array. */
  
  @end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibOutletConnector.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibOutletConnector.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibOutletConnector.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNibOutletConnector.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSNibOutletConnector.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSObjectController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSObjectController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSObjectController.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSObjectController.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSObjectController.h
- 	Application Kit
--	Copyright (c) 2002-2016, Apple Inc.
-+	Copyright (c) 2002-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
-@@ -52,9 +52,9 @@
- - (void)removeObject:(id)object;    // if the object is the current content object of the controller, clears the content - if the controller's content is bound to another object or controller through a relationship key, the relationship of the 'master' object will be cleared
-    // determines whether controller allows adding and removing objects
- @property (getter=isEditable) BOOL editable;
--- (void)add:(nullable id)sender;    // creates a new object and adds it through addObject:
-+- (IBAction)add:(nullable id)sender;    // creates a new object and adds it through addObject:
- @property (readonly) BOOL canAdd;    // can be used in bindings controlling the enabling of buttons, for example
--- (void)remove:(nullable id)sender;    // removes content object through removeObject:
-+- (IBAction)remove:(nullable id)sender;    // removes content object through removeObject:
- @property (readonly) BOOL canRemove;    // can be used in bindings controlling the enabling of buttons, for example
- - (BOOL)validateUserInterfaceItem:(id <NSValidatedUserInterfaceItem>)item;    // overridden to automatically disable user interface elements sending action methods to the controller (for example if canAdd returns NO, menu items with the add: action are disabled)
- 
-@@ -70,7 +70,7 @@
- 
- - (BOOL)fetchWithRequest:(nullable NSFetchRequest *)fetchRequest merge:(BOOL)merge error:(NSError **)error;    // subclasses can override this method to customize the fetch request, for example to specify fetch limits (passing nil for the fetch request will result in the default fetch request to be used; this method will never be invoked with a nil fetch request from within the standard Cocoa frameworks) - the merge flag determines whether the controller replaces the entire content with the fetch result or merges the existing content with the fetch result
- 
--- (void)fetch:(nullable id)sender;
-+- (IBAction)fetch:(nullable id)sender;
- 
- 
- @property BOOL usesLazyFetching NS_AVAILABLE_MAC(10_5); // defaults to NO. 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSOpenGL.h
-         Application Kit
--        Copyright (c) 2000-2016, Apple Inc.
-+        Copyright (c) 2000-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -9,17 +9,10 @@
- #import <Foundation/Foundation.h>
- #import <OpenGL/gltypes.h>
- 
--#define NS_OPENGL_PIXEL_FORMAT_DECLARES_DESIGNATED_INITIALIZERS APPKIT_SWIFT_SDK_EPOCH_AT_LEAST(2)
--
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSData, NSView, NSScreen;
- 
--/*
--** NSOpenGL current API version
--*/
--#define NSOPENGL_CURRENT_VERSION  1
--
- /* Option names for NSOpenGLSetOption() and NSOpenGLGetOption() */
- typedef enum {
- 	NSOpenGLGOFormatCacheSize  = 501,	/* Set the size of the pixel format cache        */
-@@ -118,9 +111,7 @@
-     void *_reserved4 __unused;
- }
- 
--#if NS_OPENGL_PIXEL_FORMAT_DECLARES_DESIGNATED_INITIALIZERS
- - (nullable NSOpenGLPixelFormat *)initWithCGLPixelFormatObj:(struct _CGLPixelFormatObject *)format NS_AVAILABLE_MAC(10_6) NS_DESIGNATED_INITIALIZER;
--#endif
- - (nullable instancetype)initWithAttributes:(const NSOpenGLPixelFormatAttribute *)attribs;
- - (nullable id)initWithData:(null_unspecified NSData*)attribs NS_DEPRECATED_MAC(10_0, 10_6, "Use -initWithAttributes: instead");
- 
-@@ -202,7 +193,7 @@
- @interface NSOpenGLContext : NSObject <NSLocking>
- {
- @private
--    NSView *_view;
-+    __weak NSView *_view;
-     struct _CGLContextObject *_CGLContext;
- }
- 
+
 @@ -213,7 +204,7 @@
  @property (readonly, strong) NSOpenGLPixelFormat *pixelFormat NS_AVAILABLE_MAC(10_10);
  
@@ -6146,65 +2193,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 @@ -277,21 +268,21 @@
  @end
  
- 
--static const NSOpenGLContextParameter NSOpenGLCPSwapInterval /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSwapInterval", macosx(10.5, 10.12))*/ = NSOpenGLContextParameterSwapInterval;
--static const NSOpenGLContextParameter NSOpenGLCPSurfaceOrder /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSurfaceOrder", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterSurfaceOrder;
--static const NSOpenGLContextParameter NSOpenGLCPSurfaceOpacity /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSurfaceOpacity", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterSurfaceOpacity;
--static const NSOpenGLContextParameter NSOpenGLCPSurfaceBackingSize /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSurfaceBackingSize", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterSurfaceBackingSize;
--static const NSOpenGLContextParameter NSOpenGLCPReclaimResources /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterReclaimResources", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterReclaimResources;
--static const NSOpenGLContextParameter NSOpenGLCPCurrentRendererID /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterCurrentRendererID", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterCurrentRendererID;
--static const NSOpenGLContextParameter NSOpenGLCPGPUVertexProcessing /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterGPUVertexProcessing", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterGPUVertexProcessing;
--static const NSOpenGLContextParameter NSOpenGLCPGPUFragmentProcessing /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterGPUFragmentProcessing", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterGPUFragmentProcessing;
--static const NSOpenGLContextParameter NSOpenGLCPHasDrawable /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterHasDrawable", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterHasDrawable;
--static const NSOpenGLContextParameter NSOpenGLCPMPSwapsInFlight /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterMPSwapsInFlight", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterMPSwapsInFlight;
--
--static const NSOpenGLContextParameter NSOpenGLCPSwapRectangle /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSwapRectangle", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterSwapRectangle;
--static const NSOpenGLContextParameter NSOpenGLCPSwapRectangleEnable /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSwapRectangleEnable", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterSwapRectangleEnable;
--static const NSOpenGLContextParameter NSOpenGLCPRasterizationEnable /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterRasterizationEnable", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterRasterizationEnable;
--static const NSOpenGLContextParameter NSOpenGLCPStateValidation /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterStateValidation", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterStateValidation;
--static const NSOpenGLContextParameter NSOpenGLCPSurfaceSurfaceVolatile /*API_DEPRECATED_WITH_REPLACEMENT("NSOpenGLContextParameterSurfaceSurfaceVolatile", macosx(10.0, 10.12))*/ = NSOpenGLContextParameterSurfaceSurfaceVolatile;
-+static const NSOpenGLContextParameter NSOpenGLCPSwapInterval /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterSwapInterval", 10.5, 10.12)*/ = NSOpenGLContextParameterSwapInterval;
-+static const NSOpenGLContextParameter NSOpenGLCPSurfaceOrder /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterSurfaceOrder", 10.0, 10.12)*/ = NSOpenGLContextParameterSurfaceOrder;
-+static const NSOpenGLContextParameter NSOpenGLCPSurfaceOpacity /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterSurfaceOpacity", 10.0, 10.12)*/ = NSOpenGLContextParameterSurfaceOpacity;
-+static const NSOpenGLContextParameter NSOpenGLCPSurfaceBackingSize /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterSurfaceBackingSize", 10.0, 10.12)*/ = NSOpenGLContextParameterSurfaceBackingSize;
-+static const NSOpenGLContextParameter NSOpenGLCPReclaimResources /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterReclaimResources", 10.0, 10.12)*/ = NSOpenGLContextParameterReclaimResources;
-+static const NSOpenGLContextParameter NSOpenGLCPCurrentRendererID /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterCurrentRendererID", 10.0, 10.12)*/ = NSOpenGLContextParameterCurrentRendererID;
-+static const NSOpenGLContextParameter NSOpenGLCPGPUVertexProcessing /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterGPUVertexProcessing", 10.0, 10.12)*/ = NSOpenGLContextParameterGPUVertexProcessing;
-+static const NSOpenGLContextParameter NSOpenGLCPGPUFragmentProcessing /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterGPUFragmentProcessing", 10.0, 10.12)*/ = NSOpenGLContextParameterGPUFragmentProcessing;
-+static const NSOpenGLContextParameter NSOpenGLCPHasDrawable /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterHasDrawable", 10.0, 10.12)*/ = NSOpenGLContextParameterHasDrawable;
-+static const NSOpenGLContextParameter NSOpenGLCPMPSwapsInFlight /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterMPSwapsInFlight", 10.0, 10.12)*/ = NSOpenGLContextParameterMPSwapsInFlight;
-+
-+static const NSOpenGLContextParameter NSOpenGLCPSwapRectangle /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterSwapRectangle", 10.0, 10.12)*/ = NSOpenGLContextParameterSwapRectangle;
-+static const NSOpenGLContextParameter NSOpenGLCPSwapRectangleEnable /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterSwapRectangleEnable", 10.0, 10.12)*/ = NSOpenGLContextParameterSwapRectangleEnable;
-+static const NSOpenGLContextParameter NSOpenGLCPRasterizationEnable /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterRasterizationEnable", 10.0, 10.12)*/ = NSOpenGLContextParameterRasterizationEnable;
-+static const NSOpenGLContextParameter NSOpenGLCPStateValidation /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterStateValidation", 10.0, 10.12)*/ = NSOpenGLContextParameterStateValidation;
-+static const NSOpenGLContextParameter NSOpenGLCPSurfaceSurfaceVolatile /*NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSOpenGLContextParameterSurfaceSurfaceVolatile", 10.0, 10.12)*/ = NSOpenGLContextParameterSurfaceSurfaceVolatile;
- 
- NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLLayer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLLayer.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLLayer.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLLayer.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSOpenGLLayer.h
-         Application Kit
--        Copyright (c) 2008-2016, Apple Inc.
-+        Copyright (c) 2008-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -16,14 +16,14 @@
- @interface NSOpenGLLayer : CAOpenGLLayer
- {
- @private
--    NSOpenGLPixelFormat *_openGLPixelFormat;
--    NSOpenGLContext *_openGLContext;
--    void *_reserved[5] __unused;
-+#ifndef __OBJC2__
-+    void *_reserved[7] __unused;
-+#endif
- }
- 
+
  /* Provides access to the layer's associated view.  Subclasses shouldn't invoke -setView:, but can override it if desired to intercept the layer's association to, or dissociation from, a view.
  */
 -@property (nullable, assign) NSView *view;
@@ -6212,426 +2204,42 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* Provides access to the layer's associated NSOpenGLPixelFormat.  Subclasses shouldn't invoke -setOpenGLPixelFormat:, but can override it if desired to intercept assignment of the layer's pixel format.
  */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSOpenGLView.h
-         Application Kit
--        Copyright (c) 2000-2016, Apple Inc.
-+        Copyright (c) 2000-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenPanel.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenPanel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenPanel.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenPanel.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSOpenPanel.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOutlineView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOutlineView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOutlineView.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOutlineView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSOutlineView.h
-     Application Kit
--    Copyright (c) 1997-2016, Apple Inc.
-+    Copyright (c) 1997-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -114,7 +114,7 @@
-     id                   _expandingItem;
-     NSMutableArray       *_draggedItems;
-     _OVFlags             _ovFlags;
--    id                   _ovLock;
-+    id                   _unused_ovLock __unused;
-     long                *_indentArray;
-     long                 _originalWidth;
-     id                   _expandSet;
-@@ -125,10 +125,14 @@
-     id                   _ovReserved;
- }
- 
-+#pragma clang diagnostic push
-+#pragma clang diagnostic ignored "-Wincompatible-property-type"
- 
- @property (nullable, weak) id <NSOutlineViewDelegate> delegate;
- @property (nullable, weak) id <NSOutlineViewDataSource> dataSource;
- 
-+#pragma clang diagnostic pop
-+
- /* The 'outlineTableColumn' is the column that displays data in a hierarchical fashion, indented one identationlevel per level, decorated with indentation marker (disclosure triangle) on rows that are expandable. A nil 'outlineTableColumn' is silently ignored. On 10.5 and higher, this value is saved in encodeWithCoder: and restored in initWithCoder:.
- */
- @property (nullable, assign) NSTableColumn *outlineTableColumn;
-@@ -326,7 +330,7 @@
- 
- /* Dragging Destination Support - NSOutlineView data source objects can support file promised drags via by adding  NSFilesPromisePboardType to the pasteboard in outlineView:writeItems:toPasteboard:.  NSOutlineView implements -namesOfPromisedFilesDroppedAtDestination: to return the results of this data source method.  This method should returns an array of filenames for the created files (filenames only, not full paths).  The URL represents the drop location.  For more information on file promise dragging, see documentation on the NSDraggingSource protocol and -namesOfPromisedFilesDroppedAtDestination:.
- */
+
 -- (NSArray<NSString *> *)outlineView:(NSOutlineView *)outlineView namesOfPromisedFilesDroppedAtDestination:(NSURL *)dropDestination forDraggedItems:(NSArray *)items;
 +- (NSArray<NSString *> *)outlineView:(NSOutlineView *)outlineView namesOfPromisedFilesDroppedAtDestination:(NSURL *)dropDestination forDraggedItems:(NSArray *)items NS_DEPRECATED_MAC(10_0, 10_13, "Use NSFilePromiseReceiver objects instead");
  
  @end
  
-@@ -378,7 +382,7 @@
- - (void)outlineView:(NSOutlineView *)outlineView didDragTableColumn:(NSTableColumn *)tableColumn;
- 
- /* Optional - Tool Tip support
--    When the user pauses over a cell, the value returned from this method will be displayed in a tooltip.  'point' represents the current mouse location in view coordinates.  If you don't want a tooltip at that location, return nil or the empty string.  On entry, 'rect' represents the proposed active area of the tooltip.  By default, rect is computed as [cell drawingRectForBounds:cellFrame].  To control the default active area, you can modify the 'rect' parameter.
-+    When the user pauses over a cell, the value returned from this method will be displayed in a tooltip.  'point' represents the current mouse location in view coordinates.  If you don't want a tooltip at that location, return an empty string.  On entry, 'rect' represents the proposed active area of the tooltip.  By default, rect is computed as [cell drawingRectForBounds:cellFrame].  To control the default active area, you can modify the 'rect' parameter.
- */
- - (NSString *)outlineView:(NSOutlineView *)outlineView toolTipForCell:(NSCell *)cell rect:(NSRectPointer)rect tableColumn:(nullable NSTableColumn *)tableColumn item:(id)item mouseLocation:(NSPoint)mouseLocation;
- 
-@@ -477,8 +481,8 @@
-  
-  NOTE: These keys are backwards compatible to 10.7, however, the symbol is not exported prior to 10.9 and the regular string value must be used (i.e.: @"NSOutlineViewDisclosureButtonKey").
-  */
--APPKIT_EXTERN NSString * const NSOutlineViewDisclosureButtonKey NS_AVAILABLE_MAC(10_9); // The normal triangle disclosure button
--APPKIT_EXTERN NSString * const NSOutlineViewShowHideButtonKey NS_AVAILABLE_MAC(10_9); // The show/hide button used in "Source Lists"
-+APPKIT_EXTERN NSUserInterfaceItemIdentifier const NSOutlineViewDisclosureButtonKey NS_AVAILABLE_MAC(10_9); // The normal triangle disclosure button
-+APPKIT_EXTERN NSUserInterfaceItemIdentifier const NSOutlineViewShowHideButtonKey NS_AVAILABLE_MAC(10_9); // The show/hide button used in "Source Lists"
- 
- /* Notifications
- */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFImageRep.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFImageRep.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFImageRep.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFImageRep.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSPDFImageRep.h
-         Application Kit
--        Copyright (c) 1999-2016, Apple Inc.
-+        Copyright (c) 1999-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFInfo.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFInfo.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFInfo.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFInfo.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSPDFInfo.h
-         Application Kit
--        Copyright (c) 2013-2016, Apple Inc.
-+        Copyright (c) 2013-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -30,7 +30,7 @@
- @property (copy) NSArray<NSString *> *tagNames;
- @property NSPaperOrientation orientation;
- @property NSSize paperSize;
--@property (readonly) NSMutableDictionary<NSString *, id> *attributes;
-+@property (readonly) NSMutableDictionary<NSPrintInfoAttributeKey, id> *attributes;
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFPanel.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFPanel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFPanel.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPDFPanel.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSPDFPanel.h
-         Application Kit
--        Copyright (c) 2013-2016, Apple Inc.
-+        Copyright (c) 2013-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPICTImageRep.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPICTImageRep.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPICTImageRep.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPICTImageRep.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSPICTImageRep.h
-         Application Kit
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -25,8 +25,8 @@
- #endif
- }
- 
--+ (nullable instancetype)imageRepWithData:(NSData*)pictData;
--- (nullable instancetype)initWithData:(NSData*)pictData;
-++ (nullable instancetype)imageRepWithData:(NSData *)pictData;
-+- (nullable instancetype)initWithData:(NSData *)pictData;
- 
- @property (readonly, copy) NSData *PICTRepresentation;
- @property (readonly) NSRect boundingBox;
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSPageController.h
-  Application Kit
-- Copyright (c) 2011-2016, Apple Inc.
-+ Copyright (c) 2011-2017, Apple Inc.
-  All rights reserved.
-  */
- 
-@@ -16,6 +16,8 @@
- @class NSMutableDictionary, NSView;
- @protocol NSPageControllerDelegate;
- 
-+typedef NSString * NSPageControllerObjectIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+
- typedef NS_ENUM(NSInteger, NSPageControllerTransitionStyle) {
-     NSPageControllerTransitionStyleStackHistory, // Pages are stacked on top of each other. Pages animate out to the right to reveal the previous page. Next pages animate in from the right. (See Safari as an example)
-     NSPageControllerTransitionStyleStackBook,	 // Pages are stacked on top of each other. Pages animate out to the left to reveal the next page. Previous pages animate in from the left. (See Preview as an example)
-@@ -27,9 +29,9 @@
- @private
-     NSView *_contentView;
-     NSViewController *_selectedViewController;
--    NSString *_currentIdentifier;
-+    NSPageControllerObjectIdentifier _currentIdentifier;
-     NSPageControllerTransitionStyle _transitionStyle;
--    id<NSPageControllerDelegate> _delegate;
-+    __weak id<NSPageControllerDelegate> _delegate;
-     NSInteger _selectedIndex;
-     NSMutableArray *_arrangedObjects;
-     NSMutableArray *_snapshots;
-@@ -56,13 +58,13 @@
-     NSMutableDictionary *_templateCache;
-     NSView *_transitionView;
-     
--    id _animator;
-+    __weak id _animator;
-     NSDictionary *_animationsDictionary;
-     
-     id _private;
- }
- 
+
 -@property (nullable, assign) IBOutlet id<NSPageControllerDelegate> delegate;
 +@property (nullable, weak) IBOutlet id<NSPageControllerDelegate> delegate;
  
  /* The viewController associated with the selected arrangedObject. May be nil if delegate is not supplying viewControllers.
   */
-@@ -106,11 +108,11 @@
- 
- /* Return the identifier of the view controller that owns a view to display the object. If NSPageController does not have an unused viewController for this identifier, then you will be asked to create one via pageController:viewControllerForIdentifier.
-  */
--- (NSString *)pageController:(NSPageController *)pageController identifierForObject:(id)object;
-+- (NSPageControllerObjectIdentifier)pageController:(NSPageController *)pageController identifierForObject:(id)object;
- 
- /* NSPageController will cache as many viewControllers and views as necessary to maintain performance. This method is called whenever another instance is required. Note: The viewController may become the selectedViewController after a transition if necessary.
-  */
--- (NSViewController *)pageController:(NSPageController *)pageController viewControllerForIdentifier:(NSString *)identifier;
-+- (NSViewController *)pageController:(NSPageController *)pageController viewControllerForIdentifier:(NSPageControllerObjectIdentifier)identifier;
- 
- /* NOTE: The following 2 methods are only useful if you also implement the above two methods.
-  */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageLayout.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageLayout.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageLayout.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageLayout.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSPageLayout.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPanGestureRecognizer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPanGestureRecognizer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPanGestureRecognizer.h	2016-11-28 23:51:05.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPanGestureRecognizer.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSPanGestureRecognizer.h
-     Application Kit
--    Copyright (c) 2013-2016, Apple Inc.
-+    Copyright (c) 2013-2017, Apple Inc.
-     All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPanel.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPanel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPanel.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPanel.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSPanel.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,6 +1,6 @@
- /*
-         NSParagraphStyle.h
--        Copyright (c) 1994-2015, Apple Inc.  All rights reserved.
-+        Copyright (c) 1994-2017, Apple Inc.  All rights reserved.
-  
- 	NSParagraphStyle and NSMutableParagraphStyle hold paragraph style information
- 	NSTextTab holds information about a single tab stop
-@@ -15,7 +15,8 @@
- NS_ASSUME_NONNULL_BEGIN
- 
- // NSTextTab
--APPKIT_EXTERN NSString * NSTabColumnTerminatorsAttributeName NS_AVAILABLE(10_0, 7_0); // An attribute for NSTextTab options.  The value is NSCharacterSet.  The character set is used to determine the tab column terminating character.  The tab and newline characters are implied even if not included in the character set.
-+typedef NSString * NSTextTabOptionKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSTextTabOptionKey  NSTabColumnTerminatorsAttributeName NS_AVAILABLE(10_0, 7_0); // An attribute for NSTextTab options.  The value is NSCharacterSet.  The character set is used to determine the tab column terminating character.  The tab and newline characters are implied even if not included in the character set.
- 
- NS_CLASS_AVAILABLE(10_0, 7_0) @interface NSTextTab : NSObject <NSCopying, NSCoding, NSSecureCoding>
- {
-@@ -34,12 +35,12 @@
- 
- + (NSCharacterSet *)columnTerminatorsForLocale:(nullable NSLocale *)aLocale NS_AVAILABLE(10_11, 7_0); // Returns the column terminators for locale. Passing nil returns an instance corresponding to +[NSLocale systemLocale]. For matching user's formatting preferences, pass +[NSLocale currentLocale]. Can be used as the value for NSTabColumnTerminatorsAttributeName to make a decimal tab stop.
- 
--- (instancetype)initWithTextAlignment:(NSTextAlignment)alignment location:(CGFloat)loc options:(NSDictionary<NSString *, id> *)options NS_DESIGNATED_INITIALIZER; // Initializes a text tab with the text alignment, location, and options.  The text alignment is used to determine the position of text inside the tab column.
-+- (instancetype)initWithTextAlignment:(NSTextAlignment)alignment location:(CGFloat)loc options:(NSDictionary<NSTextTabOptionKey, id> *)options NS_DESIGNATED_INITIALIZER; // Initializes a text tab with the text alignment, location, and options.  The text alignment is used to determine the position of text inside the tab column.
- 
- 
--@property(readonly) NSTextAlignment alignment;  // Defines the alignment of tab column contents. NSTextAlignmentNatural and NSTextAlignmentJustified are resolved either NSTextAlignmentLeft or NSTextAlignmentRight based on the user's preferred language.
--@property(readonly) CGFloat location; // Location of the tab stop inside the line fragment rect coordinate system
--@property(readonly) NSDictionary<NSString *, id> *options; // Optional configuration attributes
-+@property (readonly) NSTextAlignment alignment;  // Defines the alignment of tab column contents. NSTextAlignmentNatural and NSTextAlignmentJustified are resolved either NSTextAlignmentLeft or NSTextAlignmentRight based on the user's preferred language.
-+@property (readonly) CGFloat location; // Location of the tab stop inside the line fragment rect coordinate system
-+@property (readonly) NSDictionary<NSTextTabOptionKey, id> *options; // Optional configuration attributes
- @end
- 
  
 @@ -82,40 +83,40 @@
-     id _extraData;
- }
  
 -+ (NSParagraphStyle *)defaultParagraphStyle; // This class method returns a shared and cached NSParagraphStyle instance with the default style settings, with same value as the result of [[NSParagraphStyle alloc] init].
 +@property (class, readonly, copy) NSParagraphStyle *defaultParagraphStyle; // This class property returns a shared and cached NSParagraphStyle instance with the default style settings, with same value as the result of [[NSParagraphStyle alloc] init].
  
- + (NSWritingDirection)defaultWritingDirectionForLanguage:(nullable NSString *)languageName;  // languageName is in ISO lang region format
  
--@property(readonly) CGFloat lineSpacing; // "Leading": distance between the bottom of one line fragment and top of next (applied between lines in the same container). This value is included in the line fragment heights in layout manager.
--@property(readonly) CGFloat paragraphSpacing; // Distance between the bottom of this paragraph and top of next (or the beginning of its paragraphSpacingBefore, if any).
--@property(readonly) NSTextAlignment alignment;
-+@property (readonly) CGFloat lineSpacing; // "Leading": distance between the bottom of one line fragment and top of next (applied between lines in the same container). This value is included in the line fragment heights in layout manager.
-+@property (readonly) CGFloat paragraphSpacing; // Distance between the bottom of this paragraph and top of next (or the beginning of its paragraphSpacingBefore, if any).
-+@property (readonly) NSTextAlignment alignment;
- 
- // The following values are relative to the appropriate margin (depending on the paragraph direction)
- 
--@property(readonly) CGFloat headIndent; // Distance from margin to front edge of paragraph
--@property(readonly) CGFloat tailIndent; // Distance from margin to back edge of paragraph; if negative or 0, from other margin
--@property(readonly) CGFloat firstLineHeadIndent; // Distance from margin to edge appropriate for text direction
-+@property (readonly) CGFloat headIndent; // Distance from margin to front edge of paragraph
-+@property (readonly) CGFloat tailIndent; // Distance from margin to back edge of paragraph; if negative or 0, from other margin
-+@property (readonly) CGFloat firstLineHeadIndent; // Distance from margin to edge appropriate for text direction
- 
--@property(readonly) CGFloat minimumLineHeight; // Line height is the distance from bottom of descenders to top of ascenders; basically the line fragment height. Does not include lineSpacing (which is added after this computation).
--@property(readonly) CGFloat maximumLineHeight; // 0 implies no maximum.
-+@property (readonly) CGFloat minimumLineHeight; // Line height is the distance from bottom of descenders to top of ascenders; basically the line fragment height. Does not include lineSpacing (which is added after this computation).
-+@property (readonly) CGFloat maximumLineHeight; // 0 implies no maximum.
- 
--@property(readonly) NSLineBreakMode lineBreakMode;
-+@property (readonly) NSLineBreakMode lineBreakMode;
- 
--@property(readonly) NSWritingDirection baseWritingDirection;
-+@property (readonly) NSWritingDirection baseWritingDirection;
- 
--@property(readonly) CGFloat lineHeightMultiple; // Natural line height is multiplied by this factor (if positive) before being constrained by minimum and maximum line height.
--@property(readonly) CGFloat paragraphSpacingBefore; // Distance between the bottom of the previous paragraph (or the end of its paragraphSpacing, if any) and the top of this paragraph.
-+@property (readonly) CGFloat lineHeightMultiple; // Natural line height is multiplied by this factor (if positive) before being constrained by minimum and maximum line height.
-+@property (readonly) CGFloat paragraphSpacingBefore; // Distance between the bottom of the previous paragraph (or the end of its paragraphSpacing, if any) and the top of this paragraph.
- 
- // Specifies the threshold for hyphenation.  Valid values lie between 0.0 and 1.0 inclusive.  Hyphenation will be attempted when the ratio of the text width as broken without hyphenation to the width of the line fragment is less than the hyphenation factor.  When this takes on its default value of 0.0, the layout manager's hyphenation factor is used instead.  When both are 0.0, hyphenation is disabled.
--@property(readonly) float hyphenationFactor;
-+@property (readonly) float hyphenationFactor;
- 
--@property(readonly,copy) NSArray<NSTextTab *> *tabStops NS_AVAILABLE(10_0, 7_0); // An array of NSTextTabs. Contents should be ordered by location. The default value is an array of 12 left-aligned tabs at 28pt interval
--@property(readonly) CGFloat defaultTabInterval NS_AVAILABLE(10_0, 7_0); // The default tab interval used for locations beyond the last element in tabStops
-+@property (readonly,copy) NSArray<NSTextTab *> *tabStops NS_AVAILABLE(10_0, 7_0); // An array of NSTextTabs. Contents should be ordered by location. The default value is an array of 12 left-aligned tabs at 28pt interval
-+@property (readonly) CGFloat defaultTabInterval NS_AVAILABLE(10_0, 7_0); // The default tab interval used for locations beyond the last element in tabStops
- 
--@property(readonly) BOOL allowsDefaultTighteningForTruncation NS_AVAILABLE(10_11, 9_0); // Tightens inter-character spacing in attempt to fit lines wider than the available space if the line break mode is one of the truncation modes before starting to truncate. YES by default for apps linked against 10.11 and later SDK. The maximum amount of tightening performed is determined by the system based on contexts such as font, line width, etc.
-+@property (readonly) BOOL allowsDefaultTighteningForTruncation NS_AVAILABLE(10_11, 9_0); // Tightens inter-character spacing in attempt to fit lines wider than the available space if the line break mode is one of the truncation modes before starting to truncate. YES by default for apps linked against 10.11 and later SDK. The maximum amount of tightening performed is determined by the system based on contexts such as font, line width, etc.
- 
- // Specifies the threshold for using tightening as an alternative to truncation when -allowsDefaultTighteningForTruncation=NO.  When the line break mode specifies truncation, the text system will attempt to tighten inter-character spacing as an alternative to truncation, provided that the ratio of the text width to the line fragment width does not exceed 1.0 + tighteningFactorForTruncation.  Otherwise the text will be truncated at a location determined by the line break mode.  The default value is 0.0 for apps linked against 10.11 and later SDK. This property is ignored when -allowsDefaultTighteningForTruncation=YES. Explicitly setting this property to 0.0 has a side effect of also setting -allowsDefaultTighteningForTruncation to NO.
--@property(readonly) float tighteningFactorForTruncation;
-+@property (readonly) float tighteningFactorForTruncation;
- 
- @property (readonly, copy) NSArray<__kindof NSTextBlock *> *textBlocks;    // Array to specify the text blocks containing the paragraph, nested from outermost to innermost.
- @property (readonly, copy) NSArray<NSTextList *> *textLists;     // Array to specify the text lists containing the paragraph, nested from outermost to innermost.
-@@ -140,7 +141,7 @@
- @property CGFloat lineHeightMultiple;
- @property CGFloat paragraphSpacingBefore;
- @property float hyphenationFactor;
--@property(null_resettable, copy) NSArray<NSTextTab *> *tabStops NS_AVAILABLE(10_0, 7_0);
-+@property (null_resettable, copy) NSArray<NSTextTab *> *tabStops NS_AVAILABLE(10_0, 7_0);
- @property CGFloat defaultTabInterval NS_AVAILABLE(10_0, 7_0);
- @property BOOL allowsDefaultTighteningForTruncation NS_AVAILABLE(10_11, 9_0);
- 
-@@ -150,8 +151,8 @@
- - (void)setParagraphStyle:(NSParagraphStyle *)obj NS_AVAILABLE(10_0, 9_0);
- 
- @property float tighteningFactorForTruncation;
--@property(copy) NSArray<__kindof NSTextBlock *> *textBlocks;
--@property(copy) NSArray<NSTextList *> *textLists;
-+@property (copy) NSArray<__kindof NSTextBlock *> *textBlocks;
-+@property (copy) NSArray<NSTextList *> *textLists;
- @property NSInteger headerLevel;
- @end
- 
-@@ -166,7 +167,7 @@
- 
- @interface NSTextTab (NSTextTabDeprecated)
- - (instancetype)initWithType:(NSTextTabType)type location:(CGFloat)loc; // Use -initWithTextAlignment:location:options:
--@property(readonly) NSTextTabType tabStopType; // Use -alignment and -options
-+@property (readonly) NSTextTabType tabStopType; // Use -alignment and -options
- @end
- 
- NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSPasteboard.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -19,29 +19,31 @@
- 
--APPKIT_EXTERN NSString *NSGeneralPboard;
--APPKIT_EXTERN NSString *NSFontPboard;
--APPKIT_EXTERN NSString *NSRulerPboard;
--APPKIT_EXTERN NSString *NSFindPboard;
--APPKIT_EXTERN NSString *NSDragPboard;
-+typedef NSString * NSPasteboardName NS_EXTENSIBLE_STRING_ENUM;
-+APPKIT_EXTERN NSPasteboardName NSPasteboardNameGeneral NS_AVAILABLE_MAC(10_13);
-+APPKIT_EXTERN NSPasteboardName NSPasteboardNameFont NS_AVAILABLE_MAC(10_13);
-+APPKIT_EXTERN NSPasteboardName NSPasteboardNameRuler NS_AVAILABLE_MAC(10_13);
-+APPKIT_EXTERN NSPasteboardName NSPasteboardNameFind NS_AVAILABLE_MAC(10_13);
-+APPKIT_EXTERN NSPasteboardName NSPasteboardNameDrag NS_AVAILABLE_MAC(10_13);
- 
- /* Options for prepareForNewContentsWithOptions: */
- 
-@@ -50,10 +52,21 @@
- } NS_ENUM_AVAILABLE_MAC(10_12);
- 
-  /* An NSPasteboard can contain multiple items.  Any object that implements the NSPasteboardWriting and NSPasteboardReading protocols can be written and read on the pasteboard directly.  This allows common pasteboard classes such as URLs, colors, images, strings, attributed strings, and sounds to be written and read without an intermediary object.  The custom classes of an application can also implement these protocols for use with the pasteboard.
- */
- 
--
- @class NSPasteboardItem;
- 
- @interface NSPasteboard : NSObject
+
 @@ -70,11 +83,11 @@
      void *		_reserved[3] __unused;
  }
@@ -6642,49 +2250,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 ++ (NSPasteboard *)pasteboardWithName:(NSPasteboardName)name;
  + (NSPasteboard *)pasteboardWithUniqueName;
  
--@property (readonly, copy) NSString *name;
-+@property (readonly, copy) NSPasteboardName name;
- 
- @property (readonly) NSInteger changeCount;
- 
-@@ -82,7 +95,7 @@
- 
- /* Prepares the pasteboard for new contents, clearing the existing contents of the pasteboard. This is the first step in providing data on the pasteboard. Any options specified will persist until prepareForNewContentsWithOptions: or clearContents is called. Returns the change count of the pasteboard.
-  */
--- (NSInteger)prepareForNewContentsWithOptions:(NSPasteboardContentsOptions)options NS_SWIFT_NAME(prepareForNewContents(with:)) NS_AVAILABLE_MAC(10_12);
-+- (NSInteger)prepareForNewContentsWithOptions:(NSPasteboardContentsOptions)options NS_AVAILABLE_MAC(10_12);
- 
- /* Prepares the pasteboard for new contents, clearing the existing contents of the pasteboard.  This is equivalent to calling prepareForNewContentsWithOptions: with no options.  Returns the change count of the pasteboard.
- */
-@@ -98,7 +111,7 @@
- 
- Example: there are five items on the pasteboard, two contain TIFF data, two contain RTF data, one contains a private data type.  Calling -readObjectsForClasses: with just the NSImage class, will return an array containing two image objects.  Calling with just the NSAttributedString class, will return an array containing two attributed strings.  Calling with both classes will return two image objects and two attributed strings.  Note that in the above examples, the count of objects returned is less than the number of items on the pasteboard.  Only objects of the requested classes are returned.  You can always ensure to receive one object per item on the pasteboard by including the NSPasteboardItem class in the array of classes.  In this example, an array containing the NSImage, NSAttributedString, and NSSPasteboardItem classes will return an array with two images, two attributed strings, and one pasteboard item containing the private data type.
- */
--- (nullable NSArray *)readObjectsForClasses:(NSArray<Class> *)classArray options:(nullable NSDictionary<NSString *, id> *)options NS_AVAILABLE_MAC(10_6);
-+- (nullable NSArray *)readObjectsForClasses:(NSArray<Class> *)classArray options:(nullable NSDictionary<NSPasteboardReadingOptionKey, id> *)options NS_AVAILABLE_MAC(10_6);
- 
- 
- /* Returns all pasteboard items.  Returns nil if there is an error retrieving pasteboard items.
-@@ -118,7 +131,7 @@
- 
- /* Method to validate whether at least one instance of any of the provided classes can be created with data on the pasteboard.  Classes in the provided array must implement the NSPasteboardReading protocol.  Additional options, such as restricting the search to file URLs, or URLs particular content types, can be specified with an options dictionary.  See the comments for the reading option keys for a full description.
- */
--- (BOOL)canReadObjectForClasses:(NSArray<Class> *)classArray options:(nullable NSDictionary<NSString *, id> *)options NS_AVAILABLE_MAC(10_6);
-+- (BOOL)canReadObjectForClasses:(NSArray<Class> *)classArray options:(nullable NSDictionary<NSPasteboardReadingOptionKey, id> *)options NS_AVAILABLE_MAC(10_6);
- 
- 
- /* The following methods all operate on what is conceptually the first item on the pasteboard.  They accept UTIs and pboard type strings.  In a future release they may take only UTIs.
- /*** NSPasteboardWriting and NSPasteboardReading Protocols ***/
- 
- 
-@@ -195,19 +196,19 @@
- @required
- /* Returns an array of UTI strings of data types the receiver can write to the pasteboard.  By default, data for the first returned type is put onto the pasteboard immediately, with the remaining types being promised.  To change the default behavior, implement -writingOptionsForType:pasteboard: and return NSPasteboardWritingPromised to lazily provided data for types, return no option to provide the data for that type immediately.  Use the pasteboard argument to provide different types based on the pasteboard name, if desired.  Do not perform other pasteboard operations in the method implementation.
-  */
--- (NSArray<NSString *> *)writableTypesForPasteboard:(NSPasteboard *)pasteboard;
-+- (NSArray<NSPasteboardType> *)writableTypesForPasteboard:(NSPasteboard *)pasteboard;
- 
- 
+
  @optional
  /* Returns options for writing data of a type to a pasteboard.  Use the pasteboard argument to provide different options based on the pasteboard name, if desired.  Do not perform other pasteboard operations in the method implementation.
   */
@@ -6692,163 +2258,19 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +- (NSPasteboardWritingOptions)writingOptionsForType:(NSPasteboardType)type pasteboard:(NSPasteboard *)pasteboard;
  
  
- @required
- /* Returns the appropriate property list object for the provided type.  This will commonly be the NSData for that data type.  However, if this method returns either a string, or any other property-list type, the pasteboard will automatically convert these items to the correct NSData format required for the pasteboard.
-  */
--- (nullable id)pasteboardPropertyListForType:(NSString *)type;
-+- (nullable id)pasteboardPropertyListForType:(NSPasteboardType)type;
- 
- @end
- 
-@@ -232,19 +233,19 @@
- /* Returns an array of data types as UTI strings that the receiver can read from the pasteboard and be initialized from.  By default, the NSData for the type is provided to -initWithPasteboardPropertyList:ofType:.  By implementing -readingOptionsForType:pasteboard: and specifying a different option, the NSData for that type can be automatically converted to an NSString or property list object before being passed to -readingOptionsForType:pasteboard:.  Use the pasteboard argument to provide different types based on the pasteboard name, if desired.  Do not perform other pasteboard operations in the method implementation.
-  */
- @required
--+ (NSArray<NSString *> *)readableTypesForPasteboard:(NSPasteboard *)pasteboard;
-++ (NSArray<NSPasteboardType> *)readableTypesForPasteboard:(NSPasteboard *)pasteboard;
- 
- 
- @optional
- /* Returns options for reading data of a type from a pasteboard.  Use the pasteboard argument to provide different options based on the pasteboard name, if desired.  Do not perform other pasteboard operations in the method implementation.
-  */
--+ (NSPasteboardReadingOptions)readingOptionsForType:(NSString *)type pasteboard:(NSPasteboard *)pasteboard;
-++ (NSPasteboardReadingOptions)readingOptionsForType:(NSPasteboardType)type pasteboard:(NSPasteboard *)pasteboard;
- 
- 
- /* Initializes an instance with a property list object and a type string.  By default, the property list object is the NSData for that type on the pasteboard.  By specifying an NSPasteboardReading option for a type, the data on the pasteboard can be retrieved and automatically converted to a string or property list instead.  This method is considered optional because if there is a single type returned from +readableTypesForPasteboard, and that type uses the NSPasteboardReadingAsKeyedArchive reading option, then initWithCoder: will be called to initialize a new instance from the keyed archive.
-  */
- @optional
--- (nullable id)initWithPasteboardPropertyList:(id)propertyList ofType:(NSString *)type;
-+- (nullable id)initWithPasteboardPropertyList:(id)propertyList ofType:(NSPasteboardType)type;
- 
- @end
- 
-@@ -288,29 +289,29 @@
- /*** Pboard Types ***/
- 
- /* Use of pboard types should be replaced with use of UTIs.  Pboard types will be deprecated in a future release. */
--APPKIT_EXTERN NSString *NSStringPboardType;	    // Use NSPasteboardTypeString
--APPKIT_EXTERN NSString *NSFilenamesPboardType;	    // Use -writeObjects: to write file URLs to the pasteboard
--APPKIT_EXTERN NSString *NSTIFFPboardType;	    // Use NSPasteboardTypeTIFF
--APPKIT_EXTERN NSString *NSRTFPboardType;	    // Use NSPasteboardTypeRTF
--APPKIT_EXTERN NSString *NSTabularTextPboardType;    // Use NSPasteboardTypeTabularText
--APPKIT_EXTERN NSString *NSFontPboardType;	    // Use NSPasteboardTypeFont
--APPKIT_EXTERN NSString *NSRulerPboardType;	    // Use NSPasteboardTypeRuler
--APPKIT_EXTERN NSString *NSColorPboardType;	    // Use NSPasteboardTypeColor
--APPKIT_EXTERN NSString *NSRTFDPboardType;	    // Use NSPasteboardTypeRTFD
--APPKIT_EXTERN NSString *NSHTMLPboardType;	    // Use NSPasteboardTypeHTML
--APPKIT_EXTERN NSString *NSURLPboardType;	    // Use -writeObjects: to write URLs to the pasteboard
--APPKIT_EXTERN NSString *NSPDFPboardType;	    // Use NSPasteboardTypePDF
--APPKIT_EXTERN NSString *NSMultipleTextSelectionPboardType   NS_AVAILABLE_MAC(10_5); // Use NSPasteboardTypeMultipleTextSelection
--
--APPKIT_EXTERN NSString *NSPostScriptPboardType;	    // Use @"com.adobe.encapsulated-postscript"
--APPKIT_EXTERN NSString *NSVCardPboardType; // Use (NSString *)kUTTypeVCard
--APPKIT_EXTERN NSString *NSInkTextPboardType; // Use (NSString *)kUTTypeInkText
-+APPKIT_EXTERN NSPasteboardType NSStringPboardType;	    // Use NSPasteboardTypeString
-+APPKIT_EXTERN NSPasteboardType NSFilenamesPboardType;	    // Use -writeObjects: to write file URLs to the pasteboard
-+APPKIT_EXTERN NSPasteboardType NSTIFFPboardType;	    // Use NSPasteboardTypeTIFF
-+APPKIT_EXTERN NSPasteboardType NSRTFPboardType;	    // Use NSPasteboardTypeRTF
-+APPKIT_EXTERN NSPasteboardType NSTabularTextPboardType;    // Use NSPasteboardTypeTabularText
-+APPKIT_EXTERN NSPasteboardType NSFontPboardType;	    // Use NSPasteboardTypeFont
-+APPKIT_EXTERN NSPasteboardType NSRulerPboardType;        // Use NSPasteboardTypeRuler
-+APPKIT_EXTERN NSPasteboardType NSColorPboardType;        // Use NSPasteboardTypeColor
-+APPKIT_EXTERN NSPasteboardType NSRTFDPboardType;        // Use NSPasteboardTypeRTFD
-+APPKIT_EXTERN NSPasteboardType NSHTMLPboardType;        // Use NSPasteboardTypeHTML
-+APPKIT_EXTERN NSPasteboardType NSURLPboardType;        // Use -writeObjects: to write URLs to the pasteboard
-+APPKIT_EXTERN NSPasteboardType NSPDFPboardType;        // Use NSPasteboardTypePDF
-+APPKIT_EXTERN NSPasteboardType NSMultipleTextSelectionPboardType   NS_AVAILABLE_MAC(10_5); // Use NSPasteboardTypeMultipleTextSelection
-+
-+APPKIT_EXTERN NSPasteboardType NSPostScriptPboardType;        // Use @"com.adobe.encapsulated-postscript"
-+APPKIT_EXTERN NSPasteboardType NSVCardPboardType; // Use (NSString *)kUTTypeVCard
-+APPKIT_EXTERN NSPasteboardType NSInkTextPboardType; // Use (NSString *)kUTTypeInkText
- 
- // HFS Promise type for dragging only
--APPKIT_EXTERN NSString *NSFilesPromisePboardType; // Use (NSString *)kPasteboardTypeFileURLPromise
-+APPKIT_EXTERN NSPasteboardType NSFilesPromisePboardType; // Use (NSString *)kPasteboardTypeFileURLPromise
- 
- /* This UTI constant has been replaced by NSPasteboardTypeTextFinderOptions. */
--APPKIT_EXTERN NSString *const NSPasteboardTypeFindPanelSearchOptions	NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeFindPanelSearchOptions    NS_AVAILABLE_MAC(10_6);
- 
- /*** File Contents ***/
- 
 @@ -318,32 +319,38 @@
- 
- @interface NSPasteboard(NSFileContents)
- - (BOOL)writeFileContents:(NSString *)filename;
--- (nullable NSString *)readFileContentsType:(nullable NSString *)type toFile:(NSString *)filename;
-+- (nullable NSString *)readFileContentsType:(nullable NSPasteboardType)type toFile:(NSString *)filename;
- 
- - (BOOL)writeFileWrapper:(NSFileWrapper *)wrapper;
- - (nullable NSFileWrapper *)readFileWrapper;
- 
- @end
- 
--APPKIT_EXTERN NSString *NSFileContentsPboardType;   
-+APPKIT_EXTERN NSPasteboardType NSFileContentsPboardType;
- 
--APPKIT_EXTERN NSString * __nullable NSCreateFilenamePboardType( NSString *fileType);
--APPKIT_EXTERN NSString * __nullable NSCreateFileContentsPboardType( NSString *fileType);
--APPKIT_EXTERN NSString * __nullable NSGetFileType( NSString *pboardType);
--APPKIT_EXTERN NSArray<NSString *> * __nullable NSGetFileTypes( NSArray<NSString *> *pboardTypes);
-+APPKIT_EXTERN NSPasteboardType __nullable NSCreateFilenamePboardType(NSString *fileType);
-+APPKIT_EXTERN NSPasteboardType __nullable NSCreateFileContentsPboardType(NSString *fileType);
-+APPKIT_EXTERN NSString * __nullable NSGetFileType(NSPasteboardType pboardType);
-+APPKIT_EXTERN NSArray<NSString *> * __nullable NSGetFileTypes(NSArray<NSPasteboardType> *pboardTypes);
- 
- 
- /*** Deprecated ***/
- 
- /*** Everything remaining in this header is deprecated and should not be used ***/
- 
+
 +APPKIT_EXTERN NSPasteboardName NSGeneralPboard NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPasteboardNameGeneral", 10.0, 10.13);
 +APPKIT_EXTERN NSPasteboardName NSFontPboard NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPasteboardNameFont", 10.0, 10.13);
 +APPKIT_EXTERN NSPasteboardName NSRulerPboard NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPasteboardNameRuler", 10.0, 10.13);
 +APPKIT_EXTERN NSPasteboardName NSFindPboard NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPasteboardNameFind", 10.0, 10.13);
 +APPKIT_EXTERN NSPasteboardName NSDragPboard NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSPasteboardNameDrag", 10.0, 10.13);
 +
- /* NSPICTPboardType is deprecated in SnowLeopard.  The PICT format was formally deprecated in Tiger along with QuickDraw.  Applications should not be explicitly providing or looking for PICT data on the pasteboard.
- 
- To aid in this deprecation, if PICT is the only image type on the pasteboard, as is sometimes the case when copying images from 32-bit Carbon applications, a translated image type will be automatically reported and provided by NSPasteboard.  The translated type is added to the types array ahead of PICT so that the deprecated PICT format is not the preferred format.  In addition, when an application provides image data to NSPasteboard, the Carbon Pasteboard Manager will automatically make a PICT translation available to 32-bit Carbon applications.
- 
- Although NSPICTPboardType and its UTI equivalent kUTTypePICT will appear in a pasteboard's type array retrieved from the existing NSPasteboard API, it may cease to be reported in future releases.
- */
--APPKIT_EXTERN NSString *NSPICTPboardType NS_DEPRECATED_MAC(10_0, 10_6);
-+APPKIT_EXTERN NSPasteboardType NSPICTPboardType NS_DEPRECATED_MAC(10_0, 10_6);
- 
- NS_ASSUME_NONNULL_END
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboardItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboardItem.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboardItem.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboardItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSPasteboardItem.h
- 	Application Kit
--	Copyright (c) 2008-2016, Apple Inc.
-+	Copyright (c) 2008-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -46,27 +46,27 @@
- 
- /* Returns an array of UTI strings of the data types supported by the receiver.
- */
--@property (readonly, copy) NSArray<NSString *> *types;
-+@property (readonly, copy) NSArray<NSPasteboardType> *types;
- 
- /* Given an array of types, will return the first type contained in the pasteboard item, according to the sender's ordering of types.  It will check for UTI conformance of the requested types, preferring an exact match to conformance.
- */
--- (nullable NSString *)availableTypeFromArray:(NSArray<NSString *> *)types;
-+- (nullable NSPasteboardType)availableTypeFromArray:(NSArray<NSPasteboardType> *)types;
- 
- /* Promises the types and registers the data provider to be messaged to provide the data for that type when requested.
- */
--- (BOOL)setDataProvider:(id <NSPasteboardItemDataProvider>)dataProvider forTypes:(NSArray *)types;
-+- (BOOL)setDataProvider:(id<NSPasteboardItemDataProvider>)dataProvider forTypes:(NSArray<NSPasteboardType> *)types;
- 
- /* Sets a value for the provided UTI type string.
- */
+
 -- (BOOL)setData:(nullable NSData *)data forType:(NSString *)type;
 -- (BOOL)setString:(nullable NSString *)string forType:(NSString *)type;
 -- (BOOL)setPropertyList:(nullable id)propertyList forType:(NSString *)type;
@@ -6856,464 +2278,35 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +- (BOOL)setString:(NSString *)string forType:(NSPasteboardType)type;
 +- (BOOL)setPropertyList:(id)propertyList forType:(NSPasteboardType)type;
  
- /* Returns a value for the provided UTI type string.
- */
--- (nullable NSData *)dataForType:(NSString *)type;
--- (nullable NSString *)stringForType:(NSString *)type;
--- (nullable id)propertyListForType:(NSString *)type;
-+- (nullable NSData *)dataForType:(NSPasteboardType)type;
-+- (nullable NSString *)stringForType:(NSPasteboardType)type;
-+- (nullable id)propertyListForType:(NSPasteboardType)type;
- 
- @end
- 
-@@ -76,7 +76,7 @@
- /* Implemented by the data provider of a pasteboard item, to provide the data for a particular UTI type.
- */
- @required
--- (void)pasteboard:(nullable NSPasteboard *)pasteboard item:(NSPasteboardItem *)item provideDataForType:(NSString *)type;
-+- (void)pasteboard:(nullable NSPasteboard *)pasteboard item:(NSPasteboardItem *)item provideDataForType:(NSPasteboardType)type;
- 
- /* One data provider can provide data for more than one pasteboard item.  This method is called when the pasteboard no longer needs the data provider for any of its pasteboard items.  This can be either because the data provider has fulfilled all promises, or because ownership of the pasteboard has changed.
- */
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSPathCell.h
-     Application Kit
--    Copyright (c) 2005-2016, Apple Inc.
-+    Copyright (c) 2005-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -62,7 +62,7 @@
-     NSAnimation *_animation;
-     NSArray *_allowedTypes;
-     SEL _doubleAction;
--    id _delegate;
-+    __weak id<NSPathCellDelegate> _delegate;
-     struct {
-         unsigned int cbs:4;
-         unsigned int reserved:28;
-@@ -83,11 +83,11 @@
- 
+
  @property (nullable, copy) NSArray<NSString *> *allowedTypes;
  
 -@property (nullable, assign) id<NSPathCellDelegate> delegate;
 +@property (nullable, weak) id<NSPathCellDelegate> delegate;
  
- /* Returns the class used to create pathComponentCells when automatically filling up the control. Subclassers can override this method to return a custom cell class that will automatically be used. By default, it will return [NSPathComponentCell class], or a specialized subclass thereof.
- */
--+ (Class)pathComponentCellClass;
-+@property (class, readonly) Class pathComponentCellClass;
-     
- @property (copy) NSArray<__kindof NSPathComponentCell *>  *pathComponentCells;
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathComponentCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathComponentCell.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathComponentCell.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathComponentCell.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSPathComponentCell.h
-     Application Kit
--    Copyright (c) 2006-2016, Apple Inc.
-+    Copyright (c) 2006-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -36,12 +36,12 @@
-         unsigned int isDropTarget:1;
-         unsigned int reserved:27;
-     } _flags; 
--    id _aux __unused;
-+    NSImage *_originalImage;
- }
- 
- /* See NSPathComponent.h for details on the image & URL properties.
- */
+
 -@property (nullable, copy) NSImage *image;
 +@property (nullable, strong) NSImage *image;
  
  @property (nullable, copy) NSURL *URL;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControl.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControl.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControl.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControl.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSPathControl.h
-     Application Kit
--    Copyright (c) 2005-2016, Apple Inc.
-+    Copyright (c) 2005-2017, Apple Inc.
-     All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControlItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControlItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControlItem.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControlItem.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSPathControlItem.h
-  Application Kit
-- Copyright (c) 2013-2016, Apple Inc.
-+ Copyright (c) 2013-2017, Apple Inc.
-  All rights reserved.
-  */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPersistentDocument.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPersistentDocument.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPersistentDocument.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPersistentDocument.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSPersistentDocument.h
- 	Application Kit
--	Copyright (c) 2004-2016, Apple Inc.
-+	Copyright (c) 2004-2017, Apple Inc.
- 	All rights reserved.
-  */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopUpButton.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopUpButton.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopUpButton.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopUpButton.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSPopUpButton.h
-         Application Kit
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopUpButtonCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopUpButtonCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopUpButtonCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopUpButtonCell.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSPopUpButtonCell.h
-         Application Kit
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopover.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopover.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopover.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopover.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSPopover.h
-     Application Kit
--    Copyright (c) 2010-2016, Apple Inc.
-+    Copyright (c) 2010-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -64,7 +64,7 @@
-     NSView *_positioningView;
-     NSViewController *_contentViewController;
-     NSWindow *_positioningWindow;
--    NSPopoverAppearance _appearance;
-+    NSInteger _appearance;
-     NSPopoverBehavior _behavior;
-     id _popoverPrivateData;
-     NSRectEdge _preferredEdge;
-@@ -120,6 +120,8 @@
- @property(nullable, weak) IBOutlet id <NSPopoverDelegate> delegate;
- 
- #if MAC_OS_X_VERSION_MIN_REQUIRED >= MAC_OS_X_VERSION_10_10
-+#pragma clang diagnostic push
-+#pragma clang diagnostic ignored "-Wavailability"
- 
- /*!
-  * The appearance of the popover. The popover's contentView will inherit this appearance. The default effective appearance is the NSAppearanceNameVibrantLight appearance.
-@@ -130,6 +132,7 @@
- 
- @property (readonly, strong) NSAppearance *effectiveAppearance NS_AVAILABLE_MAC(10_10);
- 
-+#pragma clang diagnostic pop
- #else
- 
- /*!
-@@ -195,13 +198,12 @@
-  */
- APPKIT_EXTERN NSString * const NSPopoverCloseReasonKey NS_AVAILABLE_MAC(10_7);
- 
--/* Specifies that the popover is being closed in a standard way; a possible value for NSPopoverCloseReasonKey.
-- */
--APPKIT_EXTERN NSString * const NSPopoverCloseReasonStandard NS_AVAILABLE_MAC(10_7);
--
--/* Specifies that the popover has been closed because it is being detached to a window; a possible value for NSPopoverCloseReasonKey.
-- */
--APPKIT_EXTERN NSString * const NSPopoverCloseReasonDetachToWindow NS_AVAILABLE_MAC(10_7);
-+/* Possible values for NSPopoverCloseReasonKey */
-+typedef NSString * NSPopoverCloseReasonValue NS_STRING_ENUM;
-+/* the popover is being closed in a standard way */
-+APPKIT_EXTERN NSPopoverCloseReasonValue const NSPopoverCloseReasonStandard NS_AVAILABLE_MAC(10_7);
-+/* The popover has been closed because it is being detached to a window */
-+APPKIT_EXTERN NSPopoverCloseReasonValue const NSPopoverCloseReasonDetachToWindow NS_AVAILABLE_MAC(10_7);
- 
- /*  Sent before the popover is shown. 
-  */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopoverTouchBarItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopoverTouchBarItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopoverTouchBarItem.h	2016-11-18 16:36:10.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopoverTouchBarItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSPopoverTouchBarItem.h
-  Application Kit
-- Copyright (c) 2015-2016, Apple Inc.
-+ Copyright (c) 2015-2017, Apple Inc.
-  All rights reserved.
- */
- 
-@@ -34,7 +34,7 @@
- }
- 
- /*
--    The touch bar displayed when this item is "popped." By default this is an empty touch bar that cannot be customized. This property is archived.
-+    The NSTouchBar displayed when this item is "popped." By default this is an empty bar that cannot be customized. This property is archived.
- */
- @property (strong) NSTouchBar *popoverTouchBar;
- 
-@@ -44,7 +44,7 @@
- @property (readwrite, copy, null_resettable) NSString *customizationLabel;
- 
- /*
--    The view displayed when the item is in its hosted touch bar. By default, this is an NSButton whose target is this popover item, whose action is showPopover:, and whose image and title are bound to this item's collapsedRepresentationImage and collapsedRepresentationLabel respectively. This property is archived.
-+    The view displayed when the item is in its hosted NSTouchBar. By default, this is an NSButton whose target is this popover item, whose action is showPopover:, and whose image and title are bound to this item's collapsedRepresentationImage and collapsedRepresentationLabel respectively. This property is archived.
- */
- @property (strong) __kindof NSView *collapsedRepresentation;
- 
-@@ -59,7 +59,7 @@
- @property (strong) NSString *collapsedRepresentationLabel;
- 
- /*
--    A touchbar to be used exclusively for press-and-hold popovers. This touch bar can be the same as the one used for "popoverTouchBar" property, but does not have to be. When non-nil this touch bar will be displayed while the user holds their finger down on the collapsed representation and released when the user raises their finger. This tracking behavior is automatic, but popovers with custom collapsed representations will still need to send -showPopover: to start tracking.
-+    An NSTouchBar to be used exclusively for press-and-hold popovers. This NSTouchBar can be the same as the one used for "popoverTouchBar" property, but does not have to be. When non-nil this NSTouchBar will be displayed while the user holds their finger down on the collapsed representation and released when the user raises their finger. This tracking behavior is automatic, but popovers with custom collapsed representations will still need to send -showPopover: to start tracking.
- 
-     This property is archived.
- */
-@@ -71,12 +71,12 @@
- @property BOOL showsCloseButton;
- 
- /*
--    Replaces the main touch bar with this item's popover touch bar. If this item is not visible, this method will have no effect. If this item ceases to be visible, the popover touch bar will automatically be ordered out.
-+    Replaces the main NSTouchBar with this item's popover NSTouchBar. If this item is not visible, this method will have no effect. If this item ceases to be visible, the popover NSTouchBar will automatically be ordered out.
- */
- - (void)showPopover:(nullable id)sender;
- 
- /*
--    This method will restore the previously visible main touch bar. This method can be invoked explicitly to order out a popover if interacting with an item inside it should close it.
-+    This method will restore the previously visible main NSTouchBar. This method can be invoked explicitly to order out a popover if interacting with an item inside it should close it.
- */
- - (void)dismissPopover:(nullable id)sender;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPredicateEditor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPredicateEditor.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPredicateEditor.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPredicateEditor.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSPredicateEditor.h
- 	Application Kit
--	Copyright (c) 2006-2016, Apple Inc.
-+	Copyright (c) 2006-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPredicateEditorRowTemplate.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPredicateEditorRowTemplate.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPredicateEditorRowTemplate.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPredicateEditorRowTemplate.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSPredicateEditorRowTemplate.h
- 	Application Kit
--	Copyright (c) 2006-2016, Apple Inc.
-+	Copyright (c) 2006-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPressGestureRecognizer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPressGestureRecognizer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPressGestureRecognizer.h	2016-11-28 23:51:08.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPressGestureRecognizer.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSPressGestureRecognizer.h
-     Application Kit
--    Copyright (c) 2013-2016, Apple Inc.
-+    Copyright (c) 2013-2017, Apple Inc.
-     All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPressureConfiguration.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPressureConfiguration.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPressureConfiguration.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPressureConfiguration.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSPressureConfiguration.h
-     Application Kit
--    Copyright (c) 2013-2016, Apple Inc.
-+    Copyright (c) 2013-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintInfo.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintInfo.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintInfo.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintInfo.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSPrintInfo.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -10,6 +10,8 @@
- #import <Foundation/NSDictionary.h>
- #import <AppKit/AppKitDefines.h>
- 
-+#import <AppKit/NSPrinter.h>
-+
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSPDFInfo, NSPrinter;
-@@ -29,54 +31,62 @@
-     NSClipPagination = 2
- };
- 
--/* Valid values for the NSPrintJobDisposition attribute.
--*/
--APPKIT_EXTERN NSString * const NSPrintSpoolJob;
--APPKIT_EXTERN NSString * const NSPrintPreviewJob;
--APPKIT_EXTERN NSString * const NSPrintSaveJob;
--APPKIT_EXTERN NSString * const NSPrintCancelJob;
-+
-+typedef NSString * NSPrintInfoAttributeKey NS_EXTENSIBLE_STRING_ENUM;
- 
- /* Keys for page setup attributes that are recognized by NSPrintInfo.
- */
--APPKIT_EXTERN NSString * const NSPrintPaperName; // an NSString
--APPKIT_EXTERN NSString * const NSPrintPaperSize; // an NSValue containing an NSSize, in points
--APPKIT_EXTERN NSString * const NSPrintOrientation; // an NSNumber containing NSPaperOrientationPortrait or NSPaperOrientationLandscape
--APPKIT_EXTERN NSString * const NSPrintScalingFactor; // an NSNumber containing a floating-point percentage
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintPaperName; // an NSString
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintPaperSize; // an NSValue containing an NSSize, in points
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintOrientation; // an NSNumber containing NSPaperOrientationPortrait or NSPaperOrientationLandscape
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintScalingFactor; // an NSNumber containing a floating-point percentage
- 
- /* Keys for pagination attributes that are recognized by NSPrintInfo.
- */
--APPKIT_EXTERN NSString * const NSPrintLeftMargin; // an NSNumber containing a measurement in floating-point points
--APPKIT_EXTERN NSString * const NSPrintRightMargin; // an NSNumber containing a measurement in floating-point points
--APPKIT_EXTERN NSString * const NSPrintTopMargin; // an NSNumber containing a measurement in floating-point points
--APPKIT_EXTERN NSString * const NSPrintBottomMargin; // an NSNumber containing a measurement in floating-point points
--APPKIT_EXTERN NSString * const NSPrintHorizontallyCentered; // an NSNumber containing a boolean value
--APPKIT_EXTERN NSString * const NSPrintVerticallyCentered; // an NSNumber containing a boolean value
--APPKIT_EXTERN NSString * const NSPrintHorizontalPagination; // an NSNumber containing NSAutoPagination, NSFitPagination, or NSClipPagination
--APPKIT_EXTERN NSString * const NSPrintVerticalPagination; // an NSNumber containing NSAutoPagination, NSFitPagination, or NSClipPagination
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintLeftMargin; // an NSNumber containing a measurement in floating-point points
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintRightMargin; // an NSNumber containing a measurement in floating-point points
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintTopMargin; // an NSNumber containing a measurement in floating-point points
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintBottomMargin; // an NSNumber containing a measurement in floating-point points
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintHorizontallyCentered; // an NSNumber containing a boolean value
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintVerticallyCentered; // an NSNumber containing a boolean value
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintHorizontalPagination; // an NSNumber containing NSAutoPagination, NSFitPagination, or NSClipPagination
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintVerticalPagination; // an NSNumber containing NSAutoPagination, NSFitPagination, or NSClipPagination
- 
- /* Keys for print job attributes that are recognized by NSPrintInfo.
- */
--APPKIT_EXTERN NSString * const NSPrintPrinter;	// an NSPrinter
--APPKIT_EXTERN NSString * const NSPrintCopies; // an NSNumber containing the number of copies of the print job to be printed
--APPKIT_EXTERN NSString * const NSPrintAllPages; // an NSNumber containing a boolean value
--APPKIT_EXTERN NSString * const NSPrintFirstPage; // an NSNumber containing the one-based index of the first job in the page to print
--APPKIT_EXTERN NSString * const NSPrintLastPage; // an NSNumber containing the one-based index of the last job in the page to print
--APPKIT_EXTERN NSString * const NSPrintMustCollate; // an NSNumber containing a boolean value
--APPKIT_EXTERN NSString * const NSPrintReversePageOrder; // an NSNumber containing a boolean value
--APPKIT_EXTERN NSString * const NSPrintJobDisposition; // an NSString equal to NSPrintSpoolJob, NSPrintPreviewJob, NSPrintSaveJob, or NSPrintCancelJob
--APPKIT_EXTERN NSString * const NSPrintPagesAcross; // an NSNumber containing the number of logical pages to be placed across a physical sheet
--APPKIT_EXTERN NSString * const NSPrintPagesDown; // an NSNumber containing the number of logical pages to be placed down a physical sheet
--APPKIT_EXTERN NSString * const NSPrintTime; // an NSDate containing the time at which printing should begin
--APPKIT_EXTERN NSString * const NSPrintDetailedErrorReporting; // an NSNumber containing a boolean value
--APPKIT_EXTERN NSString * const NSPrintFaxNumber; // an NSString containing a fax number
--APPKIT_EXTERN NSString * const NSPrintPrinterName; // an NSString containing the name of a printer
--APPKIT_EXTERN NSString * const NSPrintSelectionOnly NS_AVAILABLE_MAC(10_6); // an NSNumber containing a boolean value
--APPKIT_EXTERN NSString * const NSPrintJobSavingURL NS_AVAILABLE_MAC(10_6); // an NSURL containing the location to which the job file will be saved, for NSPrintSaveJob
--APPKIT_EXTERN NSString * const NSPrintJobSavingFileNameExtensionHidden NS_AVAILABLE_MAC(10_6); // A boolean NSNumber for whether the job file's name extension should be hidden, for NSPrintSaveJob
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintPrinter;	// an NSPrinter
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintCopies; // an NSNumber containing the number of copies of the print job to be printed
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintAllPages; // an NSNumber containing a boolean value
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintFirstPage; // an NSNumber containing the one-based index of the first job in the page to print
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintLastPage; // an NSNumber containing the one-based index of the last job in the page to print
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintMustCollate; // an NSNumber containing a boolean value
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintReversePageOrder; // an NSNumber containing a boolean value
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintJobDisposition; // an NSPrintJobDispositionValue equal to NSPrintSpoolJob, NSPrintPreviewJob, NSPrintSaveJob, or NSPrintCancelJob
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintPagesAcross; // an NSNumber containing the number of logical pages to be placed across a physical sheet
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintPagesDown; // an NSNumber containing the number of logical pages to be placed down a physical sheet
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintTime; // an NSDate containing the time at which printing should begin
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintDetailedErrorReporting; // an NSNumber containing a boolean value
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintFaxNumber; // an NSString containing a fax number
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintPrinterName; // an NSString containing the name of a printer
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintSelectionOnly NS_AVAILABLE_MAC(10_6); // an NSNumber containing a boolean value
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintJobSavingURL NS_AVAILABLE_MAC(10_6); // an NSURL containing the location to which the job file will be saved, for NSPrintSaveJob
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintJobSavingFileNameExtensionHidden NS_AVAILABLE_MAC(10_6); // A boolean NSNumber for whether the job file's name extension should be hidden, for NSPrintSaveJob
- 
- /* Keys for page adornment attributes that are recognized by NSPrintInfo.
- */
--APPKIT_EXTERN NSString * const NSPrintHeaderAndFooter; // a boolean NSNumber for whether the results of -[NSView pageHeader] and -[NSView pageFooter] should be drawn on pages
-+APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintHeaderAndFooter; // a boolean NSNumber for whether the results of -[NSView pageHeader] and -[NSView pageFooter] should be drawn on pages
-+
-+
-+/* Valid values for the NSPrintJobDisposition attribute.
-+ */
-+typedef NSString * NSPrintJobDispositionValue NS_STRING_ENUM;
-+APPKIT_EXTERN NSPrintJobDispositionValue const NSPrintSpoolJob;
-+APPKIT_EXTERN NSPrintJobDispositionValue const NSPrintPreviewJob;
-+APPKIT_EXTERN NSPrintJobDispositionValue const NSPrintSaveJob;
-+APPKIT_EXTERN NSPrintJobDispositionValue const NSPrintCancelJob;
-+
-+
-+typedef NSString *NSPrintInfoSettingKey NS_EXTENSIBLE_STRING_ENUM;
- 
- @interface NSPrintInfo : NSObject<NSCopying, NSCoding> {
-     @private
-@@ -86,22 +96,21 @@
+
+@ -86,22 +96,21 @@
  
  /* Set or get the "shared" instance of NSPrintInfo. The shared print info object is the one that is used automatically by -[NSPageLayout runModal] and +[NSPrintOperation printOperationWithView:].
  */
 -+ (void)setSharedPrintInfo:(NSPrintInfo *)printInfo;
--+ (NSPrintInfo *)sharedPrintInfo;
-+@property (class, strong) NSPrintInfo *sharedPrintInfo;
  
- /* Given a dictionary that contains attribute entries, initialize. Attributes that are recognized by the NSPrintInfo class will be silently validated in the context of the printer selected by the attributes dictionary, or the default printer if the attributes dictionary selects no printer. Attributes that are not recognized by the NSPrintInfo class will be preserved, and returned in the dictionary returned by the -dictionary method, but otherwise ignored. This is the designated initializer for this class.
- */
--- (instancetype)initWithDictionary:(NSDictionary<NSString *, id> *)attributes NS_DESIGNATED_INITIALIZER;
-+- (instancetype)initWithDictionary:(NSDictionary<NSPrintInfoAttributeKey, id> *)attributes NS_DESIGNATED_INITIALIZER;
- - (instancetype)initWithCoder:(NSCoder *)inDecoder NS_DESIGNATED_INITIALIZER;
- - (instancetype)init; // Convience method that calls through to initWithDictionary:nil
- 
- /* Return a dictionary that contains attribute entries. This dictionary may contain attributes that were not specified in the dictionary originally passed to this object by -initWithDictionary. Changes to this dictionary will be reflected in the values returned by subsequent invocations of other of this class' methods.
- */
--- (NSMutableDictionary<NSString *, id> *)dictionary;
-+- (NSMutableDictionary<NSPrintInfoAttributeKey, id> *)dictionary;
- 
- /* Set or get the values of the paper attributes.  Because an NSPrintInfo's paper name, paper size, and orientation attributes must be kept consistent, invocation of any of the setting methods in this group may affect the values returned by subsequent invocations of any of the getting methods in this group.  For example, paper name and paper size must always agree, and the value returned by -paperSize always takes orientation into account.
- */
--@property (nullable, copy) NSString *paperName;
-+@property (nullable, copy) NSPrinterPaperName paperName;
- @property NSSize paperSize;
- @property NSPaperOrientation orientation;
- @property CGFloat scalingFactor NS_AVAILABLE_MAC(10_6);
-@@ -119,7 +128,7 @@
- 
- /* Set or get the value of the job disposition attribute.
- */
--@property (copy) NSString *jobDisposition;
-+@property (copy) NSPrintJobDispositionValue jobDisposition;
- 
- /* Set or get the destination printer specified by this object.
- */
 @@ -143,12 +152,12 @@
  
  /* Return the default printer, if one has been selected by the user, nil otherwise.
@@ -7321,136 +2314,22 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -+ (nullable NSPrinter *)defaultPrinter;
 +@property (class, readonly, nullable, strong) NSPrinter *defaultPrinter;
  
- 
- /* The print info's print settings. You can put values in this dictionary to store them in any preset that the user creates while editing this print info with a print panel. Such values must be property list objects. This class is key-value coding (KVC) and key-value observing (KVO) compliant for "printSettings" so you can often bind controls in print panel accessory views directly to entries in this dictionary. You can also use this dictionary to get values that have been set by other parts of the printing system, like a printer driver's print dialog extension (the same sort of values that are returned by the Carbon Printing Manager's PMPrintSettingsGetValue() function). Other parts of the printing system often use key strings like "com.apple.print.PrintSettings.PMColorSyncProfileID" but dots like those in key strings wouldn't work well with KVC, so those dots are replaced with underscores in keys that appear in this dictionary, as in "com_apple_print_PrintSettings_PMColorSyncProfileID". You should use the same convention when adding entries to this dictionary.
- */
--@property (readonly, strong) NSMutableDictionary<NSString *, id> *printSettings NS_AVAILABLE_MAC(10_5);
-+@property (readonly, strong) NSMutableDictionary<NSPrintInfoSettingKey, id> *printSettings NS_AVAILABLE_MAC(10_5);
- 
- /* Return a Printing Manager PMPrintSession, PMPageFormat, or PMPrintSettings object, respectively. The returned object is always consistent with the state of the NSPrintInfo at the moment the method is invoked, but isn't necessarily updated immediately if other NSPrintInfo methods like -setPaperSize: and -setPaperOrientation: are invoked. The returned object will always be valid (in the Printing Manager sense). If you set any values in the returned PMPageFormat or PMPrintSettings you should afterward invoke -updateFromPMPageFormat or -updateFromPMPrintSettings, respectively. You don't also have to call PMSessionValidatePageFormat() or PMSessionValidatePrintSettings() if you do that. You should not call PMRelease() for the returned object, except of course to balance any calls of PMRetain() you do.
- */
-@@ -181,7 +190,7 @@
- 
- /* A method that was deprecated in Mac OS 10.2. NSPrintInfo's implementation of this method recognizes only a small fixed set of paper names, and does not take the details of any particular printer into account. You should use -[NSPrinter pageSizeForPaper:] instead.
- */
--+ (NSSize)sizeForPaperName:(nullable NSString *)name NS_DEPRECATED_MAC(10_0, 10_2);
-++ (NSSize)sizeForPaperName:(nullable NSPrinterPaperName)name NS_DEPRECATED_MAC(10_0, 10_2);
- 
- @end
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintOperation.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintOperation.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintOperation.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintOperation.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSPrintOperation.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -56,8 +56,7 @@
- 
+
  /* The current print operation for this thread. If this is nil, there is no current operation for the current thread.
  */
 -+ (nullable NSPrintOperation *)currentOperation;
 -+ (void)setCurrentOperation:(nullable NSPrintOperation *)operation;
 +@property (class, nullable, strong) NSPrintOperation *currentOperation;
  
- /* Return YES if the operation for copying to PDF or EPS, NO if it's for printing.
- */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintPanel.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintPanel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintPanel.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintPanel.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSPrintPanel.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
+
  
-@@ -10,6 +10,7 @@
- #import <Foundation/NSArray.h>
- #import <Foundation/NSDictionary.h>
- #import <Foundation/NSSet.h>
-+#import <AppKit/NSHelpManager.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -43,20 +44,22 @@
- 
- /* Valid values for passing into -[NSPrintPanel setJobStyleHint:].
- */
--APPKIT_EXTERN NSString * const NSPrintPhotoJobStyleHint;
--APPKIT_EXTERN NSString * const NSPrintAllPresetsJobStyleHint NS_AVAILABLE_MAC(10_6);
--APPKIT_EXTERN NSString * const NSPrintNoPresetsJobStyleHint NS_AVAILABLE_MAC(10_6);
-+typedef NSString * NSPrintPanelJobStyleHint NS_STRING_ENUM;
-+APPKIT_EXTERN NSPrintPanelJobStyleHint const NSPrintPhotoJobStyleHint;
-+APPKIT_EXTERN NSPrintPanelJobStyleHint const NSPrintAllPresetsJobStyleHint NS_AVAILABLE_MAC(10_6);
-+APPKIT_EXTERN NSPrintPanelJobStyleHint const NSPrintNoPresetsJobStyleHint NS_AVAILABLE_MAC(10_6);
- 
- /* The keys of the entries that must be in the dictionaries returned by NSPrintPanelAccessorizing's -localizedSummaryItems method.
- */
--APPKIT_EXTERN NSString * const NSPrintPanelAccessorySummaryItemNameKey NS_AVAILABLE_MAC(10_5);
--APPKIT_EXTERN NSString * const NSPrintPanelAccessorySummaryItemDescriptionKey NS_AVAILABLE_MAC(10_5);
-+typedef NSString * NSPrintPanelAccessorySummaryKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSPrintPanelAccessorySummaryKey const NSPrintPanelAccessorySummaryItemNameKey NS_AVAILABLE_MAC(10_5);
-+APPKIT_EXTERN NSPrintPanelAccessorySummaryKey const NSPrintPanelAccessorySummaryItemDescriptionKey NS_AVAILABLE_MAC(10_5);
- 
- @protocol NSPrintPanelAccessorizing
- 
- /* Return the text that summarizes the settings that the user has chosen using this print panel accessory view and that should appear in the summary pane of the print panel. It must be an array of dictionaries (not nil), each of which has an NSPrintPanelAccessorySummaryItemNameKey entry and an NSPrintPanelAccessorySummaryItemDescriptionKey entry whose values are strings. A print panel accessory view must be KVO-compliant for "localizedSummaryItems" because NSPrintPanel observes it to keep what it displays in its Summary view up to date. (In Mac OS 10.5 there is no way for the user to see your accessory view and the Summary view at the same time, but that might not always be true in the future.)
- */
--- (NSArray<NSDictionary<NSString *, NSString *> *> *)localizedSummaryItems;
-+- (NSArray<NSDictionary<NSPrintPanelAccessorySummaryKey, NSString *> *> *)localizedSummaryItems;
- 
- @optional
- 
-@@ -111,12 +114,12 @@
- 
- /* The HTML help anchor for the print panel. You can override the standard anchor of the print panel's help button.
- */
--@property (nullable, copy) NSString *helpAnchor NS_AVAILABLE_MAC(10_5);
-+@property (nullable, copy) NSHelpAnchorName helpAnchor NS_AVAILABLE_MAC(10_5);
- 
- 
- 
- // Set or get a string that provides a hint about the type of print job in which this print panel is being used. This controls the set of items that appear in the Presets menu. The string must be one of the job style hint strings declared above, or nil to show general presets.
--@property (nullable, copy) NSString *jobStyleHint;
-+@property (nullable, copy) NSPrintPanelJobStyleHint jobStyleHint;
- 
- 
- /* Present a print panel to the user, document-modally. When the user has dismissed it, send the message selected by didEndSelector to the delegate, with the contextInfo as the last argument. The method selected by didEndSelector must have the same signature as:
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSPrinter.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -9,6 +9,7 @@
- #import <Foundation/NSObject.h>
- #import <Foundation/NSArray.h>
- #import <Foundation/NSDictionary.h>
-+#import <AppKit/NSGraphics.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -22,6 +23,9 @@
-     NSPrinterTableError = 2
- };
- 
-+typedef NSString * NSPrinterTypeName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSPrinterPaperName NS_EXTENSIBLE_STRING_ENUM;
-+
+
  @interface NSPrinter: NSObject<NSCopying, NSCoding> {
      @private
      NSString *_printerName;
@@ -7468,50 +2347,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* Given a human-readable printer name of the sort that appears in a Print panel's "Printer:" popup menu, return an instance of NSPrinter if the named printer is available, nil otherwise.
  */
-@@ -51,7 +55,7 @@
- 
- /* Given a string of the sort returned by +printerTypes:, return the first printer whose description matches, or nil if no available printer matches.
- */
--+ (nullable NSPrinter *)printerWithType:(NSString *)type;
-++ (nullable NSPrinter *)printerWithType:(NSPrinterTypeName)type;
- 
- /* Return the printer's human-readable name, or an empty string for failure.
- */
-@@ -59,7 +63,7 @@
- 
- /* Return a human-readable description of the printer's make and model, or an empty string for failure.
- */
--@property (readonly, copy) NSString *type;
-+@property (readonly, copy) NSPrinterTypeName type;
- 
- /* Return the PostScript language level of the printer if it is a PostScript printer, or 0 if it is not a PostScript printer or for failure.
- */
-@@ -67,11 +71,11 @@
- 
- /* Given a valid paper name, return the corresponding paper size in points, or NSZeroSize for failure.
- */
--- (NSSize)pageSizeForPaper:(NSString *)paperName;
-+- (NSSize)pageSizeForPaper:(NSPrinterPaperName)paperName;
- 
- /* Return a dictionary that describes the printing device using entries keyed by the NSDevice... strings declared in NSGraphics.h. The only entry that is guaranteed to exist in the returned dictionary is NSDeviceIsPrinter.
- */
--@property (readonly, copy) NSDictionary<NSString *, id> *deviceDescription;
-+@property (readonly, copy) NSDictionary<NSDeviceDescriptionKey, id> *deviceDescription;
- 
- @end
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSProgressIndicator.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSProgressIndicator.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSProgressIndicator.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSProgressIndicator.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSProgressIndicator.h
-         Application Kit
--        Copyright (c) 1997-2016, Apple Inc.
-+        Copyright (c) 1997-2017, Apple Inc.
-         All rights reserved.
- */
- 
+
 @@ -11,59 +11,26 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -7543,104 +2383,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +    NSProgressIndicatorStyleSpinning = 1
  };
  
--//================================================================================
--//	NSProgressIndicator interface
--//
--@interface NSProgressIndicator : NSView <NSAccessibilityProgressIndicator>
--{
-+@interface NSProgressIndicator : NSView <NSAccessibilityProgressIndicator> {
- @private
--    /* Persistent properties */
--    BOOL		_isBezeled;		// has or not a 3D bezel around the progress indicator (invariant)
--    BOOL		_isIndeterminate;	// YES by default
-+    BOOL		_isBezeled;
-+    BOOL		_isIndeterminate;
-     BOOL		_threadedAnimation;
--    
--    double		_minimum;		// 0 by default
--    double		_maximum;		// 100 by default
--    
--    /* Non-persistent properties */
--    double		_value;			// _minimum by default
--    
-+    double		_minimum;
-+    double		_maximum;
-+    double		_value;
-     unsigned int        _animationIndex;
--    NSTimeInterval	_animationDelay;	// 5/60 of a seconds by default
--
-+    NSTimeInterval	_animationDelay;
-     id			_timer;
--
-     CGFloat     _drawingWidth;
--
-     id		_roundColor;
-     id          _reserved __unused;
--
--    volatile struct __progressIndicatorFlags {
-+    struct __progressIndicatorFlags {
-         unsigned int isSpinning:1;
-         unsigned int isVector:1;
-         unsigned int isLocked:1;
-@@ -81,14 +48,12 @@
-         unsigned int _isDetaching:1;
-         unsigned int RESERVED:7;
-     } _progressIndicatorFlags;
--
--    /* For future use */
-     id _NSProgressIndicatorReserved1 __unused;
- }
- 
--	/* Options */
-+#pragma mark Options
- 
--@property (getter=isIndeterminate) BOOL indeterminate;				
-+@property (getter=isIndeterminate) BOOL indeterminate;
- 
- @property (getter=isBezeled) BOOL bezeled;
- 
-@@ -96,33 +61,52 @@
- 
- @property NSControlSize controlSize;
- 
--	/* Determinate progress indicator */
-+#pragma mark Determinate progress indicator
- 
- @property double doubleValue;
- 
--- (void)incrementBy:(double)delta;			// equivalent to [self setDoubleValue:[self doubleValue] + delta]
-+/* Equivalent to [self setDoubleValue:[self doubleValue] + delta].
-+ */
-+- (void)incrementBy:(double)delta;
- 
- @property double minValue;
- @property double maxValue;
- 
--/* Indeterminate progress indicator */
-+#pragma mark Indeterminate progress indicator
- 
--@property BOOL usesThreadedAnimation;				// returns YES if the PI uses a thread instead of a timer (default in NO)
-+/* YES if the NSProgressIndicator uses a thread instead of a timer (defaults to NO).
-+ */
-+@property BOOL usesThreadedAnimation;
- 
- - (void)startAnimation:(nullable id)sender;
- - (void)stopAnimation:(nullable id)sender;
- 
--
- @property NSProgressIndicatorStyle style;
- 
--// For the spinning style, it will size the spinning arrows to their default size.  
--// For the bar style, the height will be set to the recommended height. 
--- (void) sizeToFit;
-+/* For the spinning style, it will size the spinning arrows to their default size. For the bar style, the height will be set to the recommended height.
-+ */
-+- (void)sizeToFit;
- 
- @property (getter=isDisplayedWhenStopped) BOOL displayedWhenStopped;
- 
- @end
- 
 +#pragma mark Deprecated declarations
 +
 +/* These constants do not accurately represent the geometry of NSProgressIndicator.  Use `controlSize` and `sizeToFit` instead.  These declarations will be formally marked deprecated in a future release.
@@ -7660,74 +2402,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface NSProgressIndicator (NSProgressIndicatorDeprecated)
  - (NSTimeInterval)animationDelay NS_DEPRECATED_MAC(10_0, 10_6);
  - (void)setAnimationDelay:(NSTimeInterval)delay NS_DEPRECATED_MAC(10_0, 10_6);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSQuickDrawView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSQuickDrawView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSQuickDrawView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSQuickDrawView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSQuickDrawView.h
-         Application Kit
--        Copyright (c) 1999-2016, Apple Inc.
-+        Copyright (c) 1999-2017, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSResponder.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSResponder.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSResponder.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSResponder.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSResponder.h
-         Application Kit
--        Copyright (c) 1994-2016, Apple Inc.
-+        Copyright (c) 1994-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -9,6 +9,7 @@
- #import <Foundation/NSArray.h>
- #import <AppKit/NSEvent.h>
- #import <AppKit/NSAccessibilityProtocols.h>
-+#import <AppKit/NSPasteboard.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -26,7 +27,7 @@
- @property (nullable, assign) NSResponder *nextResponder;
- - (BOOL)tryToPerform:(SEL)action with:(nullable id)object;
- - (BOOL)performKeyEquivalent:(NSEvent *)event;
--- (nullable id)validRequestorForSendType:(NSString *)sendType returnType:(NSString *)returnType;
-+- (nullable id)validRequestorForSendType:(nullable NSPasteboardType)sendType returnType:(nullable NSPasteboardType)returnType;
- - (void)mouseDown:(NSEvent *)event;
- - (void)rightMouseDown:(NSEvent *)event;
- - (void)otherMouseDown:(NSEvent *)event;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRotationGestureRecognizer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRotationGestureRecognizer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRotationGestureRecognizer.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRotationGestureRecognizer.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSRotationGestureRecognizer.h
-     Application Kit
--    Copyright (c) 2013-2016, Apple Inc.
-+    Copyright (c) 2013-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSRuleEditor.h
- 	Application Kit
--	Copyright (c) 2006-2016, Apple Inc.
-+	Copyright (c) 2006-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -41,6 +41,16 @@
- @class NSIndexSet, NSView, NSPredicate, NSString, NSViewAnimation;
- @protocol NSRuleEditorDelegate;
+
  
 +/* The following strings are to be used as keys to the dictionary returned from the optional method ruleEditor: predicatePartsForCriterion: withDisplayValue: inRow: .  In order to construct a valid predicate, the union of the dictionaries for each item in the row must contain the required parts as described below: */
 +typedef NSString * NSRuleEditorPredicatePartKey NS_STRING_ENUM;
@@ -7789,17 +2468,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-         NSRulerMarker.h
-         Application Kit
--        Copyright (c) 1994-2016, Apple Inc.
-+        Copyright (c) 1994-2017, Apple Inc.
-         All rights reserved.
- */
- 
-@@ -42,7 +42,7 @@
- 
  /* Returns the ruler.
   */
 -@property (readonly, assign) NSRulerView *ruler;
@@ -7810,20 +2478,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h	2017-03-03 20:14:11.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSRulerView.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
 @@ -12,15 +12,20 @@
  
  @class NSScrollView, NSRulerMarker;
  
--/* Values for NSRulerOrientation */
  typedef NS_ENUM(NSUInteger, NSRulerOrientation) {
      NSHorizontalRuler,
      NSVerticalRuler
@@ -7834,62 +2493,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +APPKIT_EXTERN NSRulerViewUnitName const NSRulerViewUnitCentimeters NS_AVAILABLE_MAC(10_13);
 +APPKIT_EXTERN NSRulerViewUnitName const NSRulerViewUnitPoints NS_AVAILABLE_MAC(10_13);
 +APPKIT_EXTERN NSRulerViewUnitName const NSRulerViewUnitPicas NS_AVAILABLE_MAC(10_13);
-+
- @interface NSRulerView : NSView {
- @private
--    NSScrollView *_scrollView;
-+    __weak NSScrollView *_scrollView;
-     NSRulerOrientation _orientation;
- 
-     NSString *_units;
-@@ -30,7 +35,7 @@
-     CGFloat _thicknessForMarkers;
-     CGFloat _thicknessForAccessoryView;
- 
--    NSView *_clientView;
-+    __weak NSView *_clientView;
-     NSMutableArray *_markers;
-     NSView *_accessoryView;
- 
-@@ -49,7 +54,7 @@
- 
- /************************* Registering new units *************************/
- 
--+ (void)registerUnitWithName:(NSString *)unitName abbreviation:(NSString *)abbreviation unitToPointsConversionFactor:(CGFloat)conversionFactor stepUpCycle:(NSArray<NSNumber *> *)stepUpCycle stepDownCycle:(NSArray<NSNumber *> *)stepDownCycle;
-++ (void)registerUnitWithName:(NSRulerViewUnitName)unitName abbreviation:(NSString *)abbreviation unitToPointsConversionFactor:(CGFloat)conversionFactor stepUpCycle:(NSArray<NSNumber *> *)stepUpCycle stepDownCycle:(NSArray<NSNumber *> *)stepDownCycle;
- 
- /**************************** Initialization ****************************/
- 
-@@ -86,7 +91,7 @@
- 
- /**************************** Rule configuration ****************************/
- 
--@property (copy) NSString *measurementUnits;
-+@property (copy) NSRulerViewUnitName measurementUnits;
-     // The units of the ruler start out with the user's preferred measurement.  They can be changed if desired.  The units set must be registered with the ruler factory.  By default Inches, Centimeters, Picas, and Points are supported.
- 
- @property CGFloat originOffset;
-@@ -161,7 +166,7 @@
- - (void)rulerView:(NSRulerView *)ruler willSetClientView:(NSView *)newClient;
-     // This is sent to the existing client before it is replaced by the new client.  The existing client can catch this to clean up any cached state it keeps while it is the client of a ruler.
- 
--// This additional mapping allows mapping between location and point for clients with rotated coordinate system (i.e. vertical text view)
-+// This additional mapping allows mapping between location and point for clients with rotated coordinate system (e.g. vertical text view)
- - (CGFloat)rulerView:(NSRulerView *)ruler locationForPoint:(NSPoint)point NS_AVAILABLE_MAC(10_7);
- - (NSPoint)rulerView:(NSRulerView *)ruler pointForLocation:(CGFloat)point NS_AVAILABLE_MAC(10_7);
- @end
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSRunningApplication.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
+
 @@ -149,7 +149,7 @@
  + (nullable instancetype)runningApplicationWithProcessIdentifier:(pid_t)pid;
  
@@ -7902,15 +2510,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSavePanel.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSavePanel.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSavePanel.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSavePanel.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSSavePanel.h
-     Application Kit
--    Copyright (c) 1994-2016, Apple Inc.
-+    Copyright (c) 1994-2017, Apple Inc.
-     All rights reserved.
- */
- 
+
 @@ -17,8 +17,8 @@
  /* Return codes from the open/save panel.
  */
@@ -7922,70 +2522,13 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  };
  
  typedef struct __SPFlags {
-@@ -73,8 +73,8 @@
-     IBOutlet NSView       *_directoryPopUpContainer;
-     IBOutlet NSControl    *_directoryPopUp;
-     IBOutlet NSTextField  *_directoryPopUpLabel;
--    IBOutlet NSBox        *_navViewContainer;
--    IBOutlet NSBox        *_accessoryViewContainer;
-+    IBOutlet NSView       *_navViewContainer;
-+    IBOutlet NSView       *_accessoryViewContainer;
-     IBOutlet NSView       *_bottomControlsContainer;
-     IBOutlet NSButton     *_hideExtensionButton;
-     IBOutlet NSButton     *_newFolderButton;
-@@ -130,9 +130,15 @@
- */
- @property (nullable, strong) NSView *accessoryView;
- 
-+#pragma clang diagnostic push
-+#pragma clang diagnostic ignored "-Wincompatible-property-type"
-+
- /* Gets and sets the delegate.
- */
+
 -@property (nullable, assign) id<NSOpenSavePanelDelegate> delegate;
 +@property (nullable, weak) id<NSOpenSavePanelDelegate> delegate;
-+
-+#pragma clang diagnostic pop
-+
- 
- /*  NSSavePanel: Returns YES if the panel is expanded. Defaults to NO, and persists in the user defaults.
-     NSOpenPanel: Not used.
-@@ -204,17 +210,17 @@
- #pragma mark -
- #pragma mark Displaying/Showing
- 
--/* NSSavePanel/NSOpenPanel: Presents the panel as a sheet modal to 'window' and returns immediately. Desired properties of the panel should be properly setup before calling this method. The completion handler block will be called after the user has closed the panel, however, the open/save panel sheet may still be on screen. If you require the sheet to be offscreen (for example, to show an alert), first call [savePanel orderOut:nil] to close it. The passed in 'result' will be NSFileHandlingPanelOKButton==1 or NSFileHandlingPanelCancelButton==0.
-+/* NSSavePanel/NSOpenPanel: Presents the panel as a sheet modal to 'window' and returns immediately. Desired properties of the panel should be properly setup before calling this method. The completion handler block will be called after the user has closed the panel, however, the open/save panel sheet may still be on screen. If you require the sheet to be offscreen (for example, to show an alert), first call [savePanel orderOut:nil] to close it. The passed in 'result' will be NSModalResponseOK==1 or NSModalResponseCancel==0.
- */
--- (void)beginSheetModalForWindow:(NSWindow *)window completionHandler:(void (^)(NSInteger result))handler NS_AVAILABLE_MAC(10_6);
-+- (void)beginSheetModalForWindow:(NSWindow *)window completionHandler:(void (^)(NSModalResponse result))handler NS_AVAILABLE_MAC(10_6);
- 
--/* NSSavePanel/NSOpenPanel: Presents the panel as a modeless window and returns immediately. Desired properties of the panel should be properly setup before calling this method. The completion handler block will be called after the user has closed the panel. The passed in 'result' will be NSFileHandlingPanelOKButton==1 or NSFileHandlingPanelCancelButton==0.
-+/* NSSavePanel/NSOpenPanel: Presents the panel as a modeless window and returns immediately. Desired properties of the panel should be properly setup before calling this method. The completion handler block will be called after the user has closed the panel. The passed in 'result' will be NSModalResponseOK==1 or NSModalResponseCancel==0.
- */
--- (void)beginWithCompletionHandler:(void (^)(NSInteger result))handler NS_AVAILABLE_MAC(10_6);
-+- (void)beginWithCompletionHandler:(void (^)(NSModalResponse result))handler NS_AVAILABLE_MAC(10_6);
- 
--/* NSSavePanel/NSOpenPanel: Presents the panel as an application modal window. It returns only after the user has closed the panel. The return value is NSFileHandlingPanelOKButton==1 or NSFileHandlingPanelCancelButton==0.
-+/* NSSavePanel/NSOpenPanel: Presents the panel as an application modal window. It returns only after the user has closed the panel. The return value is NSModalResponseOK==1 or NSModalResponseCancel==0.
- */
--- (NSInteger)runModal;
-+- (NSModalResponse)runModal;
- 
- @end
  
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScreen.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScreen.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScreen.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScreen.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSScreen.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
 @@ -27,18 +27,18 @@
      id _auxiliaryStorage;
  }
@@ -7996,32 +2539,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +@property (class, readonly, copy) NSArray<NSScreen *> *screens;	/* All screens; first one is "zero" screen */
 +@property (class, readonly, nullable, strong) NSScreen *mainScreen;	/* Screen with key window */
 +@property (class, readonly, nullable, strong) NSScreen *deepestScreen;
- 
- /* screensHaveSeparateSpaces returns YES if each screen has its own set of spaces.  This is a system  setting and does not necessarily imply that there are multiple screens, nor that there are multiple spaces on any one screen 
- */
--+ (BOOL)screensHaveSeparateSpaces NS_AVAILABLE_MAC(10_9);
-+@property (class, readonly) BOOL screensHaveSeparateSpaces NS_AVAILABLE_MAC(10_9);
- 
- @property (readonly) NSWindowDepth depth;
- @property (readonly) NSRect frame;
- @property (readonly) NSRect visibleFrame;
--@property (readonly, copy) NSDictionary<NSString *, id> *deviceDescription;
-+@property (readonly, copy) NSDictionary<NSDeviceDescriptionKey, id> *deviceDescription;
- @property (nullable, readonly, strong) NSColorSpace *colorSpace NS_AVAILABLE_MAC(10_6);
- 
- @property (readonly) const NSWindowDepth *supportedWindowDepths NS_RETURNS_INNER_POINTER; /* 0 terminated */
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrollView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrollView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrollView.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrollView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSScrollView.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- #import <Foundation/NSDate.h>
+
 @@ -119,7 +119,7 @@
  
  @property (readonly) NSRect documentVisibleRect;
@@ -8044,24 +2566,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSScroller.h
- 	Application Kit
--	Copyright (c) 1994-2016, Apple Inc.
-+	Copyright (c) 1994-2017, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -107,7 +107,7 @@
- - It can deal with the fact that scroller arrows no longer exist, and -rectForPart: returns empty rects for them.
- - It can accommodate the potentially different size and layout metrics used by Overlay scrollers.
- */
--+ (BOOL)isCompatibleWithOverlayScrollers NS_AVAILABLE_MAC(10_7);
-+@property (class, readonly, getter=isCompatibleWithOverlayScrollers) BOOL compatibleWithOverlayScrollers NS_AVAILABLE_MAC(10_7);
- 
- /* Returns the with for scrollers of the receiving class, given the specified controlSize and scrollerStyle.  This method should be used in preference to +scrollerWidthForControlSize:, which assumes a scrollerStyle of NSScrollerStyleLegacy, and +scrollerWidth:, which assumes that and a controlSize of NSRegularControlSize.
- */
+
 @@ -123,7 +123,7 @@
  
  /* Returns the style of scrollers that applications should use wherever possible.  This value is determined by the Appearance preference panel's "Show scroll bars" setting for the current user, and -- when the user's prefernce is set to "Automatically based on input device" -- by the set of built-in and connected pointing devices and the user's scroll capability preference settings for them.  The preferredScrollerStyle will therefore change over time, and applications should be prepared to adapt their user interfaces to the new scroller style if needed.  In most cases, the updating is automatic: When the preferredScrollerStyle changes, AppKit notifies all NSScrollView instances, sending -setScrollerStyle: to each with the new style, which causees each NSScrollView to automatically re-tile (update its layout) to adapt to the new scroller style.  Some NSScrollView instances may refuse the new scroller style setting if they cannot accommodate it for compatibility reasons (presence of accessory views or legacy scroller subclasses prevent use of Overlay scrollers), but most instances will switch to the specified new preferredScrollerStyle.  Clients that wish to be notified of changes to +preferredScrollerStyle's return value can subscribe to NSPreferredScrollerStyleDidChangeNotification (declared below).
