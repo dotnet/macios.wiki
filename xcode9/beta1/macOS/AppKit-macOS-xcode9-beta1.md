@@ -2407,29 +2407,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h	2017-05-25 22:46:19.000000000 -0400
 
- 
-+/* The following strings are to be used as keys to the dictionary returned from the optional method ruleEditor: predicatePartsForCriterion: withDisplayValue: inRow: .  In order to construct a valid predicate, the union of the dictionaries for each item in the row must contain the required parts as described below: */
-+typedef NSString * NSRuleEditorPredicatePartKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateLeftExpression; /* The value of this key should be an NSExpression representing the left expression in the predicate; this value is required for a non-nil comparison predicate */
-+APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateRightExpression; /* The value of this key should be an NSExpression representing the right expression in the predicate; this value is required for a non-nil comparison predicate */
-+APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateComparisonModifier; /* NSNumber representing the NSComparisonPredicateModifier of the predicate; this value is optional and, if not specified, NSDirectPredicateModifier is assumed */
-+APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateOptions; /* NSNumber representing NSComparisonPredicateOptions; these are bitwise ORed together when constructing a predicate.  If none is specified, 0 (no options) is assumed. */
-+APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateOperatorType; /* NSNumber representing NSPredicateOperatorType; this value is required for a non-nil comparison predicate */
-+APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateCustomSelector; /* NSString representing a custom selector; if specified, this will override the operator type, options, and comparison modifier */
-+APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateCompoundType; /* NSNumber representing a NSCompoundPredicateType; if specified, the other keys are ignored and the predicate for the row will be an NSCompoundPredicate predicate, whose subpredicates are the predicates of the subrows of the given row. */
-+
- typedef NS_ENUM(NSUInteger, NSRuleEditorNestingMode) {
-     NSRuleEditorNestingModeSingle,	    /* Only a single row is allowed.  Plus/minus buttons will not be shown */
-     NSRuleEditorNestingModeList,	    /* Allows a single list, with no nesting and no compound rows */
-@@ -58,7 +68,7 @@
- @interface NSRuleEditor : NSControl {
-     @private
-     id _ruleDataSource;
--    id _ruleDelegate;
-+    __weak id _ruleDelegate;
-     NSIndexSet *_draggingRows;
-     NSMutableArray *_rowCache;
-     NSView *_slicesHolder;
 @@ -104,7 +114,7 @@
  /* -- Configuring NSRuleEditor -- */
  
@@ -2439,32 +2416,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /* Clients can call this to automatically set a formatting dictionary based on the strings file with the given name.  Setting a formatting strings file searches the main bundle, and the bundle containing this nib, for a (possibly localized) strings file resource with the given name, loads it, and sets it as the formatting dictionary.  The resulting dictionary can be obtained with -[NSRuleEditor formattingDictionary].  If you set the formatting dictionary explicitly with -[NSRuleEditor setFormattingDictionary:], then it sets the current formattingStringsFilename to nil */
  @property (nullable, copy) NSString *formattingStringsFilename;
-@@ -225,24 +235,13 @@
- 
- 
- /* When called, you should return an NSDictionary representing the parts of the predicate determined by the given criterion and value.  The keys of the dictionary should be the strings shown above that begin with NSRuleEditorPredicate..., and the values should be as described in the comments adjacent to the keys.  Implementation of this method is optional. */
--- (nullable NSDictionary<NSString *, id> *)ruleEditor:(NSRuleEditor *)editor predicatePartsForCriterion:(id)criterion withDisplayValue:(id)value inRow:(NSInteger)row;
-+- (nullable NSDictionary<NSRuleEditorPredicatePartKey, id> *)ruleEditor:(NSRuleEditor *)editor predicatePartsForCriterion:(id)criterion withDisplayValue:(id)value inRow:(NSInteger)row;
- 
- /* If ruleEditorRowsDidChange: is implemented, NSRuleEditor will automatically register its delegate to receive NSRuleEditorRowsDidChangeNotification notifications to this method. Implementation of this method is optional. */
- - (void)ruleEditorRowsDidChange:(NSNotification *)notification;
- 
- @end
- 
--/* The following strings are to be used as keys to the dictionary returned from the optional method ruleEditor: predicatePartsForCriterion: withDisplayValue: inRow: .  In order to construct a valid predicate, the union of the dictionaries for each item in the row must contain the required parts as described below: */
--
--APPKIT_EXTERN NSString * const NSRuleEditorPredicateLeftExpression; /* The value of this key should be an NSExpression representing the left expression in the predicate; this value is required for a non-nil comparison predicate */
--APPKIT_EXTERN NSString * const NSRuleEditorPredicateRightExpression; /* The value of this key should be an NSExpression representing the right expression in the predicate; this value is required for a non-nil comparison predicate */
--APPKIT_EXTERN NSString * const NSRuleEditorPredicateComparisonModifier; /* NSNumber representing the NSComparisonPredicateModifier of the predicate; this value is optional and, if not specified, NSDirectPredicateModifier is assumed */
--APPKIT_EXTERN NSString * const NSRuleEditorPredicateOptions; /* NSNumber representing NSComparisonPredicateOptions; these are bitwise ORed together when constructing a predicate.  If none is specified, 0 (no options) is assumed. */
--APPKIT_EXTERN NSString * const NSRuleEditorPredicateOperatorType; /* NSNumber representing NSPredicateOperatorType; this value is required for a non-nil comparison predicate */
--APPKIT_EXTERN NSString * const NSRuleEditorPredicateCustomSelector; /* NSString representing a custom selector; if specified, this will override the operator type, options, and comparison modifier */
--
--APPKIT_EXTERN NSString * const NSRuleEditorPredicateCompoundType; /* NSNumber representing a NSCompoundPredicateType; if specified, the other keys are ignored and the predicate for the row will be an NSCompoundPredicate predicate, whose subpredicates are the predicates of the subrows of the given row. */
--
- 
- /* Posted to the default notification center whenever the view's rows change.
-  * The object is the NSRuleEditor; there is no userInfo */
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h	2017-05-25 22:46:18.000000000 -0400
@@ -2553,264 +2504,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (strong) NSClipView *contentView;
  @property (nullable, strong) NSCursor *documentCursor;
  @property NSBorderType borderType;
-@@ -234,8 +234,7 @@
- 
- @interface NSScrollView(NSRulerSupport)
- 
--+ (void)setRulerViewClass:(nullable Class)rulerViewClass;
--+ (Class)rulerViewClass;
-+@property (class, null_resettable) Class rulerViewClass;
- 
- @property BOOL rulersVisible;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h	2017-05-25 22:46:18.000000000 -0400
 
-@@ -123,7 +123,7 @@
- 
- /* Returns the style of scrollers that applications should use wherever possible.  This value is determined by the Appearance preference panel's "Show scroll bars" setting for the current user, and -- when the user's prefernce is set to "Automatically based on input device" -- by the set of built-in and connected pointing devices and the user's scroll capability preference settings for them.  The preferredScrollerStyle will therefore change over time, and applications should be prepared to adapt their user interfaces to the new scroller style if needed.  In most cases, the updating is automatic: When the preferredScrollerStyle changes, AppKit notifies all NSScrollView instances, sending -setScrollerStyle: to each with the new style, which causees each NSScrollView to automatically re-tile (update its layout) to adapt to the new scroller style.  Some NSScrollView instances may refuse the new scroller style setting if they cannot accommodate it for compatibility reasons (presence of accessory views or legacy scroller subclasses prevent use of Overlay scrollers), but most instances will switch to the specified new preferredScrollerStyle.  Clients that wish to be notified of changes to +preferredScrollerStyle's return value can subscribe to NSPreferredScrollerStyleDidChangeNotification (declared below).
- */
--+ (NSScrollerStyle)preferredScrollerStyle NS_AVAILABLE_MAC(10_7);
-+@property (class, readonly) NSScrollerStyle preferredScrollerStyle NS_AVAILABLE_MAC(10_7);
- 
- /* Accessors for scroller's style.  For a scroller that's managed by an NSScrollView, the setter is automatically invoked by the ScrollView with the appropriate setting, according to the user's Appearance preference settings and possibly what pointing device(s) are present.
- */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubber.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubber.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubber.h	2016-11-28 23:51:05.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubber.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSScrubber.h
-  Application Kit
-- Copyright (c) 2016, Apple Inc.
-+ Copyright (c) 2016-2017, Apple Inc.
-  All rights reserved.
-  */
- 
-@@ -86,7 +86,7 @@
- 
- /*!
-  * @class NSScrubber
-- * @abstract @c NSScrubber is a control designed for the Touch Bar environment. 
-+ * @abstract @c NSScrubber is a control designed for the NSTouchBar environment. 
-  *
-  * @c NSScrubber arranges a finite number of "items" (represented by views of type @c NSScrubberItemView ) according to a layout object (see @c NSScrubberLayout ), and provides several methods for navigating and selecting those items.
-  *
-@@ -96,8 +96,8 @@
- NS_CLASS_AVAILABLE_MAC(10_12_2)
- @interface NSScrubber : NSView {
- @private
--    id _delegate;
--    id _dataSource;
-+    __weak id _delegate;
-+    __weak id _dataSource;
-     id _tx;
- 
-     NSScrollView *_scrollView;
-@@ -126,8 +126,7 @@
-     unsigned int _continuous:1;
-     unsigned int _ignoresTouches:1;
-     unsigned int _trackingChangedItem:1;
--    unsigned int _setFloating:1;
--    unsigned int _reservedFlags:26 __unused;
-+    unsigned int _reservedFlags:27 __unused;
-     
- #ifndef __OBJC2__
-     id _reserved __unused;
-@@ -215,13 +214,13 @@
- #pragma mark Item Reuse Queue
- 
- /// Registers a @c NSScrubberItemView class to be instantiated for the given @c itemIdentifier. Raises an exception if @c itemViewClass is not a subclass of @c NSScrubberItemView. Passing @c nil for @c itemViewClass removes a previous registration. Registrations made through this method do not persist through NSCoding.
--- (void)registerClass:(nullable Class)itemViewClass forItemIdentifier:(NSString *)itemIdentifier;
-+- (void)registerClass:(nullable Class)itemViewClass forItemIdentifier:(NSUserInterfaceItemIdentifier)itemIdentifier;
- 
- /// Register a nib to be instantiated for the given @c itemIdentifier. The nib must contain a top-level object which is a subclass of NSScrubberItemView; otherwise, @c -makeItemWithIdentifier: may return @c nil for this identifier. Passing @c nil for @c nib removes a previous registration.
--- (void)registerNib:(nullable NSNib *)nib forItemIdentifier:(NSString *)itemIdentifier;
-+- (void)registerNib:(nullable NSNib *)nib forItemIdentifier:(NSUserInterfaceItemIdentifier)itemIdentifier;
- 
- /// Creates or reuses a @c NSScrubberItemView corresponding to the provided @c itemIdentifier. @c NSScrubber searches, in order: the reuse queue, the list of registered classes, and then the list of registered nibs. If the reuse queue is empty, and there is no Class or Interface Builder archive registered for the @c itemIdentifier, this method returns @c nil.
--- (nullable __kindof NSScrubberItemView *)makeItemWithIdentifier:(NSString *)itemIdentifier owner:(nullable id)owner;
-+- (nullable __kindof NSScrubberItemView *)makeItemWithIdentifier:(NSUserInterfaceItemIdentifier)itemIdentifier owner:(nullable id)owner;
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubberItemView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubberItemView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubberItemView.h	2016-11-28 23:51:05.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubberItemView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSScrubberItemView.h
-  Application Kit
-- Copyright (c) 2016, Apple Inc.
-+ Copyright (c) 2016-2017, Apple Inc.
-  All rights reserved.
-  */
- 
-@@ -18,12 +18,13 @@
- NS_CLASS_AVAILABLE_MAC(10_12_2)
- @interface NSScrubberArrangedView : NSView {
- @private
-+    id _cache;
-     os_unfair_lock _flagLock;
-     unsigned int _selected:1;
-     unsigned int _highlighted:1;
- #if !__OBJC2__
-     unsigned int _reservedArrangedViewFlags:30 __unused;
--    void *_arrangedViewReserved[3] __unused;
-+    id _arrangedViewReserved[2] __unused;
- #endif
- }
- 
-@@ -43,7 +44,7 @@
- NS_CLASS_AVAILABLE_MAC(10_12_2)
- @interface NSScrubberSelectionView : NSScrubberArrangedView {
- #if !__OBJC2__
--    void *_selectionViewReserved[4] __unused;
-+    id _selectionViewReserved[4] __unused;
- #endif
- }
- @end
-@@ -64,7 +65,7 @@
-     unsigned int _edge:2;
- #if !__OBJC2__
-     unsigned int _scrubberItemViewReservedFlags:30 __unused;
--    void *_scrubberItemViewReserved[3] __unused;
-+    id _scrubberItemViewReserved[3] __unused;
- #endif
- }
- 
-@@ -81,7 +82,7 @@
- @private
-     NSTextField *_textField;
- #if !__OBJC2__
--    void *_scrubberTextItemViewReserved[4] __unused;
-+    id _scrubberTextItemViewReserved[4] __unused;
- #endif
- }
- 
-@@ -103,7 +104,7 @@
-     NSImageView *_imageView;
-     NSImageAlignment _alignment;
- #if !__OBJC2__
--    void *_scrubberImageItemViewReserved[4] __unused;
-+    id _scrubberImageItemViewReserved[4] __unused;
- #endif
- }
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubberLayout.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubberLayout.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubberLayout.h	2016-11-28 23:51:08.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrubberLayout.h	2017-05-25 22:46:19.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-  NSScrubberLayout.h
-  Application Kit
-- Copyright (c) 2016, Apple Inc.
-+ Copyright (c) 2016-2017, Apple Inc.
-  All rights reserved.
-  */
- 
-@@ -25,8 +25,10 @@
-     NSInteger _itemIndex;
-     NSRect _frame;
-     CGFloat _alpha;
-+    unsigned int _escapes:1;
-+    unsigned int _reservedLayoutAttributeFlags:31;
- #ifndef __OBJC2__
--    id _reserved[3] __unused;
-+    id _reserved[2] __unused;
- #endif
- }
- 
-@@ -47,10 +49,9 @@
- NS_CLASS_AVAILABLE_MAC(10_12_2)
- @interface NSScrubberLayout : NSObject <NSCoding> {
- @private
--    id _private;
-+    __weak id _private;
-     unsigned int _dirty:1;
--    unsigned int _unprepared:1;
--    unsigned int _reservedFlags:30 __unused;
-+    unsigned int _reservedFlags:31 __unused;
- }
- 
- #pragma mark Base Implementation
-@@ -59,7 +60,7 @@
-  */
- 
- /// Specifies a class for describing layout attributes. By default, this is @c NSScrubberLayoutAttributes, but subclasses may override this method to use a custom subclass of @c NSScrubberLayoutAttributes.
--+ (Class)layoutAttributesClass;
-+@property (class, readonly) Class layoutAttributesClass;
- 
- /// The NSScrubber control that this layout is assigned to, or @c nil if the receiver is not assigned to a scrubber.
- @property (weak, nullable, readonly) NSScrubber *scrubber;
-@@ -75,14 +76,14 @@
- 
- #pragma mark Subclassing Hooks
- /* 
-- The following methods should be implemented by subclasses.
-+ The following methods and properties should be implemented by subclasses.
-  */
- 
- /// Following any invalidation in layout, @c NSScrubber will call @c prepareLayout on its layout object prior to requesting any other layout information. Subclasses should use this method to perform upfront calculations and caching. The base implementation of this method does nothing.
- - (void)prepareLayout;
- 
- /// Returns the content size for all elements within the scrubber. The base implementation returns @c NSZeroSize.
--- (NSSize)scrubberContentSize;
-+@property (readonly) NSSize scrubberContentSize;
- 
- /// Returns the layout attributes for a single item within the scrubber. The base implementation returns @c nil.
- - (nullable __kindof NSScrubberLayoutAttributes *)layoutAttributesForItemAtIndex:(NSInteger)index;
-@@ -91,16 +92,16 @@
- - (NSSet<__kindof NSScrubberLayoutAttributes *> *)layoutAttributesForItemsInRect:(NSRect)rect;
- 
- /// If @c YES, the scrubber will invalidate its layout when the selection changes. The default value is @c NO. Subclasses should return @c YES if the selection index affects the item layout.
--- (BOOL)shouldInvalidateLayoutForSelectionChange;
-+@property (readonly) BOOL shouldInvalidateLayoutForSelectionChange;
- 
- /// If @c YES, the scrubber will invalidate its layout when an item is highlighted. The default value is @c NO. Subclasses should return @c YES if the highlight state affects the item layout.
--- (BOOL)shouldInvalidateLayoutForHighlightChange;
-+@property (readonly) BOOL shouldInvalidateLayoutForHighlightChange;
- 
- /// If @c YES, the scrubber will invalidate its layout in response to a change in the visible region. The default value is @c NO. Subclasses which rely on the size or origin of the visible region should return @c YES.
- - (BOOL)shouldInvalidateLayoutForChangeFromVisibleRect:(NSRect)fromVisibleRect toVisibleRect:(NSRect)toVisibleRect;
- 
- /// If @c YES, the layout object will automatically have its inputs and outputs mirrored in right-to-left interfaces. The default value is @c YES. Subclasses that wish to handle RTL layout manually should return @c NO.
--- (BOOL)automaticallyMirrorsInRightToLeftLayout;
-+@property (readonly) BOOL automaticallyMirrorsInRightToLeftLayout;
- 
- @end
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h	2017-05-25 22:46:18.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
-     NSSearchField.h
-     Application Kit
--    Copyright (c) 2003-2016, Apple Inc.
-+    Copyright (c) 2003-2017, Apple Inc.
-     All rights reserved.
- */
- 
-@@ -10,6 +10,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+typedef NSString * NSSearchFieldRecentsAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+
- @class NSSearchField;
- 
- @protocol NSSearchFieldDelegate <NSTextFieldDelegate>
-@@ -47,7 +49,7 @@
- @property (copy) NSArray<NSString *> *recentSearches;
- 
- /* must be set to use. default is nil which means no autosave. */
--@property (nullable, copy) NSString *recentsAutosaveName;
-+@property (nullable, copy) NSSearchFieldRecentsAutosaveName recentsAutosaveName;
- 
- /* set/get search menu template. Menu can use custom tagged items to indicate special items. this menu isn't actually set but used to construct the dynamic search menu. if cleared, then we don't track recents. */
- @property (nullable, strong) NSMenu *searchMenuTemplate NS_AVAILABLE_MAC(10_10);
 @@ -60,7 +62,7 @@
  
  @property BOOL sendsSearchStringImmediately NS_AVAILABLE_MAC(10_10);
@@ -2952,27 +2649,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h	2016-11-28 23:51:07.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h	2017-05-25 22:46:18.000000000 -0400
 
-@@ -17,6 +17,20 @@
- 
- @class NSString, NSOrthography, NSPanel, NSView, NSViewController, NSMenu;
- 
-+/* Optional keys that may be used in the options dictionary with checkString:range:types:options:inSpellDocumentWithTag:orthography:wordCount:, requestCheckingOfString:range:types:options:inSpellDocumentWithTag:completionHandler:, and menuForResult:string:options:atLocation:inView:. */
-+typedef NSString * NSTextCheckingOptionKey NS_STRING_ENUM;
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingOrthographyKey        NS_AVAILABLE_MAC(10_6);  // NSOrthography indicating an orthography to be used as a starting point for orthography checking, or as the orthography if orthography checking is not enabled
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingQuotesKey             NS_AVAILABLE_MAC(10_6);  // NSArray containing four strings to be used with NSTextCheckingTypeQuote (opening double quote, closing double quote, opening single quote, and closing single quote in that order); if not specified, values will be taken from user's preferences
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingReplacementsKey       NS_AVAILABLE_MAC(10_6);  // NSDictionary containing replacements to be used with NSTextCheckingTypeReplacement; if not specified, values will be taken from user's preferences
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingReferenceDateKey      NS_AVAILABLE_MAC(10_6);  // NSDate to be associated with the document, used as a referent for relative dates; if not specified, the current date will be used
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingReferenceTimeZoneKey  NS_AVAILABLE_MAC(10_6);  // NSTimeZone to be associated with the document, used as a referent for dates without time zones; if not specified, the current time zone will be used
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingDocumentURLKey        NS_AVAILABLE_MAC(10_6);  // NSURL to be associated with the document
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingDocumentTitleKey      NS_AVAILABLE_MAC(10_6);  // NSString, a title to be associated with the document
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingDocumentAuthorKey     NS_AVAILABLE_MAC(10_6);  // NSString, name of an author to be associated with the document
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingRegularExpressionsKey NS_AVAILABLE_MAC(10_7);  // NSArray of NSRegularExpressions to be matched in the text of the document
-+APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingSelectedRangeKey      NS_AVAILABLE_MAC(10_12); // NSValue containing NSRange, should be the portion of the selected range intersecting the string being checked, or a zero-length range if there is an insertion point in or adjacent to the string being checked, or NSMakeRange(NSNotFound, 0) if the selection is entirely outside of the string being checked.
-+
-+
- /* The NSSpellChecker object is used by a client (e.g. a document in an application) to spell-check a given NSString.  There is only one NSSpellChecker instance per application (since spell-checking is interactive and you only have one mouse and one keyboard).
- 
- The string being spell-checked need only be valid for the duration of the call to checkSpellingOfString:... or countWordsInString:.
 @@ -76,8 +90,8 @@
  }
  
@@ -2980,24 +2656,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -+ (NSSpellChecker *)sharedSpellChecker;
 +@property (class, readonly, strong) NSSpellChecker *sharedSpellChecker;
  
--- (nullable NSMenu *)menuForResult:(NSTextCheckingResult *)result string:(NSString *)checkedString options:(nullable NSDictionary<NSString *, id> *)options atLocation:(NSPoint)location inView:(NSView *)view NS_AVAILABLE_MAC(10_6);
--
--/* Optional keys that may be used in the options dictionary with checkString:range:types:options:inSpellDocumentWithTag:orthography:wordCount:, requestCheckingOfString:range:types:options:inSpellDocumentWithTag:completionHandler:, and menuForResult:string:options:atLocation:inView:. */
--APPKIT_EXTERN NSString * NSTextCheckingOrthographyKey        NS_AVAILABLE_MAC(10_6);  // NSOrthography indicating an orthography to be used as a starting point for orthography checking, or as the orthography if orthography checking is not enabled
--APPKIT_EXTERN NSString * NSTextCheckingQuotesKey             NS_AVAILABLE_MAC(10_6);  // NSArray containing four strings to be used with NSTextCheckingTypeQuote (opening double quote, closing double quote, opening single quote, and closing single quote in that order); if not specified, values will be taken from user's preferences
--APPKIT_EXTERN NSString * NSTextCheckingReplacementsKey       NS_AVAILABLE_MAC(10_6);  // NSDictionary containing replacements to be used with NSTextCheckingTypeReplacement; if not specified, values will be taken from user's preferences
--APPKIT_EXTERN NSString * NSTextCheckingReferenceDateKey      NS_AVAILABLE_MAC(10_6);  // NSDate to be associated with the document, used as a referent for relative dates; if not specified, the current date will be used
--APPKIT_EXTERN NSString * NSTextCheckingReferenceTimeZoneKey  NS_AVAILABLE_MAC(10_6);  // NSTimeZone to be associated with the document, used as a referent for dates without time zones; if not specified, the current time zone will be used
--APPKIT_EXTERN NSString * NSTextCheckingDocumentURLKey        NS_AVAILABLE_MAC(10_6);  // NSURL to be associated with the document
--APPKIT_EXTERN NSString * NSTextCheckingDocumentTitleKey      NS_AVAILABLE_MAC(10_6);  // NSString, a title to be associated with the document
--APPKIT_EXTERN NSString * NSTextCheckingDocumentAuthorKey     NS_AVAILABLE_MAC(10_6);  // NSString, name of an author to be associated with the document
--APPKIT_EXTERN NSString * NSTextCheckingRegularExpressionsKey NS_AVAILABLE_MAC(10_7);  // NSArray of NSRegularExpressions to be matched in the text of the document
--APPKIT_EXTERN NSString * NSTextCheckingSelectedRangeKey      NS_AVAILABLE_MAC(10_12); // NSValue containing NSRange, should be the portion of the selected range intersecting the string being checked, or a zero-length range if there is an insertion point in or adjacent to the string being checked, or NSMakeRange(NSNotFound, 0) if the selection is entirely outside of the string being checked.
--
-+- (nullable NSMenu *)menuForResult:(NSTextCheckingResult *)result string:(NSString *)checkedString options:(nullable NSDictionary<NSTextCheckingOptionKey, id> *)options atLocation:(NSPoint)location inView:(NSView *)view NS_AVAILABLE_MAC(10_6);
- 
- /* Methods for obtaining the default values for NSTextCheckingQuotesKey and NSTextCheckingReplacementsKey. */
- - (NSArray<NSString *> *)userQuotesArrayForLanguage:(NSString *)language NS_AVAILABLE_MAC(10_6);
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewController.h	2017-05-25 22:46:18.000000000 -0400
@@ -3273,21 +2931,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /* For apps linked against 10.12, this property has zeroing weak memory semantics. When linked against an older SDK, or with objects that do not support zeroing weak references this falls back to having `assign` semantics. */
 -@property (nullable, assign) id<NSTokenFieldDelegate> delegate;
 +@property (nullable, weak) id<NSTokenFieldDelegate> delegate;
- 
- /* Sets the default token style used for each new token.  However, if the delegate implements tokenField:styleForRepresentedObject:, that return value will be used instead.
- */
- @property NSTokenStyle tokenStyle;
- 
- @property NSTimeInterval completionDelay;
--+ (NSTimeInterval)defaultCompletionDelay;
-+@property (class, readonly) NSTimeInterval defaultCompletionDelay;
- 
- @property (null_resettable, copy) NSCharacterSet *tokenizingCharacterSet;
--+ (NSCharacterSet *)defaultTokenizingCharacterSet;
-+@property (class, readonly, copy) NSCharacterSet *defaultTokenizingCharacterSet;
- 
- @end
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h	2017-05-25 22:46:19.000000000 -0400
@@ -3323,21 +2967,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -@property (nullable, assign) id<NSToolbarDelegate> delegate;
 +@property (nullable, weak) id<NSToolbarDelegate> delegate;
  
- /* 
-- NOTE: this is deprecated in 10.10, and instead NSTitlebarAccessoryViewController should be used with NSWindow.
-+ NOTE: this is soft deprecated in 10.10 and hard deprecated in 10.13. Instead NSTitlebarAccessoryViewController should be used with NSWindow.
-  
   Sets the toolbar full screen accessory view.  When entering full screen, the accessory view is removed from the window if necessary, and attaches underneath the toolbar.  When leaving full screen, the accessory view is returned to the window, if it was in the window previously. To customize this latter behavior, you can implement the NSWindow delegate method windowWillExitFullScreen:.
   */
 -@property (nullable, strong) NSView *fullScreenAccessoryView NS_AVAILABLE_MAC(10_7);
 +@property (nullable, strong) NSView *fullScreenAccessoryView NS_DEPRECATED_MAC(10_7, 10_13, "Use NSTitlebarAccessoryViewController on NSWindow instead");
  
- /* 
-- NOTE: this is deprecated in 10.10, and instead NSTitlebarAccessoryViewController should be used with NSWindow. NSTitlebarAccessoryViewController has a fullScreenMinHeight property. The fullScreenMaxHeight is implied by the view's height.
-+ NOTE: this is soft deprecated in 10.10 and hard deprecated in 10.13. Instead NSTitlebarAccessoryViewController should be used with NSWindow. NSTitlebarAccessoryViewController has a fullScreenMinHeight property. The fullScreenMaxHeight is implied by the view's height.
- 
-  
-  The following properties control the minimum and maximum height of the accessory view. The minimum height is used when the menu bar is hidden, and the max height to a fully revealed menu bar. During the reveal, the accessory view's frame is interpolated between its minimum and maximum height.
 @@ -211,8 +217,8 @@
   
   By default, the min height is 0 and the max height gets set to the height of the accessory view's frame when it is set.
@@ -3693,33 +3327,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (void)keyDown:(NSEvent *)event;
  - (void)close;
  @property (getter=isReleasedWhenClosed) BOOL releasedWhenClosed;
-@@ -399,7 +396,7 @@
- - (void)zoom:(nullable id)sender;
- @property (getter=isMiniaturized, readonly) BOOL miniaturized;
- - (BOOL)tryToPerform:(SEL)action with:(nullable id)object;
--- (nullable id)validRequestorForSendType:(NSString *)sendType returnType:(NSString *)returnType;
-+- (nullable id)validRequestorForSendType:(nullable NSPasteboardType)sendType returnType:(nullable NSPasteboardType)returnType;
- @property (null_resettable, copy) NSColor *backgroundColor;
- 
- /* Indicates the thickness of a given border of the window. NSMinYEdge is the bottom edge of the window, while NSMaxYEdge is the top edge of the window. This method may throw an exception for values that don't apply to the current window styleMask; specifically, passing NSMaxYEdge for a non-textured window will always raise. The contentBorder does not include the titlebar or toolbar.
-@@ -410,7 +407,7 @@
- - (void)setAutorecalculatesContentBorderThickness:(BOOL)flag forEdge:(NSRectEdge)edge NS_AVAILABLE_MAC(10_5);
- - (BOOL)autorecalculatesContentBorderThicknessForEdge:(NSRectEdge)edge NS_AVAILABLE_MAC(10_5);
- 
--/* Calling -setMovable with a flag of NO will disable server-side dragging of the window via titlebar or background.  -setMovableByWindowBackground:YES is ignored on a window that returns NO from -isMovable.  When a window returns NO for -isMovable, it can be dragged between spaces only in spaces F8 mode, and its relative screen position is preserved.  Note that the a resizable window may still be resized, and the window frame may be changed programmatically.  Applications may choose to enable application-controlled window dragging after disabling server-side dragging (perhaps to achieve snapping or pinnning) by handling the mouseDown/mouseDragged/mouseUp sequence in -sendEvent: in an NSWindow subclass.  Note that a non movable window will also not be moved (or resized) by the system in response to a display reconfiguration. */
-+/* Calling -setMovable with a flag of NO will disable server-side dragging of the window via titlebar or background.  -setMovableByWindowBackground:YES is ignored on a window that returns NO from -isMovable.  When a window returns NO for -isMovable, it can be assigned to a different space with its relative screen position preserved.  Note that a resizable window may still be resized, and the window frame may be changed programmatically.  Applications may choose to enable application-controlled window dragging after disabling server-side dragging (perhaps to achieve snapping or pinnning) by handling the mouseDown/mouseDragged/mouseUp sequence in -sendEvent: in an NSWindow subclass.  Note that a non movable window will also not be moved (or resized) by the system in response to a display reconfiguration. */
- @property (getter=isMovable) BOOL movable NS_AVAILABLE_MAC(10_6);
- 
- @property (getter=isMovableByWindowBackground) BOOL movableByWindowBackground;
-@@ -480,7 +477,7 @@
- @property BOOL allowsToolTipsWhenApplicationIsInactive;
- 
- @property NSBackingStoreType backingType;
--@property NSInteger level;
-+@property NSWindowLevel level;
- @property NSWindowDepth depthLimit;
- - (void)setDynamicDepthLimit:(BOOL)flag;
- @property (readonly) BOOL hasDynamicDepthLimit;
 @@ -517,6 +514,9 @@
  
  @property BOOL displaysWhenScreenProfileChanges;
@@ -3734,8 +3341,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /* Returns YES if this window is associated with the active space.  For visible windows, this API indicates whether the window is currently visible on the active space.  For offscreen windows, it indicates whether ordering the window onscreen would make it bring it onto the active space */
  @property (getter=isOnActiveSpace, readonly) BOOL onActiveSpace NS_AVAILABLE_MAC(10_6);
  
--/* toggleFullScreen: enters or exits for full screeen. A window must have NSWindowCollectionBehaviorFullScreenAuxiliary or NSWindowCollectionBehaviorFullScreenPrimary included in the collectionBehavior property; if it does not, this method may simply do nothing.
-+/* toggleFullScreen: enters or exits for full screen. A window must have NSWindowCollectionBehaviorFullScreenAuxiliary or NSWindowCollectionBehaviorFullScreenPrimary included in the collectionBehavior property; if it does not, this method may simply do nothing.
   */
  - (void)toggleFullScreen:(nullable id)sender NS_AVAILABLE_MAC(10_7);
  
@@ -3751,9 +3356,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 @@ -568,9 +563,9 @@
  @property NSSize minFullScreenContentSize NS_AVAILABLE_MAC(10_11);
  @property NSSize maxFullScreenContentSize NS_AVAILABLE_MAC(10_11);
- 
--@property (readonly, copy) NSDictionary<NSString *, id> *deviceDescription;
-+@property (readonly, copy) NSDictionary<NSDeviceDescriptionKey, id> *deviceDescription;
  
 -@property (nullable, assign) __kindof NSWindowController *windowController;
 +@property (nullable, weak) __kindof NSWindowController *windowController;
@@ -3778,22 +3380,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (void)selectNextKeyView:(nullable id)sender;
  - (void)selectPreviousKeyView:(nullable id)sender;
  - (void)selectKeyViewFollowingView:(NSView *)view;
-@@ -671,7 +666,7 @@
- 
- #pragma mark - Automatic Window Tabbing
- 
--/* Allows automatic window tabbing when the value is YES. By default, this will be set to YES, but applications can explicitly opt out of all automatic tabbing by setting it to NO, and can still adoped explicit window tabbing, if desired. 
-+/* Allows automatic window tabbing when the value is YES. By default, this will be set to YES, but applications can explicitly opt out of all automatic tabbing by setting it to NO, and can still adopted explicit window tabbing, if desired.
-  */
- @property (class) BOOL allowsAutomaticWindowTabbing NS_AVAILABLE_MAC(10_12);
- 
 @@ -683,9 +678,9 @@
   */
  @property NSWindowTabbingMode tabbingMode NS_AVAILABLE_MAC(10_12);
- 
--/* Windows with the same tabbingIdentifier will have the ability to be tabbed together when a window is being shown. This allows aggregation of similiar windows. By default, the tabbingIdentifier will be generated based on inherit window properties, such as the window class name, the delegate class name, the window controller class name, and some additional state. Windows can be explicilty made to group together by using the same tabbingIdentifier. 
-+/* Windows with the same tabbingIdentifier will have the ability to be tabbed together when a window is being shown. This allows aggregation of similar windows. By default, the tabbingIdentifier will be generated based on inherit window properties, such as the window class name, the delegate class name, the window controller class name, and some additional state. Windows can be explicitly made to group together by using the same tabbingIdentifier.
-  */
  
  /* Actions that can be called to perform various tabbed window behaviors. UI that is hooked up to these items can be automatically validated by calling NSWindow's validateUserInterfaceItem.
   */
@@ -3805,14 +3394,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 + */
 +- (IBAction)toggleTabOverview:(nullable id)sender NS_AVAILABLE_MAC(10_13);
  
--/* Returns the entire group (stack) of windows that are all visually shown together in one virtual tabbed window and associated with this particular window. Operations can then be done on each window, as necessary. For instance, iterating over each window in the group and calling performClose: will close the entire stack. The result will be nil when the window is not tabbed at all (not showing a tab bar), and non-nil with at least one object when the tab bar is shown. The order of items in the array is the same order as the tabs visually shown (leading to trailing).
-+/* This is now a cover for self.tabGroup.windows, but will return nil if the window is not showing a tab bar.
   */
  @property (readonly, copy, nullable) NSArray<NSWindow *> *tabbedWindows NS_AVAILABLE_MAC(10_12);
  
--/* Allows creating a group of tabbed windows, or adding a new window to an existing tabbed window group. The 'window' will be added to the receiver's tabbed window group, or create a group if needed. The tabbingIdentifier for the entire group should be the same for all the windows, otherwise an exception will be thrown. Use the ordered parameter with "NSWindowAbove" and "NSWindowBelow" to place the new window before or after the receiver's tab. Passing "NSWindowOut" will thrown an exception. Currently this method is not animatable, but that may change in the future.
-+/* This is now a cover for [self.tabGroup addWindow:], which allows more precise placement.
-  */
  - (void)addTabbedWindow:(NSWindow *)window ordered:(NSWindowOrderingMode)ordered NS_AVAILABLE_MAC(10_12);
  
 +/* Access the properties for this window when it is a tabbed window environment. See the NSWindowTab header and comments for more information.
@@ -3826,17 +3410,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  #pragma mark - Other
  
  /* Retrieve the layout direction of the window titlebar: this includes the standard window buttons (close/minimize/maximize buttons) and the title for this window. In general, this will return "right to left" (RTL) if the primary system language is RTL. The layout direction may be RTL even in applications that do not have a RTL language localization. This value should be utilized if an application uses titlebarAppearsTransparent and places controls underneath the titlebar.
-@@ -716,9 +722,7 @@
- @interface NSWindow(NSEvent)
- /* Tracks events matching the supplied mask with the supplied tracking handler until the tracking handler explicitly terminates tracking. Each event is removed from the event queue then passed to the tracking handler. If a matching event does not exist in the event queue, then the main thread blocks in the specified runloop mode until an event of the requested type is received or the timeout expires. If the timeout expires, the tracking handler is called with a nil event. A negative timeout is interpreted as 0. Use NSEventDurationForever to never timeout. Tracking continues until *stop is set to YES. Calls to -nextEventMatchingMask:… are allowed inside the trackingHandler block. This method returns once tracking is terminated.
-  */
--#if NSWINDOW_TRACK_EVENTS_DECLARES_NULLABILITY
--- (void)trackEventsMatchingMask:(NSEventMask)mask timeout:(NSTimeInterval)timeout mode:(NSString *)mode handler:(void(NS_NOESCAPE ^)(NSEvent *__nullable event, BOOL *stop))trackingHandler NS_AVAILABLE_MAC(10_10);
--#endif
-+- (void)trackEventsMatchingMask:(NSEventMask)mask timeout:(NSTimeInterval)timeout mode:(NSRunLoopMode)mode handler:(void(NS_NOESCAPE ^)(NSEvent *__nullable event, BOOL *stop))trackingHandler NS_AVAILABLE_MAC(10_10);
- #if __LP64__
- - (nullable NSEvent *)nextEventMatchingMask:(NSEventMask)mask;
- - (nullable NSEvent *)nextEventMatchingMask:(NSEventMask)mask untilDate:(nullable NSDate *)expiration inMode:(NSRunLoopMode)mode dequeue:(BOOL)deqFlag;
 @@ -749,7 +753,7 @@
  @interface NSWindow(NSDrag)
  - (void)dragImage:(NSImage *)image at:(NSPoint)baseLocation offset:(NSSize)initialOffset event:(NSEvent *)event pasteboard:(NSPasteboard *)pboard source:(id)sourceObj slideBack:(BOOL)slideFlag;
@@ -3846,15 +3419,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (void)unregisterDraggedTypes;
  @end
  
-@@ -767,7 +771,7 @@
- 
- @protocol NSWindowDelegate <NSObject>
- @optional
--- (BOOL)windowShouldClose:(id)sender;
-+- (BOOL)windowShouldClose:(NSWindow *)sender;
- - (nullable id)windowWillReturnFieldEditor:(NSWindow *)sender toObject:(nullable id)client;
- - (NSSize)windowWillResize:(NSWindow *)sender toSize:(NSSize)frameSize;
- - (NSRect)windowWillUseStandardFrame:(NSWindow *)window defaultFrame:(NSRect)newFrame;
 @@ -819,12 +823,10 @@
 +- (void)cacheImageInRect:(NSRect)rect NS_DEPRECATED_MAC(10_0, 10_13, "This method shouldn’t be used as it doesn’t work in all drawing situations; instead, a subview should be used that implements the desired drawing behavior");
 +- (void)restoreCachedImage NS_DEPRECATED_MAC(10_0, 10_13, "This method shouldn’t be used as it doesn’t work in all drawing situations; instead, a subview should be used that implements the desired drawing behavior");
@@ -3881,9 +3445,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  */
  @property(nullable, copy, readonly) NSString *windowNibPath;
  
--/* The file's owner for this window controller's nib file.  Usually this is either the controller itself or the controller's document, but, in general, it is specified by the -init... methods. The owner is not retained.
-+/* The file's owner for this window controller's nib file.  Usually this is either the controller itself or the controller's document, but, in general, it is specified by the -init... methods. The owner is weakly referenced.
- */
 -@property(assign, readonly) id owner;
 +@property(weak, readonly) id owner;
  
@@ -3899,13 +3460,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowRestoration.h	2017-05-25 22:46:19.000000000 -0400
 
 @@ -69,10 +69,15 @@
- 
- @interface NSResponder (NSRestorableState)
- 
--/* Method called to save the restorable state.  The receiver is passed an NSCoder that supports keyed encoding (but not decoding), and should encode its restorable state. If you override this method, you should call through to super.  You should not otherwise invoke this method.  If you encode an object that implements the NSUserInterfaceItemIdentification protocol, the object itself is not archived; only its identifier is stored.  Thus, for example, a window may efficiently store its firstResponder as restorable state.
-+/* Method called on the main thread to save the receiver's restorable state.  The receiver is passed an NSCoder that supports keyed encoding (but not decoding), and should encode its restorable state. If you override this method, you should call through to super.  You should not otherwise invoke this method.  If you encode an object that implements the NSUserInterfaceItemIdentification protocol, the object itself is not archived; only its identifier is stored.  Thus, for example, a window may efficiently store its firstResponder as restorable state. If you have objects which may take a long time to fetch or encode, consider implementing encodeRestorableStateWithCoder:backgroundQueue: instead of this method.
-  */
- - (void)encodeRestorableStateWithCoder:(NSCoder *)coder NS_AVAILABLE_MAC(10_7);
  
 +/* A variant of encodeRestorableStateWithCoder:. This method is also called on the main thread, and the receiver may use the provided thread-safe NSCoder to encode restorable state synchronously. In addition, the receiver may enqueue asynchronous work that will encode additional restorable state using the provided serial background NSOperationQueue, if that state is safe to be accessed and encoded in such a fashion. Encoding will be considered finished once the enqueued operations are finished. If you override this method, you should call through to super. You should not otherwise invoke this method.
 + */
