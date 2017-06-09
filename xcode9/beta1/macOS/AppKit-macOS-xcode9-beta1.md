@@ -8,7 +8,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
      // Inclusive error range definitions, for checking future error codes
      NSTextReadWriteErrorMinimum = 65792,
      NSTextReadWriteErrorMaximum = 66303,
-+
+
 +    // Font error codes
 +    NSFontAssetDownloadError NS_ENUM_AVAILABLE_MAC(10_13) = 66304,  // Generic code when font asset download error occurs.
 +    NSFontErrorMinimum NS_ENUM_AVAILABLE_MAC(10_13) = 66304,
@@ -19,15 +19,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSATSTypesetter.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSATSTypesetter.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSATSTypesetter.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSATSTypesetter.h	2017-05-25 22:46:18.000000000 -0400
-@@ -39,7 +39,7 @@
- }
- 
- // Factory methods
--+ (NSATSTypesetter *)sharedTypesetter;
-+@property (class, readonly, strong) NSATSTypesetter *sharedTypesetter;
- @end
- 
- @interface NSATSTypesetter (NSPantherCompatibility)
 @@ -113,23 +113,8 @@
  
  /* NSGlyphStorageInterface declares all primitives interfacing to the glyph storage (usually NSLayoutManager). By overriding all the methods, you can implement an NSATSTypesetter subclass that interacts with custom glyph storage. */
@@ -496,64 +487,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
  // Invokes when clients perform NSAccessibilityCancelAction
  - (BOOL)accessibilityPerformCancel NS_AVAILABLE_MAC(10_10);
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h	2017-05-25 22:46:18.000000000 -0400
-@@ -87,7 +87,7 @@
- 
- @property (readonly) float currentValue;
- 
--@property (nullable, assign) id<NSAnimationDelegate> delegate;
-+@property (nullable, weak) id<NSAnimationDelegate> delegate;
- 
- @property (copy) NSArray<NSNumber *> *progressMarks;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h	2017-05-25 22:46:19.000000000 -0400
-@@ -30,7 +30,7 @@
- + (void)beginGrouping;
- + (void)endGrouping;
- 
--+ (NSAnimationContext *)currentContext;
-+@property (class, readonly, strong) NSAnimationContext *currentContext;
- 
- @property NSTimeInterval duration;
- @property (nullable, strong) CAMediaTimingFunction *timingFunction NS_AVAILABLE_MAC(10_7);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAppearance.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAppearance.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAppearance.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAppearance.h	2017-05-25 22:46:19.000000000 -0400
 
- // Setting and identifying the current appearance in the thread.
--+ (NSAppearance *)currentAppearance;
--+ (void)setCurrentAppearance:(nullable NSAppearance *)appearance; // nil is valid and indicates the default appearance.
-+@property (class, null_resettable, strong) NSAppearance *currentAppearance; // setting to nil indicates the default appearance
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h	2017-03-03 20:14:11.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h	2017-05-25 22:46:18.000000000 -0400
-
-
-@@ -176,14 +175,14 @@
- 
- APPKIT_EXTERN __kindof NSApplication * __null_unspecified NSApp;
- 
--+ (__kindof NSApplication *)sharedApplication;
--@property (nullable, assign) id<NSApplicationDelegate> delegate;
-+@property (class, readonly, strong) __kindof NSApplication *sharedApplication;
-+@property (nullable, weak) id<NSApplicationDelegate> delegate;
- - (void)hide:(nullable id)sender;
- - (void)unhide:(nullable id)sender;
- - (void)unhideWithoutActivation;
- - (nullable NSWindow *)windowWithWindowNumber:(NSInteger)windowNum;
--@property (nullable, readonly, assign) NSWindow *mainWindow;
--@property (nullable, readonly, assign) NSWindow *keyWindow;
-+@property (nullable, readonly, weak) NSWindow *mainWindow;
-+@property (nullable, readonly, weak) NSWindow *keyWindow;
- @property (getter=isActive, readonly) BOOL active;
- @property (getter=isHidden, readonly) BOOL hidden;
- @property (getter=isRunning, readonly) BOOL running;
 
 @@ -337,6 +335,11 @@
              this return value is for delegates who need to provide document modal alerts (sheets) in order to decide whether to quit.
@@ -637,32 +574,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 @@ -195,6 +189,11 @@
   
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBox.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBox.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBox.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBox.h	2017-05-25 22:46:18.000000000 -0400
 
-@@ -66,7 +66,7 @@
- 
- /* Get and set the content view for the box. Note that subviews added to the NSBox will be really added as subviews of the contentView.
-  */
--@property (nullable, assign) __kindof NSView *contentView;
-+@property (nullable, strong) __kindof NSView *contentView;
- 
- /* Transparent boxes do not draw anything.  Subview drawing is unaffected.  The 'transparent' property corresponds to the binding 'NSTransparentBinding'.
-  */
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBrowser.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBrowser.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBrowser.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBrowser.h	2017-05-25 22:46:18.000000000 -0400
 
-@@ -134,7 +137,7 @@
- @property (nullable) SEL doubleAction;
- - (void)setCellClass:(Class)factoryId;
- @property (null_resettable, strong) id /* NSCell * */ cellPrototype;
--@property (nullable, assign) id<NSBrowserDelegate> delegate;
-+@property (nullable, weak) id<NSBrowserDelegate> delegate;
- @property BOOL reusesColumns;
- 
- @property BOOL hasHorizontalScroller;
 @@ -209,7 +212,7 @@
  
  /* Returns the index path of the item selected in the browser, or nil if there is no selection. The setter sets the browser's selection to the item at path. Throws an exception if the path is invalid. This method can only be used if the delegate implements the item data source methods.
@@ -720,33 +636,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @property BOOL sendsActionOnEndEditing;
  
-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSClipView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSClipView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSClipView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSClipView.h	2017-05-25 22:46:18.000000000 -0400
-@@ -55,7 +55,7 @@
- 
- @property (copy) NSColor *backgroundColor;
- @property BOOL drawsBackground;
--@property (nullable, assign) __kindof NSView *documentView;
-+@property (nullable, strong) __kindof NSView *documentView;
- @property (readonly) NSRect documentRect;
- @property (nullable, strong) NSCursor *documentCursor;
- @property (readonly) NSRect documentVisibleRect;
-
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionView.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionView.h	2017-05-25 22:46:19.000000000 -0400
-
-@@ -80,7 +82,7 @@
- 
- /* If your header contains a button that's set up to toggle section collapse, wire this outlet to it.  This enables CollectionView to automatically show and hide the button, based on whether the section's items all fit.
- */
--@property (nullable, assign) IBOutlet NSButton *sectionCollapseButton NS_AVAILABLE_MAC(10_12);
-+@property (nullable, weak) IBOutlet NSButton *sectionCollapseButton NS_AVAILABLE_MAC(10_12);
- 
- @end
- 
 @@ -110,7 +112,7 @@
  
  /* Non-retained backlink to the containing CollectionView.
@@ -754,22 +646,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -@property (readonly) NSCollectionView *collectionView;
 +@property (readonly, nullable, weak) NSCollectionView *collectionView;
  
- /* Whether the item is part of its collectionView's current selection.
- */
-@@ -122,11 +124,11 @@
- 
- /* Convenience outlet to the item's primary NSImageView (if any).
- */
--@property (nullable, assign) IBOutlet NSImageView *imageView NS_AVAILABLE_MAC(10_7);
-+@property (nullable, weak) IBOutlet NSImageView *imageView NS_AVAILABLE_MAC(10_7);
- 
- /* Convenience outlet to the item's primary NSTextField (if any).
- */
--@property (nullable, assign) IBOutlet NSTextField *textField NS_AVAILABLE_MAC(10_7);
-+@property (nullable, weak) IBOutlet NSTextField *textField NS_AVAILABLE_MAC(10_7);
- 
- /* Multi-image drag and drop support. The default implementation will return an array of up to two NSDraggingImageComponent instances -- one for the imageView and another for the textField (if not nil). This methods can be subclassed and overridden to provide a custom set of NSDraggingImageComponents to create the drag image. Note: the component frames are relative to a coordinate system that has its origin at the bottom left, so you need to take into account the flippedness of your view when computing the component frames.
- */
 
 @@ -209,6 +212,10 @@
  */
@@ -920,25 +796,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /// The color list displayed in the list color picker. Defaults to the standard system color list. Setting a custom color list will disable the additional tints/shades that appear on long-press.
  @property (strong, null_resettable) NSColorList *colorList;
  
-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBox.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBox.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBox.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSComboBox.h	2017-05-25 22:46:18.000000000 -0400
-@@ -65,10 +65,10 @@
- 
- @property BOOL completes;
- 
--@property (nullable, assign) id<NSComboBoxDelegate> delegate;
-+@property (nullable, weak) id<NSComboBoxDelegate> delegate;
- 
- /* The dataSource will only be used when usesDataSource is YES */
--@property (nullable, assign) id<NSComboBoxDataSource> dataSource;
-+@property (nullable, weak) id<NSComboBoxDataSource> dataSource;
- 
- /* These methods can only be used when usesDataSource is NO */
- - (void)addItemWithObjectValue:(id)object;
-
-
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h	2017-05-25 22:46:18.000000000 -0400
@@ -965,44 +822,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +@property (getter=isSetOnMouseEntered, readonly) BOOL setOnMouseEntered NS_DEPRECATED_MAC(10_0, 10_13, "isSetOnMouseEntered is unused");
 +- (void)mouseEntered:(NSEvent *)event NS_DEPRECATED_MAC(10_0, 10_13, "mouseEntered: is unused and should not be called");
 +- (void)mouseExited:(NSEvent *)event NS_DEPRECATED_MAC(10_0, 10_13, "mouseExited: is unused and should not be called");
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h	2017-05-25 22:46:18.000000000 -0400
-@@ -59,7 +59,7 @@
- 
- #pragma mark *** Delegate ***
- 
--@property (nullable, assign) id<NSDatePickerCellDelegate> delegate;
-+@property (nullable, weak) id<NSDatePickerCellDelegate> delegate;
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePickerCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePickerCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePickerCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePickerCell.h	2017-05-25 22:46:18.000000000 -0400
-
-@@ -110,7 +110,7 @@
- 
- #pragma mark *** Delegate ***
- 
--@property (nullable, assign) id<NSDatePickerCellDelegate> delegate;
-+@property (nullable, weak) id<NSDatePickerCellDelegate> delegate;
- 
- @end
- 
-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDockTile.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDockTile.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDockTile.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDockTile.h	2017-05-25 22:46:19.000000000 -0400
-@@ -56,7 +56,7 @@
- 
- /* -owner will return NSApp for the application dock tile, or the NSWindow for a mini window dock tile.
- */
--@property (readonly, assign) id owner;
-+@property (readonly, weak) id owner;
  
  @end
  
@@ -1064,16 +883,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDocumentController.h	2017-05-25 22:46:18.000000000 -0400
-
-@@ -29,7 +29,7 @@
-     1) Instantiate your NSDocumentController subclass in the application's main nib, or
-     2) Allocate and initialize an instance of your subclass in your application delegate's applicationWillFinishLaunching: method.
- */
--+ (__kindof NSDocumentController *)sharedDocumentController;
-+@property (class, readonly, strong) __kindof NSDocumentController *sharedDocumentController;
- 
- /* The designated initializer. The first instance of NSDocumentController to be allocate and initialized during application launch is used as the shared document controller.
- */
 
 @@ -193,6 +193,20 @@
  */
@@ -1199,8 +1008,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (readonly) NSEventType type;
  @property (readonly) NSEventModifierFlags modifierFlags;
  @property (readonly) NSTimeInterval timestamp;
--@property (nullable, readonly, assign) NSWindow *window;
-+@property (readonly, nullable, weak) NSWindow *window;
  @property (readonly) NSInteger windowNumber;
  @property (nullable, readonly, strong) NSGraphicsContext *context NS_DEPRECATED_MAC(10_0, 10_12, "This method always returns nil. If you need access to the current drawing context, use [NSGraphicsContext currentContext] inside of a draw operation.");
  
@@ -1527,9 +1334,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  #endif /* !__LP64__ */
  }
  
--+ (NSFontPanel *)sharedFontPanel;
-+@property (class, readonly, strong) NSFontPanel *sharedFontPanel;
- 
  @property (nullable, strong) NSView *accessoryView;
  - (void)setPanelFont:(NSFont *)fontObj isMultiple:(BOOL)flag;
 @@ -111,6 +125,7 @@
@@ -1731,18 +1535,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHapticFeedback.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHapticFeedback.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHapticFeedback.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHapticFeedback.h	2017-05-25 22:46:18.000000000 -0400
-@@ -33,7 +33,7 @@
- @interface NSHapticFeedbackManager : NSObject
- /* The most appropriate feedback performer for the current input device, accessibility settings and user preferences. Note: This device may change during the life of your application. Always request the defaultPerformer when you need perform feedback.
-  */
--+ (id<NSHapticFeedbackPerformer>)defaultPerformer;
-+@property (class, readonly, strong) id<NSHapticFeedbackPerformer> defaultPerformer;
- @end
- 
- NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2016-11-28 23:51:05.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2017-05-25 22:46:18.000000000 -0400
@@ -1847,19 +1639,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h	2017-05-25 22:46:19.000000000 -0400
     
-@@ -159,9 +160,9 @@
-  firstItem.firstAttribute {==,<=,>=} secondItem.secondAttribute * multiplier + constant
-  Access to these properties is not recommended. Use the `firstAnchor` and `secondAnchor` properties instead.
-  */
--@property (readonly, assign, nullable) id firstItem;
-+@property (readonly, nullable, weak) id firstItem;
- @property (readonly) NSLayoutAttribute firstAttribute;
--@property (nullable, readonly, assign) id secondItem;
-+@property (readonly, nullable, weak) id secondItem;
- @property (readonly) NSLayoutAttribute secondAttribute;
- 
- /* accessors
-
 @@ -383,7 +383,7 @@
  @interface NSWindow (NSConstraintBasedLayoutDebugging)
  /* This draws a visual representation of the given constraints in the receiver window.  It's a nice way to understand exactly what a collection of constraints specifies.  
@@ -1874,13 +1653,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h	2017-05-25 22:46:18.000000000 -0400
 
-@@ -208,7 +208,7 @@
- 
- /**************************** Delegate ****************************/
- 
--@property(nullable, assign) id <NSLayoutManagerDelegate> delegate;
-+@property (nullable, weak) id <NSLayoutManagerDelegate> delegate;
- 
 @@ -418,7 +418,7 @@
  - (void)drawGlyphsForGlyphRange:(NSRange)glyphsToShow atPoint:(NSPoint)origin;
  
@@ -1926,15 +1698,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface NSLayoutManager (NSTextViewSupport)
  /***************************** Ruler support *****************************/
  // These return, respectively, an array of text ruler objects for the current selection, and the accessory view that the text system uses for its ruler.  If you have turned off automatic ruler updating through the use of setUsesRulers: so that you can do more complex things, but you still want to display the appropriate text ruler objects and/or accessory view, you can use these methods.
-@@ -481,7 +477,7 @@
- // Returns YES if the firstResponder of the given window is one of the NSTextViews attached to this NSLayoutManager.
- - (BOOL)layoutManagerOwnsFirstResponderInWindow:(NSWindow *)window;
- 
--@property(nullable, readonly, assign) NSTextView *firstTextView;
-+@property (nullable, readonly, assign) NSTextView *firstTextView;
- 
- // This method is special in that it won't cause layout if the beginning of the selected range is not yet laid out.  Other than that this method could be done through other API.
- @property (nullable, readonly, assign) NSTextView *textViewForBeginningOfSelection;
 @@ -534,24 +530,24 @@
  - (void)layoutManager:(NSLayoutManager *)layoutManager textContainer:(NSTextContainer *)textContainer didChangeGeometryFromSize:(NSSize)oldSize NS_AVAILABLE(10_11, 7_0);
  
@@ -2059,41 +1822,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
  NS_ASSUME_NONNULL_END
 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h	2017-05-25 22:46:18.000000000 -0400
-
-@@ -186,7 +182,7 @@
- - (BOOL)performKeyEquivalent:(NSEvent *)event;
- - (BOOL)sendAction;
- - (void)sendDoubleAction;
--@property (nullable, assign) id<NSMatrixDelegate> delegate;
-+@property (nullable, weak) id<NSMatrixDelegate> delegate;
- - (BOOL)textShouldBeginEditing:(NSText *)textObject;
- - (BOOL)textShouldEndEditing:(NSText *)textObject;
- - (void)textDidBeginEditing:(NSNotification *)notification;
-@@ -209,7 +205,7 @@
- 
- @interface NSMatrix(NSKeyboardUI)
- @property BOOL tabKeyTraversesCells;
--@property (nullable, assign) __kindof NSCell *keyCell;
-+@property (nullable, strong) __kindof NSCell *keyCell;
- @end
- 
- @protocol NSMatrixDelegate <NSControlTextEditingDelegate> @end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMediaLibraryBrowserController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMediaLibraryBrowserController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMediaLibraryBrowserController.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMediaLibraryBrowserController.h	2017-05-25 22:46:19.000000000 -0400
-
-@@ -48,7 +48,7 @@
- @property NSRect frame;
- @property NSMediaLibrary mediaLibraries;
- 
--+ (NSMediaLibraryBrowserController*)sharedMediaLibraryBrowserController;
-+@property (class, readonly, strong) NSMediaLibraryBrowserController *sharedMediaLibraryBrowserController;
- - (IBAction)togglePanel:(nullable id)sender;
- 
- @end
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenu.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenu.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenu.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMenu.h	2017-05-25 22:46:18.000000000 -0400
@@ -2168,44 +1896,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGL.h	2017-05-25 22:46:18.000000000 -0400
-
-@@ -213,7 +204,7 @@
- @property (readonly, strong) NSOpenGLPixelFormat *pixelFormat NS_AVAILABLE_MAC(10_10);
- 
- /* Drawable management */
--@property (nullable, assign) NSView *view;
-+@property (nullable, weak) NSView *view;
- - (void)setFullScreen NS_DEPRECATED_MAC(10_0, 10_7, "Use a fullscreen NSOpenGLView instead");
- 
- /* Deprecated in 10.7.  The -setOffScreen:width:height:rowbytes: API forces use of the software rasterizer, which is much slower than GPU rendering.  It is generally much better nowadays to use a normal pixel format with either an off-screen window or an FBO (GL_EXT_framebuffer_object), and then call glReadPixels() to read the rendered result back to CPU memory (if that's where it is needed).
-@@ -229,7 +220,7 @@
- /* Current context control */
- - (void)makeCurrentContext;
- + (void)clearCurrentContext;
--+ (nullable NSOpenGLContext *)currentContext;
-+@property (class, readonly, nullable, strong) NSOpenGLContext *currentContext;
- 
- /* Copy attributes from another context */
- - (void)copyAttributesFromContext:(NSOpenGLContext *)context withMask:(GLbitfield)mask NS_DEPRECATED_MAC(10_0, 10_8);
-@@ -277,21 +268,21 @@
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLLayer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLLayer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLLayer.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOpenGLLayer.h	2017-05-25 22:46:19.000000000 -0400
-
- /* Provides access to the layer's associated view.  Subclasses shouldn't invoke -setView:, but can override it if desired to intercept the layer's association to, or dissociation from, a view.
- */
--@property (nullable, assign) NSView *view;
-+@property (nullable, weak) NSView *view;
- 
- /* Provides access to the layer's associated NSOpenGLPixelFormat.  Subclasses shouldn't invoke -setOpenGLPixelFormat:, but can override it if desired to intercept assignment of the layer's pixel format.
- */
-
-
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOutlineView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOutlineView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOutlineView.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSOutlineView.h	2017-05-25 22:46:18.000000000 -0400
@@ -2215,17 +1905,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h	2017-05-25 22:46:18.000000000 -0400
-
--@property (nullable, assign) IBOutlet id<NSPageControllerDelegate> delegate;
-+@property (nullable, weak) IBOutlet id<NSPageControllerDelegate> delegate;
- 
- /* The viewController associated with the selected arrangedObject. May be nil if delegate is not supplying viewControllers.
-  */
-
-
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h	2017-05-25 22:46:18.000000000 -0400
@@ -2241,20 +1920,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h	2017-05-25 22:46:18.000000000 -0400
 
 @@ -70,11 +83,11 @@
-     void *		_reserved[3] __unused;
- }
- 
--+ (NSPasteboard *)generalPasteboard;
--+ (NSPasteboard *)pasteboardWithName:(NSString *)name;
-+@property (class, readonly, strong) NSPasteboard *generalPasteboard;
-++ (NSPasteboard *)pasteboardWithName:(NSPasteboardName)name;
- + (NSPasteboard *)pasteboardWithUniqueName;
- 
 
- @optional
- /* Returns options for writing data of a type to a pasteboard.  Use the pasteboard argument to provide different options based on the pasteboard name, if desired.  Do not perform other pasteboard operations in the method implementation.
-  */
-    -/* Pasteboard Reading Options
 +- (NSPasteboardWritingOptions)writingOptionsForType:(NSPasteboardType)type pasteboard:(NSPasteboard *)pasteboard;
  
  
@@ -2278,15 +1944,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +- (BOOL)setString:(NSString *)string forType:(NSPasteboardType)type;
 +- (BOOL)setPropertyList:(id)propertyList forType:(NSPasteboardType)type;
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h	2017-05-25 22:46:19.000000000 -0400
-
- @property (nullable, copy) NSArray<NSString *> *allowedTypes;
- 
--@property (nullable, assign) id<NSPathCellDelegate> delegate;
-+@property (nullable, weak) id<NSPathCellDelegate> delegate;
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathComponentCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathComponentCell.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathComponentCell.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathComponentCell.h	2017-05-25 22:46:19.000000000 -0400
@@ -2307,24 +1964,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  */
 -+ (void)setSharedPrintInfo:(NSPrintInfo *)printInfo;
  
-@@ -143,12 +152,12 @@
- 
- /* Return the default printer, if one has been selected by the user, nil otherwise.
- */
--+ (nullable NSPrinter *)defaultPrinter;
-+@property (class, readonly, nullable, strong) NSPrinter *defaultPrinter;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintOperation.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintOperation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintOperation.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintOperation.h	2017-05-25 22:46:18.000000000 -0400
-
- /* The current print operation for this thread. If this is nil, there is no current operation for the current thread.
- */
--+ (nullable NSPrintOperation *)currentOperation;
--+ (void)setCurrentOperation:(nullable NSPrintOperation *)operation;
-+@property (class, nullable, strong) NSPrintOperation *currentOperation;
- 
-
  
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h	2016-10-10 22:25:11.000000000 -0400
@@ -2403,29 +2042,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (NSTimeInterval)animationDelay NS_DEPRECATED_MAC(10_0, 10_6);
  - (void)setAnimationDelay:(NSTimeInterval)delay NS_DEPRECATED_MAC(10_0, 10_6);
 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h	2017-05-25 22:46:19.000000000 -0400
-
-@@ -104,7 +114,7 @@
- /* -- Configuring NSRuleEditor -- */
- 
- /* Clients can call this method to set and get the delegate for the NSRuleEditor.  NSRuleEditor requires a delegate that implements the required NSRuleEditorDelegateMethods methods to function. */
--@property (nullable, assign) id<NSRuleEditorDelegate> delegate;
-+@property (nullable, weak) id<NSRuleEditorDelegate> delegate;
- 
- /* Clients can call this to automatically set a formatting dictionary based on the strings file with the given name.  Setting a formatting strings file searches the main bundle, and the bundle containing this nib, for a (possibly localized) strings file resource with the given name, loads it, and sets it as the formatting dictionary.  The resulting dictionary can be obtained with -[NSRuleEditor formattingDictionary].  If you set the formatting dictionary explicitly with -[NSRuleEditor setFormattingDictionary:], then it sets the current formattingStringsFilename to nil */
- @property (nullable, copy) NSString *formattingStringsFilename;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerMarker.h	2017-05-25 22:46:18.000000000 -0400
- /* Returns the ruler.
-  */
--@property (readonly, assign) NSRulerView *ruler;
-+@property (readonly, weak) NSRulerView *ruler;
- 
- 
- /* The location is set by the -init... method and the -setLocation: method.  Location is an x position for horizontal rulers or a y position for vertical rulers.  It is expressed in the client view's coordinate system.
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h	2017-03-03 20:14:11.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h	2017-05-25 22:46:18.000000000 -0400
@@ -2445,19 +2061,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +APPKIT_EXTERN NSRulerViewUnitName const NSRulerViewUnitPoints NS_AVAILABLE_MAC(10_13);
 +APPKIT_EXTERN NSRulerViewUnitName const NSRulerViewUnitPicas NS_AVAILABLE_MAC(10_13);
 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRunningApplication.h	2017-05-25 22:46:19.000000000 -0400
-
-@@ -149,7 +149,7 @@
- + (nullable instancetype)runningApplicationWithProcessIdentifier:(pid_t)pid;
- 
- /* Returns an NSRunningApplication representing this application. */
--+ (instancetype)currentApplication;
-+@property (class, readonly, strong) __kindof NSRunningApplication *currentApplication;
- 
- /*
-  *  Cause any applications that are invisibly still running (see NSProcessInfo.h automatic termination methods and docs) to terminate as if triggered by system memory pressure
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSavePanel.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSavePanel.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSavePanel.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSavePanel.h	2017-05-25 22:46:18.000000000 -0400
@@ -2470,13 +2073,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -    NSFileHandlingPanelOKButton	= NSModalResponseOK,
 +    NSFileHandlingPanelCancelButton NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSModalResponseCancel", 10_0, 10_13) = NSModalResponseCancel,
 +    NSFileHandlingPanelOKButton	NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSModalResponseOK", 10_0, 10_13) = NSModalResponseOK,
- };
- 
- typedef struct __SPFlags {
 
--@property (nullable, assign) id<NSOpenSavePanelDelegate> delegate;
-+@property (nullable, weak) id<NSOpenSavePanelDelegate> delegate;
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScreen.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScreen.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScreen.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScreen.h	2017-05-25 22:46:18.000000000 -0400
@@ -2485,38 +2082,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  }
  
 -+ (nullable NSArray<NSScreen *> *)screens;		/* All screens; first one is "zero" screen */
--+ (nullable NSScreen *)mainScreen;	/* Screen with key window */
--+ (nullable NSScreen *)deepestScreen;
 +@property (class, readonly, copy) NSArray<NSScreen *> *screens;	/* All screens; first one is "zero" screen */
-+@property (class, readonly, nullable, strong) NSScreen *mainScreen;	/* Screen with key window */
-+@property (class, readonly, nullable, strong) NSScreen *deepestScreen;
-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrollView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrollView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrollView.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScrollView.h	2017-05-25 22:46:18.000000000 -0400
-
-@@ -119,7 +119,7 @@
- 
- @property (readonly) NSRect documentVisibleRect;
- @property (readonly) NSSize contentSize;
--@property (nullable, assign) __kindof NSView *documentView;
-+@property (nullable, strong) __kindof NSView *documentView;
- @property (strong) NSClipView *contentView;
- @property (nullable, strong) NSCursor *documentCursor;
- @property NSBorderType borderType;
-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h	2017-05-25 22:46:18.000000000 -0400
-@@ -60,7 +62,7 @@
- 
- @property BOOL sendsSearchStringImmediately NS_AVAILABLE_MAC(10_10);
- 
--@property (nullable, assign) id<NSSearchFieldDelegate> delegate NS_AVAILABLE_MAC(10_11);
-+@property (nullable, weak) id<NSSearchFieldDelegate> delegate NS_AVAILABLE_MAC(10_11);
- 
- /* Defaults to YES. When set, the search field's components are centered within the control if the field is empty and does not have focus. When receiving focus, given the field is empty, the centered objects will animate to the edges of the control. When this property is set to NO, the components are always at the edge. When set ot YES, wantsLayer is also set to YES.
- */
 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSegmentedControl.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSegmentedControl.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSegmentedControl.h	2016-11-28 23:51:07.000000000 -0500
@@ -2580,22 +2146,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @end
  
  @interface NSSegmentedControl (NSSegmentedControlConvenience)
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h	2017-05-25 22:46:19.000000000 -0400
-@@ -59,7 +59,7 @@
- @private
-     id _reserved;
- }
--@property (nullable, assign) id <NSSharingServiceDelegate> delegate;
-+@property (nullable, weak) id <NSSharingServiceDelegate> delegate;
-@@ -223,9 +219,9 @@
-     id _reserved;
- }
- 
--@property (nullable, assign) id <NSSharingServicePickerDelegate> delegate;
-+@property (nullable, weak) id <NSSharingServicePickerDelegate> delegate;
- 
+
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSimpleHorizontalTypesetter.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSimpleHorizontalTypesetter.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSimpleHorizontalTypesetter.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSimpleHorizontalTypesetter.h	2017-05-25 22:46:18.000000000 -0400
@@ -2624,38 +2175,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (nullable instancetype)initWithPasteboard:(NSPasteboard *)pasteboard;
  - (void)writeToPasteboard:(NSPasteboard *)pasteboard;
  
-@@ -58,7 +61,7 @@
- - (BOOL)stop;
- @property (getter=isPlaying, readonly) BOOL playing;
- 
--@property (nullable, assign) id<NSSoundDelegate> delegate;
-+@property (nullable, weak) id<NSSoundDelegate> delegate;
- 
- 
- /* Returns the duration of the sound in seconds.
-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpeechRecognizer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpeechRecognizer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpeechRecognizer.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpeechRecognizer.h	2017-05-25 22:46:18.000000000 -0400
-
-@@ -25,7 +25,7 @@
- - (void)startListening;
- - (void)stopListening;
- 
--@property (nullable, assign) id<NSSpeechRecognizerDelegate> delegate;
-+@property (nullable, weak) id<NSSpeechRecognizerDelegate> delegate;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h	2016-11-28 23:51:07.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h	2017-05-25 22:46:18.000000000 -0400
-
-@@ -76,8 +90,8 @@
- }
- 
- /* Only one per application. */
--+ (NSSpellChecker *)sharedSpellChecker;
-+@property (class, readonly, strong) NSSpellChecker *sharedSpellChecker;
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitViewController.h	2017-05-25 22:46:18.000000000 -0400
@@ -2678,18 +2197,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /* Overridden methods from NSViewController. These require a call to super if overriden by a subclass */
  - (void)viewDidLoad NS_REQUIRES_SUPER;
 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h	2017-05-25 22:46:19.000000000 -0400
-
-@@ -44,7 +46,7 @@
- 
- /*  The status bar that the receiver is displayed in.
-  */
--@property (readonly, assign) NSStatusBar *statusBar;
-+@property (readonly, weak) NSStatusBar *statusBar;
- 
-
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h	2017-05-25 22:46:18.000000000 -0400
@@ -2703,60 +2210,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 
  @interface NSAttributedString(NSStringDrawing)
-@@ -135,7 +136,7 @@
- 
- 	/* Delegate */
- 
--@property (nullable, assign) id<NSTabViewDelegate> delegate;
-+@property (nullable, weak) id<NSTabViewDelegate> delegate;
- 
- 	/* Hit testing */
- 
-@@ -71,13 +72,10 @@
-  */
- @property (nullable, strong) NSViewController *viewController NS_AVAILABLE_MAC(10_10);
- 
- @property (readonly) NSTabState tabState;
- @property (nullable, readonly) NSTabView *tabView;
- 
--@property (nullable, assign) NSView *initialFirstResponder;
-+@property (nullable, weak) NSView *initialFirstResponder;
- 
- /* The following methods provide support for tooltips on the tabs a tab view.  The default behavior is to use the label as a tooltip if the label is truncated due to insufficient space; this automatic tooltip is never returned by the toolTip method.  If you explicitly set a non-nil tooltip, this default behavior is suppressed, and the given tooltip will be used whether or not the label is truncated.
- */
-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableColumn.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableColumn.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableColumn.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableColumn.h	2017-05-25 22:46:19.000000000 -0400
--@property (copy) NSString *identifier;
-+@property (copy) NSUserInterfaceItemIdentifier identifier;
- 
--@property (nullable, assign) NSTableView *tableView;
-+@property (nullable, weak) NSTableView *tableView;
- 
- /* Gets and sets the current width of the NSTableColumn. The default for is 100.0. Calling setWidth: with a width that is less than the minWidth or larger than the maxWidth will automatically be constrained to minWidth or maxWidth as appropriate.
-  */
 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderView.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableHeaderView.h	2017-05-25 22:46:19.000000000 -0400
 
-@@ -35,7 +35,7 @@
-     id _viewDataX;
- }
- 
--@property (nullable, assign) NSTableView *tableView;
-+@property (nullable, weak) NSTableView *tableView;
-
-@@ -340,7 +342,7 @@
- 
- /* Support for highlightable column header, for use with row selection.
- */
--@property (nullable, assign) NSTableColumn *highlightedTableColumn;
-+@property (nullable, weak) NSTableColumn *highlightedTableColumn;
- 
- #pragma mark -
- #pragma mark ***** Drag and Drop *****
 @@ -609,6 +611,11 @@
   */
  @property NSUserInterfaceLayoutDirection userInterfaceLayoutDirection; // NS_AVAILABLE_MAC(10_12);
@@ -2843,30 +2301,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +};
 +
 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextField.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextField.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextField.h	2016-11-28 23:51:07.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextField.h	2017-05-25 22:46:19.000000000 -0400
-@@ -31,7 +31,7 @@
- @property (getter=isEditable) BOOL editable;
- @property (getter=isSelectable) BOOL selectable;
- - (void)selectText:(nullable id)sender;
--@property (nullable, assign) id<NSTextFieldDelegate> delegate;
-+@property (nullable, weak) id<NSTextFieldDelegate> delegate;
- - (BOOL)textShouldBeginEditing:(NSText *)textObject;
- - (BOOL)textShouldEndEditing:(NSText *)textObject;
- - (void)textDidBeginEditing:(NSNotification *)notification;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputClient.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputClient.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputClient.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputClient.h	2017-05-25 22:46:19.000000000 -0400
-
-@@ -59,7 +61,7 @@
- 
- /* The current activated text input context object. The Cocoa Text Input system communicates primarily with the client of the activated input context via the NSTextInputClient protocol.
-  */
--+ (nullable NSTextInputContext *)currentInputContext;
-+@property (class, readonly, nullable, strong) NSTextInputContext *currentInputContext;
- 
- /**** Notifications ****/
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h	2017-05-25 22:46:19.000000000 -0400
@@ -2891,9 +2325,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +APPKIT_EXTERN NSTextListMarkerFormat const NSTextListMarkerLowercaseRoman NS_AVAILABLE_MAC(10_13);
 +APPKIT_EXTERN NSTextListMarkerFormat const NSTextListMarkerUppercaseRoman NS_AVAILABLE_MAC(10_13);
 +APPKIT_EXTERN NSTextListMarkerFormat const NSTextListMarkerDecimal NS_AVAILABLE_MAC(10_13);
-+
--@property(nullable, assign) id <NSTextStorageDelegate> delegate;
-+@property (nullable, weak) id <NSTextStorageDelegate> delegate;
 
 @@ -253,7 +255,7 @@
  + (void)registerForServices;
@@ -2902,17 +2333,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -- (nullable id)validRequestorForSendType:(NSString *)sendType returnType:(NSString *)returnType;
 +- (nullable id)validRequestorForSendType:(nullable NSPasteboardType)sendType returnType:(nullable NSPasteboardType)returnType;
  
-@@ -370,7 +372,7 @@
- 
- /*************************** NSText methods ***************************/
- 
--@property (nullable, assign) id<NSTextViewDelegate> delegate;
-+@property (nullable, weak) id<NSTextViewDelegate> delegate;
- @property (getter=isEditable) BOOL editable;
- @property (getter=isSelectable) BOOL selectable;
- @property (getter=isRichText) BOOL richText;
-
-@@ -460,27 +462,27 @@
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenField.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenField.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenField.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenField.h	2017-05-25 22:46:19.000000000 -0400
@@ -2925,26 +2345,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  // We put the string on the pasteboard before calling this delegate method.
  // By default, we write the NSStringPboardType as well as an array of NSStrings.
-@@ -67,17 +67,17 @@
- }
- 
- /* For apps linked against 10.12, this property has zeroing weak memory semantics. When linked against an older SDK, or with objects that do not support zeroing weak references this falls back to having `assign` semantics. */
--@property (nullable, assign) id<NSTokenFieldDelegate> delegate;
-+@property (nullable, weak) id<NSTokenFieldDelegate> delegate;
 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h	2017-05-25 22:46:19.000000000 -0400
 
-@@ -62,12 +62,12 @@
- /* Sets the auto-completion delay before the list of possible completions automatically pops up.  Completions are only offered if the delegate implements the completion delegate API.  A negative delay will disable completion while a delay of 0.0 will make completion UI presentation immediate.
- */
- @property NSTimeInterval completionDelay;
--@property (nullable, assign) id<NSTokenFieldCellDelegate> delegate;
-+@property (nullable, weak) id<NSTokenFieldCellDelegate> delegate;
- 
- @end
- 
 @@ -90,7 +90,7 @@
  // editing string = display string = represented object
  - (nullable NSString *)tokenFieldCell:(NSTokenFieldCell *)tokenFieldCell displayStringForRepresentedObject:(id)representedObject;
@@ -2964,11 +2369,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +/* Calls through to -initWithIdentifier: with an empty string identifier.  Customizable toolbars should use -initWithIdentifier: with a unique identifier instead. */
 +- (instancetype)init NS_AVAILABLE_MAC(10_13);
  
--@property (nullable, assign) id<NSToolbarDelegate> delegate;
-+@property (nullable, weak) id<NSToolbarDelegate> delegate;
- 
-  Sets the toolbar full screen accessory view.  When entering full screen, the accessory view is removed from the window if necessary, and attaches underneath the toolbar.  When leaving full screen, the accessory view is returned to the window, if it was in the window previously. To customize this latter behavior, you can implement the NSWindow delegate method windowWillExitFullScreen:.
-  */
 -@property (nullable, strong) NSView *fullScreenAccessoryView NS_AVAILABLE_MAC(10_7);
 +@property (nullable, strong) NSView *fullScreenAccessoryView NS_DEPRECATED_MAC(10_7, 10_13, "Use NSTitlebarAccessoryViewController on NSWindow instead");
  
@@ -2983,31 +2383,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  
  @end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h	2017-05-25 22:46:19.000000000 -0400
-@@ -69,11 +75,11 @@
 
- /* Use this to determine the toolbar in which an item is currently displayed. */
--@property (nullable, readonly, assign) NSToolbar *toolbar;
-+@property (readonly, nullable, weak) NSToolbar *toolbar;
- 
- // ----- Setters and Getters -----
- 
- NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTrackingArea.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTrackingArea.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTrackingArea.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTrackingArea.h	2017-05-25 22:46:19.000000000 -0400
-
-@@ -50,7 +50,7 @@
- - (instancetype)initWithRect:(NSRect)rect options:(NSTrackingAreaOptions)options owner:(nullable id)owner userInfo:(nullable NSDictionary<id, id> *)userInfo;
- @property (readonly) NSRect rect;
- @property (readonly) NSTrackingAreaOptions options;
--@property (nullable, readonly, assign) id owner;
-+@property (nullable, readonly, weak) id owner;
- @property (nullable, readonly, copy) NSDictionary<id, id> *userInfo;
- @end
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeController.h	2017-05-25 22:46:19.000000000 -0400
@@ -3022,18 +2398,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (nullable, copy) NSString *countKeyPath; // optional for performance
  @property (nullable, copy) NSString *leafKeyPath; // optional. inserting/adding children disabled for leaf nodes
 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeNode.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeNode.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeNode.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeNode.h	2017-05-25 22:46:19.000000000 -0400
-@@ -39,7 +39,7 @@
- @property (readonly, strong) NSMutableArray<NSTreeNode *> *mutableChildNodes; // returns a mutable proxy - parentNode of inserted/removed child nodes is automatically updated
- - (nullable NSTreeNode *)descendantNodeAtIndexPath:(NSIndexPath *)indexPath; // traversal begins with receiver
- 
--@property (nullable, readonly, assign) NSTreeNode *parentNode;
-+@property (nullable, readonly, weak) NSTreeNode *parentNode;
- 
-     // sorts the entire subtree
- - (void)sortWithSortDescriptors:(NSArray<NSSortDescriptor *> *)sortDescriptors recursively:(BOOL)recursively;
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTypesetter.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTypesetter.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTypesetter.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTypesetter.h	2017-05-25 22:46:19.000000000 -0400
@@ -3059,12 +2423,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /* Cocoa Text System specific interface methods */
  /* Friend class accessors */
  @property (nullable, readonly, assign) NSLayoutManager *layoutManager;
-@@ -129,9 +116,9 @@
- 
- 
- /* Factory methods */
--+ (id)sharedSystemTypesetter;
-+@property (class, readonly, strong) __kindof NSTypesetter *sharedSystemTypesetter
 @@ -155,7 +142,6 @@
  - (NSRange)glyphRangeForCharacterRange:(NSRange)charRange actualCharacterRange:(nullable NSRangePointer)actualCharRange;
  
@@ -3237,16 +2595,8 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +- (BOOL)lockFocusIfCanDrawInContext:(NSGraphicsContext *)context NS_DEPRECATED_MAC(10_4, 10_13, "Use -[NSView displayRectIgnoringOpacity:inContext:] to draw a view subtree into a graphics context.");
 +@property (class, readonly, nullable, strong) NSView *focusView;
  @property (readonly) NSRect visibleRect;
-@@ -365,7 +342,7 @@
- @property (nullable, readonly, strong) NSScrollView *enclosingScrollView;
- 
- - (nullable NSMenu *)menuForEvent:(NSEvent *)event;
--+ (nullable NSMenu *)defaultMenu;
-+@property (class, readonly, nullable, strong) NSMenu *defaultMenu;
- 
- /*!
-  * A contextual menu is being opened from the receiving view.
-@@ -525,25 +501,33 @@
+
+ @@ -525,25 +501,33 @@
  */
  - (NSDraggingSession *)beginDraggingSessionWithItems:(NSArray<NSDraggingItem *> *)items event:(NSEvent *)event source:(id<NSDraggingSource>)source NS_AVAILABLE_MAC(10_7);
  
@@ -3306,21 +2656,8 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (instancetype)initWithCoder:(NSCoder *)coder NS_UNAVAILABLE; // Use initWithContentRect:. This method will throw an exception for coders that support allowsKeyedCoding, and is only available for compatability with non keyed coding.
  
  @property (copy) NSString *title;
-@@ -333,7 +330,7 @@
- - (void)setTitleWithRepresentedFilename:(NSString *)filename;
- @property (getter=isExcludedFromWindowsMenu) BOOL excludedFromWindowsMenu;
- @property (nullable, strong) __kindof NSView *contentView;
--@property (nullable, assign) id<NSWindowDelegate> delegate;
-+@property (nullable, weak) id<NSWindowDelegate> delegate;
- @property (readonly) NSInteger windowNumber;
- 
- /* NOTE: The styleMask can only be set on OS 10.6 and later. Valid styleMask settings have the same restrictions as the styleMask passed to -initWithContentRect:styleMask:backing:defer:.  Some styleMask changes will cause the view hierarchy to be rebuilt, since there is a different subclass for the top level view of a borderless window than for the top level view of a titled window. */
+
 @@ -387,9 +384,9 @@
- 
- - (BOOL)makeFirstResponder:(nullable NSResponder *)responder;
- /* firstResponder is Key Value Observing (KVO) compliant. */
--@property (readonly, assign) NSResponder *firstResponder;
-+@property (readonly, weak) NSResponder *firstResponder;
  
 -@property (readonly) NSInteger resizeFlags;
 +@property (readonly) NSEventModifierFlags resizeFlags;
@@ -3352,39 +2689,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -- (void)discardCachedImage;
  
  /* NOTE: minSize/contentMinSize and maxSize/contentMaxSize are ignored when using autolayout.
-  */
-@@ -568,9 +563,9 @@
- @property NSSize minFullScreenContentSize NS_AVAILABLE_MAC(10_11);
- @property NSSize maxFullScreenContentSize NS_AVAILABLE_MAC(10_11);
- 
--@property (nullable, assign) __kindof NSWindowController *windowController;
-+@property (nullable, weak) __kindof NSWindowController *windowController;
- 
- /*
-  This API presents modal-sheets on this window. It replaces NSApp's -beginSheet:modalForWindow:modalDelegate:didEndSelector:contextInfo:.
-@@ -602,7 +597,7 @@
- - (void)removeChildWindow:(NSWindow *)childWin;
- @property (nullable, readonly, copy) NSArray<__kindof NSWindow *> *childWindows;
- 
--@property (nullable, assign) NSWindow *parentWindow;
-+@property (nullable, weak) NSWindow *parentWindow;
- 
- /* Returns NSGraphicsContext used to render the receiver's content on the screen for the calling thread.
- */
-@@ -650,7 +645,7 @@
- 
- #pragma mark - Keyboard UI support (Key View Loop)
- 
--@property (nullable, assign) NSView *initialFirstResponder;
-+@property (nullable, weak) NSView *initialFirstResponder;
- - (void)selectNextKeyView:(nullable id)sender;
- - (void)selectPreviousKeyView:(nullable id)sender;
- - (void)selectKeyViewFollowingView:(NSView *)view;
-@@ -683,9 +678,9 @@
-  */
- @property NSWindowTabbingMode tabbingMode NS_AVAILABLE_MAC(10_12);
- 
- /* Actions that can be called to perform various tabbed window behaviors. UI that is hooked up to these items can be automatically validated by calling NSWindow's validateUserInterfaceItem.
   */
 @@ -694,15 +689,26 @@
  - (IBAction)moveTabToNewWindow:(nullable id)sender NS_AVAILABLE_MAC(10_12);
@@ -3440,16 +2744,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowController.h	2016-10-10 22:25:11.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindowController.h	2017-05-25 22:46:18.000000000 -0400
 
-@@ -52,19 +54,19 @@
- /* The full path of the nib.  If -initWithWindowNibPath:owner: was used to initialize the instance, the path is just returned.  If -initWithWindowNibName:[owner:] was used this locates the nib in the file's owner's class' bundle or in the app's mainBundle and returns the full path (or nil if it cannot be located).  Subclasses can override this to augment the search behavior, but probably ought to call super first.
- */
- @property(nullable, copy, readonly) NSString *windowNibPath;
- 
--@property(assign, readonly) id owner;
-+@property(weak, readonly) id owner;
- 
- /* This allows setting and accessing the autosave name for the controller's window.  If the controller has a window frame autosave name, it will automatically make sure its window gets it set appropriately whenever it gets its window set.
- */
 -@property(nullable, copy) NSString *windowFrameAutosaveName;
 +@property(copy) NSWindowFrameAutosaveName windowFrameAutosaveName;
  
@@ -3602,17 +2896,4 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h	2016-10-10 22:25:11.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h	2017-05-25 22:46:19.000000000 -0400
-
- }
- 
- /* Get the shared instance of NSWorkspace.  This method will create an instance of NSWorkspace if it has not been created yet.  You should not attempt to instantiate instances of NSWorkspace yourself, and you should not attempt to subclass NSWorkspace. */
--+ (NSWorkspace *)sharedWorkspace;
-+@property (class, readonly, strong) NSWorkspace *sharedWorkspace;
- 
- /* Returns the NSNotificationCenter for this NSWorkspace.  All notifications in this header file must be registered on this notification center.  If you register on other notification centers, you will not receive the notifications. */
- @property (readonly, strong) NSNotificationCenter *notificationCenter;
-
 ```
