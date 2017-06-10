@@ -1,7 +1,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **Accelerate** | - | - | [b1](Accelerate-watchOS-xcode9-beta1) **???** <br>  | - |
-| **Accounts** | [b1](Accounts-iOS-xcode9-beta1) **Alex(Locally)** <br>  | - | - | [b1](Accounts-macOS-xcode9-beta1) **Alex(Locally)** <br>  |
+| Accounts | [~~b1~~](Accounts-iOS-xcode9-beta1) [PR2205](https://github.com/xamarin/xamarin-macios/pull/2205) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode9-beta1) [PR2205](https://github.com/xamarin/xamarin-macios/pull/2205) <br>  |
 | ~~AddressBook~~ | [~~b1~~](AddressBook-iOS-xcode9-beta1) *nothing* <br>  | - | - | [~~b1~~](AddressBook-macOS-xcode9-beta1) *nothing* <br>  |
 | ~~AdSupport~~ | [~~b1~~](AdSupport-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](AdSupport-tvOS-xcode9-beta1) *nothing* <br>  | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode9-beta1) **chamons** <br>  |
