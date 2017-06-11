@@ -17,7 +17,7 @@
 | ClockKit | - | - | [~~b1~~](ClockKit-watchOS-xcode9-beta1) [PR2208](https://github.com/xamarin/xamarin-macios/pull/2208) <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode9-beta1) **mandel** <br>  | [b1](CloudKit-tvOS-xcode9-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode9-beta1) **mandel** <br>  | [b1](CloudKit-macOS-xcode9-beta1) **???** <br>  |
 | **ColorSync** | - | - | - | [b1](ColorSync-macOS-xcode9-beta1) **???** <br>  |
-| **Contacts** | [b1](Contacts-iOS-xcode9-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode9-beta1) **???** <br>  | [b1](Contacts-macOS-xcode9-beta1) **???** <br>  |
+| Contacts | [~~b1~~](Contacts-iOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  | - | [~~b1~~](Contacts-watchOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  | [~~b1~~](Contacts-macOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  |
 | **CoreAudio** | [b1](CoreAudio-iOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-macOS-xcode9-beta1) **???** <br>  |
 | **CoreAudioKit** | [b1](CoreAudioKit-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreAudioKit-macOS-xcode9-beta1) **???** <br>  |
 | **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-macOS-xcode9-beta1) **???** <br>  |
