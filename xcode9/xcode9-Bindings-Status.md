@@ -14,7 +14,7 @@
 | AVKit | [~~b1~~](AVKit-iOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  | [~~b1~~](AVKit-tvOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  | - | [~~b1~~](AVKit-macOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  |
 | CallKit | [~~b1~~](CallKit-iOS-xcode9-beta1) [PR2207](https://github.com/xamarin/xamarin-macios/pull/2207) <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode9-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode9-beta1) **???** <br>  |
-| **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode9-beta1) **Alex(Locally)** <br>  | - |
+| ClockKit | - | - | [~~b1~~](ClockKit-watchOS-xcode9-beta1) [PR2208](https://github.com/xamarin/xamarin-macios/pull/2208) <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode9-beta1) **mandel** <br>  | [b1](CloudKit-tvOS-xcode9-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode9-beta1) **mandel** <br>  | [b1](CloudKit-macOS-xcode9-beta1) **???** <br>  |
 | **ColorSync** | - | - | - | [b1](ColorSync-macOS-xcode9-beta1) **???** <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode9-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode9-beta1) **???** <br>  | [b1](Contacts-macOS-xcode9-beta1) **???** <br>  |
