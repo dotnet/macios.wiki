@@ -11,7 +11,7 @@
 | ~~AudioVideoBridging~~ | - | - | - | [b1](AudioVideoBridging-macOS-xcode9-beta1) **not bound** <br>  |
 | ~~Automator~~ | - | - | - | [b1](Automator-macOS-xcode9-beta1) **not bound** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode9-beta1) **mandel** <br>  | [b1](AVFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode9-beta1) **???** <br>  |
-| **AVKit** | [b1](AVKit-iOS-xcode9-beta1) **Alex(Locally)** <br>  | [b1](AVKit-tvOS-xcode9-beta1) **Alex(Locally)** <br>  | - | [b1](AVKit-macOS-xcode9-beta1) **Alex(Locally)** <br>  |
+| AVKit | [~~b1~~](AVKit-iOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  | [~~b1~~](AVKit-tvOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  | - | [~~b1~~](AVKit-macOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode9-beta1) **Alex(Locally)** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode9-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode9-beta1) **???** <br>  |
 | **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode9-beta1) **Alex(Locally)** <br>  | - |
