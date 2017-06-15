@@ -30,7 +30,7 @@
 | ~~CoreMediaIO~~ | - | - | - | [b1](CoreMediaIO-macOS-xcode9-beta1) not bound <br>  |
 | **CoreMIDI** | [b1](CoreMIDI-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreMIDI-macOS-xcode9-beta1) **???** <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode9-beta1) **mandel** <br>  | [b1](CoreML-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreML-macOS-xcode9-beta1) **???** <br>  |
-| **CoreMotion** | [b1](CoreMotion-iOS-xcode9-beta1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode9-beta1) **???** <br>  | - |
+| CoreMotion | [~~b1~~](CoreMotion-iOS-xcode9-beta1) [PR2225](https://github.com/xamarin/xamarin-macios/pull/2225) <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode9-beta1) [PR2225](https://github.com/xamarin/xamarin-macios/pull/2225) <br>  | - |
 | **CoreNFC** | [b1](CoreNFC-iOS-xcode9-beta1) **???** <br>  | [b1](CoreNFC-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode9-beta1) **mandel** <br> [PR2193](https://github.com/xamarin/xamarin-macios/pull/2193) | [b1](CoreSpotlight-tvOS-xcode9-beta1) **mandel** <br> [PR2193](https://github.com/xamarin/xamarin-macios/pull/2193) | - | [b1](CoreSpotlight-macOS-xcode9-beta1) **mandel** <br> [PR2193](https://github.com/xamarin/xamarin-macios/pull/2193) |
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreTelephony-macOS-xcode9-beta1) **???** <br>  |
