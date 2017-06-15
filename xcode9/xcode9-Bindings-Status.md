@@ -25,7 +25,7 @@
 | **CoreFoundation** | [~~b1~~](CoreFoundation-iOS-xcode9-beta1) nothing <br>  | [b1](CoreFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode9-beta1) **???** <br>  |
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode9-beta1) **miguel** <br>  | [b1](CoreGraphics-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode9-beta1) **???** <br>  |
 | **CoreImage** | [b1](CoreImage-iOS-xcode9-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode9-beta1) **???** <br>  |
-| **CoreLocation** | [b1](CoreLocation-iOS-xcode9-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreLocation-macOS-xcode9-beta1) **???** <br>  |
+| CoreLocation | [~~b1~~](CoreLocation-iOS-xcode9-beta1) [PR2224](https://github.com/xamarin/xamarin-macios/pull/2224) <br>  | [~~b1~~](CoreLocation-tvOS-xcode9-beta1) [PR2224](https://github.com/xamarin/xamarin-macios/pull/2224) <br>  | [~~b1~~](CoreLocation-watchOS-xcode9-beta1) [PR2224](https://github.com/xamarin/xamarin-macios/pull/2224) <br>  | [~~b1~~](CoreLocation-macOS-xcode9-beta1) [PR2224](https://github.com/xamarin/xamarin-macios/pull/2224) <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode9-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreMedia-macOS-xcode9-beta1) **???** <br>  |
 | ~~CoreMediaIO~~ | - | - | - | [b1](CoreMediaIO-macOS-xcode9-beta1) not bound <br>  |
 | **CoreMIDI** | [b1](CoreMIDI-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreMIDI-macOS-xcode9-beta1) **???** <br>  |
