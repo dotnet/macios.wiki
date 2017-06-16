@@ -5,6 +5,7 @@
   - [Generator](#generator)
 - [Tests](#tests)
 - [Objective-C Bindings](#objective-c-bindings)
+  - [Naming Guidelines](#naming-guidelines)
   - [Availability attributes messages](#availability-attributes-messages)
     - [Rule #1](#rule-1)
     - [Rule #2](#rule-2)
@@ -82,9 +83,30 @@ Our documentation about `Objective-C` bindings can be found here:
 
 But there are some scenarios where we have have to do some manual work in order to create a nicer API.
 
+### Naming Guidelines
+
+When contributing to [xamarin-macios](https://github.com/xamarin/xamarin-macios) project we follow the [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/) but when something is not covered by it we fallback to [Framework Design Guidelines](http://msdn.microsoft.com/en-us/library/ms229042.aspx) however, the Mono Coding Guidelines take precedent if there is a conflict between them.
+
+There is one catch when it comes to [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines) for **class names capitalization rules**. We keep the Apple's Framework prefix as is (uppercase), take the following example:
+
+`NFCISO15693ReaderSession`
+
+Let us break this intro three parts `NFC`-`ISO`-`15693ReaderSession`
+1. **NFC**: Apple's Framework Prefix, it stays uppercase **NFC**.
+2. **ISO**: Three letter acronym, this follows the [Capitalization Rules for Identifiers](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions) so it is turned into **Iso**.
+3. **15693ReaderSession**: It follows the [Capitalization Rules for Identifiers](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/capitalization-conventions) **15693ReaderSession**.
+
+So the name we expect is: `NFCIso15693ReaderSession`, we can use [Basetype.Name](https://developer.xamarin.com/guides/cross-platform/macios/binding/binding-types-reference/#BaseType.Name) in order to map the .NET class name with the native one.
+
+```csharp
+[BaseType (typeof (NFCReaderSession), Name = "NFCISO15693ReaderSession")]
+interface NFCIso15693ReaderSession {
+}
+```
+
 ### Availability attributes messages
 
-When adding `Deprecated` or `Obsoleted` availability attributes to APIs, it's common to add a message explaining what shoud be used in replacement.
+When adding `Deprecated` or `Obsoleted` availability attributes to APIs, it's common to add a message explaining what should be used in replacement.
 
 Here are the **rules of thumb** when adding such messages:
 
