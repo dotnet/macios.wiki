@@ -87,7 +87,7 @@ But there are some scenarios where we have have to do some manual work in order 
 
 When contributing to [xamarin-macios](https://github.com/xamarin/xamarin-macios) project we follow the [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/) but when something is not covered by it we fallback to [Framework Design Guidelines](http://msdn.microsoft.com/en-us/library/ms229042.aspx) however, the Mono Coding Guidelines take precedent if there is a conflict between them.
 
-There is one catch when it comes to [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines) for **class names capitalization rules**. We keep the Apple's Framework prefix as is (uppercase), take the following example:
+There is one catch when it comes to [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines) for **name capitalization rules**. We keep the Apple's Framework prefix as is (uppercase), take the following example:
 
 `NFCISO15693ReaderSession`
 
