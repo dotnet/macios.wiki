@@ -112,7 +112,7 @@
 | **Vision** | [b1](Vision-iOS-xcode9-beta1) **mandel** <br>  | [b1](Vision-tvOS-xcode9-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode9-beta1) **???** <br>  |
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode9-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode9-beta1) **???** <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode9-beta1) **???** <br>  | - |
-| **WebKit** | [b1](WebKit-iOS-xcode9-beta1) **miguel** <br>  | - | - | [b1](WebKit-macOS-xcode9-beta1) **miguel** <br>  |
+| **WebKit** | [b1](WebKit-iOS-xcode9-beta1) **miguel [PR2228](https://github.com/xamarin/xamarin-macios/pull/2228)** <br>  | - | - | [b1](WebKit-macOS-xcode9-beta1) **miguel [PR2228](https://github.com/xamarin/xamarin-macios/pull/2228)** <br>  |
 ### Legend
 * There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
 * The bindings are not complete for frameworks in **bold**;
