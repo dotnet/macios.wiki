@@ -106,7 +106,7 @@
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode9-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode9-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode9-beta1) **???** <br>  | - |
-| **UserNotifications** | [b1](UserNotifications-iOS-xcode9-beta1) **miguel[PR2229](https://github.com/xamarin/xamarin-macios/pull/2229)** <br>  | [b1](UserNotifications-tvOS-xcode9-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode9-beta1) **???** <br>  | - |
+| **UserNotifications** | [b1](UserNotifications-iOS-xcode9-beta1) **miguel [PR2229](https://github.com/xamarin/xamarin-macios/pull/2229)** <br>  | [b1](UserNotifications-tvOS-xcode9-beta1) **miguel [PR2229](https://github.com/xamarin/xamarin-macios/pull/2229)** <br>  | [b1](UserNotifications-watchOS-xcode9-beta1) **miguel [PR2229](https://github.com/xamarin/xamarin-macios/pull/2229)** <br>  | - |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode9-beta1) **???** <br>  | [b1](VideoSubscriberAccount-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode9-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode9-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode9-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode9-beta1) **mandel** <br>  | [b1](Vision-tvOS-xcode9-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode9-beta1) **???** <br>  |
