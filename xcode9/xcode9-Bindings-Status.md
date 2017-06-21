@@ -99,10 +99,10 @@
 | ~~SecurityFoundation~~ | - | - | - | [b1](SecurityFoundation-macOS-xcode9-beta1) nothing <br>  |
 | ~~SecurityInterface~~ | - | - | - | ~~[b1](SecurityInterface-macOS-xcode9-beta1)~~ not bound <br>  |
 | **Social** | [b1](Social-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **Speech** | [b1](Speech-iOS-xcode9-beta1) nothing <br>  | - | - | - |
+| ~~Speech~~ | [b1](Speech-iOS-xcode9-beta1) nothing <br>  | - | - | - |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode9-beta1) **vincent** <br>  | [b1](SpriteKit-tvOS-xcode9-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode9-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode9-beta1) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode9-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](StoreKit-macOS-xcode9-beta1) **???** <br>  |
-| ~~**SystemConfiguration**~~ | ~~[b1](SystemConfiguration-iOS-xcode9-beta1)~~ nothing <br>  | ~~[b1](SystemConfiguration-tvOS-xcode9-beta1)~~ <br>  | - | ~~[b1](SystemConfiguration-macOS-xcode9-beta1)~~ <br>  |
+| ~~SystemConfiguration~~ | ~~[b1](SystemConfiguration-iOS-xcode9-beta1)~~ nothing <br>  | ~~[b1](SystemConfiguration-tvOS-xcode9-beta1)~~ <br>  | - | ~~[b1](SystemConfiguration-macOS-xcode9-beta1)~~ <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode9-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode9-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode9-beta1) **???** <br>  | - |
