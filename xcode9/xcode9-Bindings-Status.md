@@ -4,7 +4,7 @@
 | Accounts | [~~b1~~](Accounts-iOS-xcode9-beta1) [PR2205](https://github.com/xamarin/xamarin-macios/pull/2205) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode9-beta1) [PR2205](https://github.com/xamarin/xamarin-macios/pull/2205) <br>  |
 | ~~AddressBook~~ | [~~b1~~](AddressBook-iOS-xcode9-beta1) *nothing* <br>  | - | - | [~~b1~~](AddressBook-macOS-xcode9-beta1) *nothing* <br>  |
 | **AdSupport** | [~~b1~~](AdSupport-iOS-xcode9-beta1) *nothing* <br>  [b2](AdSupport-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](AdSupport-tvOS-xcode9-beta1) *nothing* <br>  [b2](AdSupport-tvOS-xcode9-beta2) **???** <br>  | - | - |
-| **AppKit** | - | - | - | [~~b1~~](AppKit-macOS-xcode9-beta1) *nothing* <br>  [b2](AppKit-macOS-xcode9-beta2) **???** <br>  |
+| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode9-beta1) **Chris** <br>  [b2](AppKit-macOS-xcode9-beta2) **Chris** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | ~~AssetsLibrary~~ | [~~b1~~](AssetsLibrary-iOS-xcode9-beta1) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-iOS-xcode9-beta2) **???** <br>  | [b1](AudioToolbox-tvOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-tvOS-xcode9-beta2) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-macOS-xcode9-beta2) **???** <br>  |
@@ -114,6 +114,10 @@
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode9-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode9-beta1) **???** <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode9-beta1) **???** <br>  [b2](WatchKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](WatchKit-watchOS-xcode9-beta1) **???** <br>  [b2](WatchKit-watchOS-xcode9-beta2) **???** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode9-beta1) **???** <br>  [b2](WebKit-macOS-xcode9-beta2) **???** <br>  |
+### README
+* When picking a framework: add your name to the API diff iteself, bellow the framework name. E.g: `## Sebastien`.
+* When you created a PR for a given framework: add the PR link to the API diff, bellow the framework name and your name. E.g: `## [PR XXXX](https://github.com).`
+* When the PR has been merged: empty the entire API diff file and only keep the framework line at the very top. E.g: `#ARKit.framework`. *Note: you can keep a link to the PR on the same line.*
 ### Legend
 * There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
 * The bindings are not complete for frameworks in **bold**;

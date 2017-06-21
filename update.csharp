@@ -117,6 +117,11 @@ foreach (var framework in frameworks) {
 	table.AppendLine (sb.ToString ());
 }
 
+table.AppendLine ("### README");
+table.AppendLine ("* When picking a framework: add your name to the API diff iteself, bellow the framework name. E.g: `## Sebastien`.");
+table.AppendLine ("* When you created a PR for a given framework: add the PR link to the API diff, bellow the framework name and your name. E.g: `## [PR XXXX](https://github.com).`");
+table.AppendLine ("* When the PR has been merged: empty the entire API diff file and only keep the framework line at the very top. E.g: `#ARKit.framework`. *Note: you can keep a link to the PR on the same line.*");
+
 table.AppendLine ("### Legend");
 table.AppendLine ("* There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);");
 table.AppendLine ("* The bindings are not complete for frameworks in **bold**;");
