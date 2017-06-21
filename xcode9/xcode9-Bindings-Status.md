@@ -66,7 +66,7 @@
 | **IOSurface** | [b1](IOSurface-iOS-xcode9-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode9-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode9-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode9-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode9-beta1) **???** <br>  |
 | ~~Kernel~~ | - | - | - | [b1](Kernel-macOS-xcode9-beta1) Not bound <br>  |
-| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9-beta1) **???** <br>  |
+| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9-beta1) **Risi** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9-beta1) **Risi** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
 | MediaLibrary | - | - | - | [b1](MediaLibrary-macOS-xcode9-beta1) **Risi** [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  |
