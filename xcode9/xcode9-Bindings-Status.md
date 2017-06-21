@@ -49,7 +49,7 @@
 | **GameController** | [b1](GameController-iOS-xcode9-beta1) **???** <br>  | [b1](GameController-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode9-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode9-beta1) **???** <br>  |
-| **GLKit** | [b1](GLKit-iOS-xcode9-beta1) **???** <br>  | [b1](GLKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GLKit-macOS-xcode9-beta1) **???** <br>  |
+| ~~GLKit~~ | [~~b1~~](GLKit-iOS-xcode9-beta1) no changes <br>  | [~~b1~~](GLKit-tvOS-xcode9-beta1) no changes <br>  | - | [~~b1~~](GLKit-macOS-xcode9-beta1) no changes <br>  |
 | ~~GSS~~ | - | - | - | [b1](GSS-macOS-xcode9-beta1) nothing <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
