@@ -3,116 +3,117 @@
 | ~~Accelerate~~ | - | - | [~~b1~~](Accelerate-watchOS-xcode9-beta1) *nothing* <br>  | - |
 | Accounts | [~~b1~~](Accounts-iOS-xcode9-beta1) [PR2205](https://github.com/xamarin/xamarin-macios/pull/2205) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode9-beta1) [PR2205](https://github.com/xamarin/xamarin-macios/pull/2205) <br>  |
 | ~~AddressBook~~ | [~~b1~~](AddressBook-iOS-xcode9-beta1) *nothing* <br>  | - | - | [~~b1~~](AddressBook-macOS-xcode9-beta1) *nothing* <br>  |
-| ~~AdSupport~~ | [~~b1~~](AdSupport-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](AdSupport-tvOS-xcode9-beta1) *nothing* <br>  | - | - |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode9-beta1) **chamons** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode9-beta1) **vincent [PR 2187](https://github.com/xamarin/xamarin-macios/pull/2187)** <br>  | - | - | - |
+| **AdSupport** | [~~b1~~](AdSupport-iOS-xcode9-beta1) *nothing* <br>  [b2](AdSupport-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](AdSupport-tvOS-xcode9-beta1) *nothing* <br>  [b2](AdSupport-tvOS-xcode9-beta2) **???** <br>  | - | - |
+| **AppKit** | - | - | - | [~~b1~~](AppKit-macOS-xcode9-beta1) *nothing* <br>  [b2](AppKit-macOS-xcode9-beta2) **???** <br>  |
+| **ARKit** | [b1](ARKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | ~~AssetsLibrary~~ | [~~b1~~](AssetsLibrary-iOS-xcode9-beta1) *nothing* <br>  | - | - | - |
-| **AudioToolbox** | [b1](AudioToolbox-iOS-xcode9-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode9-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode9-beta1) **???** <br>  |
-| ~~AudioVideoBridging~~ | - | - | - | [b1](AudioVideoBridging-macOS-xcode9-beta1) **not bound** <br>  |
-| ~~Automator~~ | - | - | - | [b1](Automator-macOS-xcode9-beta1) **not bound** <br>  |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode9-beta1) **mandel** <br>  | [b1](AVFoundation-tvOS-xcode9-beta1) **mandel** <br>  | [b1](AVFoundation-watchOS-xcode9-beta1) **mandel** <br>  | [b1](AVFoundation-macOS-xcode9-beta1) **mandel** <br>  |
-| AVKit | [~~b1~~](AVKit-iOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  | [~~b1~~](AVKit-tvOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  | - | [~~b1~~](AVKit-macOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  |
-| CallKit | [~~b1~~](CallKit-iOS-xcode9-beta1) [PR2207](https://github.com/xamarin/xamarin-macios/pull/2207) <br>  | - | - | - |
+| **AudioToolbox** | [b1](AudioToolbox-iOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-iOS-xcode9-beta2) **???** <br>  | [b1](AudioToolbox-tvOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-tvOS-xcode9-beta2) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-macOS-xcode9-beta2) **???** <br>  |
+| **AudioVideoBridging** | - | - | - | [b1](AudioVideoBridging-macOS-xcode9-beta1) **not bound** <br>  [b2](AudioVideoBridging-macOS-xcode9-beta2) **???** <br>  |
+| **Automator** | - | - | - | [b1](Automator-macOS-xcode9-beta1) **not bound** <br>  [b2](Automator-macOS-xcode9-beta2) **???** <br>  |
+| **AVFoundation** | [b1](AVFoundation-iOS-xcode9-beta1) **???** <br>  [b2](AVFoundation-iOS-xcode9-beta2) **???** <br>  | [b1](AVFoundation-tvOS-xcode9-beta1) **???** <br>  [b2](AVFoundation-tvOS-xcode9-beta2) **???** <br>  | [b1](AVFoundation-watchOS-xcode9-beta1) **???** <br>  [b2](AVFoundation-watchOS-xcode9-beta2) **???** <br>  | [b1](AVFoundation-macOS-xcode9-beta1) **???** <br>  [b2](AVFoundation-macOS-xcode9-beta2) **???** <br>  |
+| **AVKit** | [~~b1~~](AVKit-iOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  [b2](AVKit-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](AVKit-tvOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  [b2](AVKit-tvOS-xcode9-beta2) **???** <br>  | - | [~~b1~~](AVKit-macOS-xcode9-beta1) [PR2206](https://github.com/xamarin/xamarin-macios/pull/2206) <br>  [b2](AVKit-macOS-xcode9-beta2) **???** <br>  |
+| **CallKit** | [~~b1~~](CallKit-iOS-xcode9-beta1) [PR2207](https://github.com/xamarin/xamarin-macios/pull/2207) <br>  [b2](CallKit-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode9-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode9-beta1) **???** <br>  |
-| ClockKit | - | - | [~~b1~~](ClockKit-watchOS-xcode9-beta1) [PR2208](https://github.com/xamarin/xamarin-macios/pull/2208) <br>  | - |
-| **CloudKit** | [b1](CloudKit-iOS-xcode9-beta1) **mandel** <br>  | [b1](CloudKit-tvOS-xcode9-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode9-beta1) **mandel** <br>  | [b1](CloudKit-macOS-xcode9-beta1) **???** <br>  |
+| **ClockKit** | - | - | [~~b1~~](ClockKit-watchOS-xcode9-beta1) [PR2208](https://github.com/xamarin/xamarin-macios/pull/2208) <br>  [b2](ClockKit-watchOS-xcode9-beta2) **???** <br>  | - |
+| **CloudKit** | [b1](CloudKit-iOS-xcode9-beta1) **???** <br>  [b2](CloudKit-iOS-xcode9-beta2) **???** <br>  | [b1](CloudKit-tvOS-xcode9-beta1) **???** <br>  [b2](CloudKit-tvOS-xcode9-beta2) **???** <br>  | [b1](CloudKit-watchOS-xcode9-beta1) **???** <br>  [b2](CloudKit-watchOS-xcode9-beta2) **???** <br>  | [b1](CloudKit-macOS-xcode9-beta1) **???** <br>  [b2](CloudKit-macOS-xcode9-beta2) **???** <br>  |
 | **ColorSync** | - | - | - | [b1](ColorSync-macOS-xcode9-beta1) **???** <br>  |
-| Contacts | [~~b1~~](Contacts-iOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  | - | [~~b1~~](Contacts-watchOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  | [~~b1~~](Contacts-macOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  |
+| **Contacts** | [~~b1~~](Contacts-iOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  [b2](Contacts-iOS-xcode9-beta2) **???** <br>  | - | [~~b1~~](Contacts-watchOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  [b2](Contacts-watchOS-xcode9-beta2) **???** <br>  | [~~b1~~](Contacts-macOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  [b2](Contacts-macOS-xcode9-beta2) **???** <br>  |
 | **CoreAudio** | [b1](CoreAudio-iOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-macOS-xcode9-beta1) **???** <br>  |
 | CoreAudioKit | [~~b1~~](CoreAudioKit-iOS-xcode9-beta1) [PR2212](https://github.com/xamarin/xamarin-macios/pull/2212) <br>  | - | - | [~~b1~~](CoreAudioKit-macOS-xcode9-beta1) [PR2212](https://github.com/xamarin/xamarin-macios/pull/2212) <br>  |
-| **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreBluetooth-macOS-xcode9-beta1) **???** <br>  |
-| **CoreData** | [b1](CoreData-iOS-xcode9-beta1) **mandel** <br> [PR2210](https://github.com/xamarin/xamarin-macios/pull/2210) | [b1](CoreData-tvOS-xcode9-beta1) **mandel** <br> [PR2210](https://github.com/xamarin/xamarin-macios/pull/2210) | [b1](CoreData-watchOS-xcode9-beta1) **mandel** <br> [PR2210](https://github.com/xamarin/xamarin-macios/pull/2210) | [b1](CoreData-macOS-xcode9-beta1) **mandel** [PR2210](https://github.com/xamarin/xamarin-macios/pull/2210) <br>  |
-| **CoreFoundation** | [~~b1~~](CoreFoundation-iOS-xcode9-beta1) nothing <br>  | [b1](CoreFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode9-beta1) **???** <br>  |
-| **CoreGraphics** | [b1](CoreGraphics-iOS-xcode9-beta1) **miguel** <br>  | [b1](CoreGraphics-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode9-beta1) **???** <br>  |
-| **CoreImage** | [b1](CoreImage-iOS-xcode9-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode9-beta1) **???** <br>  |
+| **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode9-beta1) **???** <br>  [b2](CoreBluetooth-iOS-xcode9-beta2) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode9-beta1) **???** <br>  [b2](CoreBluetooth-tvOS-xcode9-beta2) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode9-beta1) **???** <br>  [b2](CoreBluetooth-watchOS-xcode9-beta2) **???** <br>  | [b1](CoreBluetooth-macOS-xcode9-beta1) **???** <br>  [b2](CoreBluetooth-macOS-xcode9-beta2) **???** <br>  |
+| **CoreData** | [b1](CoreData-iOS-xcode9-beta1) **???** <br>  | [b1](CoreData-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreData-macOS-xcode9-beta1) **???** <br>  |
+| **CoreFoundation** | [b1](CoreFoundation-iOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode9-beta1) **???** <br>  |
+| **CoreGraphics** | [b1](CoreGraphics-iOS-xcode9-beta1) **???** <br>  [b2](CoreGraphics-iOS-xcode9-beta2) **???** <br>  | [b1](CoreGraphics-tvOS-xcode9-beta1) **???** <br>  [b2](CoreGraphics-tvOS-xcode9-beta2) **???** <br>  | [b1](CoreGraphics-watchOS-xcode9-beta1) **???** <br>  [b2](CoreGraphics-watchOS-xcode9-beta2) **???** <br>  | [b1](CoreGraphics-macOS-xcode9-beta1) **???** <br>  [b2](CoreGraphics-macOS-xcode9-beta2) **???** <br>  |
+| **CoreImage** | [b1](CoreImage-iOS-xcode9-beta1) **???** <br>  [b2](CoreImage-iOS-xcode9-beta2) **???** <br>  | [b1](CoreImage-tvOS-xcode9-beta1) **???** <br>  [b2](CoreImage-tvOS-xcode9-beta2) **???** <br>  | - | [b1](CoreImage-macOS-xcode9-beta1) **???** <br>  [b2](CoreImage-macOS-xcode9-beta2) **???** <br>  |
 | CoreLocation | [~~b1~~](CoreLocation-iOS-xcode9-beta1) [PR2224](https://github.com/xamarin/xamarin-macios/pull/2224) <br>  | [~~b1~~](CoreLocation-tvOS-xcode9-beta1) [PR2224](https://github.com/xamarin/xamarin-macios/pull/2224) <br>  | [~~b1~~](CoreLocation-watchOS-xcode9-beta1) [PR2224](https://github.com/xamarin/xamarin-macios/pull/2224) <br>  | [~~b1~~](CoreLocation-macOS-xcode9-beta1) [PR2224](https://github.com/xamarin/xamarin-macios/pull/2224) <br>  |
-| **CoreMedia** | [b1](CoreMedia-iOS-xcode9-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreMedia-macOS-xcode9-beta1) **???** <br>  |
-| ~~CoreMediaIO~~ | - | - | - | [b1](CoreMediaIO-macOS-xcode9-beta1) not bound <br>  |
-| ~~CoreMIDI~~ | [b1](CoreMIDI-iOS-xcode9-beta1) nothing <br>  | - | - | [b1](CoreMIDI-macOS-xcode9-beta1) nothing <br>  |
-| **CoreML** | [b1](CoreML-iOS-xcode9-beta1) **mandel** <br>  | [b1](CoreML-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreML-macOS-xcode9-beta1) **???** <br>  |
-| CoreMotion | [~~b1~~](CoreMotion-iOS-xcode9-beta1) [PR2225](https://github.com/xamarin/xamarin-macios/pull/2225) <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode9-beta1) [PR2225](https://github.com/xamarin/xamarin-macios/pull/2225) <br>  | - |
-| CoreNFC | [~~b1~~](CoreNFC-iOS-xcode9-beta1) [PR2226](https://github.com/xamarin/xamarin-macios/pull/2226) <br>  | [~~b1~~](CoreNFC-tvOS-xcode9-beta1) [PR2226](https://github.com/xamarin/xamarin-macios/pull/2226) <br>  | - | - |
-| **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode9-beta1) **mandel** <br> [PR2193](https://github.com/xamarin/xamarin-macios/pull/2193) | [b1](CoreSpotlight-tvOS-xcode9-beta1) **mandel** <br> [PR2193](https://github.com/xamarin/xamarin-macios/pull/2193) | - | [b1](CoreSpotlight-macOS-xcode9-beta1) **mandel** <br> [PR2193](https://github.com/xamarin/xamarin-macios/pull/2193) |
+| **CoreMedia** | [b1](CoreMedia-iOS-xcode9-beta1) **???** <br>  [b2](CoreMedia-iOS-xcode9-beta2) **???** <br>  | [b1](CoreMedia-tvOS-xcode9-beta1) **???** <br>  [b2](CoreMedia-tvOS-xcode9-beta2) **???** <br>  | - | [b1](CoreMedia-macOS-xcode9-beta1) **???** <br>  [b2](CoreMedia-macOS-xcode9-beta2) **???** <br>  |
+| **CoreMediaIO** | - | - | - | [b1](CoreMediaIO-macOS-xcode9-beta1) **???** <br>  [b2](CoreMediaIO-macOS-xcode9-beta2) **???** <br>  |
+| ~~CoreMIDI~~ | [~~b1~~](CoreMIDI-iOS-xcode9-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreMIDI-macOS-xcode9-beta1) *nothing* <br>  |
+| **CoreML** | [b1](CoreML-iOS-xcode9-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreML-macOS-xcode9-beta1) **???** <br>  |
+| **CoreMotion** | [~~b1~~](CoreMotion-iOS-xcode9-beta1) [PR2225](https://github.com/xamarin/xamarin-macios/pull/2225) <br>  [b2](CoreMotion-iOS-xcode9-beta2) **???** <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode9-beta1) [PR2225](https://github.com/xamarin/xamarin-macios/pull/2225) <br>  [b2](CoreMotion-watchOS-xcode9-beta2) **???** <br>  | - |
+| **CoreNFC** | [~~b1~~](CoreNFC-iOS-xcode9-beta1) [PR2226](https://github.com/xamarin/xamarin-macios/pull/2226) <br>  [b2](CoreNFC-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](CoreNFC-tvOS-xcode9-beta1) [PR2226](https://github.com/xamarin/xamarin-macios/pull/2226) <br>  [b2](CoreNFC-tvOS-xcode9-beta2) **???** <br>  | - | - |
+| **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode9-beta1) **???** <br>  | [b1](CoreSpotlight-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreSpotlight-macOS-xcode9-beta1) **???** <br>  |
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreTelephony-macOS-xcode9-beta1) **???** <br>  |
-| **CoreText** | [b1](CoreText-iOS-xcode9-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreText-macOS-xcode9-beta1) **???** <br>  |
-| **CoreVideo** | [b1](CoreVideo-iOS-xcode9-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CoreVideo-macOS-xcode9-beta1) **???** <br>  |
-| ~~CoreWLAN~~ | - | - | - | ~~[b1](CoreWLAN-macOS-xcode9-beta1)~~ nothing <br>  |
-| ~~CryptoTokenKit~~ | - | - | - | ~~[b1](CryptoTokenKit-macOS-xcode9-beta1)~~ not bound <br>  |
+| **CoreText** | [b1](CoreText-iOS-xcode9-beta1) **???** <br>  [b2](CoreText-iOS-xcode9-beta2) **???** <br>  | [b1](CoreText-tvOS-xcode9-beta1) **???** <br>  [b2](CoreText-tvOS-xcode9-beta2) **???** <br>  | [b1](CoreText-watchOS-xcode9-beta1) **???** <br>  [b2](CoreText-watchOS-xcode9-beta2) **???** <br>  | [b1](CoreText-macOS-xcode9-beta1) **???** <br>  [b2](CoreText-macOS-xcode9-beta2) **???** <br>  |
+| **CoreVideo** | [b1](CoreVideo-iOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-iOS-xcode9-beta2) **???** <br>  | [b1](CoreVideo-tvOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-tvOS-xcode9-beta2) **???** <br>  | [b2](CoreVideo-watchOS-xcode9-beta2) **???** <br>  | [b1](CoreVideo-macOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-macOS-xcode9-beta2) **???** <br>  |
+| **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode9-beta1) **nothing** <br>  |
+| **CryptoTokenKit** | - | - | - | [b1](CryptoTokenKit-macOS-xcode9-beta1) **not bound** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode9-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **EventKit** | [b1](EventKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode9-beta1) **???** <br>  | [b1](EventKit-macOS-xcode9-beta1) **???** <br>  |
 | **EventKitUI** | [b1](EventKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ExternalAccessory-macOS-xcode9-beta1) **???** <br>  |
-| **FileProvider** | [b1](FileProvider-iOS-xcode9-beta1) **???** <br>  | - | - | - |
+| **FileProvider** | [b1](FileProvider-iOS-xcode9-beta1) **???** <br>  [b2](FileProvider-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| FinderSync | - | - | - | [b1](FinderSync-macOS-xcode9-beta1) **risi** [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219)<br>  |
-| ~~Foundation~~ | [b1](Foundation-iOS-xcode9-beta1) **Risi** [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  | [~~b1~~](Foundation-tvOS-xcode9-beta1) **Risi** [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  | [~~b1~~](Foundation-watchOS-xcode9-beta1) **Risi** [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  | [~~b1~~](Foundation-macOS-xcode9-beta1) **Risi** [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  |
-| **GameController** | [b1](GameController-iOS-xcode9-beta1) **???** <br>  | [b1](GameController-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode9-beta1) **???** <br>  |
+| **FinderSync** | - | - | - | [b1](FinderSync-macOS-xcode9-beta1) **Risi (Locally)** <br>  [b2](FinderSync-macOS-xcode9-beta2) **???** <br>  |
+| **Foundation** | [b1](Foundation-iOS-xcode9-beta1) **Risi** <br>  [b2](Foundation-iOS-xcode9-beta2) **???** <br>  | [b1](Foundation-tvOS-xcode9-beta1) **Risi** <br>  [b2](Foundation-tvOS-xcode9-beta2) **???** <br>  | [b1](Foundation-watchOS-xcode9-beta1) **Risi** <br>  [b2](Foundation-watchOS-xcode9-beta2) **???** <br>  | [b1](Foundation-macOS-xcode9-beta1) **Risi** <br>  [b2](Foundation-macOS-xcode9-beta2) **???** <br>  |
+| **GameController** | [b1](GameController-iOS-xcode9-beta1) **???** <br>  [b2](GameController-iOS-xcode9-beta2) **???** <br>  | [b1](GameController-tvOS-xcode9-beta1) **???** <br>  [b2](GameController-tvOS-xcode9-beta2) **???** <br>  | - | [b1](GameController-macOS-xcode9-beta1) **???** <br>  [b2](GameController-macOS-xcode9-beta2) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9-beta1) **???** <br>  |
-| **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode9-beta1) **???** <br>  |
-| ~~GLKit~~ | [~~b1~~](GLKit-iOS-xcode9-beta1) no changes <br>  | [~~b1~~](GLKit-tvOS-xcode9-beta1) no changes <br>  | - | [~~b1~~](GLKit-macOS-xcode9-beta1) no changes <br>  |
-| ~~GSS~~ | - | - | - | [b1](GSS-macOS-xcode9-beta1) nothing <br>  |
-| **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  | - |
+| **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-tvOS-xcode9-beta2) **???** <br>  | - | [b1](GameplayKit-macOS-xcode9-beta1) **???** <br>  |
+| **GLKit** | [b1](GLKit-iOS-xcode9-beta1) **Risi** <br>  | [b1](GLKit-tvOS-xcode9-beta1) **Risi** <br>  | - | [b1](GLKit-macOS-xcode9-beta1) **Risi** <br>  |
+| **GSS** | - | - | - | [b1](GSS-macOS-xcode9-beta1) **???** <br>  |
+| **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  [b2](HealthKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  [b2](HealthKit-watchOS-xcode9-beta2) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **vincent** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **???** <br>  | - |
-| **iAd** | [b1](iAd-iOS-xcode9-beta1) **???** <br>  | - | - | - |
+| **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **???** <br>  [b2](HomeKit-iOS-xcode9-beta2) **???** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **???** <br>  [b2](HomeKit-tvOS-xcode9-beta2) **???** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **???** <br>  [b2](HomeKit-watchOS-xcode9-beta2) **???** <br>  | - |
+| **iAd** | [b1](iAd-iOS-xcode9-beta1) **???** <br>  [b2](iAd-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| ~~ImageCaptureCore~~ | - | - | - | ~~[b1](ImageCaptureCore-macOS-xcode9-beta1)~~ not bound <br>  |
+| **ImageCaptureCore** | - | - | - | [b1](ImageCaptureCore-macOS-xcode9-beta1) **not bound** <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode9-beta1) **???** <br>  |
-| ~~IMServicePlugIn~~ | - | - | - | ~~[b1](IMServicePlugIn-macOS-xcode9-beta1)~~ not bound <br>  |
-| **Intents** | [b1](Intents-iOS-xcode9-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9-beta1) **???** <br>  | [b1](Intents-macOS-xcode9-beta1) **???** <br>  |
-| **IntentsUI** | [b1](IntentsUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| ~~IOBluetooth~~ | - | - | - | ~~[b1](IOBluetooth-macOS-xcode9-beta1)~~ not bound <br>  |
-| ~~IOKit~~ | - | - | - | [b1](IOKit-macOS-xcode9-beta1) not bound <br>  |
-| **IOSurface** | [b1](IOSurface-iOS-xcode9-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode9-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode9-beta1) **???** <br>  |
-| ~~JavaScriptCore~~ | [b1](JavaScriptCore-iOS-xcode9-beta1) nothing <br>  | [b1](JavaScriptCore-tvOS-xcode9-beta1) nothing <br>  | - | [b1](JavaScriptCore-macOS-xcode9-beta1) nothing <br>  |
-| ~~Kernel~~ | - | - | - | [b1](Kernel-macOS-xcode9-beta1) Not bound <br>  |
-| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9-beta1) **Risi** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9-beta1) **Risi** <br>  |
-| **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
-| MediaLibrary | - | - | - | [b1](MediaLibrary-macOS-xcode9-beta1) **Risi** [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
-| **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  |
+| **IMServicePlugIn** | - | - | - | [b1](IMServicePlugIn-macOS-xcode9-beta1) **not bound** <br>  |
+| **Intents** | [b1](Intents-iOS-xcode9-beta1) **???** <br>  [b2](Intents-iOS-xcode9-beta2) **???** <br>  | - | [b1](Intents-watchOS-xcode9-beta1) **???** <br>  [b2](Intents-watchOS-xcode9-beta2) **???** <br>  | [b1](Intents-macOS-xcode9-beta1) **???** <br>  [b2](Intents-macOS-xcode9-beta2) **???** <br>  |
+| **IntentsUI** | [b1](IntentsUI-iOS-xcode9-beta1) **???** <br>  [b2](IntentsUI-iOS-xcode9-beta2) **???** <br>  | - | - | - |
+| **IOBluetooth** | - | - | - | [b1](IOBluetooth-macOS-xcode9-beta1) **not bound** <br>  [b2](IOBluetooth-macOS-xcode9-beta2) **???** <br>  |
+| **IOKit** | - | - | - | [b1](IOKit-macOS-xcode9-beta1) **???** <br>  [b2](IOKit-macOS-xcode9-beta2) **???** <br>  |
+| **IOSurface** | [b1](IOSurface-iOS-xcode9-beta1) **???** <br>  [b2](IOSurface-iOS-xcode9-beta2) **???** <br>  | [b1](IOSurface-tvOS-xcode9-beta1) **???** <br>  [b2](IOSurface-tvOS-xcode9-beta2) **???** <br>  | - | [b1](IOSurface-macOS-xcode9-beta1) **???** <br>  [b2](IOSurface-macOS-xcode9-beta2) **???** <br>  |
+| ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode9-beta1) *nothing* <br>  |
+| **Kernel** | - | - | - | [b1](Kernel-macOS-xcode9-beta1) **???** <br>  [b2](Kernel-macOS-xcode9-beta2) **???** <br>  |
+| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9-beta1) **???** <br>  [b2](LocalAuthentication-iOS-xcode9-beta2) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9-beta1) **???** <br>  [b2](LocalAuthentication-macOS-xcode9-beta2) **???** <br>  |
+| **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  [b2](MapKit-watchOS-xcode9-beta2) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
+| **MediaLibrary** | - | - | - | [b1](MediaLibrary-macOS-xcode9-beta1) **Risi (Locally)** <br>  |
+| **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-iOS-xcode9-beta2) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-tvOS-xcode9-beta2) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-macOS-xcode9-beta2) **???** <br>  |
 | **Messages** | [b1](Messages-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **MessageUI** | [b1](MessageUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **Metal** | [b1](Metal-iOS-xcode9-beta1) **mandel** <br>  | [b1](Metal-tvOS-xcode9-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode9-beta1) **???** <br>  |
-| **MetalKit** | [b1](MetalKit-iOS-xcode9-beta1) **mandel** <br>  | [b1](MetalKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MetalKit-macOS-xcode9-beta1) **???** <br>  |
-| **MetalPerformanceShaders** | [b1](MetalPerformanceShaders-iOS-xcode9-beta1) **???** <br>  | [b1](MetalPerformanceShaders-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MetalPerformanceShaders-macOS-xcode9-beta1) **???** <br>  |
+| **Metal** | [b1](Metal-iOS-xcode9-beta1) **???** <br>  [b2](Metal-iOS-xcode9-beta2) **???** <br>  | [b1](Metal-tvOS-xcode9-beta1) **???** <br>  [b2](Metal-tvOS-xcode9-beta2) **???** <br>  | - | [b1](Metal-macOS-xcode9-beta1) **???** <br>  [b2](Metal-macOS-xcode9-beta2) **???** <br>  |
+| **MetalKit** | [b1](MetalKit-iOS-xcode9-beta1) **???** <br>  [b2](MetalKit-iOS-xcode9-beta2) **???** <br>  | [b1](MetalKit-tvOS-xcode9-beta1) **???** <br>  [b2](MetalKit-tvOS-xcode9-beta2) **???** <br>  | - | [b1](MetalKit-macOS-xcode9-beta1) **???** <br>  [b2](MetalKit-macOS-xcode9-beta2) **???** <br>  |
+| **MetalPerformanceShaders** | [b1](MetalPerformanceShaders-iOS-xcode9-beta1) **???** <br>  [b2](MetalPerformanceShaders-iOS-xcode9-beta2) **???** <br>  | [b1](MetalPerformanceShaders-tvOS-xcode9-beta1) **???** <br>  [b2](MetalPerformanceShaders-tvOS-xcode9-beta2) **???** <br>  | - | [b1](MetalPerformanceShaders-macOS-xcode9-beta1) **???** <br>  [b2](MetalPerformanceShaders-macOS-xcode9-beta2) **???** <br>  |
+| **MobileCoreServices** | [b2](MobileCoreServices-iOS-xcode9-beta2) **???** <br>  | [b2](MobileCoreServices-tvOS-xcode9-beta2) **???** <br>  | [b2](MobileCoreServices-watchOS-xcode9-beta2) **???** <br>  | - |
 | **ModelIO** | [b1](ModelIO-iOS-xcode9-beta1) **???** <br>  | [b1](ModelIO-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ModelIO-macOS-xcode9-beta1) **???** <br>  |
 | **MultipeerConnectivity** | [b1](MultipeerConnectivity-iOS-xcode9-beta1) **???** <br>  | [b1](MultipeerConnectivity-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MultipeerConnectivity-macOS-xcode9-beta1) **???** <br>  |
-| **NetworkExtension** | [b1](NetworkExtension-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode9-beta1) **???** <br>  |
-| ~~NotificationCenter~~ | - | - | - | [b1](NotificationCenter-macOS-xcode9-beta1) nothing <br>  |
-| **OpenGLES** | [b1](OpenGLES-iOS-xcode9-beta1) **???** <br>  | [b1](OpenGLES-tvOS-xcode9-beta1) **???** <br>  | - | - |
+| **NetworkExtension** | [b1](NetworkExtension-iOS-xcode9-beta1) **???** <br>  [b2](NetworkExtension-iOS-xcode9-beta2) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode9-beta1) **???** <br>  [b2](NetworkExtension-macOS-xcode9-beta2) **???** <br>  |
+| **NotificationCenter** | - | - | - | [b1](NotificationCenter-macOS-xcode9-beta1) **???** <br>  |
+| **OpenGLES** | [b1](OpenGLES-iOS-xcode9-beta1) **???** <br>  [b2](OpenGLES-iOS-xcode9-beta2) **???** <br>  | [b1](OpenGLES-tvOS-xcode9-beta1) **???** <br>  [b2](OpenGLES-tvOS-xcode9-beta2) **???** <br>  | - | - |
 | **PassKit** | [b1](PassKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode9-beta1) **???** <br>  | - |
-| **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **Photos** | [b1](Photos-iOS-xcode9-beta1) **???** <br>  | [b1](Photos-tvOS-xcode9-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode9-beta1) **???** <br>  |
+| **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **???** <br>  [b2](PDFKit-iOS-xcode9-beta2) **???** <br>  | - | - | - |
+| **Photos** | [b1](Photos-iOS-xcode9-beta1) **???** <br>  [b2](Photos-iOS-xcode9-beta2) **???** <br>  | [b1](Photos-tvOS-xcode9-beta1) **???** <br>  [b2](Photos-tvOS-xcode9-beta2) **???** <br>  | - | [b1](Photos-macOS-xcode9-beta1) **???** <br>  [b2](Photos-macOS-xcode9-beta2) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](PhotosUI-macOS-xcode9-beta1) **???** <br>  |
-| ~~PubSub~~ | - | - | - | [b1](PubSub-macOS-xcode9-beta1) nothing <br>  |
+| **PubSub** | - | - | - | [b1](PubSub-macOS-xcode9-beta1) **???** <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| ~~Python~~ | - | - | - | [b1](Python-macOS-xcode9-beta1) nothing <br>  |
-| ~~QTKit~~ | - | - | - | [b1](QTKit-macOS-xcode9-beta1) nothing <br>  |
+| **Python** | - | - | - | [b1](Python-macOS-xcode9-beta1) **???** <br>  |
+| **QTKit** | - | - | - | [b1](QTKit-macOS-xcode9-beta1) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode9-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode9-beta1) **???** <br>  |
-| **QuickLook** | [b1](QuickLook-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode9-beta1) **???** <br>  |
-| **ReplayKit** | [b1](ReplayKit-iOS-xcode9-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode9-beta1) **???** <br>  | - | - |
-| ~~Ruby~~ | - | - | - | [b1](Ruby-macOS-xcode9-beta1) not bound <br>  |
+| **QuickLook** | [b1](QuickLook-iOS-xcode9-beta1) **???** <br>  [b2](QuickLook-iOS-xcode9-beta2) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode9-beta1) **???** <br>  |
+| **ReplayKit** | [b1](ReplayKit-iOS-xcode9-beta1) **???** <br>  [b2](ReplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](ReplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](ReplayKit-tvOS-xcode9-beta2) **???** <br>  | - | - |
+| **Ruby** | - | - | - | [b1](Ruby-macOS-xcode9-beta1) **???** <br>  [b2](Ruby-macOS-xcode9-beta2) **???** <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode9-beta1) **???** <br>  |
-| **SceneKit** | [b1](SceneKit-iOS-xcode9-beta1) **vincent** <br>  | [b1](SceneKit-tvOS-xcode9-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode9-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode9-beta1) **???** <br>  |
-| ~~ScreenSaver~~ | - | - | - | ~~[b1](ScreenSaver-macOS-xcode9-beta1)~~ not bound <br>  |
-| **Security** | [b1](Security-iOS-xcode9-beta1) **???** <br>  | [b1](Security-tvOS-xcode9-beta1) **???** <br>  | [b1](Security-watchOS-xcode9-beta1) **???** <br>  | [b1](Security-macOS-xcode9-beta1) **???** <br>  |
-| ~~SecurityFoundation~~ | - | - | - | [b1](SecurityFoundation-macOS-xcode9-beta1) nothing <br>  |
-| ~~SecurityInterface~~ | - | - | - | ~~[b1](SecurityInterface-macOS-xcode9-beta1)~~ not bound <br>  |
+| **SceneKit** | [b1](SceneKit-iOS-xcode9-beta1) **???** <br>  [b2](SceneKit-iOS-xcode9-beta2) **???** <br>  | [b1](SceneKit-tvOS-xcode9-beta1) **???** <br>  [b2](SceneKit-tvOS-xcode9-beta2) **???** <br>  | [b1](SceneKit-watchOS-xcode9-beta1) **???** <br>  [b2](SceneKit-watchOS-xcode9-beta2) **???** <br>  | [b1](SceneKit-macOS-xcode9-beta1) **???** <br>  [b2](SceneKit-macOS-xcode9-beta2) **???** <br>  |
+| **ScreenSaver** | - | - | - | [b1](ScreenSaver-macOS-xcode9-beta1) **not bound** <br>  |
+| **Security** | [b1](Security-iOS-xcode9-beta1) **???** <br>  [b2](Security-iOS-xcode9-beta2) **???** <br>  | [b1](Security-tvOS-xcode9-beta1) **???** <br>  [b2](Security-tvOS-xcode9-beta2) **???** <br>  | [b1](Security-watchOS-xcode9-beta1) **???** <br>  [b2](Security-watchOS-xcode9-beta2) **???** <br>  | [b1](Security-macOS-xcode9-beta1) **???** <br>  [b2](Security-macOS-xcode9-beta2) **???** <br>  |
+| **SecurityFoundation** | - | - | - | [b1](SecurityFoundation-macOS-xcode9-beta1) **???** <br>  |
+| **SecurityInterface** | - | - | - | [b1](SecurityInterface-macOS-xcode9-beta1) **not bound** <br>  |
 | **Social** | [b1](Social-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| ~~Speech~~ | [b1](Speech-iOS-xcode9-beta1) nothing <br>  | - | - | - |
-| **SpriteKit** | [b1](SpriteKit-iOS-xcode9-beta1) **vincent** <br>  | [b1](SpriteKit-tvOS-xcode9-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode9-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode9-beta1) **???** <br>  |
-| **StoreKit** | [b1](StoreKit-iOS-xcode9-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode9-beta1) **???** <br>  | - | [b1](StoreKit-macOS-xcode9-beta1) **???** <br>  |
-| ~~SystemConfiguration~~ | ~~[b1](SystemConfiguration-iOS-xcode9-beta1)~~ nothing <br>  | ~~[b1](SystemConfiguration-tvOS-xcode9-beta1)~~ <br>  | - | ~~[b1](SystemConfiguration-macOS-xcode9-beta1)~~ <br>  |
+| **Speech** | [b1](Speech-iOS-xcode9-beta1) **???** <br>  | - | - | - |
+| **SpriteKit** | [b1](SpriteKit-iOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-iOS-xcode9-beta2) **???** <br>  | [b1](SpriteKit-tvOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-tvOS-xcode9-beta2) **???** <br>  | [b1](SpriteKit-watchOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-watchOS-xcode9-beta2) **???** <br>  | [b1](SpriteKit-macOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-macOS-xcode9-beta2) **???** <br>  |
+| **StoreKit** | [b1](StoreKit-iOS-xcode9-beta1) **???** <br>  [b2](StoreKit-iOS-xcode9-beta2) **???** <br>  | [b1](StoreKit-tvOS-xcode9-beta1) **???** <br>  [b2](StoreKit-tvOS-xcode9-beta2) **???** <br>  | - | [b1](StoreKit-macOS-xcode9-beta1) **???** <br>  |
+| **SystemConfiguration** | [~~b1~~](SystemConfiguration-iOS-xcode9-beta1) *nothing* <br>  | [b1](SystemConfiguration-tvOS-xcode9-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode9-beta1) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode9-beta1) **???** <br>  | - | - |
-| **TVServices** | - | [b1](TVServices-tvOS-xcode9-beta1) **???** <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode9-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode9-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode9-beta1) **???** <br>  | - |
-| **UserNotifications** | [b1](UserNotifications-iOS-xcode9-beta1) **miguel [PR2229](https://github.com/xamarin/xamarin-macios/pull/2229)** <br>  | [b1](UserNotifications-tvOS-xcode9-beta1) **miguel [PR2229](https://github.com/xamarin/xamarin-macios/pull/2229)** <br>  | [b1](UserNotifications-watchOS-xcode9-beta1) **miguel [PR2229](https://github.com/xamarin/xamarin-macios/pull/2229)** <br>  | - |
-| **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode9-beta1) **???** <br>  | [b1](VideoSubscriberAccount-tvOS-xcode9-beta1) **???** <br>  | - | - |
+| **TVServices** | - | [b1](TVServices-tvOS-xcode9-beta1) **???** <br>  [b2](TVServices-tvOS-xcode9-beta2) **???** <br>  | - | - |
+| **UIKit** | [b1](UIKit-iOS-xcode9-beta1) **???** <br>  [b2](UIKit-iOS-xcode9-beta2) **???** <br>  | [b1](UIKit-tvOS-xcode9-beta1) **???** <br>  [b2](UIKit-tvOS-xcode9-beta2) **???** <br>  | [b1](UIKit-watchOS-xcode9-beta1) **???** <br>  [b2](UIKit-watchOS-xcode9-beta2) **???** <br>  | - |
+| **UserNotifications** | [b1](UserNotifications-iOS-xcode9-beta1) **???** <br>  [b2](UserNotifications-iOS-xcode9-beta2) **???** <br>  | [b1](UserNotifications-tvOS-xcode9-beta1) **???** <br>  [b2](UserNotifications-tvOS-xcode9-beta2) **???** <br>  | [b1](UserNotifications-watchOS-xcode9-beta1) **???** <br>  [b2](UserNotifications-watchOS-xcode9-beta2) **???** <br>  | - |
+| **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode9-beta1) **???** <br>  [b2](VideoSubscriberAccount-iOS-xcode9-beta2) **???** <br>  | [b1](VideoSubscriberAccount-tvOS-xcode9-beta1) **???** <br>  [b2](VideoSubscriberAccount-tvOS-xcode9-beta2) **???** <br>  | - | - |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode9-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode9-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode9-beta1) **???** <br>  |
-| **Vision** | [b1](Vision-iOS-xcode9-beta1) **mandel** <br>  | [b1](Vision-tvOS-xcode9-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode9-beta1) **???** <br>  |
+| **Vision** | [b1](Vision-iOS-xcode9-beta1) **???** <br>  [b2](Vision-iOS-xcode9-beta2) **???** <br>  | [b1](Vision-tvOS-xcode9-beta1) **???** <br>  [b2](Vision-tvOS-xcode9-beta2) **???** <br>  | - | [b1](Vision-macOS-xcode9-beta1) **???** <br>  [b2](Vision-macOS-xcode9-beta2) **???** <br>  |
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode9-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode9-beta1) **???** <br>  | - |
-| **WatchKit** | [b1](WatchKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode9-beta1) **???** <br>  | - |
-| **WebKit** | [b1](WebKit-iOS-xcode9-beta1) **miguel [PR2228](https://github.com/xamarin/xamarin-macios/pull/2228)** <br>  | - | - | [b1](WebKit-macOS-xcode9-beta1) **miguel [PR2228](https://github.com/xamarin/xamarin-macios/pull/2228)** <br>  |
+| **WatchKit** | [b1](WatchKit-iOS-xcode9-beta1) **???** <br>  [b2](WatchKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](WatchKit-watchOS-xcode9-beta1) **???** <br>  [b2](WatchKit-watchOS-xcode9-beta2) **???** <br>  | - |
+| **WebKit** | [b1](WebKit-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode9-beta1) **???** <br>  [b2](WebKit-macOS-xcode9-beta2) **???** <br>  |
 ### Legend
 * There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
 * The bindings are not complete for frameworks in **bold**;
