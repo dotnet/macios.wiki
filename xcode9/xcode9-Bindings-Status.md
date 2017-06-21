@@ -116,7 +116,7 @@
 | **WebKit** | [b1](WebKit-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode9-beta1) **???** <br>  [b2](WebKit-macOS-xcode9-beta2) **???** <br>  |
 ### README
 * When picking a framework: add your name to the API diff iteself, bellow the framework name. E.g: `## Sebastien`.
-* When you created a PR for a given framework: add the PR link to the API diff, bellow the framework name and your name. E.g: `## [PR XXXX](https://github.com).`
+* When you created a PR for a given framework: remove your name and add the PR link instead (just the link, no `##`), bellow the framework name. E.g: `https://github.com/link/to/PR`.
 * When the PR has been merged: empty the entire API diff file and only keep the framework line at the very top. E.g: `#ARKit.framework`. *Note: you can keep a link to the PR on the same line.*
 ### Legend
 * There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
