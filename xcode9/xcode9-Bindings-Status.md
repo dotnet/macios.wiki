@@ -5,7 +5,7 @@
 | ~~AddressBook~~ | [~~b1~~](AddressBook-iOS-xcode9-beta1) *nothing* <br>  | - | - | [~~b1~~](AddressBook-macOS-xcode9-beta1) *nothing* <br>  |
 | **AdSupport** | [~~b1~~](AdSupport-iOS-xcode9-beta1) *nothing* <br>  [b2](AdSupport-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](AdSupport-tvOS-xcode9-beta1) *nothing* <br>  [b2](AdSupport-tvOS-xcode9-beta2) **???** <br>  | - | - |
 | **AppKit** | - | - | - | [~~b1~~](AppKit-macOS-xcode9-beta1) *nothing* <br>  [b2](AppKit-macOS-xcode9-beta2) **???** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode9-beta1) [PR2187](https://github.com/xamarin/xamarin-macios/pull/2187) <br>  | - | - | - |
+| **ARKit** | [b1](ARKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | ~~AssetsLibrary~~ | [~~b1~~](AssetsLibrary-iOS-xcode9-beta1) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-iOS-xcode9-beta2) **???** <br>  | [b1](AudioToolbox-tvOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-tvOS-xcode9-beta2) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-macOS-xcode9-beta2) **???** <br>  |
 | **AudioVideoBridging** | - | - | - | [b1](AudioVideoBridging-macOS-xcode9-beta1) **not bound** <br>  [b2](AudioVideoBridging-macOS-xcode9-beta2) **???** <br>  |
@@ -82,7 +82,7 @@
 | **NotificationCenter** | - | - | - | [b1](NotificationCenter-macOS-xcode9-beta1) **???** <br>  |
 | **OpenGLES** | [b1](OpenGLES-iOS-xcode9-beta1) **???** <br>  [b2](OpenGLES-iOS-xcode9-beta2) **???** <br>  | [b1](OpenGLES-tvOS-xcode9-beta1) **???** <br>  [b2](OpenGLES-tvOS-xcode9-beta2) **???** <br>  | - | - |
 | **PassKit** | [b1](PassKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode9-beta1) **???** <br>  | - |
-| **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **???** <br>  [b2](PDFKit-iOS-xcode9-beta2) **???** <br>  | - | - | - |
+| **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **Alex** <br>  [b2](PDFKit-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **Photos** | [b1](Photos-iOS-xcode9-beta1) **???** <br>  [b2](Photos-iOS-xcode9-beta2) **???** <br>  | [b1](Photos-tvOS-xcode9-beta1) **???** <br>  [b2](Photos-tvOS-xcode9-beta2) **???** <br>  | - | [b1](Photos-macOS-xcode9-beta1) **???** <br>  [b2](Photos-macOS-xcode9-beta2) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](PhotosUI-macOS-xcode9-beta1) **???** <br>  |
 | **PubSub** | - | - | - | [b1](PubSub-macOS-xcode9-beta1) **???** <br>  |
