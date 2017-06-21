@@ -64,7 +64,7 @@
 | ~~IOBluetooth~~ | - | - | - | ~~[b1](IOBluetooth-macOS-xcode9-beta1)~~ not bound <br>  |
 | ~~IOKit~~ | - | - | - | [b1](IOKit-macOS-xcode9-beta1) not bound <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode9-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode9-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode9-beta1) **???** <br>  |
-| **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode9-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode9-beta1) **???** <br>  |
+| **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode9-beta1) nothing <br>  | [b1](JavaScriptCore-tvOS-xcode9-beta1) nothing <br>  | - | [b1](JavaScriptCore-macOS-xcode9-beta1) nothing <br>  |
 | ~~Kernel~~ | - | - | - | [b1](Kernel-macOS-xcode9-beta1) Not bound <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9-beta1) **Risi** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9-beta1) **Risi** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
