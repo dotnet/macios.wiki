@@ -10,6 +10,7 @@
     - [Rule #1](#rule-1)
     - [Rule #2](#rule-2)
     - [Rule #3](#rule-3)
+    - [Rule #4](#rule-4)
   - [Binding Protocols with optional property members](#binding-protocols-with-optional-property-members)
   - [Protocols breaking changes](#protocols-breaking-changes)
   - [Static members in Objective-C categories](#static-members-in-objective-c-categories)
@@ -141,6 +142,14 @@ E.g: `'XXX' was deprecated in iOS 9. Use 'MyClass.MyMethod' instead.`.
 - It must be readable as a full sentance. E.g: "**the** 'XXX' property". It's okay to say: "Use 'XXX'" if you're talking about a class or a method.
 
 E.g: Instead of "use 'XXX' property instead" it must me "**U**se **the** 'XXX' property indead**.**".
+
+###### Rule #4
+
+**Don't use availability keywords in availability message.**
+
+The analyzer will specify if the API availability, no need to say it in the message.
+
+E.g: `Deprecated method, please use...`
 
 ### Binding Protocols with optional property members
 
