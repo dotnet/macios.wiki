@@ -1,2 +1,1 @@
-#FinderSync.framework
-## Risi (Locally)
+#FinderSync.framework https://github.com/xamarin/xamarin-macios/pull/2219
