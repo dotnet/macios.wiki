@@ -53,7 +53,7 @@
 | **GSS** | - | - | - | [b1](GSS-macOS-xcode9-beta1) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  [b2](HealthKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  [b2](HealthKit-watchOS-xcode9-beta2) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **???** <br>  [b2](HomeKit-iOS-xcode9-beta2) **???** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **???** <br>  [b2](HomeKit-tvOS-xcode9-beta2) **???** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **???** <br>  [b2](HomeKit-watchOS-xcode9-beta2) **???** <br>  | - |
+| **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-iOS-xcode9-beta2) **Vincent** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-tvOS-xcode9-beta2) **Vincent** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-watchOS-xcode9-beta2) **Vincent** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode9-beta1) **???** <br>  [b2](iAd-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **ImageCaptureCore** | - | - | - | [b1](ImageCaptureCore-macOS-xcode9-beta1) **not bound** <br>  |
@@ -94,14 +94,14 @@
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9-beta1) **???** <br>  [b2](ReplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](ReplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](ReplayKit-tvOS-xcode9-beta2) **???** <br>  | - | - |
 | **Ruby** | - | - | - | [b1](Ruby-macOS-xcode9-beta1) **???** <br>  [b2](Ruby-macOS-xcode9-beta2) **???** <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode9-beta1) **???** <br>  |
-| **SceneKit** | [b1](SceneKit-iOS-xcode9-beta1) **???** <br>  [b2](SceneKit-iOS-xcode9-beta2) **???** <br>  | [b1](SceneKit-tvOS-xcode9-beta1) **???** <br>  [b2](SceneKit-tvOS-xcode9-beta2) **???** <br>  | [b1](SceneKit-watchOS-xcode9-beta1) **???** <br>  [b2](SceneKit-watchOS-xcode9-beta2) **???** <br>  | [b1](SceneKit-macOS-xcode9-beta1) **???** <br>  [b2](SceneKit-macOS-xcode9-beta2) **???** <br>  |
+| **SceneKit** | [b1](SceneKit-iOS-xcode9-beta1) **???** <br>  [b2](SceneKit-iOS-xcode9-beta2) **Vincent** <br>  | [b1](SceneKit-tvOS-xcode9-beta1) **???** <br>  [b2](SceneKit-tvOS-xcode9-beta2) **Vincent** <br>  | [b1](SceneKit-watchOS-xcode9-beta1) **???** <br>  [b2](SceneKit-watchOS-xcode9-beta2) **Vincent** <br>  | [b1](SceneKit-macOS-xcode9-beta1) **???** <br>  [b2](SceneKit-macOS-xcode9-beta2) **Vincent** <br>  |
 | **ScreenSaver** | - | - | - | [b1](ScreenSaver-macOS-xcode9-beta1) **not bound** <br>  |
 | **Security** | [b1](Security-iOS-xcode9-beta1) **???** <br>  [b2](Security-iOS-xcode9-beta2) **???** <br>  | [b1](Security-tvOS-xcode9-beta1) **???** <br>  [b2](Security-tvOS-xcode9-beta2) **???** <br>  | [b1](Security-watchOS-xcode9-beta1) **???** <br>  [b2](Security-watchOS-xcode9-beta2) **???** <br>  | [b1](Security-macOS-xcode9-beta1) **???** <br>  [b2](Security-macOS-xcode9-beta2) **???** <br>  |
 | **SecurityFoundation** | - | - | - | [b1](SecurityFoundation-macOS-xcode9-beta1) **???** <br>  |
 | **SecurityInterface** | - | - | - | [b1](SecurityInterface-macOS-xcode9-beta1) **not bound** <br>  |
 | **Social** | [b1](Social-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **Speech** | [b1](Speech-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **SpriteKit** | [b1](SpriteKit-iOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-iOS-xcode9-beta2) **???** <br>  | [b1](SpriteKit-tvOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-tvOS-xcode9-beta2) **???** <br>  | [b1](SpriteKit-watchOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-watchOS-xcode9-beta2) **???** <br>  | [b1](SpriteKit-macOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-macOS-xcode9-beta2) **???** <br>  |
+| **SpriteKit** | [b1](SpriteKit-iOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-iOS-xcode9-beta2) **Vincent** <br>  | [b1](SpriteKit-tvOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-tvOS-xcode9-beta2) **Vincent** <br>  | [b1](SpriteKit-watchOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-watchOS-xcode9-beta2) **Vincent** <br>  | [b1](SpriteKit-macOS-xcode9-beta1) **???** <br>  [b2](SpriteKit-macOS-xcode9-beta2) **Vincent** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode9-beta1) **???** <br>  [b2](StoreKit-iOS-xcode9-beta2) **???** <br>  | [b1](StoreKit-tvOS-xcode9-beta1) **???** <br>  [b2](StoreKit-tvOS-xcode9-beta2) **???** <br>  | - | [b1](StoreKit-macOS-xcode9-beta1) **???** <br>  |
 | **SystemConfiguration** | [~~b1~~](SystemConfiguration-iOS-xcode9-beta1) *nothing* <br>  | [b1](SystemConfiguration-tvOS-xcode9-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode9-beta1) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode9-beta1) **???** <br>  | - | - |
