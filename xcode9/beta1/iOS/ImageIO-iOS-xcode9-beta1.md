@@ -1,5 +1,11 @@
 #ImageIO.framework
 
+Partial patch, the challenge to complete this binding is to find wat the contents of this dictionary should be:
+
+* the depth data description (CFDictionary) - (kCGImageAuxiliaryDataInfoDataDescription)
+
+https://gist.github.com/migueldeicaza/71eb2a8e99e36f5ef4f5f513067aec5b
+
 ``` diff
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h	2016-10-06 17:15:15.000000000 -0400
