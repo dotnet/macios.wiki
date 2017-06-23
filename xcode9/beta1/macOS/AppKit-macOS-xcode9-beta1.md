@@ -1,6 +1,2 @@
 #AppKit.framework
-
-## Chris
-
-``` diff
-```
+https://github.com/xamarin/xamarin-macios/pull/2245
