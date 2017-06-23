@@ -4,8 +4,8 @@
 | Accounts | [~~b1~~](Accounts-iOS-xcode9-beta1) [PR2205](https://github.com/xamarin/xamarin-macios/pull/2205) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode9-beta1) [PR2205](https://github.com/xamarin/xamarin-macios/pull/2205) <br>  |
 | ~~AddressBook~~ | [~~b1~~](AddressBook-iOS-xcode9-beta1) *nothing* <br>  | - | - | [~~b1~~](AddressBook-macOS-xcode9-beta1) *nothing* <br>  |
 | ~~AdSupport~~ | [~~b1~~](AdSupport-iOS-xcode9-beta1) *nothing* <br>  [~~b2~~](AdSupport-iOS-xcode9-beta2) *nothing* <br>  | [~~b1~~](AdSupport-tvOS-xcode9-beta1) *nothing* <br>  [~~b2~~](AdSupport-tvOS-xcode9-beta2) *nothing* <br>  | - | - |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode9-beta1) **Chris** <br>  [b2](AppKit-macOS-xcode9-beta2) **Chris** <br>  |
-| ARKit | [~~b1~~](ARKit-iOS-xcode9-beta1) [PR2187](https://github.com/xamarin/xamarin-macios/pull/2187) <br>  | - | - | - |
+| AppKit | - | - | - | [~~b1~~](AppKit-macOS-xcode9-beta1) [PR2245](https://github.com/xamarin/xamarin-macios/pull/2245) <br>  [~~b2~~](AppKit-macOS-xcode9-beta2) *nothing* <br>  |
+| ~~ARKit~~ | [~~b1~~](ARKit-iOS-xcode9-beta1) *nothing* <br>  | - | - | - |
 | ~~AssetsLibrary~~ | [~~b1~~](AssetsLibrary-iOS-xcode9-beta1) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-iOS-xcode9-beta2) **???** <br>  | [b1](AudioToolbox-tvOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-tvOS-xcode9-beta2) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode9-beta1) **???** <br>  [b2](AudioToolbox-macOS-xcode9-beta2) **???** <br>  |
 | **AudioVideoBridging** | - | - | - | [b1](AudioVideoBridging-macOS-xcode9-beta1) **not bound** <br>  [b2](AudioVideoBridging-macOS-xcode9-beta2) **???** <br>  |
@@ -44,12 +44,12 @@
 | **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ExternalAccessory-macOS-xcode9-beta1) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode9-beta1) **???** <br>  [b2](FileProvider-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **FinderSync** | - | - | - | [~~b1~~](FinderSync-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  [b2](FinderSync-macOS-xcode9-beta2) **???** <br>  |
-| **Foundation** | [~~b1~~](Foundation-iOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-tvOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-tvOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-watchOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-watchOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-macOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-macOS-xcode9-beta2) **???** <br>  |
+| **FinderSync** | - | - | - | [~~b1~~](FinderSync-macOS-xcode9-beta1) *nothing* <br>  [b2](FinderSync-macOS-xcode9-beta2) **???** <br>  |
+| **Foundation** | [~~b1~~](Foundation-iOS-xcode9-beta1) *nothing* <br>  [b2](Foundation-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-tvOS-xcode9-beta1) *nothing* <br>  [b2](Foundation-tvOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-watchOS-xcode9-beta1) *nothing* <br>  [b2](Foundation-watchOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-macOS-xcode9-beta1) *nothing* <br>  [b2](Foundation-macOS-xcode9-beta2) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode9-beta1) **???** <br>  [b2](GameController-iOS-xcode9-beta2) **???** <br>  | [b1](GameController-tvOS-xcode9-beta1) **???** <br>  [b2](GameController-tvOS-xcode9-beta2) **???** <br>  | - | [b1](GameController-macOS-xcode9-beta1) **???** <br>  [b2](GameController-macOS-xcode9-beta2) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-tvOS-xcode9-beta2) **???** <br>  | - | [b1](GameplayKit-macOS-xcode9-beta1) **???** <br>  |
-| **GLKit** | [~~b1~~](GLKit-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](GLKit-tvOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](GLKit-macOS-xcode9-beta1) *nothing* <br>  |
+| **GLKit** | [b1](GLKit-iOS-xcode9-beta1) **nothing** <br>  | [b1](GLKit-tvOS-xcode9-beta1) **nothing** <br>  | - | [b1](GLKit-macOS-xcode9-beta1) **nothing** <br>  |
 | **GSS** | - | - | - | [b1](GSS-macOS-xcode9-beta1) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  [b2](HealthKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  [b2](HealthKit-watchOS-xcode9-beta2) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
@@ -66,9 +66,9 @@
 | **IOSurface** | [b1](IOSurface-iOS-xcode9-beta1) **???** <br>  [b2](IOSurface-iOS-xcode9-beta2) **???** <br>  | [b1](IOSurface-tvOS-xcode9-beta1) **???** <br>  [b2](IOSurface-tvOS-xcode9-beta2) **???** <br>  | - | [b1](IOSurface-macOS-xcode9-beta1) **???** <br>  [b2](IOSurface-macOS-xcode9-beta2) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode9-beta1) *nothing* <br>  |
 | **Kernel** | - | - | - | [b1](Kernel-macOS-xcode9-beta1) **???** <br>  [b2](Kernel-macOS-xcode9-beta2) **???** <br>  |
-| **LocalAuthentication** | [~~b1~~](LocalAuthentication-iOS-xcode9-beta1) [PR2242](https://github.com/xamarin/xamarin-macios/pull/2242) <br>  [~~b2~~](LocalAuthentication-iOS-xcode9-beta2) [PR2242](https://github.com/xamarin/xamarin-macios/pull/2242) <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode9-beta1) [PR2242](https://github.com/xamarin/xamarin-macios/pull/2242) <br>  [~~b2~~](LocalAuthentication-macOS-xcode9-beta2) [PR2242](https://github.com/xamarin/xamarin-macios/pull/2242) <br>  |
+| ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode9-beta1) *nothing* <br>  [~~b2~~](LocalAuthentication-iOS-xcode9-beta2) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode9-beta1) *nothing* <br>  [~~b2~~](LocalAuthentication-macOS-xcode9-beta2) *nothing* <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  [b2](MapKit-watchOS-xcode9-beta2) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
-| **MediaLibrary** | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
+| ~~MediaLibrary~~ | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode9-beta1) *nothing* <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-iOS-xcode9-beta2) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-tvOS-xcode9-beta2) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-macOS-xcode9-beta2) **???** <br>  |
 | **Messages** | [b1](Messages-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **MessageUI** | [b1](MessageUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
