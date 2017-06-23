@@ -137,17 +137,6 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
  - Name: UIPasteConfiguration
    Methods:
    - Selector: 'addTypeIdentifiersForAcceptingClass:'
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h	2017-05-30 01:57:43.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h	2017-06-12 01:17:54.000000000 -0400
-@@ -250,7 +250,6 @@
- #import <UIKit/UITextDropProposal.h>
- #import <UIKit/UITextDragPreviewRenderer.h>
- #import <UIKit/UITextDragURLPreviews.h>
--#import <UIKit/UIURLDragPreviewView.h>
- #endif
- 
- #if __has_include(<UIKit/UIViewPropertyAnimator.h>)
 diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UINavigationBar.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UINavigationBar.h
 --- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UINavigationBar.h	2017-05-27 22:37:38.000000000 -0400
 +++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UINavigationBar.h	2017-06-12 01:17:54.000000000 -0400
@@ -197,59 +186,5 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
  @property (nonatomic, readonly) CGSize previewSize;
  
  @end
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIURLDragPreviewView.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIURLDragPreviewView.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIURLDragPreviewView.h	2017-05-30 01:57:27.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIURLDragPreviewView.h	1969-12-31 19:00:00.000000000 -0500
-@@ -1,50 +0,0 @@
--//
--//  UIURLDragPreviewView.h
--//  UIKit
--//
--//  Copyright © 2017 Apple Inc. All rights reserved.
--//
--
--/* WARNING: DO NOT USE UIURLDragPreviewView.
-- * THIS CLASS WILL BE REMOVED IN A LATER SEED.
-- *
-- * Use the methods in UITextDragURLPreview.h instead:
-- * +[UIDragPreview previewForURL:]
-- * +[UIDragPreview previewForURL:title:]
-- * +[UITargetedDragPreview previewForURL:target:]
-- * +[UITargetedDragPreview previewForURL:title:target:]
-- */
--
--#import <Foundation/Foundation.h>
--#import <UIKit/UIView.h>
--
--NS_ASSUME_NONNULL_BEGIN
--
--/* A view showing the system representation of a draggable URL.
-- * 
-- * If you set only the URL, it will show a one-line preview with
-- * a proper text representation of the URL.
-- * If you set the title and URL, it will show a two line preview,
-- * with the title on the first line, and a proper text representation
-- * of the URL on the second line.
-- * If the title is empty, the view will fall back to a one line preview.
-- */
--UIKIT_EXTERN API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(watchos, tvos)
--@interface UIURLDragPreviewView : UIView
--
--@property (nonatomic, copy, nullable) NSString *title;
--@property (nonatomic, copy, nullable) NSURL *url;
--
--/* Creates a UIURLDragPreviewView with a title and URL.
-- * The view will be automatically sized to fit the content.
-- */
--+ (instancetype)viewWithTitle:(NSString * _Nullable)title URL:(NSURL *)url;
--
--/* Creates a UIURLDragPreviewView with only a URL.
-- * The view will be automatically sized to fit the content.
-- */
--+ (instancetype)viewWithURL:(NSURL *)url;
--
--@end
--
--NS_ASSUME_NONNULL_END
 
 ```
