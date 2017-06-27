@@ -78,29 +78,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	2017-05-30 01:57:28.000000000 -0400
-@@ -0,0 +1,19 @@
-+//
-+//  NSItemProvider+UIKitAdditions.h
-+//  UIKit
-+//
-+//  Copyright © 2017 Apple Inc. All rights reserved.
-+//
-+
-+#import <Foundation/Foundation.h>
-+#import <UIKit/UIKitDefines.h>
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+@interface NSItemProvider (UIKitAdditions)
-+
-+@property (nonatomic, copy, nullable) NSData *teamData API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(watchos, tvos);
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSLayoutAnchor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSLayoutAnchor.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSLayoutAnchor.h	2016-09-23 21:43:03.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSLayoutAnchor.h	2017-05-27 22:37:30.000000000 -0400
@@ -298,21 +275,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSParagraphStyle.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSParagraphStyle.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSParagraphStyle.h	2016-09-23 19:10:16.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSParagraphStyle.h	2017-05-25 06:42:45.000000000 -0400
-@@ -2,7 +2,7 @@
- //  NSParagraphStyle.h
- //  UIKit
- //
--//  Copyright (c) 2011-2015, Apple Inc. All rights reserved.
-+//  Copyright (c) 2011-2017, Apple Inc. All rights reserved.
- //
- // NSParagraphStyle and NSMutableParagraphStyle hold paragraph style information
- // NSTextTab holds information about a single tab stop
- 
- NS_CLASS_AVAILABLE(10_0, 7_0) @interface NSTextTab : NSObject <NSCopying, NSCoding, NSSecureCoding>
- 
- + (NSCharacterSet *)columnTerminatorsForLocale:(nullable NSLocale *)aLocale NS_AVAILABLE(10_11, 7_0); // Returns the column terminators for locale. Passing nil returns an instance corresponding to +[NSLocale systemLocale]. For matching user's formatting preferences, pass +[NSLocale currentLocale]. Can be used as the value for NSTabColumnTerminatorsAttributeName to make a decimal tab stop.
- 
- 
 @@ -43,62 +44,58 @@
  
  NS_CLASS_AVAILABLE(10_0, 6_0) @interface NSParagraphStyle : NSObject <NSCopying, NSMutableCopying, NSSecureCoding>
@@ -326,117 +288,17 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  + (NSWritingDirection)defaultWritingDirectionForLanguage:(nullable NSString *)languageName;  // languageName is in ISO lang region format
  
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat lineSpacing; // "Leading": distance between the bottom of one line fragment and top of next (applied between lines in the same container). This value is included in the line fragment heights in layout manager.
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacing; // Distance between the bottom of this paragraph and top of next (or the beginning of its paragraphSpacingBefore, if any).
--@property(readonly, NS_NONATOMIC_IOSONLY) NSTextAlignment alignment;
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat lineSpacing; // "Leading": distance between the bottom of one line fragment and top of next (applied between lines in the same container). This value is included in the line fragment heights in layout manager.
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacing; // Distance between the bottom of this paragraph and top of next (or the beginning of its paragraphSpacingBefore, if any).
-+@property (readonly, NS_NONATOMIC_IOSONLY) NSTextAlignment alignment;
- 
- // The following values are relative to the appropriate margin (depending on the paragraph direction)
- 
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat headIndent; // Distance from margin to front edge of paragraph
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat tailIndent; // Distance from margin to back edge of paragraph; if negative or 0, from other margin
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat firstLineHeadIndent; // Distance from margin to edge appropriate for text direction
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat headIndent; // Distance from margin to front edge of paragraph
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat tailIndent; // Distance from margin to back edge of paragraph; if negative or 0, from other margin
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat firstLineHeadIndent; // Distance from margin to edge appropriate for text direction
- 
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat minimumLineHeight; // Line height is the distance from bottom of descenders to top of ascenders; basically the line fragment height. Does not include lineSpacing (which is added after this computation).
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat maximumLineHeight; // 0 implies no maximum.
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat minimumLineHeight; // Line height is the distance from bottom of descenders to top of ascenders; basically the line fragment height. Does not include lineSpacing (which is added after this computation).
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat maximumLineHeight; // 0 implies no maximum.
- 
--@property(readonly, NS_NONATOMIC_IOSONLY) NSLineBreakMode lineBreakMode;
-+@property (readonly, NS_NONATOMIC_IOSONLY) NSLineBreakMode lineBreakMode;
- 
--@property(readonly, NS_NONATOMIC_IOSONLY) NSWritingDirection baseWritingDirection;
-+@property (readonly, NS_NONATOMIC_IOSONLY) NSWritingDirection baseWritingDirection;
- 
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat lineHeightMultiple; // Natural line height is multiplied by this factor (if positive) before being constrained by minimum and maximum line height.
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacingBefore; // Distance between the bottom of the previous paragraph (or the end of its paragraphSpacing, if any) and the top of this paragraph.
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat lineHeightMultiple; // Natural line height is multiplied by this factor (if positive) before being constrained by minimum and maximum line height.
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacingBefore; // Distance between the bottom of the previous paragraph (or the end of its paragraphSpacing, if any) and the top of this paragraph.
- 
- // Specifies the threshold for hyphenation.  Valid values lie between 0.0 and 1.0 inclusive.  Hyphenation will be attempted when the ratio of the text width as broken without hyphenation to the width of the line fragment is less than the hyphenation factor.  When this takes on its default value of 0.0, the layout manager's hyphenation factor is used instead.  When both are 0.0, hyphenation is disabled.
--@property(readonly, NS_NONATOMIC_IOSONLY) float hyphenationFactor;
-+@property (readonly, NS_NONATOMIC_IOSONLY) float hyphenationFactor;
- 
--@property(readonly,copy, NS_NONATOMIC_IOSONLY) NSArray<NSTextTab *> *tabStops NS_AVAILABLE(10_0, 7_0); // An array of NSTextTabs. Contents should be ordered by location. The default value is an array of 12 left-aligned tabs at 28pt interval
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat defaultTabInterval NS_AVAILABLE(10_0, 7_0); // The default tab interval used for locations beyond the last element in tabStops
-+@property (readonly,copy, NS_NONATOMIC_IOSONLY) NSArray<NSTextTab *> *tabStops NS_AVAILABLE(10_0, 7_0); // An array of NSTextTabs. Contents should be ordered by location. The default value is an array of 12 left-aligned tabs at 28pt interval
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat defaultTabInterval NS_AVAILABLE(10_0, 7_0); // The default tab interval used for locations beyond the last element in tabStops
- 
--@property(readonly, NS_NONATOMIC_IOSONLY) BOOL allowsDefaultTighteningForTruncation NS_AVAILABLE(10_11, 9_0); // Tightens inter-character spacing in attempt to fit lines wider than the available space if the line break mode is one of the truncation modes before starting to truncate. NO by default. The maximum amount of tightening performed is determined by the system based on contexts such as font, line width, etc.
-+@property (readonly, NS_NONATOMIC_IOSONLY) BOOL allowsDefaultTighteningForTruncation NS_AVAILABLE(10_11, 9_0); // Tightens inter-character spacing in attempt to fit lines wider than the available space if the line break mode is one of the truncation modes before starting to truncate. NO by default. The maximum amount of tightening performed is determined by the system based on contexts such as font, line width, etc.
- @end
  
  
  NS_CLASS_AVAILABLE(10_0, 6_0) @interface NSMutableParagraphStyle : NSParagraphStyle
  
--@property(NS_NONATOMIC_IOSONLY) CGFloat lineSpacing;
--@property(NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacing;
--@property(NS_NONATOMIC_IOSONLY) NSTextAlignment alignment;
--@property(NS_NONATOMIC_IOSONLY) CGFloat firstLineHeadIndent;
--@property(NS_NONATOMIC_IOSONLY) CGFloat headIndent;
--@property(NS_NONATOMIC_IOSONLY) CGFloat tailIndent;
--@property(NS_NONATOMIC_IOSONLY) NSLineBreakMode lineBreakMode;
--@property(NS_NONATOMIC_IOSONLY) CGFloat minimumLineHeight;
--@property(NS_NONATOMIC_IOSONLY) CGFloat maximumLineHeight;
--@property(NS_NONATOMIC_IOSONLY) NSWritingDirection baseWritingDirection;
--@property(NS_NONATOMIC_IOSONLY) CGFloat lineHeightMultiple;
--@property(NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacingBefore;
--@property(NS_NONATOMIC_IOSONLY) float hyphenationFactor;
--@property(null_resettable, copy, NS_NONATOMIC_IOSONLY) NSArray<NSTextTab *> *tabStops NS_AVAILABLE(10_0, 7_0);
--@property(NS_NONATOMIC_IOSONLY) CGFloat defaultTabInterval NS_AVAILABLE(10_0, 7_0);
--@property(NS_NONATOMIC_IOSONLY) BOOL allowsDefaultTighteningForTruncation NS_AVAILABLE(10_11, 9_0);
-+@property (NS_NONATOMIC_IOSONLY) CGFloat lineSpacing;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacing;
-+@property (NS_NONATOMIC_IOSONLY) NSTextAlignment alignment;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat firstLineHeadIndent;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat headIndent;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat tailIndent;
-+@property (NS_NONATOMIC_IOSONLY) NSLineBreakMode lineBreakMode;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat minimumLineHeight;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat maximumLineHeight;
-+@property (NS_NONATOMIC_IOSONLY) NSWritingDirection baseWritingDirection;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat lineHeightMultiple;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacingBefore;
-+@property (NS_NONATOMIC_IOSONLY) float hyphenationFactor;
-+@property (null_resettable, copy, NS_NONATOMIC_IOSONLY) NSArray<NSTextTab *> *tabStops NS_AVAILABLE(10_0, 7_0);
-+@property (NS_NONATOMIC_IOSONLY) CGFloat defaultTabInterval NS_AVAILABLE(10_0, 7_0);
-+@property (NS_NONATOMIC_IOSONLY) BOOL allowsDefaultTighteningForTruncation NS_AVAILABLE(10_11, 9_0);
- 
- - (void)addTabStop:(NSTextTab *)anObject NS_AVAILABLE(10_0, 9_0);
- - (void)removeTabStop:(NSTextTab *)anObject NS_AVAILABLE(10_0, 9_0);
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSStringDrawing.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSStringDrawing.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSStringDrawing.h	2016-09-23 21:43:02.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSStringDrawing.h	2017-05-25 06:42:45.000000000 -0400
-@@ -2,7 +2,7 @@
- //  NSStringDrawing.h
- //  UIKit
- //
--//  Copyright (c) 2011-2015, Apple Inc. All rights reserved.
-+//  Copyright (c) 2011-2017, Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/NSString.h>
 @@ -19,20 +19,20 @@
  NS_CLASS_AVAILABLE(10_11, 6_0) @interface NSStringDrawingContext : NSObject
  
  // Minimum scale factor for drawWithRect:options:context: and boundingRectWithSize:options:context: methods. If this property is set, the extended string drawing methods will attempt to draw the attributed string in the given bounds by proportionally scaling the font(s) in the attributed string
--@property(NS_NONATOMIC_IOSONLY) CGFloat minimumScaleFactor;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat minimumScaleFactor;
- 
- // actual scale factor used by the last drawing call where minimum scale factor was specified
--@property(readonly, NS_NONATOMIC_IOSONLY) CGFloat actualScaleFactor;
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat actualScaleFactor;
- 
- // bounds of the string drawn by the previous invocation of drawWithRect:options:context:
--@property(readonly, NS_NONATOMIC_IOSONLY) CGRect totalBounds;
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGRect totalBounds;
- 
- @end
  
  @interface NSString(NSStringDrawing)
 -- (CGSize)sizeWithAttributes:(nullable NSDictionary<NSString *, id> *)attrs NS_AVAILABLE(10_0, 7_0);
@@ -460,56 +322,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  @interface NSAttributedString (NSExtendedStringDrawing)
 @@ -64,8 +64,8 @@
- 
- /************************ Deprecated ************************/
- @interface NSStringDrawingContext (NSStringDrawingContextDeprecated)
--@property(nonatomic) CGFloat minimumTrackingAdjustment NS_DEPRECATED_IOS(6_0,7_0) __TVOS_PROHIBITED;
--@property(nonatomic, readonly) CGFloat actualTrackingAdjustment NS_DEPRECATED_IOS(6_0,7_0) __TVOS_PROHIBITED;
-+@property (nonatomic) CGFloat minimumTrackingAdjustment NS_DEPRECATED_IOS(6_0,7_0) __TVOS_PROHIBITED;
-+@property (nonatomic, readonly) CGFloat actualTrackingAdjustment NS_DEPRECATED_IOS(6_0,7_0) __TVOS_PROHIBITED;
- @end
- 
- NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextAttachment.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextAttachment.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextAttachment.h	2016-05-03 18:21:26.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextAttachment.h	2017-05-30 01:57:43.000000000 -0400
-@@ -2,7 +2,7 @@
- //  NSTextAttachment.h
- //  UIKit
- //
--//  Copyright (c) 2011-2015, Apple Inc. All rights reserved.
-+//  Copyright (c) 2011-2017, Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/NSObject.h>
-@@ -47,22 +47,22 @@
- /**************************** Content properties ****************************/
- 
- // These two properties define the contents for the text attachment.  Modifying these properties have a side effect of invalidating -image and -fileWrapper properties. -fileType is an UTI describing the format for -contents.
--@property(nullable, copy, NS_NONATOMIC_IOSONLY) NSData *contents NS_AVAILABLE(10_11, 7_0);
--@property(nullable, copy, NS_NONATOMIC_IOSONLY) NSString *fileType NS_AVAILABLE(10_11, 7_0);
-+@property (nullable, copy, NS_NONATOMIC_IOSONLY) NSData *contents NS_AVAILABLE(10_11, 7_0);
-+@property (nullable, copy, NS_NONATOMIC_IOSONLY) NSString *fileType NS_AVAILABLE(10_11, 7_0);
- 
- /**************************** Rendering/layout properties ****************************/
- 
- // Image representing the text attachment contents. Modifying this property invalidates -contents, -fileType, and -FileWrapper properties.
--@property(nullable, strong, NS_NONATOMIC_IOSONLY) UIImage *image NS_AVAILABLE(10_11, 7_0);
-+@property (nullable, strong, NS_NONATOMIC_IOSONLY) UIImage *image NS_AVAILABLE(10_11, 7_0);
- 
- // Defines the layout bounds of the receiver's graphical representation in the text coordinate system.  The origin is at the glyph location on the text baseline.  The default value is CGRectZero.
--@property(NS_NONATOMIC_IOSONLY) CGRect bounds NS_AVAILABLE(10_11, 7_0);
-+@property (NS_NONATOMIC_IOSONLY) CGRect bounds NS_AVAILABLE(10_11, 7_0);
- #endif
- 
- /**************************** Non-image contents properties ****************************/
- 
- // Optionally, NSTextAttachment can be associated with a file wrapper. Modifying this property has a side effect of invalidating -image, -contents, and fileType properties.
--@property(nullable, strong, NS_NONATOMIC_IOSONLY) NSFileWrapper *fileWrapper;
-+@property (nullable, strong, NS_NONATOMIC_IOSONLY) NSFileWrapper *fileWrapper;
- 
- 
- @end
  
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextStorage.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextStorage.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextStorage.h	2016-08-12 00:59:12.000000000 -0400
@@ -1061,46 +873,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h	2017-03-06 23:58:51.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h	2017-05-30 01:57:43.000000000 -0400
-@@ -83,7 +83,7 @@
-     UIBackgroundRefreshStatusRestricted, //< unavailable on this system due to device configuration; the user cannot enable the feature
-     UIBackgroundRefreshStatusDenied,     //< explicitly disabled by the user for this application
-     UIBackgroundRefreshStatusAvailable   //< enabled for this application
--} NS_ENUM_AVAILABLE_IOS(7_0) __TVOS_PROHIBITED;
-+} API_AVAILABLE(ios(7.0), tvos(11.0));
-     
- typedef NS_ENUM(NSInteger, UIApplicationState) {
-     UIApplicationStateActive,
-@@ -94,13 +94,15 @@
- typedef NSUInteger UIBackgroundTaskIdentifier;
- UIKIT_EXTERN const UIBackgroundTaskIdentifier UIBackgroundTaskInvalid  NS_AVAILABLE_IOS(4_0);
- UIKIT_EXTERN const NSTimeInterval UIMinimumKeepAliveTimeout  NS_AVAILABLE_IOS(4_0);
--UIKIT_EXTERN const NSTimeInterval UIApplicationBackgroundFetchIntervalMinimum NS_AVAILABLE_IOS(7_0) __TVOS_PROHIBITED;
--UIKIT_EXTERN const NSTimeInterval UIApplicationBackgroundFetchIntervalNever NS_AVAILABLE_IOS(7_0) __TVOS_PROHIBITED;
-+UIKIT_EXTERN const NSTimeInterval UIApplicationBackgroundFetchIntervalMinimum API_AVAILABLE(ios(7.0), tvos(11.0));
-+UIKIT_EXTERN const NSTimeInterval UIApplicationBackgroundFetchIntervalNever API_AVAILABLE(ios(7.0), tvos(11.0));
- 
- @class CKShareMetadata;
- @class UIView, UIWindow;
- @class UIStatusBar, UIStatusBarWindow, UILocalNotification;
- @protocol UIApplicationDelegate;
-+@class INIntent;
-+@class INIntentResponse;
- 
- NS_CLASS_AVAILABLE_IOS(2_0) @interface UIApplication : UIResponder
- 
 @@ -177,12 +179,12 @@
      This setter will have no effect unless your application has the "fetch" 
      UIBackgroundMode. See the UIApplicationDelegate method
      `application:performFetchWithCompletionHandler:` for more. */
--- (void)setMinimumBackgroundFetchInterval:(NSTimeInterval)minimumBackgroundFetchInterval NS_AVAILABLE_IOS(7_0) __TVOS_PROHIBITED;
-+- (void)setMinimumBackgroundFetchInterval:(NSTimeInterval)minimumBackgroundFetchInterval API_AVAILABLE(ios(7.0), tvos(11.0));
- 
- /*! When background refresh is available for an application, it may launched or resumed in the background to handle significant
-     location changes, remote notifications, background fetches, etc. Observe UIApplicationBackgroundRefreshStatusDidChangeNotification to
-     be notified of changes. */
--@property (nonatomic, readonly) UIBackgroundRefreshStatus backgroundRefreshStatus NS_AVAILABLE_IOS(7_0) __TVOS_PROHIBITED;
-+@property (nonatomic, readonly) UIBackgroundRefreshStatus backgroundRefreshStatus API_AVAILABLE(ios(7.0), tvos(11.0));
- 
  @property(nonatomic,readonly,getter=isProtectedDataAvailable) BOOL protectedDataAvailable NS_AVAILABLE_IOS(4_0);
  
 @@ -231,13 +233,13 @@
@@ -1158,22 +934,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  @end
  
- // If nil is specified for principalClassName, the value for NSPrincipalClass from the Info.plist is used. If there is no
- // NSPrincipalClass key specified, the UIApplication class is used. The delegate class will be instantiated using init.
--UIKIT_EXTERN int UIApplicationMain(int argc, char *argv[], NSString * __nullable principalClassName, NSString * __nullable delegateClassName);
-+UIKIT_EXTERN int UIApplicationMain(int argc, char * _Nonnull * _Null_unspecified argv, NSString * _Nullable principalClassName, NSString * _Nullable delegateClassName);
- 
- UIKIT_EXTERN NSRunLoopMode const UITrackingRunLoopMode;
- 
-@@ -481,7 +485,7 @@
- UIKIT_EXTERN NSNotificationName const UIApplicationWillChangeStatusBarFrameNotification __TVOS_PROHIBITED;       // userInfo contains NSValue with new frame
- UIKIT_EXTERN NSNotificationName const UIApplicationDidChangeStatusBarFrameNotification __TVOS_PROHIBITED;        // userInfo contains NSValue with old frame
- UIKIT_EXTERN NSString *const UIApplicationStatusBarFrameUserInfoKey __TVOS_PROHIBITED;                  // userInfo dictionary key for status bar frame
--UIKIT_EXTERN NSNotificationName const UIApplicationBackgroundRefreshStatusDidChangeNotification NS_AVAILABLE_IOS(7_0) __TVOS_PROHIBITED;
-+UIKIT_EXTERN NSNotificationName const UIApplicationBackgroundRefreshStatusDidChangeNotification API_AVAILABLE(ios(7.0), tvos(11.0));
- 
- UIKIT_EXTERN NSNotificationName const UIApplicationProtectedDataWillBecomeUnavailable    NS_AVAILABLE_IOS(4_0);
- UIKIT_EXTERN NSNotificationName const UIApplicationProtectedDataDidBecomeAvailable       NS_AVAILABLE_IOS(4_0);
 @@ -525,7 +529,7 @@
  #if UIKIT_STRING_ENUMS
  UIKIT_EXTERN UIApplicationOpenURLOptionsKey const UIApplicationOpenURLOptionsSourceApplicationKey NS_SWIFT_NAME(sourceApplication) NS_AVAILABLE_IOS(9_0);   // value is an NSString containing the bundle ID of the originating application
@@ -1606,18 +1366,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIColor.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIColor.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIColor.h	2016-09-23 18:42:41.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIColor.h	2017-05-25 06:42:45.000000000 -0400
-@@ -12,9 +12,11 @@
- #endif
- #import <UIKit/UIKitDefines.h>
- 
-+
- NS_ASSUME_NONNULL_BEGIN
- 
- @class UIImage;
-+@class UITraitCollection;
- 
- NS_CLASS_AVAILABLE_IOS(2_0) @interface UIColor : NSObject <NSSecureCoding, NSCopying>
- 
 @@ -101,6 +103,12 @@
  
  @end
