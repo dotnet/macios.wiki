@@ -139,9 +139,9 @@ E.g: `'XXX' was deprecated in iOS 9. Use 'MyClass.MyMethod' instead.`.
 **Use proper sentences and punctuation.**
 
 - All sentences must start with a capital letter and end with a dot.
-- It must be readable as a full sentance. E.g: "**the** 'XXX' property". It's okay to say: "Use 'XXX'" if you're talking about a class or a method.
+- It must be readable as a full sentence. E.g: "**the** 'XXX' property". It's okay to say: "Use 'XXX'" if you're talking about a class or a method.
 
-E.g: Instead of "use 'XXX' property instead" it must me "**U**se **the** 'XXX' property indead**.**".
+E.g: Instead of "use 'XXX' property instead" it must me "**U**se **the** 'XXX' property instead**.**".
 
 ###### Rule #4
 
@@ -235,7 +235,7 @@ Here is what you need to do when you are dealing with **private-to-public** chan
 1. Detect it is a private API that has been made public.
 2. Add an availability **comment** (not attribute because we do not yet know the exact earliest working OS version). e.g. `// Added in iOS 10 SDK but it is supposed to be present in iOS 9.`
 3. Quickly assert that the **introspection** tests are fine with the OS directly prior to the one you are adding bindings for. If anything is broken already, then you can safely assume the header was wrong, the API is **not** available for the OS version it said it was, please add the **availability attribute** of the OS version you are currently binding.
-4. Let the QA bots figure out if it is broken for earliest OS versions. It will be easy to adjust the bindings based on the exact OS version it failed on and because we will have the **availability comment** mentionned in *step 2*.
+4. Let the QA bots figure out if it is broken for earliest OS versions. It will be easy to adjust the bindings based on the exact OS version it failed on and because we will have the **availability comment** mentioned in *step 2*.
 
 ### Different Objective-C selectors who lead to identical C# signatures
 
@@ -251,7 +251,7 @@ and
 
 `initCellularNoiseWithFrequency:name:textureDimensions:channelEncoding:`
 
-Those two selectors have the exact same arguments but note how the wording at the begining differs: `initVectorNoise` vs `initCellularNoise`.
+Those two selectors have the exact same arguments but note how the wording at the beginning differs: `initVectorNoise` vs `initCellularNoise`.
 
 Once translated to C# you would get:
 
