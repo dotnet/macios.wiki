@@ -44,12 +44,12 @@
 | **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ExternalAccessory-macOS-xcode9-beta1) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode9-beta1) **???** <br>  [b2](FileProvider-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| ~~FinderSync~~ | - | - | - | [~~b1~~](FinderSync-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  [~~b2~~](FinderSync-macOS-xcode9-beta2) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
+| FinderSync | - | - | - | [~~b1~~](FinderSync-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  [~~b2~~](FinderSync-macOS-xcode9-beta2) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
 | **Foundation** | [~~b1~~](Foundation-iOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-tvOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-tvOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-watchOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-watchOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-macOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-macOS-xcode9-beta2) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode9-beta1) **???** <br>  [b2](GameController-iOS-xcode9-beta2) **???** <br>  | [b1](GameController-tvOS-xcode9-beta1) **???** <br>  [b2](GameController-tvOS-xcode9-beta2) **???** <br>  | - | [b1](GameController-macOS-xcode9-beta1) **???** <br>  [b2](GameController-macOS-xcode9-beta2) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-tvOS-xcode9-beta2) **???** <br>  | - | [b1](GameplayKit-macOS-xcode9-beta1) **???** <br>  |
-| ~~GLKit~~ | [b1](GLKit-iOS-xcode9-beta1) **nothing** <br>  | [b1](GLKit-tvOS-xcode9-beta1) **nothing** <br>  | - | [b1](GLKit-macOS-xcode9-beta1) **nothing** <br>  |
+| ~~GLKit~~ | [~~b1~~](GLKit-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](GLKit-tvOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](GLKit-macOS-xcode9-beta1) *nothing* <br>  |
 | **GSS** | - | - | - | [b1](GSS-macOS-xcode9-beta1) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  [b2](HealthKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  [b2](HealthKit-watchOS-xcode9-beta2) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
@@ -68,7 +68,7 @@
 | **Kernel** | - | - | - | [b1](Kernel-macOS-xcode9-beta1) **???** <br>  [b2](Kernel-macOS-xcode9-beta2) **???** <br>  |
 | ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode9-beta1) *nothing* <br>  [~~b2~~](LocalAuthentication-iOS-xcode9-beta2) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode9-beta1) *nothing* <br>  [~~b2~~](LocalAuthentication-macOS-xcode9-beta2) *nothing* <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  [b2](MapKit-watchOS-xcode9-beta2) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
-| ~~MediaLibrary~~ | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
+| MediaLibrary | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-iOS-xcode9-beta2) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-tvOS-xcode9-beta2) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-macOS-xcode9-beta2) **???** <br>  |
 | **Messages** | [b1](Messages-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **MessageUI** | [b1](MessageUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
@@ -114,10 +114,10 @@
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode9-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode9-beta1) **???** <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode9-beta1) **???** <br>  [b2](WatchKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](WatchKit-watchOS-xcode9-beta1) **???** <br>  [b2](WatchKit-watchOS-xcode9-beta2) **???** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode9-beta1) **???** <br>  [b2](WebKit-macOS-xcode9-beta2) **???** <br>  |
-### README
-* When picking a framework: add your name to the API diff iteself, bellow the framework name. E.g: `## Sebastien`.
-* When you created a PR for a given framework: remove your name and add the PR link instead (just the link, no `##`), bellow the framework name. E.g: `https://github.com/link/to/PR`.
-* When the PR has been merged: empty the entire API diff file and only keep the framework line at the very top. E.g: `#ARKit.framework`. *Note: you can keep a link to the PR on the same line.*
+### HOWTO
+* **Do not directly modify the table (it's generated) or the script**;
+* When picking a framework: add your name to the API diff itself, bellow the framework name. E.g: `## Sebastien`.
+* When you created a PR for a given framework: remove your name and add the PR URL instead (just the link, no `##`), bellow the framework name. E.g: `https://github.com/link/to/PR`.
 ### Legend
 * There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
 * The bindings are not complete for frameworks in **bold**;
