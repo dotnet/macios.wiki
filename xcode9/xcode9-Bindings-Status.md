@@ -68,7 +68,7 @@
 | **Kernel** | - | - | - | [b1](Kernel-macOS-xcode9-beta1) **???** <br>  [b2](Kernel-macOS-xcode9-beta2) **???** <br>  |
 | ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode9-beta1) *nothing* <br>  [~~b2~~](LocalAuthentication-iOS-xcode9-beta2) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode9-beta1) *nothing* <br>  [~~b2~~](LocalAuthentication-macOS-xcode9-beta2) *nothing* <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  [b2](MapKit-watchOS-xcode9-beta2) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
-| ~~MediaLibrary~~ | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode9-beta1) *nothing* <br>  |
+| ~~MediaLibrary~~ | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-iOS-xcode9-beta2) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-tvOS-xcode9-beta2) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9-beta1) **???** <br>  [b2](MediaPlayer-macOS-xcode9-beta2) **???** <br>  |
 | **Messages** | [b1](Messages-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **MessageUI** | [b1](MessageUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
