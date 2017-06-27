@@ -78,38 +78,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSIndexPath+UIKitAdditions.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSIndexPath+UIKitAdditions.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSIndexPath+UIKitAdditions.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSIndexPath+UIKitAdditions.h	2017-05-30 01:57:28.000000000 -0400
-@@ -0,0 +1,28 @@
-+//
-+//  NSIndexPath+UIKitAdditions.h
-+//  UIKit
-+//
-+//  Copyright (c) 2005-2016 Apple Inc. All rights reserved.
-+//
-+
-+#import <Foundation/Foundation.h>
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+// This category provides convenience methods to make it easier to use an NSIndexPath to represent a section and row/item, for use with UITableView and UICollectionView.
-+@interface NSIndexPath (UIKitAdditions)
-+
-++ (instancetype)indexPathForRow:(NSInteger)row inSection:(NSInteger)section;
-++ (instancetype)indexPathForItem:(NSInteger)item inSection:(NSInteger)section NS_AVAILABLE_IOS(6_0);
-+
-+// Returns the index at position 0.
-+@property (nonatomic, readonly) NSInteger section;
-+
-+// Returns the index at position 1.
-+@property (nonatomic, readonly) NSInteger row;
-+// Returns the index at position 1 if it exists, otherwise returns NSNotFound.
-+@property (nonatomic, readonly) NSInteger item NS_AVAILABLE_IOS(6_0);
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	2017-05-30 01:57:28.000000000 -0400
@@ -542,136 +510,14 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  
  @end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextContainer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextContainer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextContainer.h	2016-08-12 00:59:12.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextContainer.h	2017-05-27 22:37:29.000000000 -0400
-@@ -2,7 +2,7 @@
- //  NSTextContainer.h
- //  UIKit
- //
--//  Copyright (c) 2011-2015, Apple Inc. All rights reserved.
-+//  Copyright (c) 2011-2017, Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/NSObject.h>
-@@ -25,7 +25,7 @@
- 
- // Accessor for the NSLayoutManager object owning the receiver.
- // Avoid assigning a layout manager directly through this property.  Adding a text container to a layout manager through -[NSLayoutManager addTextContainer:] will use the property for assigning the new layout manager.
--@property(nullable, assign, NS_NONATOMIC_IOSONLY) NSLayoutManager *layoutManager;
-+@property (nullable, assign, NS_NONATOMIC_IOSONLY) NSLayoutManager *layoutManager;
- 
- // This method should be used instead of the primitive -setLayoutManager: if you need to replace a container's layoutManager with a new one leaving the rest of the web intact.  All the NSTextContainers on the old NSLayoutManager get transferred to the new one.  This method deals with all the work of making sure the containers don't get deallocated and removing the old layoutManager from the text storage and replacing it with the new one.
- - (void)replaceLayoutManager:(NSLayoutManager *)newLayoutManager NS_AVAILABLE(10_0, 9_0);
-@@ -34,21 +34,21 @@
- /************************* Container shape properties *************************/
- 
- // Default value: CGSizeZero  Defines the maximum size for the layout area returned from -lineFragmentRectForProposedRect:writingDirection:remainingRect:.  0.0 and less means no limitation.
--@property(NS_NONATOMIC_IOSONLY) CGSize size NS_AVAILABLE(10_11, 7_0);
-+@property (NS_NONATOMIC_IOSONLY) CGSize size NS_AVAILABLE(10_11, 7_0);
- 
- // Default value : empty array  An array of UIBezierPath representing the exclusion paths inside the receiver's bounding rect.
--@property(copy, NS_NONATOMIC_IOSONLY) NSArray<UIBezierPath *> *exclusionPaths NS_AVAILABLE(10_11, 7_0);
-+@property (copy, NS_NONATOMIC_IOSONLY) NSArray<UIBezierPath *> *exclusionPaths NS_AVAILABLE(10_11, 7_0);
- 
- // Default value: NSLineBreakByWordWrapping  The line break mode defines the behavior of the last line inside the text container.
--@property(NS_NONATOMIC_IOSONLY) NSLineBreakMode lineBreakMode NS_AVAILABLE(10_11, 7_0);
-+@property (NS_NONATOMIC_IOSONLY) NSLineBreakMode lineBreakMode NS_AVAILABLE(10_11, 7_0);
- 
- /************************* Layout constraint properties *************************/
- 
- // Default value: 5.0  The layout padding at the beginning and end of the line fragment rects insetting the layout width available for the contents.  This value is utilized by NSLayoutManager for determining the layout width.
--@property(NS_NONATOMIC_IOSONLY) CGFloat lineFragmentPadding;
-+@property (NS_NONATOMIC_IOSONLY) CGFloat lineFragmentPadding;
- 
- // Default value: 0 (no limit)  The maximum number of lines that can be stored in the receiver.  This value is utilized by NSLayoutManager for determining the maximum number of lines associated with the text container.
--@property(NS_NONATOMIC_IOSONLY) NSUInteger maximumNumberOfLines NS_AVAILABLE(10_11, 7_0);
-+@property (NS_NONATOMIC_IOSONLY) NSUInteger maximumNumberOfLines NS_AVAILABLE(10_11, 7_0);
- 
- /**************************** Line fragments ****************************/
- 
-@@ -62,8 +62,8 @@
- /**************************** View synchronization ****************************/
- 
- // Default value: NO  Define whether the text container view bounds changes can affect the text container size.
--@property(NS_NONATOMIC_IOSONLY) BOOL widthTracksTextView;
--@property(NS_NONATOMIC_IOSONLY) BOOL heightTracksTextView;
-+@property (NS_NONATOMIC_IOSONLY) BOOL widthTracksTextView;
-+@property (NS_NONATOMIC_IOSONLY) BOOL heightTracksTextView;
- 
- @end
  
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextStorage.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextStorage.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextStorage.h	2016-08-12 00:59:12.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSTextStorage.h	2017-05-30 01:57:43.000000000 -0400
-@@ -2,7 +2,7 @@
- //  NSTextStorage.h
- //  UIKit
- //
--//  Copyright (c) 2011-2015, Apple Inc. All rights reserved.
-+//  Copyright (c) 2011-2017, Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/NSObject.h>
-@@ -37,7 +37,7 @@
- /**************************** Layout manager ****************************/
- 
- // NSLayoutManager objects owned by the receiver.
--@property(readonly, copy, NS_NONATOMIC_IOSONLY) NSArray<NSLayoutManager *> *layoutManagers;
-+@property (readonly, copy, NS_NONATOMIC_IOSONLY) NSArray<NSLayoutManager *> *layoutManagers;
- 
- // Adds aLayoutManager to the receiver.  Sends -[NSLayoutManager setTextStorage:] to aLayoutManager with the receiver.
- - (void)addLayoutManager:(NSLayoutManager *)aLayoutManager;
-@@ -50,18 +50,18 @@
- // These methods return information about the editing status. Especially useful when there are outstanding beginEditing calls or during processEditing...
- 
- // The NSTextStorageEditActions mask indicating that there are pending changes for attributes, characters, or both.
--@property(readonly, NS_NONATOMIC_IOSONLY) NSTextStorageEditActions editedMask;
-+@property (readonly, NS_NONATOMIC_IOSONLY) NSTextStorageEditActions editedMask;
- 
- // The range for pending changes. {NSNotFound, 0} when there is no pending changes.
--@property(readonly, NS_NONATOMIC_IOSONLY) NSRange editedRange;
-+@property (readonly, NS_NONATOMIC_IOSONLY) NSRange editedRange;
- 
- // The length delta for the pending changes.
--@property(readonly, NS_NONATOMIC_IOSONLY) NSInteger changeInLength;
-+@property (readonly, NS_NONATOMIC_IOSONLY) NSInteger changeInLength;
- 
- 
- /**************************** Delegate ****************************/
- 
--@property(nullable, assign, NS_NONATOMIC_IOSONLY) id <NSTextStorageDelegate> delegate;
-+@property (nullable, weak, NS_NONATOMIC_IOSONLY) id <NSTextStorageDelegate> delegate;
- 
- 
- /**************************** Edit management ****************************/
-@@ -76,7 +76,7 @@
- /**************************** Attribute fixing ****************************/
- 
- // Indicates if the receiver fixes invalidated attributes lazily.  The concrete UIKit subclass fixes attributes lazily by default.  The abstract class (hence, all custom subclasses) is not lazy.
--@property(readonly, NS_NONATOMIC_IOSONLY) BOOL fixesAttributesLazily;
-+@property (readonly, NS_NONATOMIC_IOSONLY) BOOL fixesAttributesLazily;
- 
- // Notes the range of attributes that requires validation.  If the NSTextStorage is not lazy this just calls fixAttributesInRange:.  If it is lazy this instead just records the range needing fixing in order to do it later.
- - (void)invalidateAttributesInRange:(NSRange)range;
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIAccessibility.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIAccessibility.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIAccessibility.h	2016-09-23 21:43:03.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIAccessibility.h	2017-05-27 22:37:30.000000000 -0400
 @@ -13,12 +13,14 @@
- 
- #import <UIKit/UIAccessibilityAdditions.h>
- #import <UIKit/UIAccessibilityConstants.h>
-+#import <UIKit/UIAccessibilityContainer.h>
- #import <UIKit/UIAccessibilityCustomAction.h>
- #import <UIKit/UIAccessibilityCustomRotor.h>
- #import <UIKit/UIAccessibilityElement.h>
- #import <UIKit/UIAccessibilityIdentification.h>
- #import <UIKit/UIAccessibilityZoom.h>
- #import <UIKit/UIGuidedAccessRestrictions.h>
-+#import <UIKit/UIAccessibilityLocationDescriptor.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
 @@ -61,6 +63,12 @@
  @property (nullable, nonatomic, copy) NSString *accessibilityLabel;
  
@@ -1397,38 +1243,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  + (instancetype)bezierPath;
  + (instancetype)bezierPathWithRect:(CGRect)rect;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIBlurEffect.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIBlurEffect.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIBlurEffect.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIBlurEffect.h	2017-05-30 01:57:27.000000000 -0400
-@@ -0,0 +1,28 @@
-+//
-+//  UIBlurEffect.h
-+//  UIKit
-+//
-+//  Copyright © 2016 Apple Inc. All rights reserved.
-+//
-+
-+#import <UIKit/UIVisualEffect.h>
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+typedef NS_ENUM(NSInteger, UIBlurEffectStyle) {
-+    UIBlurEffectStyleExtraLight,
-+    UIBlurEffectStyleLight,
-+    UIBlurEffectStyleDark,
-+    UIBlurEffectStyleExtraDark __TVOS_AVAILABLE(10_0) __IOS_PROHIBITED __WATCHOS_PROHIBITED,
-+    UIBlurEffectStyleRegular NS_ENUM_AVAILABLE_IOS(10_0), // Adapts to user interface style
-+    UIBlurEffectStyleProminent NS_ENUM_AVAILABLE_IOS(10_0), // Adapts to user interface style
-+} NS_ENUM_AVAILABLE_IOS(8_0);
-+
-+/* UIBlurEffect will provide a blur that appears to have been applied to the content layered behind the UIVisualEffectView. Views added to the contentView of a blur visual effect are not blurred themselves. */
-+NS_CLASS_AVAILABLE_IOS(8.0) @interface UIBlurEffect : UIVisualEffect
-+
-++ (UIBlurEffect *)effectWithStyle:(UIBlurEffectStyle)style;
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIButton.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIButton.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIButton.h	2016-08-12 00:59:13.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIButton.h	2017-05-30 01:57:43.000000000 -0400
@@ -1541,7 +1355,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +#endif
  
--+ (instancetype)indexPathForItem:(NSInteger)item inSection:(NSInteger)section NS_AVAILABLE_IOS(6_0);
 +API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(tvos, watchos)
 +@protocol UICollectionViewDragDelegate <NSObject>
 +
@@ -1592,7 +1405,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +
 +@optional
  
--@property (nonatomic, readonly) NSInteger item NS_AVAILABLE_IOS(6_0);
 +/* If NO is returned no further delegate methods will be called for this drop session.
 + * If not implemented, a default value of YES is assumed.
 + */
@@ -3834,12 +3646,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(tvos, watchos)
 +@protocol UITableViewDropPlaceholderContext <NSObject>
  
--+ (instancetype)indexPathForRow:(NSInteger)row inSection:(NSInteger)section;
 +// The drag item this placeholder was created for.
 +@property (nonatomic, readonly) UIDragItem *dragItem;
  
--@property (nonatomic, readonly) NSInteger section;
--@property (nonatomic, readonly) NSInteger row;
 +// Exchange the placeholder for the final cell.
 +// You are only responsible for updating your data source inside the block using the provided insertionIndexPath.
 +// If the placeholder is no longer available (e.g. -reloadData has been called) the dataSourceUpdates block
@@ -4352,26 +4161,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @interface UIView (UITextField)
  - (BOOL)endEditing:(BOOL)force;    // use to make the view or any subview that is the first responder resign (optionally force)
  @end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextInputTraits.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextInputTraits.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextInputTraits.h	2016-09-23 21:28:34.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextInputTraits.h	2017-05-30 01:57:43.000000000 -0400
-@@ -133,6 +163,9 @@
- @property(nonatomic) UITextAutocapitalizationType autocapitalizationType; // default is UITextAutocapitalizationTypeSentences
- @property(nonatomic) UITextAutocorrectionType autocorrectionType;         // default is UITextAutocorrectionTypeDefault
- @property(nonatomic) UITextSpellCheckingType spellCheckingType NS_AVAILABLE_IOS(5_0); // default is UITextSpellCheckingTypeDefault;
-+@property(nonatomic) UITextSmartQuotesType smartQuotesType NS_AVAILABLE_IOS(11_0); // default is UITextSmartQuotesTypeDefault;
-+@property(nonatomic) UITextSmartDashesType smartDashesType NS_AVAILABLE_IOS(11_0); // default is UITextSmartDashesTypeDefault;
-+@property(nonatomic) UITextSmartInsertDeleteType smartInsertDeleteType NS_AVAILABLE_IOS(11_0); // default is UITextSmartInsertDeleteTypeDefault;
- @property(nonatomic) UIKeyboardType keyboardType;                         // default is UIKeyboardTypeDefault
- @property(nonatomic) UIKeyboardAppearance keyboardAppearance;             // default is UIKeyboardAppearanceDefault
- @property(nonatomic) UIReturnKeyType returnKeyType;                       // default is UIReturnKeyDefault (See note under UIReturnKeyType enum)
-@@ -168,4 +201,6 @@
- UIKIT_EXTERN UITextContentType const UITextContentTypeEmailAddress              NS_AVAILABLE_IOS(10_0);
- UIKIT_EXTERN UITextContentType const UITextContentTypeURL                       NS_AVAILABLE_IOS(10_0);
- UIKIT_EXTERN UITextContentType const UITextContentTypeCreditCardNumber          NS_AVAILABLE_IOS(10_0);
-+UIKIT_EXTERN UITextContentType const UITextContentTypeUsername                  NS_AVAILABLE_IOS(11_0);
-+UIKIT_EXTERN UITextContentType const UITextContentTypePassword                  NS_AVAILABLE_IOS(11_0);
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextPasteConfigurationSupporting.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextPasteConfigurationSupporting.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextPasteConfigurationSupporting.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextPasteConfigurationSupporting.h	2017-05-30 01:57:27.000000000 -0400
@@ -4600,18 +4389,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  UIKIT_EXTERN NSNotificationName const UITextViewTextDidBeginEditingNotification;
  UIKIT_EXTERN NSNotificationName const UITextViewTextDidChangeNotification;
  UIKIT_EXTERN NSNotificationName const UITextViewTextDidEndEditingNotification;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIToolbar.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIToolbar.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIToolbar.h	2016-09-23 21:43:02.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIToolbar.h	2017-05-30 01:57:27.000000000 -0400
-@@ -20,7 +20,7 @@
- 
- NS_CLASS_AVAILABLE_IOS(2_0) __TVOS_PROHIBITED @interface UIToolbar : UIView <UIBarPositioning>
- 
--@property(nonatomic) UIBarStyle barStyle UI_APPEARANCE_SELECTOR __TVOS_PROHIBITED; // default is UIBarStyleDefault (blue)
-+@property(nonatomic) UIBarStyle barStyle UI_APPEARANCE_SELECTOR __TVOS_PROHIBITED; // default is UIBarStyleDefault
- @property(nullable, nonatomic, copy) NSArray<UIBarButtonItem *> *items; // get/set visible UIBarButtonItem. default is nil. changes not animated. shown in order
- 
- /*
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITraitCollection.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITraitCollection.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITraitCollection.h	2016-09-23 21:43:02.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITraitCollection.h	2017-05-30 01:57:27.000000000 -0400
@@ -4624,32 +4401,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  + (UITraitCollection *)traitCollectionWithTraitsFromCollections:(NSArray<UITraitCollection *> *)traitCollections;
  
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVibrancyEffect.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVibrancyEffect.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVibrancyEffect.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVibrancyEffect.h	2017-05-30 01:57:27.000000000 -0400
-@@ -0,0 +1,22 @@
-+//
-+//  UIVibrancyEffect.h
-+//  UIKit
-+//
-+//  Copyright © 2016 Apple Inc. All rights reserved.
-+//
-+
-+#import <UIKit/UIVisualEffect.h>
-+
-+@class UIBlurEffect;
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+/* UIVibrancyEffect amplifies and adjusts the color of content layered behind the view, allowing content placed inside the contentView to become more vivid. It is intended to be placed over, or as a subview of, a UIVisualEffectView that has been configured with a UIBlurEffect. This effect only affects content added to the contentView. Because the vibrancy effect is color dependent, subviews added to the contentView need to be tintColorDidChange aware and must be prepared to update themselves accordingly. UIImageView will need its image to have a rendering mode of UIImageRenderingModeAlwaysTemplate to receive the proper effect.
-+ */
-+NS_CLASS_AVAILABLE_IOS(8.0) @interface UIVibrancyEffect : UIVisualEffect
-+
-++ (UIVibrancyEffect *)effectForBlurEffect:(UIBlurEffect *)blurEffect;
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIView.h	2017-03-06 23:59:00.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIView.h	2017-05-27 22:37:29.000000000 -0400
@@ -4700,37 +4451,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @end
  
  @interface UIView(UIViewRendering)
-@@ -563,18 +584,18 @@
- @interface UIView (UIViewLayoutConstraintCreation)
- /* Constraint creation conveniences. See NSLayoutAnchor.h for details.
-  */
--@property(readonly, strong) NSLayoutXAxisAnchor *leadingAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutXAxisAnchor *trailingAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutXAxisAnchor *leftAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutXAxisAnchor *rightAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutYAxisAnchor *topAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutYAxisAnchor *bottomAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutDimension *widthAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutDimension *heightAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutXAxisAnchor *centerXAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutYAxisAnchor *centerYAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutYAxisAnchor *firstBaselineAnchor NS_AVAILABLE_IOS(9_0);
--@property(readonly, strong) NSLayoutYAxisAnchor *lastBaselineAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutXAxisAnchor *leadingAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutXAxisAnchor *trailingAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutXAxisAnchor *leftAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutXAxisAnchor *rightAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutYAxisAnchor *topAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutYAxisAnchor *bottomAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutDimension *widthAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutDimension *heightAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutXAxisAnchor *centerXAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutYAxisAnchor *centerYAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutYAxisAnchor *firstBaselineAnchor NS_AVAILABLE_IOS(9_0);
-+@property(nonatomic,readonly,strong) NSLayoutYAxisAnchor *lastBaselineAnchor NS_AVAILABLE_IOS(9_0);
- 
- @end
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewController.h	2016-08-12 01:05:53.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewController.h	2017-05-30 01:57:43.000000000 -0400
@@ -4849,123 +4569,5 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @protocol UIPreviewActionItem;
  
  @interface UIViewController ()
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewPropertyAnimator.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewPropertyAnimator.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewPropertyAnimator.h	2016-09-23 21:43:02.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewPropertyAnimator.h	2017-05-30 01:57:43.000000000 -0400
-@@ -17,21 +17,27 @@
- 
- @property(nonatomic, readonly) NSTimeInterval duration;
- 
--// Defaults to 0. This property is set when calling -[UIView startAnimationAfterDelay:].
-+/// Defaults to 0. This property is set when calling -[UIView startAnimationAfterDelay:].
- @property(nonatomic, readonly) NSTimeInterval delay;
- 
- /// Defaults to YES. Raises if set on an active animator.
- @property(nonatomic, getter=isUserInteractionEnabled) BOOL userInteractionEnabled;
- 
--// Defaults to NO. Set if you need to manage the the hittesting of animating view hierarchies
-+/// Defaults to NO. Set if you need to manage the the hittesting of animating view hierarchies
- @property(nonatomic, getter=isManualHitTestingEnabled) BOOL manualHitTestingEnabled;
- 
- /// Defaults to YES. Raises if set on an active animator.
- @property(nonatomic, getter=isInterruptible) BOOL interruptible;
- 
-+/// Defaults to YES. Provides the ability for an animator to pause and scrub either linearly or using the animator’s current timing.
-+@property(nonatomic) BOOL scrubsLinearly NS_AVAILABLE_IOS(11_0);
-+
-+/// Defaults to NO. Provides the ability for an animator to pause on completion instead of transitioning to the .inactive state.
-+@property(nonatomic) BOOL pausesOnCompletion NS_AVAILABLE_IOS(11_0);
-+
- - (instancetype)initWithDuration:(NSTimeInterval)duration timingParameters:(id <UITimingCurveProvider>)parameters NS_DESIGNATED_INITIALIZER;
- 
--// All convenience initializers return an animator which is not running.
-+/// All convenience initializers return an animator which is not running.
- - (instancetype)initWithDuration:(NSTimeInterval)duration curve:(UIViewAnimationCurve)curve animations:(void (^ __nullable)(void))animations;
- - (instancetype)initWithDuration:(NSTimeInterval)duration controlPoint1:(CGPoint)point1 controlPoint2:(CGPoint)point2 animations:(void (^ __nullable)(void))animations;
- - (instancetype)initWithDuration:(NSTimeInterval)duration dampingRatio:(CGFloat)ratio animations:(void (^ __nullable)(void))animations;
-@@ -62,7 +68,12 @@
- - (void)addAnimations:(void (^)(void))animation delayFactor:(CGFloat)delayFactor;
- 
- /// Animatable view properties that are set by the animation block will be
--/// animated to their new values.
-+/// animated to their new values. Starting an animator that does not contain any animation blocks
-+/// will start the animator in a transient paused state. While in this state, submitting an animation
-+/// block will automatically start animating any animatable view properties set therein. When the
-+/// animator is stopped, either naturally completing or explicitly, any animation blocks and completion
-+/// handlers are invalidated. Immediately calling `startAnimation` again on the animator, since there
-+/// are no animation blocks, will start the animator in a transient paused state.
- - (void)addAnimations:(void (^)(void))animation;
- 
- - (void)addCompletion:(void (^)(UIViewAnimatingPosition finalPosition))completion;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVisualEffect.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVisualEffect.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVisualEffect.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVisualEffect.h	2017-05-30 01:57:28.000000000 -0400
-@@ -0,0 +1,16 @@
-+//
-+//  UIVisualEffect.h
-+//  UIKit
-+//
-+//  Copyright © 2016 Apple Inc. All rights reserved.
-+//
-+
-+#import <Foundation/Foundation.h>
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+NS_CLASS_AVAILABLE_IOS(8_0) @interface UIVisualEffect : NSObject <NSCopying, NSSecureCoding>
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVisualEffectView.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVisualEffectView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVisualEffectView.h	2016-08-12 00:59:13.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIVisualEffectView.h	2017-05-30 01:57:28.000000000 -0400
-@@ -6,6 +6,8 @@
- //
- 
- #import <UIKit/UIView.h>
-+#import <UIKit/UIBlurEffect.h>
-+#import <UIKit/UIVibrancyEffect.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -20,33 +22,15 @@
-  • Correctly capturing snapshots - Many effects require support from the window that hosts the view. As such, attempting to take a snapshot of just the UIVisualEffectView will result in the snapshot not containing the effect at all or it appearing incorrectly. To properly snapshot a view hierarchy that contains a UIVisualEffectView, you must snapshot the entire UIWindow or UIScreen that contains it.
-  */
- 
--typedef NS_ENUM(NSInteger, UIBlurEffectStyle) {
--    UIBlurEffectStyleExtraLight,
--    UIBlurEffectStyleLight,
--    UIBlurEffectStyleDark,
--    UIBlurEffectStyleExtraDark __TVOS_AVAILABLE(10_0) __IOS_PROHIBITED __WATCHOS_PROHIBITED,
--    UIBlurEffectStyleRegular NS_ENUM_AVAILABLE_IOS(10_0), // Adapts to user interface style
--    UIBlurEffectStyleProminent NS_ENUM_AVAILABLE_IOS(10_0), // Adapts to user interface style
--} NS_ENUM_AVAILABLE_IOS(8_0);
--
--NS_CLASS_AVAILABLE_IOS(8_0) @interface UIVisualEffect : NSObject <NSCopying, NSSecureCoding> @end
--
--/* UIBlurEffect will provide a blur that appears to have been applied to the content layered behind the UIVisualEffectView. Views added to the contentView of a blur visual effect are not blurred themselves. */
--NS_CLASS_AVAILABLE_IOS(8_0) @interface UIBlurEffect : UIVisualEffect
--+ (UIBlurEffect *)effectWithStyle:(UIBlurEffectStyle)style;
--@end
--
--/* UIVibrancyEffect amplifies and adjusts the color of content layered behind the view, allowing content placed inside the contentView to become more vivid. It is intended to be placed over, or as a subview of, a UIVisualEffectView that has been configured with a UIBlurEffect. This effect only affects content added to the contentView. Because the vibrancy effect is color dependent, subviews added to the contentView need to be tintColorDidChange aware and must be prepared to update themselves accordingly. UIImageView will need its image to have a rendering mode of UIImageRenderingModeAlwaysTemplate to receive the proper effect.
-- */
--NS_CLASS_AVAILABLE_IOS(8_0) @interface UIVibrancyEffect : UIVisualEffect
--+ (UIVibrancyEffect *)effectForBlurEffect:(UIBlurEffect *)blurEffect;
--@end
--
- NS_CLASS_AVAILABLE_IOS(8_0) @interface UIVisualEffectView : UIView <NSSecureCoding>
-+
- @property (nonatomic, strong, readonly) UIView *contentView; // Do not add subviews directly to UIVisualEffectView, use this view instead.
-+
- @property (nonatomic, copy, nullable) UIVisualEffect *effect;
-+
- - (instancetype)initWithEffect:(nullable UIVisualEffect *)effect NS_DESIGNATED_INITIALIZER;
- - (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+
- @end
- 
- NS_ASSUME_NONNULL_END
 
 ```
