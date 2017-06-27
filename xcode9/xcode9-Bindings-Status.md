@@ -39,30 +39,30 @@
 | ~~CoreWLAN~~ | - | - | - | [~~b1~~](CoreWLAN-macOS-xcode9-beta1) *nothing* <br>  |
 | **CryptoTokenKit** | - | - | - | [b1](CryptoTokenKit-macOS-xcode9-beta1) **not bound** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode9-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode9-beta1) **???** <br>  | - | - |
-| **EventKit** | [b1](EventKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode9-beta1) **???** <br>  | [b1](EventKit-macOS-xcode9-beta1) **???** <br>  |
+| **EventKit** | [b1](EventKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode9-beta1) **???** <br>  | [~~b1~~](EventKit-macOS-xcode9-beta1) *nothing* <br>  |
 | **EventKitUI** | [b1](EventKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ExternalAccessory-macOS-xcode9-beta1) **???** <br>  |
+| **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [~~b1~~](ExternalAccessory-macOS-xcode9-beta1) *nothing* <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode9-beta1) **???** <br>  [b2](FileProvider-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | FinderSync | - | - | - | [~~b1~~](FinderSync-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  [~~b2~~](FinderSync-macOS-xcode9-beta2) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
 | **Foundation** | [~~b1~~](Foundation-iOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-iOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-tvOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-tvOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-watchOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-watchOS-xcode9-beta2) **???** <br>  | [~~b1~~](Foundation-macOS-xcode9-beta1) [PR2235](https://github.com/xamarin/xamarin-macios/pull/2235) <br>  [b2](Foundation-macOS-xcode9-beta2) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode9-beta1) **???** <br>  [b2](GameController-iOS-xcode9-beta2) **???** <br>  | [b1](GameController-tvOS-xcode9-beta1) **???** <br>  [b2](GameController-tvOS-xcode9-beta2) **???** <br>  | - | [b1](GameController-macOS-xcode9-beta1) **???** <br>  [b2](GameController-macOS-xcode9-beta2) **???** <br>  |
-| **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9-beta1) **???** <br>  |
-| **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-tvOS-xcode9-beta2) **???** <br>  | - | [b1](GameplayKit-macOS-xcode9-beta1) **???** <br>  |
+| **GameKit** | [b1](GameKit-iOS-xcode9-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9-beta1) **???** <br>  | [~~b1~~](GameKit-macOS-xcode9-beta1) *nothing* <br>  |
+| **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-tvOS-xcode9-beta2) **???** <br>  | - | [~~b1~~](GameplayKit-macOS-xcode9-beta1) *nothing* <br>  |
 | ~~GLKit~~ | [~~b1~~](GLKit-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](GLKit-tvOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](GLKit-macOS-xcode9-beta1) *nothing* <br>  |
-| **GSS** | - | - | - | [b1](GSS-macOS-xcode9-beta1) **???** <br>  |
+| ~~GSS~~ | - | - | - | [~~b1~~](GSS-macOS-xcode9-beta1) *nothing* <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  [b2](HealthKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  [b2](HealthKit-watchOS-xcode9-beta2) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-iOS-xcode9-beta2) **Vincent** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-tvOS-xcode9-beta2) **Vincent** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-watchOS-xcode9-beta2) **Vincent** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode9-beta1) **???** <br>  [b2](iAd-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **ImageCaptureCore** | - | - | - | [b1](ImageCaptureCore-macOS-xcode9-beta1) **not bound** <br>  |
+| ~~ImageCaptureCore~~ | - | - | - | [~~b1~~](ImageCaptureCore-macOS-xcode9-beta1) *nothing* <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode9-beta1) **???** <br>  |
-| **IMServicePlugIn** | - | - | - | [b1](IMServicePlugIn-macOS-xcode9-beta1) **not bound** <br>  |
+| ~~IMServicePlugIn~~ | - | - | - | [~~b1~~](IMServicePlugIn-macOS-xcode9-beta1) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode9-beta1) **???** <br>  [b2](Intents-iOS-xcode9-beta2) **???** <br>  | - | [b1](Intents-watchOS-xcode9-beta1) **???** <br>  [b2](Intents-watchOS-xcode9-beta2) **???** <br>  | [b1](Intents-macOS-xcode9-beta1) **???** <br>  [b2](Intents-macOS-xcode9-beta2) **???** <br>  |
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode9-beta1) **???** <br>  [b2](IntentsUI-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **IOBluetooth** | - | - | - | [b1](IOBluetooth-macOS-xcode9-beta1) **not bound** <br>  [b2](IOBluetooth-macOS-xcode9-beta2) **???** <br>  |
-| **IOKit** | - | - | - | [b1](IOKit-macOS-xcode9-beta1) **???** <br>  [b2](IOKit-macOS-xcode9-beta2) **???** <br>  |
+| **IOKit** | - | - | - | [~~b1~~](IOKit-macOS-xcode9-beta1) *nothing* <br>  [b2](IOKit-macOS-xcode9-beta2) **???** <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode9-beta1) **???** <br>  [b2](IOSurface-iOS-xcode9-beta2) **???** <br>  | [b1](IOSurface-tvOS-xcode9-beta1) **???** <br>  [b2](IOSurface-tvOS-xcode9-beta2) **???** <br>  | - | [b1](IOSurface-macOS-xcode9-beta1) **???** <br>  [b2](IOSurface-macOS-xcode9-beta2) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode9-beta1) *nothing* <br>  |
 | **Kernel** | - | - | - | [b1](Kernel-macOS-xcode9-beta1) **???** <br>  [b2](Kernel-macOS-xcode9-beta2) **???** <br>  |
