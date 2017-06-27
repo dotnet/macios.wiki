@@ -36,7 +36,7 @@
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](CoreTelephony-macOS-xcode9-beta1) **???** <br>  |
 | **CoreText** | [b1](CoreText-iOS-xcode9-beta1) **???** <br>  [b2](CoreText-iOS-xcode9-beta2) **???** <br>  | [b1](CoreText-tvOS-xcode9-beta1) **???** <br>  [b2](CoreText-tvOS-xcode9-beta2) **???** <br>  | [b1](CoreText-watchOS-xcode9-beta1) **???** <br>  [b2](CoreText-watchOS-xcode9-beta2) **???** <br>  | [b1](CoreText-macOS-xcode9-beta1) **???** <br>  [b2](CoreText-macOS-xcode9-beta2) **???** <br>  |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-iOS-xcode9-beta2) **???** <br>  | [b1](CoreVideo-tvOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-tvOS-xcode9-beta2) **???** <br>  | [b2](CoreVideo-watchOS-xcode9-beta2) **???** <br>  | [b1](CoreVideo-macOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-macOS-xcode9-beta2) **???** <br>  |
-| **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode9-beta1) **nothing** <br>  |
+| ~~CoreWLAN~~ | - | - | - | [~~b1~~](CoreWLAN-macOS-xcode9-beta1) *nothing* <br>  |
 | **CryptoTokenKit** | - | - | - | [b1](CryptoTokenKit-macOS-xcode9-beta1) **not bound** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode9-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode9-beta1) **???** <br>  | - | - |
 | **EventKit** | [b1](EventKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode9-beta1) **???** <br>  | [b1](EventKit-macOS-xcode9-beta1) **???** <br>  |
@@ -79,7 +79,7 @@
 | **ModelIO** | [b1](ModelIO-iOS-xcode9-beta1) **???** <br>  | [b1](ModelIO-tvOS-xcode9-beta1) **???** <br>  | - | [b1](ModelIO-macOS-xcode9-beta1) **???** <br>  |
 | **MultipeerConnectivity** | [b1](MultipeerConnectivity-iOS-xcode9-beta1) **???** <br>  | [b1](MultipeerConnectivity-tvOS-xcode9-beta1) **???** <br>  | - | [b1](MultipeerConnectivity-macOS-xcode9-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode9-beta1) **???** <br>  [b2](NetworkExtension-iOS-xcode9-beta2) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode9-beta1) **???** <br>  [b2](NetworkExtension-macOS-xcode9-beta2) **???** <br>  |
-| **NotificationCenter** | - | - | - | [b1](NotificationCenter-macOS-xcode9-beta1) **???** <br>  |
+| ~~NotificationCenter~~ | - | - | - | [~~b1~~](NotificationCenter-macOS-xcode9-beta1) *nothing* <br>  |
 | **OpenGLES** | [b1](OpenGLES-iOS-xcode9-beta1) **???** <br>  [b2](OpenGLES-iOS-xcode9-beta2) **???** <br>  | [b1](OpenGLES-tvOS-xcode9-beta1) **???** <br>  [b2](OpenGLES-tvOS-xcode9-beta2) **???** <br>  | - | - |
 | **PassKit** | [b1](PassKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode9-beta1) **???** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **Alex** <br>  [b2](PDFKit-iOS-xcode9-beta2) **???** <br>  | - | - | - |
@@ -88,7 +88,7 @@
 | **PubSub** | - | - | - | [b1](PubSub-macOS-xcode9-beta1) **???** <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **Python** | - | - | - | [b1](Python-macOS-xcode9-beta1) **???** <br>  |
-| **QTKit** | - | - | - | [b1](QTKit-macOS-xcode9-beta1) **???** <br>  |
+| ~~QTKit~~ | - | - | - | [~~b1~~](QTKit-macOS-xcode9-beta1) *nothing* <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode9-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode9-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode9-beta1) **???** <br>  [b2](QuickLook-iOS-xcode9-beta2) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode9-beta1) **???** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9-beta1) **???** <br>  [b2](ReplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](ReplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](ReplayKit-tvOS-xcode9-beta2) **???** <br>  | - | - |
