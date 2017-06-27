@@ -16,7 +16,7 @@
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode9-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode9-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode9-beta1) **???** <br>  |
 | ClockKit | - | - | [~~b1~~](ClockKit-watchOS-xcode9-beta1) [PR2208](https://github.com/xamarin/xamarin-macios/pull/2208) <br>  [~~b2~~](ClockKit-watchOS-xcode9-beta2) *nothing* <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode9-beta1) **???** <br>  [b2](CloudKit-iOS-xcode9-beta2) **???** <br>  | [b1](CloudKit-tvOS-xcode9-beta1) **???** <br>  [b2](CloudKit-tvOS-xcode9-beta2) **???** <br>  | [b1](CloudKit-watchOS-xcode9-beta1) **???** <br>  [b2](CloudKit-watchOS-xcode9-beta2) **???** <br>  | [b1](CloudKit-macOS-xcode9-beta1) **???** <br>  [b2](CloudKit-macOS-xcode9-beta2) **???** <br>  |
-| **ColorSync** | - | - | - | [b1](ColorSync-macOS-xcode9-beta1) **???** <br>  |
+| ~~ColorSync~~ | - | - | - | [~~b1~~](ColorSync-macOS-xcode9-beta1) *nothing* <br>  |
 | **Contacts** | [~~b1~~](Contacts-iOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  [b2](Contacts-iOS-xcode9-beta2) **???** <br>  | - | [~~b1~~](Contacts-watchOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  [b2](Contacts-watchOS-xcode9-beta2) **???** <br>  | [~~b1~~](Contacts-macOS-xcode9-beta1) [PR2209](https://github.com/xamarin/xamarin-macios/pull/2209) <br>  [b2](Contacts-macOS-xcode9-beta2) **???** <br>  |
 | **CoreAudio** | [b1](CoreAudio-iOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-tvOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-watchOS-xcode9-beta1) **???** <br>  | [b1](CoreAudio-macOS-xcode9-beta1) **???** <br>  |
 | CoreAudioKit | [~~b1~~](CoreAudioKit-iOS-xcode9-beta1) [PR2212](https://github.com/xamarin/xamarin-macios/pull/2212) <br>  | - | - | [~~b1~~](CoreAudioKit-macOS-xcode9-beta1) [PR2212](https://github.com/xamarin/xamarin-macios/pull/2212) <br>  |
@@ -65,7 +65,7 @@
 | **IOKit** | - | - | - | [~~b1~~](IOKit-macOS-xcode9-beta1) *nothing* <br>  [b2](IOKit-macOS-xcode9-beta2) **???** <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode9-beta1) **???** <br>  [b2](IOSurface-iOS-xcode9-beta2) **???** <br>  | [b1](IOSurface-tvOS-xcode9-beta1) **???** <br>  [b2](IOSurface-tvOS-xcode9-beta2) **???** <br>  | - | [b1](IOSurface-macOS-xcode9-beta1) **???** <br>  [b2](IOSurface-macOS-xcode9-beta2) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode9-beta1) *nothing* <br>  |
-| **Kernel** | - | - | - | [b1](Kernel-macOS-xcode9-beta1) **???** <br>  [b2](Kernel-macOS-xcode9-beta2) **???** <br>  |
+| **Kernel** | - | - | - | [~~b1~~](Kernel-macOS-xcode9-beta1) *nothing* <br>  [b2](Kernel-macOS-xcode9-beta2) **???** <br>  |
 | ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode9-beta1) *nothing* <br>  [~~b2~~](LocalAuthentication-iOS-xcode9-beta2) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode9-beta1) *nothing* <br>  [~~b2~~](LocalAuthentication-macOS-xcode9-beta2) *nothing* <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode9-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode9-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode9-beta1) **???** <br>  [b2](MapKit-watchOS-xcode9-beta2) **???** <br>  | [b1](MapKit-macOS-xcode9-beta1) **???** <br>  |
 | MediaLibrary | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode9-beta1) [PR2219](https://github.com/xamarin/xamarin-macios/pull/2219) <br>  |
@@ -84,15 +84,15 @@
 | **PassKit** | [b1](PassKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode9-beta1) **???** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **Alex** <br>  [b2](PDFKit-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **Photos** | [b1](Photos-iOS-xcode9-beta1) **???** <br>  [b2](Photos-iOS-xcode9-beta2) **???** <br>  | [b1](Photos-tvOS-xcode9-beta1) **???** <br>  [b2](Photos-tvOS-xcode9-beta2) **???** <br>  | - | [b1](Photos-macOS-xcode9-beta1) **???** <br>  [b2](Photos-macOS-xcode9-beta2) **???** <br>  |
-| **PhotosUI** | [b1](PhotosUI-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](PhotosUI-macOS-xcode9-beta1) **???** <br>  |
-| **PubSub** | - | - | - | [b1](PubSub-macOS-xcode9-beta1) **???** <br>  |
+| **PhotosUI** | [b1](PhotosUI-iOS-xcode9-beta1) **???** <br>  | - | - | [~~b1~~](PhotosUI-macOS-xcode9-beta1) *nothing* <br>  |
+| ~~PubSub~~ | - | - | - | [~~b1~~](PubSub-macOS-xcode9-beta1) *nothing* <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode9-beta1) **???** <br>  | - | - | - |
-| **Python** | - | - | - | [b1](Python-macOS-xcode9-beta1) **???** <br>  |
+| ~~Python~~ | - | - | - | [~~b1~~](Python-macOS-xcode9-beta1) *nothing* <br>  |
 | ~~QTKit~~ | - | - | - | [~~b1~~](QTKit-macOS-xcode9-beta1) *nothing* <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode9-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode9-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode9-beta1) **???** <br>  [b2](QuickLook-iOS-xcode9-beta2) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode9-beta1) **???** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9-beta1) **???** <br>  [b2](ReplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](ReplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](ReplayKit-tvOS-xcode9-beta2) **???** <br>  | - | - |
-| **Ruby** | - | - | - | [b1](Ruby-macOS-xcode9-beta1) **???** <br>  [b2](Ruby-macOS-xcode9-beta2) **???** <br>  |
+| **Ruby** | - | - | - | [~~b1~~](Ruby-macOS-xcode9-beta1) *nothing* <br>  [b2](Ruby-macOS-xcode9-beta2) **???** <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode9-beta1) **???** <br>  |
 | **SceneKit** | [b1](SceneKit-iOS-xcode9-beta1) **???** <br>  [b2](SceneKit-iOS-xcode9-beta2) **Vincent** <br>  | [b1](SceneKit-tvOS-xcode9-beta1) **???** <br>  [b2](SceneKit-tvOS-xcode9-beta2) **Vincent** <br>  | [b1](SceneKit-watchOS-xcode9-beta1) **???** <br>  [b2](SceneKit-watchOS-xcode9-beta2) **Vincent** <br>  | [b1](SceneKit-macOS-xcode9-beta1) **???** <br>  [b2](SceneKit-macOS-xcode9-beta2) **Vincent** <br>  |
 | **ScreenSaver** | - | - | - | [b1](ScreenSaver-macOS-xcode9-beta1) **not bound** <br>  |
