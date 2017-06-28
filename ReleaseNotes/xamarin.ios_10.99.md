@@ -22,14 +22,41 @@ using the `xcode9` branch, and is based on our upcoming [Xamarin.iOS 10.12 relea
 
 ### iOS 11
 
-The following new frameworks were added in iOS 10:
+The following new frameworks were added in iOS 11:
 
 * ARKit.framework (Augmented Reality)
+* CoreML.framework (Machine Learning)
+* CoreNFC.framework (Near Field Communication)
+* DeviceCheck.framework
+* FileProvider.framework
+* FileProviderUI.framework
+* IdentityLookup.framework
+* IOSurface.framework
+* PDFKit.framework (new in iOS, exists in macOS)
+* Vision.framework
+
+Most other frameworks were also updated.
 
 ### tvOS 11
 
+The following new frameworks were added in tvOS 11:
+
+* CoreML.framework (Machine Learning)
+* DeviceCheck.framework
+* IOSurface.framework
+* Vision.framework
+
+Most other frameworks were also updated.
 
 ### watchOS 4
+
+The following new frameworks were added in watchOS 4:
+
+* CoreBluetooth.framework (new on watchOS)
+* CoreML.framework (Machine Learning)
+* Vision.framework
+
+Most other frameworks were also updated.
 
 
 ### Xamarin.iOS 10.99.0
@@ -41,17 +68,17 @@ This first preview includes the new API for the following platforms/frameworks:
 * Accounts _updated to beta 2_
 * ARKit **new** _updated to beta 2_
 * AVKit _updated to beta 2_
-* CallKit _updated to  beta 2_
+* CallKit _updated to beta 2_
 
 ### tvOS 11
 
-* AVKit _beta 2_
-* TBMLKit _beta 2_
-* TVServices _beta 2_
+* AVKit _updated to beta 2_
+* TBMLKit _updated to beta 2_
+* TVServices _updated to beta 2_
 
 ### watchOS 4
 
-* ClockKit _beta 2_
+* ClockKit _updated to beta 2_
 
 
 #### API diff
