@@ -82,6 +82,9 @@ This first preview includes the new API for the following platforms/frameworks:
 * CoreLocation _updated to beta 2_
 * CoreMotion _updated to beta 2_
 * CoreNFC _updated to beta 2_
+* CoreTelephony _updated to beta 2_
+* Social _updated to beta 2_
+* UserNotifications _updated to beta 2_
 
 ### tvOS 11
 
