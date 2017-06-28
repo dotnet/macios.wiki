@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.99.0
-releasedate:2017-06-06
+releasedate:2017-07-26
 
 <div class="note">
 	<b>Xcode9 Daily Builds</b>
@@ -11,21 +11,49 @@ releasedate:2017-06-06
 Requirements
 ============
 
-- The latest features and API requires Xcode 9.0 beta 1 and the bundled iOS, tvOS and watchOS SDKs;
+- The latest features and API requires Xcode 9.0 beta 2 and the bundled iOS, tvOS and watchOS SDKs;
 - Apple Xcode 9.0 requires a Mac running OSX 10.12 (Sierra) or newer;
 
 What's New
 ==========
 
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
-using the `xcode9` branch, and is based on our stable [Xamarin.iOS 10.10 stable release]().
+using the `xcode9` branch, and is based on our upcoming [Xamarin.iOS 10.12 release](https://developer.xamarin.com/releases/ios/xamarin.ios_10/xamarin.ios_10.12/).
 
 ### iOS 11
 
+The following new frameworks were added in iOS 10:
+
+* ARKit.framework (Augmented Reality)
+
 ### tvOS 11
+
 
 ### watchOS 4
 
-### API diff
+
+### Xamarin.iOS 10.99.0
+
+This first preview includes the new API for the following platforms/frameworks:
+
+### iOS 11
+
+* Accounts _updated to beta 2_
+* ARKit **new** _updated to beta 2_
+* AVKit _updated to beta 2_
+* CallKit _updated to  beta 2_
+
+### tvOS 11
+
+* AVKit _beta 2_
+* TBMLKit _beta 2_
+* TVServices _beta 2_
+
+### watchOS 4
+
+* ClockKit _beta 2_
+
+
+#### API diff
 
 This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
