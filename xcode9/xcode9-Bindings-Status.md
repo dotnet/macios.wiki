@@ -94,7 +94,7 @@
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode9-beta1) **???** <br>  [b2](VideoSubscriberAccount-iOS-xcode9-beta2) **???** <br>  | [b1](VideoSubscriberAccount-tvOS-xcode9-beta1) **???** <br>  [b2](VideoSubscriberAccount-tvOS-xcode9-beta2) **???** <br>  | - | - |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode9-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode9-beta1) **???** <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode9-beta1) *nothing* <br>  |
 | **Vision** | [b1](Vision-iOS-xcode9-beta1) **???** <br>  [b2](Vision-iOS-xcode9-beta2) **???** <br>  | [b1](Vision-tvOS-xcode9-beta1) **???** <br>  [b2](Vision-tvOS-xcode9-beta2) **???** <br>  | - | [~~b1~~](Vision-macOS-xcode9-beta1) *nothing* <br>  [~~b2~~](Vision-macOS-xcode9-beta2) *nothing* <br>  |
-| **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode9-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode9-beta1) **???** <br>  | - |
+| ~~WatchConnectivity~~ | [~~b1~~](WatchConnectivity-iOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](WatchConnectivity-watchOS-xcode9-beta1) *nothing* <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode9-beta1) **???** <br>  [b2](WatchKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](WatchKit-watchOS-xcode9-beta1) **???** <br>  [b2](WatchKit-watchOS-xcode9-beta2) **???** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode9-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode9-beta1) **???** <br>  [b2](WebKit-macOS-xcode9-beta2) **???** <br>  |
 ### HOWTO

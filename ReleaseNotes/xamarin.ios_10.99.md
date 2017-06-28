@@ -59,6 +59,13 @@ The following new frameworks were added in watchOS 4:
 Most other frameworks were also updated.
 
 
+### Xamarin.iOS 10.99.x (daily builds)
+
+All of our builds are also available for download directly. A bit of warning: they come from our build bots and receice no QA. Verified builds will be made available as web preview duing summer.
+
+You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
+
+
 ### Xamarin.iOS 10.99.0
 
 This first preview includes the new API for the following platforms/frameworks:
@@ -69,16 +76,29 @@ This first preview includes the new API for the following platforms/frameworks:
 * ARKit **new** _updated to beta 2_
 * AVKit _updated to beta 2_
 * CallKit _updated to beta 2_
+* Contacts _updated to beta 2_
+* CoreAudioKit _updated to beta 2_
+* CoreData _updated to beta 2_
+* CoreLocation _updated to beta 2_
+* CoreMotion _updated to beta 2_
+* CoreNFC _updated to beta 2_
 
 ### tvOS 11
 
 * AVKit _updated to beta 2_
+* CoreData _updated to beta 2_
+* CoreLocation _updated to beta 2_
 * TBMLKit _updated to beta 2_
 * TVServices _updated to beta 2_
 
 ### watchOS 4
 
 * ClockKit _updated to beta 2_
+* Contacts _updated to beta 2_
+* CoreData _updated to beta 2_
+* CoreLocation _updated to beta 2_
+* CoreMotion _updated to beta 2_
+* CoreNFC _updated to beta 2_
 
 
 #### API diff
