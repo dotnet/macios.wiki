@@ -35,7 +35,7 @@
 | ~~CoreWLAN~~ | - | - | - | [~~b1~~](CoreWLAN-macOS-xcode9-beta1) *nothing* <br>  |
 | DeviceCheck | [~~b1~~](DeviceCheck-iOS-xcode9-beta1) [PR2267](https://github.com/xamarin/xamarin-macios/pull/2267) <br>  | [~~b1~~](DeviceCheck-tvOS-xcode9-beta1) [PR2267](https://github.com/xamarin/xamarin-macios/pull/2267) <br>  | - | - |
 | EventKit | [~~b1~~](EventKit-iOS-xcode9-beta1) [PR2270](https://github.com/xamarin/xamarin-macios/pull/2270) <br>  | - | [~~b1~~](EventKit-watchOS-xcode9-beta1) [PR2270](https://github.com/xamarin/xamarin-macios/pull/2270) <br>  | [~~b1~~](EventKit-macOS-xcode9-beta1) *nothing* <br>  |
-| **EventKitUI** | [b1](EventKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
+| EventKitUI | [~~b1~~](EventKitUI-iOS-xcode9-beta1) [PR2271](https://github.com/xamarin/xamarin-macios/pull/2271) <br>  | - | - | - |
 | **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [~~b1~~](ExternalAccessory-macOS-xcode9-beta1) *nothing* <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode9-beta1) **???** <br>  [b2](FileProvider-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
