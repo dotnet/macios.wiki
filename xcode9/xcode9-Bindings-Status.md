@@ -49,7 +49,7 @@
 | ~~HealthKitUI~~ | [~~b1~~](HealthKitUI-iOS-xcode9-beta1) *nothing* <br>  | - | - | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-iOS-xcode9-beta2) **Vincent** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-tvOS-xcode9-beta2) **Vincent** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-watchOS-xcode9-beta2) **Vincent** <br>  | - |
 | **iAd** | [~~b1~~](iAd-iOS-xcode9-beta1) [PR2265](https://github.com/xamarin/xamarin-macios/pull/2265) <br>  [b2](iAd-iOS-xcode9-beta2) **???** <br>  | - | - | - |
-| **IdentityLookup** | [b1](IdentityLookup-iOS-xcode9-beta1) **???** <br>  | - | - | - |
+| IdentityLookup | [~~b1~~](IdentityLookup-iOS-xcode9-beta1) [PR2273](https://github.com/xamarin/xamarin-macios/pull/2273) <br>  | - | - | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode9-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode9-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode9-beta1) **???** <br>  [b2](Intents-iOS-xcode9-beta2) **???** <br>  | - | [b1](Intents-watchOS-xcode9-beta1) **???** <br>  [b2](Intents-watchOS-xcode9-beta2) **???** <br>  | [b1](Intents-macOS-xcode9-beta1) **???** <br>  [b2](Intents-macOS-xcode9-beta2) **???** <br>  |
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode9-beta1) **???** <br>  [b2](IntentsUI-iOS-xcode9-beta2) **???** <br>  | - | - | - |
