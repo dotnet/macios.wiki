@@ -46,7 +46,7 @@
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-iOS-xcode9-beta2) **???** <br>  | [b1](GameplayKit-tvOS-xcode9-beta1) **???** <br>  [b2](GameplayKit-tvOS-xcode9-beta2) **???** <br>  | - | [~~b1~~](GameplayKit-macOS-xcode9-beta1) *nothing* <br>  |
 | ~~GLKit~~ | [~~b1~~](GLKit-iOS-xcode9-beta1) *nothing* <br>  | [~~b1~~](GLKit-tvOS-xcode9-beta1) *nothing* <br>  | - | [~~b1~~](GLKit-macOS-xcode9-beta1) *nothing* <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9-beta1) **???** <br>  [b2](HealthKit-iOS-xcode9-beta2) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9-beta1) **???** <br>  [b2](HealthKit-watchOS-xcode9-beta2) **???** <br>  | - |
-| **HealthKitUI** | [b1](HealthKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
+| ~~HealthKitUI~~ | [~~b1~~](HealthKitUI-iOS-xcode9-beta1) *nothing* <br>  | - | - | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-iOS-xcode9-beta2) **Vincent** <br>  | [b1](HomeKit-tvOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-tvOS-xcode9-beta2) **Vincent** <br>  | [b1](HomeKit-watchOS-xcode9-beta1) **Vincent** <br>  [b2](HomeKit-watchOS-xcode9-beta2) **Vincent** <br>  | - |
 | **iAd** | [~~b1~~](iAd-iOS-xcode9-beta1) [PR2265](https://github.com/xamarin/xamarin-macios/pull/2265) <br>  [b2](iAd-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode9-beta1) **???** <br>  | - | - | - |
