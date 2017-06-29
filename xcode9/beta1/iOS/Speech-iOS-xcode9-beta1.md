@@ -1,6 +1,1 @@
-#Speech.framework
-
-Nothing.
-
-``` diff
-```
+# Speech.framework
