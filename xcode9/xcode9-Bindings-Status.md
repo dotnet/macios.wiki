@@ -73,8 +73,8 @@
 | **PassKit** | [b1](PassKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode9-beta1) **???** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode9-beta1) **Alex** <br>  [b2](PDFKit-iOS-xcode9-beta2) **???** <br>  | - | - | - |
 | **Photos** | [b1](Photos-iOS-xcode9-beta1) **???** <br>  [b2](Photos-iOS-xcode9-beta2) **???** <br>  | [b1](Photos-tvOS-xcode9-beta1) **???** <br>  [b2](Photos-tvOS-xcode9-beta2) **???** <br>  | - | [b1](Photos-macOS-xcode9-beta1) **???** <br>  [b2](Photos-macOS-xcode9-beta2) **???** <br>  |
-| **PhotosUI** | [b1](PhotosUI-iOS-xcode9-beta1) **???** <br>  | - | - | [~~b1~~](PhotosUI-macOS-xcode9-beta1) *nothing* <br>  |
-| **PushKit** | [b1](PushKit-iOS-xcode9-beta1) **Sebastien** <br>  | - | - | - |
+| ~~PhotosUI~~ | [~~b1~~](PhotosUI-iOS-xcode9-beta1) *nothing* <br>  | - | - | [~~b1~~](PhotosUI-macOS-xcode9-beta1) *nothing* <br>  |
+| PushKit | [~~b1~~](PushKit-iOS-xcode9-beta1) [PR2264](https://github.com/xamarin/xamarin-macios/pull/2264) <br>  | - | - | - |
 | ~~QTKit~~ | - | - | - | [~~b1~~](QTKit-macOS-xcode9-beta1) *nothing* <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode9-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode9-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode9-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode9-beta1) **???** <br>  [b2](QuickLook-iOS-xcode9-beta2) **???** <br>  | - | - | [~~b1~~](QuickLook-macOS-xcode9-beta1) *nothing* <br>  |

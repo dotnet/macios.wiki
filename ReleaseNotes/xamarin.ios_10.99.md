@@ -59,9 +59,9 @@ The following new frameworks were added in watchOS 4:
 Most other frameworks were also updated.
 
 
-### Xamarin.iOS 10.99.x (daily builds)
+### Xamarin.iOS 10.99.x (continuous builds)
 
-All of our builds are also available for download directly. A bit of warning: they come from our build bots and receice no QA. Verified builds will be made available as web preview duing summer.
+All of our builds are also available for [download](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9/) directly. A bit of warning, they come from our build bots and receice **no** QA. Verified builds will be made available as web preview duing summer.
 
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
 
@@ -84,7 +84,9 @@ This first preview includes the new API for the following platforms/frameworks:
 * CoreNFC _updated to beta 2_
 * CoreTelephony _updated to beta 2_
 * Social _updated to beta 2_
+* PushKit _updated to beta 2_
 * UserNotifications _updated to beta 2_
+* WKWebKit _updated to beta 2_
 
 ### tvOS 11
 
