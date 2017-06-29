@@ -1,1 +1,39 @@
- Content soon
+id:23e82b9c-09e5-428f-9aab-196687fb6ebd
+title:Xamarin.Mac
+version:3.99.0
+releasedate:2017-07-26
+
+<div class="note">
+	<b>Xcode9 Daily Builds</b>
+	This version of Xamarin.Mac will ship as part of Xamarin **xcode9** releases.
+</div>
+
+Requirements
+============
+
+- The latest features and API requires Xcode 9.0 beta 2 and the bundled macOS SDKs;
+- Apple Xcode 9.0 requires a Mac running OSX 10.12 (Sierra) or newer;
+
+What's New
+==========
+
+This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
+using the `xcode9` branch, and is based on our upcoming [Xamarin.Mac 3.6 release](https://developer.xamarin.com/releases/mac/xamarin.mac_3/xamarin.mac_3.6/).
+
+### macOS 10.13
+
+The following new frameworks were added in macOS 10.13:
+
+* List
+
+Most other frameworks were also updated.
+
+### Xamarin.mac 3.99.x (continuous builds)
+
+All of our builds are also available for [download](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9/) directly. A bit of warning, they come from our build bots and receive **no** QA. Verified builds will be made available as web preview during summer.
+
+You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
+
+#### API diff
+
+This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
