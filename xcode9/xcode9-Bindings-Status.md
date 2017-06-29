@@ -33,7 +33,7 @@
 | **CoreText** | [b1](CoreText-iOS-xcode9-beta1) **???** <br>  [b2](CoreText-iOS-xcode9-beta2) **???** <br>  | [b1](CoreText-tvOS-xcode9-beta1) **???** <br>  [b2](CoreText-tvOS-xcode9-beta2) **???** <br>  | [b1](CoreText-watchOS-xcode9-beta1) **???** <br>  [b2](CoreText-watchOS-xcode9-beta2) **???** <br>  | [~~b1~~](CoreText-macOS-xcode9-beta1) *nothing* <br>  [~~b2~~](CoreText-macOS-xcode9-beta2) *nothing* <br>  |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-iOS-xcode9-beta2) **???** <br>  | [b1](CoreVideo-tvOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-tvOS-xcode9-beta2) **???** <br>  | [b2](CoreVideo-watchOS-xcode9-beta2) **???** <br>  | [b1](CoreVideo-macOS-xcode9-beta1) **???** <br>  [b2](CoreVideo-macOS-xcode9-beta2) **???** <br>  |
 | ~~CoreWLAN~~ | - | - | - | [~~b1~~](CoreWLAN-macOS-xcode9-beta1) *nothing* <br>  |
-| **DeviceCheck** | [b1](DeviceCheck-iOS-xcode9-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode9-beta1) **???** <br>  | - | - |
+| DeviceCheck | [~~b1~~](DeviceCheck-iOS-xcode9-beta1) [PR2267](https://github.com/xamarin/xamarin-macios/pull/2267) <br>  | [~~b1~~](DeviceCheck-tvOS-xcode9-beta1) [PR2267](https://github.com/xamarin/xamarin-macios/pull/2267) <br>  | - | - |
 | **EventKit** | [b1](EventKit-iOS-xcode9-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode9-beta1) **???** <br>  | [~~b1~~](EventKit-macOS-xcode9-beta1) *nothing* <br>  |
 | **EventKitUI** | [b1](EventKitUI-iOS-xcode9-beta1) **???** <br>  | - | - | - |
 | **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode9-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode9-beta1) **???** <br>  | - | [~~b1~~](ExternalAccessory-macOS-xcode9-beta1) *nothing* <br>  |
