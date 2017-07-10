@@ -24,9 +24,17 @@ using the `xcode9` branch, and is based on our upcoming [Xamarin.Mac 3.6 release
 
 The following new frameworks were added in macOS 10.13:
 
-* List
+- CoreML.framework (Machine Learning)
 
-Most other frameworks were also updated.
+This first preview includes the new API for the following frameworks:
+
+- Accounts updated to beta 2
+- AVKit updated to beta 2
+- Contacts updated to beta 2
+- CoreAudioKit updated to beta 2
+- CoreData updated to beta 2
+- CoreLocation updated to beta 2
+- Social updated to beta 2
 
 ### Xamarin.mac 3.99.x (continuous builds)
 
