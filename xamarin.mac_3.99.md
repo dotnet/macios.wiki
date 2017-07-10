@@ -28,6 +28,7 @@ The following new frameworks were added in macOS 10.13:
 
 This first preview includes the new API for the following frameworks:
 
+- AppKit updated to beta 2
 - Accounts updated to beta 2
 - AVKit updated to beta 2
 - Contacts updated to beta 2
