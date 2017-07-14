@@ -17,7 +17,7 @@ Requirements
 Important Issues
 ==============
 
-- Xamarin.Mac 32-bit applications (Unified or Classic) will crash on 10.13b3. This is due to a bug in the GeoServices private framework and is [filed](http://www.openradar.me/radar?id=6183645291216896)
+- Xamarin.Mac 32-bit applications (Unified or Classic) will crash on 10.13b3. This is due to a bug in the GeoServices private framework and is [filed](http://www.openradar.me/radar?id=6183645291216896).
 
 What's New
 ==========
