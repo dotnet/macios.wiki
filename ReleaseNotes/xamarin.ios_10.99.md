@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.99.0
-releasedate:2017-07-26
+releasedate:2017-07-14
 
 <div class="note">
 	<b>Xcode9 Daily Builds</b>
@@ -11,7 +11,7 @@ releasedate:2017-07-26
 Requirements
 ============
 
-- The latest features and API requires Xcode 9.0 beta 2 and the bundled iOS, tvOS and watchOS SDKs;
+- The latest features and API requires Xcode 9.0 beta 3 and the bundled iOS, tvOS and watchOS SDKs;
 - Apple Xcode 9.0 requires a Mac running OSX 10.12 (Sierra) or newer;
 
 What's New
@@ -72,38 +72,67 @@ This first preview includes the new API for the following platforms/frameworks:
 
 ### iOS 11
 
-* Accounts _updated to beta 2_
-* ARKit **new** _updated to beta 2_
-* AVKit _updated to beta 2_
-* CallKit _updated to beta 2_
-* Contacts _updated to beta 2_
-* CoreAudioKit _updated to beta 2_
-* CoreData _updated to beta 2_
-* CoreLocation _updated to beta 2_
-* CoreMotion _updated to beta 2_
-* CoreNFC _updated to beta 2_
+* Accounts _updated to beta 3_
+* ARKit **new** _updated to beta 3_
+* AVKit _updated to beta 3_
+* CallKit _updated to beta 3_
+* Contacts _updated to beta 3_
+* CoreAudioKit _updated to beta 3_
+* CoreData _updated to beta 3_
+* CoreLocation _updated to beta 3_
+* CoreMotion _updated to beta 3_
+* CoreNFC _updated to beta 3_
 * CoreTelephony _updated to beta 2_
-* Social _updated to beta 2_
-* PushKit _updated to beta 2_
-* UserNotifications _updated to beta 2_
-* WKWebKit _updated to beta 2_
+* DeviceCheck **new** _updated to beta 3_
+* EventKit _updated to beta 3_
+* EventKitUI _updated to beta 3_
+* GameController _updated to beta 3_
+* GameKit _updated to beta 3_
+* HomeKit _updated to beta 3_
+* iAd _updated to beta 3_
+* IdentifyLookup _updated to beta 3_
+* MultiPeerConnectivity _updated to beta 3_
+* OpenGLES _updated to beta 3_
+* Photos _updated to beta 3_
+* PushKit _updated to beta 3_
+* Social _updated to beta 3_
+* UserNotifications _updated to beta 3_
+* WKWebKit _updated to beta 3_
+
+Other frameworks are in progress and might be partially available.
 
 ### tvOS 11
 
-* AVKit _updated to beta 2_
-* CoreData _updated to beta 2_
-* CoreLocation _updated to beta 2_
-* TBMLKit _updated to beta 2_
-* TVServices _updated to beta 2_
+* AVKit _updated to beta 3_
+* CoreData _updated to beta 3_
+* CoreLocation _updated to beta 3_
+* DeviceCheck **new** _updated to beta 3_
+* GameController _updated to beta 3_
+* GameKit _updated to beta 3_
+* HomeKit _updated to beta 3_
+* MultiPeerConnectivity _updated to beta 3_
+* OpenGLES _updated to beta 3_
+* Photos _updated to beta 3_
+* TBMLKit _updated to beta 3_
+* TVServices _updated to beta 3_
+* UserNotifications _updated to beta 3_
+
+Other frameworks are in progress and might be partially available.
 
 ### watchOS 4
 
-* ClockKit _updated to beta 2_
-* Contacts _updated to beta 2_
-* CoreData _updated to beta 2_
-* CoreLocation _updated to beta 2_
-* CoreMotion _updated to beta 2_
-* CoreNFC _updated to beta 2_
+* ClockKit _updated to beta 3_
+* Contacts _updated to beta 3_
+* CoreData _updated to beta 3_
+* CoreLocation _updated to beta 3_
+* CoreMotion _updated to beta 3_
+* CoreNFC _updated to beta 3_
+* GameKit _updated to beta 3_
+* HomeKit _updated to beta 3_
+* MultiPeerConnectivity _updated to beta 3_
+* UserNotifications _updated to beta 3_
+
+Other frameworks are in progress and might be partially available.
 
 
 #### API diff
