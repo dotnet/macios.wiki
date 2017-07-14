@@ -11,7 +11,7 @@ releasedate:2017-07-26
 Requirements
 ============
 
-- The latest features and API requires Xcode 9.0 beta b and the bundled macOS SDKs;
+- The latest features and API requires Xcode 9.0 beta 3 and the bundled macOS SDKs;
 - Apple Xcode 9.0 requires a Mac running macOS 10.12 (Sierra) or newer;
 
 Important Issues
