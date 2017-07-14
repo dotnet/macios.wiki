@@ -33,13 +33,13 @@ The following new frameworks were added in macOS 10.13:
 
 This first preview includes the new API for the following frameworks:
 
-- Accounts updated to beta 2
-- AVKit updated to beta 2
-- Contacts updated to beta 2
-- CoreAudioKit updated to beta 2
-- CoreData updated to beta 2
-- CoreLocation updated to beta 2
-- Social updated to beta 2
+- Accounts updated to beta 3
+- AVKit updated to beta 3
+- Contacts updated to beta 3
+- CoreAudioKit updated to beta 3
+- CoreData updated to beta 3
+- CoreLocation updated to beta 3
+- Social updated to beta 3
 
 ### Xamarin.mac 3.99.x (continuous builds)
 
