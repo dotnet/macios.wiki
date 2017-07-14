@@ -14,6 +14,11 @@ Requirements
 - The latest features and API requires Xcode 9.0 beta 2 and the bundled macOS SDKs;
 - Apple Xcode 9.0 requires a Mac running OSX 10.12 (Sierra) or newer;
 
+Important Issues
+==============
+
+- Xamarin.Mac 32-bit applications (Unified or Classic) will crash on 10.13b3. This is due to a bug in the GeoServices private framework and is [filed](http://www.openradar.me/radar?id=6183645291216896)
+
 What's New
 ==========
 
