@@ -14,11 +14,10 @@ Those resources are exclusively available to help you contributing to the Xamari
 
 Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracked the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
-* [Xamarin.iOS 10.11 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.11)
-
+* [Xamarin.iOS 10.13 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.12)
 * [Xamarin.iOS 10.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.99)
 
-* [Xamarin.Mac 3.7 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.7)
+* [Xamarin.Mac 3.9 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.9)
 * [Xamarin.Mac 3.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.99)
 
 Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
@@ -35,9 +34,11 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 * [d15-2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-2/) : our current stable release branch (XI 10.10 and XM 3.4);
 
+* [d15-3](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-3/) : our pre-release branch (XI 10.12 and XM 3.6);
+
 * [xcode9](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9/) : our latest bits (XI 10.99 and XM 3.99) with the new APIs introduced with Xcode 9.
 
-* [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 10.11 and XM 3.5) that will eventually become the next releases;
+* [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 10.13 and XM 3.7) that will eventually become the next releases;
 
 
 ### Bindings

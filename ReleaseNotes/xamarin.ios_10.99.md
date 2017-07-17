@@ -35,7 +35,7 @@ The following new frameworks were added in iOS 11:
 * PDFKit.framework (new in iOS, exists in macOS)
 * Vision.framework
 
-Most other frameworks were also updated.
+Most other frameworks were also updated, e.g. drag-n-drop support is part of UIKit.
 
 ### tvOS 11
 
