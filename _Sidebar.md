@@ -4,7 +4,6 @@ Bindings
 ========
 
 - [README](https://github.com/xamarin/xamarin-macios/wiki/BINDINGS)
-- [xcode8.3 Status](https://github.com/xamarin/xamarin-macios/wiki/xcode8.3-bindings-status)
 - [xcode9 Status](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status)
 
 Tips & tricks
@@ -18,7 +17,7 @@ Tips & tricks
 Release Notes
 =============
 
-- [Xamarin.iOS 10.11 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.11)
+- [Xamarin.iOS 10.15 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.15)
 - [Xamarin.iOS 10.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.99)
-- [Xamarin.Mac 3.7 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.7)
+- [Xamarin.Mac 3.9 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.9)
 - [Xamarin.Mac 3.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.99)
