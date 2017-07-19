@@ -1,10 +1,13 @@
+#CoreGraphics.framework 
+
+https://github.com/xamarin/xamarin-macios/pull/2181
 
 Issue:
 
 * The key kCGColorConversionTRCSize's type is not documented
 * CGDataProviderGetInfo return type is not clear
 
-#CoreGraphics.framework
+
 ## Miguel
 
 ``` diff
