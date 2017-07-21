@@ -1,6 +1,6 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:10.13.0
+version:10.15.0
 releasedate:2017-07-17
 
 <div class="note">
