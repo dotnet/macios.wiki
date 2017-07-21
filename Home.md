@@ -15,10 +15,10 @@ Those resources are exclusively available to help you contributing to the Xamari
 Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracked the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
 * [Xamarin.iOS 10.15 (master)](https://github.com/xamarin/xamarin-macios/wiki/ReleaseNotes/xamarin.ios_10.15)
-* [Xamarin.iOS 10.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/ReleaseNotes/xamarin.ios_10.99)
+* [Xamarin.iOS 10.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_10.99)
 
 * [Xamarin.Mac 3.9 (master)](https://github.com/xamarin/xamarin-macios/wiki/ReleaseNotes/xamarin.mac_3.9)
-* [Xamarin.Mac 3.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/ReleaseNotes/xamarin.mac_3.99)
+* [Xamarin.Mac 3.99 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_3.99)
 
 Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
 
