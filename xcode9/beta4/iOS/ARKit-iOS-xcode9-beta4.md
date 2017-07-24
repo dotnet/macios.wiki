@@ -52,15 +52,6 @@ diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.p
 diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARLightEstimate.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARLightEstimate.h
 --- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARLightEstimate.h	2017-06-29 03:27:37.000000000 -0400
 +++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARLightEstimate.h	2017-07-14 19:46:37.000000000 -0400
-@@ -14,7 +14,7 @@
-  A light estimate representing the light in the scene.
-  */
- API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(macos, watchos, tvos)
--@interface ARLightEstimate : NSObject <NSCopying>
-+@interface ARLightEstimate : NSObject
- 
- /**
-  Ambient intensity of the lighting.
 @@ -23,6 +23,13 @@
   */
  @property (nonatomic, readonly) CGFloat ambientIntensity;
