@@ -1,4 +1,5 @@
 #MapKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h
@@ -13,19 +14,4 @@ diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.pla
  @property (nonatomic, strong, nullable) id <MKAnnotation> annotation;
  
  #if TARGET_OS_IPHONE
-diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h
---- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h	2017-06-30 23:14:22.000000000 -0400
-+++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h	2017-07-13 02:22:36.000000000 -0400
-@@ -16,8 +16,8 @@
- NS_CLASS_AVAILABLE(10_9, 7_0) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED
- @interface MKGeodesicPolyline : MKPolyline
- 
--+ (instancetype)polylineWithPoints:(MKMapPoint *)points count:(NSUInteger)count;
--+ (instancetype)polylineWithCoordinates:(CLLocationCoordinate2D *)coords count:(NSUInteger)count;
-++ (instancetype)polylineWithPoints:(const MKMapPoint *)points count:(NSUInteger)count;
-++ (instancetype)polylineWithCoordinates:(const CLLocationCoordinate2D *)coords count:(NSUInteger)count;
- 
- @end
- 
-
 ```
