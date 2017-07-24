@@ -4,17 +4,6 @@
 diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWInterface.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWInterface.h
 --- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWInterface.h	2017-06-14 21:33:01.000000000 -0400
 +++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWInterface.h	2017-06-29 23:17:41.000000000 -0400
-@@ -55,7 +55,9 @@
-         void                    *_interfaceStore;
-     
-         BOOL                    _lastPowerState;
--    
-+
-+		dispatch_queue_t		_eventQueue;
-+
-         NSXPCConnection         *_xpcConnection;
- }
- 
 @@ -456,6 +458,32 @@
  /*!
   * @method
