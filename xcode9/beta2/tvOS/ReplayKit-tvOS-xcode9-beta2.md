@@ -4,16 +4,6 @@
 diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcast.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcast.h
 --- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcast.h	2017-05-20 03:18:45.000000000 -0400
 +++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcast.h	2017-06-11 02:26:57.000000000 -0400
-@@ -21,9 +21,7 @@
- 
- @protocol RPBroadcastActivityViewControllerDelegate;
- @protocol RPBroadcastControllerDelegate;
--@protocol RPBroadcastViewControllerDelegate;
- @class RPBroadcastController;
--@class RPBroadcastViewController;
- 
- /*! @class RPBroadcastActivityViewController
-  @abstract View controller that presents the user with a list of broadcast services installed on the device.
 @@ -86,8 +84,6 @@
  @property (nonatomic, weak) id<RPBroadcastControllerDelegate> delegate;
  /*  @abstract bundleID of the broadcast extension which was selected by the user. */
