@@ -1,6 +1,6 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:10.99.0
+version:10.99.1
 releasedate:2017-07-26
 
 <div class="note">
@@ -11,7 +11,7 @@ releasedate:2017-07-26
 Requirements
 ============
 
-- The latest features and API requires Xcode 9.0 beta 3 and the bundled iOS, tvOS and watchOS SDKs;
+- The latest features and API requires Xcode 9.0 beta 4 and the bundled iOS, tvOS and watchOS SDKs;
 - Apple Xcode 9.0 requires a Mac running OSX 10.12 (Sierra) or newer;
 
 What's New
@@ -87,6 +87,7 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 * Foundation _partially bound_
 * GamePlayKit
 * HealthKit
+* ImageIO
 * Intents
 * IntentsUI
 * IOSurface
