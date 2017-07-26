@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.99.0
-releasedate:2017-07-14
+releasedate:2017-07-26
 
 <div class="note">
 	<b>Xcode9 Daily Builds</b>
@@ -64,6 +64,51 @@ Most other frameworks were also updated.
 All of our builds are also available for [download](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9/) directly. A bit of warning, they come from our build bots and receice **no** QA. Verified builds will be made available as web preview duing summer.
 
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
+
+
+### Xamarin.iOS 10.99.1
+
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+* ARKit _updated to beta 3_
+* AudioToolbox
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreBluetooth
+* CoreFoundation
+* CoreGraphics
+* CoreImage
+* CoreMedia
+* CoreML _updated to beta 3_
+* CoreText
+* CoreVideo
+* ExternalAccessory
+* Foundation _partially bound_
+* GamePlayKit
+* HealthKit
+* Intents
+* IntentsUI
+* IOSurface
+* MediaPlayer
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* PassKit
+* PDFKit
+* QuartzCore / CoreAnimation
+* QuickLook
+* ReplayKit
+* SafariServices
+* SceneKit
+* Security
+* StoreKit
+* UIKit _partially bound_
+* VideoSubscriberAccount
+* VideoToolbox
+* WatchKit
 
 
 ### Xamarin.iOS 10.99.0
