@@ -32,7 +32,12 @@ The following new frameworks were added in macOS 10.13:
 - CoreML.framework (Machine Learning)
 
 
-### Xamarin.iOS 3.99.1
+### Xamarin.Mac 3.99.2
+
+** edit here, not past releases text **
+
+
+### Xamarin.Mac 3.99.1
 
 Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
 

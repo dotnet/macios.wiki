@@ -65,6 +65,9 @@ All of our builds are also available for [download](https://jenkins.mono-project
 
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
 
+### Xamarin.iOS 10.99.2
+
+** edit here, not past releases text **
 
 ### Xamarin.iOS 10.99.1
 
@@ -137,16 +140,12 @@ This first preview includes the new API for the following platforms/frameworks:
 * HomeKit _updated to beta 3_
 * iAd _updated to beta 3_
 * IdentifyLookup _updated to beta 3_
-* MapKit _updated to beta 3_
-* Message _updated to beta 3_
-* MessageUI _updated to beta 3_
 * MultiPeerConnectivity _updated to beta 3_
 * OpenGLES _updated to beta 3_
 * Photos _updated to beta 3_
 * PushKit _updated to beta 3_
 * Social _updated to beta 3_
 * UserNotifications _updated to beta 3_
-* Vision _updated to beta 3_
 * WKWebKit _updated to beta 3_
 
 Other frameworks are in progress and might be partially available.
@@ -160,14 +159,12 @@ Other frameworks are in progress and might be partially available.
 * GameController _updated to beta 3_
 * GameKit _updated to beta 3_
 * HomeKit _updated to beta 3_
-* MapKit _updated to beta 3_
 * MultiPeerConnectivity _updated to beta 3_
 * OpenGLES _updated to beta 3_
 * Photos _updated to beta 3_
 * TBMLKit _updated to beta 3_
 * TVServices _updated to beta 3_
 * UserNotifications _updated to beta 3_
-* Vision _updated to beta 3_
 
 Other frameworks are in progress and might be partially available.
 
@@ -181,7 +178,6 @@ Other frameworks are in progress and might be partially available.
 * CoreNFC _updated to beta 3_
 * GameKit _updated to beta 3_
 * HomeKit _updated to beta 3_
-* MapKit _updated to beta 3_
 * MultiPeerConnectivity _updated to beta 3_
 * UserNotifications _updated to beta 3_
 
