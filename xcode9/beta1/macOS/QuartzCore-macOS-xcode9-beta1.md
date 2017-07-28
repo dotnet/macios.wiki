@@ -1,5 +1,8 @@
 # QuartzCore.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/2382
+
+API removals filed with Apple in rdar 33590997
+https://trello.com/c/J8BDDUV9/86-33590997-coreanimation-quartzcore-api-removals
 
 ``` diff
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterBehavior.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterBehavior.h
@@ -146,40 +149,4 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -CA_EXTERN NSString * const kCAEmitterBehaviorSimpleAttractor;
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h	2017-03-06 23:58:55.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h	2017-05-23 18:44:05.000000000 -0400
-@@ -34,6 +34,7 @@
- #import <Foundation/NSObject.h>
- 
- @class NSDictionary, CALayer;
-+@protocol MTLTexture;
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -50,6 +51,12 @@
- + (CARenderer *)rendererWithCGLContext:(void *)ctx
-     options:(nullable NSDictionary *)dict;
- 
-+/* Create a new renderer object. Its render target is the specified
-+ * texture. 'dict' is an optional dictionary of parameters.  */
-+
-++ (CARenderer *)rendererWithMTLTexture:(id<MTLTexture>)tex
-+    options:(nullable NSDictionary *)dict CA_AVAILABLE_STARTING(10.13, 11.0, 11.0, 4.0);
-+
- /* The root layer associated with the renderer. */
- 
- @property(nullable, strong) CALayer *layer;
-@@ -91,4 +98,11 @@
- 
- @end
- 
-+/** Options for the renderer options dictionary. **/
-+
-+/* The CGColorSpaceRef object defining the output color space. */
-+
-+CA_EXTERN NSString * const kCARendererColorSpace
-+    CA_AVAILABLE_STARTING (10.6, 2.0, 9.0, 2.0);
-+
- NS_ASSUME_NONNULL_END
 ```

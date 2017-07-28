@@ -1,5 +1,8 @@
 # QuartzCore.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/2382
+
+API removals filed with Apple in rdar 33590997
+https://trello.com/c/J8BDDUV9/86-33590997-coreanimation-quartzcore-api-removals
 
 ``` diff
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h
