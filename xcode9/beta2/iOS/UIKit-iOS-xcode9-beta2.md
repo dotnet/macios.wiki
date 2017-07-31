@@ -35,41 +35,6 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
  - (nullable NSDictionary<NSString *,id> *)titleTextAttributesForState:(UIControlState)state NS_AVAILABLE_IOS(5_0) UI_APPEARANCE_SELECTOR;
  
  @end
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionView.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionView.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionView.h	2017-05-30 01:57:44.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionView.h	2017-06-16 00:38:42.000000000 -0400
-@@ -463,7 +463,7 @@
- @property (nonatomic, readonly, nullable) NSIndexPath *sourceIndexPath;
- 
- /* May be useful for computing the UIDragPreviewTarget transform for UICollectionViewDropCoordinator dropItem:toTarget:
-- * Returns CGPointZero if the dragItem does not have a visible drop preview.
-+ * Returns CGSizeZero if the dragItem does not have a visible drop preview.
-  */
- @property (nonatomic, readonly) CGSize previewSize;
- 
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIDragSession.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIDragSession.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIDragSession.h	2017-05-27 22:37:30.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIDragSession.h	2017-06-12 01:22:01.000000000 -0400
-@@ -32,7 +32,7 @@
- 
- /* The location of the drag in the specified view.
-  */
--- (CGPoint)locationInView:(nullable UIView *)view;
-+- (CGPoint)locationInView:(UIView *)view;
- 
- /* Whether this session allows moving, or not.
-  *
-@@ -61,10 +61,6 @@
-  */
- - (BOOL)canLoadObjectsOfClass:(Class<NSItemProviderReading>)aClass;
- 
--/* DEPRECATED, DO NOT USE. Will be removed in a later seed.
-- */
--- (BOOL)canLoadObjectsOfClasses:(NSArray<Class<NSItemProviderReading>> *)classes API_DEPRECATED_WITH_REPLACEMENT("canLoadObjectsOfClass:", ios(11.0, 11.0));
--
- @end
- 
- 
 diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusAnimationCoordinator.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusAnimationCoordinator.h
 --- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusAnimationCoordinator.h	2017-05-30 01:57:27.000000000 -0400
 +++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusAnimationCoordinator.h	2017-06-16 00:38:41.000000000 -0400
@@ -161,30 +126,6 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
  
  // A view controller that will be shown inside of a navigation controller can assign a UISearchController to this property to display the search controller’s search bar in its containing navigation controller’s navigation bar.
  @property (nonatomic, retain, nullable) UISearchController *searchController API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(tvos);
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UISpringLoadedInteraction.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UISpringLoadedInteraction.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UISpringLoadedInteraction.h	2017-05-30 01:57:43.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UISpringLoadedInteraction.h	2017-06-12 01:17:54.000000000 -0400
-@@ -95,9 +95,6 @@
- 
- @required
- 
--// Executed whenever the state of the springloading state machine changes.
--// By default, the effect is performed on the view on which the interaction is installed.
--
- /**
-  Informs the effect that the springloading state changed.
-  
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITableView.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITableView.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITableView.h	2017-05-30 01:57:27.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITableView.h	2017-06-16 00:39:00.000000000 -0400
-@@ -581,7 +581,7 @@
- @property (nonatomic, readonly, nullable) NSIndexPath *sourceIndexPath;
- 
- // May be useful for computing the UIDragPreviewTarget transform for UITableViewDropCoordinator dropItem:toTarget:
--// Returns CGPointZero if the dragItem does not have a visible drop preview.
-+// Returns CGSizeZero if the dragItem does not have a visible drop preview.
- @property (nonatomic, readonly) CGSize previewSize;
- 
- @end
+
 
 ```

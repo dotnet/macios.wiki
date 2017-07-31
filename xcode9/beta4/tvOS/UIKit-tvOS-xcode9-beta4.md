@@ -49,89 +49,6 @@ diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.
  
  - (void)application:(UIApplication *)application handleWatchKitExtensionRequest:(nullable NSDictionary *)userInfo reply:(void(^)(NSDictionary * __nullable replyInfo))reply NS_AVAILABLE_IOS(8_2);
  
-diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionView.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionView.h
---- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionView.h	2017-07-05 22:51:38.000000000 -0400
-+++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionView.h	2017-07-20 23:01:10.000000000 -0400
-@@ -39,7 +39,7 @@
- 
- @class UICollectionView, UICollectionReusableView, UICollectionViewCell, UICollectionViewLayout, UICollectionViewTransitionLayout, UICollectionViewLayoutAttributes, UITouch, UINib;
- @class UIDragItem, UIDragPreviewParameters, UIDragPreviewTarget;
--@class UICollectionViewDropProposal;
-+@class UICollectionViewDropProposal, UICollectionViewPlaceholder, UICollectionViewDropPlaceholder;
- @protocol UIDataSourceTranslating, UISpringLoadedInteractionContext;
- @protocol UIDragSession, UIDropSession;
- @protocol UICollectionViewDragDelegate, UICollectionViewDropDelegate, UICollectionViewDropCoordinator, UICollectionViewDropItem, UICollectionViewDropPlaceholderContext;
-@@ -381,6 +381,14 @@
-  */
- - (void)collectionView:(UICollectionView *)collectionView dropSessionDidEnd:(id<UIDropSession>)session;
- 
-+/* Allows customization of the preview used for the item being dropped.
-+ * If not implemented or if nil is returned, the entire cell will be used for the preview.
-+ *
-+ * This will be called as needed when animating drops via -[UICollectionViewDropCoordinator dropItem:toItemAtIndexPath:]
-+ * (to customize placeholder drops, please see UICollectionViewDropPlaceholder.previewParametersProvider)
-+ */
-+- (nullable UIDragPreviewParameters *)collectionView:(UICollectionView *)collectionView dropPreviewParametersForItemAtIndexPath:(NSIndexPath *)indexPath;
-+
- @end
- 
- typedef NS_ENUM(NSInteger, UICollectionViewDropIntent) {
-@@ -434,18 +442,23 @@
- @property (nonatomic, readonly) id<UIDropSession> session;
- 
- /* Animate the dragItem to an automatically inserted placeholder item.
-+ *
-  * A placeholder cell will be created for the reuse identifier and inserted at the specified indexPath without requiring a dataSource update.
-+ *
-  * The cellUpdateHandler will be called whenever the placeholder cell becomes visible; -collectionView:cellForItemAtIndexPath: will not be called
-- * for the placeholder. The itemHeight you provide will be used for the placeholder, or you may pass UICollectionViewAutomaticDimension for the
-- * itemHeight to have the placeholder cell self-size if the collection view is using estimated item heights.
-+ * for the placeholder.
-  *
-  * Once the dragItem data is available, you can exchange the temporary placeholder cell with the final cell using
-  * the placeholder context method -commitInsertionWithDataSourceUpdates:
-+ *
-+ * UICollectionViewDropPlaceholderContext also conforms to UIDragAnimating to allow adding alongside animations and completion handlers.
-  */
--- (id<UICollectionViewDropPlaceholderContext>)dropItem:(UIDragItem *)dragItem toPlaceholderInsertedAtIndexPath:(NSIndexPath *)indexPath withReuseIdentifier:(NSString *)reuseIdentifier cellUpdateHandler:(void (^)(__kindof UICollectionViewCell *))cellUpdateHandler;
-+- (id<UICollectionViewDropPlaceholderContext>)dropItem:(UIDragItem *)dragItem toPlaceholder:(UICollectionViewDropPlaceholder*)placeholder;
- 
- /* Animate the dragItem to a newly inserted item at the specified index path.
-  * You must call -performBatchUpdates:completion: to update your data source and insert a new item into the collection view prior to calling this method.
-+ *
-+ * To tweak the appearance of the preview being dropping (e.g. supply a clipping path), see -collectionView:dropPreviewParametersForItemAtIndexPath:
-  */
- - (id<UIDragAnimating>)dropItem:(UIDragItem *)dragItem toItemAtIndexPath:(NSIndexPath *)indexPath;
- 
-@@ -461,6 +474,28 @@
- 
- @end
- 
-+API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(tvos,watchos)
-+@interface UICollectionViewPlaceholder : NSObject
-+
-+- (instancetype)initWithInsertionIndexPath:(NSIndexPath*)insertionIndexPath reuseIdentifier:(NSString *)reuseIdentifier NS_DESIGNATED_INITIALIZER;
-+- (instancetype)init NS_UNAVAILABLE;
-++ (instancetype)new NS_UNAVAILABLE;
-+
-+/* Called whenever the placeholder cell is visible to update the contents of the cell.
-+ */
-+@property (nonatomic, nullable, copy) void(^cellUpdateHandler)(__kindof UICollectionViewCell *);
-+
-+@end
-+
-+API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(tvos,watchos)
-+@interface UICollectionViewDropPlaceholder : UICollectionViewPlaceholder
-+
-+/* If specified, will be used to modify the appearance (e.g. visiblePath to supply a "cut out" region of the placeholder cell) of the animating dropped item.
-+ * Handler will be called as-needed.
-+ */
-+@property (nonatomic, nullable, copy) UIDragPreviewParameters * _Nullable (^previewParametersProvider)(__kindof UICollectionViewCell *);
-+@end
-+
- 
- API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(tvos, watchos)
- @protocol UICollectionViewDropItem <NSObject>
 diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionViewFlowLayout.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionViewFlowLayout.h
 --- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionViewFlowLayout.h	2017-06-30 23:29:29.000000000 -0400
 +++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICollectionViewFlowLayout.h	2017-07-20 23:01:10.000000000 -0400
@@ -182,18 +99,6 @@ diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.
  
  @property (nullable, nonatomic, weak) id<UIDocumentPickerDelegate> delegate;
  @property (nonatomic, assign, readonly) UIDocumentPickerMode documentPickerMode;
-diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIDragInteraction.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIDragInteraction.h
---- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIDragInteraction.h	2017-06-30 23:33:15.000000000 -0400
-+++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIDragInteraction.h	2017-07-20 23:01:09.000000000 -0400
-@@ -114,6 +114,8 @@
-  * and the user may drop it onto them.
-  *
-  * If not implemented, defaults to false.
-+ *
-+ * Note that this method is called only on devices that support dragging across applications.
-  */
- - (BOOL)dragInteraction:(UIDragInteraction *)interaction sessionIsRestrictedToDraggingApplication:(id<UIDragSession>)session;
- 
 diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusSystem.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusSystem.h
 --- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusSystem.h	2017-06-30 23:29:28.000000000 -0400
 +++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusSystem.h	2017-07-14 03:19:16.000000000 -0400
