@@ -4,70 +4,6 @@
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h	2016-07-27 14:47:00.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h	2017-05-20 01:58:15.000000000 -0400
-@@ -2,12 +2,12 @@
-  *  CVBase.h
-  *  CoreVideo
-  *
-- *  Copyright (c) 2004-2016 Apple Inc. All rights reserved.
-+ *  Copyright (c) 2004-2017 Apple Inc. All rights reserved.
-  *
-  */
-  
-  /*! @header CVBase.h
--	@copyright 2004-2015 Apple Inc. All rights reserved.
-+	@copyright 2004-2017 Apple Inc. All rights reserved.
- 	@availability Mac OS X 10.4 or later, and iOS 4.0 or later
-     @discussion Here you can find the type declarations for CoreVideo. CoreVideo uses a CVTimeStamp structure to store video display time stamps.
- */
-@@ -24,6 +24,26 @@
- #pragma warning (disable: 4068)		// ignore unknown pragmas
- #endif
- 
-+#ifndef API_AVAILABLE
-+#define API_AVAILABLE(...)
-+#endif
-+
-+#ifndef API_UNAVAILABLE
-+#define API_UNAVAILABLE(...)
-+#endif
-+
-+#ifndef __IOS_PROHIBITED
-+#define __IOS_PROHIBITED
-+#endif
-+
-+#ifndef __TVOS_PROHIBITED
-+#define __TVOS_PROHIBITED
-+#endif
-+
-+#ifndef __WATCHOS_PROHIBITED
-+#define __WATCHOS_PROHIBITED
-+#endif
-+
- #ifndef AVAILABLE_MAC_OS_X_VERSION_10_6_AND_LATER
- #define AVAILABLE_MAC_OS_X_VERSION_10_6_AND_LATER       WEAK_IMPORT_ATTRIBUTE
- #endif
-@@ -56,6 +76,10 @@
- #define __AVAILABILITY_INTERNAL__MAC_10_12        __AVAILABILITY_INTERNAL_WEAK_IMPORT
- #endif
- 
-+#ifndef __AVAILABILITY_INTERNAL__MAC_10_13
-+#define __AVAILABILITY_INTERNAL__MAC_10_13        __AVAILABILITY_INTERNAL_WEAK_IMPORT
-+#endif
-+
- #ifndef __AVAILABILITY_INTERNAL__IPHONE_9_0
- #define __AVAILABILITY_INTERNAL__IPHONE_9_0        __AVAILABILITY_INTERNAL_WEAK_IMPORT
- #endif
-@@ -64,6 +88,10 @@
- #define __AVAILABILITY_INTERNAL__IPHONE_10_0        __AVAILABILITY_INTERNAL_WEAK_IMPORT
- #endif
- 
-+#ifndef __AVAILABILITY_INTERNAL__IPHONE_11_0
-+#define __AVAILABILITY_INTERNAL__IPHONE_11_0        __AVAILABILITY_INTERNAL_WEAK_IMPORT
-+#endif
-+
- #include <CoreFoundation/CFBase.h>
- 
- #if defined(__cplusplus)
 @@ -77,6 +105,7 @@
  #define COREVIDEO_SUPPORTS_DISPLAYLINK 	(TARGET_OS_MAC && ! TARGET_OS_IPHONE)
  #define COREVIDEO_SUPPORTS_IOSURFACE	(TARGET_OS_IPHONE ? TARGET_OS_EMBEDDED : (TARGET_OS_MAC && ((MAC_OS_X_VERSION_MAX_ALLOWED >= 1060))))
@@ -85,29 +21,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  #if TARGET_OS_WIN32 && defined(CV_BUILDING_CV) && defined(__cplusplus)
  #define CV_EXPORT extern "C" __declspec(dllexport) 
-@@ -121,7 +152,7 @@
- #elif TARGET_OS_WIN32
- #define CV_EXPORT extern __declspec(dllimport) 
- #else
--#define CV_EXPORT CF_EXPORT 
-+#define CV_EXPORT __attribute__((visibility("default"))) CF_EXPORT 
- #endif
- 
- #define CV_INLINE CF_INLINE
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h	2016-09-23 20:34:21.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h	2017-05-20 01:52:08.000000000 -0400
-@@ -3,6 +3,10 @@
-  *  CoreVideo
-  *
-  *  Copyright (c) 2004-2014 Apple Inc. All rights reserved.
-+ 
-+ $ManualLog$
-+	13jan2017 aballow
-+	[28840287] Added CoreVideo Support for TiledCompressed IOSurfaces. <jsam>
-  *
-  */
-  
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h	2016-07-28 19:51:42.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h	2017-05-20 01:58:15.000000000 -0400
@@ -914,21 +827,4 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
      
  /* This callback routine implements code to handle the functionality of CVPixelBufferFillExtendedPixels.  
     For custom pixel formats where you will never need to use that call, this is not required. */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h	2016-09-23 20:34:21.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h	2017-05-20 01:52:08.000000000 -0400
-@@ -35,9 +35,11 @@
- #include <CoreVideo/CVOpenGLTexture.h>
- #include <CoreVideo/CVOpenGLTextureCache.h>
- #endif // COREVIDEO_SUPPORTS_OPENGL
--#if COREVIDEO_SUPPORTS_OPENGLES
-+#if COREVIDEO_SUPPORTS_OPENGLES || TARGET_OS_WATCH
-+#if __has_include(<OpenGLES/gltypes.h>)
- #include <CoreVideo/CVOpenGLESTexture.h>
- #include <CoreVideo/CVOpenGLESTextureCache.h>
-+#endif
- #endif // COREVIDEO_SUPPORTS_OPENGLES
- #include <CoreVideo/CVPixelFormatDescription.h>
- 
-
 ```

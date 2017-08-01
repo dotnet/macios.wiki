@@ -1,123 +1,13 @@
 #PassKit.framework
+## Sebastien
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPassButton.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPassButton.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPassButton.h	2017-02-24 03:50:01.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPassButton.h	2017-05-28 01:36:17.000000000 -0400
-@@ -4,7 +4,7 @@
- //
- //  Copyright © 2015 Apple, Inc. All rights reserved.
- //
--#if TARGET_OS_IOS || TARGET_OS_WATCH
-+#if TARGET_OS_IOS
- 
- #import <UIKit/UIKit.h>
- 
-@@ -13,11 +13,12 @@
- typedef NS_ENUM(NSInteger, PKAddPassButtonStyle) {
-     PKAddPassButtonStyleBlack = 0,
-     PKAddPassButtonStyleBlackOutline,
--} NS_ENUM_AVAILABLE_IOS(9_0);
-+} API_AVAILABLE(ios(9.0));
- 
- // Use PKAddPassButton to show an "Add to Apple Wallet" button. Two types are available for barcode or payment passes.
- // Refer to the Apple Pay developer documentation for more information on how to use this class
--NS_CLASS_AVAILABLE_IOS(9_0) @interface PKAddPassButton : UIButton
-+API_AVAILABLE(ios(9.0))
-+@interface PKAddPassButton : UIButton
- 
- + (instancetype)addPassButtonWithStyle:(PKAddPassButtonStyle)addPassButtonStyle;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPassesViewController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPassesViewController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPassesViewController.h	2016-10-06 02:46:25.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPassesViewController.h	2017-05-28 01:36:17.000000000 -0400
-@@ -19,15 +19,15 @@
- -(void)addPassesViewControllerDidFinish:(PKAddPassesViewController *)controller; // delegate should dismiss presentation
- @end
- 
--NS_CLASS_AVAILABLE_IOS(6_0)
-+API_AVAILABLE(ios(6.0))
- @interface PKAddPassesViewController : UIViewController
- 
- /* controller should be presented with -presentViewController:animated:completion:
-  pass should be a pass you want the user to add.
-  */
- - (instancetype)initWithPass:(PKPass *)pass;
--- (instancetype)initWithPasses:(NSArray<PKPass *> *)passes NS_AVAILABLE_IOS(7_0);
--+ (BOOL)canAddPasses NS_AVAILABLE_IOS(8_0);
-+- (instancetype)initWithPasses:(NSArray<PKPass *> *)passes API_AVAILABLE(ios(7.0));
-++ (BOOL)canAddPasses API_AVAILABLE(ios(8.0));
- 
- @property(nonatomic,assign,nullable) id <PKAddPassesViewControllerDelegate> delegate;
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPaymentPassViewController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPaymentPassViewController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPaymentPassViewController.h	2016-10-06 02:46:25.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPaymentPassViewController.h	2017-05-28 01:36:17.000000000 -0400
-@@ -17,9 +17,10 @@
-     PKAddPaymentPassErrorUnsupported,
-     PKAddPaymentPassErrorUserCancelled,
-     PKAddPaymentPassErrorSystemCancelled
--} NS_ENUM_AVAILABLE_IOS(9_0);
-+} API_AVAILABLE(ios(9.0));
- 
--NS_CLASS_AVAILABLE_IOS(9_0) @interface PKAddPaymentPassRequestConfiguration : NSObject
-+API_AVAILABLE(ios(9.0))
-+@interface PKAddPaymentPassRequestConfiguration : NSObject
- 
- /* Schemes defined in PKConstants.h.
-  * Supported Schemes:
-@@ -38,7 +39,7 @@
- @property (nonatomic, copy, nullable) NSString *cardholderName;
- @property (nonatomic, copy, nullable) NSString *primaryAccountSuffix;
- 
--@property (nonatomic, copy) NSArray<PKLabeledValue *> *cardDetails NS_AVAILABLE_IOS(10_1);
-+@property (nonatomic, copy) NSArray<PKLabeledValue *> *cardDetails API_AVAILABLE(ios(10.1));
- 
- @property (nonatomic, copy, nullable) NSString *localizedDescription;
- 
-@@ -51,7 +52,7 @@
-  */
- @property (nonatomic, copy, nullable) PKPaymentNetwork paymentNetwork;
- 
--@property (nonatomic, assign) BOOL requiresFelicaSecureElement NS_AVAILABLE_IOS(10_1);
-+@property (nonatomic, assign) BOOL requiresFelicaSecureElement API_AVAILABLE(ios(10.1));
- 
- @end
- 
-@@ -72,8 +73,8 @@
- @protocol PKAddPaymentPassViewControllerDelegate<NSObject>
- 
- /* Certificates is an array of NSData, each a DER encoded X.509 certificate, with the leaf first and root last.
-- * The continuation handler must be called within 20 seconds, or the flow will terminate with
-- * PKAddPaymentPassErrorInvalidRequest.
-+ * The continuation handler must be called within 20 seconds or an error will be displayed. 
-+ * Subsequent to timeout, the continuation handler is invalid and invocations will be ignored.
-  */
- - (void)addPaymentPassViewController:(PKAddPaymentPassViewController *)controller
-  generateRequestWithCertificateChain:(NSArray<NSData *> *)certificates
-@@ -87,7 +88,8 @@
- 
- @end
- 
--NS_CLASS_AVAILABLE_IOS(9_0) @interface PKAddPaymentPassViewController : UIViewController
-+API_AVAILABLE(ios(9.0))
-+@interface PKAddPaymentPassViewController : UIViewController
- 
- + (BOOL)canAddPaymentPass;
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKConstants.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKConstants.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKConstants.h	2017-02-24 03:50:01.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKConstants.h	2017-05-25 00:43:10.000000000 -0400
 @@ -10,51 +10,57 @@
  #ifndef PKCONSTANTS_H
  #define PKCONSTANTS_H
- 
--
- typedef NSString * PKEncryptionScheme NS_STRING_ENUM;
--extern PKEncryptionScheme const PKEncryptionSchemeECC_V2 NS_AVAILABLE_IOS(9_0);
--extern PKEncryptionScheme const PKEncryptionSchemeRSA_V2 NS_AVAILABLE_IOS(10_0);
-+extern PKEncryptionScheme const PKEncryptionSchemeECC_V2 API_AVAILABLE(ios(9.0));
-+extern PKEncryptionScheme const PKEncryptionSchemeRSA_V2 API_AVAILABLE(ios(10.0));
  
  typedef NSString * PKPaymentNetwork NS_EXTENSIBLE_STRING_ENUM;
 -extern PKPaymentNetwork const PKPaymentNetworkAmex NS_AVAILABLE_IOS(8_0) __WATCHOS_AVAILABLE(3.0);
@@ -195,38 +85,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +} API_AVAILABLE(ios(8.3), watchos(3.0));
  
  #endif // PKCONSTANTS_H
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKContact.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKContact.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKContact.h	2017-02-24 03:50:01.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKContact.h	2017-05-28 01:36:17.000000000 -0400
-@@ -5,16 +5,26 @@
- //
- 
- #import <Foundation/Foundation.h>
-+
-+#if !TARGET_OS_TV
- #import <Contacts/Contacts.h>
-+#endif
- 
--NS_CLASS_AVAILABLE_IOS(9_0) __WATCHOS_AVAILABLE(3.0)
-+API_AVAILABLE(ios(9.0), watchos(3.0))
- @interface PKContact : NSObject
- 
- @property (nonatomic, strong, nullable) NSPersonNameComponents *name;
- 
-+#if TARGET_OS_TV
-+@property (nonatomic, strong, nullable) id postalAddress;
-+@property (nonatomic, strong, nullable) id phoneNumber;
-+#else
- @property (nonatomic, strong, nullable) CNPostalAddress *postalAddress;
--@property (nonatomic, strong, nullable) NSString        *emailAddress;
- @property (nonatomic, strong, nullable) CNPhoneNumber   *phoneNumber;
-+#endif
-+
-+@property (nonatomic, strong, nullable) NSString        *emailAddress;
-+
- 
- // This property is now deprecated. Use the -subLocality property on [PKContact -postalAddress] instead
- @property (nonatomic, retain, nullable) NSString        *supplementarySubLocality API_DEPRECATED("Use subLocality and subAdministrativeArea on -postalAddress instead", ios(9.2, 10.3), watchos(3.0, 3.2));
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKError.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKError.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKError.h	2016-10-06 02:46:25.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKError.h	2017-05-28 01:36:17.000000000 -0400
@@ -295,19 +153,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
 +NS_ASSUME_NONNULL_END
  #endif // __PKERROR_H
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKLabeledValue.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKLabeledValue.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKLabeledValue.h	2016-10-06 02:46:25.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKLabeledValue.h	2017-05-28 01:36:17.000000000 -0400
-@@ -8,7 +8,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--NS_CLASS_AVAILABLE_IOS(10_1) @interface PKLabeledValue : NSObject
-+API_AVAILABLE(ios(10.1))
-+@interface PKLabeledValue : NSObject
- 
- - (instancetype)initWithLabel:(NSString *)label
-                         value:(NSString *)value NS_DESIGNATED_INITIALIZER;
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPass.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPass.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPass.h	2016-10-06 02:46:25.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPass.h	2017-05-28 01:36:17.000000000 -0400
@@ -464,43 +309,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +extern PKPassLibraryNotificationKey const PKPassLibrarySerialNumberUserInfoKey API_AVAILABLE(ios(6.0), watchos(3.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPayment.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPayment.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPayment.h	2016-10-06 02:46:25.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPayment.h	2017-05-28 01:36:17.000000000 -0400
-@@ -16,7 +16,7 @@
- // have a PKPaymentToken which contains a payment credential encrypted to the merchant
- // identifier specified in the request, and when requested, the user's shipping address
- // and chosen shipping method.
--NS_CLASS_AVAILABLE_IOS(8_0) __WATCHOS_AVAILABLE(3.0)
-+API_AVAILABLE(ios(8.0), watchos(3.0))
- @interface PKPayment : NSObject
- 
- // A PKPaymentToken which contains an encrypted payment credential.
-@@ -26,20 +26,20 @@
- // constrained to those specified in the requiredBillingAddressFields property of the original
- // PKPaymentRequest object.  This property is only set when the application has set
- // the requiredBillingAddressFields property of the PKPaymentRequest.
--@property (nonatomic, strong, readonly, nullable) PKContact *billingContact NS_AVAILABLE_IOS(9_0);
-+@property (nonatomic, strong, readonly, nullable) PKContact *billingContact API_AVAILABLE(ios(9.0), watchos(3.0));
- 
- #if TARGET_OS_IOS
--@property (nonatomic, assign, readonly, nullable) ABRecordRef billingAddress NS_DEPRECATED_IOS(8_0, 9_0, "Use billingContact instead") __WATCHOS_PROHIBITED;
-+@property (nonatomic, assign, readonly, nullable) ABRecordRef billingAddress API_DEPRECATED("Use billingContact instead", ios(8.0, 9.0)) __WATCHOS_PROHIBITED;
- #endif // TARGET_OS_IOS
- 
- // The full shipping address that the user selected for this transaction.  Fields are
- // constrained to those specified in the requiredShippingAddressFields property of the original
- // PKPaymentRequest object.  This property is only set when the application has set
- // the requiredShippingAddressFields property of the PKPaymentRequest.
--@property (nonatomic, strong, readonly, nullable) PKContact *shippingContact NS_AVAILABLE_IOS(9_0);
-+@property (nonatomic, strong, readonly, nullable) PKContact *shippingContact API_AVAILABLE(ios(9.0), watchos(3.0));
- 
- #if TARGET_OS_IOS
--@property (nonatomic, assign, readonly, nullable) ABRecordRef shippingAddress NS_DEPRECATED_IOS(8_0, 9_0, "Use shippingContact instead") __WATCHOS_PROHIBITED;
-+@property (nonatomic, assign, readonly, nullable) ABRecordRef shippingAddress API_DEPRECATED("Use shippingContact instead", ios(8.0, 9.0)) __WATCHOS_PROHIBITED;
- #endif // TARGET_OS_IOS
- 
- // The shipping method that the user chose.  This property is only set when the
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentAuthorizationController.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentAuthorizationController.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentAuthorizationController.h	2016-09-29 00:44:12.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentAuthorizationController.h	2017-05-30 02:28:10.000000000 -0400
@@ -715,87 +523,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  @end
  
- // PKPaymentAuthorizationViewController prompts the user to authorize a PKPaymentRequest, funding the
- // payment amount with a valid payment card.
- #if TARGET_OS_IPHONE
--NS_CLASS_AVAILABLE_IOS(8_0)
-+API_AVAILABLE(ios(8.0))
- @interface PKPaymentAuthorizationViewController : UIViewController
- #else
- NS_CLASS_AVAILABLE_MAC(10_12)
-@@ -124,7 +146,7 @@
- 
- // Determine whether this device can process payments using the specified networks and capabilities bitmask
- // See -canMakePaymentsUsingNetworks:
--+ (BOOL)canMakePaymentsUsingNetworks:(NSArray<PKPaymentNetwork> *)supportedNetworks capabilities:(PKMerchantCapability)capabilties NS_AVAILABLE_IOS(9_0);
-++ (BOOL)canMakePaymentsUsingNetworks:(NSArray<PKPaymentNetwork> *)supportedNetworks capabilities:(PKMerchantCapability)capabilties API_AVAILABLE(ios(9.0));
- 
- // The view controller's delegate.
- @property (nonatomic, assign, nullable) id<PKPaymentAuthorizationViewControllerDelegate> delegate;
-@@ -132,7 +154,7 @@
- // Initializes and returns a newly created view controller for the supplied payment.
- // It is your responsibility to present and dismiss the view controller using the
- // appropriate means for the given device idiom.
--- (instancetype)initWithPaymentRequest:(PKPaymentRequest *)request NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithPaymentRequest:(PKPaymentRequest *)request NS_DESIGNATED_INITIALIZER;
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentButton.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentButton.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentButton.h	2016-10-06 02:46:25.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentButton.h	2017-05-28 01:36:17.000000000 -0400
-@@ -13,11 +13,12 @@
- // PKPaymentButton vends a number of Apple Pay related buttons for use inside of your app
- // These buttons can be used to prompt the user to pay with Apple Pay, or set up cards for payment
- // Refer to the Apple Pay developer documentation for more information on how to use this class
--NS_CLASS_AVAILABLE_IOS(8_3) @interface PKPaymentButton : UIButton
-+API_AVAILABLE(ios(8.3))
-+@interface PKPaymentButton : UIButton
- 
- + (instancetype)buttonWithType:(PKPaymentButtonType)buttonType style:(PKPaymentButtonStyle)buttonStyle;
- 
--- (instancetype)initWithPaymentButtonType:(PKPaymentButtonType)type paymentButtonStyle:(PKPaymentButtonStyle)style NS_AVAILABLE_IOS(9_0) NS_DESIGNATED_INITIALIZER;
-+- (instancetype)initWithPaymentButtonType:(PKPaymentButtonType)type paymentButtonStyle:(PKPaymentButtonStyle)style API_AVAILABLE(ios(9.0)) NS_DESIGNATED_INITIALIZER;
- 
- @end
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentMethod.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentMethod.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentMethod.h	2016-10-06 02:46:25.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentMethod.h	2017-05-28 01:36:17.000000000 -0400
-@@ -13,7 +13,7 @@
- @class PKPaymentPass;
- 
- NS_ASSUME_NONNULL_BEGIN
--NS_CLASS_AVAILABLE_IOS(9_0) __WATCHOS_AVAILABLE(3.0)
-+API_AVAILABLE(ios(9.0), watchos(3.0))
- @interface PKPaymentMethod : NSObject
- 
- typedef NS_ENUM(NSUInteger, PKPaymentMethodType) {
-@@ -22,7 +22,7 @@
-     PKPaymentMethodTypeCredit,
-     PKPaymentMethodTypePrepaid,
-     PKPaymentMethodTypeStore
--} NS_ENUM_AVAILABLE_IOS(9_0) __WATCHOS_AVAILABLE(3.0);
-+} API_AVAILABLE(ios(9.0), watchos(3.0));
- 
- // A string describing the instrument that's suitable for display
- // This property will be nil prior to the user authorizing the payment
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentPass.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentPass.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentPass.h	2016-10-06 02:46:25.000000000 -0400
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentPass.h	2017-05-28 01:36:17.000000000 -0400
-@@ -18,10 +18,10 @@
-     PKPaymentPassActivationStateActivating,
-     PKPaymentPassActivationStateSuspended,
-     PKPaymentPassActivationStateDeactivated
--} NS_ENUM_AVAILABLE_IOS(8_0);
-+} API_AVAILABLE(ios(8.0), watchos(3.0));
- 
- 
--NS_CLASS_AVAILABLE_IOS(8_0)
-+API_AVAILABLE(ios(8.0), watchos(3.0))
- @interface PKPaymentPass : PKPass
- 
- @property (nonatomic, copy, readonly) NSString *primaryAccountIdentifier;
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequest.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequest.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequest.h	2017-02-17 21:38:00.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequest.h	2017-05-25 00:43:10.000000000 -0400
