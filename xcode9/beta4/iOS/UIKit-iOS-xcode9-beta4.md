@@ -87,25 +87,6 @@ diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.p
  
  @property (nullable, nonatomic, weak) id<UIDocumentPickerDelegate> delegate;
  @property (nonatomic, assign, readonly) UIDocumentPickerMode documentPickerMode;
-diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusSystem.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusSystem.h
---- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusSystem.h	2017-07-05 22:49:29.000000000 -0400
-+++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFocusSystem.h	2017-07-20 23:10:03.000000000 -0400
-@@ -12,15 +12,9 @@
- /// UIFocusSystem instances manage focus state within a part of the user interface. They are in charge of tracking the current focused item, as well as processing focus updates.
- NS_CLASS_AVAILABLE_IOS(11_0) @interface UIFocusSystem : NSObject
- 
--/// The currently focused item in this focus system.
--@property (nonatomic, weak, readonly, nullable) id<UIFocusItem> focusedItem;
--
- + (instancetype)new NS_UNAVAILABLE;
- - (instancetype)init NS_UNAVAILABLE;
- 
--/// Return the focus system that the provided environment is contained in. Returns nil if focus interaction is not supported, or if the environment is not associated with any focus system.
--+ (nullable UIFocusSystem *)focusSystemForEnvironment:(id<UIFocusEnvironment>)environment;
--
- /// Returns true if `environment` is an ancestor of `otherEnvironment`, or false if otherwise.
- + (BOOL)environment:(id<UIFocusEnvironment>)environment containsEnvironment:(id<UIFocusEnvironment>)otherEnvironment;
- 
 diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h
 --- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h	2017-06-30 23:03:26.000000000 -0400
 +++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h	2017-07-20 23:01:09.000000000 -0400
@@ -223,59 +204,7 @@ diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.p
  @property (nonatomic, assign) BOOL hidesNavigationBarDuringPresentation;     // default is YES
  
  @property (nullable, nonatomic, strong, readonly) UIViewController *searchResultsController;
-diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextField.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextField.h
---- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextField.h	2017-07-05 22:49:29.000000000 -0400
-+++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextField.h	2017-07-14 03:22:39.000000000 -0400
-@@ -11,11 +11,8 @@
- #import <UIKit/UIControl.h>
- #import <UIKit/UIFont.h>
- #import <UIKit/UIStringDrawing.h>
--#if __has_include(<UIKit/UIDragInteraction.h>)
--// These will be public soon
- #import <UIKit/UITextDragging.h>
- #import <UIKit/UITextDropping.h>
--#endif
- #import <UIKit/UITextInput.h>
- #import <UIKit/UIContentSizeCategoryAdjusting.h>
- #import <UIKit/UITextPasteConfigurationSupporting.h>
-@@ -117,11 +114,8 @@
- 
- #if TARGET_OS_IOS
- 
--#if __has_include(<UIKit/UIDragInteraction.h>)
--// These will be public soon
- @interface UITextField () <UITextDraggable, UITextDroppable, UITextPasteConfigurationSupporting>
- @end
--#endif
- 
- #endif
- 
-diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextView.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextView.h
---- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextView.h	2017-06-30 23:29:28.000000000 -0400
-+++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextView.h	2017-07-14 03:19:16.000000000 -0400
-@@ -9,11 +9,8 @@
- #import <CoreGraphics/CoreGraphics.h>
- #import <UIKit/UIScrollView.h>
- #import <UIKit/UIStringDrawing.h>
--#if __has_include(<UIKit/UIDragInteraction.h>)
--// These will be public soon
- #import <UIKit/UITextDragging.h>
- #import <UIKit/UITextDropping.h>
--#endif
- #import <UIKit/UITextInput.h>
- #import <UIKit/UIKitDefines.h>
- #import <UIKit/UIDataDetectors.h>
-@@ -95,11 +92,8 @@
- 
- #if TARGET_OS_IOS
- 
--#if __has_include(<UIKit/UIDragInteraction.h>)
--// These will be public soon
- @interface UITextView () <UITextDraggable, UITextDroppable, UITextPasteConfigurationSupporting>
- @end
--#endif
- 
- #endif
+
  
 
 ```
