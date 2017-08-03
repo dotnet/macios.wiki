@@ -4,7 +4,7 @@ version:10.99.1
 releasedate:2017-07-26
 
 <div class="note">
-	<b>Xcode9 Daily Builds</b>
+	<b>Xcode9 based preview</b>
 	This version of Xamarin.iOS will ship as part of Xamarin **xcode9** releases.
 </div>
 
@@ -63,14 +63,58 @@ Most other frameworks were also updated.
 
 All of our builds are also available for [download](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9/) directly. A bit of warning, they come from our build bots and receice **no** QA. Verified builds will be made available as web preview duing summer.
 
+Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce the **API diff** for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
+
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
 
-### Xamarin.iOS 10.99.2
+
+### Xamarin.iOS 10.99.3
 
 ** edit here, not past releases text **
 
+
+### Xamarin.iOS 10.99.2
+
+This third preview is based on beta 4.
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+* AudioToolbox
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreBluetooth
+* CoreFoundation
+* CoreGraphics
+* CoreImage
+* CoreMedia
+* CoreText
+* CoreVideo
+* ExternalAccessory
+* Foundation _partially bound_
+* GamePlayKit
+* HealthKit
+* Intents
+* IntentsUI
+* MediaPlayer
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* PassKit
+* PDFKit
+* ReplayKit
+* SceneKit
+* Security
+* UIKit _partially bound_
+* VideoSubscriberAccount
+* VideoToolbox
+* WatchKit
+
+
 ### Xamarin.iOS 10.99.1
 
+This second preview is based on beta 4.
 Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
 
 * ARKit _updated to beta 3_
@@ -114,10 +158,18 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 * VideoToolbox
 * WatchKit
 
+#### API diff
+
+The following documents contains a complete list of the API changes since the 10.12 release:
+
+* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.1);
+* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.1);
+* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.1)
+
 
 ### Xamarin.iOS 10.99.0
 
-This first preview includes the new API for the following platforms/frameworks:
+This first preview, based on beta 3, includes the new API for the following platforms/frameworks:
 
 ### iOS 11
 
@@ -186,4 +238,8 @@ Other frameworks are in progress and might be partially available.
 
 #### API diff
 
-This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
+The following documents contains a complete list of the API changes since the 10.12 release:
+
+* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.0);
+* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.0);
+* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.0)
