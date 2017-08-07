@@ -1,11 +1,11 @@
 TOP=../../xcode9/xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode9-beta3.app
-XCODE_NEW=/Applications/Xcode9-beta4.app
+XCODE_OLD=/Applications/Xcode9-beta4.app
+XCODE_NEW=/Applications/Xcode9-beta5.app
 
 WIKI=.
-SUFFIX=beta4
+SUFFIX=beta5
 DIFF_DIR=$(WIKI)/$(PACKAGE_HEAD_BRANCH)/$(SUFFIX)
 
 # unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
