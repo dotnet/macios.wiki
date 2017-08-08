@@ -105,8 +105,8 @@
 | WebKit | [~~b1~~](WebKit-iOS-xcode9-beta1) [PR2228](https://github.com/xamarin/xamarin-macios/pull/2228) <br>  [~~b3~~](WebKit-iOS-xcode9-beta3) *nothing* <br>  [~~b4~~](WebKit-iOS-xcode9-beta4) [PR2366](https://github.com/xamarin/xamarin-macios/pull/2366) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode9-beta1) [PR2228](https://github.com/xamarin/xamarin-macios/pull/2228) <br>  [~~b2~~](WebKit-macOS-xcode9-beta2) *nothing* <br>  [~~b3~~](WebKit-macOS-xcode9-beta3) *nothing* <br>  [~~b4~~](WebKit-macOS-xcode9-beta4) [PR2366](https://github.com/xamarin/xamarin-macios/pull/2366) <br>  |
 ### HOWTO
 * **Do not directly modify the table (it's generated) or the script**;
-* When picking a framework: add your name to the API diff itself, bellow the framework name. E.g: `## Sebastien`.
-* When you created a PR for a given framework: remove your name and add the PR URL instead (just the link, no `##`), bellow the framework name. E.g: `https://github.com/link/to/PR`.
+* When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
+* When you created a PR for a given framework: remove your name and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.
 ### Legend
 * There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
 * The bindings are not complete for frameworks in **bold**;
