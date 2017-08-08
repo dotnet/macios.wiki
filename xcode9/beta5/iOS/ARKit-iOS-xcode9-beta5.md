@@ -1,90 +1,11 @@
 #ARKit.framework
+##Vincent
 
 ``` diff
-diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARAnchor.h /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARAnchor.h
---- /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARAnchor.h	2017-07-14 19:46:37.000000000 -0400
-+++ /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARAnchor.h	2017-07-28 04:10:40.000000000 -0400
-@@ -22,13 +22,13 @@
- @property (nonatomic, readonly) NSUUID *identifier;
- 
- /**
-- The transformation matrix that defines the anchor's rotation, translation and scale in world coordinates.
-+ The transformation matrix that defines the anchor’s rotation, translation and scale in world coordinates.
-  */
- @property (nonatomic, readonly) matrix_float4x4 transform;
- 
- /**
-  Initializes a new anchor object.
-- @param transform The transformation matrix that defines the anchor's rotation, translation and scale in world coordinates.
-+ @param transform The transformation matrix that defines the anchor’s rotation, translation and scale in world coordinates.
-  */
- - (instancetype)initWithTransform:(matrix_float4x4)transform;
- 
 diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCamera.h /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCamera.h
 --- /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCamera.h	2017-07-14 19:46:37.000000000 -0400
 +++ /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCamera.h	2017-07-28 04:10:40.000000000 -0400
-@@ -13,7 +13,7 @@
- NS_ASSUME_NONNULL_BEGIN
- 
- /**
-- A value describing the camera's tracking state.
-+ A value describing the camera’s tracking state.
-  */
- API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(macos, watchos, tvos)
- typedef NS_ENUM(NSInteger, ARTrackingState) {
-@@ -28,7 +28,7 @@
- } NS_REFINED_FOR_SWIFT;
- 
- /**
-- A reason describing why the camera's tracking state is limited.
-+ A reason describing why the camera’s tracking state is limited.
-  */
- API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(macos, watchos, tvos)
- typedef NS_ENUM(NSInteger, ARTrackingStateReason) {
-@@ -43,7 +43,7 @@
-     
-     /** Tracking is limited due to a lack of features visible to the camera. */
-     ARTrackingStateReasonInsufficientFeatures,
--} NS_SWIFT_NAME(ARCamera.TrackingStateReason);
-+} NS_REFINED_FOR_SWIFT;
- 
- 
- /**
-@@ -53,17 +53,17 @@
- @interface ARCamera : NSObject <NSCopying>
- 
- /**
-- The transformation matrix that defines the camera's rotation and translation in world coordinates.
-+ The transformation matrix that defines the camera’s rotation and translation in world coordinates.
-  */
- @property (nonatomic, readonly) matrix_float4x4 transform;
- 
- /**
-- The camera's orientation defined as Euler angles.
-+ The camera’s orientation defined as Euler angles.
-  
-  @dicussion The order of components in this vector matches the axes of rotation:
--               1. Pitch (the x component) is the rotation about the node's x-axis (in radians)
--               2. Yaw   (the y component) is the rotation about the node's y-axis (in radians)
--               3. Roll  (the z component) is the rotation about the node's z-axis (in radians)
-+               1. Pitch (the x component) is the rotation about the node’s x-axis (in radians)
-+               2. Yaw   (the y component) is the rotation about the node’s y-axis (in radians)
-+               3. Roll  (the z component) is the rotation about the node’s z-axis (in radians)
-             ARKit applies these rotations in the reverse order of the components:
-                1. first roll
-                2. then yaw
-@@ -77,7 +77,7 @@
- @property (nonatomic, readonly) ARTrackingState trackingState NS_REFINED_FOR_SWIFT;
- 
- /**
-- The reason for the camera's current tracking state.
-+ The reason for the camera’s current tracking state.
-  */
- @property (nonatomic, readonly) ARTrackingStateReason trackingStateReason NS_REFINED_FOR_SWIFT;
- 
-@@ -104,21 +104,31 @@
- @property (nonatomic, readonly) matrix_float4x4 projectionMatrix;
- 
+
  /**
 + Project a 3D point in world coordinate system into 2D viewport space.
 + 
@@ -108,19 +29,7 @@ diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.p
   */
 -- (matrix_float4x4)projectionMatrixWithViewportSize:(CGSize)viewportSize orientation:(UIInterfaceOrientation)orientation zNear:(CGFloat)zNear zFar:(CGFloat)zFar;
 +- (matrix_float4x4)projectionMatrixForOrientation:(UIInterfaceOrientation)orientation viewportSize:(CGSize)viewportSize zNear:(CGFloat)zNear zFar:(CGFloat)zFar;
- 
- /**
-  Creates a view matrix for the camera given an interface orientation.
-  
-  @discussion The view matrix can be used to transform geometry into camera space for a given orientation
-- @param orientation The interface orientation that will be used to render the camera's view.
-+ @param orientation The interface orientation that will be used to render the camera’s view.
-  */
- - (matrix_float4x4)viewMatrixForOrientation:(UIInterfaceOrientation)orientation;
- 
-@@ -132,4 +142,10 @@
- 
- @end
+
  
 +@interface ARCamera (Deprecated)
 +
@@ -261,56 +170,9 @@ diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.p
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARError.h /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARError.h
---- /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARError.h	2017-07-14 19:46:37.000000000 -0400
-+++ /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARError.h	2017-07-28 04:10:40.000000000 -0400
-@@ -14,7 +14,7 @@
- 
- API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(macos, watchos, tvos)
- typedef NS_ERROR_ENUM(ARErrorDomain, ARErrorCode) {
--    /** Unsupported session configuration. */
-+    /** Unsupported configuration. */
-     ARErrorCodeUnsupportedConfiguration   = 100,
-     
-     /** A sensor required to run the session is not available. */
 diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARFrame.h /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARFrame.h
 --- /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARFrame.h	2017-07-14 19:46:37.000000000 -0400
 +++ /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARFrame.h	2017-07-28 04:10:41.000000000 -0400
-@@ -31,13 +31,13 @@
- @property (nonatomic, readonly) NSTimeInterval timestamp;
- 
- /**
-- The frame's captured image.
-+ The frame’s captured image.
-  */
- @property (nonatomic, readonly) CVPixelBufferRef capturedImage;
- 
- /**
-- The camera used to capture the frame's image.
-- @discussion The camera provides the device's position and orientation as well as camera parameters.
-+ The camera used to capture the frame’s image.
-+ @discussion The camera provides the device’s position and orientation as well as camera parameters.
-  */
- @property (nonatomic, copy, readonly) ARCamera *camera;
- 
-@@ -53,7 +53,7 @@
- @property (nonatomic, strong, nullable, readonly) ARLightEstimate *lightEstimate;
- 
- /**
-- Feature points in the scene with respect to the frame's origin.
-+ Feature points in the scene with respect to the frame’s origin.
-  @discussion The feature points are only provided for configurations using world tracking.
-  */
- @property (nonatomic, strong, nullable, readonly) ARPointCloud *rawFeaturePoints;
-@@ -61,7 +61,7 @@
- /**
-  Searches the frame for objects corresponding to a point in the captured image.
-  
-- @discussion A 2D point in the captured image's coordinate space can refer to any point along a line segment
-+ @discussion A 2D point in the captured image’s coordinate space can refer to any point along a line segment
-  in the 3D coordinate space. Hit-testing is the process of finding objects in the world located along this line segment.
-  @param point A point in the image-space coordinate system of the captured image.
-  Values should range from (0,0) - upper left corner to (1,1) - lower right corner.
 @@ -74,12 +74,12 @@
   Returns a display transform for the provided viewport size and orientation.
   
@@ -408,72 +270,6 @@ diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.p
  
  @end
  
-diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSCNView.h /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSCNView.h
---- /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSCNView.h	2017-07-14 19:46:38.000000000 -0400
-+++ /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSCNView.h	2017-07-28 04:10:41.000000000 -0400
-@@ -38,7 +38,7 @@
- @property(nonatomic, strong) SCNScene *scene;
- 
- /**
-- Determines whether the view will update the scene's lighting.
-+ Determines whether the view will update the scene’s lighting.
-  
-  @discussion When set, the view will automatically create and update lighting for 
-  light estimates the session provides. Defaults to YES.
-@@ -47,7 +47,7 @@
- 
- /**
-  Searches the scene hierarchy for an anchor associated with the provided node.
-- @param node A node in the view's scene.
-+ @param node A node in the view’s scene.
-  */
- - (nullable ARAnchor *)anchorForNode:(SCNNode *)node;
- 
-@@ -60,9 +60,9 @@
- /**
-  Searches the current frame for objects corresponding to a point in the view.
-  
-- @discussion A 2D point in the view's coordinate space can refer to any point along a line segment
-+ @discussion A 2D point in the view’s coordinate space can refer to any point along a line segment
-  in the 3D coordinate space. Hit-testing is the process of finding objects in the world located along this line segment.
-- @param point A point in the view's coordinate system.
-+ @param point A point in the view’s coordinate system.
-  @param types The types of results to search for.
-  @return An array of all hit-test results sorted from nearest to farthest.
-  */
-diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSKView.h /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSKView.h
---- /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSKView.h	2017-07-14 19:46:38.000000000 -0400
-+++ /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSKView.h	2017-07-28 04:10:41.000000000 -0400
-@@ -82,7 +82,7 @@
- @interface ARSKView : SKView
- 
- /**
-- Specifies the view's delegate.
-+ Specifies the view’s delegate.
-  */
- @property (nonatomic, weak, nullable) NSObject <ARSKViewDelegate> *delegate;
- 
-@@ -93,7 +93,7 @@
- 
- /**
-  Searches the scene hierarchy for an anchor associated with the provided node.
-- @param node A node in the view's scene.
-+ @param node A node in the view’s scene.
-  */
- - (nullable ARAnchor *)anchorForNode:(SKNode *)node;
- 
-@@ -106,9 +106,9 @@
- /**
-  Searches the current frame for objects corresponding to a point in the view.
-  
-- @discussion A 2D point in the view's coordinate space can refer to any point along a line segment
-+ @discussion A 2D point in the view’s coordinate space can refer to any point along a line segment
-  in the 3D coordinate space. Hit-testing is the process of finding objects in the world located along this line segment.
-- @param point A point in the view's coordinate system.
-+ @param point A point in the view’s coordinate system.
-  @param types The types of results to search for.
-  @return An array of all hit-test results sorted from nearest to farthest.
-  */
 diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSession.h /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSession.h
 --- /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSession.h	2017-07-14 19:46:38.000000000 -0400
 +++ /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSession.h	2017-07-28 04:10:41.000000000 -0400
@@ -517,15 +313,6 @@ diff -ruN /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.p
  
  /**
   Pauses the session.
-@@ -117,7 +117,7 @@
- - (void)session:(ARSession *)session didFailWithError:(NSError *)error;
- 
- /**
-- This is called when the camera's tracking state has changed.
-+ This is called when the camera’s tracking state has changed.
-  
-  @param session The session being run.
-  @param camera The camera that changed tracking states.
 @@ -146,6 +146,14 @@
   */
  - (void)sessionInterruptionEnded:(ARSession *)session;
