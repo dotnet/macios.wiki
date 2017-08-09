@@ -1,6 +1,6 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.Mac
-version:3.99.2
+version:3.99.3
 releasedate:2017-07-26
 
 <div class="note">
@@ -42,10 +42,40 @@ You can track the latest status of our API work on the [wiki](https://github.com
 
 ### Xamarin.Mac 3.99.3
 
-This fourth preview is based on beta 4.
+This fourth preview is based on beta 5. 
+It adds new API for MediaPlayer and PDFKit and updates existing frameworks to beta 5 (unless noted below).
+
 Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
 
+* AudioToolbox
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreBluetooth
+* CoreData _up to beta 4_
+* CoreFoundation
+* CoreGraphics
+* CoreImage _partially bound_
+* CoreMedia
+* CoreText
+* CoreVideo
+* ExternalAccessory
+* Foundation _partially bound_
+* GamePlayKit
+* Intents
+* IOSurface
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* SceneKit
+* Security
+* VideoToolbox
 
+#### API diff
+
+The following [document](/releases/mac/xamarin.mac_3/api_changes/mac_3.4_to_3.99.3.html) contains a complete list of the API changes since the 3.4 release.
 
 ### Xamarin.Mac 3.99.2
 
