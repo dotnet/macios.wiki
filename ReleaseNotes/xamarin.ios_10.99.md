@@ -1,6 +1,6 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:10.99.1
+version:10.99.3
 releasedate:2017-07-26
 
 <div class="note">
@@ -70,12 +70,56 @@ You can track the latest status of our API work on the [wiki](https://github.com
 
 ### Xamarin.iOS 10.99.3
 
-** edit here, not past releases text **
+This fourth preview is based on beta 5. 
+It adds new API for MediaPlayer, PDFKit and WatchKit and updates existing frameworks to beta 5 (unless noted below).
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+* AudioToolbox
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreBluetooth
+* CoreData _up to beta 4_
+* CoreFoundation
+* CoreGraphics
+* CoreImage _partially bound_
+* CoreMedia
+* CoreText
+* CoreVideo
+* ExternalAccessory
+* Foundation _partially bound_
+* GamePlayKit
+* HealthKit
+* HomeKit _up to beta 4_
+* Intents
+* IntentsUI
+* IOSurface
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* PassKit
+* ReplayKit
+* SceneKit
+* Security
+* UIKit _partially bound_
+* VideoSubscriberAccount
+* VideoToolbox
+
+#### API diff
+
+The following documents contains a complete list of the API changes since the 10.12 release:
+
+* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.3);
+* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.3);
+* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.3)
 
 
 ### Xamarin.iOS 10.99.2
 
 This third preview is based on beta 4.
+It adds new API for ImageIO, QuartzCore (CoreAnimation)m QuickLook, SafariServices and StoreKit.
 Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
 
 * AudioToolbox
@@ -95,6 +139,7 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 * HealthKit
 * Intents
 * IntentsUI
+* IOSurface
 * MediaPlayer
 * Metal
 * MetalKit
@@ -110,6 +155,14 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 * VideoSubscriberAccount
 * VideoToolbox
 * WatchKit
+
+#### API diff
+
+The following documents contains a complete list of the API changes since the 10.12 release:
+
+* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.2);
+* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.2);
+* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.2)
 
 
 ### Xamarin.iOS 10.99.1
