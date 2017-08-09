@@ -119,7 +119,7 @@ The following documents contains a complete list of the API changes since the 10
 ### Xamarin.iOS 10.99.2
 
 This third preview is based on beta 4.
-It adds new API for ImageIO, QuartzCore (CoreAnimation)m QuickLook, SafariServices and StoreKit.
+It adds new API for ImageIO, QuartzCore (CoreAnimation), QuickLook, SafariServices and StoreKit.
 Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
 
 * AudioToolbox
