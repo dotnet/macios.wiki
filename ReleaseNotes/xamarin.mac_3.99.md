@@ -1,11 +1,10 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.Mac
-version:3.99.1
+version:3.99.2
 releasedate:2017-07-26
 
 <div class="note">
-	<b>Xcode9 Daily Builds</b>
-	This version of Xamarin.Mac will ship as part of Xamarin **xcode9** releases.
+	<b>Xcode9 based preview</b>
 </div>
 
 Requirements
@@ -17,7 +16,8 @@ Requirements
 Important Issues
 ==============
 
-- Xamarin.Mac 32-bit applications (Unified or Classic) will crash on 10.13b3. This is due to a bug in the GeoServices private framework and is [filed](http://www.openradar.me/radar?id=6183645291216896).
+- Xamarin.Mac applications using the static registrar will fail to compile with Xcode 9 beta 4 due to a [broken AVFoundation header](http://www.openradar.me/radar?id=5033378961162240). This is default setting for Release builds. Passing --registrar:dynamic via "Additional MMP arguments" is the workaround until Apple fixes the header.
+- Xamarin.Mac 32-bit applications (Unified or Classic) will crash on 10.13 beta 3. This is due to a bug in the GeoServices private framework and is [filed](http://www.openradar.me/radar?id=6183645291216896). This is fixed in 10.13 beta 4.
 
 What's New
 ==========
@@ -32,12 +32,60 @@ The following new frameworks were added in macOS 10.13:
 - CoreML.framework (Machine Learning)
 
 
+### Xamarin.mac 3.99.x (continuous builds)
+
+All of our builds are also available for [download](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9/) directly. A bit of warning, they come from our build bots and receive **no** QA. Verified builds will be made available as web preview during summer.
+
+Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce the **API diff** for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
+
+You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
+
+### Xamarin.Mac 3.99.3
+
+This fourth preview is based on beta 4.
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+
+
 ### Xamarin.Mac 3.99.2
 
-** edit here, not past releases text **
+This third preview is based on beta 4.
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
 
+* AppKit
+* AudioToolbox
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreBluetooth
+* CoreFoundation
+* CoreGraphics
+* CoreImage
+* CoreMedia
+* CoreText
+* CoreVideo
+* ExternalAccessory
+* Foundation _partially bound_
+* GamePlayKit
+* Intents
+* MediaPlayer
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* PDFKit
+* SceneKit
+* Security
+* VideoToolbox
+
+#### API diff
+
+The following [document](/releases/mac/xamarin.mac_3/api_changes/mac_3.4_to_3.99.2.html) contains a complete list of the API changes since the 3.4 release.
 
 ### Xamarin.Mac 3.99.1
+
+This second preview is based on beta 4.
 
 Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
 
@@ -71,6 +119,10 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 * Security
 * VideoToolbox
 
+#### API diff
+
+The following [document](/releases/mac/xamarin.mac_3/api_changes/mac_3.4_to_3.99.1.html) contains a complete list of the API changes since the 3.4 release.
+
 
 ### Xamarin.Mac 3.99.0
 
@@ -84,12 +136,6 @@ This first preview includes the new API for the following frameworks:
 - CoreLocation updated to beta 3
 - Social updated to beta 3
 
-### Xamarin.mac 3.99.x (continuous builds)
-
-All of our builds are also available for [download](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9/) directly. A bit of warning, they come from our build bots and receive **no** QA. Verified builds will be made available as web preview during summer.
-
-You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
-
 #### API diff
 
-This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
+The following [document](/releases/mac/xamarin.mac_3/api_changes/mac_3.4_to_3.99.html) contains a complete list of the API changes since the 3.4 release.
