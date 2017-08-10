@@ -1,18 +1,18 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:10.99.3
-releasedate:2017-07-26
+releasedate:2017-08-11
 
 <div class="note">
 	<b>Xcode9 based preview</b>
-	This version of Xamarin.iOS will ship as part of Xamarin **xcode9** releases.
+	This version of Xamarin.iOS will ship as part of Xamarin <b>xcode9</b> releases.
 </div>
 
 Requirements
 ============
 
-- The latest features and API requires Xcode 9.0 beta 4 and the bundled iOS, tvOS and watchOS SDKs;
-- Apple Xcode 9.0 requires a Mac running OSX 10.12 (Sierra) or newer;
+- The latest features and API requires Xcode 9.0 beta 5 and the bundled iOS, tvOS and watchOS SDKs;
+- Apple Xcode 9.0 requires a Mac running macOS 10.12 (Sierra) or newer;
 
 What's New
 ==========
@@ -109,9 +109,9 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 
 #### API diff
 
-The following documents contains a complete list of the API changes since the 10.12 release:
+The following documents contains a complete list of the API changes since our last (10.10) release:
 
-* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.3);
+* [iOS](/releases/ios/api_changes/ios_10.10.0_to_10.99.3);
 * [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.3);
 * [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.3)
 
@@ -158,11 +158,11 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 
 #### API diff
 
-The following documents contains a complete list of the API changes since the 10.12 release:
+The following documents contains a complete list of the API changes since our last (10.10) release:
 
-* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.2);
-* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.2);
-* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.2)
+* [iOS](/releases/ios/api_changes/ios_10.10.0_to_10.99.2);
+* [tvOS](/releases/ios/api_changes/tvos_10.10.0_to_10.99.2);
+* [watchOS](/releases/ios/api_changes/watchos_10.10.0_to_10.99.2)
 
 
 ### Xamarin.iOS 10.99.1
@@ -215,9 +215,9 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 
 The following documents contains a complete list of the API changes since the 10.12 release:
 
-* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.1);
-* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.1);
-* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.1)
+* [iOS](/releases/ios/api_changes/ios_10.10.0_to_10.99.1);
+* [tvOS](/releases/ios/api_changes/tvos_10.10.0_to_10.99.1);
+* [watchOS](/releases/ios/api_changes/watchos_10.10.0_to_10.99.1)
 
 
 ### Xamarin.iOS 10.99.0
@@ -293,6 +293,6 @@ Other frameworks are in progress and might be partially available.
 
 The following documents contains a complete list of the API changes since the 10.12 release:
 
-* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.0);
-* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.0);
-* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.0)
+* [iOS](/releases/ios/api_changes/ios_10.10.0_to_10.99.0);
+* [tvOS](/releases/ios/api_changes/tvos_10.10.0_to_10.99.0);
+* [watchOS](/releases/ios/api_changes/watchos_10.10.0_to_10.99.0)
