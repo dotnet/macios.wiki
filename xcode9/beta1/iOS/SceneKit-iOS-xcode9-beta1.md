@@ -1,65 +1,6 @@
 #SceneKit.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/ModelIO.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/ModelIO.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/ModelIO.h	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/ModelIO.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  ModelIO.h
- //
--//  Copyright (c) 2015-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2015-2017 Apple Inc. All rights reserved.
- //
- 
- #import <ModelIO/ModelIO.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAction.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAction.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAction.h	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAction.h	2017-08-11 21:12:10.000000000 -0400
-@@ -12,16 +12,6 @@
- @class SCNAction;
- @class SCNAudioSource;
- 
--/*! @enum SCNActionTimingMode
-- @abstract The modes that an action can use to adjust the apparent timing of the action.
-- */
--typedef NS_ENUM(NSInteger, SCNActionTimingMode) {
--    SCNActionTimingModeLinear,
--    SCNActionTimingModeEaseIn,
--    SCNActionTimingModeEaseOut,
--    SCNActionTimingModeEaseInEaseOut
--} NS_ENUM_AVAILABLE(10_10, 8_0);
--
- /**
-  A custom timing function for SCNActions. Input time will be between 0.0 and 1.0
-  over the duration of the action. Return values must be 0.0-1.0 and increasing
-@@ -56,7 +46,7 @@
- - (void)runAction:(SCNAction *)action forKey:(nullable NSString *)key completionHandler:(nullable void (^)())block NS_AVAILABLE(10_10, 8_0);
- 
- /*!
-- @method hasActions
-+ @property hasActions
-  @abstract Returns a Boolean value that indicates whether the node is executing actions.
-  */
- @property(nonatomic, readonly) BOOL hasActions NS_AVAILABLE(10_10, 8_0);
-@@ -80,7 +70,7 @@
- - (void)removeAllActions NS_AVAILABLE(10_10, 8_0);
- 
- /*!
-- @method actionKeys
-+ @property actionKeys
-  @abstract Returns an array containing the keys of all actions currently attached to the receiver.
-  */
- @property(nonatomic, readonly) NSArray<NSString *> *actionKeys NS_AVAILABLE(10_10, 8_0);
-@@ -196,7 +186,7 @@
- 
- /** Creates an action that plays a sound
-  @param source The audio source to play (see SCNAudioSource.h)
-- @param waitForCompletion If YES, then the duration of this action is the same
-+ @param wait If YES, then the duration of this action is the same
-  as the length of the audio playback. If NO, the action is considered
-  to have completed immediately.*/
- + (SCNAction *)playAudioSource:(SCNAudioSource *)source waitForCompletion:(BOOL)wait NS_AVAILABLE(10_11, 9_0);
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAnimation.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h	2016-09-26 20:31:43.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAnimation.h	2017-08-11 21:12:10.000000000 -0400
@@ -72,10 +13,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  //
  
  #import <QuartzCore/QuartzCore.h>
- 
--NS_ASSUME_NONNULL_BEGIN
-+@class SCNAnimation, SCNAnimationEvent, SCNAnimationPlayer;
-+@protocol SCNAnimatable;
  
 -/*!
 - @typedef SCNAnimationEventBlock
@@ -3514,12 +3451,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +/*! @enum SCNActionTimingMode
 + @abstract The modes that an action can use to adjust the apparent timing of the action.
 + */
-+typedef NS_ENUM(NSInteger, SCNActionTimingMode) {
-+    SCNActionTimingModeLinear,
-+    SCNActionTimingModeEaseIn,
-+    SCNActionTimingModeEaseOut,
-+    SCNActionTimingModeEaseInEaseOut
-+} API_AVAILABLE(macosx(10.10), ios(8.0));
 +
 +/*! @enum SCNColorComponent
 + @abstract Color components
