@@ -120,19 +120,5 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
  
  /* Return a new image by color matching from the colorSpace to the context's working space.
   * This method will return nil if the CGColorSpace is not kCGColorSpaceModelRGB. */
-@@ -352,11 +375,11 @@
-  * Modifying the contents of this pixelBuffer will cause the CIImage to render with undefined results. */
- @property (nonatomic, readonly, nullable) CVPixelBufferRef pixelBuffer NS_AVAILABLE(10_12, 10_0);
- 
--/* Returns a CGImageRef if the CIImage was created with [CIImage imageWithCGImage] or [CIImage imageWithURL] and no options.
-+/* Returns a CGImageRef if the CIImage was created with [CIImage imageWithCGImage] or [CIImage imageWithContentsOfURL] and no options.
-  * Otherwise this property will be nil and calling [CIContext createCGImage:fromRect:] is recommended. */
- @property (nonatomic, readonly, nullable) CGImageRef CGImage NS_AVAILABLE(10_12,10_0);
- 
--/* Returns a AVDepthData if the CIImage was created with [CIImage imageWithData] or [CIImage imageWithURL] and.
-+/* Returns a AVDepthData if the CIImage was created with [CIImage imageWithData] or [CIImage imageWithContentsOfURL] and.
-  * one the options kCIImageAuxiliaryDepth or kCIImageAuxiliaryDisparity. */
- @property (nonatomic, readonly, nullable) AVDepthData *depthData NS_AVAILABLE(10_13,11_0);
- 
 
 ```

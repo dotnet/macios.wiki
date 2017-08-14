@@ -5,15 +5,6 @@
 diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIContext.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIContext.h
 --- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIContext.h	2017-05-23 01:18:58.000000000 -0400
 +++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIContext.h	2017-06-11 01:43:55.000000000 -0400
-@@ -279,7 +279,7 @@
- 		format:(CIFormat)format
- 	colorSpace:(nullable CGColorSpaceRef)colorSpace;
- 
--#if !TARGET_OS_IPHONE
-+#if !TARGET_OS_SIMULATOR
- /* Render 'image' to the given IOSurface.
-  * The 'bounds' parameter has the following behavior:
-  *    The 'image' is rendered into 'surface' so that
 @@ -289,7 +289,7 @@
  - (void)render:(CIImage *)image
     toIOSurface:(IOSurfaceRef)surface
@@ -120,19 +111,6 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/AppleTVOS.
  
  /* Return a new image by color matching from the colorSpace to the context's working space.
   * This method will return nil if the CGColorSpace is not kCGColorSpaceModelRGB. */
-@@ -352,11 +375,11 @@
-  * Modifying the contents of this pixelBuffer will cause the CIImage to render with undefined results. */
- @property (nonatomic, readonly, nullable) CVPixelBufferRef pixelBuffer NS_AVAILABLE(10_12, 10_0);
- 
--/* Returns a CGImageRef if the CIImage was created with [CIImage imageWithCGImage] or [CIImage imageWithURL] and no options.
-+/* Returns a CGImageRef if the CIImage was created with [CIImage imageWithCGImage] or [CIImage imageWithContentsOfURL] and no options.
-  * Otherwise this property will be nil and calling [CIContext createCGImage:fromRect:] is recommended. */
- @property (nonatomic, readonly, nullable) CGImageRef CGImage NS_AVAILABLE(10_12,10_0);
- 
--/* Returns a AVDepthData if the CIImage was created with [CIImage imageWithData] or [CIImage imageWithURL] and.
-+/* Returns a AVDepthData if the CIImage was created with [CIImage imageWithData] or [CIImage imageWithContentsOfURL] and.
-  * one the options kCIImageAuxiliaryDepth or kCIImageAuxiliaryDisparity. */
- @property (nonatomic, readonly, nullable) AVDepthData *depthData NS_AVAILABLE(10_13,11_0);
  
 
 ```
