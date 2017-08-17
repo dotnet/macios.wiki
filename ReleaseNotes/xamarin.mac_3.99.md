@@ -10,7 +10,7 @@ releasedate:2017-07-26
 Requirements
 ============
 
-- The latest features and API requires Xcode 9.0 beta 4 and the bundled macOS SDKs;
+- The latest features and API requires Xcode 9.0 beta 5 and the bundled macOS SDKs;
 - Apple Xcode 9.0 requires a Mac running macOS 10.12 (Sierra) or newer;
 
 Important Issues
@@ -44,6 +44,30 @@ You can track the latest status of our API work on the [wiki](https://github.com
 
 This fifth preview is based on beta 5. 
 
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+* AudioToolbox
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreBluetooth
+* CoreFoundation
+* CoreGraphics
+* CoreImage _partially bound_
+* CoreMedia
+* CoreText
+* CoreVideo
+* ExternalAccessory
+* GamePlayKit
+* IOSurface
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* SceneKit _partially bound_
+* Security
+* VideoToolbox
 
 #### API diff
 
