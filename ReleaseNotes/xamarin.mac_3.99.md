@@ -40,6 +40,16 @@ Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builde
 
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
 
+### Xamarin.Mac 3.99.4
+
+This fifth preview is based on beta 5. 
+
+
+#### API diff
+
+The following [document](/releases/mac/xamarin.mac_3/api_changes/mac_3.6_to_3.99.html) contains a complete list of the API changes since the 3.6 release.
+
+
 ### Xamarin.Mac 3.99.3
 
 This fourth preview is based on beta 5. 
