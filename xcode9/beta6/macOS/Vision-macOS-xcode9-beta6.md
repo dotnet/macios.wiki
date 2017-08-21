@@ -2,24 +2,6 @@
 ## Sebastien
 
 ``` diff
-diff -ruN /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNCoreMLRequest.h /Applications/Xcode9-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNCoreMLRequest.h
---- /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNCoreMLRequest.h	2017-07-28 04:29:36.000000000 -0400
-+++ /Applications/Xcode9-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNCoreMLRequest.h	2017-08-14 19:44:25.000000000 -0400
-@@ -22,11 +22,11 @@
- - (instancetype) init  NS_UNAVAILABLE;
- 
- /*!
--	@brief Create a new request with a model.
-+	@brief Create a model container to be used with VNCoreMLRequest based on a Core ML model. This can fail if the model is not supported. Examples for a model that is not supported is a model that does not take an image as any of its inputs.
-  
--	@param asset		The MLModel from CoreML to be used.
-+	@param model	The MLModel from CoreML to be used.
- 	
--	@param	error	Returns the error code and description, if the model is not supported
-+	@param	error	Returns the error code and description, if the model is not supported.
-  */
- 
- + (nullable instancetype) modelForMLModel:(MLModel*)model error:(NSError**)error;
 diff -ruN /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNFaceLandmarks.h /Applications/Xcode9-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNFaceLandmarks.h
 --- /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNFaceLandmarks.h	2017-07-28 02:16:19.000000000 -0400
 +++ /Applications/Xcode9-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNFaceLandmarks.h	2017-08-08 21:44:54.000000000 -0400
@@ -42,18 +24,6 @@ diff -ruN /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.pla
  	@brief	Obtains the array of normalized landmark points.
   
  	@discussion	Provides the address of a buffer containing the array of CGPoints representing the landmark points.  This buffer is owned by the target object and is guaranteed to exist as long as the VNFaceLandmarkRegion2D does.
-diff -ruN /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRequest.h /Applications/Xcode9-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRequest.h
---- /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRequest.h	2017-07-28 00:47:39.000000000 -0400
-+++ /Applications/Xcode9-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRequest.h	2017-08-08 21:44:54.000000000 -0400
-@@ -91,7 +91,7 @@
- /*!
- 	@brief The region of the image in which the request will be performed.  The rectangle is normalized to the dimensions of the image being processed and has its origin specified relative to the image's lower-left corner.
- 	
--	@discussion The default value for this property is { { 0, 0 }, { 1, 1 } }.  Any attempt to set this property to a rectangle that is outside of the normalized coordinate space will be ignored, but zero-dimensioned rectangles will be accepted.
-+	@discussion The default value for this property is { { 0, 0 }, { 1, 1 } }.  Setting this property to a rectangle that is outside of the normalized coordinate space will be accepted but result in the request failing to be performed.
- */
- @property (readwrite, nonatomic, assign) CGRect regionOfInterest;
- 
 diff -ruN /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTargetedImageRequest.h /Applications/Xcode9-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTargetedImageRequest.h
 --- /Applications/Xcode9-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTargetedImageRequest.h	2017-07-27 22:44:13.000000000 -0400
 +++ /Applications/Xcode9-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTargetedImageRequest.h	2017-08-08 21:44:54.000000000 -0400
