@@ -73,26 +73,6 @@ diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.p
   */
  @property(nonatomic) BOOL automaticallyAdjustsZRange API_AVAILABLE(macos(10.9));
  
-diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h
---- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h	2017-06-10 20:51:30.000000000 -0400
-+++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h	2017-06-29 01:16:06.000000000 -0400
-@@ -83,14 +83,14 @@
- - (void)rollBy:(float)delta aroundScreenPoint:(CGPoint)point viewport:(CGSize)viewport;
- 
- // Zoom by moving the camera along the axis by a screen space point.
--- (void)dollyZoomBy:(float)delta onScreenPoint:(CGPoint)point viewport:(CGSize)viewport;
-+- (void)dollyBy:(float)delta onScreenPoint:(CGPoint)point viewport:(CGSize)viewport;
- 
- // Rotate the camera around the axis from the camera position to the target.
- // Delta is in degree.
- - (void)rollAroundTarget:(float)delta;
- 
- // Zoom by moving the camera along the axis from the camera position to the target.
--- (void)dollyZoomToTarget:(float)delta;
-+- (void)dollyToTarget:(float)delta;
- 
- // clear the camera roll if any
- - (void)clearRoll;
 diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h
 --- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h	2017-06-11 01:48:45.000000000 -0400
 +++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h	2017-06-29 01:16:07.000000000 -0400
@@ -149,22 +129,6 @@ diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.p
  
  /*!
   @method prepareObjects:withCompletionHandler:
-@@ -320,6 +320,15 @@
- - (void)renderer:(id <SCNSceneRenderer>)renderer didSimulatePhysicsAtTime:(NSTimeInterval)time API_AVAILABLE(macos(10.10));
- 
- /*!
-+ @method renderer:didApplyConstraintsAtTime:
-+ @abstract Invoked on the delegate once the scene renderer did apply the constraints.
-+ @param renderer The renderer that did render the scene.
-+ @param time The time at which the constraints were simulated.
-+ @discussion All modifications done within this method don't go through the transaction model, they are directly applied on the presentation tree.
-+ */
-+- (void)renderer:(id <SCNSceneRenderer>)renderer didApplyConstraintsAtTime:(NSTimeInterval)time API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
-+
-+/*!
-  @method renderer:willRenderScene:atTime:
-  @abstract Invoked on the delegate before the scene renderer renders the scene. At this point the openGL context and the destination framebuffer are bound.
-  @param renderer The renderer that will render the scene.
 diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h
 --- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h	2017-06-14 06:54:24.000000000 -0400
 +++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h	2017-06-29 03:07:25.000000000 -0400

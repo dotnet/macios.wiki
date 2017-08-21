@@ -224,57 +224,6 @@ diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.p
  
  /*!
   @method animationForKey:
-diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h
---- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h	2017-06-29 03:08:39.000000000 -0400
-+++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h	2017-07-14 19:26:22.000000000 -0400
-@@ -341,14 +341,14 @@
-  @abstract Determines the receiver's aperture. Animatable.
-  @discussion Defaults to 1/8.0.
-  */
--@property(nonatomic) CGFloat aperture  API_DEPRECATED("Use -[SCNCamera fStop] instead with fStop = sensorHeight / aperture.", macos(10.8, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
-+@property(nonatomic) CGFloat aperture API_DEPRECATED("Use -[SCNCamera fStop] instead with fStop = sensorHeight / aperture.", macos(10.8, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
- 
- /*!
-  @property focalSize
-  @abstract Determines the receiver's focal size. Animatable.
-  @discussion Determines the size of the area around focalDistance where the objects are in focus. Defaults to 0.
-  */
--@property(nonatomic) CGFloat focalSize API_DEPRECATED_WITH_REPLACEMENT("-focalDistance", macos(10.9, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
-+@property(nonatomic) CGFloat focalSize API_DEPRECATED_WITH_REPLACEMENT("-focusDistance", macos(10.9, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
- 
- /*!
-  @property focalDistance
-diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h
---- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h	2017-06-29 01:16:06.000000000 -0400
-+++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h	2017-07-13 20:49:44.000000000 -0400
-@@ -61,12 +61,23 @@
- // Returns YES if inertia is running.
- @property(nonatomic, readonly, getter = isInertiaRunning) BOOL inertiaRunning;
- 
--// Maximum vertical view angle in degree for Fly mode and Turntable.
--// A value of 0 indicates no angle locking. Default to 0.
-+// Minimum and maximum vertical view angles in degree for Fly mode and Turntable.
-+// The angle constraints is not enforced if both vertical angle properties values are set to 0.
-+// The angle constraints will not be enforced if the initial orientation is outside the given range.
-+// The minimum angle must be inferior to the maximum angle.
-+// Angles are in world space and between the range [-90, 90].
-+// Default value is 0.
-+// For example: set to minimum to 0 and maximum to 90 to only allow orbit around the top hemisphere.
-+@property(nonatomic, assign) float minimumVerticalAngle;
- @property(nonatomic, assign) float maximumVerticalAngle;
- 
--// Maximum horizontal view angle in degree for Fly mode and Turntable.
--// A value of 0 indicates no angle locking. Default to 0.
-+// Minimum and maximum horizontal view angles in degree for Fly mode and Turntable.
-+// The angle constraints is not enforced if both horizontal angle properties values are set to 0.
-+// The angle constraints will not be enforced if the initial orientation is outside the given range.
-+// The minimum angle must be inferior to the maximum angle.
-+// Angles are in world space and between the range [-180, 180].
-+// Default value is 0.
-+@property(nonatomic, assign) float minimumHorizontalAngle;
- @property(nonatomic, assign) float maximumHorizontalAngle;
- 
- // Translate the camera along the local X/Y/Z axis.
 diff -ruN /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h
 --- /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h	2017-06-29 21:31:35.000000000 -0400
 +++ /Applications/Xcode9-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h	2017-07-14 19:18:12.000000000 -0400

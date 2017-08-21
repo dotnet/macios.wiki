@@ -1,26 +1,6 @@
 #SceneKit.framework
 
 ``` diff
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h	2017-05-25 07:28:26.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h	2017-06-14 06:54:24.000000000 -0400
-@@ -327,14 +327,14 @@
-  @abstract Determines the receiver's field of view on the X axis (in degree). Animatable.
-  @discussion When both xFov and yFov are null an yFov of 60° is used. When both are set, the one that best fits the renderer's aspect ratio is used. When only one is set, it is used. Defaults to 0.
-  */
--@property(nonatomic) double xFov API_DEPRECATED("Use -[SCNCamera fov] or -[SCNCamera focalLength] instead", macos(10.8, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
-+@property(nonatomic) double xFov API_DEPRECATED("Use -[SCNCamera fieldOfView] or -[SCNCamera focalLength] instead", macos(10.8, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
- 
- /*!
-  @property yFov
-  @abstract Determines the receiver's field of view on the Y axis (in degree). Animatable.
-  @discussion When both xFov and yFov are null an yFov of 60° is used. When both are set, the one that best fits the renderer's aspect ratio is used. When only one is set, it is used. Defaults to 0.
-  */
--@property(nonatomic) double yFov API_DEPRECATED("Use -[SCNCamera fov] or -[SCNCamera focalLength] instead", macos(10.8, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
-+@property(nonatomic) double yFov API_DEPRECATED("Use -[SCNCamera fieldOfView] or -[SCNCamera focalLength] instead", macos(10.8, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
- 
- /*!
-  @property aperture
 diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h
 --- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h	2017-05-19 02:22:15.000000000 -0400
 +++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h	2017-06-12 18:12:46.000000000 -0400
@@ -233,75 +213,5 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
  
  /*! @protocol SCNSceneRenderer
      @abstract Protocol adopted by the various renderers (SCNView, SCNLayer, SCNRenderer)
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h	2017-05-30 23:13:12.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h	2017-06-12 18:12:46.000000000 -0400
-@@ -98,16 +98,16 @@
- 
- /*! 
-  @property cameraControlConfiguration
-- @abstract An object describing the current configuration of the event handler.
-- @discussion This object can be used to configure the event handler used when allowCameraControl is set to YES.
-+ @abstract An object describing the current configuration of the event handler which pilot the default camera controller.
-+ @discussion This object will be used to configure the event handler when allowCameraControl is set to YES.
-  */
- @property(nonatomic, readonly) id<SCNCameraControlConfiguration> cameraControlConfiguration API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
- 
- /*!
-  @property defaultCameraController
-- @abstract If allowCameraController is set to YES, returns the default SCNCameraController used to drive the current point of view otherwise returns nil.
-+ @abstract Returns the default SCNCameraController used to drive the current point of view when allowCameraController is set to YES.
-  */
--@property(nullable, nonatomic, readonly) SCNCameraController* defaultCameraController API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
-+@property(nonnull, nonatomic, readonly) SCNCameraController* defaultCameraController API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
- 
- /*!
-  @property snapshot
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.apinotes /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.apinotes
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.apinotes	2017-05-18 17:39:18.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.apinotes	2017-06-12 18:12:45.000000000 -0400
-@@ -1,6 +1,22 @@
- ---
- Name: SceneKit
- 
-+# Global functions
-+Functions:
-+# The below are inline functions that are irrelevant due to memberwise inits
-+- Name: SCNMatrix4ToMat4
-+  Availability: nonswift
-+- Name: SCNMatrix4FromMat4
-+  Availability: nonswift
-+- Name: SCNVector3ToFloat3
-+  Availability: nonswift
-+- Name: SCNVector3FromFloat3
-+  Availability: nonswift
-+- Name: SCNVector4ToFloat4
-+  Availability: nonswift
-+- Name: SCNVector4FromFloat4
-+  Availability: nonswift
-+
- Protocols:
- # The below are methods for which overlays provide better implementations
- - Name: SCNBoundingVolume
-@@ -343,6 +359,19 @@
- #
- SwiftVersions:
- - Version: 3.0
-+  Functions:
-+  - Name: SCNMatrix4ToMat4
-+    Availability: available
-+  - Name: SCNMatrix4FromMat4
-+    Availability: available
-+  - Name: SCNVector3ToFloat3
-+    Availability: available
-+  - Name: SCNVector3FromFloat3
-+    Availability: available
-+  - Name: SCNVector4ToFloat4
-+    Availability: available
-+  - Name: SCNVector4FromFloat4
-+    Availability: available
-   Classes:
-   - Name: SCNGeometry
-     Properties:
 
 ```
