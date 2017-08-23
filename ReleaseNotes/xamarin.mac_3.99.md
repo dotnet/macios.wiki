@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.Mac
-version:3.99.3
-releasedate:2017-07-26
+version:3.99.5
+releasedate:2017-08-23
 
 <div class="note">
 	<b>Xcode9 based preview</b>
@@ -39,6 +39,14 @@ All of our builds are also available for [download](https://jenkins.mono-project
 Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce the **API diff** for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
 
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
+
+### Xamarin.Mac 3.99.5
+
+This sixth preview is based on beta 6.
+
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+* LIST
 
 ### Xamarin.Mac 3.99.4
 
