@@ -46,7 +46,28 @@ This sixth preview is based on beta 6.
 
 Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
 
-* LIST
+* AudioToolbox
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreBluetooth
+* CoreFoundation
+* CoreGraphics
+* CoreImage _partially bound_
+* CoreMedia
+* CoreText
+* CoreVideo
+* ExternalAccessory
+* GamePlayKit
+* IOSurface
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* SceneKit _partially bound_
+* Security
+* VideoToolbox
 
 ### Xamarin.Mac 3.99.4
 
