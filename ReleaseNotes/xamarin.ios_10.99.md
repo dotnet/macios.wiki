@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:10.99.4
-releasedate:2017-08-15
+version:10.99.5
+releasedate:2017-08-23
 
 <div class="note">
 	<b>Xcode9 based preview</b>
@@ -11,14 +11,14 @@ releasedate:2017-08-15
 Requirements
 ============
 
-- The latest features and API requires Xcode 9.0 beta 5 and the bundled iOS, tvOS and watchOS SDKs;
+- The latest features and API requires Xcode 9.0 beta 6 and the bundled iOS, tvOS and watchOS SDKs;
 - Apple Xcode 9.0 requires a Mac running macOS 10.12 (Sierra) or newer;
 
 What's New
 ==========
 
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
-using the `xcode9` branch, and is based on our upcoming [Xamarin.iOS 10.12 release](https://developer.xamarin.com/releases/ios/xamarin.ios_10/xamarin.ios_10.12/).
+using the `xcode9` branch, and is based on our stable [Xamarin.iOS 10.12 release](https://developer.xamarin.com/releases/ios/xamarin.ios_10/xamarin.ios_10.12/) (SR2).
 
 ### iOS 11
 
@@ -66,6 +66,45 @@ All of our builds are also available for [download](https://jenkins.mono-project
 Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce the **API diff** for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
 
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
+
+
+### Xamarin.iOS 10.99.5
+
+This sixth preview is based on beta 6 (Xcode/SDK) and works with beta 7 devices.
+It adds new API for IntentsUI and VideoSubscriberAccount frameworks and updates existing frameworks to beta 6 SDK (unless noted below).
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreBluetooth
+* CoreFoundation
+* CoreGraphics
+* CoreImage _partially bound_
+* CoreMedia
+* CoreText
+* CoreVideo
+* GamePlayKit
+* HealthKit
+* IOSurface
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* SceneKit _partially bound_
+* Security
+* UIKit _partially bound_
+* VideoToolbox
+* Vision (up to beta 5)
+
+#### API diff
+
+The following documents contains a complete list of the API changes since our new (10.12) stable release:
+
+* [iOS](/releases/ios/api_changes/ios_10.10.0_to_10.99.5);
+* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.5);
+* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.5)
 
 
 ### Xamarin.iOS 10.99.4
