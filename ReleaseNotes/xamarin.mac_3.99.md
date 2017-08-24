@@ -69,6 +69,11 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 * Security
 * VideoToolbox
 
+#### API diff
+
+The following [document](/releases/mac/xamarin.mac_3/api_changes/mac_3.6_to_3.99.1.html) contains a complete list of the API changes since the 3.6 release.
+
+
 ### Xamarin.Mac 3.99.4
 
 This fifth preview is based on beta 5. 
