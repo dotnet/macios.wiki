@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.Mac
-version:3.99.5
-releasedate:2017-08-23
+version:3.99.6
+releasedate:2017-08-31
 
 <div class="note">
 	<b>Xcode9 based preview</b>
@@ -10,7 +10,7 @@ releasedate:2017-08-23
 Requirements
 ============
 
-- The latest features and API requires Xcode 9.0 beta 5 and the bundled macOS SDKs;
+- The latest features and API requires Xcode 9.0 beta 6 and the bundled macOS SDKs;
 - Apple Xcode 9.0 requires a Mac running macOS 10.12 (Sierra) or newer;
 
 Important Issues
@@ -32,13 +32,47 @@ The following new frameworks were added in macOS 10.13:
 - CoreML.framework (Machine Learning)
 
 
-### Xamarin.mac 3.99.x (continuous builds)
+### Xamarin.Mac 3.99.x (continuous builds)
 
 All of our builds are also available for [download](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9/) directly. A bit of warning, they come from our build bots and receive **no** QA. Verified builds will be made available as web preview during summer.
 
 Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce the **API diff** for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
 
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
+
+
+### Xamarin.Mac 3.99.6
+
+This seventh preview is based on beta 6. It includes new bindings for CoreBluetooth, which has been greatly updated to reach parity with iOS in macOS 10.13.
+
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+* AudioToolbox
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreFoundation
+* CoreGraphics
+* CoreImage _partially bound_
+* CoreMedia
+* CoreText
+* CoreVideo
+* ExternalAccessory
+* GamePlayKit
+* IOSurface
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* SceneKit _partially bound_
+* Security
+* VideoToolbox
+
+#### API diff
+
+The following [document](/releases/mac/xamarin.mac_3/api_changes/mac_3.6_to_3.99.6.html) contains a complete list of the API changes since the 3.6 release.
+
 
 ### Xamarin.Mac 3.99.5
 

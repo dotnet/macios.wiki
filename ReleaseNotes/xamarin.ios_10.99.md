@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:10.99.5
-releasedate:2017-08-23
+version:10.99.6
+releasedate:2017-08-31
 
 <div class="note">
 	<b>Xcode9 based preview</b>
@@ -54,6 +54,7 @@ The following new frameworks were added in watchOS 4:
 
 * CoreBluetooth.framework (new on watchOS)
 * CoreML.framework (Machine Learning)
+* CoreVideo.framework (new on watchOS)
 * Vision.framework
 
 Most other frameworks were also updated.
@@ -66,6 +67,43 @@ All of our builds are also available for [download](https://jenkins.mono-project
 Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce the **API diff** for every commit that is being built. Pick a build based on `xcode9` and look for the **API diff** link on the left column.
 
 You can track the latest status of our API work on the [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status).
+
+
+### Xamarin.iOS 10.99.6
+
+This seventh preview is based on beta 6 (Xcode/SDK) and works with beta 7 devices.
+It adds new API for CoreBluetooth and enables CoreVideo on watchOS.
+Bindings for the following frameworks are still in progress and not _yet_ updated with the latest beta changes.
+
+* AVFoundation
+* CloudKit
+* CoreAudio
+* CoreFoundation
+* CoreGraphics
+* CoreImage _partially bound_
+* CoreMedia
+* CoreText
+* CoreVideo _partially bound_
+* GamePlayKit
+* HealthKit
+* IOSurface
+* Metal
+* MetalKit
+* MetalPerformanceShaders
+* ModelIO
+* NetworkExtension
+* SceneKit _partially bound_
+* Security
+* UIKit _partially bound_
+* VideoToolbox
+
+#### API diff
+
+The following documents contains a complete list of the API changes since our new (10.12) stable release:
+
+* [iOS](/releases/ios/api_changes/ios_10.10.0_to_10.99.6);
+* [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.6);
+* [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.6)
 
 
 ### Xamarin.iOS 10.99.5
@@ -143,7 +181,7 @@ Bindings for the following frameworks are still in progress and not _yet_ update
 
 The following documents contains a complete list of the API changes since our new (10.12) stable release:
 
-* [iOS](/releases/ios/api_changes/ios_10.10.0_to_10.99.4);
+* [iOS](/releases/ios/api_changes/ios_10.12.0_to_10.99.4);
 * [tvOS](/releases/ios/api_changes/tvos_10.12.0_to_10.99.4);
 * [watchOS](/releases/ios/api_changes/watchos_10.12.0_to_10.99.4)
 
