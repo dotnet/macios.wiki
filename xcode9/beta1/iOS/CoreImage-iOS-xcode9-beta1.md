@@ -182,90 +182,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
                              arguments:(nullable NSArray<id> *)args;
  @end
  
-+
-+/* CIBlendKernel is a special type of color kernel that blends two images. 
-+ *
-+ * Blend kernel functions are declared akin to this example:
-+ *   kernel vec4 myBlendKernel (__sample fore, __sample back)
-+ *
-+ * A blend kernel function must have exactly two arguments of type __sample.
-+ * The first argument represents the value of the source pixel and the second 
-+ * represents that of the old destination. The vec4 returned by the kernel will 
-+ * be the new destination color.
-+ * The kernel should not call sample(), sampleCoord(), or samplerTransform().
-+ * The function must return a vec4 pixel color.
-+ */
-+NS_CLASS_AVAILABLE(10_13, 11_0)
-+@interface CIBlendKernel : CIColorKernel
-+{
-+}
-+
-+/* The string argument should contain a program with one custom blend kernel. */
-++ (nullable instancetype)kernelWithString:(NSString *)string;
-+
-+/* Core Image builtin blend kernels */
-+
-+/* Component-wise operators */
-+
-+@property (class, strong, readonly) CIBlendKernel *componentAdd;
-+@property (class, strong, readonly) CIBlendKernel *componentMultiply;
-+@property (class, strong, readonly) CIBlendKernel *componentMin;
-+@property (class, strong, readonly) CIBlendKernel *componentMax;
-+
-+/* Porter Duff
-+ * http://dl.acm.org/citation.cfm?id=808606
-+ */
-+@property (class, strong, readonly) CIBlendKernel *clear;
-+@property (class, strong, readonly) CIBlendKernel *source;
-+@property (class, strong, readonly) CIBlendKernel *destination;
-+@property (class, strong, readonly) CIBlendKernel *sourceOver;
-+@property (class, strong, readonly) CIBlendKernel *destinationOver;
-+@property (class, strong, readonly) CIBlendKernel *sourceIn;
-+@property (class, strong, readonly) CIBlendKernel *destinationIn;
-+@property (class, strong, readonly) CIBlendKernel *sourceOut;
-+@property (class, strong, readonly) CIBlendKernel *destinationOut;
-+@property (class, strong, readonly) CIBlendKernel *sourceAtop;
-+@property (class, strong, readonly) CIBlendKernel *destinationAtop;
-+@property (class, strong, readonly) CIBlendKernel *exclusiveOr;
-+
-+/* PDF 1.7 blend modes
-+ * http://wwwimages.adobe.com/content/dam/Adobe/en/devnet/pdf/pdfs/PDF32000_2008.pdf
-+ */
-+
-+/* Standard separable blend modes */
-+@property (class, strong, readonly) CIBlendKernel *multiply;
-+@property (class, strong, readonly) CIBlendKernel *screen;
-+@property (class, strong, readonly) CIBlendKernel *overlay;
-+@property (class, strong, readonly) CIBlendKernel *darken;
-+@property (class, strong, readonly) CIBlendKernel *lighten;
-+@property (class, strong, readonly) CIBlendKernel *colorDodge;
-+@property (class, strong, readonly) CIBlendKernel *colorBurn;
-+@property (class, strong, readonly) CIBlendKernel *hardLight;
-+@property (class, strong, readonly) CIBlendKernel *softLight;
-+@property (class, strong, readonly) CIBlendKernel *difference;
-+@property (class, strong, readonly) CIBlendKernel *exclusion;
-+
-+/* Standard nonseparable blend modes */
-+@property (class, strong, readonly) CIBlendKernel *hue;
-+@property (class, strong, readonly) CIBlendKernel *saturation;
-+@property (class, strong, readonly) CIBlendKernel *color;
-+@property (class, strong, readonly) CIBlendKernel *luminosity;
-+
-+/* Additional blend modes */
-+@property (class, strong, readonly) CIBlendKernel *subtract;
-+@property (class, strong, readonly) CIBlendKernel *divide;
-+@property (class, strong, readonly) CIBlendKernel *linearBurn;
-+@property (class, strong, readonly) CIBlendKernel *linearDodge;
-+@property (class, strong, readonly) CIBlendKernel *vividLight;
-+@property (class, strong, readonly) CIBlendKernel *linearLight;
-+@property (class, strong, readonly) CIBlendKernel *pinLight;
-+@property (class, strong, readonly) CIBlendKernel *hardMix;
-+@property (class, strong, readonly) CIBlendKernel *darkerColor;
-+@property (class, strong, readonly) CIBlendKernel *lighterColor;
-+
-+@end
-+
- NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIKernelMetalLib.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIKernelMetalLib.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIKernelMetalLib.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIKernelMetalLib.h	2017-05-23 01:40:39.000000000 -0400
@@ -373,19 +289,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +namespace ci = coreimage;
 +
 +#endif /* __METAL_MACOS__ || __METAL_IOS__ */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRAWFilter.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRAWFilter.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRAWFilter.h	2017-02-17 19:13:08.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRAWFilter.h	2017-05-22 01:16:12.000000000 -0400
-@@ -104,6 +104,9 @@
- /** NSNumber (double) : The amount of noise reduction applied. Range is 0 to 1. */
- CORE_IMAGE_EXPORT NSString *const kCIInputNoiseReductionAmountKey NS_AVAILABLE(10_7, 10_0);
- 
-+/** NSNumber (double) : The amount of moire reduction applied. Range is 0 to 1. */
-+CORE_IMAGE_EXPORT NSString *const kCIInputMoireAmountKey NS_AVAILABLE(10_13, 11_0);
-+
- /** NSNumber (BOOL) : Determines if the default vendor lens correction be on. default = YES if raw image used for initialization contains lens distortion parameters. */
- CORE_IMAGE_EXPORT NSString *const kCIInputEnableVendorLensCorrectionKey NS_AVAILABLE(10_10, 10_0);
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRenderDestination.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRenderDestination.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRenderDestination.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRenderDestination.h	2017-05-23 01:18:58.000000000 -0400

@@ -102,23 +102,4 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
  - (instancetype)initWithIOSurface:(IOSurfaceRef)surface
                              plane:(size_t)plane
                             format:(CIFormat)format
-@@ -290,10 +307,16 @@
- /* A convenience method for applying a filter to an image.
-  * The method returns outputImage of the filter after setting the
-  * filter's inputImage to the method receiver and other parameters
-- * from from the key/value pairs of 'params'. */
-+ * from the key/value pairs of 'params'. */
- - (CIImage *)imageByApplyingFilter:(NSString *)filterName
-                withInputParameters:(nullable NSDictionary<NSString *,id> *)params NS_AVAILABLE(10_10, 8_0);
- 
-+/* A convenience method for applying a filter to an image.
-+ * The method returns outputImage of the filter after setting the
-+ * filter's inputImage to the method receiver and any other parameters
-+ * from the filter's defaults. */
-+- (CIImage *)imageByApplyingFilter:(NSString *)filterName NS_AVAILABLE(10_13, 11_0);
-+
- 
- /* Return a new image by color matching from the colorSpace to the context's working space.
-  * This method will return nil if the CGColorSpace is not kCGColorSpaceModelRGB. */
-
 ```
