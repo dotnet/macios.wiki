@@ -4,28 +4,6 @@
 diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h
 --- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h	2017-05-19 02:22:15.000000000 -0400
 +++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h	2017-06-12 18:12:46.000000000 -0400
-@@ -384,17 +384,20 @@
- @property(nonatomic, readonly) NSInteger bytesPerIndex;
- 
- /*!
-- @property pointSize, in local space.
-+ @property pointSize
-+ @abstract Specifies the size of the point in local space. Defaults to 1
-  */
- @property(nonatomic) CGFloat pointSize API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
- 
- /*!
-  @property minimumPointScreenSpaceRadius
-+ @abstract Specifies the minimum size in screen-space (in pixel). Defaults to 1
-  */
- @property(nonatomic) CGFloat minimumPointScreenSpaceRadius API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
- 
- /*!
-  @property maximumPointScreenSpaceRadius
-+ @abstract Specifies the maximum size in screen-space (in pixel). Defaults to 1
-  */
- @property(nonatomic) CGFloat maximumPointScreenSpaceRadius API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
- 
 @@ -419,6 +422,18 @@
  @interface SCNGeometryTessellator : NSObject <NSCopying, NSSecureCoding>
  
@@ -71,18 +49,6 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
   @property smoothingMode
   @abstract Defaults to SCNTessellationSmoothingModeNone.
   */
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h	2017-05-30 23:13:12.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h	2017-06-11 01:48:45.000000000 -0400
-@@ -43,7 +43,7 @@
- 
- /*! 
-  @property contents
-- @abstract Specifies the receiver's contents. This can be a color (NSColor, UIColor, CGColorRef), an image (NSImage, UIImage, CGImageRef), a layer (CALayer), a path (NSString or NSURL), a SpriteKit scene (SKScene), a texture (SKTexture, id<MTLTexture> or GLKTextureInfo), or a floating value between 0 and 1 (NSNumber) for metalness and roughness properties. In macOS 10.13, iOS 11.0, tvOS 11.0 and watchOS 4.0 AVCaptureDevice and AVPlayer are also supported. Animatable when set to a color.
-+ @abstract Specifies the receiver's contents. This can be a color (NSColor, UIColor, CGColorRef), an image (NSImage, UIImage, CGImageRef), a layer (CALayer), a path (NSString or NSURL), a SpriteKit scene (SKScene), a texture (SKTexture, id<MTLTexture> or GLKTextureInfo), or a floating value between 0 and 1 (NSNumber) for metalness and roughness properties. AVCaptureDevice is supported on iOS 11.0 and AVPlayer is supported on macOS 10.13, iOS 11.0 and tvOS11.0. Animatable when set to a color.
-  @discussion Setting the contents to an instance of SKTexture will automatically update the wrapS, wrapT, contentsTransform, minification, magnification and mip filters according to the SKTexture settings.
-              When a cube map is expected (e.g. SCNMaterial.reflective, SCNScene.background, SCNScene.lightingEnvironment) you can use
-                1. A horizontal strip image                          where `6 * image.height ==     image.width`
 diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h
 --- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h	2017-05-30 23:11:55.000000000 -0400
 +++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h	2017-06-12 18:12:46.000000000 -0400
@@ -161,57 +127,5 @@ diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.p
  @interface SCNNode (SIMD)
  
  /*!
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h	2017-05-25 07:28:26.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h	2017-06-11 02:40:39.000000000 -0400
-@@ -281,10 +281,10 @@
- // Specifies the life span variation of particles. Animatable.
- @property(nonatomic) CGFloat particleLifeSpanVariation;
- 
--// Specifies an optional system to spawn new particles when a particle die
-+// Specifies an optional system to spawn new particles when a particle dies
- @property(nonatomic, retain, nullable) SCNParticleSystem *systemSpawnedOnDying;
- 
--// Specifies an optional system to spawn new particles when a particle die
-+// Specifies an optional system to spawn new particles when a particle dies
- @property(nonatomic, retain, nullable) SCNParticleSystem *systemSpawnedOnCollision;
- 
- // Specifies an optional system to spawn new particles when a particle is alive
-diff -ruN /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h
---- /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h	2017-05-30 23:13:12.000000000 -0400
-+++ /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h	2017-06-12 18:12:45.000000000 -0400
-@@ -46,19 +46,19 @@
-  @abstract Debug options.
-  */
- typedef NS_OPTIONS(NSUInteger, SCNDebugOptions) {
--    SCNDebugOptionNone                                                                                = 0,
--    SCNDebugOptionShowPhysicsShapes                                                                   = 1 << 0, //show physics shape
--    SCNDebugOptionShowBoundingBoxes                                                                   = 1 << 1, //show object bounding boxes
--    SCNDebugOptionShowLightInfluences                                                                 = 1 << 2, //show objects's light influences
--    SCNDebugOptionShowLightExtents                                                                    = 1 << 3, //show light extents
--    SCNDebugOptionShowPhysicsFields                                                                   = 1 << 4, //show SCNPhysicsFields forces and extents
--    SCNDebugOptionShowWireframe                                                                       = 1 << 5, //show wireframe on top of objects
--    SCNDebugOptionRenderAsWireframe API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 6, //render objects as wireframe
--    SCNDebugOptionShowSkeletons     API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 7, //show skinning bones
--    SCNDebugOptionShowCreases       API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 8, //show subdivision creases
--    SCNDebugOptionShowConstraints   API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 9,  //show slider constraint
--    SCNDebugOptionShowCameras       API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 10  //show cameras
--} API_AVAILABLE(macosx(10.11), ios(9.0));
-+    SCNDebugOptionNone                                                                               = 0,
-+    SCNDebugOptionShowPhysicsShapes                                                                  = 1 << 0, //show physics shape
-+    SCNDebugOptionShowBoundingBoxes                                                                  = 1 << 1, //show object bounding boxes
-+    SCNDebugOptionShowLightInfluences                                                                = 1 << 2, //show objects's light influences
-+    SCNDebugOptionShowLightExtents                                                                   = 1 << 3, //show light extents
-+    SCNDebugOptionShowPhysicsFields                                                                  = 1 << 4, //show SCNPhysicsFields forces and extents
-+    SCNDebugOptionShowWireframe                                                                      = 1 << 5, //show wireframe on top of objects
-+    SCNDebugOptionRenderAsWireframe API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 6, //render objects as wireframe
-+    SCNDebugOptionShowSkeletons     API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 7, //show skinning bones
-+    SCNDebugOptionShowCreases       API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 8, //show subdivision creases
-+    SCNDebugOptionShowConstraints   API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 9,  //show slider constraint
-+    SCNDebugOptionShowCameras       API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 10  //show cameras
-+} API_AVAILABLE(macos(10.11), ios(9.0));
- 
- /*! @protocol SCNSceneRenderer
-     @abstract Protocol adopted by the various renderers (SCNView, SCNLayer, SCNRenderer)
 
 ```

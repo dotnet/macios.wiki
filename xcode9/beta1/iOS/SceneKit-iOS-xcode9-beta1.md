@@ -4,7 +4,7 @@
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAnimation.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h	2016-09-26 20:31:43.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAnimation.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,51 +1,57 @@
+@@ -1,30 +1,37 @@
  //
  //  SCNAnimation.h
  //
@@ -32,34 +32,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 -@interface SCNAnimationEvent : NSObject
 +NS_ASSUME_NONNULL_BEGIN
  
--/*!
-- @method animationEventWithKeyTime:block:
-- @abstract Returns an animation event instance
-- @param time The relative time to trigger the event.
-- @param eventBlock The block to call when the event is triggered.
-- @discussion "time" is relative to animation duration and therefor it has to be a value in the range [0,1].
-- */
--+ (instancetype)animationEventWithKeyTime:(CGFloat)time block:(SCNAnimationEventBlock)eventBlock;
-+typedef void (^SCNAnimationDidStartBlock)(SCNAnimation *animation, id <SCNAnimatable> receiver);
-+typedef void (^SCNAnimationDidStopBlock)(SCNAnimation *animation, id <SCNAnimatable> receiver, BOOL completed);
  
-+API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0))
-+@interface SCNTimingFunction : NSObject <NSSecureCoding>
-++ (SCNTimingFunction *)functionWithTimingMode:(SCNActionTimingMode)timingMode;
-++ (SCNTimingFunction *)functionWithCAMediaTimingFunction:(CAMediaTimingFunction *)caTimingFunction;
- @end
- 
- /*!
-  @protocol SCNAnimatable
-  @abstract The SCNAnimatable protocol defines an animatable property. Objects that implement this protocol can be animated through these methods.
--*/
-+ */
- @protocol SCNAnimatable <NSObject>
- 
- /*!
-  @method addAnimation:forKey:
-- @abstract Add an animation.
-+ @abstract Adds and runs an animation
   @param animation Added animation.
   @param key May be any string such that only one animation per unique key is added per animatable object.
 + @discussion Only SCNAnimation (preferred), CABasicAnimation, CAKeyframeAnimation and CAAnimationGroup are supported.
@@ -82,7 +55,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  /*!
   @method removeAllAnimations
-@@ -61,91 +67,348 @@
+@@ -61,32 +67,66 @@
  - (void)removeAnimationForKey:(NSString *)key;
  
  /*!
@@ -153,374 +126,12 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 + */
 +- (void)setSpeed:(CGFloat)speed forAnimationKey:(NSString *)key API_DEPRECATED("Use -[SCNAnimationPlayer setSpeed:] instead", macosx(10.12, 10.13), ios(10.0, 11.0), tvos(10.0, 11.0), watchos(3.0, 4.0));
  
- /*!
-  @method isAnimationForKeyPaused:
-  @abstract Returns whether the animation for the specified identifier is paused.
-  @param key The identifier for the animation to query.
-  */
--- (BOOL)isAnimationForKeyPaused:(NSString *)key API_AVAILABLE(macosx(10.9));
-+- (BOOL)isAnimationForKeyPaused:(NSString *)key API_DEPRECATED("Use -[SCNAnimationPlayer paused] instead", macosx(10.9, 10.13), ios(8.0, 11.0), tvos(9.0, 11.0), watchos(3.0, 4.0));
-+
-+@end
-+
-+
-+
-+/**
-+ SCNAnimation represents an animation that targets a specific key path.
-+ */
-+API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0))
-+@interface SCNAnimation : NSObject  <SCNAnimation, NSCopying, NSSecureCoding>
-+
- 
- /*!
-- @method removeAnimationForKey:fadeOutDuration:
-- @abstract Smoothly remove the animation with the given identifier.
-- @param key The identifier for the animation to remove.
-- @param duration The fade out duration used to remove the animation.
-+ Initializers
-+ */
-+
-+/**
-+ Loads and returns an animation loaded from the specified URL.
-+ 
-+ @param animationUrl The url to load.
-  */
--- (void)removeAnimationForKey:(NSString *)key fadeOutDuration:(CGFloat)duration API_AVAILABLE(macosx(10.10));
-++ (SCNAnimation *)animationWithContentsOfURL:(NSURL *)animationUrl;
-+
-+/**
-+ Loads and returns the animation with the specified name in the current application bundle.
-+
-+ @param animationName The name of the animation to load.
-+ */
-++ (SCNAnimation *)animationNamed:(NSString *)animationName;
-+
-+// bridge with Core Animation
-+/**
-+ Returns a SCNAnimation initialized from a CAAnimation.
-+
-+ @param caAnimation The CAAnimation to initialize from.
-+ @discussion Only CABasicAnimation, CAKeyframeAnimation and CAAnimationGroup are currently supported.
-+ */
-++ (SCNAnimation *)animationWithCAAnimation:(CAAnimation *)caAnimation;
-+
-+
- 
- /*!
-- @method setSpeed:forAnimationKey:
-- @abstract Update the animation speed of the animation with the given identifier.
-- @param speed The new speed of the animation.
-- @param key The identifier for the animation to update.
-+ Basic properties
-  */
--- (void)setSpeed:(CGFloat)speed forAnimationKey:(NSString *)key API_AVAILABLE(macosx(10.12), ios(10.0), tvos(10.0));
- 
--@end
-+/**
-+ The duration of the animation in seconds. Defaults to 0.
-+ */
-+@property (nonatomic) NSTimeInterval duration;
-+
-+/**
-+ The key-path describing the property to be animated for single-property animations, nil for animations targetting multiple nodes. defaults to nil.
-+ */
-+@property (nonatomic, copy, nullable) NSString *keyPath;
-+
-+/**
-+ A timing function defining the pacing of the animation. Defaults to nil indicating linear pacing.
-+ */
-+@property (nonatomic, retain) SCNTimingFunction *timingFunction;
-+
-+
- 
- /*!
-- @category CAAnimation (CAAnimation)
-- @abstract Extends the CAAnimation class for SceneKit explicit animations.
-+ Blending
-+ */
-+
-+/**
-+ Determines the receiver's blend-in duration.
-+ @discussion When the blendInDuration is greater than zero, the effect of the animation progressively increase from 0% to 100% during the specified duration.
-+ */
-+@property (nonatomic) NSTimeInterval blendInDuration;
-+
-+/**
-+ Determines the receiver's blend-out duration.
-+ @discussion When the blendOutDuration is greater than zero, the effect of the animation progressively decrease from 100% to 0% at the end of the animation duration.
-  */
--@interface CAAnimation (SceneKitAdditions)
-+@property (nonatomic) NSTimeInterval blendOutDuration;
-+
-+
- 
- /*!
-- @property usesSceneTimeBase
-- @abstract Determines whether the receiver is evaluated using the scene time or the system time. Defaults to NO.
-+ Animation behaviors
-+ */
-+
-+/**
-+ When true, the animation is removed from the render tree once its active duration has passed. Defaults to YES. 
-+ */
-+@property (nonatomic, getter=isRemovedOnCompletion) BOOL removedOnCompletion;
-+
-+/**
-+ When true, the animation is applied to the model tree once its active duration has passed. Defaults to NO.
-+ */
-+@property (nonatomic, getter=isAppliedOnCompletion) BOOL appliedOnCompletion;
-+
-+
-+
-+/*!
-+ Repeat
-+ */
-+
-+/**
-+ The repeat count of the object. May be fractional. Defaults to 0.
-+ */
-+@property (nonatomic) CGFloat repeatCount;
-+/**
-+ When true, the object plays backwards after playing forwards. Defaults to NO.
-+ */
-+@property (nonatomic) BOOL  autoreverses;
-+
-+
-+
-+/*!
-+ Delay and offset
-+ */
-+
-+/**
-+ The relative delay to start the animation, in relation to its parent animation if applicable. Defaults to 0.
-+ @discussion This property is bridged with CoreAnimations's beginTime. However, for top level animations, startDelay relative to the current time (unlike CAAnimation's beginTime that is absolute). So if a CAAnimation has a non-zero beginTime, startDelay is initialized as caAnimation.beginTime - CACurrentMediaTime().
-+ */
-+@property (nonatomic) NSTimeInterval startDelay;
-+
-+/**
-+ Additional offset in active local time. i.e. to convert from parent
-+ time tp to active local time t: t = (tp - begin) * speed + offset.
-+ Defaults to 0.
-+ */
-+@property (nonatomic) NSTimeInterval timeOffset;
-+
-+
-+
-+/*!
-+ Fill mode
-+ */
-+
-+/**
-+ When true, the animation remains active after its active duration and evaluates to its end value. Defaults to NO.
-+ */
-+@property (nonatomic) BOOL fillsForward;
-+
-+/**
-+ When true, the animation is active before its active duration and evaluates to its start value. Defaults to NO.
-+ */
-+@property (nonatomic) BOOL fillsBackward;
-+
-+/**
-+ Determines whether the receiver is evaluated using the scene time or the system time. Defaults to NO.
-  @discussion A scene-time based animation is evaluated using the "sceneTime" value of the renderer that renders the scene.
-+ The "sceneTime" base is typically used by players or editors that need to preview, edit and being able to change the evaluation time.
-+ @see SCNSceneSourceAnimationImportPolicyKey
-  */
--@property BOOL usesSceneTimeBase;
-+@property (nonatomic) BOOL usesSceneTimeBase;
-+
- 
- /*!
-- @property fadeInDuration
-- @abstract Determines the receiver's fade-in duration.
-- @discussion When the fadeInDuration is greater than zero, the effect of the animation progressively increase from 0% to 100% during the specified duration.
-+ Notifications & events
-  */
--@property CGFloat fadeInDuration API_AVAILABLE(macosx(10.9));
-- 
-+
-+/**
-+ Called when the animation starts.
-+ */
-+@property (nonatomic, copy, nullable) SCNAnimationDidStartBlock animationDidStart;
-+
-+/**
-+ Called when the animation either completes its active duration or
-+ is removed from the object it is attached to (i.e. the layer). The 'completed' argument of SCNAnimationDidStopBlock
-+ is true if the animation reached the end of its active duration without being removed.
-+ */
-+@property (nonatomic, copy, nullable) SCNAnimationDidStopBlock animationDidStop;
-+
-+/**
-+ Specifies the animation events attached to the receiver.
-+ @see SCNAnimationEvent
-+ */
-+@property (nonatomic, copy, nullable) NSArray<SCNAnimationEvent *> *animationEvents;
-+
- /*!
-- @property fadeOutDuration
-- @abstract Determines the receiver's fade-out duration.
-- @discussion When the fadeOutDuration is greater than zero, the effect of the animation progressively decrease from 100% to 0% at the end of the animation duration.
-+ Additive and cumulative
-  */
--@property CGFloat fadeOutDuration API_AVAILABLE(macosx(10.9));
-+
-+/**
-+ When true the value specified by the animation will be "added" to
-+ the current presentation value of the property to produce the new
-+ presentation value. The addition function is type-dependent, e.g.
-+ for affine transforms the two matrices are concatenated. Defaults to
-+ NO. */
-+@property (nonatomic, getter=isAdditive) BOOL additive;
-+
-+/**
-+ The `cumulative' property affects how repeating animations produce
-+ their result. If true then the current value of the animation is the
-+ value at the end of the previous repeat cycle, plus the value of the
-+ current repeat cycle. If false, the value is simply the value
-+ calculated for the current repeat cycle. Defaults to NO. 
-+ */
-+@property (nonatomic, getter=isCumulative) BOOL cumulative;
-+
-+@end
-+
-+
-+
-+/**
-+ SCNAnimationPlayer let you control when and how to play and blend an animation
-+ */
-+API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0))
-+@interface SCNAnimationPlayer : NSObject  <SCNAnimatable, NSCopying, NSSecureCoding>
-+
-+/**
-+ Initialize an animation player with an animation
-+ @param animation The animation to play
-+ */
-++ (SCNAnimationPlayer *)animationPlayerWithAnimation:(SCNAnimation *)animation;
-+
-+/**
-+ The played animation
-+ */
-+@property (nonatomic, readonly) SCNAnimation *animation;
-+
-+/**
-+ The speed to play the animation at. Defaults to 1.0. Animatable
-+ */
-+@property (nonatomic) CGFloat speed;
-+
-+/**
-+ Controls the influence of the played animation. When set to 1 the animation is applied without any blending. When set to less than 1, the animation value is blent with the current presentation value of the animated property. Defaults to 1.0. Animatable.
-+ */
-+@property (nonatomic) CGFloat blendFactor;
-+
-+/**
-+ Specifies if the animation is paused. Defaults to NO.
-+ */
-+@property (nonatomic) BOOL paused;
-+
-+/*!
-+ Actions
-+ */
-+
-+/**
-+ Set paused to NO and restart playing from the beginning of the animation.
-+ */
-+- (void)play;
-+
-+/**
-+ Stop the animation.
-+ */
-+- (void)stop;
-+
-+/**
-+ Stop the animation and smoothly blend out the animation over the specified duration.
-+ */
-+- (void)stopWithBlendOutDuration:(NSTimeInterval)duration;
-+
-+@end
-+
-+
-+/**
-+ Signature for the block executed when the animation event is triggered.
-+ */
-+typedef void (^SCNAnimationEventBlock)(id <SCNAnimation> animation, id animatedObject, BOOL playingBackward);
-+
-+
-+/**
-+ SCNAnimationEvent encapsulates a block to trigger at a specific time.
-+ */
-+API_AVAILABLE(macosx(10.9))
-+@interface SCNAnimationEvent : NSObject
- 
- /*!
-- @property animationEvents
-- @abstract Specifies the animation events attached to the receiver.
-+ @method animationEventWithKeyTime:block:
-+ @abstract Returns an animation event instance
-+ @param time The relative time to trigger the event.
-+ @param eventBlock The block to call when the event is triggered.
-+ @discussion "time" is relative to animation duration and therefor it has to be a value in the range [0,1].
-  */
--@property(nonatomic, copy, nullable) NSArray<SCNAnimationEvent *> *animationEvents API_AVAILABLE(macosx(10.9));
-++ (instancetype)animationEventWithKeyTime:(CGFloat)time block:(SCNAnimationEventBlock)eventBlock;
- 
- @end
  
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h	2016-08-04 21:18:29.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNAudioSource.h
- //
--//  Copyright (c) 2015-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2015-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SCNNode.h>
-@@ -38,6 +38,7 @@
- /*!
-  @property positional
-  @abstract Marks the audio source as positional so that the audio mix considers relative position and velocity with regards to the SCNSceneRenderer's current listener node. Defaults to YES.
-+ @discussion shouldStream must be set to false in order to get positional audio (see shouldStream).
-  @see SCNSceneRenderer audioListener.
-  */
- @property(nonatomic, getter=isPositional) BOOL positional;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h	2016-09-26 20:55:17.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNBoundingVolume.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
-@@ -22,12 +22,13 @@
-  @abstract Fill the min and max vectors with the min and max vertex of the bounding box.
-  @param min A pointer to a SCNVector3 to store the min vertex of the bounding box into.
-  @param max A pointer to a SCNVector3 to store the max vertex of the bounding box into.
-+ @discussion the returned bounding box is in local space of the receiver.
-  */
- - (BOOL)getBoundingBoxMin:(nullable SCNVector3 *)min max:(nullable SCNVector3 *)max NS_REFINED_FOR_SWIFT;
- 
- /*!
-  @method setBoundingBoxMin:max:
-- @abstract Override the receiver bounding box with the min and max vectors provided.
-+ @abstract Override the receiver bounding box with the min and max vectors provided (in local space of the receiver).
-  @param min A pointer to a SCNVector3 representing the min vertex of the desired bounding box.
-  @param max A pointer to a SCNVector3 representing the max vertex of the desired bounding box.
-  @discussion Passing nil as arguments will recompute the original bounding box of the receiver.
-@@ -39,6 +40,7 @@
-  @abstract Fill the center vector with the center of the bounding sphere and store the radius of the bounding sphere in 'radius'.
-  @param center A pointer to a SCNVector3 to store the center of the bounding sphere into.
-  @param radius A pointer to a CGFloat to store the radius of the bounding sphere into.
-+ @discussion the returned bounding sphere is in local space of the receiver.
-  */
- - (BOOL)getBoundingSphereCenter:(nullable SCNVector3 *)center radius:(nullable CGFloat *)radius NS_REFINED_FOR_SWIFT;
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCAAnimationExtensions.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNCAAnimationExtensions.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCAAnimationExtensions.h	1969-12-31 19:00:00.000000000 -0500
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNCAAnimationExtensions.h	2017-08-11 21:12:10.000000000 -0400
@@ -590,15 +201,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNConstraint.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h	2016-09-26 20:55:17.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNConstraint.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNConstraint.h
- //
--//  Copyright (c) 2013-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2013-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
 @@ -20,13 +20,27 @@
  @interface SCNConstraint : NSObject <NSCopying, NSSecureCoding, SCNAnimatable>
  
@@ -653,25 +255,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
   @property gimbalLockEnabled
   @abstract Specifies whether the receiver enables the gimbal lock. Defaults to NO.
   @discussion Enabling the gimbal lock prevents the receiver from rotating the constrained node around to roll axis.
-@@ -59,6 +92,8 @@
- 
- @end
- 
-+// MARK: -
-+
- typedef NS_OPTIONS(NSUInteger, SCNBillboardAxis) {
-     SCNBillboardAxisX = 0x1 << 0,
-     SCNBillboardAxisY = 0x1 << 1,
-@@ -84,6 +119,8 @@
- 
- @end
- 
-+// MARK: -
-+
- /*!
-  @class SCNTransformConstraint
-  @abstract A SCNTransformConstraint applies on the transform of a node via a custom block.
-@@ -100,8 +137,27 @@
+@@ -100,5 +137,23 @@
   */
  + (instancetype)transformConstraintInWorldSpace:(BOOL)world withBlock:(SCNMatrix4 (^)(SCNNode *node, SCNMatrix4 transform))block;
  
@@ -695,10 +279,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +
  @end
  
-+// MARK: -
- 
- /*!
-  @class SCNIKConstraint
 @@ -147,4 +203,228 @@
  
  @end
@@ -1023,31 +603,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNHitTest.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNHitTest.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNHitTest.h	2016-08-05 02:31:37.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNHitTest.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNHitTest.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
-@@ -10,6 +10,15 @@
- 
- @class SCNNode;
- 
-+/*! @enum SCNHitTestSearchMode
-+ @abstract hit test modes
-+ */
-+typedef NS_ENUM(NSInteger, SCNHitTestSearchMode) {
-+    SCNHitTestSearchModeClosest = 0, // The closest object found.
-+    SCNHitTestSearchModeAll     = 1, // All found objects sorted from nearest to farthest.
-+    SCNHitTestSearchModeAny     = 2  // The first object found. This object is not necessarily the nearest.
-+} API_AVAILABLE(macosx(10.13), ios(12.0), tvos(12.0), watchos(4.0));
-+
- /*! @group Hit-test options */
- 
- #if defined(SWIFT_SDK_OVERLAY2_SCENEKIT_EPOCH) && SWIFT_SDK_OVERLAY2_SCENEKIT_EPOCH >= 3
 @@ -18,15 +27,17 @@
  typedef NSString * SCNHitTestOption;
  #endif
@@ -1087,15 +642,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNJavascript.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNJavascript.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNJavascript.h	2016-09-26 20:55:17.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNJavascript.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNJavascript.h
- //
--//  Copyright (c) 2014-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h	2016-09-26 20:55:17.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h	2017-08-11 21:12:10.000000000 -0400
@@ -1111,64 +657,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLight.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNLight.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLight.h	2016-09-26 20:31:43.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNLight.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNLight.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
-@@ -23,18 +23,18 @@
- typedef NSString * SCNLightType;
- #endif
- 
--FOUNDATION_EXTERN SCNLightType const SCNLightTypeAmbient;                                                   // Ambient light
--FOUNDATION_EXTERN SCNLightType const SCNLightTypeOmni;                                                      // Omnidirectional light
--FOUNDATION_EXTERN SCNLightType const SCNLightTypeDirectional;                                               // Directional light
--FOUNDATION_EXTERN SCNLightType const SCNLightTypeSpot;                                                      // Spot light
-+FOUNDATION_EXTERN SCNLightType const SCNLightTypeAmbient;                                                  // Ambient light
-+FOUNDATION_EXTERN SCNLightType const SCNLightTypeOmni;                                                     // Omnidirectional light
-+FOUNDATION_EXTERN SCNLightType const SCNLightTypeDirectional;                                              // Directional light
-+FOUNDATION_EXTERN SCNLightType const SCNLightTypeSpot;                                                     // Spot light
- FOUNDATION_EXTERN SCNLightType const SCNLightTypeIES API_AVAILABLE(macosx(10.12), ios(10.0), tvos(10.0));   // IES light
- FOUNDATION_EXTERN SCNLightType const SCNLightTypeProbe API_AVAILABLE(macosx(10.12), ios(10.0), tvos(10.0)); // Light probe
- 
- /*! @enum SCNShadowMode
-  @abstract The different modes available to compute shadows.
-  @discussion When the shadow mode is set to SCNShadowModeForward, shadows are computed while computing the lighting. In this mode only the alpha component of the shadow color is used to alter the lighting contribution.
-- When the shadow mode is set to SCNShadowModeDeferred shadows are applied as a post process. Shadows are blend over the final image and can therefor be of any arbitrary color. However it is most of the time less effiscient as SCNShadowModeForward, except when a scene has a lot of overdraw.
-- When the shadow mode is set to SCNShadowModeModulated the light doesn't illuminate the scene anymore, it only casts shadows. Therefor setting the light color has no effect. In this mode gobos act as a shadow projector: the gobo image is modulated with the shadow receiver's fragments. The typical usage is to use an image of a radial gradient (black to white) that is projected under a character (and use the categoryBitMask of the light and nodes to exclude the character from the shadow receiver).
-+ When the shadow mode is set to SCNShadowModeDeferred shadows are applied as a post process. Shadows are blend over the final image and can therefor be of any arbitrary color. However it is most of the time less efficient than SCNShadowModeForward, except when a scene has a lot of overdraw.
-+ When the shadow mode is set to SCNShadowModeModulated the light doesn't illuminate the scene anymore, it only casts shadows. Therefore setting the light color has no effect. In this mode gobos act as a shadow projector: the gobo image is modulated with the shadow receiver's fragments. The typical usage is to use an image of a radial gradient (black to white) that is projected under a character (and use the categoryBitMask of the light and nodes to exclude the character from the shadow receiver).
-  */
- typedef NS_ENUM(NSInteger, SCNShadowMode) {
-     SCNShadowModeForward   = 0,
-@@ -102,7 +102,7 @@
- /*! 
-  @property shadowColor
-  @abstract Specifies the color (CGColorRef or NSColor) of the shadow casted by the receiver. Defaults to black. Animatable.
-- @discussion on iOS 9 / macOS 10.11 or earlier, this defaults to black 50% transparent.
-+ @discussion On iOS 9 or earlier and macOS 10.11 or earlier, this defaults to black 50% transparent.
-  */
- @property(nonatomic, retain) id shadowColor;
- 
-@@ -122,7 +122,7 @@
- /*!
-  @property shadowSampleCount
-  @abstract Specifies the number of sample per fragment to compute the shadow map. Defaults to 0.
-- @discussion on macOS 10.11 or lower, the shadowSampleCount defaults to 16. On iOS 9 or lower it defaults to 1.0.
-+ @discussion On macOS 10.11 or earlier, the shadowSampleCount defaults to 16. On iOS 9 or earlier it defaults to 1.0.
-  On macOS 10.12, iOS 10 and greater, when the shadowSampleCount is set to 0, a default sample count is chosen depending on the platform.
-  */
- @property(nonatomic) NSUInteger shadowSampleCount API_AVAILABLE(macosx(10.10));
-@@ -135,10 +135,47 @@
- 
- /*!
-  @property shadowBias
-- @abstrat Specifies the correction to apply to the shadow map to correct acne artefacts. It is multiplied by an implementation-specific value to create a constant depth offset. Defaults to 1.0
-+ @abstract Specifies the correction to apply to the shadow map to correct acne artefacts. It is multiplied by an implementation-specific value to create a constant depth offset. Defaults to 1.0
   */
  @property(nonatomic) CGFloat shadowBias API_AVAILABLE(macosx(10.10));
  
@@ -1240,15 +728,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h	2016-08-05 02:35:40.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNMaterialProperty.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
 @@ -43,15 +43,13 @@
  
  /*! 
@@ -1327,15 +806,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  API_AVAILABLE(macosx(10.9))
  @interface SCNMorpher : NSObject <SCNAnimatable, NSSecureCoding>
  
-@@ -33,7 +32,7 @@
- 
- /*!
-  @method setWeight:forTargetAtIndex:
-- @abstract Sets the weight for the target at the specified index. Animatable implicitly or explicitly with the keyPath "weights[index]".
-+ @abstract Sets the weight for the target at the specified index. Animatable implicitly or explicitly with the keyPath "weights[index]" or "weights[targetName]" (targetName is the name of the target geometry).
-  */
- - (void)setWeight:(CGFloat)weight forTargetAtIndex:(NSUInteger)targetIndex;
- 
 @@ -49,6 +48,33 @@
   */
  @property(nonatomic) SCNMorpherCalculationMode calculationMode;
@@ -1373,40 +843,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNNode.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNNode.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNNode.h	2016-08-04 21:18:29.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNNode.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,12 +1,13 @@
- //
- //  SCNNode.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
  
- #import <SceneKit/SCNAnimation.h>
- #import <SceneKit/SCNBoundingVolume.h>
- #import <SceneKit/SCNAction.h>
-+#include <AvailabilityMacros.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -45,14 +46,22 @@
-     SCNMovabilityHintMovable,
- } API_AVAILABLE(macosx(10.12), ios(10.0), tvos(10.0));
- 
-+/*! @enum SCNNodeFocusBehavior
-+ @abstract Control the focus (UIFocus) behavior.
-+ */
-+typedef NS_ENUM(NSInteger, SCNNodeFocusBehavior) {
-+    SCNNodeFocusBehaviorNone = 0,    // Not focusable and node has no impact on other nodes that have focus interaction enabled.
-+    SCNNodeFocusBehaviorOccluding,   // Not focusable, but will prevent other focusable nodes that this node visually obscures from being focusable.
-+    SCNNodeFocusBehaviorFocusable    // Focusable and will also prevent other focusable nodes that this node visually obscures from being focusable.
-+} API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0));
-+
- /*!
-  @class SCNNode
-  @abstract SCNNode is the model class for node-tree objects.
-  @discussion It encapsulates the position, rotations, and other transforms of a node, which define a coordinate system.
- 		     The coordinate systems of all the sub-nodes are relative to the one of their parent node.
-  */
 -
 -@interface SCNNode : NSObject <NSCopying, NSSecureCoding, SCNAnimatable, SCNActionable, SCNBoundingVolume>
 +@interface SCNNode : NSObject <NSCopying, NSSecureCoding, SCNAnimatable, SCNActionable, SCNBoundingVolume, UIFocusItem>
@@ -1479,15 +916,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  /*!
   @method convertTransform:toNode:
   @abstract Converts a transform from the receiver’s coordinate system to that of the specified node.
-@@ -390,7 +435,7 @@
- #pragma mark - Accessing the Presentation Node
- 
- /*!
-- @method presentationNode
-+ @property presentationNode
-  @abstract Returns the presentation node.
-  @discussion Returns a copy of the node containing all the properties as they were at the start of the current transaction, with any active animations applied.
-              This gives a close approximation to the version of the node that is currently displayed.
 @@ -446,9 +491,95 @@
   */
  @property(nonatomic) NSUInteger categoryBitMask API_AVAILABLE(macosx(10.10));
@@ -1717,58 +1145,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  
  /*!
-@@ -653,10 +653,6 @@
- 
- @end
- 
--/*!
-- @class SCNShape
-- @abstract SCNShape represents a 2D shape (cubic Bezier spline) than can be extruded.
-- */
- 
- typedef NS_ENUM(NSInteger, SCNChamferMode) {
-     SCNChamferModeBoth,
-@@ -664,6 +660,10 @@
-     SCNChamferModeBack
- } API_AVAILABLE(macosx(10.9));
- 
-+/*!
-+ @class SCNShape
-+ @abstract SCNShape represents a 2D shape (cubic Bezier spline) than can be extruded.
-+ */
- API_AVAILABLE(macosx(10.9))
- @interface SCNShape : SCNGeometry
- 
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h	2016-09-26 20:55:17.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNParticleSystem.h
- //
--//  Copyright (c) 2014-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
-@@ -107,7 +107,7 @@
- typedef NS_ENUM(NSInteger, SCNParticleOrientationMode) {
- 	SCNParticleOrientationModeBillboardScreenAligned,  // particles are aligned on screen
- 	SCNParticleOrientationModeBillboardViewAligned,    // particles are perpendicular with the vector from the point of view to the particle.
--	SCNParticleOrientationModeFree, 	                 // free on all axis.
-+	SCNParticleOrientationModeFree, 	               // free on all axis.
-     SCNParticleOrientationModeBillboardYAligned        // fixed on Y axis.
- } API_AVAILABLE(macosx(10.10));
- 
-@@ -121,7 +121,7 @@
- // Particle Birth Direction
- typedef NS_ENUM(NSInteger, SCNParticleBirthDirection) {
-     SCNParticleBirthDirectionConstant,                 // Z Direction of the Emitter.
--    SCNParticleBirthDirectionSurfaceNormal,	        // Use the direction induced by the shape
-+    SCNParticleBirthDirectionSurfaceNormal,	           // Use the direction induced by the shape
-     SCNParticleBirthDirectionRandom                    // Random direction.
- } API_AVAILABLE(macosx(10.10));
- 
 @@ -162,11 +162,11 @@
  @interface SCNParticlePropertyController: NSObject <NSSecureCoding, NSCopying>
  
@@ -1853,39 +1232,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  /*!
   @class SCNPhysicsVehicleWheel
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNPhysicsBody.h
- //
--//  Copyright (c) 2014-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
-@@ -117,7 +117,7 @@
- //Applies a linear force with the specified position and direction. The position is relative to the node that owns the physics body.
- - (void)applyForce:(SCNVector3)direction atPosition:(SCNVector3)position impulse:(BOOL)impulse;
- 
--//Applies an angular force (torque). If impulse is set to YES then the force is applied for just one frame, otherwise it applies a continuous force.
-+//Applies an angular force (torque). If impulse is set to YES then the force is applied for just one frame, otherwise it applies a continuous force. The torque is specified as an axis angle.
- - (void)applyTorque:(SCNVector4)torque impulse:(BOOL)impulse;
- 
- //Clears the forces applied one the receiver.
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h	2016-09-26 20:55:17.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNPhysicsContact.h
- //
--//  Copyright (c) 2014-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
 @@ -25,7 +25,8 @@
  @property(nonatomic, readonly) SCNVector3 contactPoint;
  @property(nonatomic, readonly) SCNVector3 contactNormal;
@@ -1896,291 +1245,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h	2016-09-26 20:31:43.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNPhysicsField.h
- //
--//  Copyright (c) 2014-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
-@@ -27,7 +27,7 @@
- @interface SCNPhysicsField : NSObject <NSCopying, NSSecureCoding>
- 
- // The following properties control the behavior of the field
--@property(nonatomic) CGFloat strength;                               // The strength factor of the force field. default 1.0.
-+@property(nonatomic) CGFloat strength;                               // The strength factor of the force field. Defaults to 1.0.
- @property(nonatomic) CGFloat falloffExponent;                        // Changes the power of the force based on the distance from the center of the field (1 / distance ^ falloffExponent). Defaults to 0.0.
- @property(nonatomic) CGFloat minimumDistance;                        // Distance from the center of the field where the effect is at full strength. Defaults to 1e-6.
- 
-@@ -35,12 +35,12 @@
- @property(nonatomic, getter=isExclusive) BOOL exclusive;             // If YES, it suppresses any other field in its area. Defaults to NO.
- 
- // The following properties control the area of effect
--@property(nonatomic) SCNVector3 halfExtent;                          // Specifies the half extent of the area of effect. default is FLT_MAX.
-+@property(nonatomic) SCNVector3 halfExtent;                          // Specifies the half extent of the area of effect. Defaults to FLT_MAX.
- @property(nonatomic) BOOL usesEllipsoidalExtent;                     // YES means that the area of effect is rounded within the extent. Defaults to NO.
- @property(nonatomic) SCNPhysicsFieldScope scope;                     // Controls whether the force field should apply inside or outside of the area. Defaults to inside.
- 
--@property(nonatomic) SCNVector3 offset;                              // Offset of origin effect within the area
--@property(nonatomic) SCNVector3 direction;                           // Direction of the field. Only applies to linear gravity and vortex fields. Defaults to (0,-1,0)
-+@property(nonatomic) SCNVector3 offset;                              // Offset of origin effect within the area.
-+@property(nonatomic) SCNVector3 direction;                           // Direction of the field. Only applies to linear gravity and vortex fields. Defaults to (0,-1,0).
- 
- /*!
-  @property categoryBitMask
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNPhysicsShape.h
- //
--//  Copyright (c) 2014-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h	2016-08-05 02:35:40.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNPhysicsWorld.h
- //
--//  Copyright (c) 2014-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNReferenceNode.h
- //
--//  Copyright (c) 2015-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2015-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SCNNode.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNScene.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNScene.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNScene.h	2016-08-05 02:35:40.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNScene.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNScene.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
-@@ -43,9 +43,9 @@
- typedef NSString * SCNSceneAttribute;
- #endif
- 
--FOUNDATION_EXTERN SCNSceneAttribute const SCNSceneStartTimeAttributeKey;                           // A floating point value, encapsulated in a NSNumber, containing the start time of the scene.
--FOUNDATION_EXTERN SCNSceneAttribute const SCNSceneEndTimeAttributeKey;                             // A floating point value, encapsulated in a NSNumber, containing the end time of the scene.
--FOUNDATION_EXTERN SCNSceneAttribute const SCNSceneFrameRateAttributeKey;                           // A floating point value, encapsulated in a NSNumber, containing the framerate of the scene.
-+FOUNDATION_EXTERN SCNSceneAttribute const SCNSceneStartTimeAttributeKey;                          // A floating point value, encapsulated in a NSNumber, containing the start time of the scene.
-+FOUNDATION_EXTERN SCNSceneAttribute const SCNSceneEndTimeAttributeKey;                            // A floating point value, encapsulated in a NSNumber, containing the end time of the scene.
-+FOUNDATION_EXTERN SCNSceneAttribute const SCNSceneFrameRateAttributeKey;                          // A floating point value, encapsulated in a NSNumber, containing the framerate of the scene.
- FOUNDATION_EXTERN SCNSceneAttribute const SCNSceneUpAxisAttributeKey API_AVAILABLE(macosx(10.10)); // A vector3 value, encapsulated in a NSValue, containing the up axis of the scene. This is just for information, setting the up axis as no effect.
- 
- #define SCNSceneAttributeStartTime SCNSceneStartTimeAttributeKey
-@@ -100,14 +100,16 @@
-  @abstract Specifies the background of the receiver.
-  @discussion The background is rendered before the rest of the scene.
-              The background can be rendered as a skybox by setting a cube map as described in SCNMaterialProperty.h
--             Colors are supported starting macOS 10.12 and iOS 10. Prior to that you can use SCNView.backgroundColor.
-+             Colors are supported starting in macOS 10.12 and iOS 10. Prior to that you can use SCNView.backgroundColor.
-+             MDLSkyCubeTexture is supported starting in macOS 10.13 and iOS 11.
-  */
- @property(nonatomic, readonly) SCNMaterialProperty *background API_AVAILABLE(macosx(10.9));
- 
- /*!
-  @property lightingEnvironment
-  @abstract Specifies the receiver's environment for image-based lighting (IBL).
-- @discussion The environment should be a cube map as described in SCNMaterialProperty.h
-+ @discussion The environment should be a cube map as described in SCNMaterialProperty.h.
-+             MDLSkyCubeTexture is supported starting in macOS 10.13 and iOS 11.
-  */
- @property(nonatomic, readonly) SCNMaterialProperty *lightingEnvironment API_AVAILABLE(macosx(10.12), ios(10.0), tvos(10.0));
- 
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h	2016-08-05 02:35:40.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNSceneRenderer.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
-@@ -46,17 +46,20 @@
-  @abstract Debug options.
-  */
- typedef NS_OPTIONS(NSUInteger, SCNDebugOptions) {
--    SCNDebugOptionNone = 0,
--    SCNDebugOptionShowPhysicsShapes   = 1 << 0,
--    SCNDebugOptionShowBoundingBoxes   = 1 << 1,
--    SCNDebugOptionShowLightInfluences = 1 << 2,
--    SCNDebugOptionShowLightExtents    = 1 << 3,
--    SCNDebugOptionShowPhysicsFields   = 1 << 4,
--    SCNDebugOptionShowWireframe       = 1 << 5
-+    SCNDebugOptionNone                                                                                = 0,
-+    SCNDebugOptionShowPhysicsShapes                                                                   = 1 << 0, //show physics shape
-+    SCNDebugOptionShowBoundingBoxes                                                                   = 1 << 1, //show object bounding boxes
-+    SCNDebugOptionShowLightInfluences                                                                 = 1 << 2, //show objects's light influences
-+    SCNDebugOptionShowLightExtents                                                                    = 1 << 3, //show light extents
-+    SCNDebugOptionShowPhysicsFields                                                                   = 1 << 4, //show SCNPhysicsFields forces and extents
-+    SCNDebugOptionShowWireframe                                                                       = 1 << 5, //show wireframe on top of objects
-+    SCNDebugOptionRenderAsWireframe API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 6, //render objects as wireframe
-+    SCNDebugOptionShowSkeletons     API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 7, //show skinning bones
-+    SCNDebugOptionShowCreases       API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 8, //show subdivision creases
-+    SCNDebugOptionShowConstraints   API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 9,  //show slider constraint
-+    SCNDebugOptionShowCameras       API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0)) = 1 << 10  //show cameras
- } API_AVAILABLE(macosx(10.11), ios(9.0));
- 
--
--
- /*! @protocol SCNSceneRenderer
-     @abstract Protocol adopted by the various renderers (SCNView, SCNLayer, SCNRenderer)
-  */
-@@ -113,7 +116,7 @@
-  @method nodesInsideFrustumWithPointOfView:
-  @abstract Returns an array containing the nodes visible from the specified point of view.
-  @param pointOfView The point of view used to test the visibility.
-- @discussion Returns an array of all the nodes that are inside or intersects the clipping planes of the point of view.
-+ @discussion Returns an array of all the nodes that are inside or intersects the clipping planes of the point of view. Starting in macOS10.13/iOS11 this method work with the presentation tree.
-  */
- - (NSArray<SCNNode *> *)nodesInsideFrustumWithPointOfView:(SCNNode *)pointOfView API_AVAILABLE(macosx(10.11), ios(9.0));
- 
-@@ -292,7 +295,7 @@
- /*!
-  @method renderer:updateAtTime:
-  @abstract Implement this to perform per-frame game logic. Called exactly once per frame before any animation and actions are evaluated and any physics are simulated.
-- @param aRenderer The renderer that will render the scene.
-+ @param renderer The renderer that will render the scene.
-  @param time The time at which to update the scene.
-  @discussion All modifications done within this method don't go through the transaction model, they are directly applied on the presentation tree.
-  */
-@@ -301,7 +304,7 @@
- /*!
-  @method renderer:didApplyAnimationsAtTime:
-  @abstract Invoked on the delegate once the scene renderer did apply the animations.
-- @param aRenderer The renderer that did render the scene.
-+ @param renderer The renderer that did render the scene.
-  @param time The time at which the animations were applied.
-  @discussion All modifications done within this method don't go through the transaction model, they are directly applied on the presentation tree.
-  */
-@@ -310,7 +313,7 @@
- /*!
-  @method renderer:didSimulatePhysicsAtTime:
-  @abstract Invoked on the delegate once the scene renderer did simulate the physics.
-- @param aRenderer The renderer that did render the scene.
-+ @param renderer The renderer that did render the scene.
-  @param time The time at which the physics were simulated.
-  @discussion All modifications done within this method don't go through the transaction model, they are directly applied on the presentation tree.
-  */
-@@ -319,7 +322,7 @@
- /*!
-  @method renderer:willRenderScene:atTime:
-  @abstract Invoked on the delegate before the scene renderer renders the scene. At this point the openGL context and the destination framebuffer are bound.
-- @param aRenderer The renderer that will render the scene.
-+ @param renderer The renderer that will render the scene.
-  @param scene The scene to be rendered.
-  @param time The time at which the scene is to be rendered.
-  @discussion Starting in 10.10 all modifications done within this method don't go through the transaction model, they are directly applied on the presentation tree.
-@@ -329,7 +332,7 @@
- /*!
-  @method renderer:didRenderScene:atTime:
-  @abstract Invoked on the delegate once the scene renderer did render the scene.
-- @param aRenderer The renderer that did render the scene.
-+ @param renderer The renderer that did render the scene.
-  @param scene The rendered scene.
-  @param time The time at which the scene was rendered.
-  @discussion Starting in 10.10 all modifications done within this method don't go through the transaction model, they are directly applied on the presentation tree.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h	2016-09-26 20:31:43.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNSceneSource.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNShadable.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h	2016-09-26 22:05:23.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNShadable.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNShadable.h
- //
--//  Copyright (c) 2013-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2013-2017 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
-@@ -106,6 +106,17 @@
-  | #pragma arguments
-  | float myGrayAmount;
-  |
-+ | In Metal, you can also tranfert varying values from the vertex shader (geometry modifier) to the fragment shader (surface/fragment modifier)
-+ | In one (or both) of the modifier, declare the varying values
-+ | #pragma varying
-+ | half3 myVec;
-+ |
-+ | Output them in the geometry modifier
-+ |  out.myVec = _geometry.normal.xyz * 0.5h + 0.5h;
-+ |
-+ | And use them in the fragment modifier for example
-+ | _output.color.rgb = saturate(in.myVec);
-+ |
-  | // Optional global function definitions (for Metal: references to arguments from global functions are not supported).
-  | float mySin(float t) {
-  |    return sin(t);
-@@ -131,6 +142,12 @@
-  
-  The SCNGeometry and SCNMaterial classes are key-value coding compliant classes, which means that you can set values for arbitrary keys. Even if the key `myAmplitude` is not a declared property of the class, you can still set a value for it.
-  Declaring a `myAmplitude` uniform in the shader modifier makes SceneKit observe the reveiver's `myAmplitude` key. Any change to that key will make SceneKit bind the uniform with the new value.
-+ Common scalar types wrapped by NSValue are supported.
-+ Metal Only: 
-+ - MTLBuffer are also supported as values (introduced in macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0))
-+ - Complex data types (struct) declared in the metal shader are supported.
-+    - You can set them as a whole using NSData.
-+    - Or you can set individual struct members using the member name as key and a value compatible with the member type.
-  
-  Custom uniforms can be animated using explicit animations.
-  
-@@ -273,7 +290,7 @@
- @property(nonatomic, assign, nullable) id <SCNProgramDelegate> delegate;
- 
- /*!
-- @method library
-+ @property library
-  @abstract Specifies the metal library to use to locate the function names specified above. 
-  @discussion If set to nil the default library is used. Defaults to nil.
-  */
-@@ -347,7 +364,6 @@
- /*!
-  @constant SCNShaderModifierEntryPointSurface
-  @abstract This is the entry point to alter the surface representation of the material, before the lighting has taken place.
-- @discussion
-  
-  Structures available from this entry point:
-  
 @@ -374,9 +390,10 @@
   |    float metalness;          // Metalness property of the fragment
   |    vec2 metalnessTexcoord;   // Metalness texture coordinates
@@ -2193,26 +1260,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
   | } _surface;
   |
   | Access: ReadWrite
-@@ -405,7 +422,6 @@
-  @constant SCNShaderModifierEntryPointLightingModel
-  @abstract This is the entry point to provide custom lighting equation. The fragment will be called for each active light
-  of the scene and will need to accumulate lighting contribution for the vertex or the fragment in the _lightingContribution structure, using the light structure given.
-- @discussion
-  
-  Structures available from the this entry point:
-  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSkinner.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNSkinner.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSkinner.h	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNSkinner.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNSkinner.h
- //
--//  Copyright (c) 2013-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2013-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SceneKitTypes.h>
 @@ -24,7 +24,7 @@
   @abstract Specifies the skeleton of the receiver.
   @discussion When setting a new skeleton, the new skeleton must have the same hierarchy of joints.
@@ -2222,55 +1269,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  /*!
   @method skinnerWithBaseGeometry:bones:boneInverseBindTransforms:boneWeights:boneIndices:
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTechnique.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNTechnique.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTechnique.h	2016-08-04 21:18:30.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNTechnique.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNTechnique.h
- //
--//  Copyright (c) 2014-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
- #import <SceneKit/SCNShadable.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTransaction.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNTransaction.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTransaction.h	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNTransaction.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNTransaction.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNView.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h	2016-09-26 20:31:43.000000000 -0400
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNView.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SCNView.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <UIKit/UIKit.h>
-@@ -9,6 +9,8 @@
- #import <SceneKit/SCNSceneRenderer.h>
- #import <SceneKit/SCNTechnique.h>
- 
-+@class SCNCameraController;
-+
- NS_ASSUME_NONNULL_BEGIN
- 
- #if defined(SWIFT_SDK_OVERLAY2_SCENEKIT_EPOCH) && SWIFT_SDK_OVERLAY2_SCENEKIT_EPOCH >= 3
-@@ -39,6 +41,18 @@
- #define SCNViewOptionPreferredDevice       SCNPreferredDeviceKey
- #define SCNViewOptionPreferLowPowerDevice  SCNPreferLowPowerDeviceKey
- 
 @@ -60,11 +74,18 @@
   */
  @property(nonatomic, retain, nullable) SCNScene *scene;
@@ -2317,14 +1318,6 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
   */
  @property(nonatomic) NSInteger preferredFramesPerSecond API_AVAILABLE(macosx(10.12));
  
-@@ -130,6 +161,7 @@
- @property(nonatomic) SCNAntialiasingMode antialiasingMode API_AVAILABLE(macosx(10.10));
- 
- 
-+
- @end
- 
- NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.apinotes n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SceneKit.apinotes
 --- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.apinotes	1969-12-31 19:00:00.000000000 -0500
 +++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SceneKit.apinotes	2017-08-11 21:12:10.000000000 -0400
@@ -2701,89 +1694,3 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +    - Selector: 'geometrySourceWithVertices:count:'
 +      MethodKind: Class
 +      SwiftPrivate: false
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SceneKit.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.h	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SceneKit.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SceneKit.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- /*! @framework SceneKit
-@@ -48,6 +48,7 @@
- #import <SceneKit/SCNReferenceNode.h>
- #import <SceneKit/SCNAudioSource.h>
- #import <SceneKit/SCNHitTest.h>
-+#import <SceneKit/SCNCameraController.h>
- 
- //scripting
- #import <SceneKit/SCNJavascript.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h	2016-08-05 02:35:40.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h	2017-08-11 21:12:10.000000000 -0400
-@@ -1,7 +1,7 @@
- //
- //  SceneKitTypes.h
- //
--//  Copyright (c) 2012-2016 Apple Inc. All rights reserved.
-+//  Copyright (c) 2012-2017 Apple Inc. All rights reserved.
- //
- 
- #import <Foundation/Foundation.h>
-@@ -22,6 +22,31 @@
- #endif
- 
- 
-+// Color
-+#define SCNColor UIColor
-+
-+/*! @enum SCNActionTimingMode
-+ @abstract The modes that an action can use to adjust the apparent timing of the action.
-+ */
-+
-+/*! @enum SCNColorComponent
-+ @abstract Color components
-+ */
-+typedef NS_OPTIONS(NSInteger, SCNColorMask) {
-+    SCNColorMaskNone   = 0,
-+    SCNColorMaskRed    = 0x1 << 3,
-+    SCNColorMaskGreen  = 0x1 << 2,
-+    SCNColorMaskBlue   = 0x1 << 1,
-+    SCNColorMaskAlpha  = 0x1 << 0,
-+    SCNColorMaskAll    = 0xf
-+} API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0));
-+
- #pragma mark - Vectors
- 
- typedef struct SCNVector3 {
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/scn_metal n/iPhoneOS/Frameworks/SceneKit.framework/Headers/scn_metal
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/scn_metal	2016-09-26 20:55:17.000000000 -0400
-+++ n/iPhoneOS/Frameworks/SceneKit.framework/Headers/scn_metal	2017-08-11 21:12:10.000000000 -0400
-@@ -26,6 +26,7 @@
-     float4x4    projectionTransform;
-     float4x4    viewProjectionTransform;
-     float4x4    viewToCubeTransform; // transform from view space to cube texture space (canonical Y Up space)
-+    float4x4    lastFrameViewProjectionTransform;
-     float4      ambientLightingColor;
-     float4		fogColor;
-     float3		fogParameters; // x:-1/(end-start) y:1-start*x z:exp
-@@ -34,10 +35,14 @@
-     float       sinTime;
-     float       cosTime;
-     float       random01;
-+    float       motionBlurIntensity;
-     // new in macOS 10.12 and iOS 10
-     float       environmentIntensity;
-     float4x4    inverseProjectionTransform;
-     float4x4    inverseViewProjectionTransform;
-+    // new in macOS 10.13 and iOS 11
-+    float2      nearFar; // x: near, y: far
-+    float4      viewportSize; // xy:size, zw:size / tan(fov/2)
- };
- 
- // In custom shaders or in shader modifiers, you also have access to node relative information.
-
-```
