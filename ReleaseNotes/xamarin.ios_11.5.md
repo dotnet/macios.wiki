@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:10.15.0
-releasedate:2017-07-17
+version:11.4.0
+releasedate:2017-09-19
 
 <div class="note">
 	<b>Master Daily Builds</b>
@@ -18,7 +18,7 @@ What's New
 ==========
 
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
-using the `master` branch, and is based on Mono 5.2.
+using the `d15-5` branch, and is based on Mono 5.4.
 
 ### API diff
 
