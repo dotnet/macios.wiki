@@ -1,4 +1,5 @@
 #SceneKit.framework
+##Risi
 
 ``` diff
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h n/iPhoneOS/Frameworks/SceneKit.framework/Headers/SCNAnimation.h
