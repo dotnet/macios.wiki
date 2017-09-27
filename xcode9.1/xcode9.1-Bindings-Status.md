@@ -1,0 +1,15 @@
+| framework | iOS | tvOS | watchOS | macOS |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| **AVFoundation** | [b1](AVFoundation-iOS-xcode9.1-beta1) **???** <br>  | - | - | - |
+| **Intents** | [b1](Intents-iOS-xcode9.1-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9.1-beta1) **???** <br>  | - |
+| **ReplayKit** | [b1](ReplayKit-iOS-xcode9.1-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode9.1-beta1) **???** <br>  | - | - |
+| **SpriteKit** | - | [b1](SpriteKit-tvOS-xcode9.1-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode9.1-beta1) **???** <br>  | - |
+| **UIKit** | [b1](UIKit-iOS-xcode9.1-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode9.1-beta1) **???** <br>  | - | - |
+### HOWTO
+* **Do not directly modify the table (it's generated) or the script**;
+* When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
+* When you created a PR for a given framework: remove your name and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.
+### Legend
+* There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
+* The bindings are not complete for frameworks in **bold**;
+* Bindings are done (does not mean tested or final) for frameworks without text decorations;
