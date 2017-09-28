@@ -1,7 +1,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode9.1-beta1) **???** <br>  | - | - | - |
-| **Intents** | [b1](Intents-iOS-xcode9.1-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9.1-beta1) **???** <br>  | - |
+| Intents | [~~b1~~](Intents-iOS-xcode9.1-beta1) [PR2813](https://github.com/xamarin/xamarin-macios/pull/2813) <br>  | - | [~~b1~~](Intents-watchOS-xcode9.1-beta1) [PR2813](https://github.com/xamarin/xamarin-macios/pull/2813) <br>  | - |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9.1-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode9.1-beta1) **???** <br>  | - | - |
 | ~~SpriteKit~~ | - | [~~b1~~](SpriteKit-tvOS-xcode9.1-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode9.1-beta1) *nothing* <br>  | - |
 | **UIKit** | [b1](UIKit-iOS-xcode9.1-beta1) **Vincent** <br>  | [b1](UIKit-tvOS-xcode9.1-beta1) **Vincent** <br>  | - | - |
