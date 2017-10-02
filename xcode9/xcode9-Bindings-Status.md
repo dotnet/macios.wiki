@@ -104,6 +104,8 @@
 * **Do not directly modify the table (it's generated) or the script**;
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you created a PR for a given framework: remove your name and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.
+* When the PR has been merged: empty the entire API diff file and keep the framework line and the PR URL only.
+* Finally run `./update.csharp xcode9` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` with your changes (substitute `xcode9` with the current binding season).
 ### Legend
 * There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
 * The bindings are not complete for frameworks in **bold**;
