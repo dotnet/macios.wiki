@@ -1,3 +1,5 @@
+#CoreFoundation.framework
+##nothing
 # Notes
 
 After a review of this file, there is nothing that needs to be bound
@@ -12,5 +14,3 @@ Alex Soto: As Miguel said, did a second pass on this also for tvOS/macOS/watchOS
 and there was nothing we needed or wasn't surfaced on Foundation already, they
 just standarized availability information and copyrights notices. Also some
 enum additions that we already have bound in foundation or in enums that we do not bind.
-
-#CoreFoundation.framework
