@@ -1,2 +1,2 @@
 #HealthKit.framework
-https://github.com/xamarin/xamarin-macios/pull/2672
+https://github.com/xamarin/xamarin-macios/pull/2817
