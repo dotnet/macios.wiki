@@ -1,7 +1,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~AppKit~~ | - | - | - | [~~b2~~](AppKit-macOS-xcode9.1-beta2) *nothing* <br>  |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode9.1-beta1) **???** <br>  [b2](AVFoundation-iOS-xcode9.1-beta2) **???** <br>  | - | - | - |
+| **AVFoundation** | [b1](AVFoundation-iOS-xcode9.1-beta1) **mandel** <br>  [b2](AVFoundation-iOS-xcode9.1-beta2) **mandel** <br>  | - | - | - |
 | Intents | [~~b1~~](Intents-iOS-xcode9.1-beta1) [PR2813](https://github.com/xamarin/xamarin-macios/pull/2813) <br>  | - | [~~b1~~](Intents-watchOS-xcode9.1-beta1) [PR2813](https://github.com/xamarin/xamarin-macios/pull/2813) <br>  | - |
 | MediaPlayer | [~~b2~~](MediaPlayer-iOS-xcode9.1-beta2) [PR2869](https://github.com/xamarin/xamarin-macios/pull/2869) <br>  | [~~b2~~](MediaPlayer-tvOS-xcode9.1-beta2) [PR2869](https://github.com/xamarin/xamarin-macios/pull/2869) <br>  | - | [~~b2~~](MediaPlayer-macOS-xcode9.1-beta2) [PR2869](https://github.com/xamarin/xamarin-macios/pull/2869) <br>  |
 | ReplayKit | [~~b1~~](ReplayKit-iOS-xcode9.1-beta1) [PR2837](https://github.com/xamarin/xamarin-macios/pull/2837) <br>  [~~b2~~](ReplayKit-iOS-xcode9.1-beta2) [PR2868](https://github.com/xamarin/xamarin-macios/pull/2868) <br>  | [~~b1~~](ReplayKit-tvOS-xcode9.1-beta1) [PR2837](https://github.com/xamarin/xamarin-macios/pull/2837) <br>  [~~b2~~](ReplayKit-tvOS-xcode9.1-beta2) [PR2868](https://github.com/xamarin/xamarin-macios/pull/2868) <br>  | - | - |
