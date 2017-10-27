@@ -1,4 +1,5 @@
-#Security.framework
+# Security.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h
@@ -718,26 +719,4 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  CF_IMPLICIT_BRIDGING_DISABLED
  CF_ASSUME_NONNULL_END
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/Security.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/Security.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/Security.h	2017-02-24 00:26:30.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/Security.h	2017-05-25 03:57:50.000000000 -0400
-@@ -35,7 +35,7 @@
- #include <Security/SecImportExport.h>
- #include <Security/SecTrust.h>
- 
--#if SEC_OS_IPHONE
-+#if SEC_OS_IPHONE_INCLUDES
- #include <Security/SecSharedCredential.h>
- #endif
- 
-@@ -43,7 +43,7 @@
- #include <Security/AuthSession.h>
- #endif
- 
--#if SEC_OS_OSX
-+#if SEC_OS_OSX_INCLUDES
- /* CDSA */
- #include <Security/cssmconfig.h>
- #include <Security/cssmapple.h>
-
 ```

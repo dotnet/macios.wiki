@@ -1,27 +1,7 @@
-#Security.framework
+# Security.framework
+## Sebastien
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/Security.framework/Headers/Authorization.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/Authorization.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/Security.framework/Headers/Authorization.h	2017-02-23 22:56:19.000000000 -0500
-+++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/Authorization.h	2017-05-26 22:40:28.000000000 -0400
-@@ -90,7 +90,7 @@
- 	errAuthorizationInvalidTag              = -60003, /* The authorization tag is invalid. */
- 	errAuthorizationInvalidPointer          = -60004, /* The returned authorization is invalid. */
- 	errAuthorizationDenied                  = -60005, /* The authorization was denied. */
--	errAuthorizationCanceled                = -60006, /* The authorization was cancelled by the user. */
-+	errAuthorizationCanceled                = -60006, /* The authorization was canceled by the user. */
- 	errAuthorizationInteractionNotAllowed   = -60007, /* The authorization was denied since no user interaction was possible. */
- 	errAuthorizationInternal                = -60008, /* Unable to obtain authorization for this operation. */
- 	errAuthorizationExternalizeNotAllowed	= -60009, /* The authorization is not allowed to be converted to an external format. */
-@@ -236,7 +236,7 @@
- 
- 	errAuthorizationDenied -60005 The authorization for one or more of the requested rights was denied.
- 
--	errAuthorizationCanceled -60006 The authorization was cancelled by the user.
-+	errAuthorizationCanceled -60006 The authorization was canceled by the user.
- 
- 	errAuthorizationInteractionNotAllowed -60007 The authorization was denied since no interaction with the user was allowed.
- */
 diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/Security.framework/Headers/AuthorizationPlugin.h /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/AuthorizationPlugin.h
 --- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.12.sdk/System/Library/Frameworks/Security.framework/Headers/AuthorizationPlugin.h	2016-10-09 19:29:38.000000000 -0400
 +++ /Applications/Xcode9-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/AuthorizationPlugin.h	2017-05-26 22:40:28.000000000 -0400

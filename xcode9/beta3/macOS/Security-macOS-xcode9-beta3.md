@@ -1,29 +1,7 @@
-#Security.framework
+# Security.framework
+## Sebastien
 
 ``` diff
-diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h
---- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h	2017-06-12 00:48:37.000000000 -0400
-+++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h	2017-06-30 03:12:10.000000000 -0400
-@@ -30,6 +30,7 @@
- 
- #include <TargetConditionals.h>
- #include <stdint.h>
-+#include <CoreFoundation/CFBase.h> /* CF_ENUM */
- 
- /*
-  * Defined as enum for debugging, but in the protocol
-diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/SecureDownload.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/SecureDownload.h
---- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/SecureDownload.h	2017-06-11 21:18:20.000000000 -0400
-+++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/SecureDownload.h	2017-06-29 23:01:10.000000000 -0400
-@@ -55,7 +55,7 @@
- 
- #include <CoreFoundation/CoreFoundation.h>
- #include <Security/SecBase.h>
--
-+#include <Security/SecTrust.h> /* SecTrustRef */
- 
- 
- typedef struct OpaqueSecureDownload *SecureDownloadRef;
 diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h
 --- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h	2017-06-11 21:18:20.000000000 -0400
 +++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h	2017-06-30 01:44:04.000000000 -0400
@@ -63,50 +41,4 @@ diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.pla
  
  CF_IMPLICIT_BRIDGING_DISABLED
  CF_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/certextensions.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/certextensions.h
---- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/certextensions.h	2017-06-11 21:18:20.000000000 -0400
-+++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/certextensions.h	2017-06-29 23:01:10.000000000 -0400
-@@ -31,6 +31,7 @@
- #if SEC_OS_OSX
- 
- #include <Security/cssmtype.h>
-+#include <Security/x509defs.h> /* CSSM_X509_RDN_PTR */
- #pragma clang diagnostic push
- #pragma clang diagnostic ignored "-Wdeprecated-declarations"
- 
-diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/cssmkrspi.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/cssmkrspi.h
---- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/cssmkrspi.h	2017-06-11 21:18:20.000000000 -0400
-+++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/cssmkrspi.h	2017-06-29 23:01:10.000000000 -0400
-@@ -27,6 +27,7 @@
- #define _CSSMKRSPI_H_  1
- 
- #include <Security/cssmtype.h>
-+#include <Security/cssmkrapi.h> /* CSSM_KRSP_HANDLE */
- 
- #ifdef __cplusplus
- extern "C" {
-diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/cssmspi.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/cssmspi.h
---- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/cssmspi.h	2017-06-11 21:18:20.000000000 -0400
-+++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/cssmspi.h	2017-06-29 23:01:10.000000000 -0400
-@@ -27,6 +27,7 @@
- #define _CSSMSPI_H_  1
- 
- #include <Security/cssmtype.h>
-+#include <Security/cssmspi.h> /* CSSM_UPCALLS_PTR */
- 
- #ifdef __cplusplus
- extern "C" {
-diff -ruN /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/emmspi.h /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/emmspi.h
---- /Applications/Xcode9-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/emmspi.h	2017-06-11 21:18:20.000000000 -0400
-+++ /Applications/Xcode9-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/Security.framework/Headers/emmspi.h	2017-06-29 23:01:10.000000000 -0400
-@@ -27,6 +27,8 @@
- #define _EMMSPI_H_  1
- 
- #include <Security/cssmtype.h>
-+#include <Security/emmtype.h> /* CSSM_MANAGER_EVENT_NOTIFICATION */
-+#include <Security/cssmspi.h> /* CSSM_UPCALLS_PTR */
- 
- #ifdef __cplusplus
- extern "C" {
-
 ```
