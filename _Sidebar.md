@@ -6,6 +6,7 @@ Bindings
 - [README](https://github.com/xamarin/xamarin-macios/wiki/BINDINGS)
 - [xcode9 Status](https://github.com/xamarin/xamarin-macios/wiki/xcode9-Bindings-Status)
 - [xcode9.1 Status](https://github.com/xamarin/xamarin-macios/wiki/xcode9.1-Bindings-Status)
+- [xcode9.2 Status](https://github.com/xamarin/xamarin-macios/wiki/xcode9.2-Bindings-Status)
 
 Tips & tricks
 =============
