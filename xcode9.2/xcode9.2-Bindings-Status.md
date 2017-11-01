@@ -1,7 +1,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode9.2-beta1) **???** <br>  |
-| **AudioToolbox** | [b1](AudioToolbox-iOS-xcode9.2-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode9.2-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode9.2-beta1) **???** <br>  |
+| ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode9.2-beta1) *nothing* <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode9.2-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode9.2-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode9.2-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode9.2-beta1) **???** <br>  |
 | **AVKit** | - | [b1](AVKit-tvOS-xcode9.2-beta1) **???** <br>  | - | - |
 | **Contacts** | [b1](Contacts-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode9.2-beta1) **???** <br>  | [b1](Contacts-macOS-xcode9.2-beta1) **???** <br>  |
@@ -11,7 +11,7 @@
 | **HealthKit** | [b1](HealthKit-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9.2-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode9.2-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
 | **Intents** | [b1](Intents-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9.2-beta1) **???** <br>  | [b1](Intents-macOS-xcode9.2-beta1) **???** <br>  |
-| **IntentsUI** | [b1](IntentsUI-iOS-xcode9.2-beta1) **???** <br>  | - | - | - |
+| ~~IntentsUI~~ | [~~b1~~](IntentsUI-iOS-xcode9.2-beta1) *nothing* <br>  | - | - | - |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9.2-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9.2-beta1) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.2-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9.2-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9.2-beta1) **???** <br>  |
 | **Metal** | [b1](Metal-iOS-xcode9.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode9.2-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode9.2-beta1) **???** <br>  |
