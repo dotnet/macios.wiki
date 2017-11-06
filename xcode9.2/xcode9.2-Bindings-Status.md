@@ -10,10 +10,9 @@
 | **CoreML** | [b1](CoreML-iOS-xcode9.2-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode9.2-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode9.2-beta1) **???** <br>  | [b1](CoreML-macOS-xcode9.2-beta1) **???** <br>  [b2](CoreML-macOS-xcode9.2-beta2) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9.2-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode9.2-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
-| **ImageIO** | [b2](ImageIO-iOS-xcode9.2-beta2) **???** <br>  | [b2](ImageIO-tvOS-xcode9.2-beta2) **???** <br>  | [b2](ImageIO-watchOS-xcode9.2-beta2) **???** <br>  | [b2](ImageIO-macOS-xcode9.2-beta2) **???** <br>  |
+| ~~ImageIO~~ | [~~b2~~](ImageIO-iOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-tvOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-watchOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-macOS-xcode9.2-beta2) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9.2-beta1) **???** <br>  | [b1](Intents-macOS-xcode9.2-beta1) **???** <br>  |
 | ~~IntentsUI~~ | [~~b1~~](IntentsUI-iOS-xcode9.2-beta1) *nothing* <br>  | - | - | - |
-| **Kernel** | - | - | - | [b2](Kernel-macOS-xcode9.2-beta2) **???** <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9.2-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9.2-beta1) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.2-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9.2-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9.2-beta1) **???** <br>  |
 | **Metal** | [b1](Metal-iOS-xcode9.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode9.2-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode9.2-beta1) **???** <br>  |
@@ -26,8 +25,8 @@
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9.2-beta1) **???** <br>  [b2](ReplayKit-iOS-xcode9.2-beta2) **???** <br>  | [b1](ReplayKit-tvOS-xcode9.2-beta1) **???** <br>  [b2](ReplayKit-tvOS-xcode9.2-beta2) **???** <br>  | - | - |
 | **SceneKit** | [b1](SceneKit-iOS-xcode9.2-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode9.2-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode9.2-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode9.2-beta1) **???** <br>  |
 | ~~Security~~ | [~~b1~~](Security-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Security-tvOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Security-macOS-xcode9.2-beta1) *nothing* <br>  |
-| **SpriteKit** | [~~b1~~](SpriteKit-iOS-xcode9.2-beta1) *nothing* <br>  [b2](SpriteKit-iOS-xcode9.2-beta2) **???** <br>  | [~~b1~~](SpriteKit-tvOS-xcode9.2-beta1) *nothing* <br>  [b2](SpriteKit-tvOS-xcode9.2-beta2) **???** <br>  | [~~b1~~](SpriteKit-watchOS-xcode9.2-beta1) *nothing* <br>  [b2](SpriteKit-watchOS-xcode9.2-beta2) **???** <br>  | [~~b1~~](SpriteKit-macOS-xcode9.2-beta1) *nothing* <br>  [b2](SpriteKit-macOS-xcode9.2-beta2) **???** <br>  |
-| **StoreKit** | [b1](StoreKit-iOS-xcode9.2-beta1) **???** <br>  [b2](StoreKit-iOS-xcode9.2-beta2) **???** <br>  | [b1](StoreKit-tvOS-xcode9.2-beta1) **???** <br>  [b2](StoreKit-tvOS-xcode9.2-beta2) **???** <br>  | - | - |
+| ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode9.2-beta1) *nothing* <br>  [~~b2~~](SpriteKit-iOS-xcode9.2-beta2) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode9.2-beta1) *nothing* <br>  [~~b2~~](SpriteKit-tvOS-xcode9.2-beta2) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode9.2-beta1) *nothing* <br>  [~~b2~~](SpriteKit-watchOS-xcode9.2-beta2) *nothing* <br>  | [~~b1~~](SpriteKit-macOS-xcode9.2-beta1) *nothing* <br>  [~~b2~~](SpriteKit-macOS-xcode9.2-beta2) *nothing* <br>  |
+| **StoreKit** | [b1](StoreKit-iOS-xcode9.2-beta1) **???** <br>  [~~b2~~](StoreKit-iOS-xcode9.2-beta2) *nothing* <br>  | [b1](StoreKit-tvOS-xcode9.2-beta1) **???** <br>  [~~b2~~](StoreKit-tvOS-xcode9.2-beta2) *nothing* <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode9.2-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode9.2-beta1) **???** <br>  | - | - |
 | ~~Vision~~ | [~~b1~~](Vision-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Vision-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](Vision-macOS-xcode9.2-beta1) *nothing* <br>  |
 | **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
