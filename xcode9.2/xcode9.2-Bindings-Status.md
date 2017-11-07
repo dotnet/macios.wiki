@@ -6,7 +6,7 @@
 | **AVKit** | - | [b1](AVKit-tvOS-xcode9.2-beta1) **???** <br>  | - | - |
 | **Contacts** | [b1](Contacts-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode9.2-beta1) **???** <br>  | [b1](Contacts-macOS-xcode9.2-beta1) **???** <br>  |
 | **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode9.2-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode9.2-beta1) **???** <br>  | - | - |
-| **CoreGraphics** | [b1](CoreGraphics-iOS-xcode9.2-beta1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode9.2-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode9.2-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode9.2-beta1) **???** <br>  |
+| ~~CoreGraphics~~ | [~~b1~~](CoreGraphics-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-tvOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-watchOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-macOS-xcode9.2-beta1) *nothing* <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode9.2-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode9.2-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode9.2-beta1) **???** <br>  | [b1](CoreML-macOS-xcode9.2-beta1) **???** <br>  [b2](CoreML-macOS-xcode9.2-beta2) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9.2-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode9.2-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
