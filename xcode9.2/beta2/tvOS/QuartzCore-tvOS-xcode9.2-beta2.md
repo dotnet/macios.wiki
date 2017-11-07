@@ -1,4 +1,5 @@
-#QuartzCore.framework
+# QuartzCore.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode92-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h /Applications/Xcode92-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h
@@ -27,20 +28,5 @@ diff -ruN /Applications/Xcode92-beta1.app/Contents/Developer/Platforms/AppleTVOS
  /* When false (the default value) changes to the layer's render buffer
   * appear on-screen asynchronously to normal layer updates. When true,
   * changes to the MTL content are sent to the screen via the standard
-@@ -91,9 +100,11 @@
- 
- 
- 
--/* This property controls if nextDrawable is allowed to timeout and return nil if
-- * the system does not have a free drawable available for longer than one second.
-- * The default value is YES. */
-+
-+/* Controls if `-nextDrawable' is allowed to timeout after 1 second and return nil if
-+ * the system does not have a free drawable available. The default value is YES.
-+ * If set to NO, then `-nextDrawable' will block forever until a free drawable is available. */
-+
- @property BOOL allowsNextDrawableTimeout CA_AVAILABLE_STARTING (10.13, 11.0, 11.0, 4.0);
- 
- @end
 
 ```

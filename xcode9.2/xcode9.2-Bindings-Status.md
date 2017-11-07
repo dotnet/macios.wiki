@@ -14,14 +14,14 @@
 | **Intents** | [b1](Intents-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9.2-beta1) **???** <br>  | [b1](Intents-macOS-xcode9.2-beta1) **???** <br>  |
 | ~~IntentsUI~~ | [~~b1~~](IntentsUI-iOS-xcode9.2-beta1) *nothing* <br>  | - | - | - |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9.2-beta1) **Sebastien** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9.2-beta1) **Sebastien** <br>  |
-| **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.2-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9.2-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9.2-beta1) **???** <br>  |
+| **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.2-beta1) **Sebastien** <br>  | [b1](MediaPlayer-tvOS-xcode9.2-beta1) **Sebastien** <br>  | - | [b1](MediaPlayer-macOS-xcode9.2-beta1) **Sebastien** <br>  |
 | ~~Metal~~ | [~~b1~~](Metal-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Metal-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](Metal-macOS-xcode9.2-beta1) *nothing* <br>  |
 | **MetalKit** | [~~b1~~](MetalKit-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalKit-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [b1](MetalKit-macOS-xcode9.2-beta1) **???** <br>  |
 | ~~MetalPerformanceShaders~~ | [~~b1~~](MetalPerformanceShaders-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalPerformanceShaders-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](MetalPerformanceShaders-macOS-xcode9.2-beta1) *nothing* <br>  |
 | ~~ModelIO~~ | [~~b1~~](ModelIO-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](ModelIO-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b2~~](ModelIO-macOS-xcode9.2-beta2) *nothing* <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode9.2-beta1) **Sebastien** <br>  | - | [b1](PassKit-watchOS-xcode9.2-beta1) **Sebastien** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode9.2-beta1) **???** <br>  | - | - | - |
-| **QuartzCore** | [b2](QuartzCore-iOS-xcode9.2-beta2) **???** <br>  | [b2](QuartzCore-tvOS-xcode9.2-beta2) **???** <br>  | - | [b2](QuartzCore-macOS-xcode9.2-beta2) **???** <br>  |
+| **QuartzCore** | [b2](QuartzCore-iOS-xcode9.2-beta2) **Sebastien** <br>  | [b2](QuartzCore-tvOS-xcode9.2-beta2) **Sebastien** <br>  | - | [b2](QuartzCore-macOS-xcode9.2-beta2) **Sebastien** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9.2-beta1) **???** <br>  [b2](ReplayKit-iOS-xcode9.2-beta2) **???** <br>  | [b1](ReplayKit-tvOS-xcode9.2-beta1) **???** <br>  [b2](ReplayKit-tvOS-xcode9.2-beta2) **???** <br>  | - | - |
 | **SceneKit** | [b1](SceneKit-iOS-xcode9.2-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode9.2-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode9.2-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode9.2-beta1) **???** <br>  |
 | ~~Security~~ | [~~b1~~](Security-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Security-tvOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Security-macOS-xcode9.2-beta1) *nothing* <br>  |
@@ -29,7 +29,7 @@
 | **StoreKit** | [b1](StoreKit-iOS-xcode9.2-beta1) **???** <br>  [~~b2~~](StoreKit-iOS-xcode9.2-beta2) *nothing* <br>  | [b1](StoreKit-tvOS-xcode9.2-beta1) **???** <br>  [~~b2~~](StoreKit-tvOS-xcode9.2-beta2) *nothing* <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode9.2-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode9.2-beta1) **???** <br>  | - | - |
 | ~~Vision~~ | [~~b1~~](Vision-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Vision-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](Vision-macOS-xcode9.2-beta1) *nothing* <br>  |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
+| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode9.2-beta1) **Sebastien** <br>  | - |
 ### HOWTO
 * **Do not directly modify the table (it's generated) or the script**;
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
