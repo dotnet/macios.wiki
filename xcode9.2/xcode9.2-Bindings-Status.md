@@ -13,9 +13,9 @@
 | ~~ImageIO~~ | [~~b2~~](ImageIO-iOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-tvOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-watchOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-macOS-xcode9.2-beta2) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9.2-beta1) **???** <br>  | [b1](Intents-macOS-xcode9.2-beta1) **???** <br>  |
 | ~~IntentsUI~~ | [~~b1~~](IntentsUI-iOS-xcode9.2-beta1) *nothing* <br>  | - | - | - |
-| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9.2-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9.2-beta1) **???** <br>  |
+| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9.2-beta1) **Sebastien** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9.2-beta1) **Sebastien** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.2-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9.2-beta1) **???** <br>  | - | [b1](MediaPlayer-macOS-xcode9.2-beta1) **???** <br>  |
-| **Metal** | [b1](Metal-iOS-xcode9.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode9.2-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode9.2-beta1) **???** <br>  |
+| ~~Metal~~ | [~~b1~~](Metal-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Metal-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](Metal-macOS-xcode9.2-beta1) *nothing* <br>  |
 | **MetalKit** | [~~b1~~](MetalKit-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalKit-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [b1](MetalKit-macOS-xcode9.2-beta1) **???** <br>  |
 | ~~MetalPerformanceShaders~~ | [~~b1~~](MetalPerformanceShaders-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalPerformanceShaders-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](MetalPerformanceShaders-macOS-xcode9.2-beta1) *nothing* <br>  |
 | ~~ModelIO~~ | [~~b1~~](ModelIO-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](ModelIO-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b2~~](ModelIO-macOS-xcode9.2-beta2) *nothing* <br>  |
