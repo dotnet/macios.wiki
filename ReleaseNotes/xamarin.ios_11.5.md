@@ -1,18 +1,18 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:11.4.0
-releasedate:2017-09-19
+version:11.5.1
+releasedate:2017-11-07
 
 <div class="note">
-	<b>Master Daily Builds</b>
-	This version of Xamarin.iOS will ship as part of Xamarin **dev15.5** releases.
+	<b>Xcode 9.2 Daily Builds</b>
+	This version of Xamarin.iOS previews our support for Xcode 9.2.
 </div>
 
 Requirements
 ============
 
-- The latest features and API requires Xcode 8.3 and the bundled iOS, tvOS and watchOS SDKs;
-- Apple Xcode 8.3 requires a Mac running OSX 10.12 (Sierra) or newer;
+- The latest features and API requires Xcode 9.2 **beta 2** and the bundled iOS, tvOS and watchOS SDKs;
+- Apple Xcode 9.2 **beta 2** requires a Mac running OSX 10.12 (Sierra) or newer;
 
 What's New
 ==========

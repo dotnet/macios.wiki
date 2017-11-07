@@ -1,6 +1,6 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode9.2-beta1) **???** <br>  |
+| ~~AppKit~~ | - | - | - | [~~b1~~](AppKit-macOS-xcode9.2-beta1) *nothing* <br>  |
 | ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode9.2-beta1) *nothing* <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode9.2-beta1) **???** <br>  [b2](AVFoundation-iOS-xcode9.2-beta2) **???** <br>  | [b1](AVFoundation-tvOS-xcode9.2-beta1) **???** <br>  [b2](AVFoundation-tvOS-xcode9.2-beta2) **???** <br>  | [b1](AVFoundation-watchOS-xcode9.2-beta1) **???** <br>  [b2](AVFoundation-watchOS-xcode9.2-beta2) **???** <br>  | [b1](AVFoundation-macOS-xcode9.2-beta1) **???** <br>  [b2](AVFoundation-macOS-xcode9.2-beta2) **???** <br>  |
 | **AVKit** | - | [b1](AVKit-tvOS-xcode9.2-beta1) **???** <br>  | - | - |
