@@ -19,7 +19,7 @@
 | **MetalKit** | [~~b1~~](MetalKit-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalKit-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [b1](MetalKit-macOS-xcode9.2-beta1) **???** <br>  |
 | ~~MetalPerformanceShaders~~ | [~~b1~~](MetalPerformanceShaders-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalPerformanceShaders-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](MetalPerformanceShaders-macOS-xcode9.2-beta1) *nothing* <br>  |
 | ~~ModelIO~~ | [~~b1~~](ModelIO-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](ModelIO-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b2~~](ModelIO-macOS-xcode9.2-beta2) *nothing* <br>  |
-| **PassKit** | [b1](PassKit-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode9.2-beta1) **???** <br>  | - |
+| **PassKit** | [b1](PassKit-iOS-xcode9.2-beta1) **Sebastien** <br>  | - | [b1](PassKit-watchOS-xcode9.2-beta1) **Sebastien** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode9.2-beta1) **???** <br>  | - | - | - |
 | **QuartzCore** | [b2](QuartzCore-iOS-xcode9.2-beta2) **???** <br>  | [b2](QuartzCore-tvOS-xcode9.2-beta2) **???** <br>  | - | [b2](QuartzCore-macOS-xcode9.2-beta2) **???** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode9.2-beta1) **???** <br>  [b2](ReplayKit-iOS-xcode9.2-beta2) **???** <br>  | [b1](ReplayKit-tvOS-xcode9.2-beta1) **???** <br>  [b2](ReplayKit-tvOS-xcode9.2-beta2) **???** <br>  | - | - |
