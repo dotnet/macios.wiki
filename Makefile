@@ -1,12 +1,21 @@
 TOP=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode91-beta1.app
-XCODE_NEW=/Applications/Xcode91-beta2.app
+XCODE_OLD=/Applications/Xcode92-beta1.app
+XCODE_NEW=/Applications/Xcode92-beta2.app
 
+BRANCH?=$(PACKAGE_HEAD_BRANCH)
 WIKI=.
 SUFFIX=beta2
-DIFF_DIR=$(WIKI)/xcode9.1/$(SUFFIX)
+DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
+
+# remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
+UNSUPPORTED_FRAMEWORKS =	\
+	AudioVideoBridging		\
+	IOBluetooth				\
+	IOKit					\
+	Kernel					\
+	ScreenSaver				\
 
 # unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
 
@@ -17,4 +26,7 @@ diff:
 	csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ $(XCODE_NEW)/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ $(DIFF_DIR)/watchOS
 
 all:
-	csharp update.csharp $(PACKAGE_HEAD_BRANCH)
+	csharp update.csharp $(BRANCH)
+	for fx in $(UNSUPPORTED_FRAMEWORKS); do \
+		find $(BRANCH) -name $$fx* -delete;	\
+	done
