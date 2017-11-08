@@ -16,7 +16,7 @@
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9.2-beta1) **Sebastien** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9.2-beta1) **Sebastien** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.2-beta1) **Sebastien** <br>  | [b1](MediaPlayer-tvOS-xcode9.2-beta1) **Sebastien** <br>  | - | [b1](MediaPlayer-macOS-xcode9.2-beta1) **Sebastien** <br>  |
 | ~~Metal~~ | [~~b1~~](Metal-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](Metal-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](Metal-macOS-xcode9.2-beta1) *nothing* <br>  |
-| **MetalKit** | [~~b1~~](MetalKit-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalKit-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [b1](MetalKit-macOS-xcode9.2-beta1) **???** <br>  |
+| ~~MetalKit~~ | [~~b1~~](MetalKit-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalKit-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](MetalKit-macOS-xcode9.2-beta1) *nothing* <br>  |
 | ~~MetalPerformanceShaders~~ | [~~b1~~](MetalPerformanceShaders-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](MetalPerformanceShaders-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](MetalPerformanceShaders-macOS-xcode9.2-beta1) *nothing* <br>  |
 | ~~ModelIO~~ | [~~b1~~](ModelIO-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](ModelIO-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b2~~](ModelIO-macOS-xcode9.2-beta2) *nothing* <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode9.2-beta1) **Sebastien** <br>  | - | [b1](PassKit-watchOS-xcode9.2-beta1) **Sebastien** <br>  | - |
