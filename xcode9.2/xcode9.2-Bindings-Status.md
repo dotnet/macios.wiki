@@ -11,7 +11,7 @@
 | **HealthKit** | [b1](HealthKit-iOS-xcode9.2-beta1) **Alex** <br>  | - | [b1](HealthKit-watchOS-xcode9.2-beta1) **Alex** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9.2-beta1) **Alex** <br>  | [b1](HomeKit-tvOS-xcode9.2-beta1) **Alex** <br>  | [b1](HomeKit-watchOS-xcode9.2-beta1) **Alex** <br>  | - |
 | ~~ImageIO~~ | [~~b2~~](ImageIO-iOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-tvOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-watchOS-xcode9.2-beta2) *nothing* <br>  | [~~b2~~](ImageIO-macOS-xcode9.2-beta2) *nothing* <br>  |
-| **Intents** | [b1](Intents-iOS-xcode9.2-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9.2-beta1) **???** <br>  | [b1](Intents-macOS-xcode9.2-beta1) **???** <br>  |
+| **Intents** | [b1](Intents-iOS-xcode9.2-beta1) **Alex** <br>  | - | [b1](Intents-watchOS-xcode9.2-beta1) **Alex** <br>  | [b1](Intents-macOS-xcode9.2-beta1) **Alex** <br>  |
 | ~~IntentsUI~~ | [~~b1~~](IntentsUI-iOS-xcode9.2-beta1) *nothing* <br>  | - | - | - |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode9.2-beta1) **Sebastien** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode9.2-beta1) **Sebastien** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.2-beta1) **Sebastien** <br>  | [b1](MediaPlayer-tvOS-xcode9.2-beta1) **Sebastien** <br>  | - | [b1](MediaPlayer-macOS-xcode9.2-beta1) **Sebastien** <br>  |
