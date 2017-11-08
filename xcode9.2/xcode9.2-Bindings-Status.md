@@ -3,7 +3,7 @@
 | ~~AppKit~~ | - | - | - | [~~b1~~](AppKit-macOS-xcode9.2-beta1) *nothing* <br>  |
 | ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode9.2-beta1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode9.2-beta1) *nothing* <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode9.2-beta1) **Alex** <br>  [b2](AVFoundation-iOS-xcode9.2-beta2) **Alex** <br>  | [b1](AVFoundation-tvOS-xcode9.2-beta1) **Alex** <br>  [b2](AVFoundation-tvOS-xcode9.2-beta2) **Alex** <br>  | [b1](AVFoundation-watchOS-xcode9.2-beta1) **Alex** <br>  [b2](AVFoundation-watchOS-xcode9.2-beta2) **Alex** <br>  | [b1](AVFoundation-macOS-xcode9.2-beta1) **Alex** <br>  [b2](AVFoundation-macOS-xcode9.2-beta2) **Alex** <br>  |
-| **AVKit** | - | [b1](AVKit-tvOS-xcode9.2-beta1) **???** <br>  | - | - |
+| **AVKit** | - | [b1](AVKit-tvOS-xcode9.2-beta1) **Alex** <br>  | - | - |
 | Contacts | [~~b1~~](Contacts-iOS-xcode9.2-beta1) [PR2970](https://github.com/xamarin/xamarin-macios/pull/2970) <br>  | - | [~~b1~~](Contacts-watchOS-xcode9.2-beta1) [PR2970](https://github.com/xamarin/xamarin-macios/pull/2970) <br>  | [~~b1~~](Contacts-macOS-xcode9.2-beta1) [PR2970](https://github.com/xamarin/xamarin-macios/pull/2970) <br>  |
 | **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode9.2-beta1) **Sebastien** <br>  | [b1](CoreBluetooth-tvOS-xcode9.2-beta1) **Sebastien** <br>  | - | - |
 | ~~CoreGraphics~~ | [~~b1~~](CoreGraphics-iOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-tvOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-watchOS-xcode9.2-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-macOS-xcode9.2-beta1) *nothing* <br>  |
