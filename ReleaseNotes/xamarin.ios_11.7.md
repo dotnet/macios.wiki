@@ -1,6 +1,6 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
-version:11.5.0
+version:11.7.0
 releasedate:
 
 <div class="note">
@@ -11,14 +11,14 @@ releasedate:
 Requirements
 ============
 
-- The latest features and API requires Xcode 9 and the bundled iOS, tvOS and watchOS SDKs;
-- Apple Xcode 9requires a Mac running OSX 10.12 (Sierra) or newer;
+- The latest features and API requires Xcode 9.1 and the bundled iOS, tvOS and watchOS SDKs;
+- Apple Xcode 9.1 requires a Mac running OSX 10.12 (Sierra) or newer;
 
 What's New
 ==========
 
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
-using the `master` branch, and is based on Mono 5.4.
+using the `master` branch, and is based on Mono 5.8 (2017-10).
 
 ### API diff
 
