@@ -1,7 +1,7 @@
 id:23e82b9c-09e5-428f-9aab-196687fb6ebd
 title:Xamarin.iOS
 version:11.5.1
-releasedate:2017-11-07
+releasedate:2017-11-13
 
 <div class="note">
 	<b>Xcode 9.2 Daily Builds</b>
@@ -18,7 +18,28 @@ What's New
 ==========
 
 This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
-using the `d15-5` branch, and is based on Mono 5.4.
+and is based on our upcoming [Xamarin.iOS 11.4](https://developer.xamarin.com/releases/ios/xamarin.ios_11/xamarin.ios_11.2/)
+release (d15-5) based on Mono 5.4.
+
+There were very few changes, split across most frameworks, in the SDKs. Bindings for the following frameworks have been updated for iOS 11.2, tvOS 11.2 and watchOS 4.2:
+* AVFoundation
+* AVKit
+* Contacts
+* CoreAnimation (QuartzCore)
+* CoreBluetooth
+* CoreML
+* HealthKit
+* HomeKit
+* Intents
+* LocalAuthentication
+* MediaPlayer
+* PassKit
+* PDFKit
+* ReplayKit
+* SceneKit
+* StoreKit
+* UIKit
+* WatchKit
 
 ### API diff
 
