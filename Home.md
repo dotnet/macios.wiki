@@ -17,7 +17,7 @@ Here we keep the initial drafts for release notes based on our main work (on mas
 * [Xamarin.iOS 11.5 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.5)
 * [Xamarin.iOS 11.7 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.7)
 
-* [Xamarin.Mac 4.1 (master)](https://github.com/xamarin/xamarin-macios/wiki/ReleaseNotes/xamarin.mac_4.1)
+* [Xamarin.Mac 4.1 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_4.1)
 
 Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
 
