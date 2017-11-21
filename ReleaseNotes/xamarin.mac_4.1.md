@@ -16,6 +16,7 @@ Last Update: 11/20/2017
 ### Installing
 
 <--- 
+
 {if stable}
 
 * Visual Studio 2017 – [Visual Studio Installer](https://docs.microsoft.com/visualstudio/install/update-visual-studio)
@@ -27,6 +28,7 @@ Last Update: 11/20/2017
 * Visual Studio 2017 version 15.5 Preview – Visual Studio Preview Installer
 * Visual Studio 2017 for Mac – Beta updater channel
 * Visual Studio 2015 Tools for Xamarin – Beta updater channel
+
 -->
 
 #### Requirements
