@@ -15,7 +15,10 @@ Last Update: 11/20/2017
 
 ### Installing
 
-<--- 
+<!--- For wiki <--->
+https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/
+
+<!--- For website
 
 {if stable}
 
