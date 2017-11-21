@@ -15,10 +15,11 @@ Last Update: 11/20/2017
 
 ### Installing
 
-<!--- For wiki <--->
-https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/
+<!--- !!!: For wiki <--->
 
-<!--- For website
+For daily builds install a package from our [public jenkins](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/).
+
+<!--- !!!: For website
 
 {if stable}
 
@@ -45,14 +46,13 @@ Your feedback is important to us. If there are any problems with this release, c
 
 ### Release History
 
-This 
-
-<--- * {Month} {Day}, {Year} - {Product Name} {version} -->
+<!--- !!!: For website
+* {Month} {Day}, {Year} - {Product Name} {version} 
+* -->
 
 You can learn more about how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
 
-// Release details sections are listed below with the most recent release listed first. 
-// Template:
+<!--- !!!: For website
 ## {Month} {Day}, {Year} - {Product Name} {version}
 {if stable}
 > This version is included in the Visual Studio 2017 version {version} release.
@@ -63,21 +63,27 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 {if preview}
 > This version is included in the Visual Studio 2017 version {version + Preview (N)} release.
 //Example: This version is included in the Visual Studio 2017 version 15.5 Preview 2 release.
+-->
 
 ### Issues Fixed
+
+<!---
 * [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
-* [{DevCom Title}](https://developercommunity.visualstudio.com/)
+-->
 
 ### Breaking Changes
+<!---
 * [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
-* [{DevCom Title}](https://developercommunity.visualstudio.com/)
-
+-->
 ### Integrated Mono Features/Fixes
 
-{Product} uses [{Mono Version}]() [{commit number}]().
+<!---
+Xamarin.Mac uses [{Mono Version}]() [{commit number}]().
 * [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
+-->
 
 ## What's New in this Release
+<!---
 // List out all new features or enhancements that were changed. Include links inline if applicable to docs, etc.
 // This summary area is for a short one-liner
 * [New Feature is really exciting]()
@@ -88,12 +94,15 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 {Paragraph detailing the feature or change}
 {Images if applicable}
 {Links to docs or guides "For More on...."}
+-->
 
 ## Known Issues
+<!---
 // These should be defined as a [KNOWN ISSUE](https://devdiv.visualstudio.com/DevDiv/_wiki?pagePath=%2FXamarin%2FPM-Team%2FRelease-Notes-Reform%2FGuide-to-Release-Notes).
 ### {Title}
 {Paragraph detailing known issue}
 {Links to respective bug or devcom item}
+-->
 
 ## API Diff
 
