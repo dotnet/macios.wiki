@@ -69,25 +69,17 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 
 
 * [32022](https://bugzilla.xamarin.com/show_bug.cgi?id=32022) -  [foundation] Fix DateTime from NSDate seconds (decimal) precision loss when converting.
-* [51263](https://bugzilla.xamarin.com/show_bug.cgi?id=51263) -  Fix CFMessagePort crash when returning data from callback
-* [51343](https://bugzilla.xamarin.com/show_bug.cgi?id=51343) -  validateMenuItem not called for menu items with c# events for the action
-* [56501](https://bugzilla.xamarin.com/show_bug.cgi?id=56501) -  MSB6002 command-line for MTouch task is too long, > 32000 characters
-* [57094](https://bugzilla.xamarin.com/show_bug.cgi?id=57094) -  Improve BI1014 - include name of unsupported field and valid types
-* [58243](https://bugzilla.xamarin.com/show_bug.cgi?id=58243) -  Add NSApplicationLaunchUserNotificationKey in more obvious location
-* [58251](https://bugzilla.xamarin.com/show_bug.cgi?id=58251) -  When looking for valid signing certificates, print out each invalid certificate and state why it's not valid
-* [58583](https://bugzilla.xamarin.com/show_bug.cgi?id=58583) -  error MM2001: Could not link assemblies. Reason: Object reference not set to an instance of an object (mixed-mode assembly reference)
-* [59186](https://bugzilla.xamarin.com/show_bug.cgi?id=59186) -  Copy mtouch MT0091 error to mmp, avoid hundred MM4162 errors
-* [59537](https://bugzilla.xamarin.com/show_bug.cgi?id=59537) -  CATextLayer.Alignment\* strings should be CATextLayerAlignment enum / type
-* [59635](https://bugzilla.xamarin.com/show_bug.cgi?id=59635) -  Window.Toolbar cannot be set to null
+* [51263](https://bugzilla.xamarin.com/show_bug.cgi?id=51263) -  [corefoundation] Fix CFMessagePort crash when returning data from callback
+* [51343](https://bugzilla.xamarin.com/show_bug.cgi?id=51343) -  [appkit] validateMenuItem not called for menu items with c# events for the action
+* [59537](https://bugzilla.xamarin.com/show_bug.cgi?id=59537) -  [coreanimation] CATextLayer.Alignment\* strings should be CATextLayerAlignment enum / type
+* [59635](https://bugzilla.xamarin.com/show_bug.cgi?id=59635) -  [appkit] Window.Toolbar cannot be set to null
 * [59647](https://bugzilla.xamarin.com/show_bug.cgi?id=59647) -  [mmp] Release mode AOT should delete dSYM files
 * [59911](https://bugzilla.xamarin.com/show_bug.cgi?id=59911) -  [AudioToolbox] Handle is not initialized when trying to create instance of InputAudioQueue
-* [59994](https://bugzilla.xamarin.com/show_bug.cgi?id=59994) -  Deadlock in the runtime when the GC runs and the XI runtime is releasing managed refs
-* [60233](https://bugzilla.xamarin.com/show_bug.cgi?id=60233) -  Assertion in dynamic-image.c
-* [60277](https://bugzilla.xamarin.com/show_bug.cgi?id=60277) -  Broken debugging in cases of mutli-level dependence and reflection (with linking)
-* [60294](https://bugzilla.xamarin.com/show_bug.cgi?id=60294) -  [mmp] registrar option in mmp does not show up in help
+* [59994](https://bugzilla.xamarin.com/show_bug.cgi?id=59994) -  [runtime] Deadlock in the runtime when the GC runs and the XI runtime is releasing managed refs
+* [60233](https://bugzilla.xamarin.com/show_bug.cgi?id=60233) -  [runtime] Assertion in dynamic-image.c
+* [60277](https://bugzilla.xamarin.com/show_bug.cgi?id=60277) -  [mmp] Fix broken debugging in cases due to stale symbols
+* [60294](https://bugzilla.xamarin.com/show_bug.cgi?id=60294) -  [mmp] Add registrar option to help
 * [60416](https://bugzilla.xamarin.com/show_bug.cgi?id=60416) -  [appkit] NSCollectionView.ValidateDrop should use 'ref', not 'out'.
-* [60423](https://bugzilla.xamarin.com/show_bug.cgi?id=60423) -  [security] Add RequestSharedWebCredential overload.
-* [60541](https://bugzilla.xamarin.com/show_bug.cgi?id=60541) -  Expose initWithDictionary:copyItems: in NS[Mutable]Dictionary
 
 <!---
 * [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
@@ -117,6 +109,16 @@ Xamarin.Mac uses [{Mono Version}]() [{commit number}]().
 {Images if applicable}
 {Links to docs or guides "For More on...."}
 -->
+
+* [57094](https://bugzilla.xamarin.com/show_bug.cgi?id=57094) -  [generator] Improve BI1014 - include name of unsupported field and valid types
+* [58243](https://bugzilla.xamarin.com/show_bug.cgi?id=58243) -  [appkit] Add NSApplicationLaunchUserNotificationKey in more obvious location
+* [58251](https://bugzilla.xamarin.com/show_bug.cgi?id=58251) -  [msbuild] When looking for valid signing certificates, print out each invalid certificate and state why it's not valid
+* [59186](https://bugzilla.xamarin.com/show_bug.cgi?id=59186) -  [mmp] Improve multiple MM4162 error use case by adding MM0091 error
+* [58583](https://bugzilla.xamarin.com/show_bug.cgi?id=58583) -  [mmp] Improve error message when handling mixed-mode assembly references
+* [60423](https://bugzilla.xamarin.com/show_bug.cgi?id=60423) -  [security] Add RequestSharedWebCredential overload.
+* [60541](https://bugzilla.xamarin.com/show_bug.cgi?id=60541) -  [foundation] Expose initWithDictionary:copyItems: in NS[Mutable]Dictionary
+
+
 
 ## Known Issues
 <!---
