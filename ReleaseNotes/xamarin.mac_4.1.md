@@ -1,13 +1,3 @@
-id:90876208-4f6a-4ed3-bcf4-e83ee501130f
-title:Xamarin.Mac
-version:4.1.0
-releasedate:
-
-<div class="note">
-	<b>Master Daily Builds</b>
-	This version of Xamarin.Mac will ship as part of Xamarin **dev15.6** releases.
-</div>
-
 # Xamarin.Mac 4.1
 Last Update: 11/20/2017
 
@@ -37,14 +27,16 @@ For daily builds install a package from our [public jenkins](https://jenkins.mon
 
 #### Requirements
 
-- The latest features and API requires Xcode 9.1 and the bundled macOS SDKs;
-- Apple Xcode 9.1 requires a Mac running macOS 10.12 (Sierra) or newer;
+* The latest features and API requires Xcode 9.1 and the bundled macOS SDKs;
+* Apple Xcode 9.1 requires a Mac running macOS 10.12.6 (Sierra) or newer;
 
 ### Feedback
 
 Your feedback is important to us. If there are any problems with this release, check the [Xamarin.Mac Forums](https://forums.xamarin.com/categories/mac) and [Xamarin Bugzilla Tracker](https://bugzilla.xamarin.com/query.cgi) for existing issues. If you do not find any matching issue, please feel free to [start a new discussion](https://forums.xamarin.com/post/discussion/mac) and [report an issue](https://bugzilla.xamarin.com/enter_bug.cgi?product=Xamarin.Mac).
 
 ### Release History
+
+This version Xamarin.Mac correspond to our **15.6** (`d15-6`) milestone.
 
 <!--- !!!: For website
 * {Month} {Day}, {Year} - {Product Name} {version} 
@@ -91,10 +83,9 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 -->
 ### Integrated Mono Features/Fixes
 
-<!---
-Xamarin.Mac uses [{Mono Version}]() [{commit number}]().
-* [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
--->
+Xamarin.Mac uses a customized runtime and base class librairies (BCL) from [Mono 5.x](https://github.com/mono/mono/commits/2017-10) ([hash](https://github.com/mono/mono/commit/hash)).
+
+Additional information can be found in Mono [release notes](http://www.mono-project.com/docs/about-mono/releases/5.x/).
 
 ## What's New in this Release
 <!---
@@ -134,6 +125,6 @@ This is a live document so there's no static list to link to. However our [Jenki
 
 ## Open Source
 
-This release is built upon our [open sourced SDK](https://github.com/xamarin/xamarin-macios),
-using the `master` branch, and is based on Mono 5.8 (2017-10).
-
+Xamarin.Mac is based on the following open-source repositories:
+* [xamarin-macios](https://github.com/xamarin/xamarin-macios) branch `master`
+* [mono](https://github.com/mono/mono/tree/2017-10) branch `2017-10`

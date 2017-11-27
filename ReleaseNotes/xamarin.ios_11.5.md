@@ -70,7 +70,7 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 
 ### Integrated Mono Features/Fixes
 
-Xamarin.iOS uses [Mono 5.4](https://github.com/mono/mono/commits/d15-5-2017-06) ([950ea65c3ba](https://github.com/mono/mono/commit/950ea65c3ba571cd139dc34b48d7101a2e894993)).
+Xamarin.iOS uses a customized runtime and base class librairies (BCL) from [Mono 5.4](https://github.com/mono/mono/commits/d15-5-2017-06) ([950ea65c3ba](https://github.com/mono/mono/commit/950ea65c3ba571cd139dc34b48d7101a2e894993)).
 
 Additional information can be found in Mono [release notes](http://www.mono-project.com/docs/about-mono/releases/5.4.0/).
 
@@ -161,4 +161,6 @@ This is a live document so there's no static list to link to. However our [Jenki
 ## Open Source
 
 Xamarin.iOS is based on the following open-source repositories:
-* [xamarin-macios](https://github.com/xamarin/xamarin-macios/tree/xcode9.2)
+* [xamarin-macios](https://github.com/xamarin/xamarin-macios/tree/xcode9.2) branch `xcode9.2`
+* [mono](https://github.com/mono/mono/commits/d15-5-2017-06) branch `2017-06`
+
