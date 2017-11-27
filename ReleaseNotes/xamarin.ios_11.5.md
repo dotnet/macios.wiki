@@ -28,7 +28,7 @@ For daily builds install a package from our [public jenkins](https://jenkins.mon
 #### Requirements
 
 * The latest features and API requires Xcode 9.2 **beta 2** and the bundled iOS, tvOS and watchOS SDKs;
-* Apple Xcode 9.2 **beta 2** requires a Mac running OSX 10.12 (Sierra) or newer;
+* Apple Xcode 9.2 **beta 2** requires a Mac running OSX 10.12.6 (Sierra) or newer;
 
 ### Feedback
 
@@ -41,6 +41,8 @@ This release of Xamarin.iOS will follow shortly after the official release of Xc
 <!--- !!!: For website
 * {Month} {Day}, {Year} - {Product Name} {version} 
 * -->
+
+Xamarin.iOS support for new Xcode releases is always done on top of our current (or soon to be) **stable** release.
 
 You can learn more about how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
 
@@ -77,9 +79,9 @@ Additional information can be found in Mono [release notes](http://www.mono-proj
 This release is built upon our [open sourced SDK](#open-source) and is based on our upcoming [Xamarin.iOS 11.4](https://developer.xamarin.com/releases/ios/xamarin.ios_11/xamarin.ios_11.4/)
 release (d15-5).
 
-* [Support for Xcode 9.2]()
-* [New API for iOS 11.2, tvOS 11.2 and watchOS 4.2]()
-* [New API for iOS 11, tvOS 11 and watchOS 4]()
+* [Support for Xcode 9.2](#support-for-xcode-92)
+* [New API for iOS 11.2, tvOS 11.2 and watchOS 4.2](#new-api-for-ios-112-tvos-112-and-watchos-42)
+* [New API for iOS 11, tvOS 11 and watchOS 4](#new-api-for-ios-11-tvos-11-and-watchos-4)
 
 ### Support for Xcode 9.2
 
@@ -148,13 +150,13 @@ Additional API from Xcode 9 are also included in this release, in particular:
 
 Using an older Xcode version (than the one mentioned in the above [requirements](#Requirements)) is often possible, but some features may not be available. Also some limitations might requires workarounds, e.g.:
 
-* The static registrar requires Xcode headers files to build applications, leading to [`MT0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MT4109](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
+* The static registrar requires Xcode headers files to build applications, leading to [`MT0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MT4109`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
 * Bitcode builds (for tvOS and watchOS) can fail submission to the App Store unless an Xcode 9.0+ toolchain is used.
 
 
 ## API Diff
 
-This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `master` and look for the **API diff** link on the left column.
+This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `xcode9.2` and look for the **API diff** link on the left column.
 
 ## Open Source
 
