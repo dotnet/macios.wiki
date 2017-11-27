@@ -68,9 +68,9 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 
 ### Integrated Mono Features/Fixes
 
-Xamarin.iOS uses [Mono 5.4](https://github.com/mono/mono/commits/d15-5-2017-06) [950ea65c3ba](https://github.com/mono/mono/commit/950ea65c3ba571cd139dc34b48d7101a2e894993).
+Xamarin.iOS uses [Mono 5.4](https://github.com/mono/mono/commits/d15-5-2017-06) ([950ea65c3ba](https://github.com/mono/mono/commit/950ea65c3ba571cd139dc34b48d7101a2e894993)).
 
-Additional information can be found in Mono 5.4 [release notes](http://www.mono-project.com/docs/about-mono/releases/5.4.0/).
+Additional information can be found in Mono [release notes](http://www.mono-project.com/docs/about-mono/releases/5.4.0/).
 
 ## What's New in this Release
 
@@ -148,7 +148,7 @@ Additional API from Xcode 9 are also included in this release, in particular:
 
 Using an older Xcode version (than the one mentioned in the above [requirements](#Requirements)) is often possible, but some features may not be available. Also some limitations might requires workarounds, e.g.:
 
-* The static registrar requires Xcode headers files to build applications, leading to `[MT0091](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091` or `[MT4109](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109)` errors if API are missing. Enabling the managed linker can help (by removing the API).
+* The static registrar requires Xcode headers files to build applications, leading to [`MT0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MT4109](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
 * Bitcode builds (for tvOS and watchOS) can fail submission to the App Store unless an Xcode 9.0+ toolchain is used.
 
 
@@ -159,4 +159,4 @@ This is a live document so there's no static list to link to. However our [Jenki
 ## Open Source
 
 Xamarin.iOS is based on the following open-source repositories:
-* [xamarin-macios](https://github.com/xamarin/xamarin-macios) 
+* [xamarin-macios](https://github.com/xamarin/xamarin-macios/tree/xcode9.2)
