@@ -17,7 +17,7 @@ Last Update: 11/20/2017
 
 <!--- !!!: For wiki -->
 
-For daily builds install a package from our [public jenkins](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/).
+For daily builds install a package from our [public jenkins](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) bots.
 
 <!--- !!!: For website
 
