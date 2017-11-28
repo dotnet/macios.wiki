@@ -1,5 +1,5 @@
 # Xamarin.iOS 11.5
-Last Update: 11/27/2017
+Last Update: 11/28/2017
 
 [System Requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Open Source](#open-source)
 
@@ -108,7 +108,7 @@ There were very few changes, split across most frameworks, in the SDKs. Bindings
 * PDFKit
 * ReplayKit
 * SceneKit
-* StoreKit
+* StoreKit, adding **Introductory Pricing for Auto-Renewable Subscriptions**
 * UIKit
 * WatchKit
 
@@ -139,10 +139,7 @@ Additional API from Xcode 9 are also included in this release, in particular:
 	* CIMorphologyMinimum
 	* CITextImageGenerator
 * Bindings for Security.framework
-
-<!--- 
 * Bindings for MetalPerformanceShaders.framework
--->
 
 ## Known Issues
 
@@ -162,5 +159,5 @@ This is a live document so there's no static list to link to. However our [Jenki
 
 Xamarin.iOS is based on the following open-source repositories:
 * [xamarin-macios](https://github.com/xamarin/xamarin-macios/tree/xcode9.2) branch `xcode9.2`
-* [mono](https://github.com/mono/mono/commits/d15-5-2017-06) branch `2017-06`
+* [mono](https://github.com/mono/mono/commits/d15-5-2017-06) branch `d15-5-2017-06`
 
