@@ -1,4 +1,4 @@
-We have two CI systems:
+We have three CI systems:
 
 ### Wrench
 
@@ -45,5 +45,13 @@ the pull request.
 Some of the otherwise disabled tests will also be automatically enabled
 according to which files are modified in a pull request.
 
+### VSTS
+
+This is also an internal CI system, and currently we're running [device tests][3] here.
+
+A device test typically takes 18-24 hours.
+
+
 [1]: https://github.com/github/hub
 [2]: https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-pr-builder/
+[3]: https://devdiv.visualstudio.com/DevDiv/_build/index?definitionId=7025&_a=completed
