@@ -14,7 +14,6 @@ Those resources are exclusively available to help you contributing to the Xamari
 
 Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracked the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
-* [Xamarin.iOS 11.5 (xcode9)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.5)
 * [Xamarin.iOS 11.7 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.7)
 
 * [Xamarin.Mac 4.1 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_4.1)
@@ -31,13 +30,9 @@ Release notes for published versions (alpha / beta or stable channels) can be fo
 
 You can now download Xamarin.iOS and Xamarin.Mac packages directly from our build bots. They are provided **as-is** and **no** QA or other validations were done on those builds (e.g. builds that failed internal tests are also published)
 
-* [d15-4](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-4/) : our current stable release branch for XM 3.8;
+* [d15-5](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-3/) : our current stable release branch (XI 11.4 and XM 4.0);
 
-* [xcode9.1](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.1/) : our current stable release branch for XI 11.3 (15.4 + xcode 9.1 support);
-
-* [d15-5](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-3/) : our pre-release branch (XI 11.4 and XM 4.0);
-
-* [xcode9.2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.2/) : our latest bits (XI 11.5) with the new APIs introduced with Xcode 9.2;
+* [xcode9.2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.2/) : our latest bits (XI 11.6) with the new APIs introduced with Xcode 9.2;
 
 * [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 11.7 and XM 4.1) that will eventually become the next releases (15.6);
 
