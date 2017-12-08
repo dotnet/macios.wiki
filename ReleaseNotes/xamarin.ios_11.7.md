@@ -95,6 +95,14 @@ This release is built upon our [open sourced SDK](#open-source) and offers the f
 {Images if applicable}
 {Links to docs or guides "For More on...."}
 
+### Xamarin.Analysis
+
+We added a new rule to our project analysis tool which recommends using the native HttpClient handler instead of the managed one for better performance, smaller executable size, and to easily support the newer standards.
+
+As a reminder to run the rules, in Visual Studio for Mac's menu, select **Project > Run Code Analysis**.
+
+*Note: all existing rules are documented [here](https://developer.xamarin.com/guides/ios/troubleshooting/xamarin-ios-analysis).*
+
 ## Known Issues
 
 ### Using an older Xcode version
@@ -113,4 +121,3 @@ This is a live document so there's no static list to link to. However our [Jenki
 Xamarin.iOS is based on the following open-source repositories:
 * [xamarin-macios](https://github.com/xamarin/xamarin-macios) branch `master`
 * [mono](https://github.com/mono/mono/tree/2017-10) branch `2017-10`
-
