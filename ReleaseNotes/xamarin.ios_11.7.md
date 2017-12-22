@@ -1,5 +1,5 @@
 # Xamarin.iOS 11.7 
-Last Update: 11/27/2017
+Last Update: 12/22/2017
 
 [System Requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Open Source](#open-source)
 
@@ -27,8 +27,8 @@ For daily builds install a package from our [public jenkins](https://jenkins.mon
 
 #### Requirements
 
-* The latest features and API requires Xcode 9.1 and the bundled iOS, tvOS and watchOS SDKs;
-* Apple Xcode 9.1 requires a Mac running OSX 10.12.6 (Sierra) or newer;
+* The latest features and API requires Xcode 9.2 and the bundled iOS, tvOS and watchOS SDKs;
+* Apple Xcode 9.2 requires a Mac running OSX 10.12.6 (Sierra) or newer;
 
 ### Feedback
 
@@ -75,29 +75,28 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 
 ### Integrated Mono Features/Fixes
 
-Xamarin.iOS uses a customized runtime and base class librairies (BCL) from [Mono 5.x](https://github.com/mono/mono/commits/2017-10) ([hash](https://github.com/mono/mono/commit/hash)).
+Xamarin.iOS uses a customized runtime and base class librairies (BCL) from [Mono 5.11](https://github.com/mono/mono/commits/2017-10) ([hash](https://github.com/mono/mono/commit/hash)).
 
-Additional information can be found in Mono [release notes](http://www.mono-project.com/docs/about-mono/releases/5.x/).
+Additional information can be found in Mono [release notes](http://www.mono-project.com/docs/about-mono/releases/5.11/).
 
 
 ## What's New in this Release
 
 This release is built upon our [open sourced SDK](#open-source) and offers the following new features:
 
-// List out all new features or enhancements that were changed. Include links inline if applicable to docs, etc.
-// This summary area is for a short one-liner
-* [New Feature is really exciting]()
-* [Another new change is awesome]()
+* [Support for wireless deployment and debugging]()
+* BCL debugging
+* mtouch support for response file
+* [Xamarin.Analysis HttpClient handler rule]()
 
-//This detailed area is for a longer description per each item
-### {Title of Feature or Change}
-{Paragraph detailing the feature or change}
-{Images if applicable}
-{Links to docs or guides "For More on...."}
+### Support for wireless deployment and debugging
 
-### Xamarin.Analysis
+The new AppleTV 4K (5th generation) does not have an USB (C) connector, which is the usual way for developers to install and debug applications on devices.
 
-We added a new rule to our project analysis tool which recommends using the native HttpClient handler instead of the managed one for better performance, smaller executable size, and to easily support the newer standards.
+
+### Xamarin.Analysis HttpClient handler rule
+
+We added a new rule to our project analysis tool which recommends using a native `HttpClient` handler instead of the managed one for better performance, smaller executable size, and to easily support the newer standards.
 
 As a reminder to run the rules, in Visual Studio for Mac's menu, select **Project > Run Code Analysis**.
 
