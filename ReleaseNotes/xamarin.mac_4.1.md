@@ -1,5 +1,5 @@
 # Xamarin.Mac 4.1
-Last Update: 11/20/2017
+Last Update: 01/03/2018
 
 [System Requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Open Source](#open-source)
 
