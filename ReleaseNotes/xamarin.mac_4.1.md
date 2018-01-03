@@ -72,6 +72,13 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 * [60277](https://bugzilla.xamarin.com/show_bug.cgi?id=60277) -  [mmp] Fix broken debugging in cases due to stale symbols
 * [60294](https://bugzilla.xamarin.com/show_bug.cgi?id=60294) -  [mmp] Add registrar option to help
 * [60416](https://bugzilla.xamarin.com/show_bug.cgi?id=60416) -  [appkit] NSCollectionView.ValidateDrop should use 'ref', not 'out'.
+* [61101](https://bugzilla.xamarin.com/show_bug.cgi?id=61101) -  NSView.LocationInView does not accept null
+* [60935](https://bugzilla.xamarin.com/show_bug.cgi?id=60935) -  NSGestureRecognizer.State binding incorrect causing issues with custom recognizers
+* [60821](https://bugzilla.xamarin.com/show_bug.cgi?id=60821) -  ArgumentNullException due to wrong binding in NSWorkspace.SharedWorkspace.OpenFile
+* [60377](https://bugzilla.xamarin.com/show_bug.cgi?id=60377) -  MSBuild is getting confused by similar provisioning profiles
+
+
+
 
 <!---
 * [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
@@ -88,6 +95,9 @@ Xamarin.Mac uses a customized runtime and base class librairies (BCL) from [Mono
 Additional information can be found in Mono [release notes](http://www.mono-project.com/docs/about-mono/releases/5.x/).
 
 ## What's New in this Release
+
+* MMP [now](https://github.com/xamarin/xamarin-macios/commit/e8d16c925bb74636366b00b5c6603514c94af763) accepts response files for arguments
+
 <!---
 // List out all new features or enhancements that were changed. Include links inline if applicable to docs, etc.
 // This summary area is for a short one-liner
@@ -108,6 +118,7 @@ Additional information can be found in Mono [release notes](http://www.mono-proj
 * [58583](https://bugzilla.xamarin.com/show_bug.cgi?id=58583) -  [mmp] Improve error message when handling mixed-mode assembly references
 * [60423](https://bugzilla.xamarin.com/show_bug.cgi?id=60423) -  [security] Add RequestSharedWebCredential overload.
 * [60541](https://bugzilla.xamarin.com/show_bug.cgi?id=60541) -  [foundation] Expose initWithDictionary:copyItems: in NS[Mutable]Dictionary
+* [57797](https://bugzilla.xamarin.com/show_bug.cgi?id=57797) -  BindAs support for array of nullable values 
 
 
 
