@@ -1,4 +1,4 @@
-# Xamarin.Mac 4.1
+# Xamarin.Mac 4.3
 Last Update: 01/03/2018
 
 [System Requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Open Source](#open-source)
@@ -27,8 +27,8 @@ For daily builds install a package from our [public jenkins](https://jenkins.mon
 
 #### Requirements
 
-* The latest features and API requires Xcode 9.1 and the bundled macOS SDKs;
-* Apple Xcode 9.1 requires a Mac running macOS 10.12.6 (Sierra) or newer;
+* The latest features and API requires Xcode 9.2 and the bundled macOS SDKs;
+* Apple Xcode 9.2 requires a Mac running macOS 10.12.6 (Sierra) or newer;
 
 ### Feedback
 
@@ -36,7 +36,7 @@ Your feedback is important to us. If there are any problems with this release, c
 
 ### Release History
 
-This version Xamarin.Mac correspond to our **15.6** (`d15-6`) milestone.
+This version Xamarin.Mac correspond to our **15.7** (`d15-7`) milestone.
 
 <!--- !!!: For website
 * {Month} {Day}, {Year} - {Product Name} {version} 
@@ -58,29 +58,6 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 -->
 
 ### Issues Fixed
-
-
-* [32022](https://bugzilla.xamarin.com/show_bug.cgi?id=32022) -  [foundation] Fix DateTime from NSDate seconds (decimal) precision loss when converting.
-* [51263](https://bugzilla.xamarin.com/show_bug.cgi?id=51263) -  [corefoundation] Fix CFMessagePort crash when returning data from callback
-* [51343](https://bugzilla.xamarin.com/show_bug.cgi?id=51343) -  [appkit] validateMenuItem not called for menu items with c# events for the action
-* [59537](https://bugzilla.xamarin.com/show_bug.cgi?id=59537) -  [coreanimation] CATextLayer.Alignment\* strings should be CATextLayerAlignment enum / type
-* [59635](https://bugzilla.xamarin.com/show_bug.cgi?id=59635) -  [appkit] Window.Toolbar cannot be set to null
-* [59647](https://bugzilla.xamarin.com/show_bug.cgi?id=59647) -  [mmp] Release mode AOT should delete dSYM files
-* [59911](https://bugzilla.xamarin.com/show_bug.cgi?id=59911) -  [AudioToolbox] Handle is not initialized when trying to create instance of InputAudioQueue
-* [59994](https://bugzilla.xamarin.com/show_bug.cgi?id=59994) -  [runtime] Deadlock in the runtime when the GC runs and the XI runtime is releasing managed refs
-* [60233](https://bugzilla.xamarin.com/show_bug.cgi?id=60233) -  [runtime] Assertion in dynamic-image.c
-* [60277](https://bugzilla.xamarin.com/show_bug.cgi?id=60277) -  [mmp] Fix broken debugging in cases due to stale symbols
-* [60294](https://bugzilla.xamarin.com/show_bug.cgi?id=60294) -  [mmp] Add registrar option to help
-* [60416](https://bugzilla.xamarin.com/show_bug.cgi?id=60416) -  [appkit] NSCollectionView.ValidateDrop should use 'ref', not 'out'.
-* [61101](https://bugzilla.xamarin.com/show_bug.cgi?id=61101) -  NSView.LocationInView does not accept null
-* [60935](https://bugzilla.xamarin.com/show_bug.cgi?id=60935) -  NSGestureRecognizer.State binding incorrect causing issues with custom recognizers
-* [60821](https://bugzilla.xamarin.com/show_bug.cgi?id=60821) -  ArgumentNullException due to wrong binding in NSWorkspace.SharedWorkspace.OpenFile
-* [60377](https://bugzilla.xamarin.com/show_bug.cgi?id=60377) -  MSBuild is getting confused by similar provisioning profiles
-* [60545](https://bugzilla.xamarin.com/show_bug.cgi?id=60545) -  Multiple argument generic with contravariant interface as an argument causes MissingMethodException.
-* [60771](https://bugzilla.xamarin.com/show_bug.cgi?id=60771) -  Attempting to JIT compile method 'System.Runtime.CompilerServices.Unsafe:Add (byte&,int)' while running in aot-only mode
-
-
-
 
 <!---
 * [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
@@ -112,20 +89,6 @@ Additional information can be found in Mono [release notes](http://www.mono-proj
 {Images if applicable}
 {Links to docs or guides "For More on...."}
 -->
-
-* [57094](https://bugzilla.xamarin.com/show_bug.cgi?id=57094) -  [generator] Improve BI1014 - include name of unsupported field and valid types
-* [58243](https://bugzilla.xamarin.com/show_bug.cgi?id=58243) -  [appkit] Add NSApplicationLaunchUserNotificationKey in more obvious location
-* [58251](https://bugzilla.xamarin.com/show_bug.cgi?id=58251) -  [msbuild] When looking for valid signing certificates, print out each invalid certificate and state why it's not valid
-* [59186](https://bugzilla.xamarin.com/show_bug.cgi?id=59186) -  [mmp] Improve multiple MM4162 error use case by adding MM0091 error
-* [58583](https://bugzilla.xamarin.com/show_bug.cgi?id=58583) -  [mmp] Improve error message when handling mixed-mode assembly references
-* [60423](https://bugzilla.xamarin.com/show_bug.cgi?id=60423) -  [security] Add RequestSharedWebCredential overload.
-* [60541](https://bugzilla.xamarin.com/show_bug.cgi?id=60541) -  [foundation] Expose initWithDictionary:copyItems: in NS[Mutable]Dictionary
-* [57797](https://bugzilla.xamarin.com/show_bug.cgi?id=57797) -  [generator] BindAs support for array of nullable values 
-* [58792](https://bugzilla.xamarin.com/show_bug.cgi?id=58792) -  [generator] Disallow the use of [Async] when the signature contains ref/out parameters
-* [57804](https://bugzilla.xamarin.com/show_bug.cgi?id=57804) -  [generator] Fix slightly incorrect error message when trying to use ref/out parameters with BindAs attributes.
-* [57795](https://bugzilla.xamarin.com/show_bug.cgi?id=57795) -  [generator] BindAs attribute for smart enum to multidimensional array generates code that doesn't compile
-
-
 
 ## Known Issues
 <!---
