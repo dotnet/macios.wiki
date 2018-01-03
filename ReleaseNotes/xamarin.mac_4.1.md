@@ -76,6 +76,8 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 * [60935](https://bugzilla.xamarin.com/show_bug.cgi?id=60935) -  NSGestureRecognizer.State binding incorrect causing issues with custom recognizers
 * [60821](https://bugzilla.xamarin.com/show_bug.cgi?id=60821) -  ArgumentNullException due to wrong binding in NSWorkspace.SharedWorkspace.OpenFile
 * [60377](https://bugzilla.xamarin.com/show_bug.cgi?id=60377) -  MSBuild is getting confused by similar provisioning profiles
+* [60545](https://bugzilla.xamarin.com/show_bug.cgi?id=60545) -  Multiple argument generic with contravariant interface as an argument causes MissingMethodException.
+* [60771](https://bugzilla.xamarin.com/show_bug.cgi?id=60771) -  Attempting to JIT compile method 'System.Runtime.CompilerServices.Unsafe:Add (byte&,int)' while running in aot-only mode
 
 
 
@@ -118,7 +120,10 @@ Additional information can be found in Mono [release notes](http://www.mono-proj
 * [58583](https://bugzilla.xamarin.com/show_bug.cgi?id=58583) -  [mmp] Improve error message when handling mixed-mode assembly references
 * [60423](https://bugzilla.xamarin.com/show_bug.cgi?id=60423) -  [security] Add RequestSharedWebCredential overload.
 * [60541](https://bugzilla.xamarin.com/show_bug.cgi?id=60541) -  [foundation] Expose initWithDictionary:copyItems: in NS[Mutable]Dictionary
-* [57797](https://bugzilla.xamarin.com/show_bug.cgi?id=57797) -  BindAs support for array of nullable values 
+* [57797](https://bugzilla.xamarin.com/show_bug.cgi?id=57797) -  [generator] BindAs support for array of nullable values 
+* [58792](https://bugzilla.xamarin.com/show_bug.cgi?id=58792) -  [generator] Disallow the use of [Async] when the signature contains ref/out parameters
+* [57804](https://bugzilla.xamarin.com/show_bug.cgi?id=57804) -  [generator] Fix slightly incorrect error message when trying to use ref/out parameters with BindAs attributes.
+* [57795](https://bugzilla.xamarin.com/show_bug.cgi?id=57795) -  [generator] BindAs attribute for smart enum to multidimensional array generates code that doesn't compile
 
 
 
