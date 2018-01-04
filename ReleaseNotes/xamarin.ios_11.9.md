@@ -84,7 +84,7 @@ Additional information can be found in Mono [release notes](http://www.mono-proj
 
 This release is built upon our [open sourced SDK](#open-source) and offers the following new features:
 
-* 
+* Existing bindings for vImage (Accelerate) are now enabled for watchOS
 
 
 ## Known Issues

@@ -77,6 +77,12 @@ Additional information can be found in Mono [release notes](http://www.mono-proj
 
 * MMP [now](https://github.com/xamarin/xamarin-macios/commit/e8d16c925bb74636366b00b5c6603514c94af763) accepts response files for arguments
 
+* CoreSpotlight.framework API have been enabled (available in High Sierra and above);
+* Additional `MusicPlayer` related types in AudioToolbox.framework;
+* `PHLivePhotoView` API for PhotoUI.framework;
+* `SLComposeServiceViewController` in Social.framework;
+
+
 <!---
 // List out all new features or enhancements that were changed. Include links inline if applicable to docs, etc.
 // This summary area is for a short one-liner
