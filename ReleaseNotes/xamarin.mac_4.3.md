@@ -64,9 +64,9 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 -->
 
 ### Breaking Changes
-<!---
-* [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
--->
+
+* [PR3170:](https://github.com/xamarin/xamarin-macios/pull/3170) [metalperformanceshaders] Fix `MPSImageLanczosScale` base class. As part of the fix the `MPSImageScale.ScaleTransform` property changed to be a nullable value-type. The previous API did not work correctly, so this should not affect application being re-compiled.
+
 ### Integrated Mono Features/Fixes
 
 Xamarin.Mac uses a customized runtime and base class librairies (BCL) from [Mono 5.x](https://github.com/mono/mono/commits/2017-10) ([hash](https://github.com/mono/mono/commit/hash)).
@@ -111,5 +111,6 @@ This is a live document so there's no static list to link to. However our [Jenki
 ## Open Source
 
 Xamarin.Mac is based on the following open-source repositories:
+
 * [xamarin-macios](https://github.com/xamarin/xamarin-macios) branch `master`
 * [mono](https://github.com/mono/mono/tree/2017-10) branch `2017-10`
