@@ -6,13 +6,14 @@
 - [Tests](#tests)
 - [Objective-C Bindings](#objective-c-bindings)
   - [Naming Guidelines](#naming-guidelines)
+  - [Breaking Changes](#breaking-changes)
+    - [Protocols breaking changes](#protocols-breaking-changes)
   - [Availability attributes messages](#availability-attributes-messages)
     - [Rule #1](#rule-1)
     - [Rule #2](#rule-2)
     - [Rule #3](#rule-3)
     - [Rule #4](#rule-4)
   - [Binding Protocols with optional property members](#binding-protocols-with-optional-property-members)
-  - [Protocols breaking changes](#protocols-breaking-changes)
   - [Static members in Objective-C categories](#static-members-in-objective-c-categories)
   - [When to use [Model] Attribute](#when-to-use-model-attribute)
   - [Private to Public APIs](#private-to-public-apis)
@@ -105,6 +106,25 @@ interface NFCIso15693ReaderSession {
 }
 ```
 
+### Breaking Changes
+
+Often you will be wondering if a change you're making is a breaking change and if you are not, you should!
+
+Here is a good document regrouping all the [breaking change rules](https://github.com/dotnet/corefx/blob/master/Documentation/coding-guidelines/breaking-change-rules.md).
+
+#### Protocols breaking changes
+
+Adding `[Abstract]` to a **new or existing** protocol member is a **breaking change** (because users implementing the interface will suddenly have to use this method).
+
+`required` and `optional` are encoded in the Objective-C “metadata" but not enforced by the compiler. Therefore, in Objective-C, making a protocol member required will only result in compiler warnings, not compiler errors. That’s why Apple can add new `@required` methods or even move an `@optional` to become `@required`.
+What it means is that they want *you* to add it – but they still must check if it exists (and deal with missing case) since older code (your app from last SDK) still needs to run fine.
+
+We could call these protocol members that are moving from `optional` to `required`: "fake required".
+
+Therefore the "binding rule" is the following:
+
+Add `#if XAMCORE_X_X` to `[Abstract]` for all the **new required methods** of an existing protocol (add that info in xtro `*.pending`) and don’t `[Abstract]` an **old optional method** that’s moving to required (add that info in xtro `*.ignore`, fake required).
+
 ### Availability attributes messages
 
 When adding `Deprecated` or `Obsoleted` availability attributes to APIs, it's common to add a message explaining what should be used in replacement.
@@ -187,19 +207,6 @@ public interface MyProtocol {
 ```
 
 Our optional member `zoomEnabled` breaks into a **getter** and a **setter** method, each with their own `Export` attribute. Note that the selector in the setter has been modified to match the Objective-C pattern of setter selector which is **prepend** the `set` word, **upper case** the first letter of the selector and append a `:` (colon).
-
-### Protocols breaking changes
-
-Adding `[Abstract]` to a **new or existing** protocol member is a **breaking change** (because users implementing the interface will suddenly have to use this method).
-
-`required` and `optional` are encoded in the Objective-C “metadata" but not enforced by the compiler. Therefore, in Objective-C, making a protocol member required will only result in compiler warnings, not compiler errors. That’s why Apple can add new `@required` methods or even move an `@optional` to become `@required`.
-What it means is that they want *you* to add it – but they still must check if it exists (and deal with missing case) since older code (your app from last SDK) still needs to run fine.
-
-We could call these protocol members that are moving from `optional` to `required`: "fake required".
-
-Therefore the "binding rule" is the following:
-
-Add `#if XAMCORE_X_X` to `[Abstract]` for all the **new required methods** of an existing protocol (add that info in xtro `*.pending`) and don’t `[Abstract]` an **old optional method** that’s moving to required (add that info in xtro `*.ignore`, fake required).
 
 ### Static members in Objective-C categories
 
