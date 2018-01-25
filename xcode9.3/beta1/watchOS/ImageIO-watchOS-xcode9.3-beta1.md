@@ -1,5 +1,7 @@
 #ImageIO.framework
 
+## chamons
+
 ``` diff
 diff -ruN /Applications/Xcode92.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageMetadata.h /Applications/Xcode93-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageMetadata.h
 --- /Applications/Xcode92.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageMetadata.h	2017-08-21 23:04:58.000000000 -0400
