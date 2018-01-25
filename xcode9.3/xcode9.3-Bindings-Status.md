@@ -4,7 +4,7 @@
 | **ARKit** | [b1](ARKit-iOS-xcode9.3-beta1) **Vincent** <br>  | - | - | - |
 | AudioToolbox | [~~b1~~](AudioToolbox-iOS-xcode9.3-beta1) [PR3304](https://github.com/xamarin/xamarin-macios/pull/3304) <br>  | [~~b1~~](AudioToolbox-tvOS-xcode9.3-beta1) [PR3304](https://github.com/xamarin/xamarin-macios/pull/3304) <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode9.3-beta1) [PR3304](https://github.com/xamarin/xamarin-macios/pull/3304) <br>  |
 | AVFoundation | [~~b1~~](AVFoundation-iOS-xcode9.3-beta1) [PR3305](https://github.com/xamarin/xamarin-macios/pull/3305) <br>  | [~~b1~~](AVFoundation-tvOS-xcode9.3-beta1) [PR3305](https://github.com/xamarin/xamarin-macios/pull/3305) <br>  | [~~b1~~](AVFoundation-watchOS-xcode9.3-beta1) [PR3305](https://github.com/xamarin/xamarin-macios/pull/3305) <br>  | [~~b1~~](AVFoundation-macOS-xcode9.3-beta1) [PR3305](https://github.com/xamarin/xamarin-macios/pull/3305) <br>  |
-| **AVKit** | - | [b1](AVKit-tvOS-xcode9.3-beta1) **???** <br>  | - | - |
+| **AVKit** | - | [b1](AVKit-tvOS-xcode9.3-beta1) **Alex** <br>  | - | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode9.3-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode9.3-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode9.3-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode9.3-beta1) **???** <br>  |
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode9.3-beta1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode9.3-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode9.3-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode9.3-beta1) **???** <br>  |
 | **CoreImage** | [b1](CoreImage-iOS-xcode9.3-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode9.3-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode9.3-beta1) **???** <br>  |
