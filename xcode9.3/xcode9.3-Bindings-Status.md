@@ -7,7 +7,7 @@
 | **AVKit** | - | [b1](AVKit-tvOS-xcode9.3-beta1) **Alex PR3310** <br>  | - | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode9.3-beta1) **Mandel** <br>  | [b1](CloudKit-tvOS-xcode9.3-beta1) **Mandel** <br>  | [b1](CloudKit-watchOS-xcode9.3-beta1) **Mandel** <br>  | [b1](CloudKit-macOS-xcode9.3-beta1) **Mandel** <br>  |
 | ~~CoreGraphics~~ | [~~b1~~](CoreGraphics-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-tvOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-watchOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-macOS-xcode9.3-beta1) *nothing* <br>  |
-| **CoreImage** | [b1](CoreImage-iOS-xcode9.3-beta1) **Alex** <br>  | [b1](CoreImage-tvOS-xcode9.3-beta1) **Alex** <br>  | - | [b1](CoreImage-macOS-xcode9.3-beta1) **Alex** <br>  |
+| **CoreImage** | [b1](CoreImage-iOS-xcode9.3-beta1) **Alex PR3311** <br>  | [b1](CoreImage-tvOS-xcode9.3-beta1) **Alex PR3311** <br>  | - | [b1](CoreImage-macOS-xcode9.3-beta1) **Alex PR3311** <br>  |
 | ~~CoreSpotlight~~ | [~~b1~~](CoreSpotlight-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode9.3-beta1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode9.3-beta1) *nothing* <br>  |
 | ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode9.3-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode9.3-beta1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode9.3-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode9.3-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode9.3-beta1) **???** <br>  | [b1](Foundation-macOS-xcode9.3-beta1) **???** <br>  |
