@@ -19,7 +19,7 @@
 | Intents | [~~b1~~](Intents-iOS-xcode9.3-beta1) [PR3296](https://github.com/xamarin/xamarin-macios/pull/3296) <br>  | - | [~~b1~~](Intents-watchOS-xcode9.3-beta1) [PR3296](https://github.com/xamarin/xamarin-macios/pull/3296) <br>  | [~~b1~~](Intents-macOS-xcode9.3-beta1) [PR3296](https://github.com/xamarin/xamarin-macios/pull/3296) <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode9.3-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode9.3-beta1) *nothing* <br>  |
 | ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode9.3-beta1) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode9.3-beta1) *nothing* <br>  |
-| **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.3-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode9.3-beta1) **???** <br>  | - | - |
+| **MediaPlayer** | [b1](MediaPlayer-iOS-xcode9.3-beta1) **Alex** <br>  | [b1](MediaPlayer-tvOS-xcode9.3-beta1) **Alex** <br>  | - | - |
 | **Metal** | [b1](Metal-iOS-xcode9.3-beta1) **Mandel** <br>  | [b1](Metal-tvOS-xcode9.3-beta1) **Mandel** <br>  | - | [b1](Metal-macOS-xcode9.3-beta1) **Mandel** <br>  |
 | **MetalPerformanceShaders** | - | - | - | [b1](MetalPerformanceShaders-macOS-xcode9.3-beta1) **???** <br>  |
 | ~~ModelIO~~ | [~~b1~~](ModelIO-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](ModelIO-tvOS-xcode9.3-beta1) *nothing* <br>  | - | [~~b1~~](ModelIO-macOS-xcode9.3-beta1) *nothing* <br>  |
