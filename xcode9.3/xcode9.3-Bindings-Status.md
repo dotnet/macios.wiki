@@ -14,7 +14,7 @@
 | **GameKit** | [b1](GameKit-iOS-xcode9.3-beta1) **Alex PR3318** <br>  | [b1](GameKit-tvOS-xcode9.3-beta1) **Alex PR3318** <br>  | [b1](GameKit-watchOS-xcode9.3-beta1) **Alex PR3318** <br>  | [b1](GameKit-macOS-xcode9.3-beta1) **Alex PR3318** <br>  |
 | HealthKit | [~~b1~~](HealthKit-iOS-xcode9.3-beta1) [PR3296](https://github.com/xamarin/xamarin-macios/pull/3296) <br>  | - | [~~b1~~](HealthKit-watchOS-xcode9.3-beta1) [PR3296](https://github.com/xamarin/xamarin-macios/pull/3296) <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9.3-beta1) **Mandel PR3322** <br>  | [b1](HomeKit-tvOS-xcode9.3-beta1) **Mandel PR3322** <br>  | [b1](HomeKit-watchOS-xcode9.3-beta1) **Mandel PR3322** <br>  | - |
-| **iAd** | [b1](iAd-iOS-xcode9.3-beta1) **Alex** <br>  | - | - | - |
+| **iAd** | [b1](iAd-iOS-xcode9.3-beta1) **Alex PR3326** <br>  | - | - | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode9.3-beta1) **chamons** <br>  | [b1](ImageIO-tvOS-xcode9.3-beta1) **chamons** <br>  | [b1](ImageIO-watchOS-xcode9.3-beta1) **chamons** <br>  | [b1](ImageIO-macOS-xcode9.3-beta1) **chamons** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode9.3-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode9.3-beta1) **???** <br>  | [b1](Intents-macOS-xcode9.3-beta1) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode9.3-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode9.3-beta1) *nothing* <br>  |
