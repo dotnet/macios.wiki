@@ -11,7 +11,7 @@
 | ~~CoreSpotlight~~ | [~~b1~~](CoreSpotlight-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode9.3-beta1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode9.3-beta1) *nothing* <br>  |
 | ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode9.3-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode9.3-beta1) *nothing* <br>  |
 | ~~Foundation~~ | [~~b1~~](Foundation-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](Foundation-tvOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](Foundation-watchOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](Foundation-macOS-xcode9.3-beta1) *nothing* <br>  |
-| **GameKit** | [b1](GameKit-iOS-xcode9.3-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode9.3-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode9.3-beta1) **???** <br>  | [b1](GameKit-macOS-xcode9.3-beta1) **???** <br>  |
+| **GameKit** | [b1](GameKit-iOS-xcode9.3-beta1) **Alex** <br>  | [b1](GameKit-tvOS-xcode9.3-beta1) **Alex** <br>  | [b1](GameKit-watchOS-xcode9.3-beta1) **Alex** <br>  | [b1](GameKit-macOS-xcode9.3-beta1) **Alex** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode9.3-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode9.3-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode9.3-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode9.3-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode9.3-beta1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode9.3-beta1) **???** <br>  | - | - | - |
