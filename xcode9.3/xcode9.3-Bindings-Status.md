@@ -26,7 +26,7 @@
 | ~~NetworkExtension~~ | [~~b1~~](NetworkExtension-iOS-xcode9.3-beta1) *nothing* <br>  | - | - | [~~b1~~](NetworkExtension-macOS-xcode9.3-beta1) *nothing* <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode9.3-beta1) **Alex PR3340** <br>  | - | [b1](PassKit-watchOS-xcode9.3-beta1) **Alex PR3340** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode9.3-beta1) **Alex PR3345** <br>  | - | - | - |
-| **SafariServices** | - | - | - | [b1](SafariServices-macOS-xcode9.3-beta1) **???** <br>  |
+| **SafariServices** | - | - | - | [b1](SafariServices-macOS-xcode9.3-beta1) **Alex PR3347** <br>  |
 | ~~SceneKit~~ | - | - | - | [~~b1~~](SceneKit-macOS-xcode9.3-beta1) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode9.3-beta1) **Alex PR3344** <br>  | [b1](Security-tvOS-xcode9.3-beta1) **Alex PR3344** <br>  | [b1](Security-watchOS-xcode9.3-beta1) **Alex PR3344** <br>  | [b1](Security-macOS-xcode9.3-beta1) **Alex PR3344** <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode9.3-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode9.3-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode9.3-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode9.3-beta1) **???** <br>  |
