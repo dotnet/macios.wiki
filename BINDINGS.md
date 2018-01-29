@@ -8,11 +8,13 @@
   - [Naming Guidelines](#naming-guidelines)
   - [Breaking Changes](#breaking-changes)
     - [Protocols breaking changes](#protocols-breaking-changes)
-  - [Availability attributes messages](#availability-attributes-messages)
-    - [Rule #1](#rule-1)
-    - [Rule #2](#rule-2)
-    - [Rule #3](#rule-3)
-    - [Rule #4](#rule-4)
+  - [Availability attributes](#availability-attributes)
+    - [General rules](#general-rules)
+    - [Messages](#messages)
+      - [Rule #1](#rule-1)
+      - [Rule #2](#rule-2)
+      - [Rule #3](#rule-3)
+      - [Rule #4](#rule-4)
   - [Binding Protocols with optional property members](#binding-protocols-with-optional-property-members)
   - [Static members in Objective-C categories](#static-members-in-objective-c-categories)
   - [When to use [Model] Attribute](#when-to-use-model-attribute)
@@ -125,7 +127,13 @@ Therefore the "binding rule" is the following:
 
 Add `#if XAMCORE_X_X` to `[Abstract]` for all the **new required methods** of an existing protocol (add that info in xtro `*.pending`) and don’t `[Abstract]` an **old optional method** that’s moving to required (add that info in xtro `*.ignore`, fake required).
 
-### Availability attributes messages
+### Availability attributes
+
+#### General rules
+
+- Any API in **tvOS** without an attribute is **implicitly 9,0**. Similarly, any **watchOS** API without an attribute is **implicitly 2,0**. Therefore we try not to include `TV (9,0), Watch (2,0)` in our binding files because it's redundant.
+
+#### Messages
 
 When adding `Deprecated` or `Obsoleted` availability attributes to APIs, it's common to add a message explaining what should be used in replacement.
 
