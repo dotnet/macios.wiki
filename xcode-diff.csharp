@@ -59,9 +59,8 @@ var differ = new Action<string,string,string> ((fx_name, old_headers, new_header
 
 foreach (var fx in Directory.EnumerateDirectories (new_xcode, "*.framework")) {
 	var fx_name = Path.GetFileName (fx);
-	var old_fx = Path.Combine (old_xcode, fx_name);
-	if (!Directory.Exists (old_fx)) {
-		var old_headers = Path.Combine (old_fx, "Headers");
+	var old_headers = Path.Combine (old_xcode, fx_name, "Headers");
+	if (!Directory.Exists (old_headers)) {
 		var new_headers = Path.Combine (new_xcode, fx_name, "Headers");
 		differ (fx_name, old_headers, new_headers);
 	}
