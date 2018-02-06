@@ -34,7 +34,7 @@
 | **StoreKit** | [b2](StoreKit-iOS-xcode9.3-beta2) **???** <br>  | [b2](StoreKit-tvOS-xcode9.3-beta2) **???** <br>  | - | - |
 | VideoSubscriberAccount | [~~b1~~](VideoSubscriberAccount-iOS-xcode9.3-beta1) [PR3348](https://github.com/xamarin/xamarin-macios/pull/3348) <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode9.3-beta1) [PR3348](https://github.com/xamarin/xamarin-macios/pull/3348) <br>  | - | - |
 | VideoToolbox | [~~b1~~](VideoToolbox-iOS-xcode9.3-beta1) [PR3313](https://github.com/xamarin/xamarin-macios/pull/3313) <br>  | [~~b1~~](VideoToolbox-tvOS-xcode9.3-beta1) [PR3313](https://github.com/xamarin/xamarin-macios/pull/3313) <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode9.3-beta1) [PR3313](https://github.com/xamarin/xamarin-macios/pull/3313) <br>  |
-| **WatchKit** | - | - | [b2](WatchKit-watchOS-xcode9.3-beta2) **???** <br>  | - |
+| ~~WatchKit~~ | - | - | [~~b2~~](WatchKit-watchOS-xcode9.3-beta2) *nothing* <br>  | - |
 | WebKit | [~~b1~~](WebKit-iOS-xcode9.3-beta1) [PR3312](https://github.com/xamarin/xamarin-macios/pull/3312) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode9.3-beta1) [PR3312](https://github.com/xamarin/xamarin-macios/pull/3312) <br>  |
 ### HOWTO
 * **Do not directly modify the table (it's generated) or the script**;
