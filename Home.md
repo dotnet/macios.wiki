@@ -34,6 +34,8 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 * [xcode9.2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.2/) : our current stable for iOS (XI 11.6) based on 15.5;
 
+* [xcode9.3](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.3/) : our latest bits (based on XI 11.6) with the new APIs introduced with Xcode 9.3;
+
 * [d15-6](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-6/) : our current preview releases branch for iOS (XI 11.8) and macOS (XM 4.2);
 
 * [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 11.9 and XM 4.3) that will eventually become the next releases (15.7);
