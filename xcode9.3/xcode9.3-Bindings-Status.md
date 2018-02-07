@@ -1,3 +1,5 @@
+**Do not directly modify the following table (it's generated) or the script (without discussions)**
+
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode9.3-beta1) *nothing* <br>  |
@@ -18,6 +20,7 @@
 | HomeKit | [~~b1~~](HomeKit-iOS-xcode9.3-beta1) [PR3322](https://github.com/xamarin/xamarin-macios/pull/3322) <br>  | [~~b1~~](HomeKit-tvOS-xcode9.3-beta1) [PR3322](https://github.com/xamarin/xamarin-macios/pull/3322) <br>  | [~~b1~~](HomeKit-watchOS-xcode9.3-beta1) [PR3322](https://github.com/xamarin/xamarin-macios/pull/3322) <br>  | - |
 | iAd | [~~b1~~](iAd-iOS-xcode9.3-beta1) [PR3326](https://github.com/xamarin/xamarin-macios/pull/3326) <br>  | - | - | - |
 | **ImageIO** | [~~b1~~](ImageIO-iOS-xcode9.3-beta1) [PR3339](https://github.com/xamarin/xamarin-macios/pull/3339) <br>  | [~~b1~~](ImageIO-tvOS-xcode9.3-beta1) [PR3313](https://github.com/xamarin/xamarin-macios/pull/3313) <br>  [b2](ImageIO-tvOS-xcode9.3-beta2) **Sebastien PR3411** <br>  | [~~b1~~](ImageIO-watchOS-xcode9.3-beta1) [PR3339](https://github.com/xamarin/xamarin-macios/pull/3339) <br>  | [~~b1~~](ImageIO-macOS-xcode9.3-beta1) [PR3339](https://github.com/xamarin/xamarin-macios/pull/3339) <br>  [b2](ImageIO-macOS-xcode9.3-beta2) **Sebastien** <br>  |
+| **ImageKit** | - | - | - | [b1](ImageKit-macOS-xcode9.3-beta1) **???** <br>  |
 | Intents | [~~b1~~](Intents-iOS-xcode9.3-beta1) [PR3296](https://github.com/xamarin/xamarin-macios/pull/3296) <br>  | - | [~~b1~~](Intents-watchOS-xcode9.3-beta1) [PR3296](https://github.com/xamarin/xamarin-macios/pull/3296) <br>  | [~~b1~~](Intents-macOS-xcode9.3-beta1) [PR3296](https://github.com/xamarin/xamarin-macios/pull/3296) <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode9.3-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode9.3-beta1) *nothing* <br>  |
 | ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode9.3-beta1) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode9.3-beta1) *nothing* <br>  |
@@ -25,24 +28,28 @@
 | **Metal** | [b1](Metal-iOS-xcode9.3-beta1) **Mandel PR3353** <br>  [~~b2~~](Metal-iOS-xcode9.3-beta2) *nothing* <br>  | [b1](Metal-tvOS-xcode9.3-beta1) **Mandel PR3353** <br>  [~~b2~~](Metal-tvOS-xcode9.3-beta2) *nothing* <br>  | - | [b1](Metal-macOS-xcode9.3-beta1) **Mandel PR3353** <br>  |
 | ~~MetalPerformanceShaders~~ | [~~b2~~](MetalPerformanceShaders-iOS-xcode9.3-beta2) *nothing* <br>  | [~~b2~~](MetalPerformanceShaders-tvOS-xcode9.3-beta2) *nothing* <br>  | - | [~~b1~~](MetalPerformanceShaders-macOS-xcode9.3-beta1) *nothing* <br>  [~~b2~~](MetalPerformanceShaders-macOS-xcode9.3-beta2) *nothing* <br>  |
 | ~~ModelIO~~ | [~~b1~~](ModelIO-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](ModelIO-tvOS-xcode9.3-beta1) *nothing* <br>  | - | [~~b1~~](ModelIO-macOS-xcode9.3-beta1) *nothing* <br>  |
+| **MPSCore** | [b2](MPSCore-iOS-xcode9.3-beta2) **???** <br>  | [b2](MPSCore-tvOS-xcode9.3-beta2) **???** <br>  | - | [b1](MPSCore-macOS-xcode9.3-beta1) **???** <br>  [b2](MPSCore-macOS-xcode9.3-beta2) **???** <br>  |
+| **MPSImage** | [b2](MPSImage-iOS-xcode9.3-beta2) **???** <br>  | [b2](MPSImage-tvOS-xcode9.3-beta2) **???** <br>  | - | [b1](MPSImage-macOS-xcode9.3-beta1) **???** <br>  [b2](MPSImage-macOS-xcode9.3-beta2) **???** <br>  |
+| **MPSMatrix** | [b2](MPSMatrix-iOS-xcode9.3-beta2) **???** <br>  | [b2](MPSMatrix-tvOS-xcode9.3-beta2) **???** <br>  | - | [b1](MPSMatrix-macOS-xcode9.3-beta1) **???** <br>  [b2](MPSMatrix-macOS-xcode9.3-beta2) **???** <br>  |
+| **MPSNeuralNetwork** | [b2](MPSNeuralNetwork-iOS-xcode9.3-beta2) **???** <br>  | [b2](MPSNeuralNetwork-tvOS-xcode9.3-beta2) **???** <br>  | - | [b1](MPSNeuralNetwork-macOS-xcode9.3-beta1) **???** <br>  [b2](MPSNeuralNetwork-macOS-xcode9.3-beta2) **???** <br>  |
 | ~~NetworkExtension~~ | [~~b1~~](NetworkExtension-iOS-xcode9.3-beta1) *nothing* <br>  | - | - | [~~b1~~](NetworkExtension-macOS-xcode9.3-beta1) *nothing* <br>  |
 | PassKit | [~~b1~~](PassKit-iOS-xcode9.3-beta1) [PR3340](https://github.com/xamarin/xamarin-macios/pull/3340) <br>  | - | [~~b1~~](PassKit-watchOS-xcode9.3-beta1) [PR3340](https://github.com/xamarin/xamarin-macios/pull/3340) <br>  | - |
-| PDFKit | [~~b1~~](PDFKit-iOS-xcode9.3-beta1) [PR3345](https://github.com/xamarin/xamarin-macios/pull/3345) <br>  | - | - | - |
+| **PDFKit** | [~~b1~~](PDFKit-iOS-xcode9.3-beta1) [PR3345](https://github.com/xamarin/xamarin-macios/pull/3345) <br>  | - | - | [b1](PDFKit-macOS-xcode9.3-beta1) **???** <br>  |
 | SafariServices | - | - | - | [~~b1~~](SafariServices-macOS-xcode9.3-beta1) [PR3347](https://github.com/xamarin/xamarin-macios/pull/3347) <br>  |
 | ~~SceneKit~~ | - | - | - | [~~b1~~](SceneKit-macOS-xcode9.3-beta1) *nothing* <br>  |
 | Security | [~~b1~~](Security-iOS-xcode9.3-beta1) [PR3344](https://github.com/xamarin/xamarin-macios/pull/3344) <br>  [~~b2~~](Security-iOS-xcode9.3-beta2) *nothing* <br>  | [~~b1~~](Security-tvOS-xcode9.3-beta1) [PR3344](https://github.com/xamarin/xamarin-macios/pull/3344) <br>  [~~b2~~](Security-tvOS-xcode9.3-beta2) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode9.3-beta1) [PR3344](https://github.com/xamarin/xamarin-macios/pull/3344) <br>  [~~b2~~](Security-watchOS-xcode9.3-beta2) *nothing* <br>  | [~~b1~~](Security-macOS-xcode9.3-beta1) [PR3344](https://github.com/xamarin/xamarin-macios/pull/3344) <br>  [~~b2~~](Security-macOS-xcode9.3-beta2) *nothing* <br>  |
 | ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode9.3-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-macOS-xcode9.3-beta1) *nothing* <br>  |
 | **StoreKit** | [b2](StoreKit-iOS-xcode9.3-beta2) **???** <br>  | [b2](StoreKit-tvOS-xcode9.3-beta2) **???** <br>  | - | - |
+| **vecLib** | [b1](vecLib-iOS-xcode9.3-beta1) **???** <br>  | [b1](vecLib-tvOS-xcode9.3-beta1) **???** <br>  | [b1](vecLib-watchOS-xcode9.3-beta1) **???** <br>  | [b1](vecLib-macOS-xcode9.3-beta1) **???** <br>  |
 | VideoSubscriberAccount | [~~b1~~](VideoSubscriberAccount-iOS-xcode9.3-beta1) [PR3348](https://github.com/xamarin/xamarin-macios/pull/3348) <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode9.3-beta1) [PR3348](https://github.com/xamarin/xamarin-macios/pull/3348) <br>  | - | - |
 | VideoToolbox | [~~b1~~](VideoToolbox-iOS-xcode9.3-beta1) [PR3313](https://github.com/xamarin/xamarin-macios/pull/3313) <br>  | [~~b1~~](VideoToolbox-tvOS-xcode9.3-beta1) [PR3313](https://github.com/xamarin/xamarin-macios/pull/3313) <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode9.3-beta1) [PR3313](https://github.com/xamarin/xamarin-macios/pull/3313) <br>  |
 | ~~WatchKit~~ | - | - | [~~b2~~](WatchKit-watchOS-xcode9.3-beta2) *nothing* <br>  | - |
 | WebKit | [~~b1~~](WebKit-iOS-xcode9.3-beta1) [PR3312](https://github.com/xamarin/xamarin-macios/pull/3312) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode9.3-beta1) [PR3312](https://github.com/xamarin/xamarin-macios/pull/3312) <br>  |
 ### HOWTO
-* **Do not directly modify the table (it's generated) or the script**;
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
-* When you created a PR for a given framework: remove your name and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.
-* When the PR has been merged: empty the entire API diff file and keep the framework line and the PR URL only.
-* Finally run `./update.csharp xcode9` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` with your changes (substitute `xcode9` with the current binding season).
+* When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
+* When the PR has been merged: empty the entire API diff file and keep the framework line and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.
+* Finally run `make` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` along with your changes (substitute `xcode9` with the current binding season).
 ### Legend
 * There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
 * The bindings are not complete for frameworks in **bold**;

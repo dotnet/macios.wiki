@@ -35,6 +35,9 @@ foreach (var beta_dir in Directory.GetDirectories (xcode)) {
 
 StringBuilder table = new StringBuilder ();
 
+table.AppendLine ("**Do not directly modify the following table (it's generated) or the script (without discussions)**");
+table.AppendLine ();
+
 table.Append ("| framework |");
 foreach (var platform in platforms)
 	table.Append ($" {platform} |");
@@ -118,11 +121,10 @@ foreach (var framework in frameworks) {
 }
 
 table.AppendLine ("### HOWTO");
-table.AppendLine ("* **Do not directly modify the table (it's generated) or the script**;");
 table.AppendLine ("* When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.");
-table.AppendLine ("* When you created a PR for a given framework: remove your name and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.");
-table.AppendLine ("* When the PR has been merged: empty the entire API diff file and keep the framework line and the PR URL only.");
-table.AppendLine ("* Finally run `./update.csharp xcode9` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` with your changes (substitute `xcode9` with the current binding season).");
+table.AppendLine ("* When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.");
+table.AppendLine ("* When the PR has been merged: empty the entire API diff file and keep the framework line and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.");
+table.AppendLine ("* Finally run `make` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` along with your changes (substitute `xcode9` with the current binding season).");
 
 table.AppendLine ("### Legend");
 table.AppendLine ("* There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);");

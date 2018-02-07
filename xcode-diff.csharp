@@ -38,6 +38,21 @@ if (!Directory.Exists (new_xcode)) {
 	Environment.Exit (1);
 }
 
+var collect = new Func<string,SortedList<string,string>> ((directory) => {
+	var list = new SortedList<string,string> ();
+	foreach (var fx in Directory.EnumerateDirectories (directory, "*.framework", SearchOption.AllDirectories)) {
+		var headers = Path.Combine (fx, "Headers");
+		if (!Directory.Exists (headers))
+			continue;
+		var name = Path.GetFileName (fx);
+		// of course macOS use symlinks to duplicate :(
+		if (list.ContainsKey (name))
+			continue;
+		list.Add (name, headers);
+	}
+	return list;
+});
+
 var differ = new Action<string,string,string> ((fx_name, old_headers, new_headers) => {
 	var diff = $"#{fx_name}\n\n";
 	diff += "``` diff\n";
@@ -57,22 +72,24 @@ var differ = new Action<string,string,string> ((fx_name, old_headers, new_header
 	File.WriteAllText (file.FullName, diff);
 });
 
-foreach (var fx in Directory.EnumerateDirectories (new_xcode, "*.framework")) {
-	var fx_name = Path.GetFileName (fx);
-	var old_headers = Path.Combine (old_xcode, fx_name, "Headers");
-	if (!Directory.Exists (old_headers)) {
-		var new_headers = Path.Combine (new_xcode, fx_name, "Headers");
-		differ (fx_name, old_headers, new_headers);
+var old_fx = collect (old_xcode);
+var new_fx = collect (new_xcode);
+
+foreach (var fx in old_fx) {
+	if (new_fx.TryGetValue (fx.Key, out var directory)) {
+		// diff old and new
+		differ (fx.Key, fx.Value, directory);
+		new_fx.Remove (fx.Key);
+	} else {
+		// fx was removed
+		var dummy = fx.Value.Replace (old_xcode, new_xcode);
+		differ (fx.Key, fx.Value, dummy);
 	}
 }
-
-foreach (var fx in Directory.EnumerateDirectories (old_xcode, "*.framework")) {
-	var fx_name = Path.GetFileName (fx);
-	var newer_fx = Path.Combine (new_xcode, fx_name);
-	var old_headers = Path.Combine (fx, "Headers");
-	var new_headers = Path.Combine (newer_fx, "Headers");
-	if (!Directory.Exists (old_headers))
-			continue;
-	differ (fx_name, old_headers, new_headers);
+// diff remaining new frameworks
+foreach (var fx in new_fx) {
+	var dummy = fx.Value.Replace (new_xcode, old_xcode);
+	differ (fx.Key, dummy, fx.Value);
 }
+
 Environment.Exit (0);
