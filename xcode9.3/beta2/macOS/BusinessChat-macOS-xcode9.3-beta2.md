@@ -1,5 +1,5 @@
 #BusinessChat.framework
-
+## mandel
 ``` diff
 diff -ruN /Applications/Xcode93-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/BusinessChat.framework/Headers/BCChatAction.h /Applications/Xcode93-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/BusinessChat.framework/Headers/BCChatAction.h
 --- /Applications/Xcode93-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/BusinessChat.framework/Headers/BCChatAction.h	1969-12-31 19:00:00.000000000 -0500
