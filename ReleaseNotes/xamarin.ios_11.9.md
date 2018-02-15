@@ -87,7 +87,7 @@ Additional information can be found in Mono [release notes](http://www.mono-proj
 
 ## What's New in this Release
 
-* [Xamarin.Analysis Use LLVM rule](#Xamarin.Analysis_Use_LLVM_rule)
+* [Xamarin.Analysis Use LLVM rule](#xamarinanalysis-use-llvm-rule)
 
 This release is built upon our [open sourced SDK](#open-source) and offers the following new features:
 
