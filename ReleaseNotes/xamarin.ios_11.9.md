@@ -87,10 +87,19 @@ Additional information can be found in Mono [release notes](http://www.mono-proj
 
 ## What's New in this Release
 
+* [Xamarin.Analysis Use LLVM rule](#Xamarin.Analysis_Use_LLVM_rule)
+
 This release is built upon our [open sourced SDK](#open-source) and offers the following new features:
 
 * Existing bindings for vImage (Accelerate) are now enabled for watchOS
 
+### Xamarin.Analysis Use LLVM rule
+
+We added a new rule to our project analysis tool which recommends enabling the LLVM compiler for Release|iPhone configuration. LLVM generates code that is faster to execute at the expense of build time.
+
+As a reminder to run the rules, in Visual Studio for Mac's menu, select **Project > Run Code Analysis**.
+
+*Note: all existing rules are documented [here](https://developer.xamarin.com/guides/ios/troubleshooting/xamarin-ios-analysis).*
 
 ## Known Issues
 
