@@ -10,29 +10,6 @@ This version of Xamarin.Mac corresponds to our xcode9.3 (xcode9.3) milestone. Th
 * The latest features and API requires Xcode 9.3 and the bundled macOS SDKs;
 * Apple Xcode 9.3 requires a Mac running macOS 10.13.2 (High Sierra) or newer;
 
-### Release History
-
-This version Xamarin.Mac correspond to our **xcode9.3** (`xcode9.3`) milestone.
-
-<!--- !!!: For website
-* {Month} {Day}, {Year} - {Product Name} {version} 
-* -->
-
-You can learn more about how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
-
-<!--- !!!: For website
-## {Month} {Day}, {Year} - {Product Name} {version}
-{if stable}
-> This version is included in the Visual Studio 2017 version {version} release.
-//Example: This version is included in the Visual Studio 2017 version 15.4 release.
-//Service Releases should be depicted as {version.sr}
-//Example: This version is included in the Visual Studio 2017 version 15.4.2 release.
-
-{if preview}
-> This version is included in the Visual Studio 2017 version {version + Preview (N)} release.
-//Example: This version is included in the Visual Studio 2017 version 15.5 Preview 2 release.
--->
-
 ## What's New in this Release
 
 There were very few changes in the SDK. Beta 2 introduced **BusinessChat** for macOS (and iOS) and this will be included in a future preview.
