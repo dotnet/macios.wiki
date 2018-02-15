@@ -63,4 +63,4 @@ Your feedback is important to us. If there are any problems with this release, c
 Xamarin.iOS is based on the following open-source repositories:
 
 * [xamarin-macios](https://github.com/xamarin/xamarin-macios) branch `xcode9.3`
-* [mono](https://github.com/mono/mono/tree/2017-10) branch `d15-5-2017-06`
+* [mono](https://github.com/mono/mono/tree/d15-5-2017-06) branch `d15-5-2017-06`
