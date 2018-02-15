@@ -26,7 +26,7 @@ There were very few changes in the SDK. Beta 2 introduced **BusinessChat** for i
 
 Other changes can be seen in the [API diff](#API Diff) section of this document.
 
-### Release History
+## Release History
 
 This version Xamarin.iOS correspond to our **xcode9.3** (`xcode9.3`) milestone. This is presently based on our stable `d15-5` milestone, i.e. Xamarin.iOS 11.6.x.
 
