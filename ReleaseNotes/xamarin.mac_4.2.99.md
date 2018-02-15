@@ -46,7 +46,7 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 
 ## February 15, 2018 - Xamarin.Mac 4.1.99.84
 
-This version is available as a *web preview*. It will work correctly with the current stable Visual Studio for Mac (7.3) and Visual Studio 2017 (15.5) on Windows.
+This version is available as a *web preview*. It will work correctly with the current stable Visual Studio for Mac (7.3).
 
 ## Known Issues
 
