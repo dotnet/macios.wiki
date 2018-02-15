@@ -1,4 +1,4 @@
-# Xamarin.Mac 4.2.99
+# Xamarin.Mac 4.1.99
 Last Update: 02/15/2018
 
 [System Requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Open Source](#open-source)
@@ -36,7 +36,7 @@ Using an older Xcode version (than the one mentioned in the above [requirements]
 
 ## API Diff
 
-The following documents contains a complete list of the API changes since our (11.6) stable release:
+The following documents contains a complete list of the API changes since our (4.0) stable release:
 
 * [macOS](/releases/mac/api_changes/mac_4.0_to_4.1.99.84)
 
