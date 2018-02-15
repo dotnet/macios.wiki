@@ -73,3 +73,10 @@ Xamarin.Mac is based on the following open-source repositories:
 
 * [xamarin-macios](https://github.com/xamarin/xamarin-macios) branch `xcode9.3`
 * [mono](https://github.com/mono/mono/tree/2017-10) branch `d15-5-2017-06`
+
+### Continuous Builds 
+All of our builds are also available for [download on Jenkins](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.3/). Note: these builds come from our build bots and receive **no** QA testing. Verified builds are periodically made available.
+
+Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce the **API diff** for every commit that is being built.
+
+You can track the latest status of our API work from our [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9.3-Bindings-Status).
