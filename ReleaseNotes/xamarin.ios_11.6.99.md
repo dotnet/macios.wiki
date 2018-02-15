@@ -3,6 +3,8 @@ Last Update: 2/14/2018
 
 [Getting Started](https://developer.xamarin.com/guides/ios/getting_started/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Feedback](#Feedback) | [Open Source](#open-source)
 
+This version of Xamarin.iOS corresponds to our **xcode9.3** (`xcode9.3`) milestone. This is presently based on our stable `d15-5` milestone, i.e. Xamarin.iOS 11.6.x.
+
 #### Requirements
 
 * The latest features and API requires Xcode 9.3 beta 2 and the bundled iOS, tvOS and watchOS SDKs;
@@ -27,9 +29,6 @@ There were very few changes in the SDK. Beta 2 introduced **BusinessChat** for i
 Other changes can be seen in the [API diff](#API Diff) section of this document.
 
 ## Release History
-
-This version Xamarin.iOS correspond to our **xcode9.3** (`xcode9.3`) milestone. This is presently based on our stable `d15-5` milestone, i.e. Xamarin.iOS 11.6.x.
-
 * February 15, 2018 - Xamarin.iOS 11.6.99.33
 
 You can learn more about how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
@@ -42,7 +41,7 @@ This version is available as a *web preview*. It will work correctly with the cu
 
 ### Using an older Xcode version
 
-Using an older Xcode version (than the one mentioned in the above [requirements](#Requirements)) is often possible, but some features may not be available. Also some limitations might requires workarounds, e.g.:
+Using an older Xcode version (than the one mentioned in the above [requirements](#Requirements)) is often possible, but some features may not be available. Also, some limitations might require workarounds, e.g.:
 
 * The static registrar requires Xcode headers files to build applications, leading to [`MT0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MT4109`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
 * Bitcode builds (for tvOS and watchOS) can fail submission to the App Store unless an Xcode 9.0+ toolchain is used.
