@@ -1,7 +1,7 @@
 # Xamarin.iOS 11.6.99
 Last Update: 2/14/2018
 
-[Getting Started](https://developer.xamarin.com/guides/ios/getting_started/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Feedback](#Feedback) | [Open Source](#open-source)
+[Getting Started](https://developer.xamarin.com/guides/ios/getting_started/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Feedback](#feedback) | [Open Source](#open-source)
 
 This version of Xamarin.iOS corresponds to our **xcode9.3** (`xcode9.3`) milestone. This is presently based on our stable `d15-5` milestone, i.e. Xamarin.iOS 11.6.x.
 
