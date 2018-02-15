@@ -32,6 +32,7 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 > This version is included in the Visual Studio 2017 version {version + Preview (N)} release.
 //Example: This version is included in the Visual Studio 2017 version 15.5 Preview 2 release.
 -->
+
 ## What's New in this Release
 
 There were very few changes in the SDK. Beta 2 introduced **BusinessChat** for macOS (and iOS) and this will be included in a future preview.
@@ -39,11 +40,11 @@ There were very few changes in the SDK. Beta 2 introduced **BusinessChat** for m
 Other changes can be seen in the [API diff](#API Diff) section of this document.
 
 ## Release History
-* February 15, 2018 - Xamarin.iOS 11.6.99.33
+* February 15, 2018 - Xamarin.Mac 4.1.99.84
 
 You can learn more about how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
 
-## February 15, 2018 - Xamarin.iOS 11.6.99.33
+## February 15, 2018 - Xamarin.Mac 4.1.99.84
 
 This version is available as a *web preview*. It will work correctly with the current stable Visual Studio for Mac (7.3) and Visual Studio 2017 (15.5) on Windows.
 
@@ -53,16 +54,14 @@ This version is available as a *web preview*. It will work correctly with the cu
 
 Using an older Xcode version (than the one mentioned in the above [requirements](#requirements)) is often possible, but some features may not be available. Also, some limitations might require workarounds, e.g.:
 
-* The static registrar requires Xcode headers files to build applications, leading to [`MT0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MT4109`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
-* Bitcode builds (for tvOS and watchOS) can fail submission to the App Store unless an Xcode 9.0+ toolchain is used.
+* The static registrar requires Xcode headers files to build applications, leading to [`MM0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MM4109`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
+
 
 ## API Diff
 
 The following documents contains a complete list of the API changes since our (11.6) stable release:
 
-* [iOS](/releases/ios/api_changes/ios_11.6.1_to_11.6.99)
-* [tvOS](/releases/ios/api_changes/tvos_11.6.1_to_11.6.99)
-* [watchOS](/releases/ios/api_changes/watchos_11.6.1_to_11.6.99)
+* [macOS](/releases/mac/api_changes/mac_4.0_to_4.1.99.84)
 
 ### Feedback
 
