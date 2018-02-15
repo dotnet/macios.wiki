@@ -37,7 +37,7 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 
 There were very few changes in the SDK. Beta 2 introduced **BusinessChat** for macOS (and iOS) and this will be included in a future preview.
 
-Other changes can be seen in the [API diff](#API-Diff) section of this document.
+Other changes can be seen in the [API diff](#api-diff) section of this document.
 
 ## Release History
 * February 15, 2018 - Xamarin.Mac 4.1.99.84
