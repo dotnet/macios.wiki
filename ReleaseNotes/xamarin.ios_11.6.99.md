@@ -29,9 +29,20 @@ There were very few changes in the SDK. Beta 2 introduced **BusinessChat** for i
 Other changes can be seen in the [API diff](#API Diff) section of this document.
 
 ## Release History
+* Today - Xamarin.iOS 11.6.99.x (continuous builds)
 * February 15, 2018 - Xamarin.iOS 11.6.99.33
 
 You can learn more about how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
+
+
+## Today - Xamarin.iOS 11.6.99.x (continuous builds)
+
+Our SDK is [open source](#open-source) and every one of our builds are available for direct [downloads](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.3/). A bit of warning, they come from our build bots and receice **no** QA. Verified builds are periodically made available.
+
+Our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce the **API diff** for every commit that is being built. Pick a build based on `xcode9.3` and look for the **API diff** link on the left column.
+
+You can track the latest status of our API work from our [wiki](https://github.com/xamarin/xamarin-macios/wiki/xcode9.3-Bindings-Status).
+
 
 ## February 15, 2018 - Xamarin.iOS 11.6.99.33
 
