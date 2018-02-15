@@ -1,7 +1,7 @@
 # Xamarin.Mac 4.1.99
 Last Update: 02/15/2018
 
-[System Requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Open Source](#open-source)
+[Getting Started](https://developer.xamarin.com/guides/mac/getting_started/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Feedback](#feedback) | [Open Source](#open-source)
 
 This version of Xamarin.Mac corresponds to our xcode9.3 (xcode9.3) milestone. This is presently based on our stable d15-5 milestone, i.e. Xamarin.Mac 4.0.x.
 
