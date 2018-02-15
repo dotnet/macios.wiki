@@ -10,8 +10,8 @@ Last Update: 2/14/2018
 
 ## What's New in this Release
 
-* [Support for Xcode 9.3](#Support for Xcode 9.3)
-* [Additional API](#Additional API)
+* [Support for Xcode 9.3](#support-for-xcode-93)
+* [Additional API](#additional-api)
 
 ### Support for Xcode 9.3
 
