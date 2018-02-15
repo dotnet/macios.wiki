@@ -32,57 +32,37 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 > This version is included in the Visual Studio 2017 version {version + Preview (N)} release.
 //Example: This version is included in the Visual Studio 2017 version 15.5 Preview 2 release.
 -->
-
-### Issues Fixed
-
-<!---
-* [{Bugzilla Number}:](https://bugzilla.xamarin.com/) {Title of the bug}
--->
-
-### Breaking Changes
-
-* [PR3170:](https://github.com/xamarin/xamarin-macios/pull/3170) [metalperformanceshaders] Fix `MPSImageLanczosScale` base class. As part of the fix the `MPSImageScale.ScaleTransform` property changed to be a nullable value-type. The previous API did not work correctly, so this should not affect application being re-compiled.
-
-### Integrated Mono Features/Fixes
-
-Xamarin.Mac uses a customized runtime and base class librairies (BCL) from [Mono 5.x](https://github.com/mono/mono/commits/2017-10) ([hash](https://github.com/mono/mono/commit/hash)).
-
-Additional information can be found in Mono [release notes](http://www.mono-project.com/docs/about-mono/releases/5.x/).
-
 ## What's New in this Release
 
-* MMP [now](https://github.com/xamarin/xamarin-macios/commit/e8d16c925bb74636366b00b5c6603514c94af763) accepts response files for arguments
+There were very few changes in the SDK. Beta 2 introduced **BusinessChat** for macOS (and iOS) and this will be included in a future preview.
 
-* CoreSpotlight.framework API have been enabled (available in High Sierra and above);
-* Additional `MusicPlayer` related types in AudioToolbox.framework;
-* `PHLivePhotoView` API for PhotoUI.framework;
-* `SLComposeServiceViewController` in Social.framework;
+Other changes can be seen in the [API diff](#API Diff) section of this document.
 
+## Release History
+* February 15, 2018 - Xamarin.iOS 11.6.99.33
 
-<!---
-// List out all new features or enhancements that were changed. Include links inline if applicable to docs, etc.
-// This summary area is for a short one-liner
-* [New Feature is really exciting]()
-* [Another new change is awesome]()
+You can learn more about how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
 
-//This detailed area is for a longer description per each item
-### {Title of Feature or Change}
-{Paragraph detailing the feature or change}
-{Images if applicable}
-{Links to docs or guides "For More on...."}
--->
+## February 15, 2018 - Xamarin.iOS 11.6.99.33
+
+This version is available as a *web preview*. It will work correctly with the current stable Visual Studio for Mac (7.3) and Visual Studio 2017 (15.5) on Windows.
 
 ## Known Issues
-<!---
-// These should be defined as a [KNOWN ISSUE](https://devdiv.visualstudio.com/DevDiv/_wiki?pagePath=%2FXamarin%2FPM-Team%2FRelease-Notes-Reform%2FGuide-to-Release-Notes).
-### {Title}
-{Paragraph detailing known issue}
-{Links to respective bug or devcom item}
--->
+
+### Using an older Xcode version
+
+Using an older Xcode version (than the one mentioned in the above [requirements](#requirements)) is often possible, but some features may not be available. Also, some limitations might require workarounds, e.g.:
+
+* The static registrar requires Xcode headers files to build applications, leading to [`MT0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MT4109`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
+* Bitcode builds (for tvOS and watchOS) can fail submission to the App Store unless an Xcode 9.0+ toolchain is used.
 
 ## API Diff
 
-This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `master` and look for the **API diff** link on the left column.
+The following documents contains a complete list of the API changes since our (11.6) stable release:
+
+* [iOS](/releases/ios/api_changes/ios_11.6.1_to_11.6.99)
+* [tvOS](/releases/ios/api_changes/tvos_11.6.1_to_11.6.99)
+* [watchOS](/releases/ios/api_changes/watchos_11.6.1_to_11.6.99)
 
 ### Feedback
 
