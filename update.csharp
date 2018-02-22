@@ -75,6 +75,12 @@ foreach (var framework in frameworks) {
 						sb.Append ($" [~~{beta_name}~~]({name}) [PR{pr}]({line}) <br> ");
 						break;
 					}
+					// check for an issue
+					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/issues/", StringComparison.Ordinal)) {
+						var issue = line.Substring (line.LastIndexOf ('/') + 1);
+						sb.Append ($" [~~{beta_name}~~]({name}) [Issue {issue}]({line}) <br> ");
+						break;
+					}
 					complete = false;
 					// check for a bug report
 					if (line.StartsWith ("https://bugzilla.xamarin.com/show_bug.cgi?id=", StringComparison.Ordinal)) {
