@@ -50,6 +50,7 @@ table.AppendLine ();
 
 foreach (var framework in frameworks) {
 	bool complete = true;
+	bool warning = false;
 	StringBuilder sb = new StringBuilder ();
 
 	var fx_empty = true;
@@ -75,21 +76,23 @@ foreach (var framework in frameworks) {
 						sb.Append ($" [~~{beta_name}~~]({name}) [PR{pr}]({line}) <br> ");
 						break;
 					}
+					complete = false;
 					// check for an issue
 					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/issues/", StringComparison.Ordinal)) {
 						var issue = line.Substring (line.LastIndexOf ('/') + 1);
-						sb.Append ($" [~~{beta_name}~~]({name}) [Issue {issue}]({line}) <br> ");
-						break;
+						sb.Append ($" [{beta_name}]({name}) [Issue #{issue}]({line}) <br> ");
+						warning = true;
 					}
-					complete = false;
 					// check for a bug report
 					if (line.StartsWith ("https://bugzilla.xamarin.com/show_bug.cgi?id=", StringComparison.Ordinal)) {
 						var bug = line.Substring (line.LastIndexOf ('=') + 1);
 						sb.Append ($" [{beta_name}]({name}) [#{bug}]({line}) <br> ");
+						warning = true;
 					}
 					// check for a trello card
 					if (line.StartsWith ("https://trello.com", StringComparison.Ordinal)) {
 						sb.Append ($" [{beta_name}]({name}) [trello]({line}) <br> ");
+						warning = true;
 					}
 					break;
 				}
@@ -100,7 +103,7 @@ foreach (var framework in frameworks) {
 					sb.Append ($" [{beta_name}]({name}) **{line.Substring (2).Trim ()}** <br> ");
 					break;
 				}
-				// we have no found what any marker so this is an unassigned binding
+				// we have not found any marker so this is an unassigned binding
 				if (n++ > 3) {
 					fx_empty = empty = false;
 					complete = false;
@@ -121,6 +124,8 @@ foreach (var framework in frameworks) {
 		table.Append ($"| ~~{framework}~~ |");
 	else if (complete)
 		table.Append ($"| {framework} |");
+	else if (warning)
+		table.Append ($"| :warning: **{framework}** :warning: |");
 	else
 		table.Append ($"| **{framework}** |");
 	table.AppendLine (sb.ToString ());
