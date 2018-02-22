@@ -125,7 +125,7 @@ foreach (var framework in frameworks) {
 	else if (complete)
 		table.Append ($"| {framework} |");
 	else if (warning)
-		table.Append ($"| :warning: **{framework}** :warning: |");
+		table.Append ($"| :warning: **{framework}** |");
 	else
 		table.Append ($"| **{framework}** |");
 	table.AppendLine (sb.ToString ());
