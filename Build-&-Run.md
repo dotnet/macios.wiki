@@ -66,28 +66,32 @@ Follow these steps to build and install Xamarin.iOS and Xamarin.Mac:
 
 
 - Change directories to the root of the repository folders:
-    $ cd xamarin-macios
+
+        $ cd xamarin-macios
 
 
 - Fetch dependencies and build everything:
-    $ make world
+
+        $ make world
 
 This step can take a long time. Be patient!
 
 
 - Make sure permissions are OK to install into system directories (this will ask for your password):
-    $ make fix-install-permissions
+
+        $ make fix-install-permissions
 
 
 - Install on your machine:
-    $ make install-system
+
+        $ make install-system
 
 
 - Build again after any local changes
 
 Don't use `make world` again to rebuild, because it resets dependencies and causes unnecessary rebuilds. Instead use the standard `make all install` (our Makefiles are parallel safe, which greatly speeds up the build):
 
-    $ make all -j8 && make install -j8
+        $ make all -j8 && make install -j8
 
 
 ## Debugging Applications from Source
