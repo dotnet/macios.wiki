@@ -17,7 +17,7 @@ Check out the [full issues list](https://github.com/xamarin/xamarin-macios/issue
 - Negative impact on build time or build size. E.g. ideally the cost of fixing something should not have a huge impact on people that do not require that feature;
 - Incomplete support of all platforms. If a feature **can** exists across all platforms then it should be implemented for all of them. This helps to create cross-platform applications;
 
-To improve the chances to get a pull request merged you should select an issue that is labeled with the `[help wanted](https://github.com/xamarin/xamarin-macios/labels/help%20wanted)` or `[bug](https://github.com/xamarin/xamarin-macios/labels/bug)` labels. If the issue you want to work on is not labeled with `help-wanted` or `bug`, you can start a conversation with the issue owner asking whether an external contribution will be considered. 
+To improve the chances to get a pull request merged you should select an issue that is labeled with the <a href="https://github.com/xamarin/xamarin-macios/labels/help%20wanted"><code>help wanted</code><a> or <a href="https://github.com/xamarin/xamarin-macios/labels/bug"><code>bug</code></a> labels. If the issue you want to work on is not labeled with `help-wanted` or `bug`, you can start a conversation with the issue owner asking whether an external contribution will be considered. 
 
 To discuss this project, and participate in the design or development, we use the [macios-devel@lists.xamarin.com](http://lists.xamarin.com/mailman/listinfo/macios-devel) mailing list and [Gitter](https://gitter.im/xamarin/xamarin-macios).
 
