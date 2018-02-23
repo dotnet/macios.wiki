@@ -105,7 +105,8 @@ If you already have Xamarin.iOS installed, `mlaunch` can be copied from the inst
 - Copy `/Library/Frameworks/Xamarin.iOS.framework/Versions/Current/lib/mlaunch` to `xamarin-macios/_ios-build/Library/Frameworks/Xamarin.iOS.framework/Versions/git/lib`. 
 
 
-> **Note:** If working from an Xcode beta branch, there may be required changes to `mlaunch`. In this case, download and install the latest [Xamarin.iOS package from Jenkins](https://github.com/xamarin/xamarin-macios/wiki#continuous-builds) and follow the same steps to copy from that installation. 
+> **Note:** If working from an Xcode beta branch, there may be required changes to `mlaunch`. In this case, download and install the latest [Xamarin.iOS package from Jenkins](https://github.com/xamarin/xamarin-macios/wiki#continuous-builds) and follow the same steps to copy from that installation.  
+> **Note 2:** If you already executed `make install-system` from above, `/Library/Frameworks/Xamarin.iOS.framework/Versions/Current` will point into the `xamarin-macios/_ios-build` directory, and you won't find the `mlaunch` tool there. In that case, execute `ls -la /Library/Frameworks/Xamarin.iOS.framework/Versions` and pick the exact version of Xamarin.iOS from there instead.
 
 If you would like to debug source code on a device instead of a simulator, add `-debug:all` to your **Project > Options > iOS Build > Additional mtouch arguments** textbox for a device build configuration. 
 
