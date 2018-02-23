@@ -1,5 +1,9 @@
 - [HOME](https://github.com/xamarin/xamarin-macios/wiki)
 
+Contributing
+========
+- [How to Contribute](https://github.com/xamarin/xamarin-macios/wiki/How-to-Contribute)
+
 Bindings
 ========
 
