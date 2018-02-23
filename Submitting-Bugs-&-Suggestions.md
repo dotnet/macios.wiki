@@ -56,4 +56,4 @@ If you are interested in fixing issues and contributing directly to the code bas
 
 ## Thank You!
 
-We know it can be frustrating to take the time to submit issues or find a feature that is missing. We appreciate your contributions and helping making Xamarin.iOS and Xamarin.Mac better!
+We know it can be frustrating to take the time to submit issues or find a feature that is missing. We appreciate your contributions and helping make Xamarin.iOS and Xamarin.Mac better!
