@@ -4,6 +4,7 @@ Contributing
 ========
 - [How to Contribute](https://github.com/xamarin/xamarin-macios/wiki/How-to-Contribute)
 - [Submitting Bugs & Suggestions](https://github.com/xamarin/xamarin-macios/wiki/Submitting-Bugs-&-Suggestions)
+- [Build & Run](https://github.com/xamarin/xamarin-macios/wiki/Build-&-Run)
 
 Bindings
 ========
