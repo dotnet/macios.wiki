@@ -52,7 +52,7 @@ Don't feel bad if we can't reproduce the issue and ask for more information!
 
 ## Contributing Fixes
 
-If you are interested in fixing issues and contributing directly to the code base, please see the document How to Contribute
+If you are interested in fixing issues and contributing directly to the code base, please visit the [How to Contribute](https://github.com/xamarin/xamarin-macios/wiki/How-to-Contribute) page.
 
 ## Thank You!
 
