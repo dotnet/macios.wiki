@@ -14,9 +14,11 @@ Those resources are exclusively available to help you contributing to the Xamari
 
 Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracked the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
-* [Xamarin.iOS 11.9 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.9)
+* [Xamarin.iOS 11.9 (d15-7)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.9)
+* [Xamarin.iOS 11.11 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.11)
 
-* [Xamarin.Mac 4.3 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_4.3)
+* [Xamarin.Mac 4.3 (d15-7)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_4.3)
+* [Xamarin.Mac 4.5 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_4.5)
 
 Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
 
@@ -38,7 +40,9 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 * [d15-6](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-6/) : our current preview releases branch for iOS (XI 11.8) and macOS (XM 4.2);
 
-* [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 11.9 and XM 4.3) that will eventually become the next releases (15.7);
+* [d15-4](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-7/) : our next preview releases branch for iOS (XI 11.10) and macOS (XM 4.4);
+
+* [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 11.11 and XM 4.5) that will eventually become the next releases (15.8);
 
 You can learn more about our milestones (15.x) and how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
 

@@ -1,5 +1,5 @@
 # Xamarin.iOS 11.9
-Last Update: 12/22/2017
+Last Update: 2/23/2018
 
 [System Requirements](https://developer.xamarin.com/guides/cross-platform/getting_started/requirements/) | [What's New](#whats-new-in-this-release) | [Known Issues](#known-issues) | [Blogs](https://blog.xamarin.com/tag/ios/) | [Open Source](#open-source)
 
@@ -119,4 +119,4 @@ This is a live document so there's no static list to link to. However our [Jenki
 Xamarin.iOS is based on the following open-source repositories:
 
 * [xamarin-macios](https://github.com/xamarin/xamarin-macios) branch `master`
-* [mono](https://github.com/mono/mono/tree/2017-10) branch `2017-10`
+* [mono](https://github.com/mono/mono/tree/2017-10) branch `2017-12`
