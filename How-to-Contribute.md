@@ -31,6 +31,10 @@ We're also interested in your feedback for the future of Xamarin.iOS and Xamarin
 
 Take a look at [our guide to filing issues](https://github.com/xamarin/xamarin-macios/wiki/Submitting-Bugs-&-Suggestions).
 
+## Coding Guidelines
+
+We use [Mono's Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/).
+
 ## Discussion Etiquette
 
 In order to keep the conversation clear and transparent, please limit the discussion to English and keep things on topic with the issue. Be considerate of others and try to be courteous and professional at all times.
