@@ -29,7 +29,7 @@ We're also interested in your feedback for the future of Xamarin.iOS and Xamarin
 
 ## Bugs
 
-Take a look at our guide to filing issues.
+Take a look at [our guide to filing issues](https://github.com/xamarin/xamarin-macios/wiki/Submitting-Bugs-&-Suggestions).
 
 ## Discussion Etiquette
 
