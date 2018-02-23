@@ -7,6 +7,7 @@ First, please do a search in open issues to see if the issue or feature request 
 If you find your issue already exists, make relevant comments and add your reaction. Use a reaction in place of a "+1" comment.
 
 👍 - upvote
+
 👎 - downvote
 
 If your issue is a question then please ask the question on [Stack Overflow](https://stackoverflow.com/questions/tagged/xamarin.ios) using the tag `xamarin.ios` or on the Xamarin Forums ([Xamarin.iOS](https://forums.xamarin.com/categories/ios) | [Xamarin.Mac](https://forums.xamarin.com/categories/mac)).
