@@ -33,6 +33,9 @@ Using an older Xcode version (than the one mentioned in the above [requirements]
 
 * The static registrar requires Xcode headers files to build applications, leading to [`MM0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MM4109`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
 
+### MetalPerformanceShaders Bindings
+
+Changes introduced to MPS in Xcode 9.3 are marked as experimental, we will wait for Apple to make this API stable before binding it so we do not introduce unnecessary breaking changes, tracked here: [Issue #3553](https://github.com/xamarin/xamarin-macios/issues/3553).
 
 ## API Diff
 
