@@ -35,7 +35,7 @@ Using an older Xcode version (than the one mentioned in the above [requirements]
 
 ### MetalPerformanceShaders Bindings
 
-Changes introduced to MPS in Xcode 9.3 are marked as experimental, we will wait for Apple to make this API stable before binding it so we do not introduce unnecessary breaking changes, tracked here: [Issue #3553](https://github.com/xamarin/xamarin-macios/issues/3553).
+Changes introduced to MPS in Xcode 9.3 are marked as experimental, we will wait for Apple to make this API stable before binding it so we do not introduce unnecessary breaking changes. Tracked here: [Issue #3553](https://github.com/xamarin/xamarin-macios/issues/3553).
 
 ## API Diff
 
