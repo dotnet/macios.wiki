@@ -32,15 +32,11 @@ Release notes for published versions (alpha / beta or stable channels) can be fo
 
 You can now download Xamarin.iOS and Xamarin.Mac packages directly from our build bots. They are provided **as-is** and **no** QA or other validations were done on those builds (e.g. builds that failed internal tests are also published)
 
-* [d15-5](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-5/) : our current stable release branch for macOS (XM 4.0);
+* [d15-6](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/macios-mac-d15-6/) : our current stable releases branch for iOS (XI 11.8) and macOS (XM 4.2);
 
-* [xcode9.2](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.2/) : our current stable for iOS (XI 11.6) based on 15.5;
+* [xcode9.3](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.3/) : our latest bits (based on XI 11.8) with the new APIs introduced with Xcode 9.3;
 
-* [xcode9.3](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.3/) : our latest bits (based on XI 11.6) with the new APIs introduced with Xcode 9.3;
-
-* [d15-6](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-6/) : our current preview releases branch for iOS (XI 11.8) and macOS (XM 4.2);
-
-* [d15-4](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-d15-7/) : our next preview releases branch for iOS (XI 11.10) and macOS (XM 4.4);
+* [d15-7](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/macios-mac-d15-7/) : our preview releases branch for iOS (XI 11.10) and macOS (XM 4.4);
 
 * [master](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-master/) : our latest bits (XI 11.11 and XM 4.5) that will eventually become the next releases (15.8);
 
