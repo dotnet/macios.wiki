@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **ClassKit** | [b1](ClassKit-iOS-xcode9.4-beta1) **???** <br>  | - | - | - |
+| **ClassKit** | [b1](ClassKit-iOS-xcode9.4-beta1) **Alex** <br>  | - | - | - |
 | **Metal** | [b1](Metal-iOS-xcode9.4-beta1) **???** <br>  | [b1](Metal-tvOS-xcode9.4-beta1) **???** <br>  | - | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
