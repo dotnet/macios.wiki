@@ -14,10 +14,9 @@ Those resources are exclusively available to help you contributing to the Xamari
 
 Here we keep the initial drafts for release notes based on our main work (on master) or in special branches, e.g. `xcode8` tracked the API and tooling changes to support iOS 10, tvOS 10, watchOS 3 and macOS 10.12.
 
-* [Xamarin.iOS 11.9 (d15-7)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.9)
+* [Xamarin.iOS 11.9.2 (xcode9.4)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.9.2)
 * [Xamarin.iOS 11.11 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.ios_11.11)
 
-* [Xamarin.Mac 4.3 (d15-7)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_4.3)
 * [Xamarin.Mac 4.5 (master)](https://github.com/xamarin/xamarin-macios/wiki/xamarin.mac_4.5)
 
 Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
@@ -32,9 +31,11 @@ Release notes for published versions (alpha / beta or stable channels) can be fo
 
 You can now download Xamarin.iOS and Xamarin.Mac packages directly from our build bots. They are provided **as-is** and **no** QA or other validations were done on those builds (e.g. builds that failed internal tests are also published)
 
-* [d15-6](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/macios-mac-d15-6/) : our current stable releases branch for iOS (XI 11.8) and macOS (XM 4.2);
+* [d15-6](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/macios-mac-d15-6/) : our current stable releases branch for macOS (XM 4.2);
 
-* [xcode9.3](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.3/) : our latest bits (based on XI 11.8) with the new APIs introduced with Xcode 9.3;
+* [xcode9.3](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.3/) : our current stable releases branch for iOS (XI 11.9) with the new APIs introduced with Xcode 9.3;
+
+* [xcode9.4](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/xamarin-macios-builds-xcode9.4/) : our latest bits (based on XI 11.9) with the new APIs introduced with Xcode 9.4
 
 * [d15-7](https://jenkins.mono-project.com/view/Xamarin.MaciOS/job/macios-mac-d15-7/) : our preview releases branch for iOS (XI 11.10) and macOS (XM 4.4);
 
