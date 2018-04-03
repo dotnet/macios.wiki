@@ -1,5 +1,6 @@
 #ClassKit.framework
-## Alex
+https://github.com/xamarin/xamarin-macios/pull/3853
+
 ``` diff
 diff -ruN /Applications/Xcode93.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivity.h /Applications/Xcode94-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivity.h
 --- /Applications/Xcode93.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivity.h	1969-12-31 19:00:00.000000000 -0500

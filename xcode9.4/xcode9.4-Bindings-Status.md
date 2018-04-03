@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **ClassKit** | [b1](ClassKit-iOS-xcode9.4-beta1) **Alex** <br>  | - | - | - |
+| ClassKit | [~~b1~~](ClassKit-iOS-xcode9.4-beta1) [PR3853](https://github.com/xamarin/xamarin-macios/pull/3853) <br>  | - | - | - |
 | ~~Metal~~ | [~~b1~~](Metal-iOS-xcode9.4-beta1) *nothing* <br>  | [~~b1~~](Metal-tvOS-xcode9.4-beta1) *nothing* <br>  | - | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
