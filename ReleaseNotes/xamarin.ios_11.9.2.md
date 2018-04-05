@@ -13,6 +13,7 @@ This version of Xamarin.iOS corresponds to our **xcode9.4** (`xcode9.4`) milesto
 ## What's New in this Release
 
 * [Support for Xcode 9.4](#support-for-xcode-94)
+* [New API](#New-API)
 
 ### Support for Xcode 9.4
 
@@ -20,6 +21,10 @@ The SDK tooling has been updated to
 
 * Support the new OS from simulators: iOS 11.4 and tvOS 11.4;
 * Support launching to devices;
+
+### New API
+
+Adds bindings for ClassKit framework.
 
 ## Notable Changes
 
