@@ -1,6 +1,6 @@
 # Contributing to Code
 
-There are many ways to contribute to the Xamarin.iOS and Xamarin.Mac: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
+There are many ways to contribute to Xamarin.iOS and Xamarin.Mac: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
 
 ## Work Branches
 
