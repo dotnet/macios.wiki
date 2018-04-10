@@ -7,8 +7,8 @@ This version of Xamarin.iOS corresponds to our **xcode9.4** (`xcode9.4`) milesto
 
 ### Requirements
 
-* The latest features and API requires Xcode 9.4 beta 1 and the bundled iOS, tvOS and watchOS SDKs;
-* Apple Xcode 9.4 requires a Mac running OSX 10.13.2 (High Sierra) or newer;
+* The latest features and API requires Xcode 9.4 beta 1 and the bundled iOS, tvOS and watchOS SDKs
+* Apple Xcode 9.4 requires a Mac running OSX 10.13.2 (High Sierra) or newer
 
 ## What's New in this Release
 
@@ -19,7 +19,7 @@ This version of Xamarin.iOS corresponds to our **xcode9.4** (`xcode9.4`) milesto
 
 [ClassKit](https://developer.apple.com/documentation/classkit?language=objc) is the major reason for Xcode 9.4 and iOS 11.4. This preview adds complete bindings for the API provided in the ClassKit framework.
 
-In order to develop ClassKit-enabled applications you'll need extra resources, e.g. **Schoolwork**, from Apple. You can request access using this [link](https://developer.apple.com//contact/classkit/). More information about testing ClassKit-enabled application can be found [here](https://developer.apple.com/documentation/classkit/testing_your_app_during_development?language=objc).
+In order to develop ClassKit-enabled applications, you'll need extra resources, e.g. **Schoolwork**, from Apple. You can request access using this [form](https://developer.apple.com//contact/classkit/). More information about testing ClassKit-enabled application can be found in the [ClassKit documentation](https://developer.apple.com/documentation/classkit/testing_your_app_during_development?language=objc).
 
 Building ClassKit-enabled applications also requires enabling a capability and a special entitlement. Our existing (stable) versions of Visual Studio (Windows and Mac) do not support this yet. See the [Known Issues](#known-issues) section for details and workaround.
 
@@ -29,10 +29,10 @@ For reference you can also look at our [C# port]() of Apple's  [IncorporatingCla
 
 The SDK tooling has been updated to
 
-* Support the new OS from simulators: iOS 11.4 and tvOS 11.4;
-* Support launching to devices;
+* Support the new OS from simulators: iOS 11.4 and tvOS 11.4
+* Support launching to devices
 
-As usual for beta software please make sure to read the [Xcode](https://developer.apple.com/go/?id=xcode-9.4-beta-rn) and operating system ([iOS](https://developer.apple.com/go/?id=ios-11.4-sdk-rn), [tvOS](https://developer.apple.com/go/?id=tvos-11.4-sdk-rn) and [watchOS](https://developer.apple.com/go/?id=watchos-4.3.1-sdk-rn)) release notes to learn about known issues and workarounds.
+As usual for beta software please make sure to read the [Xcode](https://developer.apple.com/go/?id=xcode-9.4-beta-rn), operating system ([iOS](https://developer.apple.com/go/?id=ios-11.4-sdk-rn), [tvOS](https://developer.apple.com/go/?id=tvos-11.4-sdk-rn), and [watchOS](https://developer.apple.com/go/?id=watchos-4.3.1-sdk-rn)) release notes to learn about known issues and workarounds.
 
 ## Notable Changes
 
@@ -44,18 +44,18 @@ You can learn more about how we ship our releases in the [Visual Studio 2017 Rel
 
 ### ClassKit Entitlements
 
-ClassKit-enabled applications must be built with a special entitlement. Until new release of Visual Studio (Windows or Mac) are available you must configure this up manually. Complete instructions on how to add this entitlement are available on this [github issue](https://github.com/xamarin/xamarin-macios/issues/3911).
+ClassKit-enabled applications must be built with a special entitlement. Until the new release of Visual Studio (Windows or Mac) is available you must configure this manually. Complete instructions on how to add this entitlement are available on [this GitHub issue](https://github.com/xamarin/xamarin-macios/issues/3911).
 
 ### Using an older Xcode version
 
 Using an older Xcode version (than the one mentioned in the above [requirements](#requirements)) is often possible, but some features may not be available. Also, some limitations might require workarounds, e.g.:
 
-* The static registrar requires Xcode headers files to build applications, leading to [`MT0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MT4109`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API are missing. In most cases enabling the managed linker will help (by removing the API).
+* The static registrar requires Xcode headers files to build applications, leading to [`MT0091`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT0091) or [`MT4109`](https://developer.xamarin.com/guides/ios/troubleshooting/mtouch-errors/#MT4109) errors if API is missing. In most cases enabling the managed linker will help (by removing the API).
 * Bitcode builds (for tvOS and watchOS) can fail submission to the App Store unless an Xcode 9.0+ toolchain is used.
 
 ## API Diff
 
-This is a live document so there's no static list to link to. However our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `master` and look for the **API diff** link on the left column.
+This is a live document so there's no static list to link to. However, our [Jenkins bots](https://jenkins.mono-project.com/job/xamarin-macios-pr-builder/) produce this information for every commit that is being built. Pick a build based on `master` and look for the **API diff** link in the left column.
 
 ## Feedback
 
