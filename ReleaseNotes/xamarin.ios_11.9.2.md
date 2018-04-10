@@ -12,8 +12,18 @@ This version of Xamarin.iOS corresponds to our **xcode9.4** (`xcode9.4`) milesto
 
 ## What's New in this Release
 
+* [ClassKit API](#classkit-api)
 * [Support for Xcode 9.4](#support-for-xcode-94)
-* [New API](#new-api)
+
+### ClassKit API
+
+[ClassKit](https://developer.apple.com/documentation/classkit?language=objc) is the major reason for Xcode 9.4 and iOS 11.4. This preview adds complete bindings for the API provided in the ClassKit framework.
+
+In order to develop ClassKit-enabled applications you'll need extra resources, e.g. **Schoolwork**, from Apple. You can request access using this [link](https://developer.apple.com//contact/classkit/). More information about testing ClassKit-enabled application can be found [here](https://developer.apple.com/documentation/classkit/testing_your_app_during_development?language=objc).
+
+Building ClassKit-enabled applications also requires enabling a capability and a special entitlement. Our existing (stable) versions of Visual Studio (Windows and Mac) do not support this yet. See the [Known Issues](#known-issues) section for details and workaround.
+
+For reference you can also look at our [C# port]() of Apple's  [IncorporatingClassKitIntoAnEducationalApp](https://developer.apple.com/documentation/classkit/incorporating_classkit_into_an_educational_app?language=objc) sample on github.
 
 ### Support for Xcode 9.4
 
@@ -22,9 +32,7 @@ The SDK tooling has been updated to
 * Support the new OS from simulators: iOS 11.4 and tvOS 11.4;
 * Support launching to devices;
 
-### New API
-
-Adds bindings for ClassKit framework.
+As usual for beta software please make sure to read the [Xcode](https://developer.apple.com/go/?id=xcode-9.4-beta-rn) and operating system ([iOS](https://developer.apple.com/go/?id=ios-11.4-sdk-rn), [tvOS](https://developer.apple.com/go/?id=tvos-11.4-sdk-rn) and [watchOS](https://developer.apple.com/go/?id=watchos-4.3.1-sdk-rn)) release notes to learn about known issues and workarounds.
 
 ## Notable Changes
 
@@ -33,6 +41,10 @@ Adds bindings for ClassKit framework.
 You can learn more about how we ship our releases in the [Visual Studio 2017 Release Rhythm](https://www.visualstudio.com/en-us/productinfo/vs2017-release-rhythm) document.
 
 ## Known Issues
+
+### ClassKit Entitlements
+
+ClassKit-enabled applications must be built with a special entitlement. Until new release of Visual Studio (Windows or Mac) are available you must configure this up manually. Complete instructions on how to add this entitlement are available on this [github issue](https://github.com/xamarin/xamarin-macios/issues/3911).
 
 ### Using an older Xcode version
 
