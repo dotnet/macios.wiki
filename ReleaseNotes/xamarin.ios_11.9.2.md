@@ -23,7 +23,7 @@ In order to develop ClassKit-enabled applications, you'll need extra resources, 
 
 Building ClassKit-enabled applications also requires enabling a capability and a special entitlement. Our existing (stable) versions of Visual Studio (Windows and Mac) do not support this yet. See the [Known Issues](#known-issues) section for details and workaround.
 
-For reference you can also look at our [C# port]() of Apple's  [IncorporatingClassKitIntoAnEducationalApp](https://developer.apple.com/documentation/classkit/incorporating_classkit_into_an_educational_app?language=objc) sample on github.
+For reference you can also look at our [C# port](https://github.com/xamarin/ios-samples/tree/xcode9.4/ios11/GreatPlays) of Apple's  [IncorporatingClassKitIntoAnEducationalApp](https://developer.apple.com/documentation/classkit/incorporating_classkit_into_an_educational_app?language=objc) sample on github.
 
 ### Support for Xcode 9.4
 
