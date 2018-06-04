@@ -10,7 +10,6 @@
 | **ARKit** | [b1](ARKit-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10-beta1) **???** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode10-beta1) **???** <br>  | - | - | - |
-| **Automator** | - | - | - | [b1](Automator-macOS-xcode10-beta1) **???** <br>  |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode10-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode10-beta1) **???** <br>  |
 | **AVKit** | [b1](AVKit-iOS-xcode10-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode10-beta1) **???** <br>  |
@@ -67,13 +66,10 @@
 | **Ink** | - | - | - | [b1](Ink-macOS-xcode10-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode10-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode10-beta1) **???** <br>  | [b1](Intents-macOS-xcode10-beta1) **???** <br>  |
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
-| **IOBluetooth** | - | - | - | [b1](IOBluetooth-macOS-xcode10-beta1) **???** <br>  |
-| **IOKit** | - | - | - | [b1](IOKit-macOS-xcode10-beta1) **???** <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode10-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode10-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode10-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode10-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode10-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode10-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode10-beta1) **???** <br>  |
 | **Kerberos** | - | - | - | [b1](Kerberos-macOS-xcode10-beta1) **???** <br>  |
-| **Kernel** | - | - | - | [b1](Kernel-macOS-xcode10-beta1) **???** <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode10-beta1) **???** <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode10-beta1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode10-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode10-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode10-beta1) **???** <br>  | [b1](MapKit-macOS-xcode10-beta1) **???** <br>  |
