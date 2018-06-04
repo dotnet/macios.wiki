@@ -11,6 +11,7 @@ Bindings
 
 - [README](https://github.com/xamarin/xamarin-macios/wiki/BINDINGS)
 - [xcode9.4 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode9.4-Bindings-Status)
+- [xcode10 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode10-Bindings-Status)
 
 Tips & tricks
 =============
