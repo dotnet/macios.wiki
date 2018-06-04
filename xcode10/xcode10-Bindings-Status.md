@@ -7,7 +7,7 @@
 | **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode10-beta1) **???** <br>  |
 | **AdSupport** | [b1](AdSupport-iOS-xcode10-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AdSupport-macOS-xcode10-beta1) **???** <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **???** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| **ARKit** | [b1](ARKit-iOS-xcode10-beta1) **Vincent** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10-beta1) **???** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode10-beta1) **???** <br>  |
