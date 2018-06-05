@@ -45,8 +45,6 @@
 | **CryptoTokenKit** | - | - | - | [b1](CryptoTokenKit-macOS-xcode10-beta1) **???** <br>  |
 | **DocumentManager** | [b1](DocumentManager-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode10-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode10-beta1) **???** <br>  | - | [b1](ExternalAccessory-macOS-xcode10-beta1) **???** <br>  |
-| **FinderSync** | - | - | - | [b1](FinderSync-macOS-xcode10-beta1) **???** <br>  |
-| **ForceFeedback** | - | - | - | [b1](ForceFeedback-macOS-xcode10-beta1) **???** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode10-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode10-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode10-beta1) **???** <br>  | [b1](Foundation-macOS-xcode10-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode10-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode10-beta1) **???** <br>  | [b1](GameKit-macOS-xcode10-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode10-beta1) **???** <br>  |
@@ -99,10 +97,8 @@
 | **PDFKit** | [b1](PDFKit-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode10-beta1) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode10-beta1) **???** <br>  | [b1](Photos-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode10-beta1) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode10-beta1) **???** <br>  | [b1](PhotosUI-tvOS-xcode10-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode10-beta1) **???** <br>  |
-| **QD** | - | - | - | [b1](QD-macOS-xcode10-beta1) **???** <br>  |
 | **QuartzComposer** | - | - | - | [b1](QuartzComposer-macOS-xcode10-beta1) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode10-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode10-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode10-beta1) **???** <br>  |
-| **QuartzFilters** | - | - | - | [b1](QuartzFilters-macOS-xcode10-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode10-beta1) **???** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode10-beta1) **???** <br>  | - | - |

@@ -1,22 +1,42 @@
 TOP=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode94-beta1.app
-XCODE_NEW=/Applications/Xcode94-beta2.app
+XCODE_OLD=/Applications/Xcode94.app
+XCODE_NEW=/Applications/Xcode10-beta1.app
 
 BRANCH?=$(PACKAGE_HEAD_BRANCH)
 WIKI=.
-SUFFIX=beta2
+SUFFIX=beta1
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
 UNSUPPORTED_FRAMEWORKS =	\
 	AudioVideoBridging		\
 	Automator				\
+	CarbonCore				\
+	ColorSync				\
+	CryptoTokenKit			\
+	HIServices				\
+	HIToolbox				\
+	Hypervisor				\
+	ICADevices				\
 	IOBluetooth				\
 	IOKit					\
+	ImageCaptureCore		\
+	Ink						\
+	Kerberos				\
 	Kernel					\
+	Metadata				\
+	PCSC					\
+	QuartzComposer			\
+	Ruby					\
+	SecurityFoundation		\
+	SecurityInterface		\
+	ServiceManagement		\
+	SharedFileList			\
 	ScreenSaver				\
+	TWAIN					\
+	VideoDecodeAcceleration	\
 
 # unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
 
