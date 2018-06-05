@@ -57,9 +57,9 @@
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **IOSurface** | [b1](IOSurface-iOS-xcode10-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode10-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode10-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode10-beta1) **???** <br>  |
-| **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode10-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode10-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode10-beta1) **???** <br>  |
+| ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode10-beta1) *nothing* <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode10-beta1) **???** <br>  |
-| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode10-beta1) **???** <br>  |
+| ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode10-beta1) *nothing* <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode10-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode10-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode10-beta1) **???** <br>  | [b1](MapKit-macOS-xcode10-beta1) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode10-beta1) **???** <br>  |
 | **MediaToolbox** | [b1](MediaToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](MediaToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MediaToolbox-macOS-xcode10-beta1) **???** <br>  |
@@ -80,7 +80,6 @@
 | **OpenCL** | - | - | - | [b1](OpenCL-macOS-xcode10-beta1) **???** <br>  |
 | **OpenGL** | - | - | - | [b1](OpenGL-macOS-xcode10-beta1) **???** <br>  |
 | **OpenGLES** | [b1](OpenGLES-iOS-xcode10-beta1) **???** <br>  | [b1](OpenGLES-tvOS-xcode10-beta1) **???** <br>  | - | - |
-| **OSServices** | - | - | - | [b1](OSServices-macOS-xcode10-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode10-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode10-beta1) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode10-beta1) **???** <br>  | [b1](Photos-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode10-beta1) **???** <br>  |
@@ -109,7 +108,7 @@
 | **Vision** | [b1](Vision-iOS-xcode10-beta1) **???** <br>  | [b1](Vision-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode10-beta1) **???** <br>  |
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode10-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode10-beta1) **???** <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode10-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode10-beta1) **???** <br>  | - |
-| **WebKit** | [b1](WebKit-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode10-beta1) **???** <br>  |
+| **WebKit** | [~~b1~~](WebKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | [b1](WebKit-macOS-xcode10-beta1) **???** <br>  |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
