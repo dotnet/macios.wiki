@@ -1,34 +1,10 @@
 #WatchKit.framework
+## Sebastien
 
 ``` diff
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAccessibility.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAccessibility.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAccessibility.h	2018-03-14 03:44:10.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAccessibility.h	2018-05-31 01:39:52.000000000 -0700
-@@ -10,10 +10,10 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--WKI_EXTERN BOOL WKAccessibilityIsVoiceOverRunning() WK_AVAILABLE_WATCHOS_ONLY(2.0);
-+WKI_EXTERN BOOL WKAccessibilityIsVoiceOverRunning(void) WK_AVAILABLE_WATCHOS_ONLY(2.0);
- WKI_EXTERN NSString *const WKAccessibilityVoiceOverStatusChanged WK_AVAILABLE_WATCHOS_ONLY(2.0);
- 
--WKI_EXTERN BOOL WKAccessibilityIsReduceMotionEnabled() WK_AVAILABLE_WATCHOS_ONLY(4.0);
-+WKI_EXTERN BOOL WKAccessibilityIsReduceMotionEnabled(void) WK_AVAILABLE_WATCHOS_ONLY(4.0);
- WKI_EXTERN NSString *const WKAccessibilityReduceMotionStatusDidChangeNotification WK_AVAILABLE_WATCHOS_ONLY(4.0);
- 
- NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKBackgroundTask.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKBackgroundTask.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKBackgroundTask.h	2018-03-14 03:05:34.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKBackgroundTask.h	2018-05-31 01:40:15.000000000 -0700
-@@ -5,8 +5,6 @@
- //  Copyright (c) 2016 Apple. All rights reserved.
- //
- 
--#if TARGET_OS_WATCH
--
- #import <ClockKit/ClockKit.h>
- #import <WatchKit/WatchKit.h>
- #import <WatchKit/WKExtension.h>
 @@ -75,6 +73,14 @@
  @interface WKWatchConnectivityRefreshBackgroundTask : WKRefreshBackgroundTask
  @end
@@ -44,32 +20,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platfor
  @interface WKExtension (WKBackgroundTasks)
  
  // there can only be one background refresh request at any given time. Scheduling a second request will cancel the previously scheduled request
-@@ -89,4 +95,3 @@
- 
- NS_ASSUME_NONNULL_END
- 
--#endif //TARGET_OS_WATCH
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKCrownSequencer.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKCrownSequencer.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKCrownSequencer.h	2018-03-14 03:44:10.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKCrownSequencer.h	2018-05-31 01:39:52.000000000 -0700
-@@ -5,6 +5,9 @@
- //  Copyright © 2016 Apple Inc. All rights reserved.
- //
- 
-+#import <Foundation/Foundation.h>
-+#import <WatchKit/WKDefines.h>
-+
- NS_ASSUME_NONNULL_BEGIN
- 
- @protocol WKCrownDelegate;
-@@ -16,6 +19,7 @@
- @property (nonatomic, readonly) double rotationsPerSecond;
- @property (nonatomic, readonly, getter=isIdle) BOOL idle;
- 
-+
- - (instancetype)init NS_UNAVAILABLE;
- // Sets this sequencer as focused, automatically resigns focus of any WKPickerViews
- - (void)focus;
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtension.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtension.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtension.h	2018-03-14 03:44:10.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtension.h	2018-05-31 01:40:15.000000000 -0700
@@ -114,50 +64,9 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platfor
  NS_ASSUME_NONNULL_END
  
 -#endif // TARGET_OS_WATCH
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKGestureRecognizer.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKGestureRecognizer.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKGestureRecognizer.h	2018-03-14 03:44:10.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKGestureRecognizer.h	2018-05-31 01:39:52.000000000 -0700
-@@ -5,10 +5,11 @@
- //  Copyright © 2015 Apple Inc. All rights reserved.
- //
- 
--
-+#import <Foundation/Foundation.h>
-+#import <CoreGraphics/CGBase.h>
-+#import <CoreGraphics/CGGeometry.h>
- #import <WatchKit/WKDefines.h>
- 
--
- WK_AVAILABLE_WATCHOS_ONLY(3.0)
- typedef NS_ENUM(NSInteger, WKGestureRecognizerState) {
-     WKGestureRecognizerStatePossible,   // = UIGestureRecognizerStatePossible
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceController.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceController.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceController.h	2018-03-14 03:44:10.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceController.h	2018-05-31 01:40:15.000000000 -0700
-@@ -8,6 +8,7 @@
- #import <Foundation/Foundation.h>
- #import <CoreGraphics/CoreGraphics.h>
- #import <WatchKit/WKDefines.h>
-+#import <UIKit/UIGeometry.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -20,6 +21,7 @@
- @class UILocalNotification;
- @class PKPass;
- @class UNNotification;
-+@class UNNotificationAction;
- 
- typedef NS_ENUM(NSInteger, WKUserNotificationInterfaceType)  {
-     WKUserNotificationInterfaceTypeDefault,
-@@ -93,6 +95,7 @@
- @property (nonatomic, readonly) CGRect contentFrame;
- @property (nonatomic, strong, readonly) WKCrownSequencer *crownSequencer;
- 
-+
- - (void)willActivate;      // Called when watch interface is active and able to be updated. Can be called when interface is not visible.
- - (void)didDeactivate;     // Called when watch interface is no longer active and cannot be updated.
- 
 @@ -105,7 +108,6 @@
  
  - (void)table:(WKInterfaceTable *)table didSelectRowAtIndex:(NSInteger)rowIndex;  // row selection if controller has WKInterfaceTable property
@@ -237,14 +146,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platfor
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h	2018-04-27 20:02:05.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h	2018-05-31 01:40:15.000000000 -0700
-@@ -5,6 +5,7 @@
- //  Copyright (c) 2014-2015 Apple Inc. All rights reserved.
- //
- 
-+#import <Foundation/Foundation.h>
- #import <CoreGraphics/CoreGraphics.h>
- #import <WatchKit/WKDefines.h>
- 
 @@ -47,30 +48,22 @@
      WKInterfaceDeviceCrownOrientationRight,
  } WK_AVAILABLE_WATCHOS_ONLY(3.0);
@@ -288,48 +189,4 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platfor
  
  - (void)playHaptic:(WKHapticType)type WK_AVAILABLE_WATCHOS_ONLY(2.0);
  @end
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceInlineMovie.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceInlineMovie.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceInlineMovie.h	2018-03-14 03:44:10.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceInlineMovie.h	2018-05-31 01:39:53.000000000 -0700
-@@ -8,6 +8,7 @@
- #import <Foundation/Foundation.h>
- #import <WatchKit/WKDefines.h>
- #import <WatchKit/WKInterfaceObject.h>
-+#import <WatchKit/WKInterfaceController.h>
- 
- @class WKImage;
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceObject.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceObject.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceObject.h	2018-03-14 03:44:10.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceObject.h	2018-05-31 01:39:53.000000000 -0700
-@@ -7,11 +7,7 @@
- 
- #import <Foundation/Foundation.h>
- #import <CoreGraphics/CoreGraphics.h>
--#if TARGET_OS_WATCH
- #import <UIKit/UIAccessibilityConstants.h>
--#else
--#import <UIKit/UIAccessibility.h>
--#endif
- #import <WatchKit/WKDefines.h>
- #import <WatchKit/WKInterfaceDevice.h>
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WatchKit.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WatchKit.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WatchKit.h	2018-03-14 03:44:10.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WatchKit.h	2018-05-31 01:39:53.000000000 -0700
-@@ -23,7 +23,6 @@
- #import <WatchKit/WKInterfaceSeparator.h>
- #import <WatchKit/WKInterfaceSlider.h>
- #import <WatchKit/WKInterfaceSwitch.h>
--#if TARGET_OS_WATCH
- #import <WatchKit/WKAlertAction.h>
- #import <WatchKit/WKExtension.h>
- #import <WatchKit/WKAudioFileAsset.h>
-@@ -40,4 +39,4 @@
- #import <WatchKit/WKGestureRecognizer.h>
- #import <WatchKit/WKCrownSequencer.h>
- #import <WatchKit/WKBackgroundTask.h>
--#endif
-+
-
 ```

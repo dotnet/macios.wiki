@@ -13,7 +13,7 @@
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode10-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode10-beta1) **???** <br>  |
 | **AVKit** | [b1](AVKit-iOS-xcode10-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode10-beta1) **???** <br>  |
-| **BusinessChat** | [b1](BusinessChat-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](BusinessChat-macOS-xcode10-beta1) **???** <br>  |
+| ~~BusinessChat~~ | [~~b1~~](BusinessChat-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](BusinessChat-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~CallKit~~ | [~~b1~~](CallKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | **CarPlay** | [b1](CarPlay-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode10-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode10-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode10-beta1) **???** <br>  |
@@ -107,7 +107,7 @@
 | **vImage** | [b1](vImage-iOS-xcode10-beta1) **???** <br>  | [b1](vImage-tvOS-xcode10-beta1) **???** <br>  | [b1](vImage-watchOS-xcode10-beta1) **???** <br>  | [b1](vImage-macOS-xcode10-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode10-beta1) **???** <br>  | [b1](Vision-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode10-beta1) **???** <br>  |
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode10-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode10-beta1) **???** <br>  | - |
-| **WatchKit** | [b1](WatchKit-iOS-xcode10-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode10-beta1) **???** <br>  | - |
+| **WatchKit** | [b1](WatchKit-iOS-xcode10-beta1) **Sebastien** <br>  | - | [b1](WatchKit-watchOS-xcode10-beta1) **Sebastien** <br>  | - |
 | **WebKit** | [~~b1~~](WebKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | [b1](WebKit-macOS-xcode10-beta1) **???** <br>  |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
