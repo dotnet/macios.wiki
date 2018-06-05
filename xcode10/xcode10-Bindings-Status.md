@@ -35,8 +35,8 @@
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode10-beta1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode10-beta1) **???** <br>  | - |
 | **CoreNFC** | [b1](CoreNFC-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **CoreServices** | [b1](CoreServices-iOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-macOS-xcode10-beta1) **???** <br>  |
-| **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode10-beta1) **???** <br>  | [b1](CoreSpotlight-tvOS-xcode10-beta1) **???** <br>  | - | [b1](CoreSpotlight-macOS-xcode10-beta1) **???** <br>  |
-| **CoreTelephony** | [b1](CoreTelephony-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](CoreTelephony-macOS-xcode10-beta1) **???** <br>  |
+| ~~CoreSpotlight~~ | [~~b1~~](CoreSpotlight-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode10-beta1) *nothing* <br>  |
+| ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode10-beta1) *nothing* <br>  |
 | **CoreText** | [b1](CoreText-iOS-xcode10-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreText-macOS-xcode10-beta1) **???** <br>  |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-macOS-xcode10-beta1) **???** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode10-beta1) **???** <br>  |
