@@ -92,7 +92,7 @@
 | **SafariServices** | [b1](SafariServices-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **SceneKit** | [b1](SceneKit-iOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode10-beta1) **???** <br>  |
 | **Security** | [b1](Security-iOS-xcode10-beta1) **???** <br>  | [b1](Security-tvOS-xcode10-beta1) **???** <br>  | [b1](Security-watchOS-xcode10-beta1) **???** <br>  | [b1](Security-macOS-xcode10-beta1) **???** <br>  |
-| **Speech** | [b1](Speech-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| ~~Speech~~ | [~~b1~~](Speech-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode10-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode10-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode10-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode10-beta1) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode10-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](StoreKit-macOS-xcode10-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode10-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode10-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode10-beta1) **???** <br>  |
