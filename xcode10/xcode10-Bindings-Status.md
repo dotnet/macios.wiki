@@ -84,7 +84,7 @@
 | **PassKit** | [b1](PassKit-iOS-xcode10-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode10-beta1) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode10-beta1) **???** <br>  | [b1](Photos-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode10-beta1) **???** <br>  |
-| **PhotosUI** | [b1](PhotosUI-iOS-xcode10-beta1) **???** <br>  | [b1](PhotosUI-tvOS-xcode10-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode10-beta1) **???** <br>  |
+| **PhotosUI** | [~~b1~~](PhotosUI-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](PhotosUI-tvOS-xcode10-beta1) *nothing* <br>  | - | [b1](PhotosUI-macOS-xcode10-beta1) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode10-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode10-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode10-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode10-beta1) **???** <br>  |

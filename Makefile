@@ -27,6 +27,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	Kerberos				\
 	Kernel					\
 	Metadata				\
+	OSServices				\
 	PCSC					\
 	QuartzComposer			\
 	Ruby					\
