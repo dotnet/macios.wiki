@@ -9,12 +9,12 @@
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **???** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode10-beta1) **Vincent** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10-beta1) **???** <br>  |
-| **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode10-beta1) **Sebastien** <br>  | - | - | - |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode10-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode10-beta1) **???** <br>  |
 | **AVKit** | [b1](AVKit-iOS-xcode10-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode10-beta1) **???** <br>  |
 | **BusinessChat** | [b1](BusinessChat-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](BusinessChat-macOS-xcode10-beta1) **???** <br>  |
-| **CallKit** | [b1](CallKit-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| ~~CallKit~~ | [~~b1~~](CallKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | **CarPlay** | [b1](CarPlay-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode10-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode10-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode10-beta1) **???** <br>  |
 | **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode10-beta1) **???** <br>  | - |
@@ -89,7 +89,7 @@
 | **QuickLook** | [b1](QuickLook-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode10-beta1) **???** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode10-beta1) **???** <br>  | - | - |
-| **SafariServices** | [b1](SafariServices-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| **SafariServices** | [b1](SafariServices-iOS-xcode10-beta1) **Sebastien** <br>  | - | - | - |
 | **SceneKit** | [b1](SceneKit-iOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode10-beta1) **???** <br>  |
 | **Security** | [b1](Security-iOS-xcode10-beta1) **???** <br>  | [b1](Security-tvOS-xcode10-beta1) **???** <br>  | [b1](Security-watchOS-xcode10-beta1) **???** <br>  | [b1](Security-macOS-xcode10-beta1) **???** <br>  |
 | ~~Speech~~ | [~~b1~~](Speech-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
