@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **Accelerate** | [b1](Accelerate-iOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-tvOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-watchOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-macOS-xcode10-beta1) **???** <br>  |
 | **Accounts** | [b1](Accounts-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode10-beta1) **???** <br>  |
-| **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode10-beta1) **???** <br>  |
+| ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode10-beta1) *nothing* <br>  |
 | **AdSupport** | [b1](AdSupport-iOS-xcode10-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AdSupport-macOS-xcode10-beta1) **???** <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **???** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode10-beta1) **Vincent** <br>  | - | - | - |
@@ -41,7 +41,7 @@
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-macOS-xcode10-beta1) **???** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode10-beta1) **???** <br>  |
 | **DocumentManager** | [b1](DocumentManager-iOS-xcode10-beta1) **???** <br>  | - | - | - |
-| **ExternalAccessory** | [b1](ExternalAccessory-iOS-xcode10-beta1) **???** <br>  | [b1](ExternalAccessory-tvOS-xcode10-beta1) **???** <br>  | - | [b1](ExternalAccessory-macOS-xcode10-beta1) **???** <br>  |
+| ~~ExternalAccessory~~ | [~~b1~~](ExternalAccessory-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](ExternalAccessory-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](ExternalAccessory-macOS-xcode10-beta1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode10-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode10-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode10-beta1) **???** <br>  | [b1](Foundation-macOS-xcode10-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode10-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode10-beta1) **???** <br>  | [b1](GameKit-macOS-xcode10-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode10-beta1) **???** <br>  |
