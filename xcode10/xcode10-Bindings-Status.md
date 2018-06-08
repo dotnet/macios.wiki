@@ -25,7 +25,7 @@
 | **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode10-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreBluetooth-macOS-xcode10-beta1) **???** <br>  |
 | **CoreData** | [b1](CoreData-iOS-xcode10-beta1) **???** <br>  | [b1](CoreData-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreData-macOS-xcode10-beta1) **???** <br>  |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode10-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode10-beta1) **???** <br>  |
-| **CoreGraphics** | [b1](CoreGraphics-iOS-xcode10-beta1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode10-beta1) **???** <br>  |
+| **CoreGraphics** | [~~b1~~](CoreGraphics-iOS-xcode10-beta1) [PR4020](https://github.com/xamarin/xamarin-macios/pull/4020) <br>  | [~~b1~~](CoreGraphics-tvOS-xcode10-beta1) [PR4020](https://github.com/xamarin/xamarin-macios/pull/4020) <br>  | [~~b1~~](CoreGraphics-watchOS-xcode10-beta1) [PR4020](https://github.com/xamarin/xamarin-macios/pull/4020) <br>  | [b1](CoreGraphics-macOS-xcode10-beta1) **???** <br>  |
 | **CoreImage** | [b1](CoreImage-iOS-xcode10-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode10-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode10-beta1) **???** <br>  |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode10-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreLocation-macOS-xcode10-beta1) **???** <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode10-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode10-beta1) **???** <br>  | - | [b1](CoreMedia-macOS-xcode10-beta1) **???** <br>  |
@@ -75,7 +75,7 @@
 | **MPSNeuralNetwork** | [b1](MPSNeuralNetwork-iOS-xcode10-beta1) **???** <br>  | [b1](MPSNeuralNetwork-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MPSNeuralNetwork-macOS-xcode10-beta1) **???** <br>  |
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode10-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode10-beta1) **???** <br>  |
 | **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode10-beta1) **???** <br>  | [b1](NaturalLanguage-tvOS-xcode10-beta1) **???** <br>  | - | [b1](NaturalLanguage-macOS-xcode10-beta1) **???** <br>  |
-| **Network** | [b1](Network-iOS-xcode10-beta1) **???** <br>  | [b1](Network-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Network-macOS-xcode10-beta1) **???** <br>  |
+| **Network** | [b1](Network-iOS-xcode10-beta1) **miguel** <br>  | [b1](Network-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Network-macOS-xcode10-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode10-beta1) **???** <br>  |
 | **OpenCL** | - | - | - | [b1](OpenCL-macOS-xcode10-beta1) **???** <br>  |
 | **OpenGL** | - | - | - | [b1](OpenGL-macOS-xcode10-beta1) **???** <br>  |
