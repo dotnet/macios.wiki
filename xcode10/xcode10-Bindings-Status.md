@@ -88,7 +88,7 @@
 | **QuickLook** | [b1](QuickLook-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode10-beta1) **???** <br>  |
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode10-beta1) **???** <br>  | - | - |
-| **SafariServices** | [b1](SafariServices-iOS-xcode10-beta1) **Sebastien** <br>  | - | - | - |
+| SafariServices | [~~b1~~](SafariServices-iOS-xcode10-beta1) [PR4206](https://github.com/xamarin/xamarin-macios/pull/4206) <br>  | - | - | - |
 | **SceneKit** | [b1](SceneKit-iOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode10-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode10-beta1) **???** <br>  |
 | **Security** | [b1](Security-iOS-xcode10-beta1) **???** <br>  | [b1](Security-tvOS-xcode10-beta1) **???** <br>  | [b1](Security-watchOS-xcode10-beta1) **???** <br>  | [b1](Security-macOS-xcode10-beta1) **???** <br>  |
 | ~~Speech~~ | [~~b1~~](Speech-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
@@ -106,7 +106,7 @@
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode10-beta1) **???** <br>  |
 | **vImage** | [b1](vImage-iOS-xcode10-beta1) **???** <br>  | [b1](vImage-tvOS-xcode10-beta1) **???** <br>  | [b1](vImage-watchOS-xcode10-beta1) **???** <br>  | [b1](vImage-macOS-xcode10-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode10-beta1) **???** <br>  | [b1](Vision-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode10-beta1) **???** <br>  |
-| **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode10-beta1) **Sebastien** <br>  | - | [b1](WatchConnectivity-watchOS-xcode10-beta1) **Sebastien** <br>  | - |
+| WatchConnectivity | [~~b1~~](WatchConnectivity-iOS-xcode10-beta1) [PR4205](https://github.com/xamarin/xamarin-macios/pull/4205) <br>  | - | [~~b1~~](WatchConnectivity-watchOS-xcode10-beta1) [PR4205](https://github.com/xamarin/xamarin-macios/pull/4205) <br>  | - |
 | WatchKit | [~~b1~~](WatchKit-iOS-xcode10-beta1) [PR4204](https://github.com/xamarin/xamarin-macios/pull/4204) <br>  | - | [~~b1~~](WatchKit-watchOS-xcode10-beta1) [PR4204](https://github.com/xamarin/xamarin-macios/pull/4204) <br>  | - |
 | **WebKit** | [~~b1~~](WebKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | [b1](WebKit-macOS-xcode10-beta1) **???** <br>  |
 ### HOWTO
