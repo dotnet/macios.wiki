@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **Accelerate** | [b1](Accelerate-iOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-tvOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-watchOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-macOS-xcode10-beta1) **???** <br>  |
-| **Accounts** | [b1](Accounts-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode10-beta1) **???** <br>  |
+| Accounts | [~~b1~~](Accounts-iOS-xcode10-beta1) [PR4216](https://github.com/xamarin/xamarin-macios/pull/4216) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode10-beta1) [PR4216](https://github.com/xamarin/xamarin-macios/pull/4216) <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode10-beta1) *nothing* <br>  |
 | AdSupport | [~~b1~~](AdSupport-iOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | [~~b1~~](AdSupport-tvOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | - | [~~b1~~](AdSupport-macOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **???** <br>  |
