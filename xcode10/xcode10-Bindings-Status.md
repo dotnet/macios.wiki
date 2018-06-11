@@ -22,7 +22,7 @@
 | **Contacts** | [b1](Contacts-iOS-xcode10-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode10-beta1) **???** <br>  | [b1](Contacts-macOS-xcode10-beta1) **???** <br>  |
 | **ContactsUI** | [b1](ContactsUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **CoreAudio** | [b1](CoreAudio-iOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-macOS-xcode10-beta1) **???** <br>  |
-| **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode10-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreBluetooth-macOS-xcode10-beta1) **???** <br>  |
+| **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreBluetooth-tvOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreBluetooth-watchOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreBluetooth-macOS-xcode10-beta1) **Sebastien** <br>  |
 | **CoreData** | [b1](CoreData-iOS-xcode10-beta1) **???** <br>  | [b1](CoreData-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreData-macOS-xcode10-beta1) **???** <br>  |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode10-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode10-beta1) **???** <br>  |
 | **CoreGraphics** | [~~b1~~](CoreGraphics-iOS-xcode10-beta1) [PR4020](https://github.com/xamarin/xamarin-macios/pull/4020) <br>  | [~~b1~~](CoreGraphics-tvOS-xcode10-beta1) [PR4020](https://github.com/xamarin/xamarin-macios/pull/4020) <br>  | [~~b1~~](CoreGraphics-watchOS-xcode10-beta1) [PR4020](https://github.com/xamarin/xamarin-macios/pull/4020) <br>  | [b1](CoreGraphics-macOS-xcode10-beta1) **???** <br>  |
@@ -38,7 +38,7 @@
 | ~~CoreSpotlight~~ | [~~b1~~](CoreSpotlight-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode10-beta1) *nothing* <br>  |
 | **CoreText** | [b1](CoreText-iOS-xcode10-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreText-macOS-xcode10-beta1) **???** <br>  |
-| **CoreVideo** | [b1](CoreVideo-iOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreVideo-macOS-xcode10-beta1) **???** <br>  |
+| **CoreVideo** | [b1](CoreVideo-iOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreVideo-tvOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreVideo-watchOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreVideo-macOS-xcode10-beta1) **Sebastien** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode10-beta1) **???** <br>  |
 | **DocumentManager** | [b1](DocumentManager-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | ~~ExternalAccessory~~ | [~~b1~~](ExternalAccessory-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](ExternalAccessory-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](ExternalAccessory-macOS-xcode10-beta1) *nothing* <br>  |
@@ -58,7 +58,7 @@
 | **IOSurface** | [b1](IOSurface-iOS-xcode10-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode10-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode10-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode10-beta1) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode10-beta1) *nothing* <br>  |
-| **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode10-beta1) **???** <br>  |
+| ~~LaunchServices~~ | - | - | - | [~~b1~~](LaunchServices-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode10-beta1) *nothing* <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode10-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode10-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode10-beta1) **???** <br>  | [b1](MapKit-macOS-xcode10-beta1) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode10-beta1) **???** <br>  |
