@@ -121,117 +121,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  /* Key used in the user info dictionary for notifications.  The value is an array of elements that is associated with the notification.  For example, a NSAccessibilityLayoutChangedNotification should include an array of elements that have been added/changed using this key.
   */
  APPKIT_EXTERN NSAccessibilityNotificationUserInfoKey const NSAccessibilityUIElementsKey NS_AVAILABLE_MAC(10_9);
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityCustomAction.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityCustomAction.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityCustomAction.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityCustomAction.h	2018-05-28 18:39:29.000000000 -0700
-@@ -5,23 +5,24 @@
- */
- 
- #import <Foundation/Foundation.h>
-+#import <AppKit/AppKitDefines.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- NS_CLASS_AVAILABLE_MAC(10_13) @interface NSAccessibilityCustomAction : NSObject
- {
- @private
--    NSString *_name;
--    __weak id<NSObject> _target;
--    BOOL (^_handler)();
--    SEL _selector;
-+    NSString *_name APPKIT_IVAR;
-+    __weak id<NSObject> _target APPKIT_IVAR;
-+    BOOL (^_handler)(void) APPKIT_IVAR;
-+    SEL _selector APPKIT_IVAR;
- }
- 
- /* Creates a custom action that performs the action via a block handler.
-     The block should return whether the action was executed successfully or not.
-     The return status will help accessibility clients know what to communicate back to the user.
- */
--- (instancetype)initWithName:(NSString *)name handler:(BOOL(^ _Nullable)())handler;
-+- (instancetype)initWithName:(NSString *)name handler:(BOOL(^ _Nullable)(void))handler;
- 
- /* Creates a custom action that performs the action via selector/target.
-     The selector should have a signature that returns a BOOL for the success status of the execution.
-@@ -32,7 +33,7 @@
- @property (copy) NSString *name;
- 
- // The block that handles the execution of the action
--@property (nullable, copy) BOOL (^handler)();
-+@property (nullable, copy) BOOL (^handler)(void);
- 
- // The object that will perform the action via selector
- @property (nullable, weak) id<NSObject> target;
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityCustomRotor.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityCustomRotor.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityCustomRotor.h	2018-03-14 21:27:51.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityCustomRotor.h	2018-05-28 18:39:29.000000000 -0700
-@@ -83,10 +83,10 @@
- API_AVAILABLE(macos(10.13)) @interface NSAccessibilityCustomRotor : NSObject
- {
- @private
--    NSAccessibilityCustomRotorType _type;
--    NSString *_label;
--    __weak id<NSAccessibilityCustomRotorItemSearchDelegate> _itemSearchDelegate;
--    __weak id<NSAccessibilityElementLoading> _itemLoadingDelegate;
-+    NSAccessibilityCustomRotorType _type APPKIT_IVAR;
-+    NSString *_label APPKIT_IVAR;
-+    __weak id<NSAccessibilityCustomRotorItemSearchDelegate> _itemSearchDelegate APPKIT_IVAR;
-+    __weak id<NSAccessibilityElementLoading> _itemLoadingDelegate APPKIT_IVAR;
- }
- 
- /*!
-@@ -146,9 +146,9 @@
- API_AVAILABLE(macos(10.13)) @interface NSAccessibilityCustomRotorSearchParameters : NSObject
- {
- @private
--    NSAccessibilityCustomRotorItemResult *_currentItem;
--    NSAccessibilityCustomRotorSearchDirection _searchDirection;
--    NSString *_filterString;
-+    NSAccessibilityCustomRotorItemResult *_currentItem APPKIT_IVAR;
-+    NSAccessibilityCustomRotorSearchDirection _searchDirection APPKIT_IVAR;
-+    NSString *_filterString APPKIT_IVAR;
- }
- 
- /*!
-@@ -182,11 +182,11 @@
- API_AVAILABLE(macos(10.13)) @interface NSAccessibilityCustomRotorItemResult : NSObject
- {
- @private
--    __weak id<NSAccessibilityElement> _targetElement;
-+    __weak id<NSAccessibilityElement> _targetElement APPKIT_IVAR;
-     
--    NSRange _targetRange;
--    NSString *_customLabel;
--    id<NSSecureCoding, NSObject> _itemLoadingToken;
-+    NSRange _targetRange APPKIT_IVAR;
-+    NSString *_customLabel APPKIT_IVAR;
-+    id<NSSecureCoding, NSObject> _itemLoadingToken APPKIT_IVAR;
- }
- 
- + (instancetype)new NS_UNAVAILABLE;
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityElement.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityElement.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityElement.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityElement.h	2018-05-28 18:39:29.000000000 -0700
-@@ -6,7 +6,8 @@
- */
- 
- #import <Foundation/Foundation.h>
--#import <AppKit/NSAccessibility.h>
-+#import <AppKit/NSAccessibilityConstants.h>
-+#import <AppKit/NSAccessibilityProtocols.h>
- 
- /* An NSAccessibilityElement is used to convey information regarding onscreen UI through the  accessibility API for UI that may not already have a single backing object. For example, if a single NSView subclass draws 4 buttons, it would vend 4 NSAccessibilityElements as accessibilityChildren. Note that as long as the UI is around, the vendor of NSAccessibilityElements must maintain ownership of the NSAccessibilityElements. */
- 
-@@ -15,7 +16,7 @@
- NS_CLASS_AVAILABLE(10_10, NA)
- @interface NSAccessibilityElement : NSObject <NSAccessibility>
- {
--    id _private;
-+    id _private APPKIT_IVAR;
- }
- 
- + (id)accessibilityElementWithRole:(NSAccessibilityRole)role frame:(NSRect)frame label:(nullable NSString *)label parent:(nullable id)parent;
+
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityProtocols.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityProtocols.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityProtocols.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityProtocols.h	2018-05-28 18:39:29.000000000 -0700
@@ -245,129 +135,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  - (nullable NSArray *)accessibilitySelectedCells;
  - (nullable NSArray *)accessibilityVisibleCells;
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSActionCell.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSActionCell.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSActionCell.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSActionCell.h	2018-05-28 18:39:29.000000000 -0700
-@@ -12,10 +12,10 @@
- @interface NSActionCell : NSCell
- {
-     /*All instance variables are private*/
--    NSInteger	_tag;        
--    id		_target;     
--    SEL		_action;     
--    id		_controlView; // this was always private, but it isn't used for storage of the control view now either.  Please use the accessors -[NSCell controlView] and -[NSCell setControlView:].      
-+    NSInteger	_tag APPKIT_IVAR;
-+    id		_target APPKIT_IVAR;
-+    SEL		_action APPKIT_IVAR;
-+    id		_controlView APPKIT_IVAR; // this was always private, but it isn't used for storage of the control view now either.  Please use the accessors -[NSCell controlView] and -[NSCell setControlView:].      
- }
- 
- @property (nullable, weak) id target; // Target is weak for zeroing-weak compatible objects in apps linked on 10.10 or later. Otherwise the behavior of this property is 'assign’.
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAlert.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAlert.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAlert.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAlert.h	2018-05-28 18:39:29.000000000 -0700
-@@ -40,42 +40,40 @@
- static const NSModalResponse NSAlertSecondButtonReturn = 1001;
- static const NSModalResponse NSAlertThirdButtonReturn = 1002;
- 
--@interface NSAlert : NSObject
--{
--    @private
--    /*All instance variables are private*/
--    NSTextField *_informationField;
--    id  _first;
--    id  _second;
--    id  _third;
--    NSArray *_buttons;
--    NSPanel *_panel;
--    id  _messageField;
--    id  _imageView;
--    NSSize _minButtonSize;
--    CGFloat _buttonSpacing;
--    CGFloat _buttonPadding;
--    CGFloat _messagePadding;
--    CGFloat _buttonSpacingMaxX;
--    CGFloat _buttonSpacingY;
--    id _modalDelegate;
--    NSWindow *_docWindow;
--    SEL _didEndSelector;
--    SEL _didDismissSelector;
--    NSImage *_unbadgedImage;
--    NSSize _defaultPanelSize;
--    id _helpButton;
--    id _delegate;
--    NSAlertStyle _alertStyle;
--    id _helpAnchor;
--    BOOL _layoutDone;
--    BOOL _showsHelp;
--    BOOL _showsSuppressionButton;
-+@interface NSAlert : NSObject {
-+@private
-+    NSTextField *_informationField APPKIT_IVAR;
-+    id  _first APPKIT_IVAR;
-+    id  _second APPKIT_IVAR;
-+    id  _third APPKIT_IVAR;
-+    NSArray *_buttons APPKIT_IVAR;
-+    NSPanel *_panel APPKIT_IVAR;
-+    id  _messageField APPKIT_IVAR;
-+    id  _imageView APPKIT_IVAR;
-+    NSSize _minButtonSize APPKIT_IVAR;
-+    CGFloat _buttonSpacing APPKIT_IVAR;
-+    CGFloat _buttonPadding APPKIT_IVAR;
-+    CGFloat _messagePadding APPKIT_IVAR;
-+    CGFloat _buttonSpacingMaxX APPKIT_IVAR;
-+    CGFloat _buttonSpacingY APPKIT_IVAR;
-+    id _modalDelegate APPKIT_IVAR;
-+    NSWindow *_docWindow APPKIT_IVAR;
-+    SEL _didEndSelector APPKIT_IVAR;
-+    SEL _didDismissSelector APPKIT_IVAR;
-+    NSImage *_unbadgedImage APPKIT_IVAR;
-+    NSSize _defaultPanelSize APPKIT_IVAR;
-+    id _helpButton APPKIT_IVAR;
-+    id _delegate APPKIT_IVAR;
-+    NSAlertStyle _alertStyle APPKIT_IVAR;
-+    id _helpAnchor APPKIT_IVAR;
-+    BOOL _layoutDone APPKIT_IVAR;
-+    BOOL _showsHelp APPKIT_IVAR;
-+    BOOL _showsSuppressionButton APPKIT_IVAR;
- #ifndef __OBJC2__
--    BOOL reserved;
-+    BOOL reserved APPKIT_IVAR;
- #endif
--    id _suppressionButton;
--    id _accessoryView;
-+    id _suppressionButton APPKIT_IVAR;
-+    id _accessoryView APPKIT_IVAR;
- }
- 
- 
-@@ -164,22 +162,18 @@
- 
- @interface NSAlert (NSAlertDeprecated)
- 
--/* This method is deprecated in 10.9 and will be formally deprecated in the following release.
-- This was intended for use by apps migrating from the C-based API.  This uses alternate return codes that were compatible with this C-based API, but not with modern alerts, see NSAlertDefaultReturn, etc. in NSPanel.h
-+/* This was intended for use by apps migrating from the C-based API.  This uses alternate return codes that were compatible with this C-based API, but not with modern alerts, see NSAlertDefaultReturn, etc. in NSPanel.h
-  Alerts should be created with the -init method and setting properties.
-  */
- + (NSAlert *)alertWithMessageText:(nullable NSString *)message defaultButton:(nullable NSString *)defaultButton alternateButton:(nullable NSString *)alternateButton otherButton:(nullable NSString *)otherButton informativeTextWithFormat:(NSString *)format, ... NS_FORMAT_FUNCTION(5,6) NS_DEPRECATED_MAC(10_3, 10_10, "Use -init instead");
- 
--/* This method is deprecated in 10.9 and will be formally deprecated in the following release.
-- -beginSheetModalForWindow:completionHandler: should be used instead.
-- */
- - (void)beginSheetModalForWindow:(NSWindow *)window modalDelegate:(nullable id)delegate didEndSelector:(nullable SEL)didEndSelector contextInfo:(nullable void *)contextInfo NS_DEPRECATED_MAC(10_3, 10_10, "Use -beginSheetModalForWindow:completionHandler: instead");
- 
- @end
- 
--static const NSAlertStyle NSWarningAlertStyle NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSAlertStyleWarning", 10.3, 10.12) = NSAlertStyleWarning;
--static const NSAlertStyle NSInformationalAlertStyle NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSAlertStyleInformational", 10.3, 10.12) = NSAlertStyleInformational;
--static const NSAlertStyle NSCriticalAlertStyle NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSAlertStyleCritical", 10.3, 10.12) = NSAlertStyleCritical;
-+static const NSAlertStyle NSWarningAlertStyle NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSAlertStyleWarning", 10_3, 10_12) = NSAlertStyleWarning;
-+static const NSAlertStyle NSInformationalAlertStyle NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSAlertStyleInformational", 10_3, 10_12) = NSAlertStyleInformational;
-+static const NSAlertStyle NSCriticalAlertStyle NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSAlertStyleCritical", 10_3, 10_12) = NSAlertStyleCritical;
- 
- NS_ASSUME_NONNULL_END
- 
+
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h	2018-05-28 18:39:29.000000000 -0700
@@ -480,25 +248,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h	2018-03-14 21:27:51.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h	2018-05-28 18:39:29.000000000 -0700
-@@ -17,16 +17,18 @@
- @interface NSAnimationContext : NSObject {
- @private
- #if !__LP64__
--    NSTimeInterval _duration;
--    id _reserved[4];
--    unsigned int _allowsImplicitAnimation:1;
--    unsigned int _isImplicitContext:1;
--    unsigned int __reserved:30;
-+    NSTimeInterval _duration APPKIT_IVAR;
-+    id _reserved[4] APPKIT_IVAR;
-+    unsigned int _allowsImplicitAnimation:1 APPKIT_IVAR;
-+    unsigned int _isImplicitContext:1 APPKIT_IVAR;
-+    unsigned int __reserved:30 APPKIT_IVAR;
- #endif
- }
- 
- + (void)runAnimationGroup:(void (NS_NOESCAPE ^)(NSAnimationContext * context))changes completionHandler:(nullable void (^)(void))completionHandler NS_AVAILABLE_MAC(10_7);
- 
 ++ (void)runAnimationGroup:(void (NS_NOESCAPE ^)(NSAnimationContext * context))changes NS_AVAILABLE_MAC(10_12);
 +
  + (void)beginGrouping;
@@ -507,39 +256,10 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAppearance.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAppearance.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAppearance.h	2018-03-14 21:27:51.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAppearance.h	2018-05-28 18:39:29.000000000 -0700
-@@ -7,23 +7,24 @@
- 
- #import <AppKit/AppKitDefines.h>
- #import <Foundation/NSObject.h>
-+#import <Foundation/NSArray.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSString, NSBundle;
- 
--typedef NSString * NSAppearanceName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSAppearanceName NS_TYPED_EXTENSIBLE_ENUM;
- 
+
  NS_CLASS_AVAILABLE_MAC(10_9)
 -@interface NSAppearance : NSObject <NSCoding> {
 +@interface NSAppearance : NSObject <NSSecureCoding> {
- @private
--    NSAppearanceName _name;
--    NSBundle *_bundle;
--    void *_private;
--    id _reserved;
--    id _auxiliary;
-+    NSAppearanceName _name APPKIT_IVAR;
-+    NSBundle *_bundle APPKIT_IVAR;
-+    void *_private APPKIT_IVAR;
-+    id _reserved APPKIT_IVAR;
-+    id _auxiliary APPKIT_IVAR;
- #if !__LP64__
--    id _extra[2];
-+    id _extra[2] APPKIT_IVAR;
- #endif
- }
- 
 @@ -48,12 +49,18 @@
   */
  @property (readonly) BOOL allowsVibrancy NS_AVAILABLE_MAC(10_10);
@@ -577,101 +297,13 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSApplication.h	2018-05-28 18:39:29.000000000 -0700
-@@ -14,6 +14,8 @@
- #import <AppKit/NSUserInterfaceLayout.h>
- #import <AppKit/NSPrintInfo.h>
- #import <AppKit/NSPasteboard.h>
-+#import <AppKit/NSAppearance.h>
-+#import <AppKit/NSMenu.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -65,6 +67,10 @@
- static const NSAppKitVersion NSAppKitVersionNumber10_12 = 1504;
- static const NSAppKitVersion NSAppKitVersionNumber10_12_1 = 1504.60;
- static const NSAppKitVersion NSAppKitVersionNumber10_12_2 = 1504.76;
-+static const NSAppKitVersion NSAppKitVersionNumber10_13 = 1561;
-+static const NSAppKitVersion NSAppKitVersionNumber10_13_1 = 1561.1;
-+static const NSAppKitVersion NSAppKitVersionNumber10_13_2 = 1561.2;
-+static const NSAppKitVersion NSAppKitVersionNumber10_13_4 = 1561.4;
- 
- /* Modes passed to NSRunLoop */
- APPKIT_EXTERN NSRunLoopMode NSModalPanelRunLoopMode;
-@@ -119,21 +125,21 @@
- // threading information
- typedef struct NSThreadPrivate _NSThreadPrivate;
- 
+
 -@interface NSApplication : NSResponder <NSUserInterfaceValidations, NSAccessibilityElement, NSAccessibility>
 +@interface NSApplication : NSResponder <NSUserInterfaceValidations, NSMenuItemValidation, NSAccessibilityElement, NSAccessibility>
- {
-     /*All instance variables are private*/
--    NSEvent            *_currentEvent;
--    id     		_windowList;
--    __weak id           _keyWindow;
--    __weak id           _mainWindow;
--    __weak id           _delegate;
--    id            	_hiddenList;
--    int                 _hiddenCount __unused;
--    NSInteger               _context;
--    void		*_appleEventSuspensionID;
--    __weak NSWindow            *_previousKeyWindowX;
--    short               _unusedApp;
--    short               _running;
-+    NSEvent            *_currentEvent APPKIT_IVAR;
-+    id     		_windowList APPKIT_IVAR;
-+    __weak id           _keyWindow APPKIT_IVAR;
-+    __weak id           _mainWindow APPKIT_IVAR;
-+    __weak id           _delegate APPKIT_IVAR;
-+    id            	_hiddenList APPKIT_IVAR;
-+    int                 _hiddenCount __unused APPKIT_IVAR;
-+    NSInteger               _context APPKIT_IVAR;
-+    void		*_appleEventSuspensionID APPKIT_IVAR;
-+    __weak NSWindow            *_previousKeyWindowX APPKIT_IVAR;
-+    short               _unusedApp APPKIT_IVAR;
-+    short               _running APPKIT_IVAR;
-     struct __appFlags {
- 	unsigned int        _hidden:1;
- 	unsigned int        _appleEventActivationInProgress:1;
-@@ -166,12 +172,14 @@
-         unsigned int        _didTryRestoringPersistentState:1;
-         unsigned int        _reservedN:1;
-         unsigned int        _mightBeSwitching:1;
--    }                   _appFlags;
--    id                  _mainMenu;
--    id                  _openWindows;
--    id                  _unused[1];
--    id                  _eventDelegate;
--    _NSThreadPrivate     *_threadingSupport;
-+    }                   _appFlags APPKIT_IVAR;
-+    id                  _mainMenu APPKIT_IVAR;
-+    id                  _openWindows APPKIT_IVAR;
-+@private
-+    NSAppearance       *_appearance APPKIT_IVAR;
-+@protected
-+    id                  _eventDelegate APPKIT_IVAR;
-+    _NSThreadPrivate     *_threadingSupport APPKIT_IVAR;
- }
- 
- APPKIT_EXTERN __kindof NSApplication * __null_unspecified NSApp;
-@@ -217,7 +225,7 @@
- 
- /*  Execute a block for each of the app's windows. Set *stop = YES if desired, to halt the enumeration early.
-  */
--- (void)enumerateWindowsWithOptions:(NSWindowListOptions)options usingBlock:(void (NS_NOESCAPE ^) (NSWindow *window, BOOL *stop))block NS_AVAILABLE_MAC(10_12);
-+- (void)enumerateWindowsWithOptions:(NSWindowListOptions)options usingBlock:(void (NS_NOESCAPE ^)(NSWindow *window, BOOL *stop))block NS_AVAILABLE_MAC(10_12);
- 
- - (void)preventWindowOrdering;
- @property (readonly, copy) NSArray<NSWindow *> *windows;
-@@ -274,6 +282,14 @@
- 
- @end
- 
+
 +@interface NSApplication (NSAppearanceCustomization) <NSAppearanceCustomization>
-+#pragma clang diagnostic push
-+#pragma clang diagnostic ignored "-Wavailability"
 +@property (nullable, strong) NSAppearance *appearance NS_AVAILABLE_MAC(10_14);
 +@property (readonly, strong) NSAppearance *effectiveAppearance NS_AVAILABLE_MAC(10_14);
-+#pragma clang diagnostic pop
 +@end
 +
  @interface NSApplication(NSEvent)
@@ -694,23 +326,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 @@ -435,7 +458,7 @@
  @end
  
- /* Optional keys in -orderFrontStandardAboutPanelWithOptions: optionsDictionary */
--typedef NSString * NSAboutPanelOptionKey NS_STRING_ENUM;
-+typedef NSString * NSAboutPanelOptionKey NS_TYPED_ENUM;
- /// NSAttributedString displayed in the info area of the panel. If not specified, contents obtained from "Credits.rtf" in [NSBundle mainBundle]; if not available, blank.
- APPKIT_EXTERN NSAboutPanelOptionKey const NSAboutPanelOptionCredits NS_AVAILABLE_MAC(10_13);
- /// NSString displayed in place of the default app name. If not specified, uses the value of CFBundleName (localizable). Fallback is [[NSProcessInfo processInfo] processName].
-@@ -473,6 +496,8 @@
- - (void)enableRelaunchOnLogin NS_AVAILABLE_MAC(10_7);
- @end
- 
-+/* Soft deprecated. Please use NSApplication's registerForRemoteNotifications along with requestAuthorizationWithOptions: from the UserNotifications.framework to specify allowable notification types.
-+*/
- typedef NS_OPTIONS(NSUInteger, NSRemoteNotificationType) {
-     NSRemoteNotificationTypeNone NS_ENUM_AVAILABLE_MAC(10_7)    = 0,
-     NSRemoteNotificationTypeBadge NS_ENUM_AVAILABLE_MAC(10_7)   = 1 << 0,
-@@ -482,13 +507,19 @@
- 
+
  
  @interface NSApplication (NSRemoteNotifications)
 -- (void)registerForRemoteNotificationTypes:(NSRemoteNotificationType)types NS_AVAILABLE_MAC(10_7);
@@ -726,20 +342,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 +- (void)registerForRemoteNotificationTypes:(NSRemoteNotificationType)types NS_AVAILABLE_MAC(10_7);
  @property (readonly) NSRemoteNotificationType enabledRemoteNotificationTypes NS_AVAILABLE_MAC(10_7);
  @end
- 
--
- /* An Application's startup function */
- 
- APPKIT_EXTERN int NSApplicationMain(int argc, const char *__nonnull argv[__nonnull]);
-@@ -508,7 +539,7 @@
- APPKIT_EXTERN void NSUpdateDynamicServices(void);
- APPKIT_EXTERN BOOL NSPerformService(NSString *itemName, NSPasteboard * __nullable pboard);
- 
--typedef NSString * NSServiceProviderName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSServiceProviderName NS_SWIFT_BRIDGED_TYPEDEF;
- APPKIT_EXTERN void NSRegisterServicesProvider(id __nullable provider, NSServiceProviderName name); // apps should use -setServicesProvider
- APPKIT_EXTERN void NSUnregisterServicesProvider(NSServiceProviderName name);
- 
+
 @@ -560,22 +591,19 @@
   */
  - (void)application:(null_unspecified NSApplication *)sender printFiles:(null_unspecified NSArray<NSString *> *)filenames NS_DEPRECATED_MAC(10_3, 10_4);
@@ -765,68 +368,9 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  /* This method is deprecated as of macOS 10.12. Beginning in OS X 10.11 it would always return nil. Prior to this it would return an undefined graphics context that was not generally suitable for drawing.
   */
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSArrayController.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSArrayController.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSArrayController.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSArrayController.h	2018-05-28 18:39:29.000000000 -0700
-@@ -17,10 +17,10 @@
- @interface NSArrayController : NSObjectController {
- @private
- #ifndef __OBJC2__
--    void *_reserved4;
-+    void *_reserved4 APPKIT_IVAR;
- #endif
--    id _rearrangementExtensions;
--    NSMutableArray *_temporaryWorkObjects;
-+    id _rearrangementExtensions APPKIT_IVAR;
-+    NSMutableArray *_temporaryWorkObjects APPKIT_IVAR;
-     struct __arrayControllerFlags {
-         unsigned int _avoidsEmptySelection:1;
-         unsigned int _preservesSelection:1;
-@@ -38,13 +38,13 @@
-         unsigned int _skipSortingAfterFetch:1;
-         unsigned int _automaticallyRearrangesObjects:1;
-         unsigned int _reservedArrayController:17;
--    } _arrayControllerFlags;
--    NSUInteger _observedIndexHint;
--    NSMutableIndexSet *_selectionIndexes;
--    NSMutableArray *_objects;
--    NSIndexSet *_cachedSelectedIndexes;
--    NSArray *_cachedSelectedObjects;
--    NSArray *_arrangedObjects;
-+    } _arrayControllerFlags APPKIT_IVAR;
-+    NSUInteger _observedIndexHint APPKIT_IVAR;
-+    NSMutableIndexSet *_selectionIndexes APPKIT_IVAR;
-+    NSMutableArray *_objects APPKIT_IVAR;
-+    NSIndexSet *_cachedSelectedIndexes APPKIT_IVAR;
-+    NSArray *_cachedSelectedObjects APPKIT_IVAR;
-+    NSArray *_arrangedObjects APPKIT_IVAR;
- }
- 
- - (void)rearrangeObjects;    // triggers rearranging the content objects for the user interface, including sorting and filtering; subclasses can override and invoke this method if any parameter that affects the arranged objects changes
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAttributedString.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAttributedString.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAttributedString.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAttributedString.h	2018-05-28 18:39:29.000000000 -0700
-@@ -1,6 +1,6 @@
- /*
-         NSAttributedString.h
--        Copyright (c) 1994-2017, Apple Inc.
-+        Copyright (c) 1994-2018, Apple Inc.
-         All rights reserved.
-  
-         This file defines Application Kit extensions to NSAttributedString and NSMutableAttributedString.
-@@ -51,7 +51,7 @@
- 
- APPKIT_EXTERN NSAttributedStringKey NSTextAlternativesAttributeName NS_AVAILABLE_MAC(10_8); // An NSTextAlternatives object.  Used primarily as a temporary attribute, with primaryString equal to the substring for the range to which it is attached, and alternativeStrings representing alternatives for that string that may be presented to the user.
- 
--APPKIT_EXTERN NSAttributedStringKey NSSpellingStateAttributeName;  // NSSpellingStateAttributeName is used and recognized only as a temporary attribute (see NSLayoutManager.h).  It indicates that spelling and/or grammar indicators should be shown for the specified characters, default 0: no spelling or grammar indicat
-+APPKIT_EXTERN NSAttributedStringKey NSSpellingStateAttributeName;  // NSSpellingStateAttributeName is used and recognized only as a temporary attribute (see NSLayoutManager.h).  It indicates that spelling and/or grammar indicators should be shown for the specified characters, default 0: no spelling or grammar indicator
- 
- 
- APPKIT_EXTERN NSAttributedStringKey NSSuperscriptAttributeName; // NSNumber containing integer, default 0
-@@ -59,20 +59,21 @@
- 
- 
- /************************ Attribute values ************************/
 -// This defines currently supported values for NSUnderlineStyleAttributeName and NSStrikethroughStyleAttributeName. NSUnderlineStyle*, NSUnderlinePattern*, and NSUnderlineByWord are or'ed together to produce an underline style.
 -typedef NS_ENUM(NSInteger, NSUnderlineStyle) {
 +// This defines currently supported values for NSUnderlineStyleAttributeName and NSStrikethroughStyleAttributeName. These values are or'ed together to produce an underline style.
@@ -852,53 +396,8 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 +    NSUnderlineStyleByWord NS_ENUM_AVAILABLE(10_0, 7_0)            = 0x8000
  } NS_ENUM_AVAILABLE(10_0, 6_0);
  
- // NSWritingDirectionFormatType values used by NSWritingDirectionAttributeName. It is or'ed with either NSWritingDirectionLeftToRight or NSWritingDirectionRightToLeft. Can specify the formatting controls defined by Unicode Bidirectional Algorithm.
-@@ -82,7 +83,7 @@
- } NS_ENUM_AVAILABLE(10_11, 9_0);
- 
- // NSTextEffectAttributeName values
--typedef NSString * NSTextEffectStyle NS_STRING_ENUM;
-+typedef NSString * NSTextEffectStyle NS_TYPED_ENUM;
- APPKIT_EXTERN NSTextEffectStyle const NSTextEffectLetterpressStyle NS_AVAILABLE(10_10, 7_0);
- 
- // Flag values supported for NSSpellingStateAttributeName as of Mac OS X version 10.5.  Prior to 10.5, any non-zero value caused the spelling indicator to be shown.
-@@ -105,7 +106,7 @@
- 
- /************************ Document formats ************************/
- 
--typedef NSString * NSAttributedStringDocumentType NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSAttributedStringDocumentType NS_TYPED_EXTENSIBLE_ENUM;
- 
- // Supported document types for the NSDocumentTypeDocumentAttribute key in the document attributes dictionary.
- APPKIT_EXTERN NSAttributedStringDocumentType  NSPlainTextDocumentType NS_AVAILABLE(10_0, 7_0);
-@@ -119,13 +120,13 @@
- APPKIT_EXTERN NSAttributedStringDocumentType NSOfficeOpenXMLTextDocumentType NS_AVAILABLE_MAC(10_5);
- APPKIT_EXTERN NSAttributedStringDocumentType NSOpenDocumentTextDocumentType NS_AVAILABLE_MAC(10_5);
- 
--typedef NSString * NSTextLayoutSectionKey NS_STRING_ENUM;
-+typedef NSString * NSTextLayoutSectionKey NS_TYPED_ENUM;
- 
- // Keys for NSLayoutOrientationSectionsAttribute.
- APPKIT_EXTERN NSTextLayoutSectionKey  NSTextLayoutSectionOrientation NS_AVAILABLE(10_7, 7_0); // NSNumber containing NSTextLayoutOrientation value. default: NSTextLayoutOrientationHorizontal
- APPKIT_EXTERN NSTextLayoutSectionKey  NSTextLayoutSectionRange NS_AVAILABLE(10_7, 7_0); // NSValue containing NSRange representing a character range. default: a range covering the whole document
- 
--typedef NSString * NSAttributedStringDocumentAttributeKey NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSAttributedStringDocumentAttributeKey NS_TYPED_EXTENSIBLE_ENUM;
- 
- // Keys for options and document attributes dictionaries.  They are in and out document properties used by both read/write methods.
- 
-@@ -182,7 +183,7 @@
- 
- // The following are keys for various options that can be specified in the options dictionaries for the text import APIs below.  Except for NSTextSizeMultiplierDocumentOption and NSFileTypeDocumentOption, the values have been recognized for some time, but the actual identifier shown below was added in 10.4. If you want your app to run on earlier systems, you need to continue using the actual string value that these identifiers represent. The actual string value is specified in the comments below.
- 
--typedef NSString * NSAttributedStringDocumentReadingOptionKey NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSAttributedStringDocumentReadingOptionKey NS_TYPED_EXTENSIBLE_ENUM;
- 
- APPKIT_EXTERN NSAttributedStringDocumentReadingOptionKey NSDocumentTypeDocumentOption;  // @"DocumentType", NSString indicating a document type to be forced when loading the document, specified as one of the NSDocumentTypeDocumentAttribute constants listed above
- APPKIT_EXTERN NSAttributedStringDocumentReadingOptionKey NSDefaultAttributesDocumentOption;  // @"DefaultAttributes", for plain text only; NSDictionary containing attributes to be applied to plain files
-@@ -272,6 +273,15 @@
- @end
- 
+
+
  /************************ Deprecated ************************/
 +// NSUnderlineByWord and the NSUnderlinePattern* values are soft deprecated starting with macOS 10.14/iOS 12 and will be officially deprecated in a future release.  Please use the NSUnderlineStyle* equivalents instead.
 +// Underlines will be drawn with a solid pattern by default, so NSUnderlinePatternSolid does not need to be specified.
