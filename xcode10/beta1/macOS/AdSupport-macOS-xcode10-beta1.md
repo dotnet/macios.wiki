@@ -1,5 +1,5 @@
 #AdSupport.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/4213
 
 ``` diff
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AdSupport.framework/Headers/ASIdentifierManager.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AdSupport.framework/Headers/ASIdentifierManager.h
@@ -29,42 +29,5 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 +
 +
 +@end
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AdSupport.framework/Headers/AdSupport.apinotes /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AdSupport.framework/Headers/AdSupport.apinotes
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AdSupport.framework/Headers/AdSupport.apinotes	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AdSupport.framework/Headers/AdSupport.apinotes	2018-05-15 12:30:37.000000000 -0700
-@@ -0,0 +1,14 @@
-+Name: AdSupport
-+Tags:
-+SwiftVersions:
-+- Version: 3.0
-+  Classes:
-+  - Name: ASIdentifierManager
-+    Methods:
-+      - Selector: "sharedManager"
-+        MethodKind:     Class
-+        NullabilityOfRet: U
-+    Properties:
-+      - Name: advertisingIdentifier
-+        PropertyKind:   Instance
-+        Nullability: U
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AdSupport.framework/Headers/AdSupport.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AdSupport.framework/Headers/AdSupport.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AdSupport.framework/Headers/AdSupport.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AdSupport.framework/Headers/AdSupport.h	2018-05-15 12:30:59.000000000 -0700
-@@ -0,0 +1,14 @@
-+/*
-+    File: AdSupport.h
-+ 
-+    Framework: AdSupport
-+ 
-+    Copyright (c) 2012, Apple Inc. All rights reserved.
-+*/
-+
-+#ifndef AdSupport_AdSupport_h
-+#define AdSupport_AdSupport_h
-+
-+#import <AdSupport/ASIdentifierManager.h>
-+
-+#endif
-\ No newline at end of file
 
 ```
