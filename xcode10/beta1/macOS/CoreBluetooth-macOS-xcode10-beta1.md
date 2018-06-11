@@ -1,5 +1,5 @@
 #CoreBluetooth.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/4212
 
 ``` diff
 @@ -100,6 +100,17 @@
