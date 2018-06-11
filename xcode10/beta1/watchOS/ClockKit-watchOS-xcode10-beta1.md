@@ -1,36 +1,7 @@
 #ClockKit.framework
+#3 Sebastien
 
 ``` diff
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationDataSource.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationDataSource.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationDataSource.h	2018-03-14 01:57:31.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationDataSource.h	2018-05-31 01:40:02.000000000 -0700
-@@ -41,7 +41,7 @@
- #pragma mark Timeline Population
- 
- /// Provide the entry that should currently be displayed.
--/// If you pass back nil, we will conclude you have no content loaded and will stop talking to you until you next call -reloadTimelineForComplication:.
-+/// If you pass back nil, we will conclude you have no content loaded and will stop talking to your until you next call -reloadTimelineForComplication:.
- @required
- - (void)getCurrentTimelineEntryForComplication:(CLKComplication *)complication withHandler:(void(^)(CLKComplicationTimelineEntry * __nullable))handler;
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTemplate.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTemplate.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTemplate.h	2018-03-14 02:17:07.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTemplate.h	2018-05-31 01:40:02.000000000 -0700
-@@ -12,6 +12,7 @@
- @class CLKImageProvider;
- @class UIColor;
- 
-+
- NS_ASSUME_NONNULL_BEGIN
- 
- @interface CLKComplicationTemplate : NSObject <NSCopying>
-@@ -216,5 +217,6 @@
- @property (nonatomic) BOOL highlightColumn2;
- @end
- 
-+
- NS_ASSUME_NONNULL_END
- 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTimelineEntry.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTimelineEntry.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTimelineEntry.h	2018-03-14 02:17:07.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTimelineEntry.h	2018-05-31 01:39:34.000000000 -0700
@@ -43,26 +14,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platfor
  @property (nonatomic, copy) CLKComplicationTemplate *complicationTemplate;
  @property (nonatomic, copy) NSString * __nullable timelineAnimationGroup;
  
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKDefines.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKDefines.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKDefines.h	2018-03-14 02:17:07.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKDefines.h	2018-05-31 01:39:34.000000000 -0700
-@@ -18,6 +18,7 @@
-     CLKComplicationFamilyUtilitarianLarge                                                     = 3,
-     CLKComplicationFamilyCircularSmall                                                        = 4,
-     CLKComplicationFamilyExtraLarge CLK_AVAILABLE_WATCHOS_IOS(3_0, 10_0)                      = 7,
-+    
- };
- 
- typedef NS_OPTIONS(NSUInteger, CLKComplicationTimeTravelDirections) {
-@@ -49,7 +50,7 @@
-     CLKComplicationRingStyleOpen,
- };
- 
-+
- #pragma mark - Launch Keys
- 
- extern NSString * const CLKLaunchedTimelineEntryDateKey;
--
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKImageProvider.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKImageProvider.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKImageProvider.h	2018-03-14 02:17:07.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKImageProvider.h	2018-05-31 01:39:34.000000000 -0700
@@ -154,13 +105,4 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platfor
  @property (nonatomic) CLKRelativeDateStyle relativeDateStyle;
  @property (nonatomic) NSCalendarUnit calendarUnits;
  
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/ClockKit.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/ClockKit.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/ClockKit.h	2018-03-14 02:17:07.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/ClockKit.h	2018-05-31 01:39:34.000000000 -0700
-@@ -15,3 +15,4 @@
- #import <ClockKit/CLKDefines.h>
- #import <ClockKit/CLKImageProvider.h>
- #import <ClockKit/CLKTextProvider.h>
-+
-
 ```
