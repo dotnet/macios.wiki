@@ -2,67 +2,9 @@
 ## Sebastien
 
 ``` diff
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h	2018-04-27 19:18:07.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h	2018-05-31 01:40:26.000000000 -0700
-@@ -99,8 +99,8 @@
- #endif
- 
- #define COREVIDEO_SUPPORTS_DIRECT3D 	(TARGET_OS_WIN32)
--#define COREVIDEO_SUPPORTS_OPENGL 		(TARGET_OS_MAC && ! TARGET_OS_IPHONE)
--#define COREVIDEO_SUPPORTS_OPENGLES		(TARGET_OS_MAC && TARGET_OS_IPHONE)
-+#define COREVIDEO_SUPPORTS_OPENGL 		(TARGET_OS_OSX || (0 && ! TARGET_OS_SIMULATOR && ! TARGET_OS_EMBEDDED))
-+#define COREVIDEO_SUPPORTS_OPENGLES		(TARGET_OS_MAC && TARGET_OS_IPHONE && (TARGET_OS_SIMULATOR || TARGET_OS_EMBEDDED || !0))
- #define COREVIDEO_SUPPORTS_COLORSPACE 	((TARGET_OS_MAC && ! TARGET_OS_IPHONE) || (TARGET_OS_WIN32))
- #define COREVIDEO_SUPPORTS_DISPLAYLINK 	(TARGET_OS_MAC && ! TARGET_OS_IPHONE)
- #define COREVIDEO_SUPPORTS_IOSURFACE	(TARGET_OS_IPHONE ? TARGET_OS_EMBEDDED : (TARGET_OS_MAC && ((MAC_OS_X_VERSION_MAX_ALLOWED >= 1060))))
-@@ -164,6 +164,14 @@
- #define CVDIRECT3D LPDIRECT3D9
- #endif //COREVIDEO_SUPPORTS_DIRECT3D
- 
-+#if defined(COREVIDEO_SILENCE_GL_DEPRECATION) || \
-+	defined(GL_SILENCE_DEPRECATION) || \
-+	defined(GLES_SILENCE_DEPRECATION)
-+	#define COREVIDEO_GL_DEPRECATED(platform, from, to) API_AVAILABLE(platform(from))
-+#else
-+	#define COREVIDEO_GL_DEPRECATED(platform, from, to) API_DEPRECATED("OpenGL/OpenGLES is no longer supported. Use Metal APIs instead. (Define COREVIDEO_SILENCE_GL_DEPRECATION to silence these warnings)", platform(from, to))
-+#endif // COREVIDEO_SILENCE_GL_DEPRECATION
-+
- /*!
-     @typedef	CVOptionFlags
-     @abstract   Flags to be used for the display and render call back functions.
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h	2018-02-07 18:30:36.000000000 -0800
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVDisplayLink.h	2018-05-15 12:30:57.000000000 -0700
-@@ -20,7 +20,7 @@
- 
- 
- 
--#include <ApplicationServices/ApplicationServices.h>
-+#include <CoreGraphics/CoreGraphics.h>
- #include <CoreVideo/CVReturn.h>
- #include <CoreVideo/CVBase.h>
- #include <OpenGL/OpenGL.h>
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h	2018-04-25 16:31:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h	2018-05-31 01:40:26.000000000 -0700
-@@ -21,11 +21,16 @@
- #include <Availability.h>
- #include <AvailabilityMacros.h>
- 
-+// For legacy reasons CVImageBuffer.h includes CoreGraphics.h and ApplicationServices.h
- #if TARGET_OS_IPHONE || TARGET_OS_WIN32
- #include <CoreGraphics/CoreGraphics.h>
- #else
- #include <ApplicationServices/ApplicationServices.h>
- #endif
-+
-+#include <CoreGraphics/CGColorSpace.h>
-+#include <CoreGraphics/CGGeometry.h>
-+
- #include <CoreVideo/CVBuffer.h>
- 
- #if defined(__cplusplus)
 @@ -90,6 +95,7 @@
  CV_EXPORT const CFStringRef CV_NONNULL kCVImageBufferTransferFunction_SMPTE_ST_428_1 __OSX_AVAILABLE_STARTING(__MAC_10_12,__IPHONE_10_0);
  CV_EXPORT const CFStringRef CV_NONNULL kCVImageBufferTransferFunction_SMPTE_ST_2084_PQ __OSX_AVAILABLE_STARTING(__MAC_10_13,__IPHONE_11_0);
