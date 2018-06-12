@@ -74,7 +74,7 @@
 | **MPSMatrix** | [b1](MPSMatrix-iOS-xcode10-beta1) **???** <br>  | [b1](MPSMatrix-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MPSMatrix-macOS-xcode10-beta1) **???** <br>  |
 | **MPSNeuralNetwork** | [b1](MPSNeuralNetwork-iOS-xcode10-beta1) **???** <br>  | [b1](MPSNeuralNetwork-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MPSNeuralNetwork-macOS-xcode10-beta1) **???** <br>  |
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode10-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode10-beta1) **???** <br>  |
-| **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](NaturalLanguage-tvOS-xcode10-beta1) **mandel-macaque** <br>  | - | [b1](NaturalLanguage-macOS-xcode10-beta1) **mandel-macaque** <br>  |
+| NaturalLanguage | [~~b1~~](NaturalLanguage-iOS-xcode10-beta1) [PR4236](https://github.com/xamarin/xamarin-macios/pull/4236) <br>  | [~~b1~~](NaturalLanguage-tvOS-xcode10-beta1) [PR4236](https://github.com/xamarin/xamarin-macios/pull/4236) <br>  | - | [~~b1~~](NaturalLanguage-macOS-xcode10-beta1) [PR4236](https://github.com/xamarin/xamarin-macios/pull/4236) <br>  |
 | **Network** | [b1](Network-iOS-xcode10-beta1) **miguel** <br>  | [b1](Network-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Network-macOS-xcode10-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode10-beta1) **???** <br>  |
 | **OpenCL** | - | - | - | [b1](OpenCL-macOS-xcode10-beta1) **???** <br>  |
@@ -98,7 +98,7 @@
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode10-beta1) **???** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode10-beta1) **???** <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode10-beta1) **???** <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode10-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode10-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode10-beta1) **???** <br>  | - |
+| **UIKit** | [b1](UIKit-iOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](UIKit-tvOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](UIKit-watchOS-xcode10-beta1) **mandel-macaque** <br>  | - |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode10-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode10-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode10-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode10-beta1) **???** <br>  |
 | **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **vecLib** | [b1](vecLib-iOS-xcode10-beta1) **???** <br>  | [b1](vecLib-tvOS-xcode10-beta1) **???** <br>  | [b1](vecLib-watchOS-xcode10-beta1) **???** <br>  | [b1](vecLib-macOS-xcode10-beta1) **???** <br>  |
