@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Accelerate** | [b1](Accelerate-iOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-tvOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-watchOS-xcode10-beta1) **???** <br>  | [b1](Accelerate-macOS-xcode10-beta1) **???** <br>  |
+| ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode10-beta1) *nothing* <br>  |
 | Accounts | [~~b1~~](Accounts-iOS-xcode10-beta1) [PR4216](https://github.com/xamarin/xamarin-macios/pull/4216) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode10-beta1) [PR4216](https://github.com/xamarin/xamarin-macios/pull/4216) <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode10-beta1) *nothing* <br>  |
 | AdSupport | [~~b1~~](AdSupport-iOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | [~~b1~~](AdSupport-tvOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | - | [~~b1~~](AdSupport-macOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  |
@@ -12,7 +12,7 @@
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode10-beta1) **Sebastien** <br>  | - | - | - |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode10-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode10-beta1) **???** <br>  |
-| **AVKit** | [b1](AVKit-iOS-xcode10-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode10-beta1) **???** <br>  |
+| ~~AVKit~~ | [~~b1~~](AVKit-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](AVKit-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](AVKit-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~BusinessChat~~ | [~~b1~~](BusinessChat-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](BusinessChat-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~CallKit~~ | [~~b1~~](CallKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | CarPlay | [~~b1~~](CarPlay-iOS-xcode10-beta1) [PR4217](https://github.com/xamarin/xamarin-macios/pull/4217) <br>  | - | - | - |
@@ -20,7 +20,7 @@
 | **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode10-beta1) **???** <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode10-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode10-beta1) **???** <br>  | [b1](Contacts-macOS-xcode10-beta1) **???** <br>  |
-| **ContactsUI** | [b1](ContactsUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| ~~ContactsUI~~ | [~~b1~~](ContactsUI-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | **CoreAudio** | [b1](CoreAudio-iOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-macOS-xcode10-beta1) **???** <br>  |
 | CoreBluetooth | [~~b1~~](CoreBluetooth-iOS-xcode10-beta1) [PR4212](https://github.com/xamarin/xamarin-macios/pull/4212) <br>  | [~~b1~~](CoreBluetooth-tvOS-xcode10-beta1) [PR4212](https://github.com/xamarin/xamarin-macios/pull/4212) <br>  | [~~b1~~](CoreBluetooth-watchOS-xcode10-beta1) [PR4212](https://github.com/xamarin/xamarin-macios/pull/4212) <br>  | [~~b1~~](CoreBluetooth-macOS-xcode10-beta1) [PR4212](https://github.com/xamarin/xamarin-macios/pull/4212) <br>  |
 | **CoreData** | [b1](CoreData-iOS-xcode10-beta1) **???** <br>  | [b1](CoreData-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreData-macOS-xcode10-beta1) **???** <br>  |
