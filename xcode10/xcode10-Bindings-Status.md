@@ -74,7 +74,7 @@
 | **MPSMatrix** | [b1](MPSMatrix-iOS-xcode10-beta1) **???** <br>  | [b1](MPSMatrix-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MPSMatrix-macOS-xcode10-beta1) **???** <br>  |
 | **MPSNeuralNetwork** | [b1](MPSNeuralNetwork-iOS-xcode10-beta1) **???** <br>  | [b1](MPSNeuralNetwork-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MPSNeuralNetwork-macOS-xcode10-beta1) **???** <br>  |
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode10-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode10-beta1) **???** <br>  |
-| **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode10-beta1) **???** <br>  | [b1](NaturalLanguage-tvOS-xcode10-beta1) **???** <br>  | - | [b1](NaturalLanguage-macOS-xcode10-beta1) **???** <br>  |
+| **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](NaturalLanguage-tvOS-xcode10-beta1) **mandel-macaque** <br>  | - | [b1](NaturalLanguage-macOS-xcode10-beta1) **mandel-macaque** <br>  |
 | **Network** | [b1](Network-iOS-xcode10-beta1) **miguel** <br>  | [b1](Network-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Network-macOS-xcode10-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode10-beta1) **???** <br>  |
 | **OpenCL** | - | - | - | [b1](OpenCL-macOS-xcode10-beta1) **???** <br>  |
