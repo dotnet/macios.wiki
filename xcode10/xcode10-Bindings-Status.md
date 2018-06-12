@@ -38,7 +38,7 @@
 | ~~CoreSpotlight~~ | [~~b1~~](CoreSpotlight-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode10-beta1) *nothing* <br>  |
 | **CoreText** | [b1](CoreText-iOS-xcode10-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreText-macOS-xcode10-beta1) **???** <br>  |
-| **CoreVideo** | [b1](CoreVideo-iOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreVideo-tvOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreVideo-watchOS-xcode10-beta1) **Sebastien** <br>  | [b1](CoreVideo-macOS-xcode10-beta1) **Sebastien** <br>  |
+| CoreVideo | [~~b1~~](CoreVideo-iOS-xcode10-beta1) [PR4232](https://github.com/xamarin/xamarin-macios/pull/4232) <br>  | [~~b1~~](CoreVideo-tvOS-xcode10-beta1) [PR4232](https://github.com/xamarin/xamarin-macios/pull/4232) <br>  | [~~b1~~](CoreVideo-watchOS-xcode10-beta1) [PR4232](https://github.com/xamarin/xamarin-macios/pull/4232) <br>  | [~~b1~~](CoreVideo-macOS-xcode10-beta1) [PR4232](https://github.com/xamarin/xamarin-macios/pull/4232) <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode10-beta1) **???** <br>  |
 | **DocumentManager** | [b1](DocumentManager-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | ~~ExternalAccessory~~ | [~~b1~~](ExternalAccessory-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](ExternalAccessory-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](ExternalAccessory-macOS-xcode10-beta1) *nothing* <br>  |
