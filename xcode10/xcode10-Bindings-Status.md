@@ -9,7 +9,7 @@
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **???** <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode10-beta1) [PR4209](https://github.com/xamarin/xamarin-macios/pull/4209) <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10-beta1) **???** <br>  |
-| **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode10-beta1) **Sebastien** <br>  | - | - | - |
+| AuthenticationServices | [~~b1~~](AuthenticationServices-iOS-xcode10-beta1) [PR4234](https://github.com/xamarin/xamarin-macios/pull/4234) <br>  | - | - | - |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode10-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode10-beta1) **???** <br>  |
 | ~~AVKit~~ | [~~b1~~](AVKit-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](AVKit-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](AVKit-macOS-xcode10-beta1) *nothing* <br>  |
@@ -40,7 +40,7 @@
 | **CoreText** | [b1](CoreText-iOS-xcode10-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreText-macOS-xcode10-beta1) **???** <br>  |
 | CoreVideo | [~~b1~~](CoreVideo-iOS-xcode10-beta1) [PR4232](https://github.com/xamarin/xamarin-macios/pull/4232) <br>  | [~~b1~~](CoreVideo-tvOS-xcode10-beta1) [PR4232](https://github.com/xamarin/xamarin-macios/pull/4232) <br>  | [~~b1~~](CoreVideo-watchOS-xcode10-beta1) [PR4232](https://github.com/xamarin/xamarin-macios/pull/4232) <br>  | [~~b1~~](CoreVideo-macOS-xcode10-beta1) [PR4232](https://github.com/xamarin/xamarin-macios/pull/4232) <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode10-beta1) **???** <br>  |
-| **DocumentManager** | [b1](DocumentManager-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| ~~DocumentManager~~ | [~~b1~~](DocumentManager-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | ~~ExternalAccessory~~ | [~~b1~~](ExternalAccessory-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](ExternalAccessory-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](ExternalAccessory-macOS-xcode10-beta1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode10-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode10-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode10-beta1) **???** <br>  | [b1](Foundation-macOS-xcode10-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode10-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode10-beta1) **???** <br>  | [b1](GameKit-macOS-xcode10-beta1) **???** <br>  |
