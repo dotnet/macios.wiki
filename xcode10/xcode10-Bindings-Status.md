@@ -63,8 +63,8 @@
 | **MapKit** | [b1](MapKit-iOS-xcode10-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode10-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode10-beta1) **???** <br>  | [b1](MapKit-macOS-xcode10-beta1) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode10-beta1) **???** <br>  |
 | **MediaToolbox** | [b1](MediaToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](MediaToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MediaToolbox-macOS-xcode10-beta1) **???** <br>  |
-| **Messages** | [b1](Messages-iOS-xcode10-beta1) **???** <br>  | - | - | - |
-| **MessageUI** | [b1](MessageUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| **Messages** | [b1](Messages-iOS-xcode10-beta1) **Sebastien** <br>  | - | - | - |
+| ~~MessageUI~~ | [~~b1~~](MessageUI-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | **Metal** | [b1](Metal-iOS-xcode10-beta1) **???** <br>  | [b1](Metal-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode10-beta1) **???** <br>  |
 | **MetalPerformanceShaders** | [b1](MetalPerformanceShaders-iOS-xcode10-beta1) **???** <br>  | [b1](MetalPerformanceShaders-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MetalPerformanceShaders-macOS-xcode10-beta1) **???** <br>  |
 | **MobileCoreServices** | [b1](MobileCoreServices-iOS-xcode10-beta1) **???** <br>  | [b1](MobileCoreServices-tvOS-xcode10-beta1) **???** <br>  | [b1](MobileCoreServices-watchOS-xcode10-beta1) **???** <br>  | - |
