@@ -1,126 +1,6 @@
 #AppKit.framework
 
 ``` diff
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityConstants.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityConstants.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityConstants.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityConstants.h	2018-05-28 18:39:29.000000000 -0700
-@@ -23,7 +23,7 @@
- 
- /* Standard attributes
-  */
--typedef NSString * NSAccessibilityAttributeName NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityAttributeName NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilityAttributeName const NSAccessibilityRoleAttribute;		//(NSAccessibilityRole) - type, non-localized (e.g. radioButton)
- APPKIT_EXTERN NSAccessibilityAttributeName const NSAccessibilityRoleDescriptionAttribute;	//(NSString *) - user readable role (e.g. "radio button")
- APPKIT_EXTERN NSAccessibilityAttributeName const NSAccessibilitySubroleAttribute;		//(NSAccessibilitySubrole) - type, non-localized (e.g. closeButton)
-@@ -112,7 +112,7 @@
- 
- /* Parameterized text-specific attributes
-  */
--typedef NSString * NSAccessibilityParameterizedAttributeName NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityParameterizedAttributeName NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilityParameterizedAttributeName const NSAccessibilityLineForIndexParameterizedAttribute;		//(NSNumber *) - line# for char index; param:(NSNumber *)
- APPKIT_EXTERN NSAccessibilityParameterizedAttributeName const NSAccessibilityRangeForLineParameterizedAttribute;		//(NSValue *)  - (rangeValue) range of line; param:(NSNumber *)
- APPKIT_EXTERN NSAccessibilityParameterizedAttributeName const NSAccessibilityStringForRangeParameterizedAttribute;	//(NSString *) - substring; param:(NSValue * - rangeValue)
-@@ -171,7 +171,7 @@
-  */
- APPKIT_EXTERN NSAttributedStringKey const NSAccessibilityAnnotationTextAttribute NS_AVAILABLE_MAC(10_13);   //(NSArray *) - (NSDictionary<NSAccessibilityAnnotationAttributeKey, id> *)
- 
--typedef NSString * NSAccessibilityAnnotationAttributeKey NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityAnnotationAttributeKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilityAnnotationAttributeKey const NSAccessibilityAnnotationLabel; // required (NSString *)
- APPKIT_EXTERN NSAccessibilityAnnotationAttributeKey const NSAccessibilityAnnotationElement; // optional (id) - UIElement for the annotation object
- APPKIT_EXTERN NSAccessibilityAnnotationAttributeKey const NSAccessibilityAnnotationLocation; // optional (NSNumber *) - (NSAccessibilityAnnotationPosition)
-@@ -182,7 +182,7 @@
-     NSAccessibilityAnnotationPositionEnd,
- } NS_ENUM_AVAILABLE_MAC(10_13);
- 
--typedef NSString * NSAccessibilityFontAttributeKey NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityFontAttributeKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilityFontAttributeKey const NSAccessibilityFontNameKey;	// required
- APPKIT_EXTERN NSAccessibilityFontAttributeKey const NSAccessibilityFontFamilyKey;	// optional
- APPKIT_EXTERN NSAccessibilityFontAttributeKey const NSAccessibilityVisibleNameKey;	// optional
-@@ -222,7 +222,7 @@
- } NS_ENUM_AVAILABLE_MAC(10_10);
- 
- APPKIT_EXTERN NSAccessibilityAttributeName const NSAccessibilityOrientationAttribute;	//(NSAccessibilityOrientationValue)
--typedef NSString * NSAccessibilityOrientationValue NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityOrientationValue NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilityOrientationValue const NSAccessibilityVerticalOrientationValue;
- APPKIT_EXTERN NSAccessibilityOrientationValue const NSAccessibilityHorizontalOrientationValue;
- APPKIT_EXTERN NSAccessibilityOrientationValue const NSAccessibilityUnknownOrientationValue;
-@@ -281,7 +281,7 @@
- 
- /* Sort direction values
-  */
--typedef NSString * NSAccessibilitySortDirectionValue NS_STRING_ENUM;
-+typedef NSString * NSAccessibilitySortDirectionValue NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilitySortDirectionValue const NSAccessibilityAscendingSortDirectionValue;
- APPKIT_EXTERN NSAccessibilitySortDirectionValue const NSAccessibilityDescendingSortDirectionValue;
- APPKIT_EXTERN NSAccessibilitySortDirectionValue const NSAccessibilityUnknownSortDirectionValue;
-@@ -328,7 +328,7 @@
- 
- /* Ruler marker type values
-  */
--typedef NSString * NSAccessibilityRulerMarkerTypeValue NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityRulerMarkerTypeValue NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilityRulerMarkerTypeValue const NSAccessibilityLeftTabStopMarkerTypeValue;
- APPKIT_EXTERN NSAccessibilityRulerMarkerTypeValue const NSAccessibilityRightTabStopMarkerTypeValue;
- APPKIT_EXTERN NSAccessibilityRulerMarkerTypeValue const NSAccessibilityCenterTabStopMarkerTypeValue;
-@@ -351,7 +351,7 @@
- 
- /* Ruler unit values
-  */
--typedef NSString * NSAccessibilityRulerUnitValue NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityRulerUnitValue NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilityRulerUnitValue const NSAccessibilityInchesUnitValue;
- APPKIT_EXTERN NSAccessibilityRulerUnitValue const NSAccessibilityCentimetersUnitValue;
- APPKIT_EXTERN NSAccessibilityRulerUnitValue const NSAccessibilityPointsUnitValue;
-@@ -368,7 +368,7 @@
- 
- /* Actions
-  */
--typedef NSString * NSAccessibilityActionName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSAccessibilityActionName NS_TYPED_EXTENSIBLE_ENUM;
- APPKIT_EXTERN NSAccessibilityActionName const NSAccessibilityPressAction;
- APPKIT_EXTERN NSAccessibilityActionName const NSAccessibilityIncrementAction;
- APPKIT_EXTERN NSAccessibilityActionName const NSAccessibilityDecrementAction;
-@@ -386,7 +386,7 @@
- 
- /* Notifications
-  */
--typedef NSString * NSAccessibilityNotificationName NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityNotificationName NS_TYPED_ENUM;
- 
- /* Focus notifications
-  */
-@@ -455,7 +455,7 @@
- 
- /* Roles
-  */
--typedef NSString * NSAccessibilityRole NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityRole NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilityRole const NSAccessibilityUnknownRole;
- APPKIT_EXTERN NSAccessibilityRole const NSAccessibilityButtonRole;
- APPKIT_EXTERN NSAccessibilityRole const NSAccessibilityRadioButtonRole;
-@@ -518,7 +518,7 @@
- 
- /* Subroles
-  */
--typedef NSString * NSAccessibilitySubrole NS_STRING_ENUM;
-+typedef NSString * NSAccessibilitySubrole NS_TYPED_ENUM;
- APPKIT_EXTERN NSAccessibilitySubrole const NSAccessibilityUnknownSubrole;
- APPKIT_EXTERN NSAccessibilitySubrole const NSAccessibilityCloseButtonSubrole;
- APPKIT_EXTERN NSAccessibilitySubrole const NSAccessibilityZoomButtonSubrole;
-@@ -553,7 +553,7 @@
- APPKIT_EXTERN NSAccessibilitySubrole const NSAccessibilitySectionListSubrole NS_AVAILABLE_MAC(10_13);
- 
- /* Below are keys used for the user info dictionary of the NSAccessibilityPostNotificationWithUserInfo API */
--typedef NSString * NSAccessibilityNotificationUserInfoKey NS_STRING_ENUM;
-+typedef NSString * NSAccessibilityNotificationUserInfoKey NS_TYPED_ENUM;
- /* Key used in the user info dictionary for notifications.  The value is an array of elements that is associated with the notification.  For example, a NSAccessibilityLayoutChangedNotification should include an array of elements that have been added/changed using this key.
-  */
- APPKIT_EXTERN NSAccessibilityNotificationUserInfoKey const NSAccessibilityUIElementsKey NS_AVAILABLE_MAC(10_9);
 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityProtocols.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityProtocols.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAccessibilityProtocols.h	2018-03-14 21:27:50.000000000 -0700
@@ -136,38 +16,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  - (nullable NSArray *)accessibilitySelectedCells;
  - (nullable NSArray *)accessibilityVisibleCells;
 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimation.h	2018-05-28 18:39:29.000000000 -0700
-
-@@ -115,32 +115,32 @@
- 
- /*-----------------------------------------------------------------------------------------*/
- 
--typedef NSString * NSViewAnimationKey NS_STRING_ENUM;
-+typedef NSString * NSViewAnimationKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSViewAnimationKey NSViewAnimationTargetKey;       // NSWindow* or NSView* (required)
- APPKIT_EXTERN NSViewAnimationKey NSViewAnimationStartFrameKey;   // NSValue*(NSRect) (optional)
- APPKIT_EXTERN NSViewAnimationKey NSViewAnimationEndFrameKey;     // NSValue*(NSRect) (optional)
- APPKIT_EXTERN NSViewAnimationKey NSViewAnimationEffectKey;       // NSViewAnimationEffectName (optional)
- 
--typedef NSString * NSViewAnimationEffectName NS_STRING_ENUM;
-+typedef NSString * NSViewAnimationEffectName NS_TYPED_ENUM;
- APPKIT_EXTERN NSViewAnimationEffectName NSViewAnimationFadeInEffect;
- APPKIT_EXTERN NSViewAnimationEffectName NSViewAnimationFadeOutEffect;
- 
- @interface NSViewAnimation : NSAnimation {
-   @private
-
-@@ -150,7 +150,7 @@
- 
- @end
- 
--typedef NSString * NSAnimatablePropertyKey NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSAnimatablePropertyKey NS_SWIFT_BRIDGED_TYPEDEF;
- 
- @protocol NSAnimatablePropertyContainer
- 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h	2018-03-14 21:27:51.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAnimationContext.h	2018-05-28 18:39:29.000000000 -0700
@@ -580,59 +428,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 +static const NSBoxType NSBoxOldStyle NS_DEPRECATED_MAC(10_0, API_TO_BE_DEPRECATED, "NSBoxOldStyle is discouraged in modern application design. It should be replaced with either NSBoxPrimary or NSBoxCustom.") = (NSBoxType)3;
  
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBrowser.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBrowser.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBrowser.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBrowser.h	2018-05-28 18:39:29.000000000 -0700
-@@ -16,41 +16,12 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSBrowserColumnsAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSBrowserColumnsAutosaveName NS_SWIFT_BRIDGED_TYPEDEF;
- 
- @class NSMatrix, NSScroller, NSIndexSet;
- @protocol NSBrowserDelegate;
- 
- typedef struct __Brflags {
--#ifdef __BIG_ENDIAN__
--    unsigned int        allowsMultipleSelection:1;
--    unsigned int        allowsBranchSelection:1;
--    unsigned int        reuseColumns:1;
--    unsigned int        isTitled:1;
--    unsigned int        titleFromPrevious:1;
--    unsigned int        separateColumns:1;
--    unsigned int        delegateImplementsWillDisplayCell:1;
--    unsigned int        delegateSetsTitles:1;
--    unsigned int        delegateSelectsCellsByString:1;
--    unsigned int        delegateDoesNotCreateRowsInMatrix:1;
--    unsigned int        delegateValidatesColumns:1;
--    unsigned int        acceptArrowKeys:1;
--    unsigned int        dontDrawTitles:1;
--    unsigned int        sendActionOnArrowKeys:1;
--    unsigned int        prohibitEmptySel:1;
--    unsigned int        hasHorizontalScroller:1;
--    unsigned int        time:1;
--    unsigned int        allowsIncrementalSearching:1;
--    unsigned int        delegateSelectsCellsByRow:1;
--    unsigned int        disableCompositing:6;
--    unsigned int        refusesFirstResponder:1;
--    unsigned int	acceptsFirstMouse:1;
--    unsigned int	actionNeedsToBeSent:1;
--    unsigned int        usesSmallSizeTitleFont:1;
--    unsigned int	usesSmallScrollers:1;
--    unsigned int	prefersAllColumnUserResizing:1;
--    unsigned int        firstVisibleCalculationDisabled:1;
--#else
-     unsigned int        firstVisibleCalculationDisabled:1;
-     unsigned int 	prefersAllColumnUserResizing:1;
-     unsigned int	usesSmallScrollers:1;
-@@ -78,7 +49,6 @@
-     unsigned int        reuseColumns:1;
-     unsigned int        allowsBranchSelection:1;
-     unsigned int        allowsMultipleSelection:1;
--#endif
- } _Brflags;
- 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButton.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButton.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButton.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButton.h	2018-05-28 18:39:29.000000000 -0700
@@ -954,35 +749,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 +
  NS_ASSUME_NONNULL_END
 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewLayout.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewLayout.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewLayout.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewLayout.h	2018-05-28 18:39:29.000000000 -0700
-@@ -25,7 +25,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSCollectionViewDecorationElementKind NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSCollectionViewDecorationElementKind NS_SWIFT_BRIDGED_TYPEDEF;
- 
- /* The elementKind that NSCollectionView uses to identify an inter-item gap, when the proposedDropOperation is NSCollectionViewDropBefore.  A client can customize the default look of the inter-item gap drop target indicator by registering a supplementary view nib or class for this elementKind.  If your -collectionView:validateDrop:proposedIndexPath:dropOperation: method disallows NSCollectionViewDropBefore operations, the CollectionView won't show this indicator.
- */
-
-
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewTransitionLayout.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewTransitionLayout.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewTransitionLayout.h	2018-03-14 21:27:51.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewTransitionLayout.h	2018-05-28 18:39:29.000000000 -0700
-@@ -9,32 +9,32 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSCollectionViewTransitionLayoutAnimatedKey NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSCollectionViewTransitionLayoutAnimatedKey NS_SWIFT_BRIDGED_TYPEDEF;
- 
- NS_CLASS_AVAILABLE_MAC(10_11)
- @interface NSCollectionViewTransitionLayout : NSCollectionViewLayout
- #ifndef __OBJC2__
- {
- @private
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColor.h	2018-05-28 18:39:29.000000000 -0700
@@ -1215,19 +981,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorList.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorList.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorList.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorList.h	2018-05-28 18:39:29.000000000 -0700
-@@ -20,19 +20,19 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSColorListName NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSColorName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSColorListName NS_SWIFT_BRIDGED_TYPEDEF;
-+typedef NSString * NSColorName NS_SWIFT_BRIDGED_TYPEDEF;
-
-@@ -99,7 +99,7 @@
-  
-    Use of the unkeyed archive format (and hence this API) is discouraged since it cannot represent some colors (including custom colorspace based ones) without loss. Use writeToURL:error: instead.
- */
 -- (BOOL)writeToFile:(nullable NSString *)path;	
 +- (BOOL)writeToFile:(nullable NSString *)path NS_DEPRECATED_MAC(10_0, 10_14, "Use -writeToURL:error: instead");
  
@@ -1793,77 +1546,11 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  
  // NSPressureBehavior - The pressure gesture behavior that describes how a pressure gesture behaves and progresses
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontCollection.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontCollection.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontCollection.h	2018-03-14 21:27:51.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontCollection.h	2018-05-28 18:39:30.000000000 -0700
-@@ -35,7 +35,7 @@
- /*
-  Matching options
-  */
--typedef NSString * NSFontCollectionMatchingOptionKey NS_STRING_ENUM;
-+typedef NSString * NSFontCollectionMatchingOptionKey NS_TYPED_ENUM;
- // NSNumber BOOL specifying whether disabled fonts should be included in the list of matching descriptors (YES) or not (NO). When unspecified, CoreText assumes NO. This option is intended only for font management applications. This option will make descriptor matching slower.
- APPKIT_EXTERN NSFontCollectionMatchingOptionKey const NSFontCollectionIncludeDisabledFontsOption NS_AVAILABLE_MAC(10_7);
- 
-@@ -46,7 +46,7 @@
- APPKIT_EXTERN NSFontCollectionMatchingOptionKey const NSFontCollectionDisallowAutoActivationOption NS_AVAILABLE_MAC(10_7);
- 
- 
--typedef NSString * NSFontCollectionName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSFontCollectionName NS_TYPED_EXTENSIBLE_ENUM;
- 
- /*
-  NSFontCollection - immutable font list
-@@ -160,14 +160,14 @@
- APPKIT_EXTERN NSNotificationName const NSFontCollectionDidChangeNotification NS_AVAILABLE_MAC(10_7);
- 
- // Notification user info dictionary keys
--typedef NSString * NSFontCollectionUserInfoKey NS_STRING_ENUM;
-+typedef NSString * NSFontCollectionUserInfoKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSFontCollectionUserInfoKey const NSFontCollectionActionKey NS_AVAILABLE_MAC(10_7);			// NSString: action taken
- APPKIT_EXTERN NSFontCollectionUserInfoKey const NSFontCollectionNameKey NS_AVAILABLE_MAC(10_7);			// NSString: current name of affected collection
- APPKIT_EXTERN NSFontCollectionUserInfoKey const NSFontCollectionOldNameKey NS_AVAILABLE_MAC(10_7);		// NSString: for NSFontCollectionWasRenamed, previous name of affected collection
- APPKIT_EXTERN NSFontCollectionUserInfoKey const NSFontCollectionVisibilityKey NS_AVAILABLE_MAC(10_7);		// NSNumber: visibility of affected collection
- 
- // Values for NSFontCollectionAction
--typedef NSString * NSFontCollectionActionTypeKey NS_STRING_ENUM;
-+typedef NSString * NSFontCollectionActionTypeKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSFontCollectionActionTypeKey const NSFontCollectionWasShown NS_AVAILABLE_MAC(10_7);
- APPKIT_EXTERN NSFontCollectionActionTypeKey const NSFontCollectionWasHidden NS_AVAILABLE_MAC(10_7);
- APPKIT_EXTERN NSFontCollectionActionTypeKey const NSFontCollectionWasRenamed NS_AVAILABLE_MAC(10_7);
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h	2018-05-28 18:39:30.000000000 -0700
-@@ -46,20 +46,20 @@
- 
- @class NSAffineTransform;
- 
--typedef NSString * NSFontDescriptorAttributeName NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSFontDescriptorTraitKey NS_STRING_ENUM;
--typedef NSString * NSFontDescriptorVariationKey NS_STRING_ENUM;
--typedef NSString * NSFontDescriptorFeatureKey NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSFontDescriptorAttributeName NS_TYPED_EXTENSIBLE_ENUM;
-+typedef NSString * NSFontDescriptorTraitKey NS_TYPED_ENUM;
-+typedef NSString * NSFontDescriptorVariationKey NS_TYPED_ENUM;
-+typedef NSString * NSFontDescriptorFeatureKey NS_TYPED_EXTENSIBLE_ENUM;
- typedef CGFloat NSFontWeight NS_TYPED_EXTENSIBLE_ENUM;
- 
+
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontManager.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontManager.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontManager.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontManager.h	2018-05-28 18:39:30.000000000 -0700
 @@ -9,6 +9,8 @@
- #import <Foundation/NSArray.h>
- #import <Foundation/NSDictionary.h>
- #import <Foundation/NSGeometry.h>
-+#import <AppKit/AppKitDefines.h>
-+#import <AppKit/NSMenu.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-@@ -56,32 +58,32 @@
- };
- 
- NS_AUTOMATED_REFCOUNT_WEAK_UNAVAILABLE
 -@interface NSFontManager : NSObject
 +@interface NSFontManager : NSObject <NSMenuItemValidation>
 
@@ -1968,24 +1655,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
      NSBackingStoreBuffered = 2,
  };
  
-@@ -130,7 +130,7 @@
- } NS_ENUM_AVAILABLE_MAC(10_5);
- 
- 
--typedef NSString * NSColorSpaceName NS_STRING_ENUM;
-+typedef NSString * NSColorSpaceName NS_TYPED_ENUM;
- /* Predefined colorspace names.
- */
- APPKIT_EXTERN NSColorSpaceName NSCalibratedWhiteColorSpace;	/* 1.0 == white */
-@@ -185,7 +185,7 @@
- 
- /* Keys for deviceDescription dictionaries.
- */
--typedef NSString * NSDeviceDescriptionKey NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSDeviceDescriptionKey NS_TYPED_EXTENSIBLE_ENUM;
- APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceResolution;		/* NSValue containing NSSize, basically dpi */
- APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceColorSpaceName;	/* NSString */
- APPKIT_EXTERN NSDeviceDescriptionKey NSDeviceBitsPerSample;		/* NSValue containing int */
 @@ -214,14 +214,14 @@
  APPKIT_EXTERN void NSDrawWhiteBezel(NSRect rect, NSRect clipRect);
  APPKIT_EXTERN void NSDrawButton(NSRect rect, NSRect clipRect);
@@ -2041,21 +1710,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphicsContext.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphicsContext.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphicsContext.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSGraphicsContext.h	2018-05-28 18:39:30.000000000 -0700
-@@ -20,12 +20,12 @@
- @class NSBitmapImageRep;
- 
- /* Attributes that can be passed to graphicsContextWithAttributes: method */
--typedef NSString * NSGraphicsContextAttributeKey NS_STRING_ENUM;
-+typedef NSString * NSGraphicsContextAttributeKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSGraphicsContextAttributeKey NSGraphicsContextDestinationAttributeName; // Can be an instance of NSWindow, NSMutableData, NSBitmapImageRep, or NSURL.
- APPKIT_EXTERN NSGraphicsContextAttributeKey NSGraphicsContextRepresentationFormatAttributeName; // Specifies destination file format. Used only for NSMutableData or NSURL destinations
- 
- // Supported file format
--typedef NSString * NSGraphicsContextRepresentationFormatName NS_STRING_ENUM;
-+typedef NSString * NSGraphicsContextRepresentationFormatName NS_TYPED_ENUM;
- APPKIT_EXTERN NSGraphicsContextRepresentationFormatName NSGraphicsContextPSFormat;
- APPKIT_EXTERN NSGraphicsContextRepresentationFormatName NSGraphicsContextPDFFormat;
- 
+
 @@ -102,16 +102,13 @@
  
  @interface NSGraphicsContext (NSGraphicsContextDeprecated)
@@ -2077,36 +1732,10 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  @end
  
 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHelpManager.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHelpManager.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHelpManager.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSHelpManager.h	2018-05-28 18:39:30.000000000 -0700
-@@ -16,20 +16,20 @@
- 
- @class NSAttributedString, NSWindow;
- 
--typedef NSString * NSHelpBookName NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSHelpAnchorName NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSHelpManagerContextHelpKey NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSHelpBookName NS_SWIFT_BRIDGED_TYPEDEF;
-+typedef NSString * NSHelpAnchorName NS_SWIFT_BRIDGED_TYPEDEF;
-+typedef NSString * NSHelpManagerContextHelpKey NS_SWIFT_BRIDGED_TYPEDEF;
-
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2018-05-28 18:39:30.000000000 -0700
 @@ -21,7 +21,7 @@
- @class NSColor, NSImageRep, NSGraphicsContext, NSURL;
- @protocol NSImageDelegate;
- 
--typedef NSString * NSImageName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSImageName NS_SWIFT_BRIDGED_TYPEDEF;
- 
- APPKIT_EXTERN NSImageHintKey const NSImageHintCTM NS_AVAILABLE_MAC(10_6); // value is NSAffineTransform
- APPKIT_EXTERN NSImageHintKey const NSImageHintInterpolation NS_AVAILABLE_MAC(10_6); // value is NSNumber with NSImageInterpolation enum value
-@@ -50,11 +50,11 @@
- 
- @class _NSImageAuxiliary;
- 
 -@interface NSImage : NSObject <NSCopying, NSCoding, NSSecureCoding, NSPasteboardReading, NSPasteboardWriting>
 +@interface NSImage : NSObject <NSCopying, NSSecureCoding, NSPasteboardReading, NSPasteboardWriting>
 
@@ -2119,37 +1748,11 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  @property NSSize size;
  - (BOOL)setName:(nullable NSImageName)string;
-@@ -173,7 +173,7 @@
- - (BOOL)isTemplate NS_AVAILABLE_MAC(10_5);
- - (void)setTemplate:(BOOL)isTemplate NS_AVAILABLE_MAC(10_5);
- #else
--@property (getter = isTemplate) BOOL template;
-+@property (getter=isTemplate) BOOL template NS_AVAILABLE_MAC(10_5);
- #endif
- 
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageRep.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageRep.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageRep.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageRep.h	2018-05-28 18:39:30.000000000 -0700
-@@ -21,7 +21,7 @@
- 
- @class NSPasteboard, NSGraphicsContext, NSURL;
- 
--typedef NSString * NSImageHintKey NS_STRING_ENUM;
-+typedef NSString * NSImageHintKey NS_TYPED_ENUM;
- 
- /* NSImageRepMatchesDevice indicates the value is variable, depending on the output device. It can be passed in (or received back) as the value of bitsPerSample, pixelsWide, and pixelsHigh.
- */
+
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h	2018-05-28 18:39:30.000000000 -0700
 @@ -7,24 +7,27 @@
- 
- #import <AppKit/NSControl.h>
- #import <AppKit/NSImageCell.h>
-+#import <AppKit/NSMenu.h>
- 
- NS_ASSUME_NONNULL_BEGIN
  
 -@interface NSImageView : NSControl <NSAccessibilityImage> {
 +@interface NSImageView : NSControl <NSAccessibilityImage, NSMenuItemValidation> {
@@ -2172,24 +1775,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSKeyValueBinding.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSKeyValueBinding.h	2018-05-28 18:39:30.000000000 -0700
 @@ -21,11 +21,11 @@
- 
- APPKIT_EXTERN BOOL NSIsControllerMarker(__nullable id object);
- 
--typedef NSString * NSBindingName NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSBindingOption NS_STRING_ENUM;
-+typedef NSString * NSBindingName NS_TYPED_EXTENSIBLE_ENUM;
-+typedef NSString * NSBindingOption NS_TYPED_ENUM;
- 
- // keys for the returned dictionary of -infoForBinding:
--typedef NSString * NSBindingInfoKey NS_STRING_ENUM;
-+typedef NSString * NSBindingInfoKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSBindingInfoKey NSObservedObjectKey;
- APPKIT_EXTERN NSBindingInfoKey NSObservedKeyPathKey;
- APPKIT_EXTERN NSBindingInfoKey NSOptionsKey;
-@@ -66,16 +66,8 @@
- 
- @end
- 
+
 -// methods implemented by controllers, CoreData's managed object contexts (and potentially documents)
 -@interface NSObject (NSEditorRegistration)
 -
@@ -2234,29 +1820,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h	2018-03-14 21:27:51.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutConstraint.h	2018-05-28 18:39:30.000000000 -0700
-@@ -73,25 +73,6 @@
-     NSLayoutConstraintOrientationVertical = 1
- };
- 
--#ifndef NSEDGEINSETS_DEFINED
--typedef struct {
--    CGFloat top; 
--    CGFloat left; 
--    CGFloat bottom;
--    CGFloat right;
--} NSEdgeInsets;
--
--NS_INLINE NSEdgeInsets NSEdgeInsetsMake(CGFloat top, CGFloat left, CGFloat bottom, CGFloat right) {
--    NSEdgeInsets e;
--    e.top = top;
--    e.left = left;
--    e.bottom = bottom;
--    e.right = right;
--    return e;
--}
--
--#endif
--
+
  /* Where AppKit's use of priority levels interacts with the user's use, we must define the priority levels involved.  Note that most of the time there is no interaction.  The use of priority levels is likely to be local to one sub-area of the window that is under the control of one author.  
   */
  typedef float NSLayoutPriority NS_TYPED_EXTENSIBLE_ENUM NS_AVAILABLE_MAC(10_7);
@@ -2269,27 +1833,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  APPKIT_EXTERN const CGFloat NSViewNoIntrinsicMetric NS_AVAILABLE_MAC(10_11); // -1
  
  @property (readonly) NSSize intrinsicContentSize NS_AVAILABLE_MAC(10_7);
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h	2018-05-28 18:39:30.000000000 -0700
-@@ -33,14 +33,14 @@
-     NSTextLayoutOrientationVertical = 1, // Lines rendered vertically, grow right to left
- } NS_ENUM_AVAILABLE(10_7, 7_0);
- 
--typedef NS_ENUM(NSInteger, NSGlyphProperty) {
-+typedef NS_OPTIONS(NSInteger, NSGlyphProperty) {
-     NSGlyphPropertyNull = (1 << 0), // null glyph ignored for layout and display
-     NSGlyphPropertyControlCharacter = (1 << 1), // control character such as tab, attachment, etc that has special behavior associated with
-     NSGlyphPropertyElastic = (1 << 2), // glyphs with elastic glyph width behavior such as white spaces
-     NSGlyphPropertyNonBaseCharacter = (1 << 3) // glyphs with combining properties. typically characters in Unicode Mn class.
- } NS_ENUM_AVAILABLE(10_11, 7_0);
- 
--typedef NS_ENUM(NSInteger, NSControlCharacterAction) {
-+typedef NS_OPTIONS(NSInteger, NSControlCharacterAction) {
-     NSControlCharacterActionZeroAdvancement = (1 << 0), // glyphs with this action are filtered out from layout (notShownAttribute == YES)
-     NSControlCharacterActionWhitespace = (1 << 1), // the width for glyphs with this action are determined by -layoutManager:boundingBoxForControlGlyphAtIndex:forTextContainer:proposedLineFragment:glyphPosition:characterIndex: if the method is implemented; otherwise, same as NSControlCharacterZeroAdvancementAction
-     NSControlCharacterActionHorizontalTab = (1 << 2), // Treated as tab character
-
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicatorCell.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicatorCell.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicatorCell.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLevelIndicatorCell.h	2018-05-28 18:39:30.000000000 -0700
@@ -2313,50 +1856,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMatrix.h	2018-05-28 18:39:30.000000000 -0700
 @@ -24,37 +24,6 @@
- };
- 
- typedef struct __MFlags {
--#ifdef __BIG_ENDIAN__
--    unsigned int	highlightMode:1;
--    unsigned int	radioMode:1;
--    unsigned int	listMode:1;
--    unsigned int	allowEmptySel:1;
--    unsigned int	autoscroll:1;
--    unsigned int	selectionByRect:1;
--    unsigned int	drawsCellBackground:1;
--    unsigned int	drawsBackground:1;
--    unsigned int	autosizeCells:1;
--    unsigned int	drawingAncestor:1;
--    unsigned int	tabKeyTraversesCells:1;
--    unsigned int	tabKeyTraversesCellsExplicitlySet:1;
--    unsigned int	allowsIncrementalSearching:1;
--    unsigned int	currentlySelectingCell:1;
--    unsigned int	onlySetKeyCell:1;
--    unsigned int	changingSelectionWithKeyboard:1;
--    unsigned int	dontScroll:1;
--    unsigned int	refusesFirstResponder:1;
--    unsigned int	useSimpleTrackingMode:1;
--    unsigned int	checkForSimpleTrackingMode:1;
--    unsigned int	reservedMatrix2:3;
--    unsigned int	tmpAllowNonVisibleCellsToBecomeFirstResponder:1;
--    unsigned int	reservedMatrix3:1;
--    unsigned int	browserOptimizationsEnabled:1;
--    unsigned int	drawingContextMenuHighlight:1;
--    unsigned int	drawingContextMenuHighlightOnAllSelectedRows:1;
--    unsigned int	autorecalculatesCellSize:1;
--    unsigned int	cellSizeNeedsAutorecalc:1;
--    unsigned int	reservedMatrix:2;
--#else
-     unsigned int	reservedMatrix:2;
-     unsigned int	cellSizeNeedsAutorecalc:1;
-     unsigned int	autorecalculatesCellSize:1;
-@@ -84,34 +53,33 @@
-     unsigned int	listMode:1;
-     unsigned int	radioMode:1;
-     unsigned int	highlightMode:1;
--#endif
- } _MFlags;
- 
  /*
      NSMatrix is deprecated and will be unsupported in future releases.  For radio button grouping, sibling radio buttons that share the same action will operate in an exclusive mode.
   */
@@ -2408,15 +1907,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovieView.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSMovieView.h	2018-05-28 18:39:30.000000000 -0700
 @@ -8,6 +8,7 @@
- #if !__LP64__
- 
- #import <AppKit/NSView.h>
-+#import <AppKit/NSMenu.h>
- #import <AppKit/NSUserInterfaceValidation.h>
- 
- @class NSMovie;
-@@ -29,18 +30,18 @@
- } _MVFlags;
  
  NS_DEPRECATED_MAC(10_0, 10_5, "Use QTMovieView instead")
 -@interface NSMovieView : NSView <NSUserInterfaceValidations>
@@ -2425,13 +1915,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNib.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNib.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNib.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSNib.h	2018-05-28 18:39:30.000000000 -0700
-@@ -19,24 +19,24 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSNibName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSNibName NS_SWIFT_BRIDGED_TYPEDEF;
- 
+
 @@ -64,13 +64,13 @@
  @end
  
@@ -2552,18 +2036,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  */
  - (void)outlineView:(NSOutlineView *)outlineView willDisplayOutlineCell:(id)cell forTableColumn:(nullable NSTableColumn *)tableColumn item:(id)item;
  
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageController.h	2018-05-28 18:39:30.000000000 -0700
-@@ -16,7 +16,7 @@
- @class NSMutableDictionary, NSView;
- @protocol NSPageControllerDelegate;
- 
--typedef NSString * NSPageControllerObjectIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSPageControllerObjectIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
- 
- typedef NS_ENUM(NSInteger, NSPageControllerTransitionStyle) {
-     NSPageControllerTransitionStyleStackHistory, // Pages are stacked on top of each other. Pages animate out to the right to reveal the previous page. Next pages animate in from the right. (See Safari as an example)
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageLayout.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageLayout.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageLayout.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPageLayout.h	2018-05-28 18:39:30.000000000 -0700
@@ -2682,36 +2154,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPasteboard.h	2018-05-28 18:39:30.000000000 -0700
-@@ -19,7 +19,7 @@
- @protocol NSPasteboardWriting;
- /* Standard Pasteboard Types */
- 
--typedef NSString * NSPasteboardType NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSPasteboardType NS_TYPED_EXTENSIBLE_ENUM;
- APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeString	 		NS_AVAILABLE_MAC(10_6); // Replaces NSStringPboardType
- APPKIT_EXTERN NSPasteboardType const NSPasteboardTypePDF			NS_AVAILABLE_MAC(10_6); // Replaces NSPDFPboardType
- APPKIT_EXTERN NSPasteboardType const NSPasteboardTypeTIFF	 		NS_AVAILABLE_MAC(10_6); // Replaces NSTIFFPboardType
-@@ -40,7 +40,7 @@
- 
- /* Standard Pasteboard Names */
- 
--typedef NSString * NSPasteboardName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSPasteboardName NS_TYPED_EXTENSIBLE_ENUM;
- APPKIT_EXTERN NSPasteboardName NSPasteboardNameGeneral NS_AVAILABLE_MAC(10_13);
- APPKIT_EXTERN NSPasteboardName NSPasteboardNameFont NS_AVAILABLE_MAC(10_13);
- APPKIT_EXTERN NSPasteboardName NSPasteboardNameRuler NS_AVAILABLE_MAC(10_13);
-@@ -57,7 +57,7 @@
- /* Pasteboard Reading Options
-  These options can be used for both the -readObjectsForClasses:options: and -canReadObjectForClasses:options: methods, unless otherwise specified.  The currently available options allow for customization of how NSURLs are read from the pasteboard.
-  */
--typedef NSString * NSPasteboardReadingOptionKey NS_STRING_ENUM;
-+typedef NSString * NSPasteboardReadingOptionKey NS_TYPED_ENUM;
- /* Option for reading NSURLs to restrict the results to file URLs only.  The value for this key is an NSNumber with a boolean value.
-  */
- APPKIT_EXTERN NSPasteboardReadingOptionKey const NSPasteboardURLReadingFileURLsOnlyKey NS_AVAILABLE_MAC(10_6);
-@@ -177,6 +177,12 @@
- @end
- 
  
 +@protocol NSPasteboardTypeOwner <NSObject>
 +- (void)pasteboard:(NSPasteboard *)sender provideDataForType:(NSPasteboardType)type;
@@ -2801,26 +2243,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h	2018-03-14 21:27:51.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathCell.h	2018-05-28 18:39:30.000000000 -0700
 @@ -7,14 +7,14 @@
- 
- #import <Foundation/NSObject.h>
- #import <Foundation/NSArray.h>
--
--
- #import <AppKit/NSActionCell.h>
-+#import <AppKit/NSSavePanel.h>
-+#import <AppKit/NSMenu.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NSString, NSImage, NSAnimation, NSPathComponentCell, NSURL, NSPopUpButtonCell, NSNotification, NSOpenPanel;
--@protocol NSPathCellDelegate, NSOpenSavePanelDelegate;
-+@protocol NSPathCellDelegate;
- 
- /* 
-     NSPathCell
-@@ -50,25 +50,25 @@
- 
- 
+
  NS_CLASS_AVAILABLE(10_5, NA)
 -@interface NSPathCell : NSActionCell <NSOpenSavePanelDelegate> {
 +@interface NSPathCell : NSActionCell <NSMenuItemValidation, NSOpenSavePanelDelegate> {
@@ -2846,18 +2269,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  @end
  
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopover.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopover.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopover.h	2018-03-14 21:27:51.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPopover.h	2018-05-28 18:39:30.000000000 -0700
-@@ -199,7 +200,7 @@
- APPKIT_EXTERN NSString * const NSPopoverCloseReasonKey NS_AVAILABLE_MAC(10_7);
- 
- /* Possible values for NSPopoverCloseReasonKey */
--typedef NSString * NSPopoverCloseReasonValue NS_STRING_ENUM;
-+typedef NSString * NSPopoverCloseReasonValue NS_TYPED_ENUM;
- /* the popover is being closed in a standard way */
- APPKIT_EXTERN NSPopoverCloseReasonValue const NSPopoverCloseReasonStandard NS_AVAILABLE_MAC(10_7);
- /* The popover has been closed because it is being detached to a window */
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintInfo.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintInfo.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintInfo.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintInfo.h	2018-05-28 18:39:30.000000000 -0700
@@ -2887,23 +2298,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 -APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintVerticalPagination; // an NSNumber containing NSAutoPagination, NSFitPagination, or NSClipPagination
 +APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintHorizontalPagination; // an NSNumber containing NSPrintingPaginationModeAutomatic, NSPrintingPaginationModeFit, or NSPrintingPaginationModeClip
 +APPKIT_EXTERN NSPrintInfoAttributeKey const NSPrintVerticalPagination; // an NSNumber containing NSPrintingPaginationModeAutomatic, NSPrintingPaginationModeFit, or NSPrintingPaginationModeClip
- 
- /* Keys for print job attributes that are recognized by NSPrintInfo.
- */
-@@ -79,19 +79,19 @@
- 
- /* Valid values for the NSPrintJobDisposition attribute.
-  */
--typedef NSString * NSPrintJobDispositionValue NS_STRING_ENUM;
-+typedef NSString * NSPrintJobDispositionValue NS_TYPED_ENUM;
- APPKIT_EXTERN NSPrintJobDispositionValue const NSPrintSpoolJob;
- APPKIT_EXTERN NSPrintJobDispositionValue const NSPrintPreviewJob;
- APPKIT_EXTERN NSPrintJobDispositionValue const NSPrintSaveJob;
- APPKIT_EXTERN NSPrintJobDispositionValue const NSPrintCancelJob;
- 
- 
--typedef NSString *NSPrintInfoSettingKey NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString *NSPrintInfoSettingKey NS_SWIFT_BRIDGED_TYPEDEF;
  
 @@ -184,33 +184,31 @@
  
@@ -2985,25 +2379,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintPanel.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintPanel.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintPanel.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrintPanel.h	2018-05-28 18:39:30.000000000 -0700
-@@ -44,14 +44,14 @@
- 
- /* Valid values for passing into -[NSPrintPanel setJobStyleHint:].
- */
--typedef NSString * NSPrintPanelJobStyleHint NS_STRING_ENUM;
-+typedef NSString * NSPrintPanelJobStyleHint NS_TYPED_ENUM;
- APPKIT_EXTERN NSPrintPanelJobStyleHint const NSPrintPhotoJobStyleHint;
- APPKIT_EXTERN NSPrintPanelJobStyleHint const NSPrintAllPresetsJobStyleHint NS_AVAILABLE_MAC(10_6);
- APPKIT_EXTERN NSPrintPanelJobStyleHint const NSPrintNoPresetsJobStyleHint NS_AVAILABLE_MAC(10_6);
- 
- /* The keys of the entries that must be in the dictionaries returned by NSPrintPanelAccessorizing's -localizedSummaryItems method.
- */
--typedef NSString * NSPrintPanelAccessorySummaryKey NS_STRING_ENUM;
-+typedef NSString * NSPrintPanelAccessorySummaryKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSPrintPanelAccessorySummaryKey const NSPrintPanelAccessorySummaryItemNameKey NS_AVAILABLE_MAC(10_5);
- APPKIT_EXTERN NSPrintPanelAccessorySummaryKey const NSPrintPanelAccessorySummaryItemDescriptionKey NS_AVAILABLE_MAC(10_5);
- 
-@@ -143,13 +141,9 @@
- 
  @interface NSPrintPanel(NSDeprecated)
  
 -/* Methods that were deprecated in Mac OS 10.5. -setAccessoryView: replaces all of the accessory controllers that have been added so far by -addAccessoryController:. -accessoryView merely returns the view of the first accessory controller, or nil.
@@ -3021,19 +2396,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPrinter.h	2018-05-28 18:39:30.000000000 -0700
-@@ -23,21 +23,19 @@
-     NSPrinterTableError = 2
- };
- 
--typedef NSString * NSPrinterTypeName NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSPrinterPaperName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSPrinterTypeName NS_TYPED_EXTENSIBLE_ENUM;
-+typedef NSString * NSPrinterPaperName NS_TYPED_EXTENSIBLE_ENUM;
- 
-@@ -82,11 +80,11 @@
- @interface NSPrinter(NSDeprecated)
- 
- 
+
 -/* Deprecated in OS X 10.9. PMPrinter API should be used instead. Return the status of the named table in the printer's PostScript Printer Description (PPD) if the PPD is available. NSPrinterTableNotFound is returned for every table name if no PPD is available.
 +/* PMPrinter API should be used instead. Return the status of the named table in the printer's PostScript Printer Description (PPD) if the PPD is available. NSPrinterTableNotFound is returned for every table name if no PPD is available.
   */
@@ -3139,91 +2502,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 -- (BOOL)performMnemonic:(NSString *)string NS_DEPRECATED_MAC(10_0, 10_8);
 +- (BOOL)performMnemonic:(NSString *)string NS_DEPRECATED_MAC(10_0, 10_8, "This has always returned NO and had no effect on macOS");
  
- @end
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRuleEditor.h	2018-05-28 18:39:30.000000000 -0700
-@@ -42,7 +42,7 @@
- @protocol NSRuleEditorDelegate;
- 
- /* The following strings are to be used as keys to the dictionary returned from the optional method ruleEditor: predicatePartsForCriterion: withDisplayValue: inRow: .  In order to construct a valid predicate, the union of the dictionaries for each item in the row must contain the required parts as described below: */
--typedef NSString * NSRuleEditorPredicatePartKey NS_STRING_ENUM;
-+typedef NSString * NSRuleEditorPredicatePartKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateLeftExpression; /* The value of this key should be an NSExpression representing the left expression in the predicate; this value is required for a non-nil comparison predicate */
- APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateRightExpression; /* The value of this key should be an NSExpression representing the right expression in the predicate; this value is required for a non-nil comparison predicate */
- APPKIT_EXTERN NSRuleEditorPredicatePartKey const NSRuleEditorPredicateComparisonModifier; /* NSNumber representing the NSComparisonPredicateModifier of the predicate; this value is optional and, if not specified, NSDirectPredicateModifier is assumed */
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSRulerView.h	2018-05-28 18:39:30.000000000 -0700
-@@ -17,7 +17,7 @@
-     NSVerticalRuler
- };
- 
--typedef NSString * NSRulerViewUnitName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSRulerViewUnitName NS_TYPED_EXTENSIBLE_ENUM;
- APPKIT_EXTERN NSRulerViewUnitName const NSRulerViewUnitInches NS_AVAILABLE_MAC(10_13);
- APPKIT_EXTERN NSRulerViewUnitName const NSRulerViewUnitCentimeters NS_AVAILABLE_MAC(10_13);
- APPKIT_EXTERN NSRulerViewUnitName const NSRulerViewUnitPoints NS_AVAILABLE_MAC(10_13);
-@@ -66,12 +65,11 @@
- /**************************** Basic setup ****************************/
- 
- @property (nullable, weak) NSScrollView *scrollView;
--    // A ruler uses its scrollView to finds it's document view to see whether it should be flipped.  The set method is generally called only by the scroll view itself.  You should not have to set this.
-+    // A ruler uses its scrollView to finds its document view to see whether it should be flipped.  The set method is generally called only by the scroll view itself.  You should not have to set this.
- 
- @property NSRulerOrientation orientation;
-     // Either NSHorizontalRuler or NSVerticalRuler.  The set method is generally called by the ruler's scroll view.  You should not have to set this.
- 
--
- /**************************** Ruler geometry ****************************/
- 
- @property (readonly) CGFloat baselineLocation;
-@@ -81,7 +79,7 @@
-     // The required height for a horizontal ruler or the required width for a vertical ruler.  Used by the scrollview when tiling.  The value is based on the sizes of the various areas of the ruler, some of which can be set below.
- 
- @property CGFloat ruleThickness;
--    // The rule size is the height of the area used to draw the ruler hash-marks in a horizontal ruler or the width of that area in a vertical ruler.  This value will be interpretted in the coordinate system of the ruler's superview (like the ruler's frame).
-+    // The rule size is the height of the area used to draw the ruler hash marks in a horizontal ruler or the width of that area in a vertical ruler.  This value will be interpretted in the coordinate system of the ruler's superview (like the ruler's frame).
- 
- @property CGFloat reservedThicknessForMarkers;
-     // This indicates to the ruler how much room it should leave for objects which sit above or to the left of the rule (such as tab stops, margins, etc...).  Default is 15.0.  If you expect that no view in your document view will ever put objects on the ruler, you can set this to 0.0.  If objects are ever set on the ruler, and not enough space was reserved for them, the ruler grows itself and retiles the scroll view.
-@@ -95,7 +93,7 @@
-     // The units of the ruler start out with the user's preferred measurement.  They can be changed if desired.  The units set must be registered with the ruler factory.  By default Inches, Centimeters, Picas, and Points are supported.
- 
- @property CGFloat originOffset;
--    // How far to offset the ruler's zero hashmark (and label) from the document view's bounds origin.
-+    // How far to offset the ruler's zero hash mark (and label) from the document view's bounds origin.
- 
- /**************************** Client view setup ****************************/
- 
-@@ -113,7 +111,7 @@
-     // A rulers accessory view is drawn below or to the right of the rule.  It can contain arbitrary controls.
- 
- - (void)moveRulerlineFromLocation:(CGFloat)oldLocation toLocation:(CGFloat)newLocation;
--// This method can be used to draw temporary lines in the rule.  NSRulerMarkers use this during dragging to draw the part of the line they draw from themselves across the scroll views contents which appears in the rule area.  You can use this method to draw ticks in the ruler (for example) to show the position or extent of an object while it is being dragged in the document.  oldLocation is the last position that the line was at or -1.0 if this is the first time it is being drawn.  newLocation is where the line should be or -1.0 if you are just trying to get an old line erased. 
-+    // This method can be used to draw temporary lines in the rule.  NSRulerMarkers use this during dragging to draw the part of the line they draw from themselves across the scroll views contents which appears in the rule area.  You can use this method to draw ticks in the ruler (for example) to show the position or extent of an object while it is being dragged in the document.  oldLocation is the last position that the line was at or -1.0 if this is the first time it is being drawn.  newLocation is where the line should be or -1.0 if you are just trying to get an old line erased. 
- 
- /*********************** Drawing and hash invalidation ***********************/
- 
-@@ -121,7 +119,7 @@
-     // Forces recalculation of the hash mark dictionary next time any display is done.  You should not generally have to call this method.
- 
- - (void)drawHashMarksAndLabelsInRect:(NSRect)rect;
--    // You should never need to call this, but you might want to override it.  This method is called by -drawRect: to draw the actual hash-marks and labels on the ruler.  If you want to do custom hash-marks and labels you should first look at doing it with a delegate.  You can do whatever kind of custom hash-marks you want through delegation as long as the hash-marks and labels are evenly spaced.  But if you need to do hash-marks or labels that are not evenly spaced you will need to override this.
-+    // You should never need to call this, but you might want to override it.  This method is called by -drawRect: to draw the actual hash marks and labels on the ruler.
- 
- - (void)drawMarkersInRect:(NSRect)rect;
-     // You should never need to call this, but you might want to override it.  This method is called by -drawRect: to draw the ruler objects on the ruler.  If you want to do something different you can override this.
-@@ -166,9 +164,10 @@
- - (void)rulerView:(NSRulerView *)ruler willSetClientView:(NSView *)newClient;
-     // This is sent to the existing client before it is replaced by the new client.  The existing client can catch this to clean up any cached state it keeps while it is the client of a ruler.
- 
--// This additional mapping allows mapping between location and point for clients with rotated coordinate system (e.g. vertical text view)
- - (CGFloat)rulerView:(NSRulerView *)ruler locationForPoint:(NSPoint)point NS_AVAILABLE_MAC(10_7);
- - (NSPoint)rulerView:(NSRulerView *)ruler pointForLocation:(CGFloat)point NS_AVAILABLE_MAC(10_7);
-+    // This additional mapping allows mapping between location and point for clients with rotated coordinate system (e.g., vertical text view).
-+
  @end
  
  NS_ASSUME_NONNULL_END
@@ -3422,18 +2700,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 +@end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSearchField.h	2018-05-28 18:39:31.000000000 -0700
-@@ -10,7 +10,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSSearchFieldRecentsAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSSearchFieldRecentsAutosaveName NS_SWIFT_BRIDGED_TYPEDEF;
- 
- @class NSSearchField;
- 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSecureTextField.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSecureTextField.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSecureTextField.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSecureTextField.h	2018-05-28 18:39:31.000000000 -0700
@@ -3446,19 +2712,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  /*All instance variables are private*/
  }
  @end
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h	2018-03-14 21:27:51.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h	2018-05-28 18:39:31.000000000 -0700
-@@ -21,7 +21,7 @@
- /* NSSharing can be used to share items to different kinds of local and remote services. Items are objects which respond to the NSPasteboardWriting protocol, like NSURL, NSImage or NSString. If an NSURL is a file URL (point to a video for example), then the content of the file will be shared. If the URL is remote, then the URL itself will be shared. 
-  */
- 
--typedef NSString * NSSharingServiceName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSSharingServiceName NS_TYPED_EXTENSIBLE_ENUM;
- 
- /* built-in sharing services
-  */
-
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSlider.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSlider.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSlider.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSlider.h	2018-05-28 18:39:31.000000000 -0700
@@ -3541,120 +2794,10 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 -static const NSSliderType NSCircularSlider NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSSliderTypeCircular", 10.0, 10.12) = NSSliderTypeCircular;
 +static const NSSliderType NSLinearSlider NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSSliderTypeLinear", 10_0, 10_12) = NSSliderTypeLinear;
 +static const NSSliderType NSCircularSlider NS_DEPRECATED_WITH_REPLACEMENT_MAC("NSSliderTypeCircular", 10_0, 10_12) = NSSliderTypeCircular;
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSound.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSound.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSound.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSound.h	2018-05-28 18:39:31.000000000 -0700
-@@ -18,16 +18,16 @@
- 
- APPKIT_EXTERN NSPasteboardType const NSSoundPboardType;
- 
--typedef NSString * NSSoundName NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSSoundPlaybackDeviceIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSSoundName NS_SWIFT_BRIDGED_TYPEDEF;
-+typedef NSString * NSSoundPlaybackDeviceIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpeechSynthesizer.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpeechSynthesizer.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpeechSynthesizer.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpeechSynthesizer.h	2018-05-28 18:39:31.000000000 -0700
-@@ -16,9 +16,9 @@
- @class NSString, NSURL, NSError;
- @protocol NSSpeechSynthesizerDelegate;
- 
--typedef NSString * NSSpeechSynthesizerVoiceName NS_STRING_ENUM;
-+typedef NSString * NSSpeechSynthesizerVoiceName NS_TYPED_ENUM;
- 
--typedef NSString * NSVoiceAttributeKey NS_STRING_ENUM;
-+typedef NSString * NSVoiceAttributeKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSVoiceAttributeKey const NSVoiceName;
- APPKIT_EXTERN NSVoiceAttributeKey const NSVoiceIdentifier;
- APPKIT_EXTERN NSVoiceAttributeKey const NSVoiceAge;
-@@ -29,7 +29,7 @@
- APPKIT_EXTERN NSVoiceAttributeKey const NSVoiceIndividuallySpokenCharacters NS_AVAILABLE_MAC(10_5);
- 
- // Use with addSpeechDictionary:
--typedef NSString * NSSpeechDictionaryKey NS_STRING_ENUM;
-+typedef NSString * NSSpeechDictionaryKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSSpeechDictionaryKey const NSSpeechDictionaryLocaleIdentifier NS_AVAILABLE_MAC(10_5);  // NSString
- APPKIT_EXTERN NSSpeechDictionaryKey const NSSpeechDictionaryModificationDate NS_AVAILABLE_MAC(10_5);  // NSString
- APPKIT_EXTERN NSSpeechDictionaryKey const NSSpeechDictionaryPronunciations NS_AVAILABLE_MAC(10_5);  // NSArray
-@@ -38,13 +38,13 @@
- APPKIT_EXTERN NSSpeechDictionaryKey const NSSpeechDictionaryEntryPhonemes NS_AVAILABLE_MAC(10_5);  // NSString
- 
- // Values for NSVoiceGender voice attribute
--typedef NSString * NSVoiceGenderName NS_STRING_ENUM;
-+typedef NSString * NSVoiceGenderName NS_TYPED_ENUM;
- APPKIT_EXTERN NSVoiceGenderName const NSVoiceGenderNeuter;
- APPKIT_EXTERN NSVoiceGenderName const NSVoiceGenderMale;
- APPKIT_EXTERN NSVoiceGenderName const NSVoiceGenderFemale;
- 
- // Synthesizer Properties (including object type)
--typedef NSString * NSSpeechPropertyKey NS_STRING_ENUM;
-+typedef NSString * NSSpeechPropertyKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSSpeechPropertyKey const NSSpeechStatusProperty NS_AVAILABLE_MAC(10_5);  // NSDictionary, see keys below
- APPKIT_EXTERN NSSpeechPropertyKey const NSSpeechErrorsProperty NS_AVAILABLE_MAC(10_5);  // NSDictionary, see keys below
- APPKIT_EXTERN NSSpeechPropertyKey const NSSpeechInputModeProperty NS_AVAILABLE_MAC(10_5);  // NSString: NSSpeechModeTextProperty or NSSpeechModePhonemeProperty
-@@ -119,7 +119,7 @@
- - (void)speechSynthesizer:(NSSpeechSynthesizer *)sender didEncounterSyncMessage:(NSString *)message NS_AVAILABLE_MAC(10_5);
- @end
- 
--typedef NSString * NSSpeechMode NS_STRING_ENUM;
-+typedef NSString * NSSpeechMode NS_TYPED_ENUM;
- // Speaking Modes for NSSpeechInputModeProperty
- APPKIT_EXTERN NSSpeechMode const NSSpeechModeText NS_AVAILABLE_MAC(10_5);
- APPKIT_EXTERN NSSpeechMode const NSSpeechModePhoneme NS_AVAILABLE_MAC(10_5);
-@@ -128,14 +128,14 @@
- APPKIT_EXTERN NSSpeechMode const NSSpeechModeLiteral NS_AVAILABLE_MAC(10_5);
- 
- // Dictionary keys returned by NSSpeechStatusProperty
--typedef NSString * NSSpeechStatusKey NS_STRING_ENUM;
-+typedef NSString * NSSpeechStatusKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSSpeechStatusKey const NSSpeechStatusOutputBusy NS_AVAILABLE_MAC(10_5);  // NSNumber
- APPKIT_EXTERN NSSpeechStatusKey const NSSpeechStatusOutputPaused NS_AVAILABLE_MAC(10_5);  // NSNumber
- APPKIT_EXTERN NSSpeechStatusKey const NSSpeechStatusNumberOfCharactersLeft NS_AVAILABLE_MAC(10_5);  // NSNumber
- APPKIT_EXTERN NSSpeechStatusKey const NSSpeechStatusPhonemeCode NS_AVAILABLE_MAC(10_5);  // NSNumber
- 
- // Dictionary keys returned by NSSpeechErrorProperty
--typedef NSString * NSSpeechErrorKey NS_STRING_ENUM;
-+typedef NSString * NSSpeechErrorKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSSpeechErrorKey const NSSpeechErrorCount NS_AVAILABLE_MAC(10_5);  // NSNumber
- APPKIT_EXTERN NSSpeechErrorKey const NSSpeechErrorOldestCode NS_AVAILABLE_MAC(10_5);  // NSNumber
- APPKIT_EXTERN NSSpeechErrorKey const NSSpeechErrorOldestCharacterOffset NS_AVAILABLE_MAC(10_5);  // NSNumber
-@@ -143,12 +143,12 @@
- APPKIT_EXTERN NSSpeechErrorKey const NSSpeechErrorNewestCharacterOffset NS_AVAILABLE_MAC(10_5);  // NSNumber
- 
- // Dictionary keys returned by NSSpeechSynthesizerInfoProperty
--typedef NSString * NSSpeechSynthesizerInfoKey NS_STRING_ENUM;
-+typedef NSString * NSSpeechSynthesizerInfoKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSSpeechSynthesizerInfoKey const NSSpeechSynthesizerInfoIdentifier NS_AVAILABLE_MAC(10_5);  // NSString
- APPKIT_EXTERN NSSpeechSynthesizerInfoKey const NSSpeechSynthesizerInfoVersion NS_AVAILABLE_MAC(10_5);  // NSString
- 
- // Dictionary keys returned by NSSpeechPhonemeSymbolsProperty
--typedef NSString * NSSpeechPhonemeInfoKey NS_STRING_ENUM;
-+typedef NSString * NSSpeechPhonemeInfoKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSSpeechPhonemeInfoKey const NSSpeechPhonemeInfoOpcode NS_AVAILABLE_MAC(10_5);  // NSNumber
- APPKIT_EXTERN NSSpeechPhonemeInfoKey const NSSpeechPhonemeInfoSymbol NS_AVAILABLE_MAC(10_5);  // NSString
- APPKIT_EXTERN NSSpeechPhonemeInfoKey const NSSpeechPhonemeInfoExample NS_AVAILABLE_MAC(10_5);  // NSString
-@@ -156,7 +156,7 @@
- APPKIT_EXTERN NSSpeechPhonemeInfoKey const NSSpeechPhonemeInfoHiliteEnd NS_AVAILABLE_MAC(10_5);  // NSNumber
- 
- // Dictionary keys returned by NSSpeechCommandDelimiterProperty
--typedef NSString * NSSpeechCommandDelimiterKey NS_STRING_ENUM;
-+typedef NSString * NSSpeechCommandDelimiterKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSSpeechCommandDelimiterKey const NSSpeechCommandPrefix NS_AVAILABLE_MAC(10_5);  // NSString
- APPKIT_EXTERN NSSpeechCommandDelimiterKey const NSSpeechCommandSuffix NS_AVAILABLE_MAC(10_5);  // NSString
- 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSpellChecker.h	2018-05-28 18:39:31.000000000 -0700
-@@ -18,7 +18,7 @@
- @class NSString, NSOrthography, NSPanel, NSView, NSViewController, NSMenu;
- 
- /* Optional keys that may be used in the options dictionary with checkString:range:types:options:inSpellDocumentWithTag:orthography:wordCount:, requestCheckingOfString:range:types:options:inSpellDocumentWithTag:completionHandler:, and menuForResult:string:options:atLocation:inView:. */
--typedef NSString * NSTextCheckingOptionKey NS_STRING_ENUM;
-+typedef NSString * NSTextCheckingOptionKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingOrthographyKey        NS_AVAILABLE_MAC(10_6);  // NSOrthography indicating an orthography to be used as a starting point for orthography checking, or as the orthography if orthography checking is not enabled
- APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingQuotesKey             NS_AVAILABLE_MAC(10_6);  // NSArray containing four strings to be used with NSTextCheckingTypeQuote (opening double quote, closing double quote, opening single quote, and closing single quote in that order); if not specified, values will be taken from user's preferences
- APPKIT_EXTERN NSTextCheckingOptionKey NSTextCheckingReplacementsKey       NS_AVAILABLE_MAC(10_6);  // NSDictionary containing replacements to be used with NSTextCheckingTypeReplacement; if not specified, values will be taken from user's preferences
 @@ -231,11 +229,8 @@
  
  @interface NSSpellChecker(NSDeprecated)
@@ -3668,30 +2811,9 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  @end
  
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitView.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitView.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitView.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitView.h	2018-05-28 18:39:31.000000000 -0700
-@@ -10,7 +10,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSSplitViewAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSSplitViewAutosaveName NS_SWIFT_BRIDGED_TYPEDEF;
- 
- @class NSNotification;
- @protocol NSSplitViewDelegate;
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStatusItem.h	2018-05-28 18:39:31.000000000 -0700
-@@ -10,7 +10,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSStatusItemAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSStatusItemAutosaveName NS_SWIFT_BRIDGED_TYPEDEF;
- 
- @class NSAttributedString;
- @class NSStatusBarButton;
 @@ -76,36 +76,31 @@
  
  
@@ -3745,37 +2867,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  @end
  
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboard.h	2018-05-28 18:39:31.000000000 -0700
-@@ -6,19 +6,20 @@
- */
- 
- #import <Foundation/Foundation.h>
-+#import <AppKit/AppKitDefines.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSStoryboardName NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSStoryboardSceneIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSStoryboardName NS_SWIFT_BRIDGED_TYPEDEF;
-+typedef NSString * NSStoryboardSceneIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboardSegue.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboardSegue.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboardSegue.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStoryboardSegue.h	2018-05-28 18:39:31.000000000 -0700
-@@ -6,19 +6,20 @@
- */
- 
- #import <Foundation/Foundation.h>
-+#import <AppKit/AppKitDefines.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSStoryboardSegueIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSStoryboardSegueIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
- 
-
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabView.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabView.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabView.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTabView.h	2018-05-28 18:39:31.000000000 -0700
@@ -3801,46 +2892,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  @end
  
  //================================================================================
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableCellView.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableCellView.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableCellView.h	2018-03-14 21:27:51.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableCellView.h	2018-05-28 18:39:31.000000000 -0700
-@@ -41,7 +41,7 @@
- @property (nullable, assign) IBOutlet NSTextField *textField;
- @property (nullable, assign) IBOutlet NSImageView *imageView;
- 
--/* The backgroundStyle property is automatically set by the enclosing NSTableRowView to let this view know what its background looks like. For instance, when the -backgroundStyle is NSBackgroundStyleDark, the view should use a light text color. Upon setting, the default implementation automatically forwards calls to all subviews that implement -setBackgroundStyle: or are an NSControl (which have NSCells that respond to -setBackgroundStyle:).
-+/* The backgroundStyle property is automatically set by the enclosing NSTableRowView to let this view know what its background looks like. For instance, when the -backgroundStyle is NSBackgroundStyleEmphasized, the view should use a contrasting text color. The system label colors (labelColor, secondaryLabelColor, tertiaryLabelColor, and quaternaryLabelColor) automatically adapt when displayed with an emphasized backgroundStyle. Upon setting, the default implementation automatically forwards calls to all subviews that implement -setBackgroundStyle: or are an NSControl (which have NSCells that respond to -setBackgroundStyle:).
-  */
- @property NSBackgroundStyle backgroundStyle;
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h	2018-05-28 18:39:31.000000000 -0700
-@@ -158,39 +136,39 @@
-     NSTableRowActionEdgeTrailing, // Action buttons that appear on the trailing (or right) edge of an NSTableRowView
- } NS_ENUM_AVAILABLE_MAC(10_11);
- 
--typedef NSString * NSTableViewAutosaveName NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSTableViewAutosaveName NS_SWIFT_BRIDGED_TYPEDEF;
- 
-@@ -254,7 +232,7 @@
- @property (readonly) NSTableViewRowSizeStyle effectiveRowSizeStyle NS_AVAILABLE_MAC(10_7);
- 
- 
--/* Get and set the rowHeight. The value must be greater than 0. Calling -setRowHeight: with a non-pixel aligning (fractional) value will be forced to a pixel aligning (integral) value. For variable row height tableViews (ones that have the delegate implement -tableView:heightOfRow:), -rowHeight will be used to draw alternating rows past the last row in the tableView. The actual -rectOfRow: is equal to the -rowHeight plus the intercellSpacing.height. The default value is 17.0 for applications linked on 10.5 and higher (the height acceptable for [NSFont systemFontSize]). The default value is 16.0 for 10.4 and lower.
-+/* Get and set the rowHeight. The value must be greater than 0. Calling -setRowHeight: with a non-pixel aligning (fractional) value will be forced to a pixel aligning (integral) value. For variable row height tableViews (ones that have the delegate implement -tableView:heightOfRow:), -rowHeight will be used to draw alternating rows past the last row in the tableView. The actual -rectOfRow: is equal to the -rowHeight plus the intercellSpacing.height. The default value is 17.0 for applications linked on 10.5 and higher (the height acceptable for [NSFont systemFontSize]). The default value is 16.0 for 10.4 and lower. Group rows will follow the system defined height.
-  */
- @property CGFloat rowHeight;
- 
-@@ -703,7 +681,7 @@
- - (void)tableView:(NSTableView *)tableView didDragTableColumn:(NSTableColumn *)tableColumn;
- 
- /* Optional - Variable Row Heights
--    Implement this method to support a table with varying row heights. The height returned by this method should not include intercell spacing and must be greater than zero. Performance Considerations: For large tables in particular, you should make sure that this method is efficient. NSTableView may cache the values this method returns, but this should NOT be depended on, as all values may not be cached. To signal a row height change, call -noteHeightOfRowsWithIndexesChanged:. For a given row, the same row height should always be returned until -noteHeightOfRowsWithIndexesChanged: is called, otherwise unpredicable results will happen. NSTableView automatically invalidates its entire row height cache in -reloadData, and -noteNumberOfRowsChanged.
-+    Implement this method to support a table with varying row heights. The height returned by this method should not include intercell spacing. Returning a height of -1 will default to the rowHeight of the tableView for normal rows, and the system defined height for group rows. Performance Considerations: For large tables in particular, you should make sure that this method is efficient. NSTableView may cache the values this method returns, but this should NOT be depended on, as all values may not be cached. To signal a row height change, call -noteHeightOfRowsWithIndexesChanged:. For a given row, the same row height should always be returned until -noteHeightOfRowsWithIndexesChanged: is called, otherwise unpredicable results will happen. NSTableView automatically invalidates its entire row height cache in -reloadData, and -noteNumberOfRowsChanged.
- */
- - (CGFloat)tableView:(NSTableView *)tableView heightOfRow:(NSInteger)row;
- 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSText.h	2018-05-28 18:39:31.000000000 -0700
@@ -3872,42 +2923,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  NS_ASSUME_NONNULL_END
 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFinder.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFinder.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFinder.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextFinder.h	2018-05-28 18:39:31.000000000 -0700
-@@ -36,7 +36,7 @@
- 
- /* Values for communicating NSTextFinder search options via pasteboard. Use the NSPasteboardTypeTextFinderOptions type.
- */
--typedef NSString * NSPasteboardTypeTextFinderOptionKey NS_STRING_ENUM;
-+typedef NSString * NSPasteboardTypeTextFinderOptionKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSPasteboardTypeTextFinderOptionKey const NSTextFinderCaseInsensitiveKey NS_AVAILABLE_MAC(10_7);       // BOOL
- APPKIT_EXTERN NSPasteboardTypeTextFinderOptionKey const NSTextFinderMatchingTypeKey NS_AVAILABLE_MAC(10_7);          // NSNumber containing NSTextFinderMatchingType
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputContext.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputContext.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputContext.h	2018-03-14 21:27:51.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextInputContext.h	2018-05-28 18:39:31.000000000 -0700
-@@ -14,25 +14,25 @@
- 
- @class NSEvent;
- 
--typedef NSString * NSTextInputSourceIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSTextInputSourceIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h	2018-05-28 18:39:31.000000000 -0700
-@@ -11,7 +11,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSTextListMarkerFormat NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSTextListMarkerFormat NS_TYPED_EXTENSIBLE_ENUM;
- APPKIT_EXTERN NSTextListMarkerFormat const NSTextListMarkerBox NS_AVAILABLE_MAC(10_13);
- APPKIT_EXTERN NSTextListMarkerFormat const NSTextListMarkerCheck NS_AVAILABLE_MAC(10_13);
- APPKIT_EXTERN NSTextListMarkerFormat const NSTextListMarkerCircle NS_AVAILABLE_MAC(10_13);
-@@ -36,10 +36,10 @@
- 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h	2018-05-28 18:39:31.000000000 -0700
@@ -3959,15 +2974,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  
  @interface NSTextView (NSDeprecated)
  
-@@ -638,7 +656,7 @@
- 
- APPKIT_EXTERN NSPasteboardType NSFindPanelSearchOptionsPboardType  NS_AVAILABLE_MAC(10_5);
- 
--typedef NSString * NSPasteboardTypeFindPanelSearchOptionKey NS_STRING_ENUM;
-+typedef NSString * NSPasteboardTypeFindPanelSearchOptionKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSPasteboardTypeFindPanelSearchOptionKey NSFindPanelCaseInsensitiveSearch NS_AVAILABLE_MAC(10_5);     // BOOL
- APPKIT_EXTERN NSPasteboardTypeFindPanelSearchOptionKey NSFindPanelSubstringMatch NS_AVAILABLE_MAC(10_5);            // NSNumber containing NSFindPanelSubstringMatchType
- 
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTokenFieldCell.h	2018-05-28 18:39:31.000000000 -0700
@@ -3993,17 +2999,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbar.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbar.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbar.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbar.h	2018-05-28 18:39:31.000000000 -0700
-@@ -10,8 +10,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSToolbarIdentifier NS_EXTENSIBLE_STRING_ENUM;
--typedef NSString * NSToolbarItemIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSToolbarIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
-+typedef NSString * NSToolbarItemIdentifier NS_TYPED_EXTENSIBLE_ENUM;
- 
- @class NSToolbarItem, NSWindow, NSView;
- @protocol NSToolbarDelegate;
+
 @@ -138,6 +138,13 @@
  /* Allows you to access the current visible items (non clipped). */
  @property (nullable, readonly, copy) NSArray<__kindof NSToolbarItem *> *visibleItems;
@@ -4057,14 +3053,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h	2018-05-28 18:39:31.000000000 -0700
-@@ -7,6 +7,7 @@
- 
- #import <AppKit/NSText.h>
- #import <AppKit/NSToolbar.h>
-+#import <AppKit/NSMenu.h>
- #import <AppKit/NSUserInterfaceValidation.h>
- #import <Foundation/Foundation.h>
- 
 @@ -20,19 +21,19 @@
  static const NSToolbarItemVisibilityPriority NSToolbarItemVisibilityPriorityHigh  = 1000;
  static const NSToolbarItemVisibilityPriority NSToolbarItemVisibilityPriorityUser  = 2000;
@@ -4072,24 +3060,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 -@interface NSToolbarItem : NSObject <NSCopying, NSValidatedUserInterfaceItem> {
 +@interface NSToolbarItem : NSObject <NSCopying, NSMenuItemValidation, NSValidatedUserInterfaceItem> {
  @private
-@@ -113,10 +116,13 @@
- /* Use setView: if you want your toolbar item to use something other than the standard.  Note that, by default, many of the set/get methods will be implemented by calls forwarded to the view you set, if it responds to it.  Also, your view must be archivable (in order for the toolbar to make copies of your item to hand off to the config palette). */
- @property (nullable, strong) NSView *view;
- 
--/* Unless you have already set your own custom view, you should not call this method.  The min size should be small enough to look nice in all display modes. */
-+/*
-+ Unless you have already set your own custom view, you should not call these methods.
-+ The min size should be small enough to look nice in all display modes.
-+ If you do not set a min/max size, the view's size properties will be calculated using constraints. Apps linked before 10.14 will use the view's current size.
-+ In general, apps should rely on the automatic measurements and constraints to define min/max sizes rather than setting these properties since this will account for localizations.
-+ */
- @property NSSize minSize;
--
--/* Unless you have set your own custom view, you should not call this method. */
- @property NSSize maxSize;
- 
- /* When a toolbar does not have enough space to fit all its items, it must push some into the overflow menu.  Items with the highest visibility priority level are choosen last for the overflow menu.  The default visibilityPriority value is NSToolbarItemVisibilityPriorityStandard.  To suggest that an item always remain visible, give it a value greater than NSToolbarItemVisibilityPriorityStandard, but less than NSToolbarItemVisibilityPriorityUser.   In 10.7, users can no longer modify the toolbar item visibility priority. */
-@@ -142,13 +148,17 @@
+@ -142,13 +148,17 @@
  @end
  
  
@@ -4111,40 +3082,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 
  diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouch.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouch.h
 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBar.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBar.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBar.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBar.h	2018-05-28 18:39:31.000000000 -0700
-@@ -11,35 +11,35 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSTouchBarCustomizationIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSTouchBarCustomizationIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBarItem.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBarItem.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBarItem.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBarItem.h	2018-05-28 18:39:31.000000000 -0700
-@@ -9,7 +9,7 @@
- 
- #import <Foundation/Foundation.h>
- 
--typedef NSString * NSTouchBarItemIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSTouchBarItemIdentifier NS_TYPED_EXTENSIBLE_ENUM;
- 
- @class NSTouchBar, NSViewController, NSView, NSImage, NSGestureRecognizer;
- @class NSString;
-
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceItemIdentification.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceItemIdentification.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceItemIdentification.h	2018-03-14 21:27:51.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceItemIdentification.h	2018-05-28 18:39:31.000000000 -0700
-@@ -10,7 +10,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * NSUserInterfaceItemIdentifier NS_EXTENSIBLE_STRING_ENUM;
-+typedef NSString * NSUserInterfaceItemIdentifier NS_TYPED_EXTENSIBLE_ENUM;
- 
- /* Introduced in Mac OS 10.7 */
  @protocol NSUserInterfaceItemIdentification
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceValidation.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceValidation.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceValidation.h	2018-03-14 21:27:50.000000000 -0700
@@ -4170,21 +3107,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSView.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSView.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSView.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSView.h	2018-05-28 18:39:31.000000000 -0700
-@@ -13,13 +13,13 @@
- #import <AppKit/AppKitDefines.h>
- #import <AppKit/NSAnimation.h>
- #import <AppKit/NSAppearance.h>
--#import <AppKit/NSApplication.h>
- #import <AppKit/NSDragging.h>
- #import <AppKit/NSGraphics.h>
- #import <AppKit/NSPasteboard.h>
- #import <AppKit/NSResponder.h>
- #import <AppKit/NSTouch.h>
- #import <AppKit/NSUserInterfaceItemIdentification.h>
-+#import <AppKit/NSUserInterfaceLayout.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
 @@ -229,12 +229,12 @@
  
  /* Sets whether AppKit may invoke the view's -drawRect: method on a background thread, where it would otherwise be invoked on the main thread.  Defaults to NO for most kinds of views.  May be set to YES to enable threaded drawing for a particular view instance.  The view's window must also have its "allowsConcurrentViewDrawing" property set to YES (the default) for threading of view drawing to actually take place. */
@@ -4224,8 +3146,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 +@protocol NSViewLayerContentScaleDelegate <NSObject>
 +@optional
  
--/* This method can be implemented as an optional CALayer delegate method, for handling resolution changes.  When a window changes its backing resolution, AppKit attempts to automatically update the contentsScale and contents of all CALayers in the window to match the new resolution.  View backing layers are updated automatically.  Any layer whose "contents" property is set to an NSImage will also be updated automatically.  (Basedon the NSImage's available representations, AppKit will select an appropriate bitmapped representation, or rasterize a resolution-independent representation at the appropriate scale factor.)  For all other layers, AppKit will check whether the layer has a delegate that implements this method.  If so, AppKit will send this message to the layer's delegate to ask whether it should automatically update the contentsScale for that layer to match the backingScaleFactor of the window.  If you return YES for a given layer, AppKit will set the layer's contentsScale as proposed, and you must ensure that the layer's contents and other properties are configured appropriately for that new contentsScale.  (If you expressed the layer's "contents" as a CGImage, you may need to provide a different CGImage that's appropriate for the new contentsScale.) Note this method is only invoked when a window's backingScaleFactor changes. You are responsible for setting the initial contentsScale of your layers.
-+/* This method can be implemented as an optional CALayer delegate method, for handling resolution changes.  When a window changes its backing resolution, AppKit attempts to automatically update the contentsScale and contents of all CALayers in the window to match the new resolution.  View backing layers are updated automatically.  Any layer whose "contents" property is set to an NSImage will also be updated automatically.  (Based on the NSImage's available representations, AppKit will select an appropriate bitmapped representation, or rasterize a resolution-independent representation at the appropriate scale factor.)  For all other layers, AppKit will check whether the layer has a delegate that implements this method.  If so, AppKit will send this message to the layer's delegate to ask whether it should automatically update the contentsScale for that layer to match the backingScaleFactor of the window.  If you return YES for a given layer, AppKit will set the layer's contentsScale as proposed, and you must ensure that the layer's contents and other properties are configured appropriately for that new contentsScale.  (If you expressed the layer's "contents" as a CGImage, you may need to provide a different CGImage that's appropriate for the new contentsScale.)  Note that this method is only invoked when a window's backingScaleFactor changes.  You are responsible for setting the initial contentsScale of your layers.
  */
  - (BOOL)layer:(CALayer *)layer shouldInheritContentsScale:(CGFloat)newScale fromWindow:(NSWindow *)window NS_AVAILABLE_MAC(10_7); // added in 10.7.3
  
@@ -4310,16 +3230,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSViewController.h	2018-03-14 21:27:51.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSViewController.h	2018-05-28 18:39:31.000000000 -0700
 @@ -6,6 +6,7 @@
- */
- 
- #import <Foundation/NSArray.h>
-+#import <AppKit/NSKeyValueBinding.h>
- #import <AppKit/NSNib.h>
- #import <AppKit/NSNibDeclarations.h>
- #import <AppKit/NSResponder.h>
-@@ -43,23 +44,23 @@
- } NS_ENUM_AVAILABLE_MAC(10_10);
- 
+
  NS_CLASS_AVAILABLE(10_5, NA)
 -@interface NSViewController : NSResponder <NSCoding, NSSeguePerforming, NSUserInterfaceItemIdentification> {
 +@interface NSViewController : NSResponder <NSEditor, NSSeguePerforming, NSUserInterfaceItemIdentification> {
@@ -4492,14 +3403,7 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h	2018-03-14 21:27:50.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h	2018-05-28 18:39:31.000000000 -0700
-@@ -19,6 +19,7 @@
- #import <AppKit/NSResponder.h>
- #import <AppKit/NSUserInterfaceItemIdentification.h>
- #import <AppKit/NSUserInterfaceValidation.h>
-+#import <AppKit/NSMenu.h>
- 
- #import <ApplicationServices/ApplicationServices.h>
- 
+
 @@ -79,13 +80,6 @@
      NSWindowSharingReadWrite = 2            // Window contents may be read or modified by another process
  } NS_ENUM_AVAILABLE_MAC(10_5);
@@ -4746,38 +3650,3 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 +/* Deprecated window levels
 + */
 +static const NSWindowLevel NSDockWindowLevel NS_DEPRECATED_MAC(10_0, 10_13) = kCGDockWindowLevel;
- 
- NS_ASSUME_NONNULL_END
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h	2018-03-14 21:27:50.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWorkspace.h	2018-05-28 18:39:31.000000000 -0700
-@@ -40,7 +40,7 @@
- 
- 
- /* The following keys can be used in the configuration dictionary of the launchApplicationAtURL:, openURL:, and openURL:withApplicationAtURL: methods.  Each key is optional, and if omitted, default behavior is applied. */
--typedef NSString * NSWorkspaceLaunchConfigurationKey NS_STRING_ENUM;
-+typedef NSString * NSWorkspaceLaunchConfigurationKey NS_TYPED_ENUM;
- APPKIT_EXTERN NSWorkspaceLaunchConfigurationKey const NSWorkspaceLaunchConfigurationAppleEvent NS_AVAILABLE_MAC(10_6); //the first NSAppleEventDescriptor to send to the new app.  If an instance of the app is already running, this is sent to that app.
- APPKIT_EXTERN NSWorkspaceLaunchConfigurationKey const NSWorkspaceLaunchConfigurationArguments NS_AVAILABLE_MAC(10_6); //an NSArray of NSStrings, passed to the new app in the argv parameter.  Ignored if a new instance is not launched.
- APPKIT_EXTERN NSWorkspaceLaunchConfigurationKey const NSWorkspaceLaunchConfigurationEnvironment NS_AVAILABLE_MAC(10_6); //an NSDictionary, mapping NSStrings to NSStrings, containing environment variables to set for the new app.  Ignored if a new instance is not launched.
-@@ -223,7 +223,7 @@
- 
- 
- /* The following keys may be specified or returned in the options dictionary for setDesktopImageURL:forScreen:options:error: and desktopImageURLForScreen:options:. */
--typedef NSString * NSWorkspaceDesktopImageOptionKey NS_STRING_ENUM;
-+typedef NSString * NSWorkspaceDesktopImageOptionKey NS_TYPED_ENUM;
- 
- /* The value is an NSNumber containing an NSImageScaling.  If this is not specified, NSImageScaleProportionallyUpOrDown is used.  Note: NSImageScaleProportionallyDown is not currently supported.
-  */
-@@ -318,7 +318,7 @@
- 
- 
- /* Everything remaining in this header is deprecated and should not be used. */
--typedef NSString * NSWorkspaceFileOperationName NS_DEPRECATED_MAC(10_0, 10_11) NS_STRING_ENUM;
-+typedef NSString * NSWorkspaceFileOperationName NS_DEPRECATED_MAC(10_0, 10_11) NS_TYPED_ENUM;
- 
- @interface NSWorkspace (NSDeprecated)
- - (BOOL)openTempFile:(NSString *)fullPath NS_DEPRECATED_MAC(10_0, 10_6);
-
-```
