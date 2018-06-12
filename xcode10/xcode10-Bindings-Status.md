@@ -17,7 +17,7 @@
 | ~~CallKit~~ | [~~b1~~](CallKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | CarPlay | [~~b1~~](CarPlay-iOS-xcode10-beta1) [PR4217](https://github.com/xamarin/xamarin-macios/pull/4217) <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode10-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode10-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode10-beta1) **???** <br>  |
-| **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode10-beta1) **???** <br>  | - |
+| ClockKit | - | - | [~~b1~~](ClockKit-watchOS-xcode10-beta1) [PR4229](https://github.com/xamarin/xamarin-macios/pull/4229) <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode10-beta1) **???** <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode10-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode10-beta1) **???** <br>  | [b1](Contacts-macOS-xcode10-beta1) **???** <br>  |
 | ~~ContactsUI~~ | [~~b1~~](ContactsUI-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
