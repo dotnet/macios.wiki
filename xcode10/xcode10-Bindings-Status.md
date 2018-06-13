@@ -32,7 +32,7 @@
 | **CoreMediaIO** | - | - | - | [b1](CoreMediaIO-macOS-xcode10-beta1) **???** <br>  |
 | **CoreMIDI** | [b1](CoreMIDI-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](CoreMIDI-macOS-xcode10-beta1) **???** <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode10-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreML-macOS-xcode10-beta1) **???** <br>  |
-| **CoreMotion** | [b1](CoreMotion-iOS-xcode10-beta1) **Alex** <br>  | - | [b1](CoreMotion-watchOS-xcode10-beta1) **Alex** <br>  | - |
+| CoreMotion | [~~b1~~](CoreMotion-iOS-xcode10-beta1) [PR4247](https://github.com/xamarin/xamarin-macios/pull/4247) <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode10-beta1) [PR4247](https://github.com/xamarin/xamarin-macios/pull/4247) <br>  | - |
 | CoreNFC | [~~b1~~](CoreNFC-iOS-xcode10-beta1) [PR4246](https://github.com/xamarin/xamarin-macios/pull/4246) <br>  | - | - | - |
 | **CoreServices** | [b1](CoreServices-iOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-macOS-xcode10-beta1) **???** <br>  |
 | ~~CoreSpotlight~~ | [~~b1~~](CoreSpotlight-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode10-beta1) *nothing* <br>  |
