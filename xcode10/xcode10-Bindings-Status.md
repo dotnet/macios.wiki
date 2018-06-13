@@ -45,7 +45,7 @@
 | **Foundation** | [b1](Foundation-iOS-xcode10-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode10-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode10-beta1) **???** <br>  | [b1](Foundation-macOS-xcode10-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode10-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode10-beta1) **???** <br>  | [b1](GameKit-macOS-xcode10-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode10-beta1) **???** <br>  |
-| **GLKit** | [b1](GLKit-iOS-xcode10-beta1) **???** <br>  | [b1](GLKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](GLKit-macOS-xcode10-beta1) **???** <br>  |
+| **GLKit** | [b1](GLKit-iOS-xcode10-beta1) **Sebastien** <br>  | [b1](GLKit-tvOS-xcode10-beta1) **Sebastien** <br>  | - | [b1](GLKit-macOS-xcode10-beta1) **Sebastien** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode10-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode10-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode10-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode10-beta1) **???** <br>  | - | - | - |

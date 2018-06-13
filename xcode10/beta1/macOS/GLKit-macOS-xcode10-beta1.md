@@ -1,23 +1,10 @@
 #GLKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKBaseEffect.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKBaseEffect.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKBaseEffect.h	2018-04-25 17:35:40.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKBaseEffect.h	2018-05-31 01:41:05.000000000 -0700
-@@ -6,13 +6,6 @@
- //
- 
- #import <GLKit/GLKitBase.h>
--
--#if TARGET_OS_IPHONE
--#import <OpenGLES/gltypes.h>
--#else // !TARGET_OS_IPHONE
--#import <OpenGL/gltypes.h>
--#endif // !TARGET_OS_IPHONE
--
- #import <GLKit/GLKNamedEffect.h>
- #import <GLKit/GLKEffectPropertyTransform.h>
- #import <GLKit/GLKEffectPropertyLight.h>
 @@ -105,7 +98,8 @@
  @class GLKEffectPropertyTexture;
  
@@ -31,21 +18,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectProperty.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectProperty.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectProperty.h	2018-02-25 22:32:11.000000000 -0800
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectProperty.h	2018-05-19 04:28:27.000000000 -0700
-@@ -6,13 +6,7 @@
- //
- 
- #import <Foundation/Foundation.h>
--
--#if TARGET_OS_IPHONE
--#import <OpenGLES/gltypes.h>
--#else // !TARGET_OS_IPHONE
--#import <OpenGL/gltypes.h>
--#endif // !TARGET_OS_IPHONE
--
-+#import <GLKit/GLKitBase.h>
- #import <GLKit/GLKMath.h>
- 
- 
 @@ -36,7 +30,8 @@
  NS_ASSUME_NONNULL_BEGIN
  typedef struct GLKEffectPropertyPrv *GLKEffectPropertyPrvPtr;
@@ -59,15 +31,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyFog.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyFog.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyFog.h	2018-02-25 22:32:11.000000000 -0800
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyFog.h	2018-05-19 04:28:27.000000000 -0700
-@@ -4,7 +4,7 @@
- //
- //  Copyright (c) 2011-2012 Apple Inc. All rights reserved.
- //
--
-+#import <GLKit/GLKitBase.h>
- #import <GLKit/GLKEffectProperty.h>
- 
- // Fog modes per the OpenGL ES 1.1 specification
 @@ -32,7 +32,8 @@
        end             1.0
  */
@@ -81,15 +44,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyLight.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyLight.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyLight.h	2018-02-25 22:32:11.000000000 -0800
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyLight.h	2018-05-19 04:28:27.000000000 -0700
-@@ -4,7 +4,7 @@
- //
- //  Copyright (c) 2011-2012 Apple Inc. All rights reserved.
- //
--
-+#import <GLKit/GLKitBase.h>
- #import <GLKit/GLKEffectProperty.h>
- #import <GLKit/GLKEffectPropertyTransform.h>
- 
 @@ -48,7 +48,8 @@
   spot light.
  */
@@ -103,15 +57,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyMaterial.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyMaterial.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyMaterial.h	2018-02-25 22:32:11.000000000 -0800
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyMaterial.h	2018-05-19 04:28:27.000000000 -0700
-@@ -4,7 +4,7 @@
- //
- //  Copyright (c) 2011-2012 Apple Inc. All rights reserved.
- //
--
-+#import <GLKit/GLKitBase.h>
- #import <GLKit/GLKEffectProperty.h>
- 
- /*
 @@ -14,7 +14,8 @@
   accordance with the specification and lighting behavior of OpenGL ES 1.1.
  */
@@ -132,15 +77,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTexture.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTexture.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTexture.h	2018-02-25 22:32:11.000000000 -0800
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTexture.h	2018-05-19 04:28:27.000000000 -0700
-@@ -4,7 +4,7 @@
- //
- //  Copyright (c) 2011-2012 Apple Inc. All rights reserved.
- //
--
-+#import <GLKit/GLKitBase.h>
- #if TARGET_OS_IPHONE
- #import <OpenGLES/ES2/gl.h>
- #else // !TARGET_OS_IPHONE
 @@ -35,7 +35,8 @@
  //
  // GLKEffectPropertyTexture simply contains properties to configure GL texture rendering.
@@ -161,15 +97,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTransform.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTransform.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTransform.h	2018-02-25 22:32:11.000000000 -0800
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTransform.h	2018-05-19 04:28:27.000000000 -0700
-@@ -4,7 +4,7 @@
- //
- //  Copyright (c) 2011-2012 Apple Inc. All rights reserved.
- //
--
-+#import <GLKit/GLKitBase.h>
- #import <GLKit/GLKEffectProperty.h>
- #import <GLKit/GLKMath.h>
- 
 @@ -24,7 +24,8 @@
   a current result with respect to the modelviewMatrix.
  */
@@ -190,19 +117,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKModel.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKModel.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKModel.h	2018-04-25 17:35:39.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKModel.h	2018-05-30 21:11:25.000000000 -0700
-@@ -6,12 +6,6 @@
- #import <Availability.h>
- #import <ModelIO/ModelIO.h>
- #import <GLKit/GLKitBase.h>
--#if TARGET_OS_IPHONE
--#import <OpenGLES/gltypes.h>
--#else // !TARGET_OS_IPHONE
--#import <OpenGL/gltypes.h>
--#endif // !TARGET_OS_IPHONE
--
- 
- /*!
-  @group GLKModelErrors
 @@ -20,11 +14,11 @@
  /*!
   @constant kGLKModelErrorDomain
@@ -273,14 +187,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKSkyboxEffect.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKSkyboxEffect.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKSkyboxEffect.h	2018-04-27 19:52:04.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKSkyboxEffect.h	2018-05-31 01:41:05.000000000 -0700
-@@ -7,6 +7,7 @@
- 
- #import <GLKit/GLKBaseEffect.h>
- 
-+
- /*
-  GLKSkyboxEffect
- 
 @@ -77,7 +78,8 @@
  */
  
@@ -294,28 +200,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKTextureLoader.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKTextureLoader.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKTextureLoader.h	2018-04-25 17:21:06.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKTextureLoader.h	2018-05-19 04:28:28.000000000 -0700
-@@ -25,18 +25,13 @@
-  */
- 
- #import <CoreGraphics/CoreGraphics.h>
--
- #import <Foundation/Foundation.h>
--
-+#import <GLKit/GLKitBase.h>
- #if TARGET_OS_IPHONE
- #import <OpenGLES/EAGL.h>
--#import <OpenGLES/gltypes.h>
--#else // !TARGET_OS_IPHONE
--#import <OpenGL/gltypes.h>
-+#else //!TARGET_OS_IPHONE
- #import <AppKit/AppKit.h>
--#endif // !TARGET_OS_IPHONE
--
--#import <GLKit/GLKitBase.h>
-+#endif //!TARGET_OS_IPHONE
- 
- NS_ASSUME_NONNULL_BEGIN
- #pragma mark -
 @@ -52,7 +47,7 @@
   For compressed formats, this option must be omitted, or false.
   False by default.
@@ -396,34 +280,4 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
  @interface GLKTextureLoader : NSObject
  {
      
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKitBase.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKitBase.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKitBase.h	2018-02-25 22:32:11.000000000 -0800
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKitBase.h	2018-05-19 04:28:28.000000000 -0700
-@@ -6,7 +6,12 @@
- */
- 
- #import <TargetConditionals.h>
--
-+#import <os/availability.h>
-+#if TARGET_OS_IPHONE && (!0 || !0)
-+#import <OpenGLES/gltypes.h>
-+#else // !TARGET_OS_IPHONE
-+#import <OpenGL/gltypes.h>
-+#endif // !TARGET_OS_IPHONE
- #define GLK_INLINE	static __inline__
- 
- #ifdef __cplusplus
-@@ -15,3 +20,11 @@
- 	#define GLK_EXTERN extern 
- #endif
- 
-+#if TARGET_OS_IPHONE && (!0 || !0)
-+#import <OpenGLES/OpenGLESAvailability.h>
-+#define OPENGL_DEPRECATED(...)
-+#else
-+#import <OpenGL/OpenGLAvailability.h>
-+#define OPENGLES_DEPRECATED(...)
-+#endif
-+
-
 ```
