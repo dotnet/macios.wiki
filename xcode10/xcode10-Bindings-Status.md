@@ -53,8 +53,8 @@
 | **IdentityLookupUI** | [b1](IdentityLookupUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode10-beta1) **???** <br>  |
 | ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode10-beta1) *nothing* <br>  |
-| **Intents** | [b1](Intents-iOS-xcode10-beta1) **Alex** <br>  | - | [b1](Intents-watchOS-xcode10-beta1) **Alex** <br>  | [b1](Intents-macOS-xcode10-beta1) **Alex** <br>  |
-| **IntentsUI** | [b1](IntentsUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| Intents | [~~b1~~](Intents-iOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  | - | [~~b1~~](Intents-watchOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  | [~~b1~~](Intents-macOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  |
+| **IntentsUI** | [b1](IntentsUI-iOS-xcode10-beta1) **Alex** <br>  | - | - | - |
 | **IOSurface** | [b1](IOSurface-iOS-xcode10-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode10-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode10-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode10-beta1) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode10-beta1) *nothing* <br>  |
