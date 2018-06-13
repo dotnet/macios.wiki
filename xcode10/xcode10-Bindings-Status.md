@@ -6,7 +6,7 @@
 | Accounts | [~~b1~~](Accounts-iOS-xcode10-beta1) [PR4216](https://github.com/xamarin/xamarin-macios/pull/4216) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode10-beta1) [PR4216](https://github.com/xamarin/xamarin-macios/pull/4216) <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode10-beta1) *nothing* <br>  |
 | AdSupport | [~~b1~~](AdSupport-iOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | [~~b1~~](AdSupport-tvOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | - | [~~b1~~](AdSupport-macOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **???** <br>  |
+| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **Chris** <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode10-beta1) [PR4209](https://github.com/xamarin/xamarin-macios/pull/4209) <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10-beta1) **???** <br>  |
 | AuthenticationServices | [~~b1~~](AuthenticationServices-iOS-xcode10-beta1) [PR4234](https://github.com/xamarin/xamarin-macios/pull/4234) <br>  | - | - | - |
