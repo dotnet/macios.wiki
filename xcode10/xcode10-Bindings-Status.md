@@ -49,8 +49,8 @@
 | **HealthKit** | [b1](HealthKit-iOS-xcode10-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode10-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode10-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode10-beta1) **???** <br>  | - | - | - |
-| **IdentityLookup** | [b1](IdentityLookup-iOS-xcode10-beta1) **???** <br>  | - | - | - |
-| **IdentityLookupUI** | [b1](IdentityLookupUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| **IdentityLookup** | [b1](IdentityLookup-iOS-xcode10-beta1) **Alex** <br>  | - | - | - |
+| **IdentityLookupUI** | [b1](IdentityLookupUI-iOS-xcode10-beta1) **Alex** <br>  | - | - | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode10-beta1) **???** <br>  |
 | ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode10-beta1) *nothing* <br>  |
 | Intents | [~~b1~~](Intents-iOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  | - | [~~b1~~](Intents-watchOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  | [~~b1~~](Intents-macOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  |
