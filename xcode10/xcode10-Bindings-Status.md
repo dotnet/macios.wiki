@@ -60,7 +60,7 @@
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~LaunchServices~~ | - | - | - | [~~b1~~](LaunchServices-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode10-beta1) *nothing* <br>  |
-| **MapKit** | [b1](MapKit-iOS-xcode10-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode10-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode10-beta1) **???** <br>  | [b1](MapKit-macOS-xcode10-beta1) **???** <br>  |
+| **MapKit** | [b1](MapKit-iOS-xcode10-beta1) **Sebastien** <br>  | [b1](MapKit-tvOS-xcode10-beta1) **Sebastien** <br>  | [b1](MapKit-watchOS-xcode10-beta1) **Sebastien** <br>  | [b1](MapKit-macOS-xcode10-beta1) **Sebastien** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode10-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode10-beta1) **???** <br>  |
 | **MediaToolbox** | [b1](MediaToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](MediaToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](MediaToolbox-macOS-xcode10-beta1) **???** <br>  |
 | Messages | [~~b1~~](Messages-iOS-xcode10-beta1) [PR4230](https://github.com/xamarin/xamarin-macios/pull/4230) <br>  | - | - | - |
