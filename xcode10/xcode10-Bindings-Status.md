@@ -6,7 +6,7 @@
 | Accounts | [~~b1~~](Accounts-iOS-xcode10-beta1) [PR4216](https://github.com/xamarin/xamarin-macios/pull/4216) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode10-beta1) [PR4216](https://github.com/xamarin/xamarin-macios/pull/4216) <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode10-beta1) *nothing* <br>  |
 | AdSupport | [~~b1~~](AdSupport-iOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | [~~b1~~](AdSupport-tvOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | - | [~~b1~~](AdSupport-macOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **???** <br>  |
+| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **Chris** <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode10-beta1) [PR4209](https://github.com/xamarin/xamarin-macios/pull/4209) <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10-beta1) **???** <br>  |
 | AuthenticationServices | [~~b1~~](AuthenticationServices-iOS-xcode10-beta1) [PR4234](https://github.com/xamarin/xamarin-macios/pull/4234) <br>  | - | - | - |
@@ -32,8 +32,8 @@
 | **CoreMediaIO** | - | - | - | [b1](CoreMediaIO-macOS-xcode10-beta1) **???** <br>  |
 | **CoreMIDI** | [b1](CoreMIDI-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](CoreMIDI-macOS-xcode10-beta1) **???** <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode10-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreML-macOS-xcode10-beta1) **???** <br>  |
-| **CoreMotion** | [b1](CoreMotion-iOS-xcode10-beta1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode10-beta1) **???** <br>  | - |
-| **CoreNFC** | [b1](CoreNFC-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| CoreMotion | [~~b1~~](CoreMotion-iOS-xcode10-beta1) [PR4247](https://github.com/xamarin/xamarin-macios/pull/4247) <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode10-beta1) [PR4247](https://github.com/xamarin/xamarin-macios/pull/4247) <br>  | - |
+| CoreNFC | [~~b1~~](CoreNFC-iOS-xcode10-beta1) [PR4246](https://github.com/xamarin/xamarin-macios/pull/4246) <br>  | - | - | - |
 | **CoreServices** | [b1](CoreServices-iOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-macOS-xcode10-beta1) **???** <br>  |
 | ~~CoreSpotlight~~ | [~~b1~~](CoreSpotlight-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode10-beta1) *nothing* <br>  |
@@ -44,17 +44,17 @@
 | ~~ExternalAccessory~~ | [~~b1~~](ExternalAccessory-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](ExternalAccessory-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](ExternalAccessory-macOS-xcode10-beta1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode10-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode10-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode10-beta1) **???** <br>  | [b1](Foundation-macOS-xcode10-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode10-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode10-beta1) **???** <br>  | [b1](GameKit-macOS-xcode10-beta1) **???** <br>  |
-| **GameplayKit** | [b1](GameplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode10-beta1) **???** <br>  |
-| **GLKit** | [b1](GLKit-iOS-xcode10-beta1) **???** <br>  | [b1](GLKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](GLKit-macOS-xcode10-beta1) **???** <br>  |
+| GameplayKit | [~~b1~~](GameplayKit-iOS-xcode10-beta1) [PR4248](https://github.com/xamarin/xamarin-macios/pull/4248) <br>  | [~~b1~~](GameplayKit-tvOS-xcode10-beta1) [PR4248](https://github.com/xamarin/xamarin-macios/pull/4248) <br>  | - | [~~b1~~](GameplayKit-macOS-xcode10-beta1) [PR4248](https://github.com/xamarin/xamarin-macios/pull/4248) <br>  |
+| GLKit | [~~b1~~](GLKit-iOS-xcode10-beta1) [PR4245](https://github.com/xamarin/xamarin-macios/pull/4245) <br>  | [~~b1~~](GLKit-tvOS-xcode10-beta1) [PR4245](https://github.com/xamarin/xamarin-macios/pull/4245) <br>  | - | [~~b1~~](GLKit-macOS-xcode10-beta1) [PR4245](https://github.com/xamarin/xamarin-macios/pull/4245) <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode10-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode10-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode10-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode10-beta1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode10-beta1) **???** <br>  | - | - | - |
-| **IdentityLookup** | [b1](IdentityLookup-iOS-xcode10-beta1) **???** <br>  | - | - | - |
-| **IdentityLookupUI** | [b1](IdentityLookupUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| **IdentityLookup** | [b1](IdentityLookup-iOS-xcode10-beta1) **Alex** <br>  | - | - | - |
+| **IdentityLookupUI** | [b1](IdentityLookupUI-iOS-xcode10-beta1) **Alex** <br>  | - | - | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode10-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode10-beta1) **???** <br>  |
-| **ImageKit** | - | - | - | [b1](ImageKit-macOS-xcode10-beta1) **???** <br>  |
-| **Intents** | [b1](Intents-iOS-xcode10-beta1) **Alex** <br>  | - | [b1](Intents-watchOS-xcode10-beta1) **Alex** <br>  | [b1](Intents-macOS-xcode10-beta1) **Alex** <br>  |
-| **IntentsUI** | [b1](IntentsUI-iOS-xcode10-beta1) **???** <br>  | - | - | - |
+| ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode10-beta1) *nothing* <br>  |
+| Intents | [~~b1~~](Intents-iOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  | - | [~~b1~~](Intents-watchOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  | [~~b1~~](Intents-macOS-xcode10-beta1) [PR4243](https://github.com/xamarin/xamarin-macios/pull/4243) <br>  |
+| **IntentsUI** | [b1](IntentsUI-iOS-xcode10-beta1) **Alex** <br>  | - | - | - |
 | **IOSurface** | [b1](IOSurface-iOS-xcode10-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode10-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode10-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode10-beta1) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode10-beta1) *nothing* <br>  |
@@ -87,7 +87,7 @@
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode10-beta1) **Sebastien** <br>  | [b1](QuartzCore-tvOS-xcode10-beta1) **Sebastien** <br>  | - | [b1](QuartzCore-macOS-xcode10-beta1) **Sebastien** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode10-beta1) **???** <br>  |
-| **ReplayKit** | [b1](ReplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode10-beta1) **???** <br>  | - | - |
+| ReplayKit | [~~b1~~](ReplayKit-iOS-xcode10-beta1) [PR4249](https://github.com/xamarin/xamarin-macios/pull/4249) <br>  | [~~b1~~](ReplayKit-tvOS-xcode10-beta1) [PR4249](https://github.com/xamarin/xamarin-macios/pull/4249) <br>  | - | - |
 | SafariServices | [~~b1~~](SafariServices-iOS-xcode10-beta1) [PR4206](https://github.com/xamarin/xamarin-macios/pull/4206) <br>  | - | - | - |
 | SceneKit | [~~b1~~](SceneKit-iOS-xcode10-beta1) [PR4219](https://github.com/xamarin/xamarin-macios/pull/4219) <br>  | [~~b1~~](SceneKit-tvOS-xcode10-beta1) [PR4219](https://github.com/xamarin/xamarin-macios/pull/4219) <br>  | [~~b1~~](SceneKit-watchOS-xcode10-beta1) [PR4219](https://github.com/xamarin/xamarin-macios/pull/4219) <br>  | [~~b1~~](SceneKit-macOS-xcode10-beta1) [PR4219](https://github.com/xamarin/xamarin-macios/pull/4219) <br>  |
 | **Security** | [b1](Security-iOS-xcode10-beta1) **???** <br>  | [b1](Security-tvOS-xcode10-beta1) **???** <br>  | [b1](Security-watchOS-xcode10-beta1) **???** <br>  | [b1](Security-macOS-xcode10-beta1) **???** <br>  |
