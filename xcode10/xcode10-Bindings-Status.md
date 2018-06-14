@@ -87,7 +87,7 @@
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode10-beta1) **Sebastien** <br>  | [b1](QuartzCore-tvOS-xcode10-beta1) **Sebastien** <br>  | - | [b1](QuartzCore-macOS-xcode10-beta1) **Sebastien** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode10-beta1) **???** <br>  | - | - | - |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode10-beta1) **???** <br>  |
-| **ReplayKit** | [b1](ReplayKit-iOS-xcode10-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode10-beta1) **???** <br>  | - | - |
+| ReplayKit | [~~b1~~](ReplayKit-iOS-xcode10-beta1) [PR4249](https://github.com/xamarin/xamarin-macios/pull/4249) <br>  | [~~b1~~](ReplayKit-tvOS-xcode10-beta1) [PR4249](https://github.com/xamarin/xamarin-macios/pull/4249) <br>  | - | - |
 | SafariServices | [~~b1~~](SafariServices-iOS-xcode10-beta1) [PR4206](https://github.com/xamarin/xamarin-macios/pull/4206) <br>  | - | - | - |
 | SceneKit | [~~b1~~](SceneKit-iOS-xcode10-beta1) [PR4219](https://github.com/xamarin/xamarin-macios/pull/4219) <br>  | [~~b1~~](SceneKit-tvOS-xcode10-beta1) [PR4219](https://github.com/xamarin/xamarin-macios/pull/4219) <br>  | [~~b1~~](SceneKit-watchOS-xcode10-beta1) [PR4219](https://github.com/xamarin/xamarin-macios/pull/4219) <br>  | [~~b1~~](SceneKit-macOS-xcode10-beta1) [PR4219](https://github.com/xamarin/xamarin-macios/pull/4219) <br>  |
 | **Security** | [b1](Security-iOS-xcode10-beta1) **???** <br>  | [b1](Security-tvOS-xcode10-beta1) **???** <br>  | [b1](Security-watchOS-xcode10-beta1) **???** <br>  | [b1](Security-macOS-xcode10-beta1) **???** <br>  |
