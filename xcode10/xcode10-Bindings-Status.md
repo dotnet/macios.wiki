@@ -104,7 +104,7 @@
 | **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode10-beta1) **mandel-macaque** <br>  | - | - | - |
 | **vecLib** | [b1](vecLib-iOS-xcode10-beta1) **???** <br>  | [b1](vecLib-tvOS-xcode10-beta1) **???** <br>  | [b1](vecLib-watchOS-xcode10-beta1) **???** <br>  | [b1](vecLib-macOS-xcode10-beta1) **???** <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode10-beta1) **???** <br>  | [b1](VideoSubscriberAccount-tvOS-xcode10-beta1) **???** <br>  | - | [b1](VideoSubscriberAccount-macOS-xcode10-beta1) **???** <br>  |
-| **VideoToolbox** | [b1](VideoToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode10-beta1) **???** <br>  |
+| VideoToolbox | [~~b1~~](VideoToolbox-iOS-xcode10-beta1) [PR4260](https://github.com/xamarin/xamarin-macios/pull/4260) <br>  | [~~b1~~](VideoToolbox-tvOS-xcode10-beta1) [PR4260](https://github.com/xamarin/xamarin-macios/pull/4260) <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode10-beta1) [PR4260](https://github.com/xamarin/xamarin-macios/pull/4260) <br>  |
 | **vImage** | [b1](vImage-iOS-xcode10-beta1) **???** <br>  | [b1](vImage-tvOS-xcode10-beta1) **???** <br>  | [b1](vImage-watchOS-xcode10-beta1) **???** <br>  | [b1](vImage-macOS-xcode10-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode10-beta1) **???** <br>  | [b1](Vision-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode10-beta1) **???** <br>  |
 | WatchConnectivity | [~~b1~~](WatchConnectivity-iOS-xcode10-beta1) [PR4205](https://github.com/xamarin/xamarin-macios/pull/4205) <br>  | - | [~~b1~~](WatchConnectivity-watchOS-xcode10-beta1) [PR4205](https://github.com/xamarin/xamarin-macios/pull/4205) <br>  | - |
