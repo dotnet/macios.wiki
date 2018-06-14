@@ -1,17 +1,10 @@
 #TVMLKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVApplicationController.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVApplicationController.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVApplicationController.h	2018-04-25 17:54:13.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVApplicationController.h	2018-05-30 21:11:31.000000000 -0700
-@@ -8,6 +8,7 @@
- #import <Foundation/Foundation.h>
- #import <JavaScriptCore/JavaScriptCore.h>
- #import <TVMLKit/TVMLKitDefines.h>
-+#import <TVMLKit/TVPlayback.h>
- #import <UIKit/UIKit.h>
- 
- NS_ASSUME_NONNULL_BEGIN
 @@ -67,6 +68,11 @@
   */
  - (void)appController:(TVApplicationController *)appController didStopWithOptions:(nullable NSDictionary<NSString *, id> *)options NS_AVAILABLE_IOS(9_0);
@@ -27,14 +20,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platf
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVInterfaceFactory.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVInterfaceFactory.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVInterfaceFactory.h	2018-04-25 17:54:13.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVInterfaceFactory.h	2018-05-30 21:11:06.000000000 -0700
-@@ -8,6 +8,7 @@
- #import <Foundation/Foundation.h>
- #import <TVMLKit/TVMLKitDefines.h>
- #import <TVMLKit/TVViewElement.h>
-+#import <TVMLKit/TVPlayback.h>
- #import <UIKit/UIKit.h>
- 
- NS_ASSUME_NONNULL_BEGIN
 @@ -49,6 +50,11 @@
   */
  - (nullable Class)collectionViewCellClassForElement:(TVViewElement *)element NS_AVAILABLE_IOS(10_0);
@@ -47,13 +32,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platf
  @end
  
  /*!
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVMLKit.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVMLKit.h
---- /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVMLKit.h	2018-04-25 17:54:13.000000000 -0700
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVMLKit.h	2018-05-30 21:11:06.000000000 -0700
-@@ -17,3 +17,4 @@
- #import <TVMLKit/TVTextElement.h>
- #import <TVMLKit/TVViewElement.h>
- #import <TVMLKit/TVViewElementStyle.h>
 +#import <TVMLKit/TVPlayback.h>
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVPlayback.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVPlayback.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVPlayback.h	1969-12-31 16:00:00.000000000 -0800
@@ -301,6 +279,9 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platf
 +@end
 +
 +NS_ASSUME_NONNULL_END
+
+** https://trello.com/c/Eyox7vlH/118-41123682-tvelementupdatetype-enum-values-changed **
+
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVViewElement.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVViewElement.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVViewElement.h	2018-04-25 18:05:20.000000000 -0700
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVViewElement.h	2018-05-30 21:11:31.000000000 -0700

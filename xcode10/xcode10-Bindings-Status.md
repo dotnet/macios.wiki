@@ -95,9 +95,9 @@
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode10-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode10-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode10-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode10-beta1) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode10-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](StoreKit-macOS-xcode10-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode10-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode10-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode10-beta1) **???** <br>  |
-| **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode10-beta1) **???** <br>  | - | - |
-| **TVServices** | - | [b1](TVServices-tvOS-xcode10-beta1) **???** <br>  | - | - |
-| **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode10-beta1) **???** <br>  | - | - |
+| **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode10-beta1) **Sebastien** <br>  | - | - |
+| ~~TVServices~~ | - | [~~b1~~](TVServices-tvOS-xcode10-beta1) *nothing* <br>  | - | - |
+| **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode10-beta1) **Sebastien** <br>  | - | - |
 | UIKit | [~~b1~~](UIKit-iOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  | [~~b1~~](UIKit-tvOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  | [~~b1~~](UIKit-watchOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  | - |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode10-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode10-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode10-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode10-beta1) **???** <br>  |
 | **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode10-beta1) **mandel-macaque** <br>  | - | - | - |
