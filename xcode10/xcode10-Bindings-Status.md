@@ -19,7 +19,7 @@
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode10-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode10-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode10-beta1) **???** <br>  |
 | ClockKit | - | - | [~~b1~~](ClockKit-watchOS-xcode10-beta1) [PR4229](https://github.com/xamarin/xamarin-macios/pull/4229) <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode10-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode10-beta1) **???** <br>  |
-| **Contacts** | [b1](Contacts-iOS-xcode10-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode10-beta1) **???** <br>  | [b1](Contacts-macOS-xcode10-beta1) **???** <br>  |
+| **Contacts** | [b1](Contacts-iOS-xcode10-beta1) **Sebastien** <br>  | - | [b1](Contacts-watchOS-xcode10-beta1) **Sebastien** <br>  | [b1](Contacts-macOS-xcode10-beta1) **Sebastien** <br>  |
 | ~~ContactsUI~~ | [~~b1~~](ContactsUI-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | **CoreAudio** | [b1](CoreAudio-iOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreAudio-macOS-xcode10-beta1) **???** <br>  |
 | CoreBluetooth | [~~b1~~](CoreBluetooth-iOS-xcode10-beta1) [PR4212](https://github.com/xamarin/xamarin-macios/pull/4212) <br>  | [~~b1~~](CoreBluetooth-tvOS-xcode10-beta1) [PR4212](https://github.com/xamarin/xamarin-macios/pull/4212) <br>  | [~~b1~~](CoreBluetooth-watchOS-xcode10-beta1) [PR4212](https://github.com/xamarin/xamarin-macios/pull/4212) <br>  | [~~b1~~](CoreBluetooth-macOS-xcode10-beta1) [PR4212](https://github.com/xamarin/xamarin-macios/pull/4212) <br>  |
