@@ -11,7 +11,7 @@
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10-beta1) **???** <br>  |
 | AuthenticationServices | [~~b1~~](AuthenticationServices-iOS-xcode10-beta1) [PR4234](https://github.com/xamarin/xamarin-macios/pull/4234) <br>  | - | - | - |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode10-beta1) **???** <br>  |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode10-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode10-beta1) **???** <br>  |
+| **AVFoundation** | [b1](AVFoundation-iOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](AVFoundation-tvOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](AVFoundation-watchOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](AVFoundation-macOS-xcode10-beta1) **mandel-macaque** <br>  |
 | ~~AVKit~~ | [~~b1~~](AVKit-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](AVKit-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](AVKit-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~BusinessChat~~ | [~~b1~~](BusinessChat-iOS-xcode10-beta1) *nothing* <br>  | - | - | [~~b1~~](BusinessChat-macOS-xcode10-beta1) *nothing* <br>  |
 | ~~CallKit~~ | [~~b1~~](CallKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
@@ -99,7 +99,7 @@
 | ~~TVServices~~ | - | [~~b1~~](TVServices-tvOS-xcode10-beta1) *nothing* <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode10-beta1) **Sebastien** <br>  | - | - |
 | UIKit | [~~b1~~](UIKit-iOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  | [~~b1~~](UIKit-tvOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  | [~~b1~~](UIKit-watchOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  | - |
-| **UserNotifications** | [b1](UserNotifications-iOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](UserNotifications-tvOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](UserNotifications-watchOS-xcode10-beta1) **mandel-macaque** <br>  | [b1](UserNotifications-macOS-xcode10-beta1) **mandel-macaque** <br>  |
+| **UserNotifications** | [~~b1~~](UserNotifications-iOS-xcode10-beta1) [PR4290](https://github.com/xamarin/xamarin-macios/pull/4290) <br>  | [~~b1~~](UserNotifications-tvOS-xcode10-beta1) [PR4290](https://github.com/xamarin/xamarin-macios/pull/4290) <br>  | [~~b1~~](UserNotifications-watchOS-xcode10-beta1) [PR4290](https://github.com/xamarin/xamarin-macios/pull/4290) <br>  | [b1](UserNotifications-macOS-xcode10-beta1) **mandel-macaque** <br>  |
 | UserNotificationsUI | [~~b1~~](UserNotificationsUI-iOS-xcode10-beta1) [PR4268](https://github.com/xamarin/xamarin-macios/pull/4268) <br>  | - | - | - |
 | **vecLib** | [b1](vecLib-iOS-xcode10-beta1) **???** <br>  | [b1](vecLib-tvOS-xcode10-beta1) **???** <br>  | [b1](vecLib-watchOS-xcode10-beta1) **???** <br>  | [b1](vecLib-macOS-xcode10-beta1) **???** <br>  |
 | VideoSubscriberAccount | [~~b1~~](VideoSubscriberAccount-iOS-xcode10-beta1) [PR4275](https://github.com/xamarin/xamarin-macios/pull/4275) <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode10-beta1) [PR4275](https://github.com/xamarin/xamarin-macios/pull/4275) <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode10-beta1) [PR4275](https://github.com/xamarin/xamarin-macios/pull/4275) <br>  |
