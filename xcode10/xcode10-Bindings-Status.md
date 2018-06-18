@@ -31,7 +31,7 @@
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode10-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode10-beta1) **???** <br>  | - | [b1](CoreMedia-macOS-xcode10-beta1) **???** <br>  |
 | **CoreMediaIO** | - | - | - | [b1](CoreMediaIO-macOS-xcode10-beta1) **???** <br>  |
 | **CoreMIDI** | [b1](CoreMIDI-iOS-xcode10-beta1) **???** <br>  | - | - | [b1](CoreMIDI-macOS-xcode10-beta1) **???** <br>  |
-| **CoreML** | [b1](CoreML-iOS-xcode10-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreML-macOS-xcode10-beta1) **???** <br>  |
+| **CoreML** | [b1](CoreML-iOS-xcode10-beta1) **Vincent** <br>  | [b1](CoreML-tvOS-xcode10-beta1) **Vincent** <br>  | [b1](CoreML-watchOS-xcode10-beta1) **Vincent** <br>  | [b1](CoreML-macOS-xcode10-beta1) **Vincent** <br>  |
 | CoreMotion | [~~b1~~](CoreMotion-iOS-xcode10-beta1) [PR4247](https://github.com/xamarin/xamarin-macios/pull/4247) <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode10-beta1) [PR4247](https://github.com/xamarin/xamarin-macios/pull/4247) <br>  | - |
 | CoreNFC | [~~b1~~](CoreNFC-iOS-xcode10-beta1) [PR4246](https://github.com/xamarin/xamarin-macios/pull/4246) <br>  | - | - | - |
 | **CoreServices** | [b1](CoreServices-iOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-tvOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-watchOS-xcode10-beta1) **???** <br>  | [b1](CoreServices-macOS-xcode10-beta1) **???** <br>  |
