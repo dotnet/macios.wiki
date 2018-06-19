@@ -11,6 +11,7 @@ DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
 UNSUPPORTED_FRAMEWORKS =	\
+	ATS						\
 	AudioVideoBridging		\
 	Automator				\
 	CarbonCore				\
