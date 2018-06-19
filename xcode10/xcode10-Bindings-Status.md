@@ -8,7 +8,6 @@
 | AdSupport | [~~b1~~](AdSupport-iOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | [~~b1~~](AdSupport-tvOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  | - | [~~b1~~](AdSupport-macOS-xcode10-beta1) [PR4213](https://github.com/xamarin/xamarin-macios/pull/4213) <br>  [~~b2~~](AdSupport-macOS-xcode10-beta2) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10-beta1) **Chris** <br>  [b2](AppKit-macOS-xcode10-beta2) **???** <br>  |
 | **ARKit** | [~~b1~~](ARKit-iOS-xcode10-beta1) [PR4209](https://github.com/xamarin/xamarin-macios/pull/4209) <br>  [b2](ARKit-iOS-xcode10-beta2) **???** <br>  | - | - | - |
-| **ATS** | - | - | - | [b2](ATS-macOS-xcode10-beta2) **???** <br>  |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10-beta1) **???** <br>  |
 | AuthenticationServices | [~~b1~~](AuthenticationServices-iOS-xcode10-beta1) [PR4234](https://github.com/xamarin/xamarin-macios/pull/4234) <br>  | - | - | - |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode10-beta1) **???** <br>  [b2](AVFAudio-iOS-xcode10-beta2) **???** <br>  | [b1](AVFAudio-tvOS-xcode10-beta1) **???** <br>  [b2](AVFAudio-tvOS-xcode10-beta2) **???** <br>  | [b1](AVFAudio-watchOS-xcode10-beta1) **???** <br>  [b2](AVFAudio-watchOS-xcode10-beta2) **???** <br>  | [b1](AVFAudio-macOS-xcode10-beta1) **???** <br>  [b2](AVFAudio-macOS-xcode10-beta2) **???** <br>  |
