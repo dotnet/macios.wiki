@@ -1,4 +1,4 @@
-TOP=../xamarin-macios
+TOP?=../xamarin-macios
 include $(TOP)/Make.config
 
 XCODE_OLD=/Applications/Xcode94.app
