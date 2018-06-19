@@ -29,7 +29,6 @@ UNSUPPORTED_FRAMEWORKS =	\
 	Metadata				\
 	OSServices				\
 	PCSC					\
-	QuartzComposer			\
 	Ruby					\
 	SecurityFoundation		\
 	SecurityInterface		\
