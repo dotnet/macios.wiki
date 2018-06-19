@@ -1,0 +1,70 @@
+#UIKit.framework
+
+``` diff
+diff -ruN /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImage.h /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImage.h
+--- /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImage.h	2018-05-31 00:11:33.000000000 -0400
++++ /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImage.h	2018-06-14 08:50:20.000000000 -0400
+@@ -173,7 +173,7 @@
+ @interface CIImage(UIKitAdditions)
+ 
+ - (nullable instancetype)initWithImage:(UIImage *)image NS_AVAILABLE_IOS(5_0);
+-- (nullable instancetype)initWithImage:(UIImage *)image options:(nullable NSDictionary *)options NS_AVAILABLE_IOS(5_0);
++- (nullable instancetype)initWithImage:(UIImage *)image options:(nullable NSDictionary<CIImageOption, id> *)options NS_AVAILABLE_IOS(5_0);
+ 
+ @end
+ #endif
+diff -ruN /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes
+--- /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes	2018-05-25 02:27:56.000000000 -0400
++++ /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes	2018-06-13 01:12:49.000000000 -0400
+@@ -968,6 +968,10 @@
+   SwiftName: NSTextAttachment.character
+ - Name: UISegmentedControlNoSegment
+   SwiftName: UISegmentedControl.noSegment
++- Name: UITableViewCellStateShowingEditControlMask
++  SwiftName: showingEditControl
++- Name: UITableViewCellStateShowingDeleteConfirmationMask
++  SwiftName: showingDeleteConfirmation
+ Globals:
+ - Name: UIEdgeInsetsZero
+   SwiftName: UIEdgeInsets.zero
+@@ -1772,6 +1776,13 @@
+     - Selector: 'didMoveToParentViewController:'
+       SwiftName: didMove(toParentViewController:)
+       MethodKind: Instance
++  - Name: CIImage
++    Methods:
++    - Selector: 'initWithImage:options:'
++      MethodKind: Instance
++      Parameters:
++      - Position: 1
++        Type: "NSDictionary * _Nullable"
+   Protocols:
+   - Name: UITextPasteItem
+     Properties:
+@@ -2152,6 +2163,10 @@
+     SwiftName: NSAttachmentCharacter
+   - Name: UISegmentedControlNoSegment
+     SwiftName: UISegmentedControlNoSegment
++  - Name: UITableViewCellStateShowingEditControlMask
++    SwiftName: showingEditControlMask
++  - Name: UITableViewCellStateShowingDeleteConfirmationMask
++    SwiftName: showingDeleteConfirmationMask
+   Globals:
+   # Swift 4.2 Renames
+   - Name: UIApplicationBackgroundRefreshStatusDidChangeNotification
+diff -ruN /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h
+--- /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h	2018-05-31 04:39:52.000000000 -0400
++++ /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h	2018-06-14 05:00:05.000000000 -0400
+@@ -6,10 +6,6 @@
+ //
+ 
+ #import <Foundation/Foundation.h>
+-
+-FOUNDATION_EXPORT double UIKitVersionNumber;
+-FOUNDATION_EXPORT const unsigned char UIKitVersionString[];
+-
+ #import <UIKit/UIKitCore.h>
+ 
+ #if __has_include(<UIKit/DocumentManager.h>)
+
+```

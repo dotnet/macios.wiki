@@ -1,0 +1,871 @@
+#CoreMedia.framework
+
+``` diff
+diff -ruN /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h
+--- /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h	2018-05-23 23:22:04.000000000 -0400
++++ /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h	2018-06-14 08:50:02.000000000 -0400
+@@ -166,7 +166,7 @@
+ #if ! COREMEDIA_USE_ALIGNED_CMBASECLASS_VERSION
+ 	typedef uint32_t CMBaseClassVersion, CMStructVersion;
+ #else
+-#if TARGET_OS_OSX && TARGET_CPU_X86_64
++#if (TARGET_OS_OSX || TARGET_OS_WINDOWS) && TARGET_CPU_X86_64
+ 	typedef uint32_t CMBaseClassVersion, CMStructVersion;
+ #else
+ 	typedef uintptr_t CMBaseClassVersion, CMStructVersion;
+diff -ruN /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.apinotes /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.apinotes
+--- /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.apinotes	2018-05-25 02:10:56.000000000 -0400
++++ /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.apinotes	2018-06-13 02:10:11.000000000 -0400
+@@ -3,508 +3,524 @@
+ #pragma mark -
+ #pragma mark Functions
+ Functions:
++#pragma mark .. CMAttachment
++- Name: CMSetAttachment
++  SwiftName: "CMSetAttachment(_:key:value:attachmentMode:)"
++- Name: CMGetAttachment
++  SwiftName: "CMGetAttachment(_:key:attachmentModeOut:)"
++- Name: CMRemoveAttachment
++  SwiftName: "CMRemoveAttachment(_:key:)"
++- Name: CMRemoveAllAttachments
++  SwiftName: "CMRemoveAllAttachments(_:)"
++- Name: CMCopyDictionaryOfAttachments
++  SwiftName: "CMCopyDictionaryOfAttachments(allocator:target:attachmentMode:)"
++- Name: CMSetAttachments
++  SwiftName: "CMSetAttachments(_:attachments:attachmentMode:)"
++- Name: CMPropagateAttachments
++  SwiftName: "CMPropagateAttachments(_:destination:)"
++
+ #pragma mark .. CMAudioClock
+ - Name: CMAudioClockCreate
+-  SwiftName: "CMClock.createWithDefaultAudioDevice(allocator:clockOut:)"
++  SwiftName: "CMAudioClockCreate(allocator:clockOut:)"
+ #pragma mark .. CMAudioDeviceClock
+ - Name: CMAudioDeviceClockCreate
+-  SwiftName: "CMClock.createWithAudioDevice(allocator:deviceUID:clockOut:)"
++  SwiftName: "CMAudioDeviceClockCreate(allocator:deviceUID:clockOut:)"
+ - Name: CMAudioDeviceClockCreateFromAudioDeviceID
+-  SwiftName: "CMClock.createWithAudioDevice(allocator:deviceID:clockOut:)"
++  SwiftName: "CMAudioDeviceClockCreateFromAudioDeviceID(allocator:deviceID:clockOut:)"
+ - Name: CMAudioDeviceClockSetAudioDeviceUID
+-  SwiftName: "CMClock.setAudioDeviceUID(self:_:)"
++  SwiftName: "CMAudioDeviceClockSetAudioDeviceUID(_:deviceUID:)"
+ - Name: CMAudioDeviceClockSetAudioDeviceID
+-  SwiftName: "CMClock.setAudioDeviceID(self:_:)"
++  SwiftName: "CMAudioDeviceClockSetAudioDeviceID(_:deviceID:)"
+ - Name: CMAudioDeviceClockGetAudioDevice
+-  SwiftName: "CMClock.getAudioDevice(self:deviceUIDOut:deviceIDOut:trackingDefaultDeviceOut:)"
++  SwiftName: "CMAudioDeviceClockGetAudioDevice(_:deviceUIDOut:deviceIDOut:trackingDefaultDeviceOut:)"
+ #pragma mark .. CMBlockBuffer
+ - Name: CMBlockBufferCreateEmpty
+-  SwiftName: "CMBlockBuffer.create(allocator:capacity:flags:blockBufferOut:)"
++  SwiftName: "CMBlockBufferCreateEmpty(allocator:capacity:flags:blockBufferOut:)"
+ - Name: CMBlockBufferCreateWithMemoryBlock
+-  SwiftName: "CMBlockBuffer.create(allocator:memoryBlock:blockLength:blockAllocator:customBlockSource:offsetToData:dataLength:flags:blockBufferOut:)"
++  SwiftName: "CMBlockBufferCreateWithMemoryBlock(allocator:memoryBlock:blockLength:blockAllocator:customBlockSource:offsetToData:dataLength:flags:blockBufferOut:)"
+ - Name: CMBlockBufferCreateWithBufferReference
+-  SwiftName: "CMBlockBuffer.create(allocator:referenceBuffer:offsetToData:dataLength:flags:blockBufferOut:)"
++  SwiftName: "CMBlockBufferCreateWithBufferReference(allocator:referenceBuffer:offsetToData:dataLength:flags:blockBufferOut:)"
+ - Name: CMBlockBufferCreateContiguous
+-  SwiftName: "CMBlockBuffer.createContiguous(allocator:self:blockAllocator:customBlockSource:offsetToData:dataLength:flags:blockBufferOut:)"
++  SwiftName: "CMBlockBufferCreateContiguous(allocator:sourceBuffer:blockAllocator:customBlockSource:offsetToData:dataLength:flags:blockBufferOut:)"
+ - Name: CMBlockBufferGetTypeID
+-  SwiftName: "getter:CMBlockBuffer.typeID()"
++  SwiftName: "CMBlockBufferGetTypeID()"
+ - Name: CMBlockBufferAppendMemoryBlock
+-  SwiftName: "CMBlockBuffer.appendMemoryBlock(self:_:length:blockAllocator:customBlockSource:offsetToData:dataLength:flags:)"
++  SwiftName: "CMBlockBufferAppendMemoryBlock(_:memoryBlock:length:blockAllocator:customBlockSource:offsetToData:dataLength:flags:)"
+ - Name: CMBlockBufferAppendBufferReference
+-  SwiftName: "CMBlockBuffer.appendBufferReference(self:_:offsetToData:dataLength:flags:)"
++  SwiftName: "CMBlockBufferAppendBufferReference(_:targetBBuf:offsetToData:dataLength:flags:)"
+ - Name: CMBlockBufferAssureBlockMemory
+-  SwiftName: "CMBlockBuffer.assureBlockMemory(self:)"
++  SwiftName: "CMBlockBufferAssureBlockMemory(_:)"
+ - Name: CMBlockBufferAccessDataBytes
+-  SwiftName: "CMBlockBuffer.accessDataBytes(self:atOffset:length:temporaryBlock:returnedPointerOut:)"
++  SwiftName: "CMBlockBufferAccessDataBytes(_:atOffset:length:temporaryBlock:returnedPointerOut:)"
+ - Name: CMBlockBufferCopyDataBytes
+-  SwiftName: "CMBlockBuffer.copyDataBytes(self:atOffset:dataLength:destination:)"
++  SwiftName: "CMBlockBufferCopyDataBytes(_:atOffset:dataLength:destination:)"
+ - Name: CMBlockBufferReplaceDataBytes
+-  SwiftName: "CMBlockBuffer.replaceDataBytes(with:self:offsetIntoDestination:dataLength:)"
++  SwiftName: "CMBlockBufferReplaceDataBytes(with:blockBuffer:offsetIntoDestination:dataLength:)"
+ - Name: CMBlockBufferFillDataBytes
+-  SwiftName: "CMBlockBuffer.fillDataBytes(with:self:offsetIntoDestination:dataLength:)"
++  SwiftName: "CMBlockBufferFillDataBytes(with:blockBuffer:offsetIntoDestination:dataLength:)"
+ - Name: CMBlockBufferGetDataPointer
+-  SwiftName: "CMBlockBuffer.getDataPointer(self:atOffset:lengthAtOffsetOut:totalLengthOut:dataPointerOut:)"
++  SwiftName: "CMBlockBufferGetDataPointer(_:atOffset:lengthAtOffsetOut:totalLengthOut:dataPointerOut:)"
+ - Name: CMBlockBufferGetDataLength
+-  SwiftName: "getter:CMBlockBuffer.dataLength(self:)"
++  SwiftName: "CMBlockBufferGetDataLength(_:)"
+ - Name: CMBlockBufferIsRangeContiguous
+-  SwiftName: "CMBlockBuffer.isRangeContiguous(self:atOffset:length:)"
++  SwiftName: "CMBlockBufferIsRangeContiguous(_:atOffset:length:)"
+ - Name: CMBlockBufferIsEmpty
+-  SwiftName: "getter:CMBlockBuffer.isEmpty(self:)"
++  SwiftName: "CMBlockBufferIsEmpty(_:)"
+ #pragma mark .. CMBufferQueue
+ - Name: CMBufferQueueGetCallbacksForUnsortedSampleBuffers
+-  SwiftName: "getter:CMBufferQueue.callbacksForUnsortedSampleBuffers()"
++  SwiftName: "CMBufferQueueGetCallbacksForUnsortedSampleBuffers()"
+ - Name: CMBufferQueueGetCallbacksForSampleBuffersSortedByOutputPTS
+-  SwiftName: "getter:CMBufferQueue.callbacksForSampleBuffersSortedByOutputPTS()"
++  SwiftName: "CMBufferQueueGetCallbacksForSampleBuffersSortedByOutputPTS()"
+ - Name: CMBufferQueueCreate
+-  SwiftName: "CMBufferQueue.create(allocator:capacity:callbacks:queueOut:)"
++  SwiftName: "CMBufferQueueCreate(allocator:capacity:callbacks:queueOut:)"
+ - Name: CMBufferQueueGetTypeID
+-  SwiftName: "getter:CMBufferQueue.typeID()"
++  SwiftName: "CMBufferQueueGetTypeID()"
+ - Name: CMBufferQueueEnqueue
+-  SwiftName: "CMBufferQueue.enqueue(self:_:)"
++  SwiftName: "CMBufferQueueEnqueue(_:buffer:)"
+ - Name: CMBufferQueueDequeueAndRetain
+-  SwiftName: "CMBufferQueue.dequeue(self:)"
++  SwiftName: "CMBufferQueueDequeue(_:)"
+ - Name: CMBufferQueueDequeueIfDataReadyAndRetain
+-  SwiftName: "CMBufferQueue.dequeueIfDataReady(self:)"
++  SwiftName: "CMBufferQueueDequeueIfDataReady(_:)"
+ - Name: CMBufferQueueGetHead
+-  SwiftName: "getter:CMBufferQueue.head(self:)"
++  SwiftName: "CMBufferQueueGetHead(_:)"
+ - Name: CMBufferQueueIsEmpty
+-  SwiftName: "getter:CMBufferQueue.isEmpty(self:)"
++  SwiftName: "CMBufferQueueIsEmpty(_:)"
+ - Name: CMBufferQueueMarkEndOfData
+-  SwiftName: "CMBufferQueue.markEndOfData(self:)"
++  SwiftName: "CMBufferQueueMarkEndOfData(_:)"
+ - Name: CMBufferQueueContainsEndOfData
+-  SwiftName: "getter:CMBufferQueue.containsEndOfData(self:)"
++  SwiftName: "CMBufferQueueContainsEndOfData(_:)"
+ - Name: CMBufferQueueIsAtEndOfData
+-  SwiftName: "getter:CMBufferQueue.isAtEndOfData(self:)"
++  SwiftName: "CMBufferQueueIsAtEndOfData(_:)"
+ - Name: CMBufferQueueReset
+-  SwiftName: "CMBufferQueue.reset(self:)"
++  SwiftName: "CMBufferQueueReset(_:)"
+ - Name: CMBufferQueueResetWithCallback
+-  SwiftName: "CMBufferQueue.resetWithCallback(self:_:refcon:)"
++  SwiftName: "CMBufferQueueResetWithCallback(_:callback:refcon:)"
+ - Name: CMBufferQueueGetBufferCount
+-  SwiftName: "getter:CMBufferQueue.bufferCount(self:)"
++  SwiftName: "CMBufferQueueGetBufferCount(_:)"
+ - Name: CMBufferQueueGetDuration
+-  SwiftName: "getter:CMBufferQueue.duration(self:)"
++  SwiftName: "CMBufferQueueGetDuration(_:)"
+ - Name: CMBufferQueueGetMinDecodeTimeStamp
+-  SwiftName: "getter:CMBufferQueue.minDecodeTimeStamp(self:)"
++  SwiftName: "CMBufferQueueGetMinDecodeTimeStamp(_:)"
+ - Name: CMBufferQueueGetFirstDecodeTimeStamp
+-  SwiftName: "getter:CMBufferQueue.firstDecodeTimeStamp(self:)"
++  SwiftName: "CMBufferQueueGetFirstDecodeTimeStamp(_:)"
+ - Name: CMBufferQueueGetMinPresentationTimeStamp
+-  SwiftName: "getter:CMBufferQueue.minPresentationTimeStamp(self:)"
++  SwiftName: "CMBufferQueueGetMinPresentationTimeStamp(_:)"
+ - Name: CMBufferQueueGetFirstPresentationTimeStamp
+-  SwiftName: "getter:CMBufferQueue.firstPresentationTimeStamp(self:)"
++  SwiftName: "CMBufferQueueGetFirstPresentationTimeStamp(_:)"
+ - Name: CMBufferQueueGetMaxPresentationTimeStamp
+-  SwiftName: "getter:CMBufferQueue.maxPresentationTimeStamp(self:)"
++  SwiftName: "CMBufferQueueGetMaxPresentationTimeStamp(_:)"
+ - Name: CMBufferQueueGetEndPresentationTimeStamp
+-  SwiftName: "getter:CMBufferQueue.endPresentationTimeStamp(self:)"
++  SwiftName: "CMBufferQueueGetEndPresentationTimeStamp(_:)"
+ - Name: CMBufferQueueGetTotalSize
+-  SwiftName: "getter:CMBufferQueue.totalSize(self:)"
++  SwiftName: "CMBufferQueueGetTotalSize(_:)"
+ - Name: CMBufferQueueInstallTrigger
+-  SwiftName: "CMBufferQueue.installTrigger(self:callback:refcon:condition:time:triggerTokenOut:)"
++  SwiftName: "CMBufferQueueInstallTrigger(_:callback:refcon:condition:time:triggerTokenOut:)"
+ - Name: CMBufferQueueInstallTriggerWithIntegerThreshold
+-  SwiftName: "CMBufferQueue.installTrigger(self:callback:refcon:condition:threshold:triggerTokenOut:)"
++  SwiftName: "CMBufferQueueInstallTriggerWithIntegerThreshold(_:callback:refcon:condition:threshold:triggerTokenOut:)"
+ - Name: CMBufferQueueRemoveTrigger
+-  SwiftName: "CMBufferQueue.removeTrigger(self:_:)"
++  SwiftName: "CMBufferQueueRemoveTrigger(_:triggerToken:)"
+ - Name: CMBufferQueueTestTrigger
+-  SwiftName: "CMBufferQueue.testTrigger(self:_:)"
++  SwiftName: "CMBufferQueueTestTrigger(_:triggerToken:)"
+ - Name: CMBufferQueueCallForEachBuffer
+-  SwiftName: "CMBufferQueue.callForEachBuffer(self:_:refcon:)"
++  SwiftName: "CMBufferQueueCallForEachBuffer(_:callback:refcon:)"
+ - Name: CMBufferQueueSetValidationCallback
+-  SwiftName: "CMBufferQueue.setValidationCallback(self:_:refcon:)"
++  SwiftName: "CMBufferQueueSetValidationCallback(_:callback:refcon:)"
+ #pragma mark .. CMFormatDescription
+ - Name: CMFormatDescriptionCreate
+-  SwiftName: "CMFormatDescription.create(allocator:mediaType:mediaSubType:extensions:formatDescriptionOut:)"
++  SwiftName: "CMFormatDescriptionCreate(allocator:mediaType:mediaSubType:extensions:formatDescriptionOut:)"
+ - Name: CMFormatDescriptionGetTypeID
+-  SwiftName: "getter:CMFormatDescription.typeID()"
++  SwiftName: "CMFormatDescriptionGetTypeID()"
+ - Name: CMFormatDescriptionEqual
+-  SwiftName: "CMFormatDescription.equalTo(self:_:)"
++  SwiftName: "CMFormatDescriptionEqual(_:otherFormatDescription:)"
+ - Name: CMFormatDescriptionEqualIgnoringExtensionKeys
+-  SwiftName: "CMFormatDescription.equalTo(self:_:extensionKeysToIgnore:sampleDescriptionExtensionAtomKeysToIgnore:)"
++  SwiftName: "CMFormatDescriptionEqualIgnoringExtensionKeys(_:otherFormatDescription:extensionKeysToIgnore:sampleDescriptionExtensionAtomKeysToIgnore:)"
+ - Name: CMFormatDescriptionGetMediaType
+-  SwiftName: "getter:CMFormatDescription.mediaType(self:)"
++  SwiftName: "CMFormatDescriptionGetMediaType(_:)"
+ - Name: CMFormatDescriptionGetMediaSubType
+-  SwiftName: "getter:CMFormatDescription.mediaSubType(self:)"
++  SwiftName: "CMFormatDescriptionGetMediaSubType(_:)"
+ - Name: CMFormatDescriptionGetExtensions
+-  SwiftName: "getter:CMFormatDescription.extensions(self:)"
++  SwiftName: "CMFormatDescriptionGetExtensions(_:)"
+ - Name: CMFormatDescriptionGetExtension
+-  SwiftName: "CMFormatDescription.getExtension(self:_:)"
++  SwiftName: "CMFormatDescriptionGetExtension(_:extensionKey:)"
+ - Name: CMAudioFormatDescriptionCreate
+-  SwiftName: "CMFormatDescription.createForAudio(allocator:asbd:layoutSize:layout:magicCookieSize:magicCookie:extensions:formatDescriptionOut:)"
++  SwiftName: "CMAudioFormatDescriptionCreate(allocator:asbd:layoutSize:layout:magicCookieSize:magicCookie:extensions:formatDescriptionOut:)"
+ - Name: CMAudioFormatDescriptionGetStreamBasicDescription
+-  SwiftName: "getter:CMFormatDescription.audioStreamBasicDescription(self:)"
++  SwiftName: "CMAudioFormatDescriptionGetStreamBasicDescription(_:)"
+ - Name: CMAudioFormatDescriptionGetMagicCookie
+-  SwiftName: "CMFormatDescription.getAudioMagicCookie(self:sizeOut:)"
++  SwiftName: "CMAudioFormatDescriptionGetMagicCookie(_:sizeOut:)"
+ - Name: CMAudioFormatDescriptionGetChannelLayout
+-  SwiftName: "CMFormatDescription.getAudioChannelLayout(self:sizeOut:)"
++  SwiftName: "CMAudioFormatDescriptionGetChannelLayout(_:sizeOut:)"
+ - Name: CMAudioFormatDescriptionGetFormatList
+-  SwiftName: "CMFormatDescription.getAudioFormatList(self:sizeOut:)"
++  SwiftName: "CMAudioFormatDescriptionGetFormatList(_:sizeOut:)"
+ - Name: CMAudioFormatDescriptionGetRichestDecodableFormat
+-  SwiftName: "getter:CMFormatDescription.richestDecodableAudioFormat(self:)"
++  SwiftName: "CMAudioFormatDescriptionGetRichestDecodableFormat(_:)"
+ - Name: CMAudioFormatDescriptionGetMostCompatibleFormat
+-  SwiftName: "getter:CMFormatDescription.mostCompatibleAudioFormat(self:)"
++  SwiftName: "CMAudioFormatDescriptionGetMostCompatibleFormat(_:)"
+ - Name: CMAudioFormatDescriptionCreateSummary
+-  SwiftName: "CMFormatDescription.createAudioSummary(allocator:formatDescriptionArray:flags:formatDescriptionOut:)"
++  SwiftName: "CMAudioFormatDescriptionCreateSummary(allocator:formatDescriptionArray:flags:formatDescriptionOut:)"
+ - Name: CMAudioFormatDescriptionEqual
+-  SwiftName: "CMFormatDescription.equalTo(self:_:equalityMask:equalityMaskOut:)"
++  SwiftName: "CMAudioFormatDescriptionEqual(_:otherFormatDescription:equalityMask:equalityMaskOut:)"
+ - Name: CMVideoFormatDescriptionCreate
+-  SwiftName: "CMFormatDescription.createForVideo(allocator:codecType:width:height:extensions:formatDescriptionOut:)"
++  SwiftName: "CMVideoFormatDescriptionCreate(allocator:codecType:width:height:extensions:formatDescriptionOut:)"
+ - Name: CMVideoFormatDescriptionCreateForImageBuffer
+-  SwiftName: "CMFormatDescription.createForVideo(allocator:imageBuffer:formatDescriptionOut:)"
++  SwiftName: "CMVideoFormatDescriptionCreateForImageBuffer(allocator:imageBuffer:formatDescriptionOut:)"
+ - Name: CMVideoFormatDescriptionCreateFromH264ParameterSets
+-  SwiftName: "CMFormatDescription.createForVideoFromH264ParameterSets(allocator:parameterSetCount:parameterSetPointers:parameterSetSizes:nalUnitHeaderLength:formatDescriptionOut:)"
++  SwiftName: "CMVideoFormatDescriptionCreateFromH264ParameterSets(allocator:parameterSetCount:parameterSetPointers:parameterSetSizes:nalUnitHeaderLength:formatDescriptionOut:)"
+ - Name: CMVideoFormatDescriptionCreateFromHEVCParameterSets
+-  SwiftName: "CMFormatDescription.createForVideoFromHEVCParameterSets(allocator:parameterSetCount:parameterSetPointers:parameterSetSizes:nalUnitHeaderLength:extensions:formatDescriptionOut:)"
++  SwiftName: "CMVideoFormatDescriptionCreateFromHEVCParameterSets(allocator:parameterSetCount:parameterSetPointers:parameterSetSizes:nalUnitHeaderLength:extensions:formatDescriptionOut:)"
+ - Name: CMVideoFormatDescriptionGetH264ParameterSetAtIndex
+-  SwiftName: "CMFormatDescription.getVideoH264ParameterSetAtIndex(self:_:parameterSetPointerOut:parameterSetSizeOut:parameterSetCountOut:nalUnitHeaderLengthOut:)"
++  SwiftName: "CMVideoFormatDescriptionGetH264ParameterSetAtIndex(_:parameterSetIndex:parameterSetPointerOut:parameterSetSizeOut:parameterSetCountOut:nalUnitHeaderLengthOut:)"
+ - Name: CMVideoFormatDescriptionGetHEVCParameterSetAtIndex
+-  SwiftName: "CMFormatDescription.getVideoHEVCParameterSetAtIndex(self:_:parameterSetPointerOut:parameterSetSizeOut:parameterSetCountOut:nalUnitHeaderLengthOut:)"
++  SwiftName: "CMVideoFormatDescriptionGetHEVCParameterSetAtIndex(_:parameterSetIndex:parameterSetPointerOut:parameterSetSizeOut:parameterSetCountOut:nalUnitHeaderLengthOut:)"
+ - Name: CMVideoFormatDescriptionGetDimensions
+-  SwiftName: "getter:CMFormatDescription.videoDimensions(self:)"
++  SwiftName: "CMVideoFormatDescriptionGetDimensions(_:)"
+ - Name: CMVideoFormatDescriptionGetPresentationDimensions
+-  SwiftName: "CMFormatDescription.getVideoPresentationDimensions(self:usePixelAspectRatio:useCleanAperture:)"
++  SwiftName: "CMVideoFormatDescriptionGetPresentationDimensions(_:usePixelAspectRatio:useCleanAperture:)"
+ - Name: CMVideoFormatDescriptionGetCleanAperture
+-  SwiftName: "CMFormatDescription.getVideoCleanAperture(self:originIsAtTopLeft:)"
++  SwiftName: "CMVideoFormatDescriptionGetCleanAperture(_:originIsAtTopLeft:)"
+ - Name: CMVideoFormatDescriptionGetExtensionKeysCommonWithImageBuffers
+-  SwiftName: "getter:CMFormatDescription.videoExtensionKeysCommonWithImageBuffers()"
++  SwiftName: "CMVideoFormatDescriptionGetExtensionKeysCommonWithImageBuffers()"
+ - Name: CMVideoFormatDescriptionMatchesImageBuffer
+-  SwiftName: "CMFormatDescription.matchesImageBuffer(self:_:)"
++  SwiftName: "CMVideoFormatDescriptionMatchesImageBuffer(_:imageBuffer:)"
+ - Name: CMMuxedFormatDescriptionCreate
+-  SwiftName: "CMFormatDescription.createForMuxed(allocator:muxType:extensions:formatDescriptionOut:)"
++  SwiftName: "CMMuxedFormatDescriptionCreate(allocator:muxType:extensions:formatDescriptionOut:)"
+ - Name: CMTextFormatDescriptionGetDisplayFlags
+-  SwiftName: "CMFormatDescription.getTextDisplayFlags(self:_:)"
++  SwiftName: "CMTextFormatDescriptionGetDisplayFlags(_:displayFlagsOut:)"
+ - Name: CMTextFormatDescriptionGetJustification
+-  SwiftName: "CMFormatDescription.getTextJustification(self:horizontalOut:verticalOut:)"
++  SwiftName: "CMTextFormatDescriptionGetJustification(_:horizontalOut:verticalOut:)"
+ - Name: CMTextFormatDescriptionGetDefaultTextBox
+-  SwiftName: "CMFormatDescription.getDefaultTextBox(self:originIsAtTopLeft:heightOfTextTrack:defaultTextBoxOut:)"
++  SwiftName: "CMTextFormatDescriptionGetDefaultTextBox(_:originIsAtTopLeft:heightOfTextTrack:defaultTextBoxOut:)"
+ - Name: CMTextFormatDescriptionGetDefaultStyle
+-  SwiftName: "CMFormatDescription.getTextDefaultStyle(self:localFontIDOut:boldOut:italicOut:underlineOut:fontSizeOut:colorComponentsOut:)"
++  SwiftName: "CMTextFormatDescriptionGetDefaultStyle(_:localFontIDOut:boldOut:italicOut:underlineOut:fontSizeOut:colorComponentsOut:)"
+ - Name: CMTextFormatDescriptionGetFontName
+-  SwiftName: "CMFormatDescription.getTextFontName(self:localFontID:fontNameOut:)"
++  SwiftName: "CMTextFormatDescriptionGetFontName(_:localFontID:fontNameOut:)"
+ - Name: CMTimeCodeFormatDescriptionCreate
+-  SwiftName: "CMFormatDescription.createForTimeCode(allocator:timeCodeFormatType:frameDuration:frameQuanta:flags:extensions:formatDescriptionOut:)"
++  SwiftName: "CMTimeCodeFormatDescriptionCreate(allocator:timeCodeFormatType:frameDuration:frameQuanta:flags:extensions:formatDescriptionOut:)"
+ - Name: CMTimeCodeFormatDescriptionGetFrameDuration
+-  SwiftName: "getter:CMFormatDescription.timeCodeFrameDuration(self:)"
++  SwiftName: "CMTimeCodeFormatDescriptionGetFrameDuration(_:)"
+ - Name: CMTimeCodeFormatDescriptionGetFrameQuanta
+-  SwiftName: "getter:CMFormatDescription.timeCodeFrameQuanta(self:)"
++  SwiftName: "CMTimeCodeFormatDescriptionGetFrameQuanta(_:)"
+ - Name: CMTimeCodeFormatDescriptionGetTimeCodeFlags
+-  SwiftName: "getter:CMFormatDescription.timeCodeFlags(self:)"
++  SwiftName: "CMTimeCodeFormatDescriptionGetTimeCodeFlags(_:)"
+ - Name: CMMetadataFormatDescriptionCreateWithKeys
+-  SwiftName: "CMFormatDescription.createForMetadata(allocator:metadataType:keys:formatDescriptionOut:)"
++  SwiftName: "CMMetadataFormatDescriptionCreateWithKeys(allocator:metadataType:keys:formatDescriptionOut:)"
+ - Name: CMMetadataFormatDescriptionCreateWithMetadataSpecifications
+-  SwiftName: "CMFormatDescription.createForMetadata(allocator:metadataType:metadataSpecifications:formatDescriptionOut:)"
++  SwiftName: "CMMetadataFormatDescriptionCreateWithMetadataSpecifications(allocator:metadataType:metadataSpecifications:formatDescriptionOut:)"
+ - Name: CMMetadataFormatDescriptionCreateWithMetadataFormatDescriptionAndMetadataSpecifications
+-  SwiftName: "CMFormatDescription.createForMetadata(allocator:sourceDescription:metadataSpecifications:formatDescriptionOut:)"
++  SwiftName: "CMMetadataFormatDescriptionCreateWithMetadataFormatDescriptionAndMetadataSpecifications(allocator:sourceDescription:metadataSpecifications:formatDescriptionOut:)"
+ - Name: CMMetadataFormatDescriptionCreateByMergingMetadataFormatDescriptions
+-  SwiftName: "CMFormatDescription.createForMetadataByMerging(allocator:sourceDescription:otherSourceDescription:formatDescriptionOut:)"
++  SwiftName: "CMMetadataFormatDescriptionCreateByMergingMetadataFormatDescriptions(allocator:sourceDescription:otherSourceDescription:formatDescriptionOut:)"
+ - Name: CMMetadataFormatDescriptionGetKeyWithLocalID
+-  SwiftName: "CMFormatDescription.getMetadataKeyWithLocalID(self:_:)"
++  SwiftName: "CMMetadataFormatDescriptionGetKeyWithLocalID(_:localKeyID:)"
+ - Name: CMMetadataFormatDescriptionGetIdentifiers
+-  SwiftName: "getter:CMFormatDescription.metadataIdentifiers(self:)"
++  SwiftName: "CMMetadataFormatDescriptionGetIdentifiers(_:)"
+ #pragma mark .. CMFormatDescriptionBridge
+ - Name: CMVideoFormatDescriptionCreateFromBigEndianImageDescriptionData
+-  SwiftName: "CMFormatDescription.createForVideo(allocator:bigEndianImageDescriptionData:size:stringEncoding:flavor:formatDescriptionOut:)"
++  SwiftName: "CMVideoFormatDescriptionCreateFromBigEndianImageDescriptionData(allocator:bigEndianImageDescriptionData:size:stringEncoding:flavor:formatDescriptionOut:)"
+ - Name: CMVideoFormatDescriptionCreateFromBigEndianImageDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.createForVideo(allocator:bigEndianImageDescriptionBlockBuffer:stringEncoding:flavor:formatDescriptionOut:)"
++  SwiftName: "CMVideoFormatDescriptionCreateFromBigEndianImageDescriptionBlockBuffer(allocator:bigEndianImageDescriptionBlockBuffer:stringEncoding:flavor:formatDescriptionOut:)"
+ - Name: CMVideoFormatDescriptionCopyAsBigEndianImageDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.copyAsBigEndianImageDescription(allocator:self:stringEncoding:flavor:blockBufferOut:)"
++  SwiftName: "CMVideoFormatDescriptionCopyAsBigEndianImageDescriptionBlockBuffer(allocator:videoFormatDescription:stringEncoding:flavor:blockBufferOut:)"
+ - Name: CMAudioFormatDescriptionCreateFromBigEndianSoundDescriptionData
+-  SwiftName: "CMFormatDescription.createForAudio(allocator:bigEndianSoundDescriptionData:size:flavor:formatDescriptionOut:)"
++  SwiftName: "CMAudioFormatDescriptionCreateFromBigEndianSoundDescriptionData(allocator:bigEndianSoundDescriptionData:size:flavor:formatDescriptionOut:)"
+ - Name: CMAudioFormatDescriptionCreateFromBigEndianSoundDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.createForAudio(allocator:bigEndianSoundDescriptionBlockBuffer:flavor:formatDescriptionOut:)"
++  SwiftName: "CMAudioFormatDescriptionCreateFromBigEndianSoundDescriptionBlockBuffer(allocator:bigEndianSoundDescriptionBlockBuffer:flavor:formatDescriptionOut:)"
+ - Name: CMAudioFormatDescriptionCopyAsBigEndianSoundDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.copyAsBigEndianSoundDescription(allocator:self:flavor:blockBufferOut:)"
++  SwiftName: "CMAudioFormatDescriptionCopyAsBigEndianSoundDescriptionBlockBuffer(allocator:audioFormatDescription:flavor:blockBufferOut:)"
+ - Name: CMDoesBigEndianSoundDescriptionRequireLegacyCBRSampleTableLayout
+-  SwiftName: "CMFormatDescription.bigEndianSoundDescriptionRequiresLegacyCBRSampleTableLayout(_:flavor:)"
++  SwiftName: "CMDoesBigEndianSoundDescriptionRequireLegacyCBRSampleTableLayout(_:flavor:)"
+ - Name: CMTextFormatDescriptionCreateFromBigEndianTextDescriptionData
+-  SwiftName: "CMFormatDescription.createForText(allocator:bigEndianTextDescriptionData:size:flavor:mediaType:formatDescriptionOut:)"
++  SwiftName: "CMTextFormatDescriptionCreateFromBigEndianTextDescriptionData(allocator:bigEndianTextDescriptionData:size:flavor:mediaType:formatDescriptionOut:)"
+ - Name: CMTextFormatDescriptionCreateFromBigEndianTextDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.createForText(allocator:bigEndianTextDescriptionBlockBuffer:flavor:mediaType:formatDescriptionOut:)"
++  SwiftName: "CMTextFormatDescriptionCreateFromBigEndianTextDescriptionBlockBuffer(allocator:bigEndianTextDescriptionBlockBuffer:flavor:mediaType:formatDescriptionOut:)"
+ - Name: CMTextFormatDescriptionCopyAsBigEndianTextDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.copyAsBigEndianTextDescription(allocator:self:flavor:blockBufferOut:)"
++  SwiftName: "CMTextFormatDescriptionCopyAsBigEndianTextDescriptionBlockBuffer(allocator:textFormatDescription:flavor:blockBufferOut:)"
+ - Name: CMClosedCaptionFormatDescriptionCreateFromBigEndianClosedCaptionDescriptionData
+-  SwiftName: "CMFormatDescription.createForClosedCaption(allocator:bigEndianClosedCaptionDescriptionData:size:flavor:formatDescriptionOut:)"
++  SwiftName: "CMClosedCaptionFormatDescriptionCreateFromBigEndianClosedCaptionDescriptionData(allocator:bigEndianClosedCaptionDescriptionData:size:flavor:formatDescriptionOut:)"
+ - Name: CMClosedCaptionFormatDescriptionCreateFromBigEndianClosedCaptionDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.createForClosedCaption(allocator:bigEndianClosedCaptionDescriptionBlockBuffer:flavor:formatDescriptionOut:)"
++  SwiftName: "CMClosedCaptionFormatDescriptionCreateFromBigEndianClosedCaptionDescriptionBlockBuffer(allocator:bigEndianClosedCaptionDescriptionBlockBuffer:flavor:formatDescriptionOut:)"
+ - Name: CMClosedCaptionFormatDescriptionCopyAsBigEndianClosedCaptionDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.copyAsBigEndianClosedCaptionDescription(allocator:self:flavor:blockBufferOut:)"
++  SwiftName: "CMClosedCaptionFormatDescriptionCopyAsBigEndianClosedCaptionDescriptionBlockBuffer(allocator:closedCaptionFormatDescription:flavor:blockBufferOut:)"
+ - Name: CMTimeCodeFormatDescriptionCreateFromBigEndianTimeCodeDescriptionData
+-  SwiftName: "CMFormatDescription.createForTimeCode(allocator:bigEndianTimeCodeDescriptionData:size:flavor:formatDescriptionOut:)"
++  SwiftName: "CMTimeCodeFormatDescriptionCreateFromBigEndianTimeCodeDescriptionData(allocator:bigEndianTimeCodeDescriptionData:size:flavor:formatDescriptionOut:)"
+ - Name: CMTimeCodeFormatDescriptionCreateFromBigEndianTimeCodeDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.createForTimeCode(allocator:bigEndianTimeCodeDescriptionBlockBuffer:flavor:formatDescriptionOut:)"
++  SwiftName: "CMTimeCodeFormatDescriptionCreateFromBigEndianTimeCodeDescriptionBlockBuffer(allocator:bigEndianTimeCodeDescriptionBlockBuffer:flavor:formatDescriptionOut:)"
+ - Name: CMTimeCodeFormatDescriptionCopyAsBigEndianTimeCodeDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.copyAsBigEndianTimeCodeDescription(allocator:self:flavor:blockBufferOut:)"
++  SwiftName: "CMTimeCodeFormatDescriptionCopyAsBigEndianTimeCodeDescriptionBlockBuffer(allocator:timeCodeFormatDescription:flavor:blockBufferOut:)"
+ - Name: CMMetadataFormatDescriptionCreateFromBigEndianMetadataDescriptionData
+-  SwiftName: "CMFormatDescription.createForMetadata(allocator:bigEndianMetadataDescriptionData:size:flavor:formatDescriptionOut:)"
++  SwiftName: "CMMetadataFormatDescriptionCreateFromBigEndianMetadataDescriptionData(allocator:bigEndianMetadataDescriptionData:size:flavor:formatDescriptionOut:)"
+ - Name: CMMetadataFormatDescriptionCreateFromBigEndianMetadataDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.createForMetadata(allocator:bigEndianMetadataDescriptionBlockBuffer:flavor:formatDescriptionOut:)"
++  SwiftName: "CMMetadataFormatDescriptionCreateFromBigEndianMetadataDescriptionBlockBuffer(allocator:bigEndianMetadataDescriptionBlockBuffer:flavor:formatDescriptionOut:)"
+ - Name: CMMetadataFormatDescriptionCopyAsBigEndianMetadataDescriptionBlockBuffer
+-  SwiftName: "CMFormatDescription.copyAsBigEndianMetadataDescription(allocator:self:flavor:blockBufferOut:)"
++  SwiftName: "CMMetadataFormatDescriptionCopyAsBigEndianMetadataDescriptionBlockBuffer(allocator:metadataFormatDescription:flavor:blockBufferOut:)"
+ #pragma mark .. CMMemoryPool
+ - Name: CMMemoryPoolGetTypeID
+-  SwiftName: "getter:CMMemoryPool.typeID()"
++  SwiftName: "CMMemoryPoolGetTypeID()"
+ - Name: CMMemoryPoolCreate
+-  SwiftName: "CMMemoryPool.init(options:)"
++  SwiftName: "CMMemoryPoolCreate(options:)"
+ - Name: CMMemoryPoolGetAllocator
+-  SwiftName: "getter:CMMemoryPool.allocator(self:)"
++  SwiftName: "CMMemoryPoolGetAllocator(_:)"
+ - Name: CMMemoryPoolFlush
+-  SwiftName: "CMMemoryPool.flush(self:)"
++  SwiftName: "CMMemoryPoolFlush(_:)"
+ - Name: CMMemoryPoolInvalidate
+-  SwiftName: "CMMemoryPool.invalidate(self:)"
++  SwiftName: "CMMemoryPoolInvalidate(_:)"
+ #pragma mark .. CMSampleBuffer
+ - Name: CMSampleBufferCreate
+-  SwiftName: "CMSampleBuffer.create(allocator:dataBuffer:dataReady:makeDataReadyCallback:refcon:formatDescription:sampleCount:sampleTimingEntryCount:sampleTimingArray:sampleSizeEntryCount:sampleSizeArray:sampleBufferOut:)"
++  SwiftName: "CMSampleBufferCreate(allocator:dataBuffer:dataReady:makeDataReadyCallback:refcon:formatDescription:sampleCount:sampleTimingEntryCount:sampleTimingArray:sampleSizeEntryCount:sampleSizeArray:sampleBufferOut:)"
+ - Name: CMSampleBufferCreateReady
+-  SwiftName: "CMSampleBuffer.createReady(allocator:dataBuffer:formatDescription:sampleCount:sampleTimingEntryCount:sampleTimingArray:sampleSizeEntryCount:sampleSizeArray:sampleBufferOut:)"
++  SwiftName: "CMSampleBufferCreateReady(allocator:dataBuffer:formatDescription:sampleCount:sampleTimingEntryCount:sampleTimingArray:sampleSizeEntryCount:sampleSizeArray:sampleBufferOut:)"
+ - Name: CMAudioSampleBufferCreateWithPacketDescriptions
+-  SwiftName: "CMSampleBuffer.createWithAudioPacketDescriptions(allocator:dataBuffer:dataReady:makeDataReadyCallback:refcon:formatDescription:sampleCount:presentationTimeStamp:packetDescriptions:sampleBufferOut:)"
++  SwiftName: "CMAudioSampleBufferCreateWithPacketDescriptions(allocator:dataBuffer:dataReady:makeDataReadyCallback:refcon:formatDescription:sampleCount:presentationTimeStamp:packetDescriptions:sampleBufferOut:)"
+ - Name: CMAudioSampleBufferCreateReadyWithPacketDescriptions
+-  SwiftName: "CMSampleBuffer.createReadyWithAudioPacketDescriptions(allocator:dataBuffer:formatDescription:sampleCount:presentationTimeStamp:packetDescriptions:sampleBufferOut:)"
++  SwiftName: "CMAudioSampleBufferCreateReadyWithPacketDescriptions(allocator:dataBuffer:formatDescription:sampleCount:presentationTimeStamp:packetDescriptions:sampleBufferOut:)"
+ - Name: CMSampleBufferCreateForImageBuffer
+-  SwiftName: "CMSampleBuffer.create(allocator:imageBuffer:dataReady:makeDataReadyCallback:refcon:formatDescription:sampleTiming:sampleBufferOut:)"
++  SwiftName: "CMSampleBufferCreateForImageBuffer(allocator:imageBuffer:dataReady:makeDataReadyCallback:refcon:formatDescription:sampleTiming:sampleBufferOut:)"
+ - Name: CMSampleBufferCreateReadyWithImageBuffer
+-  SwiftName: "CMSampleBuffer.createReady(allocator:imageBuffer:formatDescription:sampleTiming:sampleBufferOut:)"
++  SwiftName: "CMSampleBufferCreateReadyWithImageBuffer(allocator:imageBuffer:formatDescription:sampleTiming:sampleBufferOut:)"
+ - Name: CMSampleBufferCreateCopy
+-  SwiftName: "CMSampleBuffer.copy(allocator:self:sampleBufferOut:)"
++  SwiftName: "CMSampleBufferCreateCopy(allocator:sampleBuffer:sampleBufferOut:)"
+ - Name: CMSampleBufferCreateCopyWithNewTiming
+-  SwiftName: "CMSampleBuffer.copyWithNewTiming(allocator:self:sampleTimingEntryCount:sampleTimingArray:sampleBufferOut:)"
++  SwiftName: "CMSampleBufferCreateCopyWithNewTiming(allocator:sampleBuffer:sampleTimingEntryCount:sampleTimingArray:sampleBufferOut:)"
+ - Name: CMSampleBufferCopySampleBufferForRange
+-  SwiftName: "CMSampleBuffer.copyForRange(allocator:self:sampleRange:sampleBufferOut:)"
++  SwiftName: "CMSampleBufferCopySampleBufferForRange(allocator:sampleBuffer:sampleRange:sampleBufferOut:)"
+ - Name: CMSampleBufferGetTypeID
+-  SwiftName: "getter:CMSampleBuffer.typeID()"
++  SwiftName: "CMSampleBufferGetTypeID()"
+ - Name: CMSampleBufferSetDataBuffer
+-  SwiftName: "CMSampleBuffer.setDataBuffer(self:newValue:)"
++  SwiftName: "CMSampleBufferSetDataBuffer(_:newValue:)"
+ - Name: CMSampleBufferGetDataBuffer
+-  SwiftName: "getter:CMSampleBuffer.dataBuffer(self:)"
++  SwiftName: "CMSampleBufferGetDataBuffer(_:)"
+ - Name: CMSampleBufferGetImageBuffer
+-  SwiftName: "getter:CMSampleBuffer.imageBuffer(self:)"
++  SwiftName: "CMSampleBufferGetImageBuffer(_:)"
+ - Name: CMSampleBufferSetDataBufferFromAudioBufferList
+-  SwiftName: "CMSampleBuffer.setDataBufferFromAudioBufferList(self:blockBufferAllocator:blockBufferMemoryAllocator:flags:bufferList:)"
++  SwiftName: "CMSampleBufferSetDataBufferFromAudioBufferList(_:blockBufferAllocator:blockBufferMemoryAllocator:flags:bufferList:)"
+ - Name: CMSampleBufferGetAudioBufferListWithRetainedBlockBuffer
+-  SwiftName: "CMSampleBuffer.getAudioBufferList(self:bufferListSizeNeededOut:bufferListOut:bufferListSize:blockBufferAllocator:blockBufferMemoryAllocator:flags:blockBufferOut:)"
++  SwiftName: "CMSampleBufferGetAudioBufferListWithRetainedBlockBuffer(_:bufferListSizeNeededOut:bufferListOut:bufferListSize:blockBufferAllocator:blockBufferMemoryAllocator:flags:blockBufferOut:)"
+ - Name: CMSampleBufferGetAudioStreamPacketDescriptions
+-  SwiftName: "CMSampleBuffer.getAudioStreamPacketDescriptions(self:allocatedSize:packetDescriptionsOut:packetDescriptionsSizeNeededOut:)"
++  SwiftName: "CMSampleBufferGetAudioStreamPacketDescriptions(_:allocatedSize:packetDescriptionsOut:packetDescriptionsSizeNeededOut:)"
+ - Name: CMSampleBufferGetAudioStreamPacketDescriptionsPtr
+-  SwiftName: "CMSampleBuffer.getAudioStreamPacketDescriptionsPointer(self:_:sizeOut:)"
++  SwiftName: "CMSampleBufferGetAudioStreamPacketDescriptionsPtr(_:packetDescriptionsPointerOut:sizeOut:)"
+ - Name: CMSampleBufferCopyPCMDataIntoAudioBufferList
+-  SwiftName: "CMSampleBuffer.copyPCMData(self:at:frameCount:into:)"
++  SwiftName: "CMSampleBufferCopyPCMDataIntoAudioBufferList(_:at:frameCount:into:)"
+ - Name: CMSampleBufferSetDataReady
+-  SwiftName: "CMSampleBuffer.setDataReady(self:)"
++  SwiftName: "CMSampleBufferSetDataReady(_:)"
+ - Name: CMSampleBufferDataIsReady
+-  SwiftName: "getter:CMSampleBuffer.dataIsReady(self:)"
++  SwiftName: "CMSampleBufferDataIsReady(_:)"
+ - Name: CMSampleBufferSetDataFailed
+-  SwiftName: "CMSampleBuffer.setDataFailed(self:_:)"
++  SwiftName: "CMSampleBufferSetDataFailed(_:status:)"
+ - Name: CMSampleBufferHasDataFailed
+-  SwiftName: "CMSampleBuffer.hasDataFailed(self:_:)"
++  SwiftName: "CMSampleBufferHasDataFailed(_:statusOut:)"
+ - Name: CMSampleBufferMakeDataReady
+-  SwiftName: "CMSampleBuffer.makeDataReady(self:)"
++  SwiftName: "CMSampleBufferMakeDataReady(_:)"
+ - Name: CMSampleBufferTrackDataReadiness
+-  SwiftName: "CMSampleBuffer.trackDataReadiness(self:of:)"
++  SwiftName: "CMSampleBufferTrackDataReadiness(_:sampleBufferToTrack:)"
+ - Name: CMSampleBufferInvalidate
+-  SwiftName: "CMSampleBuffer.invalidate(self:)"
++  SwiftName: "CMSampleBufferInvalidate(_:)"
+ - Name: CMSampleBufferSetInvalidateCallback
+-  SwiftName: "CMSampleBuffer.setInvalidateCallback(self:_:refcon:)"
++  SwiftName: "CMSampleBufferSetInvalidateCallback(_:callback:refcon:)"
+ - Name: CMSampleBufferSetInvalidateHandler
+-  SwiftName: "CMSampleBuffer.setInvalidateHandler(self:_:)"
++  SwiftName: "CMSampleBufferSetInvalidateHandler(_:invalidateHandler:)"
+ - Name: CMSampleBufferIsValid
+-  SwiftName: "getter:CMSampleBuffer.isValid(self:)"
++  SwiftName: "CMSampleBufferIsValid(_:)"
+ - Name: CMSampleBufferGetNumSamples
+-  SwiftName: "getter:CMSampleBuffer.sampleCount(self:)"
++  SwiftName: "CMSampleBufferGetNumSamples(_:)"
+ - Name: CMSampleBufferGetDuration
+-  SwiftName: "getter:CMSampleBuffer.duration(self:)"
++  SwiftName: "CMSampleBufferGetDuration(_:)"
+ - Name: CMSampleBufferGetPresentationTimeStamp
+-  SwiftName: "getter:CMSampleBuffer.presentationTimeStamp(self:)"
++  SwiftName: "CMSampleBufferGetPresentationTimeStamp(_:)"
+ - Name: CMSampleBufferGetDecodeTimeStamp
+-  SwiftName: "getter:CMSampleBuffer.decodeTimeStamp(self:)"
++  SwiftName: "CMSampleBufferGetDecodeTimeStamp(_:)"
+ - Name: CMSampleBufferGetOutputDuration
+-  SwiftName: "CMSampleBuffer.outputDuration(self:)"
++  SwiftName: "CMSampleBufferGetOutputDuration(_:)"
+ - Name: CMSampleBufferGetOutputPresentationTimeStamp
+-  SwiftName: "getter:CMSampleBuffer.outputPresentationTimeStamp(self:)"
++  SwiftName: "CMSampleBufferGetOutputPresentationTimeStamp(_:)"
+ - Name: CMSampleBufferSetOutputPresentationTimeStamp
+-  SwiftName: "setter:CMSampleBuffer.outputPresentationTimeStamp(self:newValue:)"
++  SwiftName: "CMSampleBufferSetOutputPresentationTimeStamp(_:newValue:)"
+ - Name: CMSampleBufferGetOutputDecodeTimeStamp
+-  SwiftName: "getter:CMSampleBuffer.outputDecodeTimeStamp(self:)"
++  SwiftName: "CMSampleBufferGetOutputDecodeTimeStamp(_:)"
+ - Name: CMSampleBufferGetSampleTimingInfoArray
+-  SwiftName: "CMSampleBuffer.getSampleTimingInfoArray(self:entryCount:arrayToFill:entriesNeededOut:)"
++  SwiftName: "CMSampleBufferGetSampleTimingInfoArray(_:entryCount:arrayToFill:entriesNeededOut:)"
+ - Name: CMSampleBufferGetOutputSampleTimingInfoArray
+-  SwiftName: "CMSampleBuffer.getOutputSampleTimingInfoArray(self:entryCount:arrayToFill:entriesNeededOut:)"
++  SwiftName: "CMSampleBufferGetOutputSampleTimingInfoArray(_:entryCount:arrayToFill:entriesNeededOut:)"
+ - Name: CMSampleBufferGetSampleTimingInfo
+-  SwiftName: "CMSampleBuffer.getSampleTimingInfo(self:at:timingInfoOut:)"
++  SwiftName: "CMSampleBufferGetSampleTimingInfo(_:at:timingInfoOut:)"
+ - Name: CMSampleBufferGetSampleSizeArray
+-  SwiftName: "CMSampleBuffer.getSampleSizeArray(self:entryCount:arrayToFill:entriesNeededOut:)"
++  SwiftName: "CMSampleBufferGetSampleSizeArray(_:entryCount:arrayToFill:entriesNeededOut:)"
+ - Name: CMSampleBufferGetSampleSize
+-  SwiftName: "CMSampleBuffer.getSampleSize(self:at:)"
++  SwiftName: "CMSampleBufferGetSampleSize(_:at:)"
+ - Name: CMSampleBufferGetTotalSampleSize
+-  SwiftName: "getter:CMSampleBuffer.totalSampleSize(self:)"
++  SwiftName: "CMSampleBufferGetTotalSampleSize(_:)"
+ - Name: CMSampleBufferGetFormatDescription
+-  SwiftName: "getter:CMSampleBuffer.formatDescription(self:)"
++  SwiftName: "CMSampleBufferGetFormatDescription(_:)"
+ - Name: CMSampleBufferGetSampleAttachmentsArray
+-  SwiftName: "CMSampleBuffer.getSampleAttachmentsArray(self:createIfNecessary:)"
++  SwiftName: "CMSampleBufferGetSampleAttachmentsArray(_:createIfNecessary:)"
+ - Name: CMSampleBufferCallForEachSample
+-  SwiftName: "CMSampleBuffer.callForEachSample(self:_:refcon:)"
++  SwiftName: "CMSampleBufferCallForEachSample(_:callback:refcon:)"
+ - Name: CMSampleBufferCallBlockForEachSample
+-  SwiftName: "CMSampleBuffer.callForEachSample(self:_:)"
++  SwiftName: "CMSampleBufferCallBlockForEachSample(_:_:)"
+ #pragma mark .. CMSync
+ - Name: CMClockGetTypeID
+-  SwiftName: "getter:CMClock.typeID()"
++  SwiftName: "CMClockGetTypeID()"
+ - Name: CMClockGetHostTimeClock
+-  SwiftName: "getter:CMClock.hostTimeClock()"
++  SwiftName: "CMClockGetHostTimeClock()"
+ - Name: CMClockConvertHostTimeToSystemUnits
+-  SwiftName: "CMClock.convertHostTimeToSystemUnits(_:)"
++  SwiftName: "CMClockConvertHostTimeToSystemUnits(_:)"
+ - Name: CMClockMakeHostTimeFromSystemUnits
+-  SwiftName: "CMClock.convertHostTimeFromSystemUnitsToCMTime(_:)"
++  SwiftName: "CMClockMakeHostTimeFromSystemUnits(_:)"
+ - Name: CMClockGetTime
+-  SwiftName: "getter:CMClock.time(self:)"
++  SwiftName: "CMClockGetTime(_:)"
+ - Name: CMClockGetAnchorTime
+-  SwiftName: "CMClock.getAnchorTime(self:_:referenceClockTimeOut:)"
++  SwiftName: "CMClockGetAnchorTime(_:clockTimeOut:referenceClockTimeOut:)"
+ - Name: CMClockMightDrift
+-  SwiftName: "CMClock.mightDriftRelativeTo(self:otherClock:)"
++  SwiftName: "CMClockMightDrift(_:otherClock:)"
+ - Name: CMClockInvalidate
+-  SwiftName: "CMClock.invalidate(self:)"
++  SwiftName: "CMClockInvalidate(_:)"
+ - Name: CMTimebaseGetTypeID
+-  SwiftName: "getter:CMTimebase.typeID()"
++  SwiftName: "CMTimebaseGetTypeID()"
+ - Name: CMTimebaseCreateWithMasterClock
+-  SwiftName: "CMTimebase.create(allocator:masterClock:timebaseOut:)"
++  SwiftName: "CMTimebaseCreateWithMasterClock(allocator:masterClock:timebaseOut:)"
+ - Name: CMTimebaseCreateWithMasterTimebase
+-  SwiftName: "CMTimebase.create(allocator:masterTimebase:timebaseOut:)"
++  SwiftName: "CMTimebaseCreateWithMasterTimebase(allocator:masterTimebase:timebaseOut:)"
+ - Name: CMTimebaseCopyMasterTimebase
+-  SwiftName: "getter:CMTimebase.masterTimebase(self:)"
++  SwiftName: "CMTimebaseCopyMasterTimebase(_:)"
+ - Name: CMTimebaseCopyMasterClock
+-  SwiftName: "getter:CMTimebase.masterClock(self:)"
++  SwiftName: "CMTimebaseCopyMasterClock(_:)"
+ - Name: CMTimebaseCopyMaster
+-  SwiftName: "getter:CMTimebase.master(self:)"
++  SwiftName: "CMTimebaseCopyMaster(_:)"
+ - Name: CMTimebaseCopyUltimateMasterClock
+-  SwiftName: "getter:CMTimebase.ultimateMasterClock(self:)"
++  SwiftName: "CMTimebaseCopyUltimateMasterClock(_:)"
+ - Name: CMTimebaseGetTime
+-  SwiftName: "getter:CMTimebase.time(self:)"
++  SwiftName: "CMTimebaseGetTime(_:)"
+ - Name: CMTimebaseGetTimeWithTimeScale
+-  SwiftName: "CMTimebase.timeWithTimescale(self:_:method:)"
++  SwiftName: "CMTimebaseGetTimeWithTimeScale(_:timescale:method:)"
+ - Name: CMTimebaseSetTime
+-  SwiftName: "CMTimebase.setTime(self:_:)"
++  SwiftName: "CMTimebaseSetTime(_:time:)"
+ - Name: CMTimebaseSetAnchorTime
+-  SwiftName: "CMTimebase.setAnchorTime(self:_:immediateMasterTime:)"
++  SwiftName: "CMTimebaseSetAnchorTime(_:timebaseTime:immediateMasterTime:)"
+ - Name: CMTimebaseGetRate
+-  SwiftName: "getter:CMTimebase.rate(self:)"
++  SwiftName: "CMTimebaseGetRate(_:)"
+ - Name: CMTimebaseGetTimeAndRate
+-  SwiftName: "CMTimebase.getTimeAndRate(self:timeOut:rateOut:)"
++  SwiftName: "CMTimebaseGetTimeAndRate(_:timeOut:rateOut:)"
+ - Name: CMTimebaseSetRate
+-  SwiftName: "CMTimebase.setRate(self:_:)"
++  SwiftName: "CMTimebaseSetRate(_:rate:)"
+ - Name: CMTimebaseSetRateAndAnchorTime
+-  SwiftName: "CMTimebase.setRate(self:_:anchorTime:immediateMasterTime:)"
++  SwiftName: "CMTimebaseSetRateAndAnchorTime(_:rate:anchorTime:immediateMasterTime:)"
+ - Name: CMTimebaseGetEffectiveRate
+-  SwiftName: "getter:CMTimebase.effectiveRate(self:)"
++  SwiftName: "CMTimebaseGetEffectiveRate(_:)"
+ - Name: CMTimebaseAddTimer
+-  SwiftName: "CMTimebase.addTimer(self:_:runloop:)"
++  SwiftName: "CMTimebaseAddTimer(_:timer:runloop:)"
+ - Name: CMTimebaseRemoveTimer
+-  SwiftName: "CMTimebase.removeTimer(self:_:)"
++  SwiftName: "CMTimebaseRemoveTimer(_:timer:)"
+ - Name: CMTimebaseSetTimerNextFireTime
+-  SwiftName: "CMTimebase.setTimerNextFireTime(self:_:fireTime:flags:)"
++  SwiftName: "CMTimebaseSetTimerNextFireTime(_:timer:fireTime:flags:)"
+ - Name: CMTimebaseSetTimerToFireImmediately
+-  SwiftName: "CMTimebase.setTimerToFireImmediately(self:_:)"
++  SwiftName: "CMTimebaseSetTimerToFireImmediately(_:timer:)"
+ - Name: CMTimebaseAddTimerDispatchSource
+-  SwiftName: "CMTimebase.addTimer(self:_:)"
++  SwiftName: "CMTimebaseAddTimerDispatchSource(_:timerSource:)"
+ - Name: CMTimebaseRemoveTimerDispatchSource
+-  SwiftName: "CMTimebase.removeTimer(self:_:)"
++  SwiftName: "CMTimebaseRemoveTimerDispatchSource(_:timerSource:)"
+ - Name: CMTimebaseSetTimerDispatchSourceNextFireTime
+-  SwiftName: "CMTimebase.setTimerNextFireTime(self:_:fireTime:flags:)"
++  SwiftName: "CMTimebaseSetTimerDispatchSourceNextFireTime(_:timerSource:fireTime:flags:)"
+ - Name: CMTimebaseSetTimerDispatchSourceToFireImmediately
+-  SwiftName: "CMTimebase.setTimerToFireImmediately(self:_:)"
++  SwiftName: "CMTimebaseSetTimerDispatchSourceToFireImmediately(_:timerSource:)"
+ - Name: CMTimebaseNotificationBarrier
+-  SwiftName: "CMTimebase.notificationBarrier(self:)"
++  SwiftName: "CMTimebaseNotificationBarrier(_:)"
+ #pragma mark .. CMSimpleQueue
+ - Name: CMSimpleQueueGetTypeID
+-  SwiftName: "getter:CMSimpleQueue.typeID()"
++  SwiftName: "CMSimpleQueueGetTypeID()"
+ - Name: CMSimpleQueueCreate
+-  SwiftName: "CMSimpleQueue.create(allocator:capacity:queueOut:)"
++  SwiftName: "CMSimpleQueueCreate(allocator:capacity:queueOut:)"
+ - Name: CMSimpleQueueEnqueue
+-  SwiftName: "CMSimpleQueue.enqueue(self:_:)"
++  SwiftName: "CMSimpleQueueEnqueue(_:element:)"
+ - Name: CMSimpleQueueDequeue
+-  SwiftName: "CMSimpleQueue.dequeue(self:)"
++  SwiftName: "CMSimpleQueueDequeue(_:)"
+ - Name: CMSimpleQueueGetHead
+-  SwiftName: "getter:CMSimpleQueue.head(self:)"
++  SwiftName: "CMSimpleQueueGetHead(_:)"
+ - Name: CMSimpleQueueReset
+-  SwiftName: "CMSimpleQueue.reset(self:)"
++  SwiftName: "CMSimpleQueueReset(_:)"
+ - Name: CMSimpleQueueGetCapacity
+-  SwiftName: "getter:CMSimpleQueue.capacity(self:)"
++  SwiftName: "CMSimpleQueueGetCapacity(_:)"
+ - Name: CMSimpleQueueGetCount
+-  SwiftName: "getter:CMSimpleQueue.count(self:)"
++  SwiftName: "CMSimpleQueueGetCount(_:)"
+ #pragma mark .. CMTime
+ - Name: CMTimeMake
+-  SwiftName: "CMTime.init(value:timescale:)"
++  SwiftName: "CMTimeMake(value:timescale:)"
+ - Name: CMTimeMakeWithEpoch
+-  SwiftName: "CMTime.init(value:timescale:epoch:)"
++  SwiftName: "CMTimeMakeWithEpoch(value:timescale:epoch:)"
+ - Name: CMTimeMakeWithSeconds
+-  SwiftName: "CMTime.init(seconds:preferredTimescale:)"
++  SwiftName: "CMTimeMakeWithSeconds(_:preferredTimescale:)"
+ - Name: CMTimeGetSeconds
+-  SwiftName: "CMTime.getSeconds(self:)"
++  SwiftName: "CMTimeGetSeconds(_:)"
+ - Name: CMTimeConvertScale
+-  SwiftName: "CMTime.convertScale(self:_:method:)"
++  SwiftName: "CMTimeConvertScale(_:timescale:method:)"
+ - Name: CMTimeAdd
+-  SwiftName: "CMTime.add(self:_:)"
++  SwiftName: "CMTimeAdd(_:_:)"
+ - Name: CMTimeSubtract
+-  SwiftName: "CMTime.subtract(self:_:)"
++  SwiftName: "CMTimeSubtract(_:_:)"
+ - Name: CMTimeMultiply
+-  SwiftName: "CMTime.multiply(self:by:)"
++  SwiftName: "CMTimeMultiply(_:multiplier:)"
+ - Name: CMTimeMultiplyByFloat64
+-  SwiftName: "CMTime.multiply(self:by:)"
++  SwiftName: "CMTimeMultiplyByFloat64(_:multiplier:)"
+ - Name: CMTimeMultiplyByRatio
+-  SwiftName: "CMTime.multiply(self:by:divisor:)"
++  SwiftName: "CMTimeMultiplyByRatio(_:multiplier:divisor:)"
+ - Name: CMTimeCompare
+-  SwiftName: "CMTime.compare(_:_:)"
++  SwiftName: "CMTimeCompare(_:_:)"
+ - Name: CMTimeMinimum
+-  SwiftName: "CMTime.minimum(_:_:)"
++  SwiftName: "CMTimeMinimum(_:_:)"
+ - Name: CMTimeMaximum
+-  SwiftName: "CMTime.maximum(_:_:)"
++  SwiftName: "CMTimeMaximum(_:_:)"
+ - Name: CMTimeAbsoluteValue
+-  SwiftName: "getter:CMTime.absoluteValue(self:)"
++  SwiftName: "CMTimeAbsoluteValue(_:)"
+ - Name: CMTimeCopyAsDictionary
+-  SwiftName: "CMTime.dictionaryRepresentation(self:allocator:)"
++  SwiftName: "CMTimeCopyAsDictionary(_:allocator:)"
+ - Name: CMTimeMakeFromDictionary
+-  SwiftName: "CMTime.init(dictionaryRepresentation:)"
++  SwiftName: "CMTimeMakeFromDictionary(_:)"
+ - Name: CMTimeCopyDescription
+-  SwiftName: "CMTime.description(allocator:self:)"
++  SwiftName: "CMTimeCopyDescription(allocator:time:)"
+ - Name: CMTimeShow
+-  SwiftName: "CMTime.show(self:)"
++  SwiftName: "CMTimeShow(_:)"
+ #pragma mark .. CMTimeRange
+ - Name: CMTimeRangeMake
+-  SwiftName: "CMTimeRange.init(start:duration:)"
++  SwiftName: "CMTimeRangeMake(start:duration:)"
+ - Name: CMTimeRangeGetUnion
+-  SwiftName: "CMTimeRange.union(self:_:)"
++  SwiftName: "CMTimeRangeGetUnion(_:otherRange:)"
+ - Name: CMTimeRangeGetIntersection
+-  SwiftName: "CMTimeRange.intersection(self:_:)"
++  SwiftName: "CMTimeRangeGetIntersection(_:_otherRange:)"
+ - Name: CMTimeRangeContainsTime
+-  SwiftName: "CMTimeRange.contains(self:_:)"
++  SwiftName: "CMTimeRangeContainsTime(_:time:)"
+ - Name: CMTimeRangeContainsTimeRange
+-  SwiftName: "CMTimeRange.contains(self:_:)"
++  SwiftName: "CMTimeRangeContainsTimeRange(_:otherRange:)"
+ - Name: CMTimeRangeGetEnd
+-  SwiftName: "getter:CMTimeRange.end(self:)"
++  SwiftName: "CMTimeRangeGetEnd(_:)"
+ - Name: CMTimeMapTimeFromRangeToRange
+-  SwiftName: "CMTime.map(self:fromRange:toRange:)"
++  SwiftName: "CMTimeMapTimeFromRangeToRange(_:fromRange:toRange:)"
+ - Name: CMTimeClampToRange
+-  SwiftName: "CMTime.clamp(self:toRange:)"
++  SwiftName: "CMTimeClampToRange(_:range:)"
+ - Name: CMTimeMapDurationFromRangeToRange
+-  SwiftName: "CMTime.mapDuration(self:fromRange:toRange:)"
++  SwiftName: "CMTimeMapDurationFromRangeToRange(_:fromRange:toRange:)"
+ - Name: CMTimeFoldIntoRange
+-  SwiftName: "CMTime.fold(self:intoRange:)"
++  SwiftName: "CMTimeFoldIntoRange(_:foldRange:)"
+ - Name: CMTimeRangeFromTimeToTime
+-  SwiftName: "CMTimeRange.init(start:end:)"
++  SwiftName: "CMTimeRangeFromTimeToTime(start:end:)"
+ - Name: CMTimeRangeCopyAsDictionary
+-  SwiftName: "CMTimeRange.dictionaryRepresentation(self:allocator:)"
++  SwiftName: "CMTimeRangeCopyAsDictionary(_:allocator:)"
+ - Name: CMTimeRangeMakeFromDictionary
+-  SwiftName: "CMTimeRange.init(dictionaryRepresentation:)"
++  SwiftName: "CMTimeRangeMakeFromDictionary(_:)"
+ - Name: CMTimeRangeCopyDescription
+-  SwiftName: "CMTimeRange.description(allocator:self:)"
++  SwiftName: "CMTimeRangeCopyDescription(allocator:range:)"
+ - Name: CMTimeRangeShow
+-  SwiftName: "CMTimeRange.show(self:)"
++  SwiftName: "CMTimeRangeShow(_:)"
+ - Name: CMTimeMappingMake
+-  SwiftName: "CMTimeMapping.init(source:target:)"
++  SwiftName: "CMTimeMappingMake(source:target:)"
+ - Name: CMTimeMappingMakeEmpty
+-  SwiftName: "CMTimeMapping.makeEmpty(target:)"
++  SwiftName: "CMTimeMappingMakeEmpty(target:)"
+ - Name: CMTimeMappingCopyAsDictionary
+-  SwiftName: "CMTimeMapping.dictionaryRepresentation(self:allocator:)"
++  SwiftName: "CMTimeMappingCopyAsDictionary(_:allocator:)"
+ - Name: CMTimeMappingMakeFromDictionary
+-  SwiftName: "CMTimeMapping.init(dictionaryRepresentation:)"
++  SwiftName: "CMTimeMappingMakeFromDictionary(_:)"
+ - Name: CMTimeMappingCopyDescription
+-  SwiftName: "CMTimeMapping.description(allocator:self:)"
++  SwiftName: "CMTimeMappingCopyDescription(allocator:mapping:)"
+ - Name: CMTimeMappingShow
+-  SwiftName: "CMTimeMapping.show(self:)"
++  SwiftName: "CMTimeMappingShow(_:)"
+ #pragma mark -
+ #pragma mark Globals
+ Globals:
+@@ -525,17 +541,17 @@
+   SwiftName: "CMSoundDescriptionFlavor.mobile3GPFamily"
+ #pragma mark .. CMMemoryPool
+ - Name: kCMMemoryPoolOption_AgeOutPeriod
+-  SwiftName: "CMMemoryPool.ageOutPeriodOption"
++  SwiftName: "kCMMemoryPoolOption_AgeOutPeriod"
+ #pragma mark .. CMSampleBuffer
+ - Name: kCMTimingInfoInvalid
+   SwiftName: "CMSampleTimingInfo.invalid"
+ #pragma mark .. CMSync
+ - Name: kCMTimebaseNotification_EffectiveRateChanged
+-  SwiftName: "CMTimebase.effectiveRateChangedNotification"
++  SwiftName: "kCMTimebaseNotification_EffectiveRateChanged"
+ - Name: kCMTimebaseNotification_TimeJumped
+-  SwiftName: "CMTimebase.timeJumpedNotification"
++  SwiftName: "kCMTimebaseNotification_TimeJumped"
+ - Name: kCMTimebaseNotificationKey_EventTime
+-  SwiftName: "CMTimebase.eventTimeNotificationKey"
++  SwiftName: "kCMTimebaseNotificationKey_EventTime"
+ #pragma mark .. CMTime
+ - Name: kCMTimeInvalid
+   SwiftName: "CMTime.invalid"
+@@ -548,13 +564,13 @@
+ - Name: kCMTimeZero
+   SwiftName: "CMTime.zero"
+ - Name: kCMTimeValueKey
+-  SwiftName: "CMTime.valueKey"
++  SwiftName: "kCMTimeValueKey"
+ - Name: kCMTimeScaleKey
+-  SwiftName: "CMTime.scaleKey"
++  SwiftName: "kCMTimeScaleKey"
+ - Name: kCMTimeEpochKey
+-  SwiftName: "CMTime.epochKey"
++  SwiftName: "kCMTimeEpochKey"
+ - Name: kCMTimeFlagsKey
+-  SwiftName: "CMTime.flagsKey"
++  SwiftName: "kCMTimeFlagsKey"
+ #pragma mark .. CMTimeRange
+ - Name: kCMTimeRangeZero
+   SwiftName: "CMTimeRange.zero"
+@@ -563,14 +579,13 @@
+ - Name: kCMTimeMappingInvalid
+   SwiftName: "CMTimeMapping.invalid"
+ - Name: kCMTimeRangeStartKey
+-  SwiftName: "CMTimeRange.startKey"
++  SwiftName: "kCMTimeRangeStartKey"
+ - Name: kCMTimeRangeDurationKey
+-  SwiftName: "CMTimeRange.durationKey"
++  SwiftName: "kCMTimeRangeDurationKey"
+ - Name: kCMTimeMappingSourceKey
+-  SwiftName: "CMTimeMapping.sourceKey"
++  SwiftName: "kCMTimeMappingSourceKey"
+ - Name: kCMTimeMappingTargetKey
+-  SwiftName: "CMTimeMapping.targetKey"
+-
++  SwiftName: "kCMTimeMappingTargetKey"
+ 
+ #pragma mark -
+ #pragma mark SwiftVersions
+@@ -579,6 +594,21 @@
+ #pragma mark -
+ #pragma mark Functions
+   Functions:
++#pragma mark .. CMAttachment
++  - Name: CMSetAttachment
++    SwiftName: "CMSetAttachment(_:_:_:_:)"
++  - Name: CMGetAttachment
++    SwiftName: "CMGetAttachment(_:_:_:)"
++  - Name: CMRemoveAttachment
++    SwiftName: "CMRemoveAttachment(_:_:)"
++  - Name: CMRemoveAllAttachments
++    SwiftName: "CMRemoveAllAttachments(_:)"
++  - Name: CMCopyDictionaryOfAttachments
++    SwiftName: "CMCopyDictionaryOfAttachments(_:_:_:)"
++  - Name: CMSetAttachments
++    SwiftName: "CMSetAttachments(_:_:_:)"
++  - Name: CMPropagateAttachments
++    SwiftName: "CMPropagateAttachments(_:_:)"
+ #pragma mark .. CMAudioClock
+   - Name: CMAudioClockCreate
+     SwiftName: "CMAudioClockCreate(_:_:)"
+
+```
