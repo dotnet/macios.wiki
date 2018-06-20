@@ -1,4 +1,5 @@
 #Intents.framework
+https://github.com/xamarin/xamarin-macios/pull/4303
 
 ``` diff
 diff -ruN /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIdentifierString.h /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIdentifierString.h
