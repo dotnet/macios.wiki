@@ -1,5 +1,5 @@
 #MapKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/4296
 
 ``` diff
 diff -ruN /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h
