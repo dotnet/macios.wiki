@@ -85,7 +85,7 @@
 | **PDFKit** | [b1](PDFKit-iOS-xcode10-beta1) **???** <br>  [b2](PDFKit-iOS-xcode10-beta2) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode10-beta1) **???** <br>  [b2](PDFKit-macOS-xcode10-beta2) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode10-beta1) **???** <br>  | [b1](Photos-tvOS-xcode10-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode10-beta1) **???** <br>  |
 | **PhotosUI** | [~~b1~~](PhotosUI-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](PhotosUI-tvOS-xcode10-beta1) *nothing* <br>  | - | [b1](PhotosUI-macOS-xcode10-beta1) **???** <br>  |
-| **Print** | - | - | - | [b2](Print-macOS-xcode10-beta2) **???** <br>  |
+| ~~Print~~ | - | - | - | [~~b2~~](Print-macOS-xcode10-beta2) *nothing* <br>  |
 | **PrintCore** | - | - | - | [b2](PrintCore-macOS-xcode10-beta2) **???** <br>  |
 | QuartzComposer | - | - | - | [~~b1~~](QuartzComposer-macOS-xcode10-beta1) [PR4258](https://github.com/xamarin/xamarin-macios/pull/4258) <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-iOS-xcode10-beta2) **Sebastien** <br>  | [b1](QuartzCore-tvOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-tvOS-xcode10-beta2) **Sebastien** <br>  | - | [b1](QuartzCore-macOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-macOS-xcode10-beta2) **Sebastien** <br>  |
@@ -99,7 +99,7 @@
 | SpriteKit | [~~b1~~](SpriteKit-iOS-xcode10-beta1) [PR4263](https://github.com/xamarin/xamarin-macios/pull/4263) <br>  | [~~b1~~](SpriteKit-tvOS-xcode10-beta1) [PR4263](https://github.com/xamarin/xamarin-macios/pull/4263) <br>  | [~~b1~~](SpriteKit-watchOS-xcode10-beta1) [PR4263](https://github.com/xamarin/xamarin-macios/pull/4263) <br>  | [~~b1~~](SpriteKit-macOS-xcode10-beta1) [PR4263](https://github.com/xamarin/xamarin-macios/pull/4263) <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode10-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](StoreKit-macOS-xcode10-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode10-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode10-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode10-beta1) **???** <br>  |
-| **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode10-beta1) **Sebastien** <br>  | - | - |
+| TVMLKit | - | [~~b1~~](TVMLKit-tvOS-xcode10-beta1) [PR4325](https://github.com/xamarin/xamarin-macios/pull/4325) <br>  | - | - |
 | ~~TVServices~~ | - | [~~b1~~](TVServices-tvOS-xcode10-beta1) *nothing* <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode10-beta1) **Sebastien** <br>  | - | - |
 | UIKit | [~~b1~~](UIKit-iOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  [~~b2~~](UIKit-iOS-xcode10-beta2) *nothing* <br>  | [~~b1~~](UIKit-tvOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  [~~b2~~](UIKit-tvOS-xcode10-beta2) *nothing* <br>  | [~~b1~~](UIKit-watchOS-xcode10-beta1) [PR4253](https://github.com/xamarin/xamarin-macios/pull/4253) <br>  [~~b2~~](UIKit-watchOS-xcode10-beta2) *nothing* <br>  | - |
