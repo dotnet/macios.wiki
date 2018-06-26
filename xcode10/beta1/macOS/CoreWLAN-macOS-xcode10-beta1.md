@@ -38,15 +38,6 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetworkProfile.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetworkProfile.h
 --- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetworkProfile.h	2018-02-22 20:43:00.000000000 -0800
 +++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetworkProfile.h	2018-05-15 12:06:26.000000000 -0700
-@@ -70,6 +70,8 @@
-     NSInteger       _userRole;
-     
-     NSString        *_payloadUUID;
-+    
-+    NSUInteger      _addedBy;
- }
- 
- /*!
 @@ -188,7 +190,7 @@
   * @abstract
   * Set the service set identifier (SSID).
@@ -99,48 +90,4 @@ diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform
   * Invoked when the Wi-Fi link state changes.
   *
   * @discussion
-@@ -235,7 +202,9 @@
-         NSXPCConnection     *_xpcConnection;
-         
-         NSMutableSet        *_eventList;
--        
-+    
-+        dispatch_queue_t    _eventQueue;
-+
-         NSMutableDictionary *_interfaceMap;
-         
-         dispatch_queue_t    _mutex;
-@@ -272,7 +241,7 @@
-  * @abstract
-  * Initializes a CWWiFiClient object.
-  */
--- (nullable CWWiFiClient *)init NS_AVAILABLE_MAC(10_10);
-+- (instancetype)init NS_AVAILABLE_MAC(10_10);
- 
- /*! @functiongroup Getting a Wi-Fi Interface */
- 
-diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CoreWLAN.apinotes /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CoreWLAN.apinotes
---- /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CoreWLAN.apinotes	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CoreWLAN.apinotes	2018-05-15 12:05:35.000000000 -0700
-@@ -0,0 +1,19 @@
-+Name: CoreWLAN
-+SwiftVersions:
-+  - Version: 4.0
-+    Classes:
-+      - Name: CWNetwork
-+        Properties:
-+          - Name: wlanChannel
-+            PropertyKind: Instance
-+            Nullability: N
-+      - Name: CWMutableNetworkProfile
-+        Properties:
-+          - Name: ssidData
-+            PropertyKind: Instance
-+            Nullability: N
-+      - Name: CWWiFiClient
-+        Methods:
-+          - Selector: init
-+            MethodKind: Instance
-+            NullabilityOfRet: O
-
 ```
