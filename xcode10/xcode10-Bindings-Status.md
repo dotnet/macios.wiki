@@ -98,7 +98,7 @@
 | ~~Speech~~ | [~~b1~~](Speech-iOS-xcode10-beta1) *nothing* <br>  | - | - | - |
 | SpriteKit | [~~b1~~](SpriteKit-iOS-xcode10-beta1) [PR4263](https://github.com/xamarin/xamarin-macios/pull/4263) <br>  | [~~b1~~](SpriteKit-tvOS-xcode10-beta1) [PR4263](https://github.com/xamarin/xamarin-macios/pull/4263) <br>  | [~~b1~~](SpriteKit-watchOS-xcode10-beta1) [PR4263](https://github.com/xamarin/xamarin-macios/pull/4263) <br>  | [~~b1~~](SpriteKit-macOS-xcode10-beta1) [PR4263](https://github.com/xamarin/xamarin-macios/pull/4263) <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode10-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode10-beta1) **???** <br>  | - | [b1](StoreKit-macOS-xcode10-beta1) **???** <br>  |
-| **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode10-beta1) **Sebastien** <br>  | [b1](SystemConfiguration-tvOS-xcode10-beta1) **Sebastien** <br>  | - | [b1](SystemConfiguration-macOS-xcode10-beta1) **Sebastien** <br>  |
+| SystemConfiguration | [~~b1~~](SystemConfiguration-iOS-xcode10-beta1) [PR4357](https://github.com/xamarin/xamarin-macios/pull/4357) <br>  | [~~b1~~](SystemConfiguration-tvOS-xcode10-beta1) [PR4357](https://github.com/xamarin/xamarin-macios/pull/4357) <br>  | - | [~~b1~~](SystemConfiguration-macOS-xcode10-beta1) [PR4357](https://github.com/xamarin/xamarin-macios/pull/4357) <br>  |
 | TVMLKit | - | [~~b1~~](TVMLKit-tvOS-xcode10-beta1) [PR4325](https://github.com/xamarin/xamarin-macios/pull/4325) <br>  | - | - |
 | ~~TVServices~~ | - | [~~b1~~](TVServices-tvOS-xcode10-beta1) *nothing* <br>  | - | - |
 | TVUIKit | - | [~~b1~~](TVUIKit-tvOS-xcode10-beta1) [PR4346](https://github.com/xamarin/xamarin-macios/pull/4346) <br>  | - | - |
