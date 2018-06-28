@@ -1,5 +1,5 @@
 #CoreML.framework
-##Vincent
+https://github.com/xamarin/xamarin-macios/pull/4359
 
 ``` diff
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.13.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.apinotes /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX10.14.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.apinotes
