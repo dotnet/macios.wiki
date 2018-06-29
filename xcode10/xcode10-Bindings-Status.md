@@ -81,8 +81,8 @@
 | **OpenGL** | - | - | - | [b1](OpenGL-macOS-xcode10-beta1) **???** <br>  |
 | OpenGLES | [~~b1~~](OpenGLES-iOS-xcode10-beta1) [PR4366](https://github.com/xamarin/xamarin-macios/pull/4366) <br>  | [~~b1~~](OpenGLES-tvOS-xcode10-beta1) [PR4366](https://github.com/xamarin/xamarin-macios/pull/4366) <br>  | - | - |
 | **OTSVG** | [b2](OTSVG-iOS-xcode10-beta2) **???** <br>  | [b2](OTSVG-tvOS-xcode10-beta2) **???** <br>  | [b2](OTSVG-watchOS-xcode10-beta2) **???** <br>  | [b2](OTSVG-macOS-xcode10-beta2) **???** <br>  |
-| **PassKit** | [b1](PassKit-iOS-xcode10-beta1) **???** <br>  [b2](PassKit-iOS-xcode10-beta2) **???** <br>  | - | [b1](PassKit-watchOS-xcode10-beta1) **???** <br>  [b2](PassKit-watchOS-xcode10-beta2) **???** <br>  | - |
-| **PDFKit** | [b1](PDFKit-iOS-xcode10-beta1) **mandel-macaque** <br>  [b2](PDFKit-iOS-xcode10-beta2) **mandel-macaque** <br>  | - | - | [b1](PDFKit-macOS-xcode10-beta1) **mandel-macaque** <br>  [b2](PDFKit-macOS-xcode10-beta2) **mandel-macaque** <br>  |
+| **PassKit** | [b1](PassKit-iOS-xcode10-beta1) **mandel-macaque** <br>  [b2](PassKit-iOS-xcode10-beta2) **mandel-macaque** <br>  | - | [b1](PassKit-watchOS-xcode10-beta1) **???** <br>  [b2](PassKit-watchOS-xcode10-beta2) **mandel-macaque** <br>  | - |
+| **PDFKit** | [b1](PDFKit-iOS-xcode10-beta1) **alex** <br>  [b2](PDFKit-iOS-xcode10-beta2) **alex** <br>  | - | - | [b1](PDFKit-macOS-xcode10-beta1) **alex** <br>  [b2](PDFKit-macOS-xcode10-beta2) **alex** <br>  |
 | Photos | [~~b1~~](Photos-iOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  | [~~b1~~](Photos-tvOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  | - | [~~b1~~](Photos-macOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  |
 | PhotosUI | [~~b1~~](PhotosUI-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](PhotosUI-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](PhotosUI-macOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  |
 | ~~Print~~ | - | - | - | [~~b2~~](Print-macOS-xcode10-beta2) *nothing* <br>  |
