@@ -91,7 +91,7 @@
 | PhotosUI | [~~b1~~](PhotosUI-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](PhotosUI-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](PhotosUI-macOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  |
 | ~~Print~~ | - | - | - | [~~b2~~](Print-macOS-xcode10-beta2) *nothing* <br>  |
 | **PrintCore** | - | - | - | [b2](PrintCore-macOS-xcode10-beta2) **???** <br>  |
-| **Quartz** | - | - | - | [b3](Quartz-macOS-xcode10-beta3) **???** <br>  |
+| ~~Quartz~~ | - | - | - | [~~b3~~](Quartz-macOS-xcode10-beta3) *nothing* <br>  |
 | QuartzComposer | - | - | - | [~~b1~~](QuartzComposer-macOS-xcode10-beta1) [PR4258](https://github.com/xamarin/xamarin-macios/pull/4258) <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-iOS-xcode10-beta2) **Sebastien** <br>  | [b1](QuartzCore-tvOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-tvOS-xcode10-beta2) **Sebastien** <br>  | - | [b1](QuartzCore-macOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-macOS-xcode10-beta2) **Sebastien** <br>  |
 | QuickLook | [~~b1~~](QuickLook-iOS-xcode10-beta1) [PR4264](https://github.com/xamarin/xamarin-macios/pull/4264) <br>  [~~b2~~](QuickLook-iOS-xcode10-beta2) *nothing* <br>  | - | - | - |
@@ -117,7 +117,7 @@
 | **vImage** | [b1](vImage-iOS-xcode10-beta1) **???** <br>  | [b1](vImage-tvOS-xcode10-beta1) **???** <br>  | [b1](vImage-watchOS-xcode10-beta1) **???** <br>  | [b1](vImage-macOS-xcode10-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode10-beta1) **Alex** <br>  | [b1](Vision-tvOS-xcode10-beta1) **Alex** <br>  | - | [b1](Vision-macOS-xcode10-beta1) **Alex** <br>  |
 | WatchConnectivity | [~~b1~~](WatchConnectivity-iOS-xcode10-beta1) [PR4205](https://github.com/xamarin/xamarin-macios/pull/4205) <br>  | - | [~~b1~~](WatchConnectivity-watchOS-xcode10-beta1) [PR4205](https://github.com/xamarin/xamarin-macios/pull/4205) <br>  | - |
-| **WatchKit** | [~~b1~~](WatchKit-iOS-xcode10-beta1) [PR4204](https://github.com/xamarin/xamarin-macios/pull/4204) <br>  | - | [~~b1~~](WatchKit-watchOS-xcode10-beta1) [PR4204](https://github.com/xamarin/xamarin-macios/pull/4204) <br>  [~~b2~~](WatchKit-watchOS-xcode10-beta2) *nothing* <br>  [b3](WatchKit-watchOS-xcode10-beta3) **???** <br>  | - |
+| **WatchKit** | [~~b1~~](WatchKit-iOS-xcode10-beta1) [PR4204](https://github.com/xamarin/xamarin-macios/pull/4204) <br>  | - | [~~b1~~](WatchKit-watchOS-xcode10-beta1) [PR4204](https://github.com/xamarin/xamarin-macios/pull/4204) <br>  [~~b2~~](WatchKit-watchOS-xcode10-beta2) *nothing* <br>  [b3](WatchKit-watchOS-xcode10-beta3) **Sebastien** <br>  | - |
 | **WebKit** | [~~b1~~](WebKit-iOS-xcode10-beta1) *nothing* <br>  | - | - | [b1](WebKit-macOS-xcode10-beta1) **???** <br>  |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
