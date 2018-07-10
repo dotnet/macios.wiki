@@ -1,4 +1,5 @@
 #NaturalLanguage.framework
+https://github.com/xamarin/xamarin-macios/pull/4390
 
 ``` diff
 diff -ruN /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h
