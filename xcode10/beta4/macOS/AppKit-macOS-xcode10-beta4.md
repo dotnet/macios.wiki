@@ -2,33 +2,9 @@
 ## Chris
 
 ``` diff
-diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes
---- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes	2018-06-28 06:31:46.000000000 +0200
-+++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes	2018-07-11 04:26:32.000000000 +0200
-@@ -5498,6 +5498,12 @@
-   - Selector: "validateMenuItem:"
-     MethodKind: Instance
-     SwiftName: validateMenuItem(_:)
-+  - Selector: "validateToolbarItem:"
-+    MethodKind: Class
-+    SwiftName: validateToolbarItem(_:)
-+  - Selector: "validateToolbarItem:"
-+    MethodKind: Instance
-+    SwiftName: validateToolbarItem(_:)
-   - Selector: "valueClassForBinding:"
-     MethodKind: Class
-     SwiftName: valueClassForBinding(_:)
 diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAttributedString.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAttributedString.h
 --- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAttributedString.h	2018-06-28 06:40:11.000000000 +0200
 +++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSAttributedString.h	2018-07-11 04:41:48.000000000 +0200
-@@ -7,6 +7,7 @@
- */
- 
- #import <Foundation/NSAttributedString.h>
-+#import <Foundation/NSItemProvider.h>
- #import <AppKit/NSFontManager.h>
- #import <AppKit/NSText.h>
- #import <AppKit/NSPasteboard.h>
 @@ -185,9 +186,9 @@
  
  typedef NSString * NSAttributedStringDocumentReadingOptionKey NS_TYPED_EXTENSIBLE_ENUM;
@@ -45,30 +21,6 @@ diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.pl
 diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h
 --- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2018-06-28 06:40:12.000000000 +0200
 +++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2018-07-11 04:41:49.000000000 +0200
-@@ -179,7 +179,7 @@
- 
- /* An accessibility description can be set on an image.  This description will be used automatically by interface elements that display images.  Like all accessibility descriptions, the string should be a short localized string that does not include the name of the interface element.  For instance, "delete" rather than "delete button". 
- */
--@property (nullable, copy) NSString *accessibilityDescription	NS_AVAILABLE_MAC(10_6);
-+@property (nullable, copy) NSString *accessibilityDescription NS_AVAILABLE_MAC(10_6);
- 
- /* Make an NSImage referencing a CGImage.  The client should not assume anything about the image, other than that drawing it is equivalent to drawing the CGImage.
-  
-@@ -276,12 +276,11 @@
- 
- @end
- 
--#pragma mark -
--#pragma mark Standard Images
-+#pragma mark - Standard images
- 
- /* Standard images.  
-  
-- Most images are named by a specific function or situation where they are intended to be used.  In some cases, the artwork may be more generic than the name.  For example, the image for NSImageNameInvalidDataFreestandingTemplate is an arrow in 10.5.  Please do not use an image outside of the function for which it is intended - the artwork can change between releases.  The invalid data image could change to a yellow exclamation-point-in-triangle  icon.  If there is no image available for the situation you're interested in, please file a bug and use your own custom art in the meantime.
-+ Most images are named by a specific function or situation where they are intended to be used.  In some cases, the artwork may be more generic than the name.  For example, the image for NSImageNameInvalidDataFreestandingTemplate is an arrow in 10.5.  Please do not use an image outside of the function for which it is intended - the artwork can change between releases.  The invalid data image could change to a yellow exclamation-point-in-triangle icon.  If there is no image available for the situation you're interested in, please file a bug report, and use your own custom art in the meantime.
-  
-  The size of an image is also not guaranteed to be the same (or maintain the same aspect ratio) between releases, so you should explcitly size the image appropriately for your use.
- 
 @@ -289,18 +288,48 @@
   
   Some images also contain the word "Freestanding".  This indicates that an image is appropriate for use as a borderless button - it doesn't need any extra bezel artwork behind it.  For example, Safari uses NSImageNameStopProgressTemplate as the stop button in a button on its toolbar, while it uses NSImageNameStopProgressFreestandingTemplate in the downloads window where it appears inline with a progress indicator.
@@ -111,16 +63,6 @@ diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.pl
 +APPKIT_EXTERN NSImageName const NSImageNameStopProgressTemplate NS_AVAILABLE_MAC(10_5);
 +APPKIT_EXTERN NSImageName const NSImageNameTrashEmpty NS_AVAILABLE_MAC(10_6);
 +APPKIT_EXTERN NSImageName const NSImageNameTrashFull NS_AVAILABLE_MAC(10_6);
- 
--/*  This image is appropriate on an 'action' button.  An action button is a popup that has the same contents as the contextual menu for a related control.
-+/* This image is appropriate on an 'action' button.  An action button is a popup that has the same contents as the contextual menu for a related control.
-  */
- APPKIT_EXTERN NSImageName const NSImageNameActionTemplate NS_AVAILABLE_MAC(10_5); 
- 
--/*  This image can be used as a badge for a 'smart' item.  In 10.5, this and the 'action' image are both gears.  Please avoid using a gear for other situations, and if you do, use custom art.
-+/* This image can be used as a badge for a 'smart' item.  In 10.5, this and the 'action' image are both gears.  Please avoid using a gear for other situations, and if you do, use custom art.
-  */
- APPKIT_EXTERN NSImageName const NSImageNameSmartBadgeTemplate NS_AVAILABLE_MAC(10_5);
  
 @@ -311,13 +340,9 @@
  APPKIT_EXTERN NSImageName const NSImageNameColumnViewTemplate NS_AVAILABLE_MAC(10_5);
@@ -182,33 +124,9 @@ diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.pl
   */
  APPKIT_EXTERN NSImageName const NSImageNameTouchBarAddDetailTemplate NS_AVAILABLE_MAC(10_12_2);
  APPKIT_EXTERN NSImageName const NSImageNameTouchBarAddTemplate NS_AVAILABLE_MAC(10_12_2);
-diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h
---- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h	2018-06-28 06:40:12.000000000 +0200
-+++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImageView.h	2018-07-11 04:41:49.000000000 +0200
-@@ -15,10 +15,9 @@
-     /* All instance variables are private */
-     struct __IVFlags {
-         unsigned int _hasImageSubview:1;
--        unsigned int _usesCachedImage:1;
-         unsigned int _usesSubview:1;
-         unsigned int _hasCachedUsesSubview:1;
--        unsigned int _unused:22;
-+        unsigned int _unused:23;
-         unsigned int _rejectsMultiFileDrops:1;
-         unsigned int _compatibleScalingAndAlignment:1;
-         unsigned int _reserved:1;
 diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h
 --- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h	2018-06-28 06:40:12.000000000 +0200
 +++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSLayoutManager.h	2018-07-11 04:41:49.000000000 +0200
-@@ -1,7 +1,7 @@
- /*
-         NSLayoutManager.h
-         Application Kit
--        Copyright (c) 1994-2017, Apple Inc.
-+        Copyright (c) 1994-2018, Apple Inc.
-         All rights reserved.
- */
- 
 @@ -231,6 +231,9 @@
  // Even if non-contiguous layout is allowed, it may not always be used, and there may not always be layout holes.  This method returns YES if there might currently be non-contiguous portions of the text laid out.
  @property (readonly) BOOL hasNonContiguousLayout NS_AVAILABLE(10_5, 7_0);
@@ -409,27 +327,6 @@ diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.pl
  NS_CLASS_DEPRECATED_MAC(10_2, 10_7, "Use GL_EXT_framebuffer_object instead")
  @interface NSOpenGLPixelBuffer : NSObject
  {
-@@ -140,13 +150,13 @@
- }
- 
- /*
--** size width and height must be powers of two for 1D or 2D or CUBE_MAP targets
--** size width and height must also be equal for CUBE_MAP target
--** target should be one of GL_TEXTURE_1D, GL_TEXTURE_2D, GL_TEXTURE_CUBE_MAP or GL_TEXTURE_RECTANGLE_EXT
--** internalFormat should be GL_RGB, GL_RGBA or GL_DEPTH_COMPONENT
--** maxLevel specifies the desired maximum mipmap level, starting with 0.  Must be 0 for
--** TEXTURE_RECTANGLE targets.
--*/
-+ ** size width and height must be powers of two for 1D or 2D or CUBE_MAP targets
-+ ** size width and height must also be equal for CUBE_MAP target
-+ ** target should be one of GL_TEXTURE_1D, GL_TEXTURE_2D, GL_TEXTURE_CUBE_MAP or GL_TEXTURE_RECTANGLE_EXT
-+ ** internalFormat should be GL_RGB, GL_RGBA or GL_DEPTH_COMPONENT
-+ ** maxLevel specifies the desired maximum mipmap level, starting with 0.  Must be 0 for
-+ ** TEXTURE_RECTANGLE targets.
-+ */
- - (nullable instancetype)initWithTextureTarget:(GLenum)target textureInternalFormat:(GLenum)format textureMaxMipMapLevel:(GLint)maxLevel pixelsWide:(GLsizei)pixelsWide pixelsHigh:(GLsizei)pixelsHigh NS_DEPRECATED_MAC(10_2, 10_7); /* Use IOSurface instead of NSOpenGLPixelBuffer on Mac OS 10.7 and newer. */
- - (nullable NSOpenGLPixelBuffer *)initWithCGLPBufferObj:(null_unspecified struct _CGLPBufferObject *)pbuffer NS_DEPRECATED_MAC(10_6, 10_7); /* Use IOSurface instead of NSOpenGLPixelBuffer on Mac OS 10.7 and newer. */
- - (nullable struct _CGLPBufferObject *)CGLPBufferObj NS_RETURNS_INNER_POINTER NS_AVAILABLE_MAC(10_6) NS_DEPRECATED_MAC(10_6, 10_7); /* Use IOSurface instead of NSOpenGLPixelBuffer on Mac OS 10.7 and newer. */
 @@ -159,35 +169,36 @@
  
  
@@ -584,51 +481,9 @@ diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.pl
  
  @end
  
-diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h
---- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h	2018-06-28 06:40:13.000000000 +0200
-+++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSParagraphStyle.h	2018-07-11 04:41:49.000000000 +0200
-@@ -1,6 +1,6 @@
- /*
-         NSParagraphStyle.h
--        Copyright (c) 1994-2017, Apple Inc.  All rights reserved.
-+        Copyright (c) 1994-2018, Apple Inc.  All rights reserved.
-  
- 	NSParagraphStyle and NSMutableParagraphStyle hold paragraph style information
- 	NSTextTab holds information about a single tab stop
-diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSecureTextField.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSecureTextField.h
---- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSecureTextField.h	2018-06-28 06:40:13.000000000 +0200
-+++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSecureTextField.h	2018-07-11 04:41:50.000000000 +0200
-@@ -8,7 +8,7 @@
- #import <AppKit/NSTextField.h>
- #import <AppKit/NSTextFieldCell.h>
- 
--@interface NSSecureTextField : NSTextField <NSViewToolTipOwner> {
-+@interface NSSecureTextField : NSTextField {
- /*All instance variables are private*/
- }
- @end
-diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStringDrawing.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStringDrawing.h
---- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStringDrawing.h	2018-06-28 06:40:14.000000000 +0200
-+++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSStringDrawing.h	2018-07-11 04:41:50.000000000 +0200
-@@ -1,6 +1,6 @@
- /*
-         NSStringDrawing.h
--        Copyright (c) 1994-2017, Apple Inc.  All rights reserved.
-+        Copyright (c) 1994-2018, Apple Inc.  All rights reserved.
- */
- 
- #import <Foundation/NSString.h>
 diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h
 --- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h	2018-06-28 06:40:14.000000000 +0200
 +++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h	2018-07-11 04:41:50.000000000 +0200
-@@ -1,6 +1,6 @@
- /*
-         NSTextAttachment.h
--        Copyright (c) 1994-2017, Apple Inc.
-+        Copyright (c) 1994-2018, Apple Inc.
-         All rights reserved.
- */
- 
 @@ -118,8 +118,6 @@
      /*All instance variables are private*/
      NSTextAttachment *_attachment APPKIT_IVAR;
@@ -638,45 +493,7 @@ diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.pl
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContainer.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContainer.h
---- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContainer.h	2018-06-28 06:40:14.000000000 +0200
-+++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContainer.h	2018-07-11 04:41:50.000000000 +0200
-@@ -1,7 +1,7 @@
- /*
-         NSTextContainer.h
-         Application Kit
--        Copyright (c) 1994-2017, Apple Inc.
-+        Copyright (c) 1994-2018, Apple Inc.
-         All rights reserved.
- */
  
-diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorage.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorage.h
---- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorage.h	2018-06-28 06:40:14.000000000 +0200
-+++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextStorage.h	2018-07-11 04:41:50.000000000 +0200
-@@ -1,6 +1,6 @@
- /*
-         NSTextStorage.h
--        Copyright (c) 1994-2017, Apple Inc.
-+        Copyright (c) 1994-2018, Apple Inc.
-         All rights reserved.
- */
- 
-diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h
---- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h	2018-06-28 06:40:14.000000000 +0200
-+++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItem.h	2018-07-11 04:41:50.000000000 +0200
-@@ -62,9 +62,10 @@
-         unsigned int stateWasDisabledBeforeSheet:1;
-         unsigned int wantsToBeCentered:1;
-         unsigned int isMeasuring:1;
--        unsigned int ignoresMinMax:1;
-+        unsigned int ignoresEncodedMinMaxValue:1;
-+        unsigned int usesStaticMinMaxValues:1;
- 
--        unsigned int RESERVED:5;
-+        unsigned int RESERVED:4;
-     } _tbiFlags APPKIT_IVAR;
-     id                  _tbiReserved APPKIT_IVAR;
-         
 diff -ruN /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h
 --- /Applications/Xcode10-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h	2018-06-28 06:40:14.000000000 +0200
 +++ /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSWindow.h	2018-07-11 04:41:50.000000000 +0200
