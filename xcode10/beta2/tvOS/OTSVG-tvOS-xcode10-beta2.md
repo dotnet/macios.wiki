@@ -1,6 +1,9 @@
 #OTSVG.framework
 
 ``` diff
+
+It's a subframework and its umbrella header is not picked up by CoreText's one - i.e. xtro does not pick it up as valid API
+
 diff -ruN /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreText.framework/Frameworks/OTSVG.framework/Headers/OTSVG.h /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreText.framework/Frameworks/OTSVG.framework/Headers/OTSVG.h
 --- /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreText.framework/Frameworks/OTSVG.framework/Headers/OTSVG.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode10-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreText.framework/Frameworks/OTSVG.framework/Headers/OTSVG.h	2018-06-14 00:57:11.000000000 -0400

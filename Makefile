@@ -41,6 +41,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	SharedFileList			\
 	ScreenSaver				\
 	TWAIN					\
+	vecLib					\
 	VideoDecodeAcceleration	\
 
 # unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
