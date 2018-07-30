@@ -1,16 +1,17 @@
 TOP?=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode10-beta2.app
-XCODE_NEW=/Applications/Xcode10-beta3.app
+XCODE_OLD=/Applications/Xcode10-beta4.app
+XCODE_NEW=/Applications/Xcode10-beta5.app
 
 BRANCH?=$(PACKAGE_HEAD_BRANCH)
 WIKI=.
-SUFFIX=beta3
+SUFFIX=beta5
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
 UNSUPPORTED_FRAMEWORKS =	\
+	AE						\
 	AppKitScripting			\
 	ATS						\
 	AudioVideoBridging		\
