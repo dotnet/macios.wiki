@@ -1,5 +1,5 @@
 #PassKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/4537
 
 ``` diff
 diff -ruN /Applications/Xcode10-beta4.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKConstants.h /Applications/Xcode10-beta5.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKConstants.h
