@@ -1,5 +1,5 @@
-CoreGraphics.framework
-https://github.com/xamarin/xamarin-macios/pull/4198
+#CoreGraphics.framework
+https://github.com/xamarin/xamarin-macios/pull/4547
 
 ``` diff
  
