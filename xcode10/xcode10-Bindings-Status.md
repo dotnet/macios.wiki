@@ -88,7 +88,7 @@
 | Photos | [~~b1~~](Photos-iOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  | [~~b1~~](Photos-tvOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  | - | [~~b1~~](Photos-macOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  [~~b4~~](Photos-macOS-xcode10-beta4) [PR4484](https://github.com/xamarin/xamarin-macios/pull/4484) <br>  |
 | PhotosUI | [~~b1~~](PhotosUI-iOS-xcode10-beta1) *nothing* <br>  | [~~b1~~](PhotosUI-tvOS-xcode10-beta1) *nothing* <br>  | - | [~~b1~~](PhotosUI-macOS-xcode10-beta1) [PR4371](https://github.com/xamarin/xamarin-macios/pull/4371) <br>  |
 | ~~Print~~ | - | - | - | [~~b2~~](Print-macOS-xcode10-beta2) *nothing* <br>  |
-| **PrintCore** | - | - | - | [b2](PrintCore-macOS-xcode10-beta2) **???** <br>  |
+| ~~PrintCore~~ | - | - | - | [~~b2~~](PrintCore-macOS-xcode10-beta2) *nothing* <br>  |
 | ~~Quartz~~ | - | - | - | [~~b3~~](Quartz-macOS-xcode10-beta3) *nothing* <br>  |
 | QuartzComposer | - | - | - | [~~b1~~](QuartzComposer-macOS-xcode10-beta1) [PR4258](https://github.com/xamarin/xamarin-macios/pull/4258) <br>  [~~b4~~](QuartzComposer-macOS-xcode10-beta4) [PR4493](https://github.com/xamarin/xamarin-macios/pull/4493) <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-iOS-xcode10-beta2) **Sebastien** <br>  | [b1](QuartzCore-tvOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-tvOS-xcode10-beta2) **Sebastien** <br>  | - | [b1](QuartzCore-macOS-xcode10-beta1) **Sebastien** <br>  [b2](QuartzCore-macOS-xcode10-beta2) **Sebastien** <br>  |
