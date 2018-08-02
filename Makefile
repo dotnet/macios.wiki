@@ -19,6 +19,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	CarbonCore				\
 	CarbonSound				\
 	ColorSync				\
+	CoreMediaIO				\
 	CryptoTokenKit			\
 	HIServices				\
 	HIToolbox				\
