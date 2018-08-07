@@ -1,5 +1,5 @@
 #ImageIO.framework
-##mandel-macaque
+https://github.com/xamarin/xamarin-macios/pull/4587
 
 ``` diff
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h
