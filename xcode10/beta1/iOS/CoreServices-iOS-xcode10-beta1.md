@@ -1,5 +1,5 @@
 #CoreServices.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/4590
 
 ``` diff
 diff -ruN /Applications/Xcode94.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/CoreServices.h /Applications/Xcode10-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/CoreServices.h
