@@ -1,5 +1,6 @@
 #Intents.framework
-##Vincent
+https://github.com/xamarin/xamarin-macios/issues/4189
+https://trello.com/c/dtVv2a6R
 
 ``` diff
 diff -ruN /Applications/Xcode10-beta5.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h /Applications/Xcode10-beta6.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h
