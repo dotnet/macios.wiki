@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **CoreTelephony** | [b1](CoreTelephony-iOS-xcode10.1-beta1) **???** <br>  | - | - | - |
+| ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode10.1-beta1) *nothing* <br>  | - | - | - |
 | **GameController** | [b1](GameController-iOS-xcode10.1-beta1) **???** <br>  | [b1](GameController-tvOS-xcode10.1-beta1) **???** <br>  | - | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
