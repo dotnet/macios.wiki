@@ -4,7 +4,6 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode10.1-beta1) **???** <br>  | - | - | - |
 | **GameController** | [b1](GameController-iOS-xcode10.1-beta1) **???** <br>  | [b1](GameController-tvOS-xcode10.1-beta1) **???** <br>  | - | - |
-| **vecLib** | [b1](vecLib-iOS-xcode10.1-beta1) **???** <br>  | [b1](vecLib-tvOS-xcode10.1-beta1) **???** <br>  | [b1](vecLib-watchOS-xcode10.1-beta1) **???** <br>  | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
