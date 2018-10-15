@@ -4,12 +4,15 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~AppKit~~ | - | - | - | [~~b2~~](AppKit-macOS-xcode10.1-beta2) *nothing* <br>  |
 | **ClockKit** | - | - | [b2](ClockKit-watchOS-xcode10.1-beta2) **???** <br>  | - |
-| **CoreTelephony** | [~~b1~~](CoreTelephony-iOS-xcode10.1-beta1) *nothing* <br>  [b2](CoreTelephony-iOS-xcode10.1-beta2) **???** <br>  | - | - | [b2](CoreTelephony-macOS-xcode10.1-beta2) **???** <br>  |
+| **CoreTelephony** | [~~b1~~](CoreTelephony-iOS-xcode10.1-beta1) *nothing* <br>  [b2](CoreTelephony-iOS-xcode10.1-beta2) **???** <br>  [b3](CoreTelephony-iOS-xcode10.1-beta3) **???** <br>  | - | - | [b2](CoreTelephony-macOS-xcode10.1-beta2) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode10.1-beta1) **???** <br>  | [b1](GameController-tvOS-xcode10.1-beta1) **???** <br>  | - | [b2](GameController-macOS-xcode10.1-beta2) **???** <br>  |
+| **IdentityLookup** | [b3](IdentityLookup-iOS-xcode10.1-beta3) **???** <br>  | - | - | - |
+| **Intents** | [b3](Intents-iOS-xcode10.1-beta3) **???** <br>  | - | [b3](Intents-watchOS-xcode10.1-beta3) **???** <br>  | [b3](Intents-macOS-xcode10.1-beta3) **???** <br>  |
 | **MPSCore** | [b2](MPSCore-iOS-xcode10.1-beta2) **???** <br>  | [b2](MPSCore-tvOS-xcode10.1-beta2) **???** <br>  | - | [b2](MPSCore-macOS-xcode10.1-beta2) **???** <br>  |
 | ~~MPSImage~~ | [~~b2~~](MPSImage-iOS-xcode10.1-beta2) *nothing* <br>  | [~~b2~~](MPSImage-tvOS-xcode10.1-beta2) *nothing* <br>  | - | [~~b2~~](MPSImage-macOS-xcode10.1-beta2) *nothing* <br>  |
 | **MPSNeuralNetwork** | [b2](MPSNeuralNetwork-iOS-xcode10.1-beta2) **???** <br>  | [b2](MPSNeuralNetwork-tvOS-xcode10.1-beta2) **???** <br>  | - | [b2](MPSNeuralNetwork-macOS-xcode10.1-beta2) **???** <br>  |
 | **Security** | [b2](Security-iOS-xcode10.1-beta2) **???** <br>  | [b2](Security-tvOS-xcode10.1-beta2) **???** <br>  | [b2](Security-watchOS-xcode10.1-beta2) **???** <br>  | [b2](Security-macOS-xcode10.1-beta2) **???** <br>  |
+| **UIKit** | [b3](UIKit-iOS-xcode10.1-beta3) **???** <br>  | [b3](UIKit-tvOS-xcode10.1-beta3) **???** <br>  | [b3](UIKit-watchOS-xcode10.1-beta3) **???** <br>  | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
