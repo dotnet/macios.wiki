@@ -1,4 +1,5 @@
 #CoreTelephony.framework
+https://github.com/xamarin/xamarin-macios/pull/4993
 
 ``` diff
 diff -ruN /Applications/Xcode101-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreTelephony.framework/Headers/CTSubscriber.h /Applications/Xcode101-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreTelephony.framework/Headers/CTSubscriber.h
