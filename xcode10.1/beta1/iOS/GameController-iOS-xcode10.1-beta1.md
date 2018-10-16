@@ -1,4 +1,5 @@
 #GameController.framework
+https://github.com/xamarin/xamarin-macios/pull/4996
 
 ``` diff
 diff -ruN /Applications/Xcode10.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtendedGamepad.h /Applications/Xcode101-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtendedGamepad.h

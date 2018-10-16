@@ -5,7 +5,7 @@
 | ~~AppKit~~ | - | - | - | [~~b2~~](AppKit-macOS-xcode10.1-beta2) *nothing* <br>  |
 | ~~ClockKit~~ | - | - | [~~b2~~](ClockKit-watchOS-xcode10.1-beta2) *nothing* <br>  | - |
 | CoreTelephony | [~~b1~~](CoreTelephony-iOS-xcode10.1-beta1) *nothing* <br>  [~~b2~~](CoreTelephony-iOS-xcode10.1-beta2) [PR4993](https://github.com/xamarin/xamarin-macios/pull/4993) <br>  [~~b3~~](CoreTelephony-iOS-xcode10.1-beta3) *nothing* <br>  | - | - | [~~b2~~](CoreTelephony-macOS-xcode10.1-beta2) [PR4993](https://github.com/xamarin/xamarin-macios/pull/4993) <br>  |
-| **GameController** | [b1](GameController-iOS-xcode10.1-beta1) **???** <br>  | [b1](GameController-tvOS-xcode10.1-beta1) **???** <br>  | - | [b2](GameController-macOS-xcode10.1-beta2) **???** <br>  |
+| GameController | [~~b1~~](GameController-iOS-xcode10.1-beta1) [PR4996](https://github.com/xamarin/xamarin-macios/pull/4996) <br>  | [~~b1~~](GameController-tvOS-xcode10.1-beta1) [PR4996](https://github.com/xamarin/xamarin-macios/pull/4996) <br>  | - | [~~b2~~](GameController-macOS-xcode10.1-beta2) [PR4996](https://github.com/xamarin/xamarin-macios/pull/4996) <br>  |
 | **IdentityLookup** | [b3](IdentityLookup-iOS-xcode10.1-beta3) **???** <br>  | - | - | - |
 | **Intents** | [b3](Intents-iOS-xcode10.1-beta3) **???** <br>  | - | [b3](Intents-watchOS-xcode10.1-beta3) **???** <br>  | [b3](Intents-macOS-xcode10.1-beta3) **???** <br>  |
 | **MPSCore** | [b2](MPSCore-iOS-xcode10.1-beta2) **???** <br>  | [b2](MPSCore-tvOS-xcode10.1-beta2) **???** <br>  | - | [b2](MPSCore-macOS-xcode10.1-beta2) **???** <br>  |
