@@ -11,7 +11,7 @@
 | **MPSCore** | [b2](MPSCore-iOS-xcode10.1-beta2) **???** <br>  | [b2](MPSCore-tvOS-xcode10.1-beta2) **???** <br>  | - | [b2](MPSCore-macOS-xcode10.1-beta2) **???** <br>  |
 | ~~MPSImage~~ | [~~b2~~](MPSImage-iOS-xcode10.1-beta2) *nothing* <br>  | [~~b2~~](MPSImage-tvOS-xcode10.1-beta2) *nothing* <br>  | - | [~~b2~~](MPSImage-macOS-xcode10.1-beta2) *nothing* <br>  |
 | **MPSNeuralNetwork** | [b2](MPSNeuralNetwork-iOS-xcode10.1-beta2) **???** <br>  | [b2](MPSNeuralNetwork-tvOS-xcode10.1-beta2) **???** <br>  | - | [b2](MPSNeuralNetwork-macOS-xcode10.1-beta2) **???** <br>  |
-| **Security** | [b2](Security-iOS-xcode10.1-beta2) **???** <br>  | [b2](Security-tvOS-xcode10.1-beta2) **???** <br>  | [b2](Security-watchOS-xcode10.1-beta2) **???** <br>  | [b2](Security-macOS-xcode10.1-beta2) **???** <br>  |
+| Security | [~~b2~~](Security-iOS-xcode10.1-beta2) [PR5000](https://github.com/xamarin/xamarin-macios/pull/5000) <br>  | [~~b2~~](Security-tvOS-xcode10.1-beta2) [PR5000](https://github.com/xamarin/xamarin-macios/pull/5000) <br>  | [~~b2~~](Security-watchOS-xcode10.1-beta2) [PR5000](https://github.com/xamarin/xamarin-macios/pull/5000) <br>  | [~~b2~~](Security-macOS-xcode10.1-beta2) [PR5000](https://github.com/xamarin/xamarin-macios/pull/5000) <br>  |
 | ~~UIKit~~ | [~~b3~~](UIKit-iOS-xcode10.1-beta3) *nothing* <br>  | [~~b3~~](UIKit-tvOS-xcode10.1-beta3) *nothing* <br>  | [~~b3~~](UIKit-watchOS-xcode10.1-beta3) *nothing* <br>  | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.

@@ -1,4 +1,5 @@
 #Security.framework
+https://github.com/xamarin/xamarin-macios/pull/5000
 
 ``` diff
 diff -ruN /Applications/Xcode101-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Security.framework/Headers/SecTrust.h /Applications/Xcode101-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Security.framework/Headers/SecTrust.h
