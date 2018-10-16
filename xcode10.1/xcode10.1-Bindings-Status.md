@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~AppKit~~ | - | - | - | [~~b2~~](AppKit-macOS-xcode10.1-beta2) *nothing* <br>  |
-| **ClockKit** | - | - | [b2](ClockKit-watchOS-xcode10.1-beta2) **???** <br>  | - |
+| ~~ClockKit~~ | - | - | [~~b2~~](ClockKit-watchOS-xcode10.1-beta2) *nothing* <br>  | - |
 | **CoreTelephony** | [~~b1~~](CoreTelephony-iOS-xcode10.1-beta1) *nothing* <br>  [b2](CoreTelephony-iOS-xcode10.1-beta2) **???** <br>  [~~b3~~](CoreTelephony-iOS-xcode10.1-beta3) *nothing* <br>  | - | - | [b2](CoreTelephony-macOS-xcode10.1-beta2) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode10.1-beta1) **???** <br>  | [b1](GameController-tvOS-xcode10.1-beta1) **???** <br>  | - | [b2](GameController-macOS-xcode10.1-beta2) **???** <br>  |
 | **IdentityLookup** | [b3](IdentityLookup-iOS-xcode10.1-beta3) **???** <br>  | - | - | - |
