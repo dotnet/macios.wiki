@@ -69,15 +69,13 @@ Follow these steps to build and install Xamarin.iOS and Xamarin.Mac:
 
         $ cd xamarin-macios
 
-- Make sure that your `$PATH` does not contain any paths with spaces, see [Issue #3183](https://github.com/xamarin/xamarin-macios/issues/3183)
-
-        $ echo $PATH
-
 - Fetch dependencies and build everything:
 
         $ make world
 
 This step can take a long time. Be patient!
+
+If you run into problems and you've built the repo before, try `make git-clean-all` to ensure a clean state.
 
 
 - Make sure permissions are OK to install into system directories (this will ask for your password):
