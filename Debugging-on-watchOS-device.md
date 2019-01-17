@@ -6,6 +6,8 @@ Notes
 * Debugging is _slow_. In my tests it takes ~60 seconds + upload time (depends on the size of the app; calculate approx 60 seconds per 10mb for the watch app (myapp.app/Watch)) to hit a breakpoint at launch.
 * It's flaky. If it doesn't work, try again a couple of times.
 * Always use the watch charger. Without the charger it's much flakier.
+* If the device doesn't show up as a target in the IDE, check if "Connect via network" (wireless debugging) is enabled for the phone in Xcode, and if so, disable it, and instead connect to the phone using the USB cable. <!-- https://devdiv.visualstudio.com/DevDiv/_workitems/edit/770269 -->
+
 
 Known issues
 ------------
