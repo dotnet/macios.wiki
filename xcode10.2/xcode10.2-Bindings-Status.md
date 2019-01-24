@@ -5,7 +5,7 @@
 | **Accelerate** | [b1](Accelerate-iOS-xcode10.2-beta1) **???** <br>  | [b1](Accelerate-tvOS-xcode10.2-beta1) **???** <br>  | [b1](Accelerate-watchOS-xcode10.2-beta1) **???** <br>  | [b1](Accelerate-macOS-xcode10.2-beta1) **???** <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10.2-beta1) **???** <br>  |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode10.2-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode10.2-beta1) **???** <br>  |
-| **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode10.2-beta1) **???** <br>  | - | - | - |
+| ~~AuthenticationServices~~ | [~~b1~~](AuthenticationServices-iOS-xcode10.2-beta1) *nothing* <br>  | - | - | - |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode10.2-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode10.2-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode10.2-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode10.2-beta1) **???** <br>  |
 | **CarPlay** | [b1](CarPlay-iOS-xcode10.2-beta1) **???** <br>  | - | - | - |
 | **ClassKit** | [b1](ClassKit-iOS-xcode10.2-beta1) **???** <br>  | - | - | - |
