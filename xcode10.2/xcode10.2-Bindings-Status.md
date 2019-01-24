@@ -22,7 +22,7 @@
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode10.2-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode10.2-beta1) **???** <br>  |
 | ~~MediaAccessibility~~ | [~~b1~~](MediaAccessibility-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](MediaAccessibility-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [~~b1~~](MediaAccessibility-macOS-xcode10.2-beta1) *nothing* <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode10.2-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode10.2-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode10.2-beta1) **???** <br>  | - |
-| **Metal** | [b1](Metal-iOS-xcode10.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode10.2-beta1) **???** <br>  |
+| **Metal** | [~~b1~~](Metal-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](Metal-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [b1](Metal-macOS-xcode10.2-beta1) **???** <br>  |
 | **MetalPerformanceShaders** | [b1](MetalPerformanceShaders-iOS-xcode10.2-beta1) **???** <br>  | [b1](MetalPerformanceShaders-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](MetalPerformanceShaders-macOS-xcode10.2-beta1) **???** <br>  |
 | **MPSNeuralNetwork** | [b1](MPSNeuralNetwork-iOS-xcode10.2-beta1) **???** <br>  | [b1](MPSNeuralNetwork-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](MPSNeuralNetwork-macOS-xcode10.2-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode10.2-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode10.2-beta1) **???** <br>  | - |
