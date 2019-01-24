@@ -28,7 +28,7 @@
 | **PassKit** | [b1](PassKit-iOS-xcode10.2-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode10.2-beta1) **???** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode10.2-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode10.2-beta1) **???** <br>  |
 | **PhotosUI** | - | - | - | [b1](PhotosUI-macOS-xcode10.2-beta1) **???** <br>  |
-| **QuartzCore** | [b1](QuartzCore-iOS-xcode10.2-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode10.2-beta1) **???** <br>  |
+| ~~QuartzCore~~ | [~~b1~~](QuartzCore-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](QuartzCore-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [~~b1~~](QuartzCore-macOS-xcode10.2-beta1) *nothing* <br>  |
 | **SafariServices** | - | - | - | [b1](SafariServices-macOS-xcode10.2-beta1) **???** <br>  |
 | ~~SceneKit~~ | [~~b1~~](SceneKit-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-macOS-xcode10.2-beta1) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode10.2-beta1) **Sebastien** <br>  | [b1](Security-tvOS-xcode10.2-beta1) **Sebastien** <br>  | [b1](Security-watchOS-xcode10.2-beta1) **Sebastien** <br>  | [b1](Security-macOS-xcode10.2-beta1) **Sebastien** <br>  |
