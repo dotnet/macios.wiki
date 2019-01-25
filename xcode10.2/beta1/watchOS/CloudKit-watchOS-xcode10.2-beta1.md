@@ -1,5 +1,5 @@
 #CloudKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/5485
 
 ``` diff
 diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKAsset.h /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKAsset.h
