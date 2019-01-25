@@ -1,5 +1,5 @@
 #iTunesLibrary.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/5489
 
 ``` diff
 diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/iTunesLibrary.framework/Headers/ITLibMediaEntity.h /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/iTunesLibrary.framework/Headers/ITLibMediaEntity.h
