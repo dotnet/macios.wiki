@@ -36,7 +36,7 @@
 | **StoreKit** | [b1](StoreKit-iOS-xcode10.2-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](StoreKit-macOS-xcode10.2-beta1) **???** <br>  |
 | **UIKit** | [b1](UIKit-iOS-xcode10.2-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode10.2-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode10.2-beta1) **???** <br>  | - |
 | **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode10.2-beta1) **???** <br>  | - |
-| **WebKit** | [b1](WebKit-iOS-xcode10.2-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode10.2-beta1) **???** <br>  |
+| WebKit | [~~b1~~](WebKit-iOS-xcode10.2-beta1) [PR5472](https://github.com/xamarin/xamarin-macios/pull/5472) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode10.2-beta1) [PR5472](https://github.com/xamarin/xamarin-macios/pull/5472) <br>  |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
