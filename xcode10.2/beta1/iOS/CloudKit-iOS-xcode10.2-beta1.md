@@ -1,4 +1,5 @@
 #CloudKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKAsset.h /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKAsset.h
@@ -25,27 +26,4 @@ diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platf
  
  /*! When you instantiate a CKNotification from a remote notification dictionary, you will get back a concrete
   subclass defined below.  Use notificationType to avoid -isKindOfClass: checks */
-diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CloudKit.apinotes /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CloudKit.apinotes
---- /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CloudKit.apinotes	2018-10-08 13:35:54.000000000 -0400
-+++ /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CloudKit.apinotes	2019-01-14 23:36:49.000000000 -0500
-@@ -365,6 +365,18 @@
-   Availability: nonswift
- 
- SwiftVersions:
-+- Version: 4.2
-+  Classes:
-+  - Name: CKNotification
-+    Methods:
-+    - Selector: "notificationFromRemoteNotificationDictionary:"
-+      MethodKind: Class
-+      ResultType: "CKNotification * _Nonnull"
-+  - Name: CKAsset
-+    Properties:
-+    - Name: fileURL
-+      Nullability: N
-+
- - Version: 4
-   Classes:
-   - Name: CKDatabase
-
 ```
