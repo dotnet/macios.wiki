@@ -27,7 +27,7 @@
 | ~~MPSNeuralNetwork~~ | [~~b1~~](MPSNeuralNetwork-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](MPSNeuralNetwork-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [~~b1~~](MPSNeuralNetwork-macOS-xcode10.2-beta1) *nothing* <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode10.2-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode10.2-beta1) **???** <br>  | - |
 | ~~PDFKit~~ | [~~b1~~](PDFKit-iOS-xcode10.2-beta1) *nothing* <br>  | - | - | [~~b1~~](PDFKit-macOS-xcode10.2-beta1) *nothing* <br>  |
-| **PhotosUI** | - | - | - | [b1](PhotosUI-macOS-xcode10.2-beta1) **Sebastien** <br>  |
+| PhotosUI | - | - | - | [~~b1~~](PhotosUI-macOS-xcode10.2-beta1) [PR5484](https://github.com/xamarin/xamarin-macios/pull/5484) <br>  |
 | ~~QuartzCore~~ | [~~b1~~](QuartzCore-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](QuartzCore-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [~~b1~~](QuartzCore-macOS-xcode10.2-beta1) *nothing* <br>  |
 | **SafariServices** | - | - | - | [b1](SafariServices-macOS-xcode10.2-beta1) **???** <br>  |
 | ~~SceneKit~~ | [~~b1~~](SceneKit-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-macOS-xcode10.2-beta1) *nothing* <br>  |
