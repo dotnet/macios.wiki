@@ -10,7 +10,7 @@
 | **CarPlay** | [b1](CarPlay-iOS-xcode10.2-beta1) **???** <br>  | - | - | - |
 | **ClassKit** | [b1](ClassKit-iOS-xcode10.2-beta1) **???** <br>  | - | - | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode10.2-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode10.2-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode10.2-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode10.2-beta1) **???** <br>  |
-| **CoreFoundation** | [b1](CoreFoundation-iOS-xcode10.2-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode10.2-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode10.2-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode10.2-beta1) **???** <br>  |
+| ~~CoreFoundation~~ | [~~b1~~](CoreFoundation-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-macOS-xcode10.2-beta1) *nothing* <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode10.2-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](CoreMedia-macOS-xcode10.2-beta1) **???** <br>  |
 | ~~CoreText~~ | [~~b1~~](CoreText-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-macOS-xcode10.2-beta1) *nothing* <br>  |
 | ~~CoreVideo~~ | [~~b1~~](CoreVideo-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreVideo-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreVideo-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreVideo-macOS-xcode10.2-beta1) *nothing* <br>  |
