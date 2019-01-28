@@ -15,7 +15,7 @@
 | ~~CoreText~~ | [~~b1~~](CoreText-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-macOS-xcode10.2-beta1) *nothing* <br>  |
 | ~~CoreVideo~~ | [~~b1~~](CoreVideo-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreVideo-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreVideo-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreVideo-macOS-xcode10.2-beta1) *nothing* <br>  |
 | ~~Foundation~~ | [~~b1~~](Foundation-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](Foundation-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](Foundation-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](Foundation-macOS-xcode10.2-beta1) *nothing* <br>  |
-| **GameController** | [b1](GameController-iOS-xcode10.2-beta1) **???** <br>  | [b1](GameController-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode10.2-beta1) **???** <br>  |
+| **GameController** | [b1](GameController-iOS-xcode10.2-beta1) **Chris H** <br>  | [b1](GameController-tvOS-xcode10.2-beta1) **Chris H** <br>  | - | [b1](GameController-macOS-xcode10.2-beta1) **Chris H** <br>  |
 | ~~GameKit~~ | [~~b1~~](GameKit-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-macOS-xcode10.2-beta1) *nothing* <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode10.2-beta1) **Vincent** <br>  | - | [b1](HealthKit-watchOS-xcode10.2-beta1) **Vincent** <br>  | - |
 | iTunesLibrary | - | - | - | [~~b1~~](iTunesLibrary-macOS-xcode10.2-beta1) [PR5489](https://github.com/xamarin/xamarin-macios/pull/5489) <br>  |
