@@ -29,7 +29,7 @@
 | ~~PDFKit~~ | [~~b1~~](PDFKit-iOS-xcode10.2-beta1) *nothing* <br>  | - | - | [~~b1~~](PDFKit-macOS-xcode10.2-beta1) *nothing* <br>  |
 | PhotosUI | - | - | - | [~~b1~~](PhotosUI-macOS-xcode10.2-beta1) [PR5484](https://github.com/xamarin/xamarin-macios/pull/5484) <br>  |
 | ~~QuartzCore~~ | [~~b1~~](QuartzCore-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](QuartzCore-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [~~b1~~](QuartzCore-macOS-xcode10.2-beta1) *nothing* <br>  |
-| **SafariServices** | - | - | - | [b1](SafariServices-macOS-xcode10.2-beta1) **???** <br>  |
+| **SafariServices** | - | - | - | [b1](SafariServices-macOS-xcode10.2-beta1) **Alex** <br>  |
 | ~~SceneKit~~ | [~~b1~~](SceneKit-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](SceneKit-macOS-xcode10.2-beta1) *nothing* <br>  |
 | Security | [~~b1~~](Security-iOS-xcode10.2-beta1) [PR5481](https://github.com/xamarin/xamarin-macios/pull/5481) <br>  | [~~b1~~](Security-tvOS-xcode10.2-beta1) [PR5481](https://github.com/xamarin/xamarin-macios/pull/5481) <br>  | [~~b1~~](Security-watchOS-xcode10.2-beta1) [PR5481](https://github.com/xamarin/xamarin-macios/pull/5481) <br>  | [~~b1~~](Security-macOS-xcode10.2-beta1) [PR5481](https://github.com/xamarin/xamarin-macios/pull/5481) <br>  |
 | ~~Social~~ | [~~b1~~](Social-iOS-xcode10.2-beta1) *nothing* <br>  | - | - | [~~b1~~](Social-macOS-xcode10.2-beta1) *nothing* <br>  |
