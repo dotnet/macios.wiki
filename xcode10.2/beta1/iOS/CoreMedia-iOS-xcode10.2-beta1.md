@@ -1,78 +1,6 @@
 #CoreMedia.framework
 
 ``` diff
-diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h
---- /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h	2019-01-16 04:17:58.000000000 -0500
-@@ -14,6 +14,26 @@
- #include <Availability.h>
- #include <AvailabilityMacros.h>
- 
-+// Pre-10.14.4, weak import
-+#ifndef __AVAILABILITY_INTERNAL__MAC_10_14_4
-+#define __AVAILABILITY_INTERNAL__MAC_10_14_4 __AVAILABILITY_INTERNAL_WEAK_IMPORT
-+#endif
-+
-+// Pre- iOS 12.2 weak import
-+#ifndef __AVAILABILITY_INTERNAL__IPHONE_12_2
-+#define __AVAILABILITY_INTERNAL__IPHONE_12_2 __AVAILABILITY_INTERNAL_WEAK_IMPORT
-+#endif
-+
-+
-+// Pre-10.14, weak import
-+#ifndef __AVAILABILITY_INTERNAL__MAC_10_14
-+#define __AVAILABILITY_INTERNAL__MAC_10_14 __AVAILABILITY_INTERNAL_WEAK_IMPORT
-+#endif
-+
-+// Pre- iOS 12.0 weak import
-+#ifndef __AVAILABILITY_INTERNAL__IPHONE_12_0
-+#define __AVAILABILITY_INTERNAL__IPHONE_12_0 __AVAILABILITY_INTERNAL_WEAK_IMPORT
-+#endif
- 
- // Pre-10.13, weak import
- #ifndef __AVAILABILITY_INTERNAL__MAC_10_13
-@@ -120,7 +140,7 @@
- #include <stddef.h>						// size_t
- 
- #include <CoreFoundation/CFBase.h>		// OSStatus, Boolean, Float32, Float64, CF_NOESCAPE
--#if ! TARGET_OS_WINDOWS
-+#if ! 0
- #include <CoreFoundation/CFAvailability.h>	// CF_EXTENSIBLE_STRING_ENUM
- #endif
- 
-@@ -146,21 +166,14 @@
- 	#define CM_EXPORT extern
- 	#define VT_EXPORT extern
- 	#define MT_EXPORT extern
--#elif TARGET_OS_WIN32
--	#define CM_EXPORT __declspec( dllimport ) extern
--	#define VT_EXPORT __declspec( dllimport ) extern
--	#define MT_EXPORT __declspec( dllimport ) extern
- #else
- 	#error "specify your platform"
- #endif
- 
--#if TARGET_OS_WINDOWS && TARGET_CPU_X86_64
--typedef int64_t CMItemCount;
--typedef int64_t CMItemIndex;
--#else
-+
- typedef signed long	CMItemCount;
- typedef signed long	CMItemIndex;
--#endif
-+
- 
- #ifndef COREMEDIA_USE_ALIGNED_CMBASECLASS_VERSION
- #define COREMEDIA_USE_ALIGNED_CMBASECLASS_VERSION COREMEDIA_TRUE
-@@ -169,7 +182,7 @@
- #if ! COREMEDIA_USE_ALIGNED_CMBASECLASS_VERSION
- 	typedef uint32_t CMBaseClassVersion, CMStructVersion;
- #else
--#if (TARGET_OS_OSX || 0 || TARGET_OS_WINDOWS) && TARGET_CPU_X86_64
-+#if (TARGET_OS_OSX || 0 || 0) && TARGET_CPU_X86_64
- 	typedef uint32_t CMBaseClassVersion, CMStructVersion;
- #else
- 	typedef uintptr_t CMBaseClassVersion, CMStructVersion;
 diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBufferQueue.h /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBufferQueue.h
 --- /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBufferQueue.h	2018-10-19 17:05:51.000000000 -0400
 +++ /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBufferQueue.h	2019-01-22 12:27:02.000000000 -0500
@@ -547,17 +475,4 @@ diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platf
      size_t								  * CM_NULLABLE packetDescriptionsSizeOut )		/*! @param packetDescriptionsSizeOut size in bytes of constant array of AudioStreamPacketDescriptions. May be NULL. */
  							__OSX_AVAILABLE_STARTING(__MAC_10_7,__IPHONE_4_0);
  
-diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.h /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.h
---- /Applications/Xcode101.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.h	2018-10-19 17:05:52.000000000 -0400
-+++ /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.h	2019-01-22 12:26:23.000000000 -0500
-@@ -23,7 +23,7 @@
- #include <CoreMedia/CMSync.h>
- #include <CoreMedia/CMTextMarkup.h>
- #include <CoreMedia/CMMetadata.h>
--#if ! TARGET_OS_WINDOWS
-+#if ! 0
- #include <CoreMedia/CMAudioClock.h>
- #endif
- #if ! TARGET_OS_IPHONE
-
 ```

@@ -1,28 +1,7 @@
 # AVFoundation.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/5503
 
 ``` diff
-diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h
---- /Applications/Xcode101.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h	2018-10-01 22:46:15.000000000 -0400
-+++ /Applications/Xcode102-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h	2019-01-22 12:26:11.000000000 -0500
-@@ -134,7 +134,7 @@
-  @param         initializationData
-                 Container- and protocol-specific data to be used to obtain a key response. Either identifier or initializationData must be non-nil. Both can be non-nil, if the content protection protocol requires both.
-  @param         options
--                No options are defined at this time, may be nil.
-+                Additional information necessary to obtain the key, or nil if none. See AVContentKeyRequest*Key below.
-  @discussion    May be used to generate an AVContentKeyRequest from request initialization data already in hand, without awaiting such data during the processing of media data of an associated recipient.
- */
- - (void)processContentKeyRequestWithIdentifier:(nullable id)identifier initializationData:(nullable NSData *)initializationData options:(nullable NSDictionary<NSString *, id> *)options;
-@@ -147,7 +147,7 @@
- - (void)renewExpiringResponseDataForContentKeyRequest:(AVContentKeyRequest *)contentKeyRequest;
- 
- /*!
-- @method        makeSecureTokenForExpirationDateOfPersistableContentKey:
-+ @method        makeSecureTokenForExpirationDateOfPersistableContentKey:completionHandler:
-  @abstract      Creates a secure server playback context (SPC) that the client could send to the key server to obtain an expiration date for the provided persistable content key data.
-  @param         persistableContentKeyData
-                 Persistable content key data that was previously created using -[AVContentKeyRequest persistableContentKeyFromKeyVendorResponse:options:error:] or obtained via AVContentKeySessionDelegate callback -contentKeySession:didUpdatePersistableContentKey:forContentKeyIdentifier:.
 @@ -157,6 +157,56 @@
  - (void)makeSecureTokenForExpirationDateOfPersistableContentKey:(NSData *)persistableContentKeyData
  											  completionHandler:(void (^)(NSData * _Nullable secureTokenData, NSError * _Nullable error))handler API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(macos, tvos, watchos);
@@ -93,19 +72,4 @@ diff -ruN /Applications/Xcode101.app/Contents/Developer/Platforms/WatchOS.platfo
   @property      canProvidePersistableContentKey
   @abstract      When the value of this property is YES, you can use the method -persistableContentKeyFromKeyVendorResponse:options:error: to create a persistable content key from the content key response.
   @dicsussion    The value of this property will be YES only when the receiver is provided to your AVContentKeySession delegate via the method -contentKeySession:didProvidePersistableContentKeyRequest:. If you have an AVContentKeyRequest for which the value of canProvidePersistableContentKey is NO, but you wish to obtain a persistable content key, send the AVContentKeyRequest the message -respondByRequestingPersistableContentKeyRequest.
-@@ -536,7 +592,12 @@
- 
- @end
- 
--// Options keys for use with -[AVContentKeyRequest makeStreamingContentKeyRequestDataForApp:contentIdentifier:options:completionHandler:]
-+/*!
-+ Options keys for use with the following methods:
-+	-[AVContentKeySession processContentKeyRequestWithIdentifier:initializationData:options:]
-+	-[AVContentKeyRequest makeStreamingContentKeyRequestDataForApp:contentIdentifier:options:completionHandler:]
-+ */
-+
- /*!
-  @constant      AVContentKeyRequestProtocolVersionsKey
-  @abstract      Specifies the versions of the content protection protocol supported by the application as an NSArray of one or more NSNumber objects.
-
 ```
