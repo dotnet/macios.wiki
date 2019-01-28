@@ -6,9 +6,9 @@
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode10.2-beta1) **Chris H** <br>  |
 | ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode10.2-beta1) *nothing* <br>  |
 | ~~AuthenticationServices~~ | [~~b1~~](AuthenticationServices-iOS-xcode10.2-beta1) *nothing* <br>  | - | - | - |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode10.2-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode10.2-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode10.2-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode10.2-beta1) **???** <br>  |
+| **AVFoundation** | [b1](AVFoundation-iOS-xcode10.2-beta1) **Sebastien** <br>  | [b1](AVFoundation-tvOS-xcode10.2-beta1) **Sebastien** <br>  | [b1](AVFoundation-watchOS-xcode10.2-beta1) **Sebastien** <br>  | [b1](AVFoundation-macOS-xcode10.2-beta1) **Sebastien** <br>  |
 | CarPlay | [~~b1~~](CarPlay-iOS-xcode10.2-beta1) [PR5499](https://github.com/xamarin/xamarin-macios/pull/5499) <br>  | - | - | - |
-| **ClassKit** | [b1](ClassKit-iOS-xcode10.2-beta1) **Sebastien** <br>  | - | - | - |
+| ClassKit | [~~b1~~](ClassKit-iOS-xcode10.2-beta1) [PR5501](https://github.com/xamarin/xamarin-macios/pull/5501) <br>  | - | - | - |
 | CloudKit | [~~b1~~](CloudKit-iOS-xcode10.2-beta1) [PR5485](https://github.com/xamarin/xamarin-macios/pull/5485) <br>  | [~~b1~~](CloudKit-tvOS-xcode10.2-beta1) [PR5485](https://github.com/xamarin/xamarin-macios/pull/5485) <br>  | [~~b1~~](CloudKit-watchOS-xcode10.2-beta1) [PR5485](https://github.com/xamarin/xamarin-macios/pull/5485) <br>  | [~~b1~~](CloudKit-macOS-xcode10.2-beta1) [PR5485](https://github.com/xamarin/xamarin-macios/pull/5485) <br>  |
 | ~~CoreFoundation~~ | [~~b1~~](CoreFoundation-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-macOS-xcode10.2-beta1) *nothing* <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode10.2-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode10.2-beta1) **???** <br>  | - | [b1](CoreMedia-macOS-xcode10.2-beta1) **???** <br>  |
