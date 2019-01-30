@@ -1,17 +1,8 @@
-We have three CI systems:
-
-### Wrench
-
-This is an internal CI system, where the main build occurs, packages are
-produced and all tests executed: [Wrench](1).
-
-A full build + test run typically takes ~5 hours.
-
-[1]: https://wrench.internalx.com/Wrench/index.aspx?lane=macios
+We have two CI systems:
 
 ### Jenkins
 
-We have a Jenkins job that builds and tests all pull requests: [Jenkins PR builder](1).
+We have a Jenkins job that builds and tests all pull requests: [Jenkins PR builder][2].
 
 In order to make development more agile and get a quicker response to pull
 requests (the goal is take maximum 1 hour per build), support for device and
@@ -47,7 +38,7 @@ according to which files are modified in a pull request.
 
 ### VSTS
 
-This is also an internal CI system, and currently we're running [device tests][3] here.
+This is an internal CI system, and currently we're running [device tests][3] here.
 
 A device test typically takes 18-24 hours.
 
