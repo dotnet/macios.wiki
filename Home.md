@@ -32,7 +32,7 @@ You can now download Xamarin.iOS and Xamarin.Mac packages directly from our buil
 
 If you go to our [commits page](https://github.com/xamarin/xamarin-macios/commits/master) you should be able to see a green checkmark (✔) or a red cross mark (✘) at the right side of the committer's handle. If you click the green checkmark (✔) you should see a details link which will provide download links for both Xamarin.iOS and Xamarin.Mac packages for that specific commit.
 
-The the [commits page](https://github.com/xamarin/xamarin-macios/commits/master) you can also select different branches, which can include release branches (d16-0) and Xcode support branches (xcode10.2), to download the latest build from.
+On the [commits page](https://github.com/xamarin/xamarin-macios/commits/master) you can also select different branches, which can include release branches (d16-0) and Xcode support branches (xcode10.2), to download the latest build from.
 
 You can learn more about our milestones (15.x, 16.x) and how we ship our releases in the [Visual Studio Release Rhythm](https://docs.microsoft.com/en-us/visualstudio/productinfo/release-rhythm) document.
 
