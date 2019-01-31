@@ -16,6 +16,7 @@ Here we keep notes of items to mentioned in future release notes for upcoming re
 
 * [d16-0](https://github.com/xamarin/xamarin-macios/wiki/d16-0-notes)
 * [xcode10.2](https://github.com/xamarin/xamarin-macios/wiki/xcode102-notes)
+* [template](https://github.com/xamarin/xamarin-macios/wiki/release-notes-template)
 
 Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
 
