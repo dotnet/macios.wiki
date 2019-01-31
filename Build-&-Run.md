@@ -95,6 +95,15 @@ Don't use `make world` again to rebuild, because it resets dependencies and caus
         $ make all -j8 && make install -j8
 
 
+## Running Tests
+
+Open the tests website by running:
+
+        $ cd tests
+        $ make runner
+
+You'll see a listing of available tests split up by platforms, click "Run" next to one of the entries to run the tests.
+
 ## Debugging Applications from Source
 
 To install and launch applications to a simulator or device, a proprietary tool called `mlaunch` is required.
