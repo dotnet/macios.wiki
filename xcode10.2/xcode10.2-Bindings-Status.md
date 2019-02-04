@@ -6,7 +6,7 @@
 | AppKit | - | - | - | [~~b1~~](AppKit-macOS-xcode10.2-beta1) [PR5502](https://github.com/xamarin/xamarin-macios/pull/5502) <br>  |
 | ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode10.2-beta1) *nothing* <br>  |
 | ~~AuthenticationServices~~ | [~~b1~~](AuthenticationServices-iOS-xcode10.2-beta1) *nothing* <br>  | - | - | - |
-| **AVFAudio** | [b2](AVFAudio-iOS-xcode10.2-beta2) **???** <br>  | [b2](AVFAudio-tvOS-xcode10.2-beta2) **???** <br>  | [b2](AVFAudio-watchOS-xcode10.2-beta2) **???** <br>  | - |
+| **AVFAudio** | [b2](AVFAudio-iOS-xcode10.2-beta2) **Chris** <br>  | [b2](AVFAudio-tvOS-xcode10.2-beta2) **Chris** <br>  | [b2](AVFAudio-watchOS-xcode10.2-beta2) **Chris** <br>  | - |
 | AVFoundation | [~~b1~~](AVFoundation-iOS-xcode10.2-beta1) [PR5503](https://github.com/xamarin/xamarin-macios/pull/5503) <br>  | [~~b1~~](AVFoundation-tvOS-xcode10.2-beta1) [PR5503](https://github.com/xamarin/xamarin-macios/pull/5503) <br>  | [~~b1~~](AVFoundation-watchOS-xcode10.2-beta1) [PR5503](https://github.com/xamarin/xamarin-macios/pull/5503) <br>  | [~~b1~~](AVFoundation-macOS-xcode10.2-beta1) [PR5503](https://github.com/xamarin/xamarin-macios/pull/5503) <br>  |
 | CarPlay | [~~b1~~](CarPlay-iOS-xcode10.2-beta1) [PR5499](https://github.com/xamarin/xamarin-macios/pull/5499) <br>  | - | - | - |
 | ClassKit | [~~b1~~](ClassKit-iOS-xcode10.2-beta1) [PR5501](https://github.com/xamarin/xamarin-macios/pull/5501) <br>  | - | - | - |
