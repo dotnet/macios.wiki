@@ -1,4 +1,5 @@
-#UIKit.framework
+# UIKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode102-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h /Applications/Xcode102-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h
@@ -23,17 +24,5 @@ diff -ruN /Applications/Xcode102-beta2.app/Contents/Developer/Platforms/WatchOS.
  
  
  @end
-diff -ruN /Applications/Xcode102-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes /Applications/Xcode102-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes
---- /Applications/Xcode102-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes	2019-02-01 00:37:17.000000000 -0500
-+++ /Applications/Xcode102-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes	2019-02-11 00:45:44.000000000 -0500
-@@ -890,6 +890,8 @@
-   SwiftName: UIFontDescriptor.TraitKey
- - Name: UIFontDescriptorFeatureKey
-   SwiftName: UIFontDescriptor.FeatureKey
-+- Name: UIFontDescriptorSystemDesign
-+  SwiftName: UIFontDescriptor.SystemDesign
- - Name: UIFontWeight
-   SwiftName: UIFont.Weight
- # Swift 4.2 Renames
 
 ```
