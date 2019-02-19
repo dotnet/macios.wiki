@@ -1,12 +1,12 @@
 TOP?=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode101.app
-XCODE_NEW=/Applications/Xcode102-beta1.app
+XCODE_OLD=/Applications/Xcode102-beta2.app
+XCODE_NEW=/Applications/Xcode102-beta3.app
 
 BRANCH?=$(PACKAGE_HEAD_BRANCH)
 WIKI=.
-SUFFIX=beta1
+SUFFIX=beta3
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
