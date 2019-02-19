@@ -1,4 +1,5 @@
-#StoreKit.framework
+# StoreKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode102-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKError.h /Applications/Xcode102-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKError.h
