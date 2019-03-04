@@ -1,4 +1,5 @@
 #WebKit.framework
+https://github.com/xamarin/xamarin-macios/pull/5715
 
 ``` diff
 diff -ruN /Applications/Xcode102-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreferences.h /Applications/Xcode102-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreferences.h
