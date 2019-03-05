@@ -1,18 +1,10 @@
-#CoreMedia.framework
+# CoreMedia.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode102-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSampleBuffer.h /Applications/Xcode102-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSampleBuffer.h
 --- /Applications/Xcode102-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSampleBuffer.h	2019-02-14 04:33:29.000000000 -0500
 +++ /Applications/Xcode102-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSampleBuffer.h	2019-02-28 04:16:18.000000000 -0500
-@@ -3,7 +3,7 @@
- 	
- 	Framework:  CoreMedia
-  
--	Copyright © 2005-2018 Apple Inc. All rights reserved.
-+	Copyright © 2005-2019 Apple Inc. All rights reserved.
-  
- */
- 
 @@ -326,10 +326,6 @@
  																	last case (or if NULL and numSamples is 0) should dataReady be true. */
  	Boolean dataReady,											/*! @param dataReady
