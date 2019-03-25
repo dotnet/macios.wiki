@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode10.2-beta1) *nothing* <br>  |
-| **AppKit** | - | - | - | [~~b1~~](AppKit-macOS-xcode10.2-beta1) [PR5502](https://github.com/xamarin/xamarin-macios/pull/5502) <br>  [final](AppKit-macOS-xcode10.2-final) **???** <br>  |
+| **AppKit** | - | - | - | [~~b1~~](AppKit-macOS-xcode10.2-beta1) [PR5502](https://github.com/xamarin/xamarin-macios/pull/5502) <br>  [final](AppKit-macOS-xcode10.2-final) **Chris** <br>  |
 | ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode10.2-beta1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode10.2-beta1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode10.2-beta1) *nothing* <br>  |
 | ~~AuthenticationServices~~ | [~~b1~~](AuthenticationServices-iOS-xcode10.2-beta1) *nothing* <br>  | - | - | - |
 | AVFAudio | [~~b2~~](AVFAudio-iOS-xcode10.2-beta2) [PR5554](https://github.com/xamarin/xamarin-macios/pull/5554) <br>  | [~~b2~~](AVFAudio-tvOS-xcode10.2-beta2) [PR5554](https://github.com/xamarin/xamarin-macios/pull/5554) <br>  | [~~b2~~](AVFAudio-watchOS-xcode10.2-beta2) [PR5554](https://github.com/xamarin/xamarin-macios/pull/5554) <br>  | - |
