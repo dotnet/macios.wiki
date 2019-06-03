@@ -27,6 +27,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	DiscRecording			\
 	DiscRecordingUI			\
 	DVDPlayback				\
+	ForceFeedback			\
 	HIServices				\
 	HIToolbox				\
 	Hypervisor				\
@@ -39,6 +40,8 @@ UNSUPPORTED_FRAMEWORKS =	\
 	JavaRuntimeSupport		\
 	Kerberos				\
 	Kernel					\
+	LangAnalysis			\
+	LatentSemanticMapping	\
 	Metadata				\
 	NavigationServices		\
 	NetFS					\
@@ -48,6 +51,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	QD						\
 	Ruby					\
 	Scripting				\
+	SearchKit				\
 	SecurityFoundation		\
 	SecurityInterface		\
 	ServiceManagement		\
@@ -58,6 +62,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	TWAIN					\
 	vecLib					\
 	VideoDecodeAcceleration	\
+	vmnet					\
 
 # unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
 

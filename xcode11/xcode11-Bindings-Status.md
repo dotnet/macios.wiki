@@ -53,7 +53,6 @@
 | **FileProvider** | [b1](FileProvider-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode11-beta1) **???** <br>  |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](FileProviderUI-macOS-xcode11-beta1) **???** <br>  |
 | **FinderSync** | - | - | - | [b1](FinderSync-macOS-xcode11-beta1) **???** <br>  |
-| **ForceFeedback** | - | - | - | [b1](ForceFeedback-macOS-xcode11-beta1) **???** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode11-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode11-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode11-beta1) **???** <br>  | [b1](Foundation-macOS-xcode11-beta1) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode11-beta1) **???** <br>  | [b1](GameController-tvOS-xcode11-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode11-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode11-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode11-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode11-beta1) **???** <br>  | [b1](GameKit-macOS-xcode11-beta1) **???** <br>  |
@@ -77,8 +76,6 @@
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode11-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode11-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode11-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode11-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode11-beta1) **???** <br>  |
-| **LangAnalysis** | - | - | - | [b1](LangAnalysis-macOS-xcode11-beta1) **???** <br>  |
-| **LatentSemanticMapping** | - | - | - | [b1](LatentSemanticMapping-macOS-xcode11-beta1) **???** <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode11-beta1) **???** <br>  |
 | **LinkPresentation** | [b1](LinkPresentation-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](LinkPresentation-macOS-xcode11-beta1) **???** <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode11-beta1) **???** <br>  |
@@ -126,7 +123,6 @@
 | **SafariServices** | [b1](SafariServices-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode11-beta1) **???** <br>  |
 | **SceneKit** | [b1](SceneKit-iOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode11-beta1) **???** <br>  |
 | **ScreenTime** | [b1](ScreenTime-iOS-xcode11-beta1) **???** <br>  | [b1](ScreenTime-tvOS-xcode11-beta1) **???** <br>  | - | [b1](ScreenTime-macOS-xcode11-beta1) **???** <br>  |
-| **SearchKit** | - | - | - | [b1](SearchKit-macOS-xcode11-beta1) **???** <br>  |
 | **Security** | [b1](Security-iOS-xcode11-beta1) **???** <br>  | [b1](Security-tvOS-xcode11-beta1) **???** <br>  | [b1](Security-watchOS-xcode11-beta1) **???** <br>  | [b1](Security-macOS-xcode11-beta1) **???** <br>  |
 | **SoundAnalysis** | [b1](SoundAnalysis-iOS-xcode11-beta1) **???** <br>  | [b1](SoundAnalysis-tvOS-xcode11-beta1) **???** <br>  | [b1](SoundAnalysis-watchOS-xcode11-beta1) **???** <br>  | [b1](SoundAnalysis-macOS-xcode11-beta1) **???** <br>  |
 | **Speech** | [b1](Speech-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](Speech-macOS-xcode11-beta1) **???** <br>  |
@@ -147,7 +143,6 @@
 | **vImage** | [b1](vImage-iOS-xcode11-beta1) **???** <br>  | [b1](vImage-tvOS-xcode11-beta1) **???** <br>  | [b1](vImage-watchOS-xcode11-beta1) **???** <br>  | [b1](vImage-macOS-xcode11-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode11-beta1) **???** <br>  | [b1](Vision-tvOS-xcode11-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode11-beta1) **???** <br>  |
 | **VisionKit** | [b1](VisionKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
-| **vmnet** | - | - | - | [b1](vmnet-macOS-xcode11-beta1) **???** <br>  |
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode11-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode11-beta1) **???** <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode11-beta1) **???** <br>  |
