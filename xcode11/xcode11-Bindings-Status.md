@@ -19,7 +19,6 @@
 | **Carbon** | - | - | - | [b1](Carbon-macOS-xcode11-beta1) **???** <br>  |
 | **CarPlay** | [b1](CarPlay-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode11-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode11-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode11-beta1) **???** <br>  |
-| **CFOpenDirectory** | - | - | - | [b1](CFOpenDirectory-macOS-xcode11-beta1) **???** <br>  |
 | **ClassKit** | [b1](ClassKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode11-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode11-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode11-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode11-beta1) **???** <br>  |
@@ -47,11 +46,7 @@
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode11-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode11-beta1) **???** <br>  | [b1](CoreVideo-watchOS-xcode11-beta1) **???** <br>  | [b1](CoreVideo-macOS-xcode11-beta1) **???** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode11-beta1) **???** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode11-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode11-beta1) **???** <br>  | - | [b1](DeviceCheck-macOS-xcode11-beta1) **???** <br>  |
-| **DictionaryServices** | - | - | - | [b1](DictionaryServices-macOS-xcode11-beta1) **???** <br>  |
-| **DiscRecording** | - | - | - | [b1](DiscRecording-macOS-xcode11-beta1) **???** <br>  |
-| **DiscRecordingUI** | - | - | - | [b1](DiscRecordingUI-macOS-xcode11-beta1) **???** <br>  |
 | **DriverKit** | - | - | - | [b1](DriverKit-macOS-xcode11-beta1) **???** <br>  |
-| **DVDPlayback** | - | - | - | [b1](DVDPlayback-macOS-xcode11-beta1) **???** <br>  |
 | **EventKit** | [b1](EventKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode11-beta1) **???** <br>  | [b1](EventKit-macOS-xcode11-beta1) **???** <br>  |
 | **EventKitUI** | [b1](EventKitUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **ExecutionPolicy** | - | - | - | [b1](ExecutionPolicy-macOS-xcode11-beta1) **???** <br>  |
@@ -81,8 +76,6 @@
 | **IOSurface** | [b1](IOSurface-iOS-xcode11-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode11-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode11-beta1) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode11-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode11-beta1) **???** <br>  |
-| **JavaNativeFoundation** | - | - | - | [b1](JavaNativeFoundation-macOS-xcode11-beta1) **???** <br>  |
-| **JavaRuntimeSupport** | - | - | - | [b1](JavaRuntimeSupport-macOS-xcode11-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode11-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode11-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode11-beta1) **???** <br>  |
 | **LangAnalysis** | - | - | - | [b1](LangAnalysis-macOS-xcode11-beta1) **???** <br>  |
 | **LatentSemanticMapping** | - | - | - | [b1](LatentSemanticMapping-macOS-xcode11-beta1) **???** <br>  |
@@ -108,7 +101,6 @@
 | **MPSNeuralNetwork** | [b1](MPSNeuralNetwork-iOS-xcode11-beta1) **???** <br>  | [b1](MPSNeuralNetwork-tvOS-xcode11-beta1) **???** <br>  | - | [b1](MPSNeuralNetwork-macOS-xcode11-beta1) **???** <br>  |
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode11-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode11-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode11-beta1) **???** <br>  |
 | **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode11-beta1) **???** <br>  | [b1](NaturalLanguage-tvOS-xcode11-beta1) **???** <br>  | [b1](NaturalLanguage-watchOS-xcode11-beta1) **???** <br>  | [b1](NaturalLanguage-macOS-xcode11-beta1) **???** <br>  |
-| **NetFS** | - | - | - | [b1](NetFS-macOS-xcode11-beta1) **???** <br>  |
 | **Network** | [b1](Network-iOS-xcode11-beta1) **???** <br>  | [b1](Network-tvOS-xcode11-beta1) **???** <br>  | [b1](Network-watchOS-xcode11-beta1) **???** <br>  | [b1](Network-macOS-xcode11-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode11-beta1) **???** <br>  |
 | **NetworkingDriverKit** | - | - | - | [b1](NetworkingDriverKit-macOS-xcode11-beta1) **???** <br>  |
@@ -124,7 +116,6 @@
 | **Print** | - | - | - | [b1](Print-macOS-xcode11-beta1) **???** <br>  |
 | **PrintCore** | - | - | - | [b1](PrintCore-macOS-xcode11-beta1) **???** <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](PushKit-watchOS-xcode11-beta1) **???** <br>  | [b1](PushKit-macOS-xcode11-beta1) **???** <br>  |
-| **Python** | - | - | - | [b1](Python-macOS-xcode11-beta1) **???** <br>  |
 | **QTKit** | - | - | - | [b1](QTKit-macOS-xcode11-beta1) **???** <br>  |
 | **QuartzComposer** | - | - | - | [b1](QuartzComposer-macOS-xcode11-beta1) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode11-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode11-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode11-beta1) **???** <br>  |
@@ -144,7 +135,6 @@
 | **SwiftUI** | [b1](SwiftUI-iOS-xcode11-beta1) **???** <br>  | [b1](SwiftUI-tvOS-xcode11-beta1) **???** <br>  | [b1](SwiftUI-watchOS-xcode11-beta1) **???** <br>  | [b1](SwiftUI-macOS-xcode11-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode11-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode11-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode11-beta1) **???** <br>  |
 | **SystemExtensions** | - | - | - | [b1](SystemExtensions-macOS-xcode11-beta1) **???** <br>  |
-| **Tk** | - | - | - | [b1](Tk-macOS-xcode11-beta1) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **???** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **???** <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **???** <br>  | - | - |
