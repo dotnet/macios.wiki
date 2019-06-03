@@ -1,12 +1,12 @@
 TOP?=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode102-beta3.app
-XCODE_NEW=/Applications/Xcode102-beta4.app
+XCODE_OLD=/Applications/Xcode102.app
+XCODE_NEW=/Applications/Xcode11-beta1.app
 
 BRANCH?=$(PACKAGE_HEAD_BRANCH)
 WIKI=.
-SUFFIX=beta4
+SUFFIX=beta1
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
@@ -18,10 +18,15 @@ UNSUPPORTED_FRAMEWORKS =	\
 	Automator				\
 	CarbonCore				\
 	CarbonSound				\
+	CFOpenDirectory			\
 	ColorSync				\
 	CoreMediaIO				\
 	CryptoTokenKit			\
+	DictionaryServices		\
 	DiskArbitration			\
+	DiscRecording			\
+	DiscRecordingUI			\
+	DVDPlayback				\
 	HIServices				\
 	HIToolbox				\
 	Hypervisor				\
@@ -30,12 +35,16 @@ UNSUPPORTED_FRAMEWORKS =	\
 	IOKit					\
 	ImageCaptureCore		\
 	Ink						\
+	JavaNativeFoundation	\
+	JavaRuntimeSupport		\
 	Kerberos				\
 	Kernel					\
 	Metadata				\
 	NavigationServices		\
+	NetFS					\
 	OSServices				\
 	PCSC					\
+	Python					\
 	QD						\
 	Ruby					\
 	Scripting				\
@@ -45,6 +54,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	SharedFileList			\
 	ScreenSaver				\
 	SyncServices			\
+	Tk						\
 	TWAIN					\
 	vecLib					\
 	VideoDecodeAcceleration	\
