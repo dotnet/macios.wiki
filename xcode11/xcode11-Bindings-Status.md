@@ -135,9 +135,9 @@
 | **SwiftUI** | [b1](SwiftUI-iOS-xcode11-beta1) **???** <br>  | [b1](SwiftUI-tvOS-xcode11-beta1) **???** <br>  | [b1](SwiftUI-watchOS-xcode11-beta1) **???** <br>  | [b1](SwiftUI-macOS-xcode11-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode11-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode11-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode11-beta1) **???** <br>  |
 | **SystemExtensions** | - | - | - | [b1](SystemExtensions-macOS-xcode11-beta1) **???** <br>  |
-| **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **???** <br>  | - | - |
-| **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **???** <br>  | - | - |
-| **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **???** <br>  | - | - |
+| **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
+| **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
+| **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode11-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **USBDriverKit** | - | - | - | [b1](USBDriverKit-macOS-xcode11-beta1) **???** <br>  |
 | **USBSerialDriverKit** | - | - | - | [b1](USBSerialDriverKit-macOS-xcode11-beta1) **???** <br>  |
