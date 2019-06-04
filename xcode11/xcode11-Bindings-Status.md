@@ -46,7 +46,6 @@
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode11-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode11-beta1) **???** <br>  | [b1](CoreVideo-watchOS-xcode11-beta1) **???** <br>  | [b1](CoreVideo-macOS-xcode11-beta1) **???** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode11-beta1) **???** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode11-beta1) **Sebastien** <br>  | [b1](DeviceCheck-tvOS-xcode11-beta1) **Sebastien** <br>  | - | [b1](DeviceCheck-macOS-xcode11-beta1) **Sebastien** <br>  |
-| **DriverKit** | - | - | - | [b1](DriverKit-macOS-xcode11-beta1) **???** <br>  |
 | **EventKit** | [b1](EventKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode11-beta1) **???** <br>  | [b1](EventKit-macOS-xcode11-beta1) **???** <br>  |
 | **EventKitUI** | [b1](EventKitUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **ExecutionPolicy** | - | - | - | [b1](ExecutionPolicy-macOS-xcode11-beta1) **???** <br>  |
@@ -60,7 +59,6 @@
 | **GLKit** | [b1](GLKit-iOS-xcode11-beta1) **???** <br>  | [b1](GLKit-tvOS-xcode11-beta1) **???** <br>  | - | [b1](GLKit-macOS-xcode11-beta1) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
-| **HIDDriverKit** | - | - | - | [b1](HIDDriverKit-macOS-xcode11-beta1) **???** <br>  |
 | **HomeKit** | [b1](HomeKit-iOS-xcode11-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode11-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](IdentityLookup-macOS-xcode11-beta1) **???** <br>  |
@@ -100,7 +98,6 @@
 | **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode11-beta1) **???** <br>  | [b1](NaturalLanguage-tvOS-xcode11-beta1) **???** <br>  | [b1](NaturalLanguage-watchOS-xcode11-beta1) **???** <br>  | [b1](NaturalLanguage-macOS-xcode11-beta1) **???** <br>  |
 | **Network** | [b1](Network-iOS-xcode11-beta1) **???** <br>  | [b1](Network-tvOS-xcode11-beta1) **???** <br>  | [b1](Network-watchOS-xcode11-beta1) **???** <br>  | [b1](Network-macOS-xcode11-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode11-beta1) **???** <br>  |
-| **NetworkingDriverKit** | - | - | - | [b1](NetworkingDriverKit-macOS-xcode11-beta1) **???** <br>  |
 | **NewsstandKit** | [b1](NewsstandKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **NotificationCenter** | [b1](NotificationCenter-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](NotificationCenter-macOS-xcode11-beta1) **???** <br>  |
 | **OpenAL** | [b1](OpenAL-iOS-xcode11-beta1) **???** <br>  | [b1](OpenAL-tvOS-xcode11-beta1) **???** <br>  | - | [b1](OpenAL-macOS-xcode11-beta1) **???** <br>  |
@@ -135,8 +132,6 @@
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode11-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  | - |
-| **USBDriverKit** | - | - | - | [b1](USBDriverKit-macOS-xcode11-beta1) **???** <br>  |
-| **USBSerialDriverKit** | - | - | - | [b1](USBSerialDriverKit-macOS-xcode11-beta1) **???** <br>  |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode11-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode11-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode11-beta1) **???** <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [b1](VideoSubscriberAccount-tvOS-xcode11-beta1) **???** <br>  | - | [b1](VideoSubscriberAccount-macOS-xcode11-beta1) **???** <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode11-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode11-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode11-beta1) **???** <br>  |

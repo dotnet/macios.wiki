@@ -26,8 +26,10 @@ UNSUPPORTED_FRAMEWORKS =	\
 	DiskArbitration			\
 	DiscRecording			\
 	DiscRecordingUI			\
+	DriverKit				\
 	DVDPlayback				\
 	ForceFeedback			\
+	HIDDriverKit			\
 	HIServices				\
 	HIToolbox				\
 	Hypervisor				\
@@ -45,6 +47,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	Metadata				\
 	NavigationServices		\
 	NetFS					\
+	NetworkingDriverKit		\
 	OSServices				\
 	PCSC					\
 	Python					\
@@ -60,6 +63,8 @@ UNSUPPORTED_FRAMEWORKS =	\
 	SyncServices			\
 	Tk						\
 	TWAIN					\
+	USBDriverKit			\
+	USBSerialDriverKit		\
 	vecLib					\
 	VideoDecodeAcceleration	\
 	vmnet					\
