@@ -1,8 +1,8 @@
 #AVKit.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/AVKit.framework/Headers/AVKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h
---- /tmp/59329-18111/AVKit.framework/Headers/AVKit.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/AVKit.framework/Headers/AVKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h
+--- /tmp/70810-24984/AVKit.framework/Headers/AVKit.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h	2019-05-22 02:04:43.000000000 -0700
 @@ -15,8 +15,10 @@
  #import <AVKit/AVError.h>
@@ -16,8 +16,8 @@ diff -ruN /tmp/59329-18111/AVKit.framework/Headers/AVKit.h /Applications/Xcode11
  #import <AVKit/AVPlayerView.h>
  #endif // TARGET_OS_IPHONE
 +#import <AVKit/AVRoutePickerView.h>
-diff -ruN /tmp/59329-18111/AVKit.framework/Headers/AVPictureInPictureController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPictureInPictureController.h
---- /tmp/59329-18111/AVKit.framework/Headers/AVPictureInPictureController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/AVKit.framework/Headers/AVPictureInPictureController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPictureInPictureController.h
+--- /tmp/70810-24984/AVKit.framework/Headers/AVPictureInPictureController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPictureInPictureController.h	2019-05-22 02:04:43.000000000 -0700
 @@ -0,0 +1,201 @@
 +/*
@@ -221,8 +221,8 @@ diff -ruN /tmp/59329-18111/AVKit.framework/Headers/AVPictureInPictureController.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/AVKit.framework/Headers/AVPlayerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerView.h
---- /tmp/59329-18111/AVKit.framework/Headers/AVPlayerView.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/AVKit.framework/Headers/AVPlayerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerView.h
+--- /tmp/70810-24984/AVKit.framework/Headers/AVPlayerView.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerView.h	2019-05-22 02:04:43.000000000 -0700
 @@ -24,7 +24,7 @@
  	@property	player
@@ -337,8 +337,8 @@ diff -ruN /tmp/59329-18111/AVKit.framework/Headers/AVPlayerView.h /Applications/
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/AVKit.framework/Headers/AVRoutePickerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h
---- /tmp/59329-18111/AVKit.framework/Headers/AVRoutePickerView.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/AVKit.framework/Headers/AVRoutePickerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h
+--- /tmp/70810-24984/AVKit.framework/Headers/AVRoutePickerView.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h	2019-05-22 02:04:43.000000000 -0700
 @@ -0,0 +1,103 @@
 +/*

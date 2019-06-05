@@ -1,8 +1,8 @@
 #ApplicationServices.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/ApplicationServices.framework/Headers/ApplicationServices.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Headers/ApplicationServices.r
---- /tmp/59329-18111/ApplicationServices.framework/Headers/ApplicationServices.r	2019-03-07 20:24:44.000000000 -0800
+diff -ruN /tmp/70810-24984/ApplicationServices.framework/Headers/ApplicationServices.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Headers/ApplicationServices.r
+--- /tmp/70810-24984/ApplicationServices.framework/Headers/ApplicationServices.r	2019-03-07 20:24:44.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Headers/ApplicationServices.r	2019-05-28 17:39:19.000000000 -0700
 @@ -23,10 +23,6 @@
  #include <HIServices/HIServices.r>
@@ -15,8 +15,8 @@ diff -ruN /tmp/59329-18111/ApplicationServices.framework/Headers/ApplicationServ
  #ifndef __QD_R__
  #include <QD/QD.r>
  #endif
-diff -ruN /tmp/59329-18111/ApplicationServices.framework/Headers/module.map /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Headers/module.map
---- /tmp/59329-18111/ApplicationServices.framework/Headers/module.map	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/ApplicationServices.framework/Headers/module.map /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Headers/module.map
+--- /tmp/70810-24984/ApplicationServices.framework/Headers/module.map	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Headers/module.map	2019-05-28 17:39:19.000000000 -0700
 @@ -0,0 +1,104 @@
 +framework module ApplicationServices [system] [extern_c] {

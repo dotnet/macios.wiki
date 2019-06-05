@@ -1,8 +1,8 @@
 #MetalPerformanceShaders.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/MetalPerformanceShaders.framework/Headers/MetalPerformanceShaders.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Headers/MetalPerformanceShaders.h
---- /tmp/56682-11169/MetalPerformanceShaders.framework/Headers/MetalPerformanceShaders.h	2019-06-05 16:01:20.000000000 -0700
+diff -ruN /tmp/68177-12107/MetalPerformanceShaders.framework/Headers/MetalPerformanceShaders.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Headers/MetalPerformanceShaders.h
+--- /tmp/68177-12107/MetalPerformanceShaders.framework/Headers/MetalPerformanceShaders.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Headers/MetalPerformanceShaders.h	2019-06-01 22:41:23.000000000 -0700
 @@ -13,6 +13,7 @@
  #import <MPSImage/MPSImage.h>

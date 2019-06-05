@@ -1,8 +1,8 @@
 #ImageIO.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/ImageIO.framework/Headers/CGImageDestination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h
---- /tmp/66002-6304/ImageIO.framework/Headers/CGImageDestination.h	2019-06-05 16:03:18.000000000 -0700
+diff -ruN /tmp/77478-20930/ImageIO.framework/Headers/CGImageDestination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h
+--- /tmp/77478-20930/ImageIO.framework/Headers/CGImageDestination.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h	2019-05-18 18:42:21.000000000 -0700
 @@ -71,15 +71,17 @@
  
@@ -37,8 +37,8 @@ diff -ruN /tmp/66002-6304/ImageIO.framework/Headers/CGImageDestination.h /Applic
   * parameter `count' specifies number of images (not including thumbnails)
   * that the image file will contain. The `options' dictionary is reserved
   * for future use; currently, you should pass NULL for this parameter.
-diff -ruN /tmp/66002-6304/ImageIO.framework/Headers/CGImageProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageProperties.h
---- /tmp/66002-6304/ImageIO.framework/Headers/CGImageProperties.h	2019-06-05 16:03:18.000000000 -0700
+diff -ruN /tmp/77478-20930/ImageIO.framework/Headers/CGImageProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageProperties.h
+--- /tmp/77478-20930/ImageIO.framework/Headers/CGImageProperties.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageProperties.h	2019-06-01 22:40:18.000000000 -0700
 @@ -21,6 +21,7 @@
  IMAGEIO_EXTERN const CFStringRef kCGImagePropertyTIFFDictionary  IMAGEIO_AVAILABLE_STARTING(10.4, 4.0);
@@ -112,8 +112,8 @@ diff -ruN /tmp/66002-6304/ImageIO.framework/Headers/CGImageProperties.h /Applica
  
  /* Depth/Disparity data support for JPEG, HEIF, and DNG images:
   * CGImageSourceCopyAuxiliaryDataInfoAtIndex and CGImageDestinationAddAuxiliaryDataInfo will use these keys in the dictionary:
-diff -ruN /tmp/66002-6304/ImageIO.framework/Headers/ImageIO.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIO.h
---- /tmp/66002-6304/ImageIO.framework/Headers/ImageIO.h	2019-06-05 16:03:18.000000000 -0700
+diff -ruN /tmp/77478-20930/ImageIO.framework/Headers/ImageIO.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIO.h
+--- /tmp/77478-20930/ImageIO.framework/Headers/ImageIO.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIO.h	2019-05-31 01:00:03.000000000 -0700
 @@ -17,5 +17,4 @@
  
@@ -121,8 +121,8 @@ diff -ruN /tmp/66002-6304/ImageIO.framework/Headers/ImageIO.h /Applications/Xcod
  
 -
  #endif  /* __IMAGEIO__ */
-diff -ruN /tmp/66002-6304/ImageIO.framework/Headers/ImageIOBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIOBase.h
---- /tmp/66002-6304/ImageIO.framework/Headers/ImageIOBase.h	2019-06-05 16:03:18.000000000 -0700
+diff -ruN /tmp/77478-20930/ImageIO.framework/Headers/ImageIOBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIOBase.h
+--- /tmp/77478-20930/ImageIO.framework/Headers/ImageIOBase.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIOBase.h	2019-05-31 01:00:03.000000000 -0700
 @@ -20,7 +20,9 @@
  

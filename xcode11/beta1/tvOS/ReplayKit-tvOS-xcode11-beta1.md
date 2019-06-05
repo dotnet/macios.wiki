@@ -1,8 +1,8 @@
 #ReplayKit.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/ReplayKit.framework/Headers/RPBroadcastExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcastExtension.h
---- /tmp/64254-22290/ReplayKit.framework/Headers/RPBroadcastExtension.h	2019-06-05 16:03:04.000000000 -0700
+diff -ruN /tmp/75715-31464/ReplayKit.framework/Headers/RPBroadcastExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcastExtension.h
+--- /tmp/75715-31464/ReplayKit.framework/Headers/RPBroadcastExtension.h	2019-06-05 16:46:10.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcastExtension.h	2019-06-01 22:39:36.000000000 -0700
 @@ -5,11 +5,12 @@
  //  Copyright © 2016 Apple Inc. All rights reserved.
@@ -18,8 +18,8 @@ diff -ruN /tmp/64254-22290/ReplayKit.framework/Headers/RPBroadcastExtension.h /A
  NS_ASSUME_NONNULL_BEGIN
  /*! 
      @category NSExtensionContext (RPBroadcastExtension)
-diff -ruN /tmp/64254-22290/ReplayKit.framework/Headers/RPError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPError.h
---- /tmp/64254-22290/ReplayKit.framework/Headers/RPError.h	2019-06-05 16:03:04.000000000 -0700
+diff -ruN /tmp/75715-31464/ReplayKit.framework/Headers/RPError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPError.h
+--- /tmp/75715-31464/ReplayKit.framework/Headers/RPError.h	2019-06-05 16:46:10.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPError.h	2019-06-01 22:37:51.000000000 -0700
 @@ -8,7 +8,7 @@
  #import <Foundation/Foundation.h>
@@ -38,8 +38,8 @@ diff -ruN /tmp/64254-22290/ReplayKit.framework/Headers/RPError.h /Applications/X
 +    RPRecordingErrorVideoMixingFailure = -5818, // Failed during recording due to audio/video mixing failure
 +    RPRecordingErrorPhotoFailure = -5819 // Failed during saving to camera roll
  };
-diff -ruN /tmp/64254-22290/ReplayKit.framework/Headers/RPPreviewViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPPreviewViewController.h
---- /tmp/64254-22290/ReplayKit.framework/Headers/RPPreviewViewController.h	2019-06-05 16:03:04.000000000 -0700
+diff -ruN /tmp/75715-31464/ReplayKit.framework/Headers/RPPreviewViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPPreviewViewController.h
+--- /tmp/75715-31464/ReplayKit.framework/Headers/RPPreviewViewController.h	2019-06-05 16:46:10.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPPreviewViewController.h	2019-06-01 22:37:51.000000000 -0700
 @@ -1,5 +1,5 @@
  //
@@ -48,8 +48,8 @@ diff -ruN /tmp/64254-22290/ReplayKit.framework/Headers/RPPreviewViewController.h
  //  ReplayKit
  //
  //  Copyright © 2015 Apple Inc. All rights reserved.
-diff -ruN /tmp/64254-22290/ReplayKit.framework/Headers/RPScreenRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPScreenRecorder.h
---- /tmp/64254-22290/ReplayKit.framework/Headers/RPScreenRecorder.h	2019-06-05 16:03:04.000000000 -0700
+diff -ruN /tmp/75715-31464/ReplayKit.framework/Headers/RPScreenRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPScreenRecorder.h
+--- /tmp/75715-31464/ReplayKit.framework/Headers/RPScreenRecorder.h	2019-06-05 16:46:10.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPScreenRecorder.h	2019-05-18 20:55:19.000000000 -0700
 @@ -15,8 +15,8 @@
  

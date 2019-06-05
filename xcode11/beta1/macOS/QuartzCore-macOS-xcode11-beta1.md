@@ -1,8 +1,8 @@
 #QuartzCore.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAAnimation.h	2019-06-05 16:01:58.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAAnimation.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h	2019-05-24 20:27:14.000000000 -0700
 @@ -11,10 +11,10 @@
  
@@ -19,8 +19,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAAnimation.h /Applicati
  
  /** The base animation class. **/
  
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CABase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CABase.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CABase.h	2019-06-05 16:01:58.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CABase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CABase.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CABase.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CABase.h	2019-05-24 20:27:13.000000000 -0700
 @@ -86,9 +86,11 @@
  #endif
@@ -34,8 +34,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CABase.h /Applications/X
  #  define CA_TESTABLE CA_HIDDEN
  #  define CA_TESTABLE_CLASS CA_HIDDEN
  #endif
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CADisplayLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CADisplayLink.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CADisplayLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CADisplayLink.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h	2019-05-24 20:27:14.000000000 -0700
 @@ -0,0 +1,85 @@
 +/* CoreAnimation - CADisplayLink.h
@@ -123,8 +123,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CADisplayLink.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAEmitterLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterLayer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAEmitterLayer.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAEmitterLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterLayer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAEmitterLayer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterLayer.h	2019-05-24 20:27:14.000000000 -0700
 @@ -16,9 +16,9 @@
  
@@ -139,8 +139,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAEmitterLayer.h /Applic
  
  @class CAEmitterCell;
  
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAGradientLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAGradientLayer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAGradientLayer.h	2019-06-05 16:01:58.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAGradientLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAGradientLayer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAGradientLayer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAGradientLayer.h	2019-05-24 20:27:13.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -151,8 +151,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAGradientLayer.h /Appli
  
  API_AVAILABLE(macos(10.6), ios(3.0), watchos(2.0), tvos(9.0))
  @interface CAGradientLayer : CALayer
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CALayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CALayer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CALayer.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CALayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CALayer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CALayer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CALayer.h	2019-05-24 20:27:14.000000000 -0700
 @@ -16,9 +16,10 @@
  
@@ -201,8 +201,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CALayer.h /Applications/
  /** Layer event names. **/
  
  CA_EXTERN NSString * const kCAOnOrderIn
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAMediaTiming.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTiming.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAMediaTiming.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAMediaTiming.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTiming.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAMediaTiming.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTiming.h	2019-05-24 20:27:14.000000000 -0700
 @@ -27,7 +27,7 @@
  
@@ -213,8 +213,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAMediaTiming.h /Applica
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAMediaTimingFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTimingFunction.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAMediaTimingFunction.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAMediaTimingFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTimingFunction.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAMediaTimingFunction.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTimingFunction.h	2019-05-24 20:27:14.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -225,8 +225,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAMediaTimingFunction.h 
  
  /* Represents one segment of a function describing a timing curve. The
   * function maps an input time normalized to the range [0,1] to an
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAMetalLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-05 16:01:58.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAMetalLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h	2019-05-24 20:27:14.000000000 -0700
 @@ -29,7 +29,7 @@
  /* This is an object that conforms to the MTLTexture protocol and will
@@ -311,8 +311,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAMetalLayer.h /Applicat
  
  @end
  
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CARemoteLayerServer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARemoteLayerServer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CARemoteLayerServer.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CARemoteLayerServer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARemoteLayerServer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CARemoteLayerServer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARemoteLayerServer.h	2019-05-24 20:27:13.000000000 -0700
 @@ -12,8 +12,6 @@
  API_AVAILABLE(macos(10.7))
@@ -323,8 +323,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CARemoteLayerServer.h /A
  }
  
  /* Return the singleton server instance. */
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CARenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CARenderer.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CARenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CARenderer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h	2019-05-24 20:27:13.000000000 -0700
 @@ -38,7 +38,7 @@
  
@@ -367,8 +367,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CARenderer.h /Applicatio
 +    API_AVAILABLE(macos(10.14)) API_UNAVAILABLE(ios, watchos, tvos);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAScrollLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAScrollLayer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAScrollLayer.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAScrollLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAScrollLayer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAScrollLayer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAScrollLayer.h	2019-05-24 20:27:14.000000000 -0700
 @@ -7,7 +7,7 @@
  
@@ -379,8 +379,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAScrollLayer.h /Applica
  
  API_AVAILABLE(macos(10.5), ios(2.0), watchos(2.0), tvos(9.0))
  @interface CAScrollLayer : CALayer
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAShapeLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAShapeLayer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAShapeLayer.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAShapeLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAShapeLayer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAShapeLayer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAShapeLayer.h	2019-06-01 13:39:50.000000000 -0700
 @@ -7,9 +7,9 @@
  
@@ -395,8 +395,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAShapeLayer.h /Applicat
  
  /* The shape layer draws a cubic Bezier spline in its coordinate space.
   *
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CATextLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CATextLayer.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CATextLayer.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CATextLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CATextLayer.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CATextLayer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CATextLayer.h	2019-05-24 20:27:14.000000000 -0700
 @@ -11,8 +11,8 @@
  
@@ -409,8 +409,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CATextLayer.h /Applicati
  
  API_AVAILABLE(macos(10.5), ios(2.0), watchos(2.0), tvos(9.0))
  @interface CATextLayer : CALayer
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAValueFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAValueFunction.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CAValueFunction.h	2019-06-05 16:01:58.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAValueFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAValueFunction.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CAValueFunction.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAValueFunction.h	2019-05-24 20:27:13.000000000 -0700
 @@ -6,7 +6,7 @@
  #import <QuartzCore/CABase.h>
@@ -421,8 +421,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CAValueFunction.h /Appli
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CoreAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CoreAnimation.h
---- /tmp/59329-18111/QuartzCore.framework/Headers/CoreAnimation.h	2019-06-05 16:01:57.000000000 -0700
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CoreAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CoreAnimation.h
+--- /tmp/70810-24984/QuartzCore.framework/Headers/CoreAnimation.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CoreAnimation.h	2019-05-24 20:27:14.000000000 -0700
 @@ -13,6 +13,7 @@
  #import <Foundation/Foundation.h>
@@ -432,8 +432,8 @@ diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/CoreAnimation.h /Applica
  #import <QuartzCore/CAMetalLayer.h>
  #import <QuartzCore/CAEmitterCell.h>
  #import <QuartzCore/CAEmitterLayer.h>
-diff -ruN /tmp/59329-18111/QuartzCore.framework/Headers/QuartzCore.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes
---- /tmp/59329-18111/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-03-01 17:20:03.000000000 -0800
+diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/QuartzCore.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes
+--- /tmp/70810-24984/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-03-01 17:20:03.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-05-24 20:20:06.000000000 -0700
 @@ -281,3 +281,9 @@
    SwiftName: round

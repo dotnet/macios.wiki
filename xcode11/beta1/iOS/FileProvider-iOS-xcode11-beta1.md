@@ -1,8 +1,8 @@
 #FileProvider.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/FileProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/FileProvider.h
---- /tmp/56682-11169/FileProvider.framework/Headers/FileProvider.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/FileProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/FileProvider.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/FileProvider.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/FileProvider.h	2019-06-01 13:43:03.000000000 -0700
 @@ -5,6 +5,13 @@
  //  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
@@ -25,8 +25,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/FileProvider.h /Applic
 +#import <FileProvider/NSFileProviderMaterializedSet.h>
 +#import <FileProvider/NSFileProviderRequest.h>
 +#import <FileProvider/NSFileProviderItemDecoration.h>
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderActions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderActions.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderActions.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderActions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderActions.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderActions.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderActions.h	2019-06-01 13:40:33.000000000 -0700
 @@ -6,6 +6,7 @@
  //
@@ -140,8 +140,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderActions.
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderDomain.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderDomain.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderDomain.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderDomain.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderDomain.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderDomain.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderDomain.h	2019-06-01 13:43:03.000000000 -0700
 @@ -8,6 +8,7 @@
  #import <Foundation/Foundation.h>
@@ -185,8 +185,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderDomain.h
  
  NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderEnumerating.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderEnumerating.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderEnumerating.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderEnumerating.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderEnumerating.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderEnumerating.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderEnumerating.h	2019-06-01 13:43:03.000000000 -0700
 @@ -7,27 +7,33 @@
  
@@ -323,8 +323,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderEnumerat
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderError.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderError.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderError.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderError.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderError.h	2019-06-01 13:43:03.000000000 -0700
 @@ -6,30 +6,65 @@
  //
@@ -407,8 +407,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderError.h 
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderExtension.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderExtension.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderExtension.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderExtension.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderExtension.h	2019-06-01 13:40:33.000000000 -0700
 @@ -11,61 +11,320 @@
  
@@ -757,8 +757,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderExtensio
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderItem.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderItem.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderItem.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderItem.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderItem.h	2019-06-01 13:40:33.000000000 -0700
 @@ -16,25 +16,83 @@
   The root of the hierarchical enumeration, i.e the container enumerated when the
@@ -1132,8 +1132,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderItem.h /
  @end
  
  
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderItemDecoration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderItemDecoration.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderItemDecoration.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderItemDecoration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderItemDecoration.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderItemDecoration.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderItemDecoration.h	2019-06-01 13:43:03.000000000 -0700
 @@ -0,0 +1,71 @@
 +//
@@ -1207,8 +1207,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderItemDeco
 + */
 + @property (nonatomic, nullable, readonly, strong) NSArray <NSFileProviderItemDecorationIdentifier> *decorations API_AVAILABLE(ios(13.0), macos(10.15)) API_UNAVAILABLE(watchos, tvos);
 +@end
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderManager.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderManager.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderManager.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderManager.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderManager.h	2019-06-01 13:43:03.000000000 -0700
 @@ -7,38 +7,50 @@
  
@@ -1485,8 +1485,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderManager.
  
  @end
  
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderMaterializedSet.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderMaterializedSet.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderMaterializedSet.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderMaterializedSet.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderMaterializedSet.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderMaterializedSet.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderMaterializedSet.h	2019-06-01 13:43:03.000000000 -0700
 @@ -0,0 +1,80 @@
 +//
@@ -1569,8 +1569,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderMaterial
 +
 +@end
 +
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderRequest.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderRequest.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderRequest.h	2019-06-01 13:43:03.000000000 -0700
 @@ -0,0 +1,58 @@
 +//
@@ -1631,8 +1631,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderRequest.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderSearchQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderSearchQuery.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderSearchQuery.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderSearchQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderSearchQuery.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderSearchQuery.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderSearchQuery.h	2019-06-01 13:43:03.000000000 -0700
 @@ -0,0 +1,76 @@
 +//
@@ -1711,8 +1711,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderSearchQu
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderService.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderService.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderService.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderService.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderService.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderService.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderService.h	2019-06-01 13:43:03.000000000 -0700
 @@ -14,7 +14,7 @@
  
@@ -1734,8 +1734,8 @@ diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderService.
  
  NS_ASSUME_NONNULL_END
 -
-diff -ruN /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderThumbnailing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderThumbnailing.h
---- /tmp/56682-11169/FileProvider.framework/Headers/NSFileProviderThumbnailing.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderThumbnailing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderThumbnailing.h
+--- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderThumbnailing.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderThumbnailing.h	2019-06-01 13:43:03.000000000 -0700
 @@ -32,11 +32,14 @@
   If the system decides that an in-flight thumbnail request is not needed anymore,

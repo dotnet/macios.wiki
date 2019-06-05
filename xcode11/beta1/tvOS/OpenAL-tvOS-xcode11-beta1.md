@@ -1,8 +1,8 @@
 #OpenAL.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/OpenAL.framework/Headers/al.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/al.h
---- /tmp/64254-22290/OpenAL.framework/Headers/al.h	2019-06-05 16:03:07.000000000 -0700
+diff -ruN /tmp/75715-31464/OpenAL.framework/Headers/al.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/al.h
+--- /tmp/75715-31464/OpenAL.framework/Headers/al.h	2019-06-05 16:46:13.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/al.h	2019-06-01 13:41:47.000000000 -0700
 @@ -1,6 +1,8 @@
  #ifndef AL_AL_H
@@ -324,8 +324,8 @@ diff -ruN /tmp/64254-22290/OpenAL.framework/Headers/al.h /Applications/Xcode11-b
  
  /*
   * Pointer-to-function types, useful for dynamically getting AL entry points.
-diff -ruN /tmp/64254-22290/OpenAL.framework/Headers/alc.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/alc.h
---- /tmp/64254-22290/OpenAL.framework/Headers/alc.h	2019-06-05 16:03:07.000000000 -0700
+diff -ruN /tmp/75715-31464/OpenAL.framework/Headers/alc.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/alc.h
+--- /tmp/75715-31464/OpenAL.framework/Headers/alc.h	2019-06-05 16:46:13.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/alc.h	2019-06-01 13:39:18.000000000 -0700
 @@ -1,6 +1,8 @@
  #ifndef AL_ALC_H

@@ -1,8 +1,8 @@
 #WiFi.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111WiFi.framework/Headers/WFConnectionMonitor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h
---- /tmp/59329-18111WiFi.framework/Headers/WFConnectionMonitor.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984WiFi.framework/Headers/WFConnectionMonitor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h
+--- /tmp/70810-24984WiFi.framework/Headers/WFConnectionMonitor.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h	2019-05-23 22:07:42.000000000 -0700
 @@ -0,0 +1,70 @@
 +/*!
@@ -75,8 +75,8 @@ diff -ruN /tmp/59329-18111WiFi.framework/Headers/WFConnectionMonitor.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111WiFi.framework/Headers/WFConnectionStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h
---- /tmp/59329-18111WiFi.framework/Headers/WFConnectionStatus.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984WiFi.framework/Headers/WFConnectionStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h
+--- /tmp/70810-24984WiFi.framework/Headers/WFConnectionStatus.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h	2019-05-23 22:07:42.000000000 -0700
 @@ -0,0 +1,55 @@
 +/*!
@@ -134,8 +134,8 @@ diff -ruN /tmp/59329-18111WiFi.framework/Headers/WFConnectionStatus.h /Applicati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111WiFi.framework/Headers/WiFi.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h
---- /tmp/59329-18111WiFi.framework/Headers/WiFi.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984WiFi.framework/Headers/WiFi.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h
+--- /tmp/70810-24984WiFi.framework/Headers/WiFi.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h	2019-05-23 22:07:42.000000000 -0700
 @@ -0,0 +1,14 @@
 +/*!

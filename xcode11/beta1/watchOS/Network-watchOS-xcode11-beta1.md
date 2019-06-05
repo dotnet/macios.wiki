@@ -1,8 +1,8 @@
 #Network.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304Network.framework/Headers/Network.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/Network.apinotes
---- /tmp/66002-6304Network.framework/Headers/Network.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/Network.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/Network.apinotes
+--- /tmp/77478-20930Network.framework/Headers/Network.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/Network.apinotes	2019-05-19 18:35:38.000000000 -0700
 @@ -0,0 +1,11 @@
 +---
@@ -16,8 +16,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/Network.apinotes /Application
 +  Availability: nonswift
 +- Name: network_release
 +  Availability: nonswift
-diff -ruN /tmp/66002-6304Network.framework/Headers/Network.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/Network.h
---- /tmp/66002-6304Network.framework/Headers/Network.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/Network.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/Network.h
+--- /tmp/77478-20930Network.framework/Headers/Network.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/Network.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -64,8 +64,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/Network.h /Applications/Xcode
 +#endif // __NW_SET_INDIRECT__
 +
 +#endif // __NW_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/advertise_descriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/advertise_descriptor.h
---- /tmp/66002-6304Network.framework/Headers/advertise_descriptor.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/advertise_descriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/advertise_descriptor.h
+--- /tmp/77478-20930Network.framework/Headers/advertise_descriptor.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/advertise_descriptor.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,161 @@
 +//
@@ -229,8 +229,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/advertise_descriptor.h /Appli
 +NW_ASSUME_NONNULL_END
 +
 +#endif /* __NW_ADVERTISE_DESCRIPTOR_H__ */
-diff -ruN /tmp/66002-6304Network.framework/Headers/browse_descriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browse_descriptor.h
---- /tmp/66002-6304Network.framework/Headers/browse_descriptor.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/browse_descriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browse_descriptor.h
+--- /tmp/77478-20930Network.framework/Headers/browse_descriptor.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browse_descriptor.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,131 @@
 +//
@@ -364,8 +364,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/browse_descriptor.h /Applicat
 +NW_ASSUME_NONNULL_END
 +
 +#endif // __NW_BROWSE_DESCRIPTOR_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/browse_result.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browse_result.h
---- /tmp/66002-6304Network.framework/Headers/browse_result.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/browse_result.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browse_result.h
+--- /tmp/77478-20930Network.framework/Headers/browse_result.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browse_result.h	2019-06-01 22:38:08.000000000 -0700
 @@ -0,0 +1,207 @@
 +//
@@ -575,8 +575,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/browse_result.h /Applications
 +NW_ASSUME_NONNULL_END
 +
 +#endif // __NW_BROWSE_RESULT_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/browser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browser.h
---- /tmp/66002-6304Network.framework/Headers/browser.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/browser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browser.h
+--- /tmp/77478-20930Network.framework/Headers/browser.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/browser.h	2019-06-01 22:38:07.000000000 -0700
 @@ -0,0 +1,277 @@
 +//
@@ -856,8 +856,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/browser.h /Applications/Xcode
 +NW_ASSUME_NONNULL_END
 +
 +#endif /* defined(__NW_BROWSER_H__) */
-diff -ruN /tmp/66002-6304Network.framework/Headers/connection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/connection.h
---- /tmp/66002-6304Network.framework/Headers/connection.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/connection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/connection.h
+--- /tmp/77478-20930Network.framework/Headers/connection.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/connection.h	2019-06-01 22:39:52.000000000 -0700
 @@ -0,0 +1,711 @@
 +//
@@ -1571,8 +1571,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/connection.h /Applications/Xc
 +__END_DECLS
 +
 +#endif /* __NW_CONNECTION_H__ */
-diff -ruN /tmp/66002-6304Network.framework/Headers/connection_report.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/connection_report.h
---- /tmp/66002-6304Network.framework/Headers/connection_report.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/connection_report.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/connection_report.h
+--- /tmp/77478-20930Network.framework/Headers/connection_report.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/connection_report.h	2019-06-01 13:40:00.000000000 -0700
 @@ -0,0 +1,761 @@
 +//
@@ -2336,8 +2336,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/connection_report.h /Applicat
 +NW_ASSUME_NONNULL_END
 +
 +#endif /* defined(__NW_CONNECTION_REPORT_H__) */
-diff -ruN /tmp/66002-6304Network.framework/Headers/content_context.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/content_context.h
---- /tmp/66002-6304Network.framework/Headers/content_context.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/content_context.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/content_context.h
+--- /tmp/77478-20930Network.framework/Headers/content_context.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/content_context.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,229 @@
 +//
@@ -2569,8 +2569,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/content_context.h /Applicatio
 +__END_DECLS
 +
 +#endif // __NW_CONTENT_CONTEXT_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/endpoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/endpoint.h
---- /tmp/66002-6304Network.framework/Headers/endpoint.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/endpoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/endpoint.h
+--- /tmp/77478-20930Network.framework/Headers/endpoint.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/endpoint.h	2019-06-01 22:38:07.000000000 -0700
 @@ -0,0 +1,348 @@
 +//
@@ -2921,8 +2921,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/endpoint.h /Applications/Xcod
 +NW_ASSUME_NONNULL_END
 +
 +#endif // __NW_ENDPOINT_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/error.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/error.h
---- /tmp/66002-6304Network.framework/Headers/error.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/error.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/error.h
+--- /tmp/77478-20930Network.framework/Headers/error.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/error.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,126 @@
 +//
@@ -3051,8 +3051,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/error.h /Applications/Xcode11
 +__END_DECLS
 +
 +#endif /* __NW_ERROR_H__ */
-diff -ruN /tmp/66002-6304Network.framework/Headers/ethernet_channel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ethernet_channel.h
---- /tmp/66002-6304Network.framework/Headers/ethernet_channel.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/ethernet_channel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ethernet_channel.h
+--- /tmp/77478-20930Network.framework/Headers/ethernet_channel.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ethernet_channel.h	2019-05-31 00:58:14.000000000 -0700
 @@ -0,0 +1,294 @@
 +//
@@ -3349,8 +3349,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/ethernet_channel.h /Applicati
 +__END_DECLS
 +
 +#endif /* __NW_ETHERNET_CHANNEL_H__ */
-diff -ruN /tmp/66002-6304Network.framework/Headers/framer_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/framer_options.h
---- /tmp/66002-6304Network.framework/Headers/framer_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/framer_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/framer_options.h
+--- /tmp/77478-20930Network.framework/Headers/framer_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/framer_options.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,1113 @@
 +//
@@ -4466,8 +4466,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/framer_options.h /Application
 +__END_DECLS
 +
 +#endif // __NW_FRAMER_OPTIONS_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/interface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/interface.h
---- /tmp/66002-6304Network.framework/Headers/interface.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/interface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/interface.h
+--- /tmp/77478-20930Network.framework/Headers/interface.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/interface.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,116 @@
 +//
@@ -4586,8 +4586,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/interface.h /Applications/Xco
 +__END_DECLS
 +
 +#endif /* __NW_INTERFACE_H__ */
-diff -ruN /tmp/66002-6304Network.framework/Headers/ip_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ip_options.h
---- /tmp/66002-6304Network.framework/Headers/ip_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/ip_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ip_options.h
+--- /tmp/77478-20930Network.framework/Headers/ip_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ip_options.h	2019-05-18 18:19:53.000000000 -0700
 @@ -0,0 +1,329 @@
 +//
@@ -4919,8 +4919,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/ip_options.h /Applications/Xc
 +__END_DECLS
 +
 +#endif // __NW_IP_OPTIONS_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/listener.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/listener.h
---- /tmp/66002-6304Network.framework/Headers/listener.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/listener.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/listener.h
+--- /tmp/77478-20930Network.framework/Headers/listener.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/listener.h	2019-06-01 22:39:53.000000000 -0700
 @@ -0,0 +1,379 @@
 +//
@@ -5302,8 +5302,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/listener.h /Applications/Xcod
 +__END_DECLS
 +
 +#endif /* __NW_LISTENER_H__ */
-diff -ruN /tmp/66002-6304Network.framework/Headers/nw_object.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/nw_object.h
---- /tmp/66002-6304Network.framework/Headers/nw_object.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/nw_object.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/nw_object.h
+--- /tmp/77478-20930Network.framework/Headers/nw_object.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/nw_object.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,138 @@
 +//
@@ -5444,8 +5444,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/nw_object.h /Applications/Xco
 +NW_OBJECT_DECL(nw_object);
 +
 +#endif // __NW_OBJECT_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/parameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/parameters.h
---- /tmp/66002-6304Network.framework/Headers/parameters.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/parameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/parameters.h
+--- /tmp/77478-20930Network.framework/Headers/parameters.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/parameters.h	2019-05-31 00:58:14.000000000 -0700
 @@ -0,0 +1,1004 @@
 +//
@@ -6452,8 +6452,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/parameters.h /Applications/Xc
 +__END_DECLS
 +
 +#endif /* defined(__NW_PARAMETERS_H__) */
-diff -ruN /tmp/66002-6304Network.framework/Headers/path.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/path.h
---- /tmp/66002-6304Network.framework/Headers/path.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/path.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/path.h
+--- /tmp/77478-20930Network.framework/Headers/path.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/path.h	2019-06-01 13:42:29.000000000 -0700
 @@ -0,0 +1,298 @@
 +//
@@ -6754,8 +6754,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/path.h /Applications/Xcode11-
 +
 +#endif /* defined(__NW_PATH_H__) */
 +
-diff -ruN /tmp/66002-6304Network.framework/Headers/path_monitor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/path_monitor.h
---- /tmp/66002-6304Network.framework/Headers/path_monitor.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/path_monitor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/path_monitor.h
+--- /tmp/77478-20930Network.framework/Headers/path_monitor.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/path_monitor.h	2019-06-01 22:39:53.000000000 -0700
 @@ -0,0 +1,180 @@
 +//
@@ -6938,8 +6938,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/path_monitor.h /Applications/
 +#endif /* defined(__NW_PATH_MONITOR_H__) */
 +
 +
-diff -ruN /tmp/66002-6304Network.framework/Headers/protocol_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/protocol_options.h
---- /tmp/66002-6304Network.framework/Headers/protocol_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/protocol_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/protocol_options.h
+--- /tmp/77478-20930Network.framework/Headers/protocol_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/protocol_options.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,126 @@
 +//
@@ -7068,8 +7068,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/protocol_options.h /Applicati
 +__END_DECLS
 +
 +#endif // __NW_PROTOCOL_OPTIONS_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/tcp_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/tcp_options.h
---- /tmp/66002-6304Network.framework/Headers/tcp_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/tcp_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/tcp_options.h
+--- /tmp/77478-20930Network.framework/Headers/tcp_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/tcp_options.h	2019-05-31 00:59:52.000000000 -0700
 @@ -0,0 +1,387 @@
 +//
@@ -7459,8 +7459,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/tcp_options.h /Applications/X
 +__END_DECLS
 +
 +#endif // __NW_TCP_OPTIONS_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/tls_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/tls_options.h
---- /tmp/66002-6304Network.framework/Headers/tls_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/tls_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/tls_options.h
+--- /tmp/77478-20930Network.framework/Headers/tls_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/tls_options.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,115 @@
 +//
@@ -7578,8 +7578,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/tls_options.h /Applications/X
 +__END_DECLS
 +
 +#endif // __NW_UDP_OPTIONS_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/txt_record.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/txt_record.h
---- /tmp/66002-6304Network.framework/Headers/txt_record.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/txt_record.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/txt_record.h
+--- /tmp/77478-20930Network.framework/Headers/txt_record.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/txt_record.h	2019-06-01 22:39:53.000000000 -0700
 @@ -0,0 +1,431 @@
 +//
@@ -8013,8 +8013,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/txt_record.h /Applications/Xc
 +NW_ASSUME_NONNULL_END
 +
 +#endif /* __NW_TXT_RECORD_H__ */
-diff -ruN /tmp/66002-6304Network.framework/Headers/udp_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/udp_options.h
---- /tmp/66002-6304Network.framework/Headers/udp_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/udp_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/udp_options.h
+--- /tmp/77478-20930Network.framework/Headers/udp_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/udp_options.h	2019-05-31 00:59:51.000000000 -0700
 @@ -0,0 +1,112 @@
 +//
@@ -8129,8 +8129,8 @@ diff -ruN /tmp/66002-6304Network.framework/Headers/udp_options.h /Applications/X
 +__END_DECLS
 +
 +#endif // __NW_UDP_OPTIONS_H__
-diff -ruN /tmp/66002-6304Network.framework/Headers/ws_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ws_options.h
---- /tmp/66002-6304Network.framework/Headers/ws_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930Network.framework/Headers/ws_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ws_options.h
+--- /tmp/77478-20930Network.framework/Headers/ws_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/ws_options.h	2019-06-01 13:40:00.000000000 -0700
 @@ -0,0 +1,738 @@
 +//

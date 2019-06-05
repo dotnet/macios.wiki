@@ -1,8 +1,8 @@
 #VideoToolbox.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTCompressionProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTCompressionProperties.h
---- /tmp/64254-22290/VideoToolbox.framework/Headers/VTCompressionProperties.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/VideoToolbox.framework/Headers/VTCompressionProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTCompressionProperties.h
+--- /tmp/75715-31464/VideoToolbox.framework/Headers/VTCompressionProperties.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTCompressionProperties.h	2019-06-01 22:39:55.000000000 -0700
 @@ -208,6 +208,20 @@
  VT_EXPORT const CFStringRef kVTCompressionPropertyKey_Quality API_AVAILABLE(macosx(10.8), ios(8.0), tvos(10.2)); // Read/write, CFNumber<Float>, Optional
@@ -89,8 +89,8 @@ diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTCompressionPropertie
  #pragma mark Pre-compression processing
  
  // Standard properties about processing to be performed before compression.
-diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTDecompressionProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTDecompressionProperties.h
---- /tmp/64254-22290/VideoToolbox.framework/Headers/VTDecompressionProperties.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/VideoToolbox.framework/Headers/VTDecompressionProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTDecompressionProperties.h
+--- /tmp/75715-31464/VideoToolbox.framework/Headers/VTDecompressionProperties.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTDecompressionProperties.h	2019-06-01 22:39:56.000000000 -0700
 @@ -187,9 +187,6 @@
  	
@@ -102,8 +102,8 @@ diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTDecompressionPropert
  /*!
  	@constant	kVTDecompressionPropertyKey_RealTime
  	@abstract
-diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTPixelTransferProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTPixelTransferProperties.h
---- /tmp/64254-22290/VideoToolbox.framework/Headers/VTPixelTransferProperties.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/VideoToolbox.framework/Headers/VTPixelTransferProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTPixelTransferProperties.h
+--- /tmp/75715-31464/VideoToolbox.framework/Headers/VTPixelTransferProperties.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTPixelTransferProperties.h	2019-06-01 22:38:10.000000000 -0700
 @@ -197,6 +197,18 @@
  */
@@ -124,8 +124,8 @@ diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTPixelTransferPropert
  	
  CM_ASSUME_NONNULL_END
  
-diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTSession.h
---- /tmp/64254-22290/VideoToolbox.framework/Headers/VTSession.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/VideoToolbox.framework/Headers/VTSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTSession.h
+--- /tmp/75715-31464/VideoToolbox.framework/Headers/VTSession.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTSession.h	2019-06-01 13:42:31.000000000 -0700
 @@ -70,7 +70,6 @@
  VT_EXPORT const CFStringRef kVTPropertySupportedValueListKey API_AVAILABLE(macosx(10.8), ios(8.0), tvos(10.2)); // CFArray of appropriate values
@@ -143,8 +143,8 @@ diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTSession.h /Applicati
  #pragma pack(pop)
      
  #if defined(__cplusplus)
-diff -ruN /tmp/64254-22290/VideoToolbox.framework/Headers/VTVideoEncoderList.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTVideoEncoderList.h
---- /tmp/64254-22290/VideoToolbox.framework/Headers/VTVideoEncoderList.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/VideoToolbox.framework/Headers/VTVideoEncoderList.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTVideoEncoderList.h
+--- /tmp/75715-31464/VideoToolbox.framework/Headers/VTVideoEncoderList.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTVideoEncoderList.h	2019-05-23 22:12:11.000000000 -0700
 @@ -39,7 +39,12 @@
  VT_EXPORT const CFStringRef kVTVideoEncoderList_CodecName API_AVAILABLE(macosx(10.8), ios(8.0), tvos(10.2)); // CFString, for display to user (eg, "H.264")

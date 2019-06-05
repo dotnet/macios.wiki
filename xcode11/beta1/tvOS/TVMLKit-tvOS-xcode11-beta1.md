@@ -1,9 +1,8 @@
-# TVMLKit.framework
-## Sebastien
+#TVMLKit.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVBrowserViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVBrowserViewController.h
---- /tmp/64254-22290/TVMLKit.framework/Headers/TVBrowserViewController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/TVMLKit.framework/Headers/TVBrowserViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVBrowserViewController.h
+--- /tmp/75715-31464/TVMLKit.framework/Headers/TVBrowserViewController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVBrowserViewController.h	2019-06-01 22:38:34.000000000 -0700
 @@ -0,0 +1,76 @@
 +//
@@ -82,8 +81,8 @@ diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVBrowserViewController.h /
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVDocumentViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVDocumentViewController.h
---- /tmp/64254-22290/TVMLKit.framework/Headers/TVDocumentViewController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/TVMLKit.framework/Headers/TVDocumentViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVDocumentViewController.h
+--- /tmp/75715-31464/TVMLKit.framework/Headers/TVDocumentViewController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVDocumentViewController.h	2019-06-01 22:38:35.000000000 -0700
 @@ -0,0 +1,69 @@
 +//
@@ -155,8 +154,8 @@ diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVDocumentViewController.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVMLKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVMLKit.h
---- /tmp/64254-22290/TVMLKit.framework/Headers/TVMLKit.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/TVMLKit.framework/Headers/TVMLKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVMLKit.h
+--- /tmp/75715-31464/TVMLKit.framework/Headers/TVMLKit.h	2019-06-05 16:46:10.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVMLKit.h	2019-06-01 22:38:35.000000000 -0700
 @@ -8,7 +8,9 @@
  #import <TVMLKit/TVMLKitDefines.h>
@@ -168,8 +167,8 @@ diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVMLKit.h /Applications/Xco
  #import <TVMLKit/TVElementFactory.h>
  #import <TVMLKit/TVImageElement.h>
  #import <TVMLKit/TVInterfaceFactory.h>
-diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVPlayback.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVPlayback.h
---- /tmp/64254-22290/TVMLKit.framework/Headers/TVPlayback.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/TVMLKit.framework/Headers/TVPlayback.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVPlayback.h
+--- /tmp/75715-31464/TVMLKit.framework/Headers/TVPlayback.h	2019-06-05 16:46:10.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVPlayback.h	2019-06-01 22:38:34.000000000 -0700
 @@ -234,6 +234,9 @@
  - (void)next;
@@ -181,8 +180,8 @@ diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVPlayback.h /Applications/
  // Move to the media item at the index in the playlist
  - (void)changeToMediaItemAtIndex:(NSInteger)index NS_SWIFT_NAME(setCurrentMediaItem(toItemAtIndex:));
  
-diff -ruN /tmp/64254-22290/TVMLKit.framework/Headers/TVViewElement.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVViewElement.h
---- /tmp/64254-22290/TVMLKit.framework/Headers/TVViewElement.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/TVMLKit.framework/Headers/TVViewElement.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVViewElement.h
+--- /tmp/75715-31464/TVMLKit.framework/Headers/TVViewElement.h	2019-06-05 16:46:10.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVMLKit.framework/Headers/TVViewElement.h	2019-06-01 22:38:34.000000000 -0700
 @@ -87,6 +87,7 @@
  @property (nonatomic, getter = isDisabled) BOOL disabled;

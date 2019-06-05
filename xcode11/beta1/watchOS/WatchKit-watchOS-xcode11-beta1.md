@@ -1,8 +1,8 @@
 #WatchKit.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFileAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFileAsset.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFileAsset.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKAudioFileAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFileAsset.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKAudioFileAsset.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFileAsset.h	2019-05-31 01:00:13.000000000 -0700
 @@ -20,7 +20,7 @@
  
@@ -13,8 +13,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFileAsset.h /Applica
  @interface WKAudioFileAsset : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFilePlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFilePlayer.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFilePlayer.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKAudioFilePlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFilePlayer.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKAudioFilePlayer.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFilePlayer.h	2019-05-31 01:00:14.000000000 -0700
 @@ -25,10 +25,10 @@
  typedef NS_ENUM(NSInteger, WKAudioFilePlayerStatus) {
@@ -47,8 +47,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFilePlayer.h /Applic
  @interface WKAudioFileQueuePlayer : WKAudioFilePlayer
  + (instancetype)queuePlayerWithItems:(NSArray<WKAudioFilePlayerItem *> *)items;
  
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFilePlayerItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFilePlayerItem.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFilePlayerItem.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKAudioFilePlayerItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFilePlayerItem.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKAudioFilePlayerItem.h	2019-06-05 16:46:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFilePlayerItem.h	2019-05-31 01:00:13.000000000 -0700
 @@ -22,17 +22,17 @@
  
@@ -87,8 +87,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKAudioFilePlayerItem.h /Ap
  
  @end
  
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKExtendedRuntimeSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtendedRuntimeSession.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKExtendedRuntimeSession.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKExtendedRuntimeSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtendedRuntimeSession.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKExtendedRuntimeSession.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtendedRuntimeSession.h	2019-05-31 01:00:13.000000000 -0700
 @@ -0,0 +1,151 @@
 +//
@@ -242,8 +242,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKExtendedRuntimeSession.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtension.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKExtension.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtension.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKExtension.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtension.h	2019-05-31 01:00:13.000000000 -0700
 @@ -16,6 +16,7 @@
  @class UNNotification;
@@ -318,8 +318,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKExtension.h /Applications
  // deprecated
  - (void)handleActionWithIdentifier:(nullable NSString *)identifier forRemoteNotification:(NSDictionary *)remoteNotification WK_DEPRECATED_WATCHOS(2.0, 3.0, "use UNUserNotificationCenterDelegate");
  - (void)handleActionWithIdentifier:(nullable NSString *)identifier forLocalNotification:(UILocalNotification *)localNotification WK_DEPRECATED_WATCHOS(2.0, 3.0, "use UNUserNotificationCenterDelegate");
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceActivityRing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceActivityRing.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceActivityRing.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceActivityRing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceActivityRing.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceActivityRing.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceActivityRing.h	2019-05-31 01:00:12.000000000 -0700
 @@ -16,6 +16,7 @@
  WK_AVAILABLE_WATCHOS_ONLY(2.2)
@@ -329,8 +329,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceActivityRing.h /
  - (void)setActivitySummary:(nullable  HKActivitySummary *)activitySummary animated:(BOOL)animated;
  
  @end
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceAuthorizationAppleIDButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceAuthorizationAppleIDButton.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceAuthorizationAppleIDButton.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceAuthorizationAppleIDButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceAuthorizationAppleIDButton.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceAuthorizationAppleIDButton.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceAuthorizationAppleIDButton.h	2019-05-31 01:00:13.000000000 -0700
 @@ -0,0 +1,19 @@
 +//
@@ -352,8 +352,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceAuthorizationApp
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceController.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceController.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceController.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceController.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceController.h	2019-05-31 01:00:14.000000000 -0700
 @@ -50,7 +50,7 @@
  typedef NS_ENUM(NSInteger, WKTextInputMode)  {
@@ -393,8 +393,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceController.h /Ap
  
  @end
  
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceDevice.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceDevice.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h	2019-05-31 00:58:40.000000000 -0700
 @@ -85,6 +85,9 @@
  
@@ -406,8 +406,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceDevice.h /Applic
  - (void)playHaptic:(WKHapticType)type WK_AVAILABLE_WATCHOS_ONLY(2.0);
  @end
  
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceHMCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceHMCamera.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceHMCamera.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceHMCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceHMCamera.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceHMCamera.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceHMCamera.h	2019-05-31 01:00:13.000000000 -0700
 @@ -8,12 +8,18 @@
  #import <WatchKit/WatchKit.h>
@@ -428,8 +428,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceHMCamera.h /Appl
  @end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceInlineMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceInlineMovie.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceInlineMovie.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceInlineMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceInlineMovie.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceInlineMovie.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceInlineMovie.h	2019-05-31 01:00:14.000000000 -0700
 @@ -18,6 +18,8 @@
  
@@ -440,8 +440,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceInlineMovie.h /A
  - (void)setMovieURL:(NSURL *)URL;
  - (void)setVideoGravity:(WKVideoGravity)videoGravity;	// default is WKVideoGravityResizeAspect
  - (void)setLoops:(BOOL)loops;                           // default is NO
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceMap.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceMap.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceMap.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceMap.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceMap.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceMap.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceMap.h	2019-05-31 01:00:13.000000000 -0700
 @@ -22,6 +22,8 @@
  WK_CLASS_AVAILABLE_IOS(8_2)
@@ -452,8 +452,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceMap.h /Applicati
  - (void)setVisibleMapRect:(MKMapRect)mapRect;
  - (void)setRegion:(MKCoordinateRegion)coordinateRegion;
  
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceMovie.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceMovie.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceMovie.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceMovie.h	2019-06-05 16:46:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceMovie.h	2019-05-31 01:00:13.000000000 -0700
 @@ -17,6 +17,8 @@
  WK_AVAILABLE_WATCHOS_ONLY(2.0)
@@ -464,8 +464,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceMovie.h /Applica
  - (void)setMovieURL:(NSURL *)URL;
  - (void)setVideoGravity:(WKVideoGravity)videoGravity;	// default is WKVideoGravityResizeAspect
  - (void)setLoops:(BOOL)loops;
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfacePaymentButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfacePaymentButton.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfacePaymentButton.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfacePaymentButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfacePaymentButton.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfacePaymentButton.h	2019-06-05 16:46:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfacePaymentButton.h	2019-05-31 01:00:12.000000000 -0700
 @@ -13,6 +13,7 @@
  
@@ -475,8 +475,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfacePaymentButton.h 
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceSCNScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceSCNScene.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceSCNScene.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceSCNScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceSCNScene.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceSCNScene.h	2019-06-05 16:46:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceSCNScene.h	2019-05-31 01:00:12.000000000 -0700
 @@ -15,6 +15,8 @@
  WK_AVAILABLE_WATCHOS_ONLY(3.0)
@@ -487,8 +487,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceSCNScene.h /Appl
  /*!
   @property scene
   @abstract Specifies the scene of the receiver
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceSKScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceSKScene.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceSKScene.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceSKScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceSKScene.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceSKScene.h	2019-06-05 16:46:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceSKScene.h	2019-05-31 01:00:12.000000000 -0700
 @@ -16,6 +16,8 @@
  WK_AVAILABLE_WATCHOS_ONLY(3.0)
@@ -503,13 +503,13 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceSKScene.h /Appli
  
  /* Defines the desired rate for interface to render it's content.
   Actual rate maybe be limited by hardware or other software. */
--@property (nonatomic) NSInteger preferredFramesPerSecond API_AVAILABLE(mac(10.12), ios(mac(10.12)));
+-@property (nonatomic) NSInteger preferredFramesPerSecond API_AVAILABLE(macos(10.12), ios(10.0));
 +@property (nonatomic) NSInteger preferredFramesPerSecond NS_AVAILABLE(10_12, 10_0);
  
  /**
   Present an SKScene in the interface, replacing the current scene.
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceTextField.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceTextField.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceTextField.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceTextField.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceTextField.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceTextField.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceTextField.h	2019-05-31 01:00:13.000000000 -0700
 @@ -0,0 +1,56 @@
 +//
@@ -568,8 +568,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceTextField.h /App
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceVolumeControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceVolumeControl.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceVolumeControl.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceVolumeControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceVolumeControl.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WKInterfaceVolumeControl.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceVolumeControl.h	2019-05-31 01:00:14.000000000 -0700
 @@ -16,8 +16,16 @@
  WK_AVAILABLE_WATCHOS_ONLY(5.0)
@@ -588,8 +588,8 @@ diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WKInterfaceVolumeControl.h 
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/WatchKit.framework/Headers/WatchKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WatchKit.h
---- /tmp/66002-6304/WatchKit.framework/Headers/WatchKit.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WatchKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WatchKit.h
+--- /tmp/77478-20930/WatchKit.framework/Headers/WatchKit.h	2019-06-05 16:46:27.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WatchKit.h	2019-05-31 01:00:13.000000000 -0700
 @@ -20,10 +20,12 @@
  #import <WatchKit/WKInterfaceTable.h>

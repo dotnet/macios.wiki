@@ -1,8 +1,8 @@
 #JavaScriptCore.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/JavaScriptCore.framework/Headers/JSContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContext.h
---- /tmp/64254-22290/JavaScriptCore.framework/Headers/JSContext.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/JavaScriptCore.framework/Headers/JSContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContext.h
+--- /tmp/75715-31464/JavaScriptCore.framework/Headers/JSContext.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContext.h	2019-06-01 22:41:00.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -45,8 +45,8 @@ diff -ruN /tmp/64254-22290/JavaScriptCore.framework/Headers/JSContext.h /Applica
  @end
  
  #endif
-diff -ruN /tmp/64254-22290/JavaScriptCore.framework/Headers/JSValueRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValueRef.h
---- /tmp/64254-22290/JavaScriptCore.framework/Headers/JSValueRef.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/JavaScriptCore.framework/Headers/JSValueRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValueRef.h
+--- /tmp/75715-31464/JavaScriptCore.framework/Headers/JSValueRef.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValueRef.h	2019-06-01 22:41:00.000000000 -0700
 @@ -262,15 +262,6 @@
  

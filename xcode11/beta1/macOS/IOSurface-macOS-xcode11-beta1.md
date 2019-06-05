@@ -1,8 +1,8 @@
 #IOSurface.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurface.h
---- /tmp/59329-18111/IOSurface.framework/Headers/IOSurface.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/IOSurface.framework/Headers/IOSurface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurface.h
+--- /tmp/70810-24984/IOSurface.framework/Headers/IOSurface.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurface.h	2019-05-18 17:29:30.000000000 -0700
 @@ -6,8 +6,8 @@
   *
@@ -15,8 +15,8 @@ diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurface.h /Applications
  
  #include <IOSurface/IOSurfaceBase.h>
  #include <IOSurface/IOSurfaceAPI.h>
-diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceAPI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceAPI.h
---- /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceAPI.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceAPI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceAPI.h
+--- /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceAPI.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceAPI.h	2019-05-18 17:29:30.000000000 -0700
 @@ -6,8 +6,8 @@
   *
@@ -29,8 +29,8 @@ diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceAPI.h /Applicati
  
  /* For legacy reasons, IOSurfaceAPI.h must also include <IOKit/IOKitLib.h> and <xpc/xpc.h> */
  #include <xpc/xpc.h>
-diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceBase.h
---- /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceBase.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceBase.h
+--- /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceBase.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceBase.h	2019-05-18 17:29:30.000000000 -0700
 @@ -6,15 +6,15 @@
   *
@@ -51,8 +51,8 @@ diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceBase.h /Applicat
  #  define IOSFC_DEPRECATED 
  #  define IOSFC_DEPRECATED_MSG(s)
  #  define IOSFC_IOS_DEPRECATED_MSG(s)
-diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceObjC.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceObjC.h
---- /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceObjC.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceObjC.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceObjC.h
+--- /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceObjC.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceObjC.h	2019-05-18 17:29:30.000000000 -0700
 @@ -6,8 +6,8 @@
   *
@@ -65,8 +65,8 @@ diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceObjC.h /Applicat
  
  #if defined(__OBJC__)
  
-diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceRef.h
---- /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceRef.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceRef.h
+--- /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceRef.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceRef.h	2019-06-01 22:39:30.000000000 -0700
 @@ -6,8 +6,8 @@
   *
@@ -79,8 +79,8 @@ diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceRef.h /Applicati
  
  #include <IOSurface/IOSurfaceBase.h>
  #include <IOSurface/IOSurfaceTypes.h>
-diff -ruN /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceTypes.h
---- /tmp/59329-18111/IOSurface.framework/Headers/IOSurfaceTypes.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceTypes.h
+--- /tmp/70810-24984/IOSurface.framework/Headers/IOSurfaceTypes.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IOSurface.framework/Headers/IOSurfaceTypes.h	2019-05-18 17:29:30.000000000 -0700
 @@ -6,8 +6,8 @@
   *

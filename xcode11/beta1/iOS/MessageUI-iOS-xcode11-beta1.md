@@ -1,8 +1,8 @@
 #MessageUI.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/MessageUI.framework/Headers/MFMailComposeViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MessageUI.framework/Headers/MFMailComposeViewController.h
---- /tmp/56682-11169/MessageUI.framework/Headers/MFMailComposeViewController.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/MessageUI.framework/Headers/MFMailComposeViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MessageUI.framework/Headers/MFMailComposeViewController.h
+--- /tmp/68177-12107/MessageUI.framework/Headers/MFMailComposeViewController.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MessageUI.framework/Headers/MFMailComposeViewController.h	2019-06-01 13:42:32.000000000 -0700
 @@ -29,7 +29,7 @@
      MFMailComposeResultSaved,
@@ -58,8 +58,8 @@ diff -ruN /tmp/56682-11169/MessageUI.framework/Headers/MFMailComposeViewControll
  
  @end
  
-diff -ruN /tmp/56682-11169/MessageUI.framework/Headers/MFMessageComposeViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MessageUI.framework/Headers/MFMessageComposeViewController.h
---- /tmp/56682-11169/MessageUI.framework/Headers/MFMessageComposeViewController.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/MessageUI.framework/Headers/MFMessageComposeViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MessageUI.framework/Headers/MFMessageComposeViewController.h
+--- /tmp/68177-12107/MessageUI.framework/Headers/MFMessageComposeViewController.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MessageUI.framework/Headers/MFMessageComposeViewController.h	2019-05-23 15:18:03.000000000 -0700
 @@ -28,17 +28,17 @@
      MessageComposeResultCancelled,

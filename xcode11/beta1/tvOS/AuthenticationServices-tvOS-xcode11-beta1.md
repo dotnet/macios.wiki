@@ -1,8 +1,8 @@
 #AuthenticationServices.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorization.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorization.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,37 @@
 +//
@@ -42,8 +42,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
@@ -86,8 +86,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,68 @@
 +//
@@ -158,8 +158,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
@@ -209,8 +209,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	2019-06-01 22:38:51.000000000 -0700
 @@ -0,0 +1,24 @@
 +//
@@ -237,8 +237,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,74 @@
 +//
@@ -315,8 +315,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -337,8 +337,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h	2019-06-01 22:38:51.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -364,8 +364,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +} API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0), watchos(6.0));
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	2019-06-01 22:38:51.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -409,8 +409,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -434,8 +434,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	2019-06-01 22:38:51.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
@@ -455,8 +455,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -477,8 +477,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,98 @@
 +//
@@ -579,8 +579,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	2019-06-01 22:38:51.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -610,8 +610,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -658,8 +658,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
@@ -697,8 +697,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -722,8 +722,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	2019-06-01 22:41:27.000000000 -0700
 @@ -0,0 +1,87 @@
 +//
@@ -813,8 +813,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialI
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -851,8 +851,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialI
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,52 @@
 +//
@@ -907,8 +907,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialP
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	2019-06-01 13:49:36.000000000 -0700
 @@ -0,0 +1,71 @@
 +//
@@ -982,8 +982,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialP
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -1030,8 +1030,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASCredentialS
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASFoundation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASFoundation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h	2019-06-01 22:38:51.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -1056,8 +1056,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASFoundation.
 +#import <AppKit/AppKit.h>
 +typedef NSWindow * ASPresentationAnchor;
 +#endif
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASPasswordCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASPasswordCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASPasswordCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASPasswordCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h	2019-06-01 22:38:51.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -1101,8 +1101,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASPasswordCre
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,64 @@
 +//
@@ -1169,8 +1169,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASPasswordCre
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,112 @@
 +//
@@ -1285,8 +1285,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenti
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,36 @@
 +//
@@ -1325,8 +1325,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenti
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	2019-06-01 22:38:51.000000000 -0700
 @@ -0,0 +1,16 @@
 +//
@@ -1345,8 +1345,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenti
 +- (void)beginHandlingWebAuthenticationSessionRequest:(ASWebAuthenticationSessionRequest *)request;
 +- (void)cancelWebAuthenticationSessionRequest:(ASWebAuthenticationSessionRequest *)request;
 +@end
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	2019-06-01 22:38:52.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -1371,8 +1371,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/ASWebAuthenti
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/AuthenticationServices.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes
---- /tmp/64254-22290AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/AuthenticationServices.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	2019-05-20 03:25:52.000000000 -0700
 @@ -0,0 +1,13 @@
 +Name: AuthenticationServices
@@ -1388,8 +1388,8 @@ diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/Authenticatio
 +      - Selector: "replaceCredentialIdentitiesWithIdentities:completion:"
 +        MethodKind: Instance
 +        SwiftName: "replaceCredentialIdentities(with:completion:)"
-diff -ruN /tmp/64254-22290AuthenticationServices.framework/Headers/AuthenticationServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h
---- /tmp/64254-22290AuthenticationServices.framework/Headers/AuthenticationServices.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464AuthenticationServices.framework/Headers/AuthenticationServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h
+--- /tmp/75715-31464AuthenticationServices.framework/Headers/AuthenticationServices.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,43 @@
 +//

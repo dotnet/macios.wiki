@@ -1,8 +1,8 @@
 #NotificationCenter.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/NotificationCenter.framework/Headers/NCWidgetListViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetListViewController.h
---- /tmp/59329-18111/NotificationCenter.framework/Headers/NCWidgetListViewController.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/NotificationCenter.framework/Headers/NCWidgetListViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetListViewController.h
+--- /tmp/70810-24984/NotificationCenter.framework/Headers/NCWidgetListViewController.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetListViewController.h	2019-05-20 23:15:31.000000000 -0700
 @@ -52,7 +52,7 @@
  
@@ -13,8 +13,8 @@ diff -ruN /tmp/59329-18111/NotificationCenter.framework/Headers/NCWidgetListView
  @protocol NCWidgetListViewDelegate <NSObject>
  
  /* Required delegate method to create new content view controllers. */
-diff -ruN /tmp/59329-18111/NotificationCenter.framework/Headers/NCWidgetProviding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetProviding.h
---- /tmp/59329-18111/NotificationCenter.framework/Headers/NCWidgetProviding.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/NotificationCenter.framework/Headers/NCWidgetProviding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetProviding.h
+--- /tmp/70810-24984/NotificationCenter.framework/Headers/NCWidgetProviding.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetProviding.h	2019-05-20 23:15:31.000000000 -0700
 @@ -31,6 +31,7 @@
  
@@ -33,8 +33,8 @@ diff -ruN /tmp/59329-18111/NotificationCenter.framework/Headers/NCWidgetProvidin
  @interface NSViewController (NCWidgetProvidingPresentationStyles)
  
  /* Presents the viewController modally within the Notification Center widget.
-diff -ruN /tmp/59329-18111/NotificationCenter.framework/Headers/NCWidgetSearchViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetSearchViewController.h
---- /tmp/59329-18111/NotificationCenter.framework/Headers/NCWidgetSearchViewController.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/NotificationCenter.framework/Headers/NCWidgetSearchViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetSearchViewController.h
+--- /tmp/70810-24984/NotificationCenter.framework/Headers/NCWidgetSearchViewController.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetSearchViewController.h	2019-05-20 23:15:31.000000000 -0700
 @@ -35,7 +35,7 @@
  

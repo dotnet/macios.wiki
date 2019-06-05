@@ -1,8 +1,8 @@
 #IntentsUI.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h
---- /tmp/56682-11169/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h	2019-06-05 16:01:30.000000000 -0700
+diff -ruN /tmp/68177-12107/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h
+--- /tmp/68177-12107/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h	2019-06-05 16:44:56.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h	2019-06-01 13:44:16.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INUIAddVoiceShortcutButton
@@ -50,8 +50,8 @@ diff -ruN /tmp/56682-11169/IntentsUI.framework/Headers/INUIAddVoiceShortcutButto
  
  @end
  
-diff -ruN /tmp/56682-11169/IntentsUI.framework/Headers/INUIAddVoiceShortcutViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIAddVoiceShortcutViewController.h
---- /tmp/56682-11169/IntentsUI.framework/Headers/INUIAddVoiceShortcutViewController.h	2019-06-05 16:01:30.000000000 -0700
+diff -ruN /tmp/68177-12107/IntentsUI.framework/Headers/INUIAddVoiceShortcutViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIAddVoiceShortcutViewController.h
+--- /tmp/68177-12107/IntentsUI.framework/Headers/INUIAddVoiceShortcutViewController.h	2019-06-05 16:44:56.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIAddVoiceShortcutViewController.h	2019-06-01 13:44:16.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INUIAddVoiceShortcutViewController.h
@@ -86,8 +86,8 @@ diff -ruN /tmp/56682-11169/IntentsUI.framework/Headers/INUIAddVoiceShortcutViewC
  @protocol INUIAddVoiceShortcutViewControllerDelegate <NSObject>
  
  /*!
-diff -ruN /tmp/56682-11169/IntentsUI.framework/Headers/INUIEditVoiceShortcutViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIEditVoiceShortcutViewController.h
---- /tmp/56682-11169/IntentsUI.framework/Headers/INUIEditVoiceShortcutViewController.h	2019-06-05 16:01:30.000000000 -0700
+diff -ruN /tmp/68177-12107/IntentsUI.framework/Headers/INUIEditVoiceShortcutViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIEditVoiceShortcutViewController.h
+--- /tmp/68177-12107/IntentsUI.framework/Headers/INUIEditVoiceShortcutViewController.h	2019-06-05 16:44:56.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIEditVoiceShortcutViewController.h	2019-06-01 13:44:16.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INUIEditVoiceShortcutViewController.h

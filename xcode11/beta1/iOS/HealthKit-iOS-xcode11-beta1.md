@@ -1,8 +1,8 @@
 #HealthKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKAnchoredObjectQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKAnchoredObjectQuery.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKAnchoredObjectQuery.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKAnchoredObjectQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKAnchoredObjectQuery.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKAnchoredObjectQuery.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKAnchoredObjectQuery.h	2019-06-01 13:42:28.000000000 -0700
 @@ -6,6 +6,7 @@
  //
@@ -36,8 +36,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKAnchoredObjectQuery.h /
   @class         HKAnchoredObjectQuery
   @discussion    This query can be used by an application to find out about new or deleted samples in the HealthKit
                  database.
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKAudiogramSample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKAudiogramSample.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKAudiogramSample.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKAudiogramSample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKAudiogramSample.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKAudiogramSample.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKAudiogramSample.h	2019-06-01 13:42:26.000000000 -0700
 @@ -0,0 +1,89 @@
 +//
@@ -129,8 +129,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKAudiogramSample.h /Appl
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKCumulativeQuantitySample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKCumulativeQuantitySample.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKCumulativeQuantitySample.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKCumulativeQuantitySample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKCumulativeQuantitySample.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKCumulativeQuantitySample.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKCumulativeQuantitySample.h	2019-06-01 13:42:27.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -165,8 +165,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKCumulativeQuantitySampl
 +HK_EXTERN NSString * const HKPredicateKeyPathSum API_AVAILABLE(ios(12.0), watchos(5.0));
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKCumulativeQuantitySeriesSample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKCumulativeQuantitySeriesSample.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKCumulativeQuantitySeriesSample.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKCumulativeQuantitySeriesSample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKCumulativeQuantitySeriesSample.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKCumulativeQuantitySeriesSample.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKCumulativeQuantitySeriesSample.h	2019-06-01 13:42:27.000000000 -0700
 @@ -5,28 +5,15 @@
  //  Copyright © 2018 Apple. All rights reserved.
@@ -200,8 +200,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKCumulativeQuantitySerie
 -HK_EXTERN NSString * const HKPredicateKeyPathSum API_AVAILABLE(ios(12.0), watchos(5.0));
 -
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKDefines.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKDefines.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKDefines.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKDefines.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKDefines.h	2019-06-01 22:39:51.000000000 -0700
 @@ -228,4 +228,12 @@
      HKCategoryValueNotApplicable = 0,
@@ -216,8 +216,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKDefines.h /Applications
 +} API_AVAILABLE(ios(13.0), watchos(6.0));
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKDiscreteQuantitySample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKDiscreteQuantitySample.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKDiscreteQuantitySample.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKDiscreteQuantitySample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKDiscreteQuantitySample.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKDiscreteQuantitySample.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKDiscreteQuantitySample.h	2019-06-01 13:42:28.000000000 -0700
 @@ -0,0 +1,63 @@
 +//
@@ -283,8 +283,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKDiscreteQuantitySample.
 +HK_EXTERN NSString * const HKPredicateKeyPathMostRecentDuration API_AVAILABLE(ios(13.0), watchos(6.0));
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKHealthStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHealthStore.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKHealthStore.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKHealthStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHealthStore.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKHealthStore.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHealthStore.h	2019-06-01 13:42:28.000000000 -0700
 @@ -279,7 +279,7 @@
                  will transition to HKWorkoutSessionStatePaused. An HKWorkoutEventTypePause will be generated and
@@ -304,8 +304,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKHealthStore.h /Applicat
  
  /*!
   @method        startWatchAppWithWorkoutConfiguration:completion:
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesBuilder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesBuilder.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesBuilder.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKHeartbeatSeriesBuilder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesBuilder.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKHeartbeatSeriesBuilder.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesBuilder.h	2019-05-31 00:59:50.000000000 -0700
 @@ -0,0 +1,100 @@
 +//
@@ -408,8 +408,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesBuilder.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesQuery.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesQuery.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKHeartbeatSeriesQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesQuery.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKHeartbeatSeriesQuery.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesQuery.h	2019-06-01 13:42:28.000000000 -0700
 @@ -0,0 +1,39 @@
 +//
@@ -451,8 +451,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesQuery.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesSample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesSample.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesSample.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKHeartbeatSeriesSample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesSample.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKHeartbeatSeriesSample.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKHeartbeatSeriesSample.h	2019-06-01 13:42:26.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -477,8 +477,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKHeartbeatSeriesSample.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKMetadata.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKMetadata.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKMetadata.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKMetadata.h	2019-06-05 16:44:58.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKMetadata.h	2019-06-01 13:42:28.000000000 -0700
 @@ -496,4 +496,20 @@
   */
@@ -501,8 +501,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKMetadata.h /Application
 +HK_EXTERN NSString * const HKMetadataKeyAudioExposureLevel API_AVAILABLE(ios(13.0), watchos(6.0));
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKObjectType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKObjectType.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKObjectType.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKObjectType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKObjectType.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKObjectType.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKObjectType.h	2019-05-30 18:12:01.000000000 -0700
 @@ -12,6 +12,7 @@
  NS_ASSUME_NONNULL_BEGIN
@@ -565,8 +565,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKObjectType.h /Applicati
 +
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQuantityAggregationStyle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantityAggregationStyle.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKQuantityAggregationStyle.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKQuantityAggregationStyle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantityAggregationStyle.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKQuantityAggregationStyle.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantityAggregationStyle.h	2019-06-01 13:42:28.000000000 -0700
 @@ -11,10 +11,16 @@
   @enum          HKQuantityAggregationStyle
@@ -588,8 +588,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQuantityAggregationStyl
 +    HKQuantityAggregationStyleDiscreteTemporallyWeighted API_AVAILABLE(ios(13.0), watchos(6.0)),
 +    HKQuantityAggregationStyleDiscreteEquivalentContinuousLevel API_AVAILABLE(ios(13.0), watchos(6.0)),
  } API_AVAILABLE(ios(8.0), watchos(2.0));
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySample.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySample.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKQuantitySample.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySample.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKQuantitySample.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySample.h	2019-06-01 13:42:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  HKQuantitySample.h
@@ -616,8 +616,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySample.h /Appli
 +HK_EXTERN NSString * const HKPredicateKeyPathCount API_AVAILABLE(ios(13.0), watchos(6.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySeriesSampleBuilder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySeriesSampleBuilder.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySeriesSampleBuilder.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKQuantitySeriesSampleBuilder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySeriesSampleBuilder.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKQuantitySeriesSampleBuilder.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySeriesSampleBuilder.h	2019-05-31 00:59:51.000000000 -0700
 @@ -37,8 +37,6 @@
  
@@ -728,8 +728,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySeriesSampleBui
  
   @param             metadata    Optional metadata may be added to associate with the series.
                                  Predefined keys are found in HKMetadata.h, or custom NSString
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySeriesSampleQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySeriesSampleQuery.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySeriesSampleQuery.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKQuantitySeriesSampleQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySeriesSampleQuery.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKQuantitySeriesSampleQuery.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQuantitySeriesSampleQuery.h	2019-05-31 00:58:11.000000000 -0700
 @@ -14,30 +14,68 @@
  
@@ -810,8 +810,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQuantitySeriesSampleQue
  
  @end
  
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQueryAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQueryAnchor.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKQueryAnchor.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKQueryAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQueryAnchor.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKQueryAnchor.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKQueryAnchor.h	2019-06-01 13:42:28.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -846,8 +846,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKQueryAnchor.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKStatistics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKStatistics.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKStatistics.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKStatistics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKStatistics.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKStatistics.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKStatistics.h	2019-05-31 00:59:50.000000000 -0700
 @@ -29,7 +29,8 @@
   @constant      HKStatisticsOptionDiscreteMin          Calculate minQuantity when creating statistics.
@@ -901,8 +901,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKStatistics.h /Applicati
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKTypeIdentifiers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKTypeIdentifiers.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKTypeIdentifiers.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKTypeIdentifiers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKTypeIdentifiers.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKTypeIdentifiers.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKTypeIdentifiers.h	2019-06-01 13:42:27.000000000 -0700
 @@ -39,6 +39,7 @@
  HK_EXTERN HKQuantityTypeIdentifier const HKQuantityTypeIdentifierSwimmingStrokeCount API_AVAILABLE(ios(10.0), watchos(3.0));        // Scalar(Count),               Cumulative
@@ -945,8 +945,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKTypeIdentifiers.h /Appl
 +HK_EXTERN NSString * const HKDataTypeIdentifierHeartbeatSeries API_AVAILABLE(ios(13.0), watchos(6.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKUnit.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKUnit.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKUnit.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKUnit.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKUnit.h	2019-06-01 22:39:51.000000000 -0700
 @@ -57,6 +57,7 @@
  // mmHg (millimeters of mercury) = 133.3224 Pa          
@@ -1034,8 +1034,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKUnit.h /Applications/Xc
  /* Mole Constants */
  #define HKUnitMolarMassBloodGlucose (180.15588000005408)
  
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKWorkout.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKWorkout.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKWorkout.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKWorkout.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKWorkout.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKWorkout.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKWorkout.h	2019-05-31 00:59:50.000000000 -0700
 @@ -91,6 +91,8 @@
      HKWorkoutActivityTypeTaiChi             API_AVAILABLE(ios(11.0), watchos(4.0)),
@@ -1046,8 +1046,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKWorkout.h /Applications
      
      HKWorkoutActivityTypeOther = 3000,
  } API_AVAILABLE(ios(8.0), watchos(2.0));
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKWorkoutConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKWorkoutConfiguration.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HKWorkoutConfiguration.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKWorkoutConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKWorkoutConfiguration.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HKWorkoutConfiguration.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKWorkoutConfiguration.h	2019-06-01 13:42:28.000000000 -0700
 @@ -23,7 +23,7 @@
  
@@ -1058,8 +1058,8 @@ diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HKWorkoutConfiguration.h 
   */
  HK_EXTERN API_AVAILABLE(ios(10.0), watchos(3.0))
  @interface HKWorkoutConfiguration : NSObject <NSCopying, NSSecureCoding>
-diff -ruN /tmp/56682-11169/HealthKit.framework/Headers/HealthKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HealthKit.h
---- /tmp/56682-11169/HealthKit.framework/Headers/HealthKit.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HealthKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HealthKit.h
+--- /tmp/68177-12107/HealthKit.framework/Headers/HealthKit.h	2019-06-05 16:44:59.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HealthKit.h	2019-06-01 13:42:28.000000000 -0700
 @@ -7,6 +7,7 @@
  

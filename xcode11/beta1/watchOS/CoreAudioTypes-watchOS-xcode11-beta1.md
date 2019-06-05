@@ -1,8 +1,8 @@
 #CoreAudioTypes.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304CoreAudioTypes.framework/Headers/AudioSessionTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/AudioSessionTypes.h
---- /tmp/66002-6304CoreAudioTypes.framework/Headers/AudioSessionTypes.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreAudioTypes.framework/Headers/AudioSessionTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/AudioSessionTypes.h
+--- /tmp/77478-20930CoreAudioTypes.framework/Headers/AudioSessionTypes.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/AudioSessionTypes.h	2019-05-31 00:58:18.000000000 -0700
 @@ -0,0 +1,81 @@
 +/*!
@@ -86,8 +86,8 @@ diff -ruN /tmp/66002-6304CoreAudioTypes.framework/Headers/AudioSessionTypes.h /A
 +};
 +
 +#endif // CoreAudioTypes_AudioSessionTypes_h
-diff -ruN /tmp/66002-6304CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h
---- /tmp/66002-6304CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h
+--- /tmp/77478-20930CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h	2019-06-01 22:41:26.000000000 -0700
 @@ -0,0 +1,1451 @@
 +/*!
@@ -1541,8 +1541,8 @@ diff -ruN /tmp/66002-6304CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h /
 +#pragma clang diagnostic pop
 +
 +#endif // CoreAudioTypes_CoreAudioBaseTypes_h
-diff -ruN /tmp/66002-6304CoreAudioTypes.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioTypes.h
---- /tmp/66002-6304CoreAudioTypes.framework/Headers/CoreAudioTypes.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreAudioTypes.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioTypes.h
+--- /tmp/77478-20930CoreAudioTypes.framework/Headers/CoreAudioTypes.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioTypes.h	2019-05-31 00:59:54.000000000 -0700
 @@ -0,0 +1,9 @@
 +/*!

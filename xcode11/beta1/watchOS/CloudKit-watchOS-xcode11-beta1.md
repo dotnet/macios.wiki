@@ -1,8 +1,8 @@
 #CloudKit.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKContainer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKContainer.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKContainer.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKContainer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKContainer.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKContainer.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKContainer.h	2019-05-31 00:58:21.000000000 -0700
 @@ -38,7 +38,8 @@
   *
@@ -14,8 +14,8 @@ diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKContainer.h /Applications
   */
  + (CKContainer *)defaultContainer;
  
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKDatabase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKDatabase.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKDatabase.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKDatabase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKDatabase.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKDatabase.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKDatabase.h	2019-05-31 00:59:56.000000000 -0700
 @@ -57,10 +57,10 @@
  
@@ -32,8 +32,8 @@ diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKDatabase.h /Applications/
  
  @end
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKDiscoveredUserInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKDiscoveredUserInfo.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKDiscoveredUserInfo.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKDiscoveredUserInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKDiscoveredUserInfo.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKDiscoveredUserInfo.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKDiscoveredUserInfo.h	2019-05-31 00:59:55.000000000 -0700
 @@ -7,8 +7,8 @@
  
@@ -72,8 +72,8 @@ diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKDiscoveredUserInfo.h /App
  
  
  @end
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKError.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKError.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKError.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKError.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKError.h	2019-05-31 00:58:21.000000000 -0700
 @@ -23,7 +23,7 @@
  CK_EXTERN NSString * const CKRecordChangedErrorServerRecordKey API_AVAILABLE(macos(10.10), ios(8.0), watchos(3.0));
@@ -84,8 +84,8 @@ diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKError.h /Applications/Xco
   */
  CK_EXTERN NSString * const CKErrorRetryAfterKey API_AVAILABLE(macos(10.10), ios(8.0), watchos(3.0));
  
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKFetchSubscriptionsOperation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKFetchSubscriptionsOperation.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKFetchSubscriptionsOperation.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKFetchSubscriptionsOperation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKFetchSubscriptionsOperation.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKFetchSubscriptionsOperation.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKFetchSubscriptionsOperation.h	2019-05-31 00:59:55.000000000 -0700
 @@ -10,7 +10,7 @@
  #import <CloudKit/CKSubscription.h>
@@ -96,8 +96,8 @@ diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKFetchSubscriptionsOperati
  @interface CKFetchSubscriptionsOperation : CKDatabaseOperation
  
  + (instancetype)fetchAllSubscriptionsOperation;
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKModifySubscriptionsOperation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKModifySubscriptionsOperation.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKModifySubscriptionsOperation.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKModifySubscriptionsOperation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKModifySubscriptionsOperation.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKModifySubscriptionsOperation.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKModifySubscriptionsOperation.h	2019-05-31 00:59:55.000000000 -0700
 @@ -9,7 +9,7 @@
  #import <CloudKit/CKSubscription.h>
@@ -108,8 +108,8 @@ diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKModifySubscriptionsOperat
  @interface CKModifySubscriptionsOperation : CKDatabaseOperation
  
  - (instancetype)init NS_DESIGNATED_INITIALIZER;
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKRecord.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKRecord.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKRecord.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKRecord.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKRecord.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKRecord.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKRecord.h	2019-06-01 22:38:18.000000000 -0700
 @@ -72,8 +72,8 @@
   *  Key names roughly match C variable name restrictions. They must begin with an ASCII letter and can contain ASCII letters and numbers and the underscore character.
@@ -133,8 +133,8 @@ diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKRecord.h /Applications/Xc
  
  /*! A list of keys that have been modified on the local CKRecord instance */
  - (NSArray<CKRecordFieldKey> *)changedKeys;
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKShare.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKShare.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKShare.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKShare.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKShare.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKShare.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKShare.h	2019-05-31 00:59:55.000000000 -0700
 @@ -31,7 +31,7 @@
   */
@@ -145,8 +145,8 @@ diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKShare.h /Applications/Xco
  
  /*! When saving a newly created CKShare, you must save the share and its rootRecord in the same CKModifyRecordsOperation batch. */
  - (instancetype)initWithRootRecord:(CKRecord *)rootRecord;
-diff -ruN /tmp/66002-6304/CloudKit.framework/Headers/CKSubscription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKSubscription.h
---- /tmp/66002-6304/CloudKit.framework/Headers/CKSubscription.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CloudKit.framework/Headers/CKSubscription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKSubscription.h
+--- /tmp/77478-20930/CloudKit.framework/Headers/CKSubscription.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKSubscription.h	2019-06-01 13:42:47.000000000 -0700
 @@ -15,26 +15,26 @@
      CKSubscriptionTypeQuery                                     = 1,

@@ -1,8 +1,8 @@
 #CoreNFC.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/CoreNFC.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes
---- /tmp/56682-11169/CoreNFC.framework/Headers/CoreNFC.apinotes	2019-03-01 17:05:31.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/CoreNFC.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes
+--- /tmp/68177-12107/CoreNFC.framework/Headers/CoreNFC.apinotes	2019-03-01 17:05:31.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes	2019-05-19 19:14:54.000000000 -0700
 @@ -8,9 +8,197 @@
        - Selector: "readMultipleBlocksWithConfiguration:completionHandler:"
@@ -203,8 +203,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/CoreNFC.apinotes /Applicati
 +    Enumerators:
 +
 +        
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/CoreNFC.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/CoreNFC.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/CoreNFC.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/CoreNFC.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h	2019-06-01 13:42:33.000000000 -0700
 @@ -11,6 +11,7 @@
  #import <CoreNFC/NFCError.h>
@@ -226,8 +226,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/CoreNFC.h /Applications/Xco
 +#import <CoreNFC/NFCNDEFMessage.h>
 +#import <CoreNFC/NFCVASReaderSession.h>
  #endif
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCError.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCError.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCError.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCError.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCError.h	2019-06-01 13:42:32.000000000 -0700
 @@ -8,29 +8,51 @@
  #ifndef NFCError_h
@@ -311,8 +311,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCError.h /Applications/Xc
  
  NS_ASSUME_NONNULL_END
  
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCFeliCaTag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCFeliCaTag.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCFeliCaTag.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCFeliCaTag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCFeliCaTag.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCFeliCaTag.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCFeliCaTag.h	2019-06-01 13:40:03.000000000 -0700
 @@ -0,0 +1,239 @@
 +//
@@ -554,8 +554,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCFeliCaTag.h /Application
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* NFCFeliCaTag_h */
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h	2019-06-01 13:42:33.000000000 -0700
 @@ -7,10 +7,6 @@
  #ifndef NFCISO15693ReaderSession_h
@@ -607,8 +607,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h 
 +NS_ASSUME_NONNULL_END
 +
  #endif
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO15693Tag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO15693Tag.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO15693Tag.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693Tag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO15693Tag.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693Tag.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO15693Tag.h	2019-06-01 13:40:04.000000000 -0700
 @@ -8,17 +8,12 @@
  #ifndef NFCISO15693Tag_h
@@ -1109,8 +1109,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO15693Tag.h /Applicati
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO7816Tag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO7816Tag.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO7816Tag.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO7816Tag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO7816Tag.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO7816Tag.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO7816Tag.h	2019-06-01 13:42:33.000000000 -0700
 @@ -0,0 +1,156 @@
 +//
@@ -1269,8 +1269,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCISO7816Tag.h /Applicatio
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* NFCISO7816Tag_h */
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCMiFareTag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCMiFareTag.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCMiFareTag.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCMiFareTag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCMiFareTag.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCMiFareTag.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCMiFareTag.h	2019-05-18 18:44:59.000000000 -0700
 @@ -0,0 +1,94 @@
 +//
@@ -1367,8 +1367,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCMiFareTag.h /Application
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* NFCMiFareTag_h */
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFMessage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFMessage.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFMessage.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFMessage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFMessage.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFMessage.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFMessage.h	2019-06-01 13:42:33.000000000 -0700
 @@ -0,0 +1,59 @@
 +//
@@ -1430,8 +1430,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFMessage.h /Applicati
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* NFCNDEFMessage_h */
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFPayload.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFPayload.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFPayload.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFPayload.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFPayload.h	2019-06-01 13:40:03.000000000 -0700
 @@ -0,0 +1,118 @@
 +//
@@ -1552,8 +1552,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFPayload.h /Applicati
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* NFCNDEFPayload_h */
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFReaderSession.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFReaderSession.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFReaderSession.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFReaderSession.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFReaderSession.h	2019-06-01 13:40:04.000000000 -0700
 @@ -8,66 +8,24 @@
  #ifndef NFCNDEFReaderSession_h
@@ -1772,8 +1772,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFReaderSession.h /App
 +NS_ASSUME_NONNULL_END
 +
  #endif
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFTag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFTag.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFTag.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFTag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFTag.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFTag.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFTag.h	2019-06-01 13:42:33.000000000 -0700
 @@ -0,0 +1,93 @@
 +//
@@ -1869,8 +1869,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCNDEFTag.h /Applications/
 +NS_ASSUME_NONNULL_END
 +
 +#endif
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCReaderSession.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCReaderSession.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCReaderSession.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCReaderSession.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCReaderSession.h	2019-06-01 13:42:33.000000000 -0700
 @@ -8,10 +8,6 @@
  #ifndef NFCReaderSession_h
@@ -1955,8 +1955,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCReaderSession.h /Applica
   * @property sessionQueue
   *
   * @discussion  The NFCReaderSessionDelegate delegate callbacks and the completion block handlers for tag operation will be dispatched on this queue.
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCTag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCTag.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCTag.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCTag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCTag.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCTag.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCTag.h	2019-06-01 13:42:33.000000000 -0700
 @@ -8,10 +8,6 @@
  #ifndef NFCTag_h
@@ -2047,8 +2047,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCTag.h /Applications/Xcod
  @interface NFCTagCommandConfiguration : NSObject<NSCopying>
  
  /*!
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCTagReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCTagReaderSession.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCTagReaderSession.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCTagReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCTagReaderSession.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCTagReaderSession.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCTagReaderSession.h	2019-06-01 13:42:33.000000000 -0700
 @@ -0,0 +1,143 @@
 +//
@@ -2194,8 +2194,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCTagReaderSession.h /Appl
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* NFCTagReaderSession_h */
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCVASReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCVASReaderSession.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NFCVASReaderSession.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCVASReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCVASReaderSession.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NFCVASReaderSession.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCVASReaderSession.h	2019-06-01 13:40:04.000000000 -0700
 @@ -0,0 +1,210 @@
 +//
@@ -2408,8 +2408,8 @@ diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NFCVASReaderSession.h /Appl
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* NFCVASReaderSession_h */
-diff -ruN /tmp/56682-11169/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h
---- /tmp/56682-11169/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h
+--- /tmp/68177-12107/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h	2019-06-01 13:42:33.000000000 -0700
 @@ -7,19 +7,22 @@
  #ifndef NSUserActivity_CoreNFC_h

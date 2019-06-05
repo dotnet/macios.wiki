@@ -1,8 +1,8 @@
 #WatchKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAccessibility.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAccessibility.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKAccessibility.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKAccessibility.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAccessibility.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKAccessibility.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAccessibility.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,19 +0,0 @@
 -//
@@ -24,8 +24,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAccessibility.h /Applica
 -WKI_EXTERN NSString *const WKAccessibilityReduceMotionStatusDidChangeNotification WK_AVAILABLE_WATCHOS_ONLY(4.0);
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAlertAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAlertAction.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKAlertAction.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKAlertAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAlertAction.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKAlertAction.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAlertAction.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,30 +0,0 @@
 -//
@@ -58,8 +58,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAlertAction.h /Applicati
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFileAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFileAsset.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFileAsset.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKAudioFileAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFileAsset.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKAudioFileAsset.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFileAsset.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,62 +0,0 @@
 -//
@@ -124,8 +124,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFileAsset.h /Applic
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFilePlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFilePlayer.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFilePlayer.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKAudioFilePlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFilePlayer.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKAudioFilePlayer.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFilePlayer.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,82 +0,0 @@
 -//
@@ -210,8 +210,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFilePlayer.h /Appli
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFilePlayerItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFilePlayerItem.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFilePlayerItem.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKAudioFilePlayerItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFilePlayerItem.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKAudioFilePlayerItem.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKAudioFilePlayerItem.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,51 +0,0 @@
 -//
@@ -265,8 +265,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKAudioFilePlayerItem.h /A
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKBackgroundTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKBackgroundTask.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKBackgroundTask.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKBackgroundTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKBackgroundTask.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKBackgroundTask.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKBackgroundTask.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,88 +0,0 @@
 -//
@@ -357,8 +357,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKBackgroundTask.h /Applic
 -NS_ASSUME_NONNULL_END
 -
 -#endif //TARGET_OS_WATCH
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKCrownSequencer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKCrownSequencer.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKCrownSequencer.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKCrownSequencer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKCrownSequencer.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKCrownSequencer.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKCrownSequencer.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,40 +0,0 @@
 -//
@@ -401,8 +401,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKCrownSequencer.h /Applic
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKDefines.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKDefines.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKDefines.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKDefines.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKDefines.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,25 +0,0 @@
 -//
@@ -430,8 +430,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKDefines.h /Applications/
 -#else
 -#define WK_DEPRECATED_WATCHOS_IOS(_watchOSIntro,_watchOSDep,_iOSIntro,_iOSDep,_msg) __IOS_DEPRECATED(_iOSIntro,_iOSDep,_msg)
 -#endif
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKError.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKError.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKError.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKError.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKError.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,24 +0,0 @@
 -//
@@ -458,8 +458,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKError.h /Applications/Xc
 -} NS_ENUM_AVAILABLE_IOS(8_2);
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKExtension.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKExtension.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKExtension.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKExtension.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKExtension.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,84 +0,0 @@
 -//
@@ -546,8 +546,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKExtension.h /Application
 -NS_ASSUME_NONNULL_END
 -
 -#endif // TARGET_OS_WATCH
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKGestureRecognizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKGestureRecognizer.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKGestureRecognizer.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKGestureRecognizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKGestureRecognizer.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKGestureRecognizer.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKGestureRecognizer.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,81 +0,0 @@
 -//
@@ -631,8 +631,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKGestureRecognizer.h /App
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKImage.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKImage.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKImage.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKImage.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKImage.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,30 +0,0 @@
 -//
@@ -665,8 +665,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKImage.h /Applications/Xc
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceActivityRing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceActivityRing.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceActivityRing.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceActivityRing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceActivityRing.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceActivityRing.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceActivityRing.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,23 +0,0 @@
 -//
@@ -692,8 +692,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceActivityRing.h 
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceButton.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceButton.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceButton.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceButton.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceButton.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,31 +0,0 @@
 -//
@@ -727,8 +727,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceButton.h /Appli
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceController.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceController.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceController.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceController.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceController.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,200 +0,0 @@
 -//
@@ -931,8 +931,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceController.h /A
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceDate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceDate.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceDate.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceDate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceDate.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceDate.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceDate.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,26 +0,0 @@
 -//
@@ -961,8 +961,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceDate.h /Applica
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceDevice.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceDevice.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceDevice.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceDevice.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceDevice.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,101 +0,0 @@
 -//
@@ -1066,8 +1066,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceDevice.h /Appli
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceGroup.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceGroup.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceGroup.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceGroup.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceGroup.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,32 +0,0 @@
 -//
@@ -1102,8 +1102,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceGroup.h /Applic
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceHMCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceHMCamera.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceHMCamera.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceHMCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceHMCamera.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceHMCamera.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceHMCamera.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,19 +0,0 @@
 -//
@@ -1125,8 +1125,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceHMCamera.h /App
 -- (void)setCameraSource:(nullable HMCameraSource *)cameraSource;
 -
 -@end
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceImage.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceImage.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceImage.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceImage.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceImage.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,40 +0,0 @@
 -//
@@ -1169,8 +1169,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceImage.h /Applic
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceInlineMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceInlineMovie.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceInlineMovie.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceInlineMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceInlineMovie.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceInlineMovie.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceInlineMovie.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,34 +0,0 @@
 -//
@@ -1207,8 +1207,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceInlineMovie.h /
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceLabel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceLabel.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceLabel.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceLabel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceLabel.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceLabel.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceLabel.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,26 +0,0 @@
 -//
@@ -1237,8 +1237,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceLabel.h /Applic
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceMap.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceMap.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceMap.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceMap.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceMap.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceMap.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceMap.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,35 +0,0 @@
 -//
@@ -1276,8 +1276,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceMap.h /Applicat
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceMovie.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceMovie.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceMovie.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceMovie.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceMovie.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,28 +0,0 @@
 -//
@@ -1308,8 +1308,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceMovie.h /Applic
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceObject.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceObject.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceObject.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceObject.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceObject.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,78 +0,0 @@
 -//
@@ -1390,8 +1390,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceObject.h /Appli
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfacePaymentButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfacePaymentButton.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfacePaymentButton.h	2019-06-05 16:01:36.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfacePaymentButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfacePaymentButton.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfacePaymentButton.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfacePaymentButton.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,18 +0,0 @@
 -//
@@ -1412,8 +1412,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfacePaymentButton.h
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfacePicker.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfacePicker.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfacePicker.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfacePicker.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfacePicker.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfacePicker.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfacePicker.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,87 +0,0 @@
 -//
@@ -1503,8 +1503,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfacePicker.h /Appli
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSCNScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSCNScene.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSCNScene.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSCNScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSCNScene.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSCNScene.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSCNScene.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,47 +0,0 @@
 -//
@@ -1554,8 +1554,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSCNScene.h /App
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSKScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSKScene.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSKScene.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSKScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSKScene.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSKScene.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSKScene.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,67 +0,0 @@
 -//
@@ -1583,7 +1583,7 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSKScene.h /Appl
 -
 -/* Defines the desired rate for interface to render it's content.
 - Actual rate maybe be limited by hardware or other software. */
--@property (nonatomic) NSInteger preferredFramesPerSecond API_AVAILABLE(mac(10.12), ios(mac(10.12)));
+-@property (nonatomic) NSInteger preferredFramesPerSecond API_AVAILABLE(macos(10.12), ios(10.0));
 -
 -/**
 - Present an SKScene in the interface, replacing the current scene.
@@ -1625,8 +1625,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSKScene.h /Appl
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSeparator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSeparator.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSeparator.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSeparator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSeparator.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSeparator.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSeparator.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,22 +0,0 @@
 -//
@@ -1651,8 +1651,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSeparator.h /Ap
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSlider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSlider.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSlider.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSlider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSlider.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSlider.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSlider.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,26 +0,0 @@
 -//
@@ -1681,8 +1681,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSlider.h /Appli
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSwitch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSwitch.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSwitch.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSwitch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSwitch.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceSwitch.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceSwitch.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,27 +0,0 @@
 -//
@@ -1712,8 +1712,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceSwitch.h /Appli
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceTable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceTable.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceTable.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceTable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceTable.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceTable.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceTable.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,32 +0,0 @@
 -//
@@ -1748,8 +1748,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceTable.h /Applic
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceTimer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceTimer.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceTimer.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceTimer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceTimer.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WKInterfaceTimer.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WKInterfaceTimer.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,27 +0,0 @@
 -//
@@ -1779,8 +1779,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WKInterfaceTimer.h /Applic
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WatchKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WatchKit.apinotes
---- /tmp/56682-11169/WatchKit.framework/Headers/WatchKit.apinotes	2019-03-01 18:16:15.000000000 -0800
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WatchKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WatchKit.apinotes
+--- /tmp/68177-12107/WatchKit.framework/Headers/WatchKit.apinotes	2019-03-01 18:16:15.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WatchKit.apinotes	1969-12-31 16:00:00.000000000 -0800
 @@ -1,30 +0,0 @@
 ----
@@ -1813,8 +1813,8 @@ diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WatchKit.apinotes /Applica
 -Tags:
 -- Name: WatchKitErrorCode
 -  NSErrorDomain: WatchKitErrorDomain
-diff -ruN /tmp/56682-11169/WatchKit.framework/Headers/WatchKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WatchKit.h
---- /tmp/56682-11169/WatchKit.framework/Headers/WatchKit.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/WatchKit.framework/Headers/WatchKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WatchKit.h
+--- /tmp/68177-12107/WatchKit.framework/Headers/WatchKit.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks//WatchKit.framework/Headers/WatchKit.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,43 +0,0 @@
 -//

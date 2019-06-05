@@ -1,8 +1,8 @@
 #OpenAL.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/OpenAL.framework/Headers/al.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/al.h
---- /tmp/56682-11169/OpenAL.framework/Headers/al.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/OpenAL.framework/Headers/al.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/al.h
+--- /tmp/68177-12107/OpenAL.framework/Headers/al.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/al.h	2019-06-01 13:41:47.000000000 -0700
 @@ -1,6 +1,8 @@
  #ifndef AL_AL_H
@@ -324,8 +324,8 @@ diff -ruN /tmp/56682-11169/OpenAL.framework/Headers/al.h /Applications/Xcode11-b
  
  /*
   * Pointer-to-function types, useful for dynamically getting AL entry points.
-diff -ruN /tmp/56682-11169/OpenAL.framework/Headers/alc.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/alc.h
---- /tmp/56682-11169/OpenAL.framework/Headers/alc.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/OpenAL.framework/Headers/alc.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/alc.h
+--- /tmp/68177-12107/OpenAL.framework/Headers/alc.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/OpenAL.framework/Headers/alc.h	2019-06-01 13:39:18.000000000 -0700
 @@ -1,6 +1,8 @@
  #ifndef AL_ALC_H

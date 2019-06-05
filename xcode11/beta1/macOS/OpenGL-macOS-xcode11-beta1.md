@@ -1,8 +1,8 @@
 #OpenGL.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/OpenGL.framework/Headers/gliDispatch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/gliDispatch.h
---- /tmp/59329-18111/OpenGL.framework/Headers/gliDispatch.h	2019-06-05 16:02:01.000000000 -0700
+diff -ruN /tmp/70810-24984/OpenGL.framework/Headers/gliDispatch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/gliDispatch.h
+--- /tmp/70810-24984/OpenGL.framework/Headers/gliDispatch.h	2019-06-05 16:45:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/gliDispatch.h	2019-05-18 18:37:32.000000000 -0700
 @@ -1098,6 +1098,8 @@
  	/* GL_NV_texture_barrier */

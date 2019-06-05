@@ -1,8 +1,8 @@
 #CoreServices.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/CoreServices.framework/Headers/UTCoreTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTCoreTypes.h
---- /tmp/66002-6304/CoreServices.framework/Headers/UTCoreTypes.h	2019-06-05 16:03:22.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreServices.framework/Headers/UTCoreTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTCoreTypes.h
+--- /tmp/77478-20930/CoreServices.framework/Headers/UTCoreTypes.h	2019-06-05 16:46:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTCoreTypes.h	2019-06-01 22:38:09.000000000 -0700
 @@ -95,13 +95,13 @@
   *    UTI: public.disk-image
@@ -397,8 +397,8 @@ diff -ruN /tmp/66002-6304/CoreServices.framework/Headers/UTCoreTypes.h /Applicat
  
  
  
-diff -ruN /tmp/66002-6304/CoreServices.framework/Headers/UTType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTType.h
---- /tmp/66002-6304/CoreServices.framework/Headers/UTType.h	2019-06-05 16:03:22.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreServices.framework/Headers/UTType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTType.h
+--- /tmp/77478-20930/CoreServices.framework/Headers/UTType.h	2019-06-05 16:46:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTType.h	2019-06-01 13:40:02.000000000 -0700
 @@ -210,39 +210,39 @@
  /*

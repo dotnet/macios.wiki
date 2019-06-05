@@ -1,8 +1,8 @@
 #Speech.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionRequest.h
---- /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionRequest.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionRequest.h
+--- /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionRequest.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionRequest.h	2019-06-01 13:42:32.000000000 -0700
 @@ -12,7 +12,7 @@
  NS_ASSUME_NONNULL_BEGIN
@@ -40,8 +40,8 @@ diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionRequest.h
  @interface SFSpeechAudioBufferRecognitionRequest : SFSpeechRecognitionRequest
  
  // Preferred audio format for optimal speech recognition
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionResult.h
---- /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionResult.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionResult.h
+--- /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionResult.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionResult.h	2019-06-01 13:42:32.000000000 -0700
 @@ -11,7 +11,7 @@
  @class SFTranscription;
@@ -52,8 +52,8 @@ diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionResult.h 
  @interface SFSpeechRecognitionResult : NSObject <NSCopying, NSSecureCoding>
  
  @property (nonatomic, readonly, copy) SFTranscription *bestTranscription;
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionTask.h
---- /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionTask.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionTask.h
+--- /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionTask.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionTask.h	2019-06-01 13:42:32.000000000 -0700
 @@ -8,6 +8,7 @@
  
@@ -84,8 +84,8 @@ diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionTask.h /A
  @protocol SFSpeechRecognitionTaskDelegate <NSObject>
  
  @optional
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionTaskHint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionTaskHint.h
---- /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionTaskHint.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionTaskHint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionTaskHint.h
+--- /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionTaskHint.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionTaskHint.h	2019-06-01 13:42:32.000000000 -0700
 @@ -11,4 +11,4 @@
      SFSpeechRecognitionTaskHintDictation = 1,       // General dictation/keyboard-style
@@ -93,8 +93,8 @@ diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognitionTaskHint.
      SFSpeechRecognitionTaskHintConfirmation = 3,    // Short, confirmation-style requests ("Yes", "No", "Maybe")
 -} API_AVAILABLE(ios(10.0));
 +} API_AVAILABLE(ios(10.0), macos(10.15));
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognizer.h
---- /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognizer.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognizer.h
+--- /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognizer.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognizer.h	2019-06-01 13:42:32.000000000 -0700
 @@ -5,7 +5,7 @@
  //
@@ -136,8 +136,8 @@ diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFSpeechRecognizer.h /Applic
  @protocol SFSpeechRecognizerDelegate <NSObject>
  @optional
  
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFTranscription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFTranscription.h
---- /tmp/56682-11169/Speech.framework/Headers/SFTranscription.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFTranscription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFTranscription.h
+--- /tmp/68177-12107/Speech.framework/Headers/SFTranscription.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFTranscription.h	2019-06-01 13:42:31.000000000 -0700
 @@ -10,7 +10,7 @@
  @class SFTranscriptionSegment;
@@ -161,8 +161,8 @@ diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFTranscription.h /Applicati
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFTranscriptionSegment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFTranscriptionSegment.h
---- /tmp/56682-11169/Speech.framework/Headers/SFTranscriptionSegment.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFTranscriptionSegment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFTranscriptionSegment.h
+--- /tmp/68177-12107/Speech.framework/Headers/SFTranscriptionSegment.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFTranscriptionSegment.h	2019-06-01 13:42:31.000000000 -0700
 @@ -7,8 +7,10 @@
  
@@ -185,8 +185,8 @@ diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFTranscriptionSegment.h /Ap
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFVoiceAnalytics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFVoiceAnalytics.h
---- /tmp/56682-11169/Speech.framework/Headers/SFVoiceAnalytics.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFVoiceAnalytics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFVoiceAnalytics.h
+--- /tmp/68177-12107/Speech.framework/Headers/SFVoiceAnalytics.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFVoiceAnalytics.h	2019-06-01 13:42:32.000000000 -0700
 @@ -0,0 +1,39 @@
 +//  SFVoiceAnalytics.h
@@ -228,8 +228,8 @@ diff -ruN /tmp/56682-11169/Speech.framework/Headers/SFVoiceAnalytics.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Speech.framework/Headers/Speech.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/Speech.h
---- /tmp/56682-11169/Speech.framework/Headers/Speech.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Speech.framework/Headers/Speech.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/Speech.h
+--- /tmp/68177-12107/Speech.framework/Headers/Speech.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/Speech.h	2019-06-01 13:42:32.000000000 -0700
 @@ -6,6 +6,7 @@
  

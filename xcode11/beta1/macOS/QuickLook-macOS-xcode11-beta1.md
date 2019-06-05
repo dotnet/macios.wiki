@@ -1,8 +1,8 @@
 #QuickLook.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/QuickLook.framework/Headers/QLThumbnail.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuickLook.framework/Headers/QLThumbnail.h
---- /tmp/59329-18111/QuickLook.framework/Headers/QLThumbnail.h	2019-06-05 16:02:41.000000000 -0700
+diff -ruN /tmp/70810-24984/QuickLook.framework/Headers/QLThumbnail.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuickLook.framework/Headers/QLThumbnail.h
+--- /tmp/70810-24984/QuickLook.framework/Headers/QLThumbnail.h	2019-06-05 16:45:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuickLook.framework/Headers/QLThumbnail.h	2019-05-22 02:17:02.000000000 -0700
 @@ -24,7 +24,7 @@
  
@@ -90,8 +90,8 @@ diff -ruN /tmp/59329-18111/QuickLook.framework/Headers/QLThumbnail.h /Applicatio
  
  
  QL_EXTERN_C_END
-diff -ruN /tmp/59329-18111/QuickLook.framework/Headers/QLThumbnailImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuickLook.framework/Headers/QLThumbnailImage.h
---- /tmp/59329-18111/QuickLook.framework/Headers/QLThumbnailImage.h	2019-06-05 16:02:41.000000000 -0700
+diff -ruN /tmp/70810-24984/QuickLook.framework/Headers/QLThumbnailImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuickLook.framework/Headers/QLThumbnailImage.h
+--- /tmp/70810-24984/QuickLook.framework/Headers/QLThumbnailImage.h	2019-06-05 16:45:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuickLook.framework/Headers/QLThumbnailImage.h	2019-05-22 02:17:02.000000000 -0700
 @@ -37,13 +37,13 @@
   *      @constant kQLThumbnailOptionIconModeKey

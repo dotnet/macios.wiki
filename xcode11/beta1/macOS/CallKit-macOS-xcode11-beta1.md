@@ -1,8 +1,8 @@
 #CallKit.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
@@ -40,8 +40,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXAction.h /Applications/Xco
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXAnswerCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAnswerCallAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXAnswerCallAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXAnswerCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAnswerCallAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXAnswerCallAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAnswerCallAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -64,8 +64,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXAnswerCallAction.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXBase.h
---- /tmp/59329-18111CallKit.framework/Headers/CXBase.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXBase.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXBase.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXBase.h	2019-05-20 22:50:36.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -88,8 +88,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXBase.h /Applications/Xcode
 +#define CX_CLASS_AVAILABLE(...) CX_EXTERN API_AVAILABLE(__VA_ARGS__)
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCall.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCall.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCall.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCall.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCall.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCall.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCall.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,29 @@
 +//
@@ -121,8 +121,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCall.h /Applications/Xcode
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCallAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCallAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -148,8 +148,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallAction.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallController.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCallController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCallController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallController.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCallController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallController.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,54 @@
 +//
@@ -206,8 +206,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallController.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallDirectory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectory.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCallDirectory.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCallDirectory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectory.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCallDirectory.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectory.h	2019-05-20 22:50:36.000000000 -0700
 @@ -0,0 +1,16 @@
 +//
@@ -226,8 +226,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallDirectory.h /Applicati
 +static const CXCallDirectoryPhoneNumber CXCallDirectoryPhoneNumberMax = (INT64_MAX - 1);
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCallDirectoryExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCallDirectoryExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,87 @@
 +//
@@ -317,8 +317,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryExtensionCont
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryManager.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCallDirectoryManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryManager.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCallDirectoryManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryManager.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,29 @@
 +//
@@ -350,8 +350,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryManager.h /Ap
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryProvider.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCallDirectoryProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryProvider.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCallDirectoryProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryProvider.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -376,8 +376,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallDirectoryProvider.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallObserver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallObserver.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCallObserver.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCallObserver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallObserver.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCallObserver.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallObserver.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
@@ -415,8 +415,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallObserver.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallUpdate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallUpdate.h
---- /tmp/59329-18111CallKit.framework/Headers/CXCallUpdate.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXCallUpdate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallUpdate.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXCallUpdate.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallUpdate.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -463,8 +463,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXCallUpdate.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXEndCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXEndCallAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXEndCallAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXEndCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXEndCallAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXEndCallAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXEndCallAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -487,8 +487,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXEndCallAction.h /Applicati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXError.h
---- /tmp/59329-18111CallKit.framework/Headers/CXError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXError.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXError.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,53 @@
 +//
@@ -544,8 +544,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXError.h /Applications/Xcod
 +} API_AVAILABLE(ios(10.0), uikitformac(13.0)) API_UNAVAILABLE( tvos) API_UNAVAILABLE(macos, watchos);
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXHandle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXHandle.h
---- /tmp/59329-18111CallKit.framework/Headers/CXHandle.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXHandle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXHandle.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXHandle.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXHandle.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -580,8 +580,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXHandle.h /Applications/Xco
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXPlayDTMFCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXPlayDTMFCallAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXPlayDTMFCallAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXPlayDTMFCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXPlayDTMFCallAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXPlayDTMFCallAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXPlayDTMFCallAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,33 @@
 +//
@@ -617,8 +617,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXPlayDTMFCallAction.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProvider.h
---- /tmp/59329-18111CallKit.framework/Headers/CXProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProvider.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProvider.h	2019-06-01 13:44:16.000000000 -0700
 @@ -0,0 +1,123 @@
 +//
@@ -744,8 +744,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXProvider.h /Applications/X
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXProviderConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProviderConfiguration.h
---- /tmp/59329-18111CallKit.framework/Headers/CXProviderConfiguration.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXProviderConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProviderConfiguration.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXProviderConfiguration.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProviderConfiguration.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
@@ -788,8 +788,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXProviderConfiguration.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXSetGroupCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetGroupCallAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXSetGroupCallAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXSetGroupCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetGroupCallAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXSetGroupCallAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetGroupCallAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -819,8 +819,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXSetGroupCallAction.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXSetHeldCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetHeldCallAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXSetHeldCallAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXSetHeldCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetHeldCallAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXSetHeldCallAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetHeldCallAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -846,8 +846,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXSetHeldCallAction.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXSetMutedCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetMutedCallAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXSetMutedCallAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXSetMutedCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetMutedCallAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXSetMutedCallAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetMutedCallAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -873,8 +873,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXSetMutedCallAction.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXStartCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXStartCallAction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXStartCallAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXStartCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXStartCallAction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXStartCallAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXStartCallAction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,33 @@
 +//
@@ -910,8 +910,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXStartCallAction.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXTransaction.h
---- /tmp/59329-18111CallKit.framework/Headers/CXTransaction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CXTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXTransaction.h
+--- /tmp/70810-24984CallKit.framework/Headers/CXTransaction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXTransaction.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
@@ -949,8 +949,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CXTransaction.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CallKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.apinotes
---- /tmp/59329-18111CallKit.framework/Headers/CallKit.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CallKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.apinotes
+--- /tmp/70810-24984CallKit.framework/Headers/CallKit.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.apinotes	2019-05-20 22:47:29.000000000 -0700
 @@ -0,0 +1,34 @@
 +---
@@ -987,8 +987,8 @@ diff -ruN /tmp/59329-18111CallKit.framework/Headers/CallKit.apinotes /Applicatio
 +  SwiftName: CXPlayDTMFCallAction.ActionType
 +- Name: CXHandleType
 +  SwiftName: CXHandle.HandleType
-diff -ruN /tmp/59329-18111CallKit.framework/Headers/CallKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.h
---- /tmp/59329-18111CallKit.framework/Headers/CallKit.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CallKit.framework/Headers/CallKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.h
+--- /tmp/70810-24984CallKit.framework/Headers/CallKit.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.h	2019-05-20 22:50:37.000000000 -0700
 @@ -0,0 +1,39 @@
 +//

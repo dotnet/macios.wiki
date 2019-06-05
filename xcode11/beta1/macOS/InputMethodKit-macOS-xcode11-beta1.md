@@ -1,8 +1,8 @@
 #InputMethodKit.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/InputMethodKit.framework/Headers/IMKCandidates.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/InputMethodKit.framework/Headers/IMKCandidates.h
---- /tmp/59329-18111/InputMethodKit.framework/Headers/IMKCandidates.h	2019-06-05 16:02:47.000000000 -0700
+diff -ruN /tmp/70810-24984/InputMethodKit.framework/Headers/IMKCandidates.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/InputMethodKit.framework/Headers/IMKCandidates.h
+--- /tmp/70810-24984/InputMethodKit.framework/Headers/IMKCandidates.h	2019-06-05 16:45:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/InputMethodKit.framework/Headers/IMKCandidates.h	2019-05-18 19:24:04.000000000 -0700
 @@ -134,15 +134,6 @@
  

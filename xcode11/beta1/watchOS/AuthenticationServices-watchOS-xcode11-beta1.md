@@ -1,8 +1,8 @@
 #AuthenticationServices.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorization.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorization.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,37 @@
 +//
@@ -42,8 +42,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
@@ -86,8 +86,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,68 @@
 +//
@@ -158,8 +158,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
@@ -209,8 +209,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,24 @@
 +//
@@ -237,8 +237,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,74 @@
 +//
@@ -315,8 +315,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -337,8 +337,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -364,8 +364,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +} API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0), watchos(6.0));
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -409,8 +409,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -434,8 +434,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
@@ -455,8 +455,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -477,8 +477,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,98 @@
 +//
@@ -579,8 +579,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -610,8 +610,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -658,8 +658,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
@@ -697,8 +697,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -722,8 +722,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASAuthorizatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	2019-06-01 22:41:27.000000000 -0700
 @@ -0,0 +1,87 @@
 +//
@@ -813,8 +813,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialId
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -851,8 +851,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialId
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,52 @@
 +//
@@ -907,8 +907,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialPr
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	2019-06-01 13:49:36.000000000 -0700
 @@ -0,0 +1,71 @@
 +//
@@ -982,8 +982,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialPr
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -1030,8 +1030,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASCredentialSe
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASFoundation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASFoundation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -1056,8 +1056,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASFoundation.h
 +#import <AppKit/AppKit.h>
 +typedef NSWindow * ASPresentationAnchor;
 +#endif
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASPasswordCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASPasswordCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASPasswordCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASPasswordCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -1101,8 +1101,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASPasswordCred
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,64 @@
 +//
@@ -1169,8 +1169,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASPasswordCred
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	2019-05-31 01:00:46.000000000 -0700
 @@ -0,0 +1,114 @@
 +//
@@ -1287,8 +1287,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthentic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,36 @@
 +//
@@ -1327,8 +1327,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthentic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	2019-05-31 01:00:20.000000000 -0700
 @@ -0,0 +1,16 @@
 +//
@@ -1347,8 +1347,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthentic
 +- (void)beginHandlingWebAuthenticationSessionRequest:(ASWebAuthenticationSessionRequest *)request;
 +- (void)cancelWebAuthenticationSessionRequest:(ASWebAuthenticationSessionRequest *)request;
 +@end
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	2019-05-31 01:00:21.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -1373,8 +1373,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/ASWebAuthentic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/AuthenticationServices.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes
---- /tmp/66002-6304AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/AuthenticationServices.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	2019-05-24 23:08:49.000000000 -0700
 @@ -0,0 +1,13 @@
 +Name: AuthenticationServices
@@ -1390,8 +1390,8 @@ diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/Authentication
 +      - Selector: "replaceCredentialIdentitiesWithIdentities:completion:"
 +        MethodKind: Instance
 +        SwiftName: "replaceCredentialIdentities(with:completion:)"
-diff -ruN /tmp/66002-6304AuthenticationServices.framework/Headers/AuthenticationServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h
---- /tmp/66002-6304AuthenticationServices.framework/Headers/AuthenticationServices.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930AuthenticationServices.framework/Headers/AuthenticationServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h
+--- /tmp/77478-20930AuthenticationServices.framework/Headers/AuthenticationServices.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,43 @@
 +//

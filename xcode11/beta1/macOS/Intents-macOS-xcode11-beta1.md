@@ -1,8 +1,8 @@
 #Intents.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h
---- /tmp/59329-18111/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h
+--- /tmp/70810-24984/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/CLPlacemark+IntentsAdditions.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  CLPlacemark+IntentsAdditions.h
@@ -13,8 +13,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/CLPlacemark+IntentsAddition
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAccountType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountType.h
---- /tmp/59329-18111/Intents.framework/Headers/INAccountType.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAccountType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAccountType.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountType.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INAccountType.h
@@ -25,8 +25,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAccountType.h /Applicatio
  //
  
  #ifndef INAccountType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAccountTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INAccountTypeResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAccountTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAccountTypeResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountTypeResolutionResult.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INAccountTypeResolutionResult.h
@@ -37,8 +37,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAccountTypeResolutionResu
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INActivateCarSignalIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INActivateCarSignalIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INActivateCarSignalIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INActivateCarSignalIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INActivateCarSignalIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INActivateCarSignalIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INActivateCarSignalIntent.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INActivateCarSignalIntent.h
@@ -49,8 +49,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INActivateCarSignalIntent.h
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INActivateCarSignalIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INActivateCarSignalIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INActivateCarSignalIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INActivateCarSignalIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INActivateCarSignalIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INActivateCarSignalIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INActivateCarSignalIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INActivateCarSignalIntentResponse.h
@@ -61,8 +61,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INActivateCarSignalIntentRe
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddMediaIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INAddMediaIntent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAddMediaIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAddMediaIntent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaIntent.h	2019-06-01 13:39:26.000000000 -0700
 @@ -0,0 +1,96 @@
 +//
@@ -161,8 +161,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddMediaIntent.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddMediaIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INAddMediaIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAddMediaIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAddMediaIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaIntentResponse.h	2019-05-19 18:10:30.000000000 -0700
 @@ -0,0 +1,37 @@
 +//
@@ -202,8 +202,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddMediaIntentResponse.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddMediaMediaDestinationResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaMediaDestinationResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INAddMediaMediaDestinationResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAddMediaMediaDestinationResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaMediaDestinationResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAddMediaMediaDestinationResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaMediaDestinationResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
@@ -232,8 +232,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddMediaMediaDestinationR
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddMediaMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaMediaItemResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INAddMediaMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAddMediaMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaMediaItemResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAddMediaMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddMediaMediaItemResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -266,8 +266,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddMediaMediaItemResoluti
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAddTasksIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAddTasksIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntent.h	2019-05-31 00:59:36.000000000 -0700
 @@ -2,18 +2,22 @@
  //  INAddTasksIntent.h
@@ -334,8 +334,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntent.h /Applica
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAddTasksIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAddTasksIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INAddTasksIntentResponse.h
@@ -346,8 +346,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntentResponse.h 
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntent_Deprecated.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAddTasksIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAddTasksIntent_Deprecated.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksIntent_Deprecated.h	2019-05-19 18:10:26.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -371,8 +371,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddTasksIntent_Deprecated
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddTasksTargetTaskListResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksTargetTaskListResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INAddTasksTargetTaskListResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAddTasksTargetTaskListResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksTargetTaskListResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAddTasksTargetTaskListResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAddTasksTargetTaskListResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
@@ -401,8 +401,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAddTasksTargetTaskListRes
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAirline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirline.h
---- /tmp/59329-18111/Intents.framework/Headers/INAirline.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAirline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirline.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAirline.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirline.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -435,8 +435,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAirline.h /Applications/X
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAirport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirport.h
---- /tmp/59329-18111/Intents.framework/Headers/INAirport.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAirport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirport.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAirport.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirport.h	2019-05-19 18:10:23.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -469,8 +469,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAirport.h /Applications/X
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAirportGate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirportGate.h
---- /tmp/59329-18111/Intents.framework/Headers/INAirportGate.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAirportGate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirportGate.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAirportGate.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAirportGate.h	2019-05-19 18:10:26.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -505,8 +505,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAirportGate.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAmountType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAmountType.h
---- /tmp/59329-18111/Intents.framework/Headers/INAmountType.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAmountType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAmountType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAmountType.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAmountType.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INAmountType.h
@@ -517,8 +517,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAmountType.h /Application
  //
  
  #ifndef INAmountType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAppendToNoteIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAppendToNoteIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INAppendToNoteIntent.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAppendToNoteIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAppendToNoteIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAppendToNoteIntent.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAppendToNoteIntent.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INAppendToNoteIntent.h
@@ -529,8 +529,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAppendToNoteIntent.h /App
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAppendToNoteIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAppendToNoteIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INAppendToNoteIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INAppendToNoteIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAppendToNoteIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INAppendToNoteIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAppendToNoteIntentResponse.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INAppendToNoteIntentResponse.h
@@ -541,8 +541,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INAppendToNoteIntentRespons
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBalanceAmount.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceAmount.h
---- /tmp/59329-18111/Intents.framework/Headers/INBalanceAmount.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBalanceAmount.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceAmount.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBalanceAmount.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceAmount.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBalanceAmount.h
@@ -553,8 +553,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBalanceAmount.h /Applicat
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBalanceType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceType.h
---- /tmp/59329-18111/Intents.framework/Headers/INBalanceType.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBalanceType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBalanceType.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceType.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBalanceType.h
@@ -565,8 +565,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBalanceType.h /Applicatio
  //
  
  #ifndef INBalanceType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBalanceTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INBalanceTypeResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBalanceTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBalanceTypeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBalanceTypeResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBalanceTypeResolutionResult.h
@@ -577,8 +577,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBalanceTypeResolutionResu
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillDetails.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillDetails.h
---- /tmp/59329-18111/Intents.framework/Headers/INBillDetails.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBillDetails.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillDetails.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBillDetails.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillDetails.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBillDetails.h
@@ -589,8 +589,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillDetails.h /Applicatio
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillPayee.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillPayee.h
---- /tmp/59329-18111/Intents.framework/Headers/INBillPayee.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBillPayee.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillPayee.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBillPayee.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillPayee.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBillPayee.h
@@ -601,8 +601,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillPayee.h /Applications
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillPayeeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillPayeeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INBillPayeeResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBillPayeeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillPayeeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBillPayeeResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillPayeeResolutionResult.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBillPayeeResolutionResult.h
@@ -613,8 +613,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillPayeeResolutionResult
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillType.h
---- /tmp/59329-18111/Intents.framework/Headers/INBillType.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBillType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBillType.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillType.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBillType.h
@@ -625,8 +625,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillType.h /Applications/
  //
  
  #ifndef INBillType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INBillTypeResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBillTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBillTypeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBillTypeResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBillTypeResolutionResult.h
@@ -637,8 +637,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBillTypeResolutionResult.
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBookRestaurantReservationIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBookRestaurantReservationIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INBookRestaurantReservationIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBookRestaurantReservationIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBookRestaurantReservationIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBookRestaurantReservationIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBookRestaurantReservationIntent.h	2019-05-31 00:57:57.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBookRestaurantReservationIntent.h
@@ -649,8 +649,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBookRestaurantReservation
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBookRestaurantReservationIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBookRestaurantReservationIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INBookRestaurantReservationIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBookRestaurantReservationIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBookRestaurantReservationIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBookRestaurantReservationIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBookRestaurantReservationIntentResponse.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBookRestaurantReservationIntentResponse.h
@@ -661,8 +661,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBookRestaurantReservation
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBooleanResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBooleanResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INBooleanResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INBooleanResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBooleanResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INBooleanResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INBooleanResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INBooleanResolutionResult.h
@@ -673,8 +673,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INBooleanResolutionResult.h
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallAudioRoute.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallAudioRoute.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallAudioRoute.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallAudioRoute.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallAudioRoute.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallAudioRoute.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallAudioRoute.h	2019-05-19 18:10:23.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -697,8 +697,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallAudioRoute.h /Applica
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INCallAudioRoute_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallCapability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapability.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallCapability.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallCapability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapability.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallCapability.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapability.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallCapability.h
@@ -717,8 +717,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallCapability.h /Applica
 +} API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
  
  #endif // INCallCapability_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallCapabilityOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapabilityOptions.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallCapabilityOptions.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallCapabilityOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapabilityOptions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallCapabilityOptions.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapabilityOptions.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallCapabilityOptions.h
@@ -737,8 +737,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallCapabilityOptions.h /
 +} API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
  
  #endif // INCallCapabilityOptions_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallCapabilityResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapabilityResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallCapabilityResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallCapabilityResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapabilityResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallCapabilityResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallCapabilityResolutionResult.h	2019-05-19 18:10:30.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -768,8 +768,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallCapabilityResolutionR
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallDestinationType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallDestinationType.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallDestinationType.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallDestinationType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallDestinationType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallDestinationType.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallDestinationType.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallDestinationType.h
@@ -793,8 +793,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallDestinationType.h /Ap
 +} API_AVAILABLE(ios(11.0), watchos(4.0)) API_UNAVAILABLE(macosx);
  
  #endif // INCallDestinationType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallDestinationTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallDestinationTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallDestinationTypeResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallDestinationTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallDestinationTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallDestinationTypeResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallDestinationTypeResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallDestinationTypeResolutionResult.h
@@ -815,8 +815,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallDestinationTypeResolu
  @interface INCallDestinationTypeResolutionResult : INIntentResolutionResult
  
  // This resolution result is for when the app extension wants to tell Siri to proceed, with a given INCallDestinationType. The resolvedValue can be different than the original INCallDestinationType. This allows app extensions to apply business logic constraints.
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecord.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecord.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallRecord.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallRecord.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecord.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallRecord.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecord.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallRecord.h
@@ -864,8 +864,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecord.h /Application
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecordType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordType.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallRecordType.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallRecordType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallRecordType.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordType.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallRecordType.h
@@ -891,8 +891,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecordType.h /Applica
 +} API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
  
  #endif // INCallRecordType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeOptions.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeOptions.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallRecordTypeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeOptions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallRecordTypeOptions.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeOptions.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallRecordTypeOptions.h
@@ -918,8 +918,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeOptions.h /
 +} API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
  
  #endif // INCallRecordTypeOptions_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeOptionsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeOptionsResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeOptionsResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallRecordTypeOptionsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeOptionsResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallRecordTypeOptionsResolutionResult.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeOptionsResolutionResult.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallRecordTypeOptionsResolutionResult.h
@@ -954,8 +954,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeOptionsReso
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCallRecordTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCallRecordTypeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCallRecordTypeResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCallRecordTypeResolutionResult.h
@@ -990,8 +990,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCallRecordTypeResolutionR
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCancelRideIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelRideIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INCancelRideIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCancelRideIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelRideIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCancelRideIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelRideIntent.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCancelRideIntent.h
@@ -1002,8 +1002,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCancelRideIntent.h /Appli
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCancelRideIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelRideIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INCancelRideIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCancelRideIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelRideIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCancelRideIntentResponse.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelRideIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCancelRideIntentResponse.h
@@ -1014,8 +1014,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCancelRideIntentResponse.
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCancelWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelWorkoutIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INCancelWorkoutIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCancelWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelWorkoutIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCancelWorkoutIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelWorkoutIntent.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCancelWorkoutIntent.h
@@ -1026,8 +1026,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCancelWorkoutIntent.h /Ap
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCancelWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelWorkoutIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INCancelWorkoutIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCancelWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelWorkoutIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCancelWorkoutIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCancelWorkoutIntentResponse.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCancelWorkoutIntentResponse.h
@@ -1038,8 +1038,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCancelWorkoutIntentRespon
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarAirCirculationMode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAirCirculationMode.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarAirCirculationMode.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarAirCirculationMode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAirCirculationMode.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarAirCirculationMode.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAirCirculationMode.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarAirCirculationMode.h
@@ -1050,8 +1050,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarAirCirculationMode.h /
  //
  
  #ifndef INCarAirCirculationMode_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarAirCirculationModeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAirCirculationModeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarAirCirculationModeResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarAirCirculationModeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAirCirculationModeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarAirCirculationModeResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAirCirculationModeResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarAirCirculationModeResolutionResult.h
@@ -1062,8 +1062,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarAirCirculationModeReso
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarAudioSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAudioSource.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarAudioSource.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarAudioSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAudioSource.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarAudioSource.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAudioSource.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarAudioSource.h
@@ -1074,8 +1074,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarAudioSource.h /Applica
  //
  
  #ifndef INCarAudioSource_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarAudioSourceResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAudioSourceResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarAudioSourceResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarAudioSourceResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAudioSourceResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarAudioSourceResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarAudioSourceResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarAudioSourceResolutionResult.h
@@ -1086,8 +1086,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarAudioSourceResolutionR
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarDefroster.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarDefroster.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarDefroster.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarDefroster.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarDefroster.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarDefroster.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarDefroster.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarDefroster.h
@@ -1098,8 +1098,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarDefroster.h /Applicati
  //
  
  #ifndef INCarDefroster_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarDefrosterResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarDefrosterResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarDefrosterResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarDefrosterResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarDefrosterResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarDefrosterResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarDefrosterResolutionResult.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarDefrosterResolutionResult.h
@@ -1110,8 +1110,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarDefrosterResolutionRes
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarSeat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSeat.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarSeat.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarSeat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSeat.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarSeat.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSeat.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarSeat.h
@@ -1122,8 +1122,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarSeat.h /Applications/X
  //
  
  #ifndef INCarSeat_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarSeatResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSeatResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarSeatResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarSeatResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSeatResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarSeatResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSeatResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarSeatResolutionResult.h
@@ -1134,8 +1134,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarSeatResolutionResult.h
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarSignalOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSignalOptions.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarSignalOptions.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarSignalOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSignalOptions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarSignalOptions.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSignalOptions.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarSignalOptions.h
@@ -1146,8 +1146,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarSignalOptions.h /Appli
  //
  
  #ifndef INCarSignalOptions_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarSignalOptionsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSignalOptionsResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCarSignalOptionsResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCarSignalOptionsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSignalOptionsResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCarSignalOptionsResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCarSignalOptionsResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCarSignalOptionsResolutionResult.h
@@ -1158,8 +1158,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCarSignalOptionsResolutio
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INConditionalOperator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INConditionalOperator.h
---- /tmp/59329-18111/Intents.framework/Headers/INConditionalOperator.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INConditionalOperator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INConditionalOperator.h
+--- /tmp/70810-24984/Intents.framework/Headers/INConditionalOperator.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INConditionalOperator.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INConditionalOperator.h
@@ -1178,8 +1178,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INConditionalOperator.h /Ap
 +} API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
  
  #endif // INConditionalOperator_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCreateNoteIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateNoteIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INCreateNoteIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCreateNoteIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateNoteIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCreateNoteIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateNoteIntent.h	2019-05-31 00:57:58.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCreateNoteIntent.h
@@ -1190,8 +1190,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCreateNoteIntent.h /Appli
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCreateNoteIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateNoteIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INCreateNoteIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCreateNoteIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateNoteIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCreateNoteIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateNoteIntentResponse.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCreateNoteIntentResponse.h
@@ -1202,8 +1202,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCreateNoteIntentResponse.
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCreateTaskListIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateTaskListIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INCreateTaskListIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCreateTaskListIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateTaskListIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCreateTaskListIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateTaskListIntent.h	2019-05-31 00:57:58.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCreateTaskListIntent.h
@@ -1214,8 +1214,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCreateTaskListIntent.h /A
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCreateTaskListIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateTaskListIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INCreateTaskListIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCreateTaskListIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateTaskListIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCreateTaskListIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCreateTaskListIntentResponse.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCreateTaskListIntentResponse.h
@@ -1226,8 +1226,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCreateTaskListIntentRespo
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCurrencyAmount.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCurrencyAmount.h
---- /tmp/59329-18111/Intents.framework/Headers/INCurrencyAmount.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCurrencyAmount.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCurrencyAmount.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCurrencyAmount.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCurrencyAmount.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCurrencyAmount.h
@@ -1238,8 +1238,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCurrencyAmount.h /Applica
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCurrencyAmountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCurrencyAmountResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INCurrencyAmountResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INCurrencyAmountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCurrencyAmountResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INCurrencyAmountResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INCurrencyAmountResolutionResult.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INCurrencyAmountResolutionResult.h
@@ -1250,8 +1250,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INCurrencyAmountResolutionR
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateComponentsRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsRange.h
---- /tmp/59329-18111/Intents.framework/Headers/INDateComponentsRange.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDateComponentsRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsRange.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDateComponentsRange.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsRange.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INDateComponentsRange.h
@@ -1271,8 +1271,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateComponentsRange.h /Ap
  @interface INDateComponentsRange : NSObject <NSCopying, NSSecureCoding>
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateComponentsRangeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsRangeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INDateComponentsRangeResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDateComponentsRangeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsRangeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDateComponentsRangeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsRangeResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INDateComponentsRangeResolutionResult.h
@@ -1292,8 +1292,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateComponentsRangeResolu
  @interface INDateComponentsRangeResolutionResult : INIntentResolutionResult
  
  // This resolution result is for when the app extension wants to tell Siri to proceed, with a given INDateComponentsRange. The resolvedDateComponentsRange can be different than the original INDateComponentsRange. This allows app extensions to pick a suitable range.
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateComponentsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INDateComponentsResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDateComponentsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDateComponentsResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateComponentsResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INDateComponentsResolutionResult.m
@@ -1312,8 +1312,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateComponentsResolutionR
  @interface INDateComponentsResolutionResult : INIntentResolutionResult
  
  // This resolution result is for when the app extension wants to tell Siri to proceed, with a given NSDateComponents. The resolvedDateComponents can be different than the original NSDateComponents. This allows app extensions to apply business logic constraints. For example, the extension could round the interval to the nearest day.
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateSearchType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateSearchType.h
---- /tmp/59329-18111/Intents.framework/Headers/INDateSearchType.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDateSearchType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateSearchType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDateSearchType.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateSearchType.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INDateSearchType.h
@@ -1324,8 +1324,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateSearchType.h /Applica
  //
  
  #ifndef INDateSearchType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateSearchTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateSearchTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INDateSearchTypeResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDateSearchTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateSearchTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDateSearchTypeResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDateSearchTypeResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INDateSearchTypeResolutionResult.h
@@ -1336,8 +1336,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDateSearchTypeResolutionR
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDefaultCardTemplate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDefaultCardTemplate.h
---- /tmp/59329-18111/Intents.framework/Headers/INDefaultCardTemplate.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDefaultCardTemplate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDefaultCardTemplate.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDefaultCardTemplate.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDefaultCardTemplate.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,24 +2,45 @@
  //  INDefaultCardTemplate.h
@@ -1388,8 +1388,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDefaultCardTemplate.h /Ap
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksIntent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDeleteTasksIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDeleteTasksIntent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksIntent.h	2019-05-31 00:59:33.000000000 -0700
 @@ -0,0 +1,95 @@
 +//
@@ -1487,8 +1487,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksIntent.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDeleteTasksIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDeleteTasksIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksIntentResponse.h	2019-05-19 18:10:22.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
@@ -1531,8 +1531,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksIntentResponse
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksTaskListResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksTaskListResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksTaskListResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDeleteTasksTaskListResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksTaskListResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDeleteTasksTaskListResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksTaskListResolutionResult.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
@@ -1561,8 +1561,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksTaskListResolu
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksTaskResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksTaskResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksTaskResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDeleteTasksTaskResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksTaskResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDeleteTasksTaskResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDeleteTasksTaskResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
@@ -1591,8 +1591,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDeleteTasksTaskResolution
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDomainHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDomainHandling.h
---- /tmp/59329-18111/Intents.framework/Headers/INDomainHandling.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDomainHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDomainHandling.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDomainHandling.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDomainHandling.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,108 +2,108 @@
  //  INDomainHandling.h
@@ -1723,8 +1723,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDomainHandling.h /Applica
  API_UNAVAILABLE(macosx)
  @protocol INVisualCodeDomainHandling <INGetVisualCodeIntentHandling>
  @end
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDoubleResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDoubleResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INDoubleResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INDoubleResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDoubleResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INDoubleResolutionResult.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INDoubleResolutionResult.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INDoubleResolutionResult.h
@@ -1735,8 +1735,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INDoubleResolutionResult.h 
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INEndWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEndWorkoutIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INEndWorkoutIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INEndWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEndWorkoutIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INEndWorkoutIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEndWorkoutIntent.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INEndWorkoutIntent.h
@@ -1747,8 +1747,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INEndWorkoutIntent.h /Appli
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INEndWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEndWorkoutIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INEndWorkoutIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INEndWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEndWorkoutIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INEndWorkoutIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEndWorkoutIntentResponse.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INEndWorkoutIntentResponse.h
@@ -1759,8 +1759,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INEndWorkoutIntentResponse.
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INEnergyResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEnergyResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INEnergyResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INEnergyResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEnergyResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INEnergyResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEnergyResolutionResult.h	2019-05-19 18:10:26.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -1791,8 +1791,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INEnergyResolutionResult.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INEnumResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEnumResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INEnumResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INEnumResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEnumResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INEnumResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INEnumResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -1817,8 +1817,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INEnumResolutionResult.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INFile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFile.h
---- /tmp/59329-18111/Intents.framework/Headers/INFile.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INFile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFile.h
+--- /tmp/70810-24984/Intents.framework/Headers/INFile.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFile.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
@@ -1847,8 +1847,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INFile.h /Applications/Xcod
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INFileResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFileResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INFileResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INFileResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFileResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INFileResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFileResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -1881,8 +1881,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INFileResolutionResult.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INFlight.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFlight.h
---- /tmp/59329-18111/Intents.framework/Headers/INFlight.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INFlight.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFlight.h
+--- /tmp/70810-24984/Intents.framework/Headers/INFlight.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFlight.h	2019-05-19 18:10:26.000000000 -0700
 @@ -0,0 +1,43 @@
 +//
@@ -1928,8 +1928,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INFlight.h /Applications/Xc
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INFlightReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFlightReservation.h
---- /tmp/59329-18111/Intents.framework/Headers/INFlightReservation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INFlightReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFlightReservation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INFlightReservation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INFlightReservation.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,38 @@
 +//
@@ -1970,8 +1970,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INFlightReservation.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntent.h	2019-06-01 13:39:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetAvailableRestaurantReservationBookingDefaultsIntent.h
@@ -1982,8 +1982,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantRes
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntentResponse.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingDefaultsIntentResponse.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetAvailableRestaurantReservationBookingDefaultsIntentResponse.h
@@ -1994,8 +1994,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantRes
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntent.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntent.h	2019-05-31 00:59:35.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetAvailableRestaurantReservationBookingsIntent.h
@@ -2006,8 +2006,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantRes
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetAvailableRestaurantReservationBookingsIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetAvailableRestaurantReservationBookingsIntentResponse.h
@@ -2018,8 +2018,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetAvailableRestaurantRes
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetCarLockStatusIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarLockStatusIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetCarLockStatusIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetCarLockStatusIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarLockStatusIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetCarLockStatusIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarLockStatusIntent.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetCarLockStatusIntent.h
@@ -2030,8 +2030,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetCarLockStatusIntent.h 
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetCarLockStatusIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarLockStatusIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetCarLockStatusIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetCarLockStatusIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarLockStatusIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetCarLockStatusIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarLockStatusIntentResponse.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetCarLockStatusIntentResponse.h
@@ -2042,8 +2042,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetCarLockStatusIntentRes
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetCarPowerLevelStatusIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarPowerLevelStatusIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetCarPowerLevelStatusIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetCarPowerLevelStatusIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarPowerLevelStatusIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetCarPowerLevelStatusIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarPowerLevelStatusIntent.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetCarPowerLevelStatusIntent.h
@@ -2054,8 +2054,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetCarPowerLevelStatusInt
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetCarPowerLevelStatusIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarPowerLevelStatusIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetCarPowerLevelStatusIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetCarPowerLevelStatusIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarPowerLevelStatusIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetCarPowerLevelStatusIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetCarPowerLevelStatusIntentResponse.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetCarPowerLevelStatusIntentResponse.h
@@ -2066,8 +2066,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetCarPowerLevelStatusInt
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetReservationDetailsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetReservationDetailsIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetReservationDetailsIntent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetReservationDetailsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetReservationDetailsIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetReservationDetailsIntent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetReservationDetailsIntent.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,29 @@
 +//
@@ -2099,8 +2099,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetReservationDetailsInte
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetReservationDetailsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetReservationDetailsIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetReservationDetailsIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetReservationDetailsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetReservationDetailsIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetReservationDetailsIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetReservationDetailsIntentResponse.h	2019-05-19 18:10:23.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
@@ -2143,8 +2143,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetReservationDetailsInte
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetRestaurantGuestIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRestaurantGuestIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetRestaurantGuestIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetRestaurantGuestIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRestaurantGuestIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetRestaurantGuestIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRestaurantGuestIntent.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetRestaurantGuestIntent.h
@@ -2155,8 +2155,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetRestaurantGuestIntent.
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetRestaurantGuestIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRestaurantGuestIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetRestaurantGuestIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetRestaurantGuestIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRestaurantGuestIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetRestaurantGuestIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRestaurantGuestIntentResponse.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetRestaurantGuestIntentResponse.h
@@ -2167,8 +2167,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetRestaurantGuestIntentR
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetRideStatusIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRideStatusIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetRideStatusIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetRideStatusIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRideStatusIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetRideStatusIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRideStatusIntent.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetRideStatusIntent.h
@@ -2196,8 +2196,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetRideStatusIntent.h /Ap
  @end
  
  API_AVAILABLE(ios(10.0), watchos(3.2))
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetRideStatusIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRideStatusIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetRideStatusIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetRideStatusIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRideStatusIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetRideStatusIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetRideStatusIntentResponse.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetRideStatusIntentResponse.h
@@ -2208,8 +2208,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetRideStatusIntentRespon
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntent.h	2019-05-31 00:59:34.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetUserCurrentRestaurantReservationBookingsIntent.h
@@ -2220,8 +2220,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetUserCurrentRestaurantR
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetUserCurrentRestaurantReservationBookingsIntentResponse.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetUserCurrentRestaurantReservationBookingsIntentResponse.h
@@ -2232,8 +2232,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetUserCurrentRestaurantR
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetVisualCodeIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetVisualCodeIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetVisualCodeIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetVisualCodeIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetVisualCodeIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetVisualCodeIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetVisualCodeIntent.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetVisualCodeIntent.h
@@ -2244,8 +2244,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetVisualCodeIntent.h /Ap
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetVisualCodeIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetVisualCodeIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INGetVisualCodeIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INGetVisualCodeIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetVisualCodeIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INGetVisualCodeIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INGetVisualCodeIntentResponse.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INGetVisualCodeIntentResponse.h
@@ -2256,8 +2256,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INGetVisualCodeIntentRespon
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INImage.h
---- /tmp/59329-18111/Intents.framework/Headers/INImage.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INImage.h
+--- /tmp/70810-24984/Intents.framework/Headers/INImage.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INImage.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INImage.h
@@ -2284,8 +2284,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INImage.h /Applications/Xco
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INImageNoteContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INImageNoteContent.h
---- /tmp/59329-18111/Intents.framework/Headers/INImageNoteContent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INImageNoteContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INImageNoteContent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INImageNoteContent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INImageNoteContent.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INImageNoteContent.h
@@ -2305,8 +2305,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INImageNoteContent.h /Appli
  @interface INImageNoteContent : INNoteContent <NSSecureCoding, NSCopying>
  
  - (instancetype)initWithImage:(INImage *)image;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntegerResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntegerResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntegerResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntegerResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntegerResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntegerResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntegerResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,14 +2,15 @@
  //  INIntegerResolutionResult.h
@@ -2326,8 +2326,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntegerResolutionResult.h
  @interface INIntegerResolutionResult : INIntentResolutionResult
  
  // This resolution result is for when the app extension wants to tell Siri to proceed, with a given integer. The resolvedValue can be different than the original integer. This allows app extensions to apply business logic constraints. For example, the extension could constrain the value to some maximum.
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntent.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INIntent.h
@@ -2365,8 +2365,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntent.h /Applications/Xc
  
  // The image most relevant for display to the receiver, accounting for both parameter-associated images and other images defined in the receiver.
  - (INImage * _Nullable)keyImage;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentErrors.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntentErrors.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntentErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentErrors.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntentErrors.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentErrors.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,14 +2,14 @@
  //  INIntentErrors.h
@@ -2391,8 +2391,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentErrors.h /Applicati
      
 -} API_AVAILABLE(macosx(10.12), ios(10.0), watchos(3.2));
 +} API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentHandlerProviding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentHandlerProviding.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntentHandlerProviding.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntentHandlerProviding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentHandlerProviding.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntentHandlerProviding.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentHandlerProviding.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INIntentHandlerProviding.h
@@ -2403,8 +2403,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentHandlerProviding.h 
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentIdentifiers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentIdentifiers.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntentIdentifiers.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntentIdentifiers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentIdentifiers.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntentIdentifiers.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentIdentifiers.h	2019-05-31 00:59:31.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INIntentIdentifiers.h
@@ -2449,8 +2449,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentIdentifiers.h /Appl
  
  // Identifier for INSendPaymentIntent class.
  INTENTS_EXTERN NSString *const INSendPaymentIntentIdentifier API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentResolutionResult+Custom.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResolutionResult+Custom.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntentResolutionResult+Custom.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntentResolutionResult+Custom.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResolutionResult+Custom.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntentResolutionResult+Custom.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResolutionResult+Custom.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,19 @@
 +//
@@ -2472,8 +2472,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentResolutionResult+Cu
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntentResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntentResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntentResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,15 +2,15 @@
  //  INIntentResolution.h
@@ -2494,8 +2494,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentResolutionResult.h 
  
  - (instancetype)init NS_UNAVAILABLE;
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResponse.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,19 +2,19 @@
  //  INIntentResponse.h
@@ -2520,8 +2520,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentResponse.h /Applica
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentResponses.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResponses.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntentResponses.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntentResponses.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResponses.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntentResponses.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentResponses.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,11 +2,12 @@
  //  INIntentResponses.h
@@ -2568,8 +2568,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentResponses.h /Applic
  #import <Intents/INGetRideStatusIntentResponse.h>
  #import <Intents/INListRideOptionsIntentResponse.h>
  #import <Intents/INRequestRideIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentRestaurantReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentRestaurantReservation.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntentRestaurantReservation.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntentRestaurantReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentRestaurantReservation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntentRestaurantReservation.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentRestaurantReservation.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INIntentRestaurantReservation.h
@@ -2580,8 +2580,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntentRestaurantReservati
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntents.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntents.h
---- /tmp/59329-18111/Intents.framework/Headers/INIntents.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INIntents.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntents.h
+--- /tmp/70810-24984/Intents.framework/Headers/INIntents.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntents.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,11 +2,12 @@
  //  INIntents.h
@@ -2628,8 +2628,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INIntents.h /Applications/X
  #import <Intents/INGetRideStatusIntent.h>
  #import <Intents/INListRideOptionsIntent.h>
  #import <Intents/INRequestRideIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INInteraction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INInteraction.h
---- /tmp/59329-18111/Intents.framework/Headers/INInteraction.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INInteraction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INInteraction.h
+--- /tmp/70810-24984/Intents.framework/Headers/INInteraction.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INInteraction.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INInteraction.h
@@ -2667,8 +2667,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INInteraction.h /Applicatio
  @interface INInteraction : NSObject <NSSecureCoding, NSCopying>
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INLengthResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLengthResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INLengthResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INLengthResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLengthResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INLengthResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLengthResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -2699,8 +2699,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INLengthResolutionResult.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INListRideOptionsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INListRideOptionsIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INListRideOptionsIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INListRideOptionsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INListRideOptionsIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INListRideOptionsIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INListRideOptionsIntent.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INListRideOptionsIntent.h
@@ -2711,8 +2711,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INListRideOptionsIntent.h /
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INListRideOptionsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INListRideOptionsIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INListRideOptionsIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INListRideOptionsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INListRideOptionsIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INListRideOptionsIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INListRideOptionsIntentResponse.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INListRideOptionsIntentResponse.h
@@ -2723,8 +2723,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INListRideOptionsIntentResp
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INLocationSearchType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLocationSearchType.h
---- /tmp/59329-18111/Intents.framework/Headers/INLocationSearchType.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INLocationSearchType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLocationSearchType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INLocationSearchType.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLocationSearchType.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INLocationSearchType.h
@@ -2735,8 +2735,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INLocationSearchType.h /App
  //
  
  #ifndef INLocationSearchType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INLocationSearchTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLocationSearchTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INLocationSearchTypeResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INLocationSearchTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLocationSearchTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INLocationSearchTypeResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLocationSearchTypeResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INLocationSearchTypeResolutionResult.h
@@ -2747,8 +2747,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INLocationSearchTypeResolut
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INLodgingReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLodgingReservation.h
---- /tmp/59329-18111/Intents.framework/Headers/INLodgingReservation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INLodgingReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLodgingReservation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INLodgingReservation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INLodgingReservation.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,45 @@
 +//
@@ -2796,8 +2796,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INLodgingReservation.h /App
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMassResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMassResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INMassResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMassResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMassResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMassResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMassResolutionResult.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -2828,8 +2828,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMassResolutionResult.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaAffinityType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaAffinityType.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaAffinityType.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaAffinityType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaAffinityType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaAffinityType.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaAffinityType.h	2019-05-19 18:10:27.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -2852,8 +2852,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaAffinityType.h /Appl
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INMediaAffinityType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaAffinityTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaAffinityTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaAffinityTypeResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaAffinityTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaAffinityTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaAffinityTypeResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaAffinityTypeResolutionResult.h	2019-05-19 18:10:26.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -2883,8 +2883,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaAffinityTypeResoluti
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaDestination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestination.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaDestination.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaDestination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestination.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaDestination.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestination.h	2019-05-19 18:10:21.000000000 -0700
 @@ -0,0 +1,29 @@
 +//
@@ -2916,8 +2916,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaDestination.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaDestinationResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestinationResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaDestinationResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaDestinationResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestinationResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaDestinationResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestinationResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -2950,8 +2950,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaDestinationResolutio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaDestinationType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestinationType.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaDestinationType.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaDestinationType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestinationType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaDestinationType.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaDestinationType.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -2974,8 +2974,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaDestinationType.h /A
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INMediaDestinationType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItem.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaItem.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItem.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaItem.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItem.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INMediaItem.h
@@ -3010,8 +3010,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaItem.h /Applications
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItemResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItemResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItemResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,33 @@
 +//
@@ -3047,8 +3047,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaItemResolutionResult
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaItemType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItemType.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaItemType.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaItemType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItemType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaItemType.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaItemType.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INMediaItemType.h
@@ -3070,8 +3070,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaItemType.h /Applicat
  } API_AVAILABLE(ios(12.0), watchos(5.0)) API_UNAVAILABLE(macosx);
  
  #endif // INMediaItemType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaReference.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaReference.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaReference.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaReference.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaReference.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaReference.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaReference.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,19 @@
 +//
@@ -3093,8 +3093,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaReference.h /Applica
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INMediaReference_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaSearch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaSearch.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaSearch.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaSearch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaSearch.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaSearch.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaSearch.h	2019-05-19 18:10:26.000000000 -0700
 @@ -0,0 +1,60 @@
 +//
@@ -3157,8 +3157,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaSearch.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaSortOrder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaSortOrder.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaSortOrder.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaSortOrder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaSortOrder.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaSortOrder.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaSortOrder.h	2019-05-19 18:10:30.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
@@ -3187,8 +3187,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaSortOrder.h /Applica
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INMediaSortOrder_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaUserContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaUserContext.h
---- /tmp/59329-18111/Intents.framework/Headers/INMediaUserContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMediaUserContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaUserContext.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMediaUserContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaUserContext.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,33 @@
 +//
@@ -3224,8 +3224,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMediaUserContext.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessage.h
---- /tmp/59329-18111/Intents.framework/Headers/INMessage.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMessage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessage.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMessage.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessage.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INMessage.h
@@ -3302,8 +3302,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessage.h /Applications/X
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessageAttribute.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttribute.h
---- /tmp/59329-18111/Intents.framework/Headers/INMessageAttribute.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMessageAttribute.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttribute.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMessageAttribute.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttribute.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INMessageAttribute.h
@@ -3323,8 +3323,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessageAttribute.h /Appli
  } API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
  
  #endif // INMessageAttribute_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeOptions.h
---- /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeOptions.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMessageAttributeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeOptions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMessageAttributeOptions.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeOptions.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INMessageAttributeOptions.h
@@ -3345,8 +3345,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeOptions.h
 +} API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
  
  #endif // INMessageAttributeOptions_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeOptionsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeOptionsResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeOptionsResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMessageAttributeOptionsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeOptionsResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMessageAttributeOptionsResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeOptionsResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INMessageAttributeOptionsResolutionResult.h
@@ -3381,8 +3381,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeOptionsRe
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INMessageAttributeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INMessageAttributeResolutionResult.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INMessageAttributeResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INMessageAttributeResolutionResult.h
@@ -3393,8 +3393,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INMessageAttributeResolutio
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNote.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNote.h
---- /tmp/59329-18111/Intents.framework/Headers/INNote.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INNote.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNote.h
+--- /tmp/70810-24984/Intents.framework/Headers/INNote.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNote.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INNote.h
@@ -3405,8 +3405,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNote.h /Applications/Xcod
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContent.h
---- /tmp/59329-18111/Intents.framework/Headers/INNoteContent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INNoteContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INNoteContent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContent.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,14 +2,14 @@
  //  INNoteContent.h
@@ -3425,8 +3425,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteContent.h /Applicatio
  @interface INNoteContent : NSObject <NSSecureCoding, NSCopying>
  
  @end
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteContentResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INNoteContentResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INNoteContentResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INNoteContentResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentResolutionResult.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INNoteContentResolutionResult.h
@@ -3437,8 +3437,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteContentResolutionResu
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteContentType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentType.h
---- /tmp/59329-18111/Intents.framework/Headers/INNoteContentType.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INNoteContentType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INNoteContentType.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentType.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INNoteContentType.h
@@ -3457,8 +3457,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteContentType.h /Applic
 +} API_DEPRECATED("This enum is no longer used", ios(11.0, 12.0), watchos(4.0, 5.0)) API_UNAVAILABLE(macosx);
  
  #endif // INNoteContentType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteContentTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INNoteContentTypeResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INNoteContentTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INNoteContentTypeResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteContentTypeResolutionResult.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INNoteContentTypeResolutionResult.h
@@ -3478,8 +3478,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteContentTypeResolution
  API_UNAVAILABLE(macosx)
  @interface INNoteContentTypeResolutionResult : INIntentResolutionResult
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INNoteResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INNoteResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INNoteResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNoteResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INNoteResolutionResult.h
@@ -3490,8 +3490,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNoteResolutionResult.h /A
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNotebookItemType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNotebookItemType.h
---- /tmp/59329-18111/Intents.framework/Headers/INNotebookItemType.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INNotebookItemType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNotebookItemType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INNotebookItemType.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNotebookItemType.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INNotebookItemType.h
@@ -3502,8 +3502,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNotebookItemType.h /Appli
  //
  
  #ifndef INNotebookItemType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNotebookItemTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNotebookItemTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INNotebookItemTypeResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INNotebookItemTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNotebookItemTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INNotebookItemTypeResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INNotebookItemTypeResolutionResult.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INNotebookItemTypeResolutionResult.h
@@ -3514,8 +3514,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INNotebookItemTypeResolutio
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INObject.h
---- /tmp/59329-18111/Intents.framework/Headers/INObject.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INObject.h
+--- /tmp/70810-24984/Intents.framework/Headers/INObject.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INObject.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,12 +2,13 @@
  //  INObject.h
@@ -3541,8 +3541,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INObject.h /Applications/Xc
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INObjectResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INObjectResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INObjectResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INObjectResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INObjectResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INObjectResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INObjectResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -3575,8 +3575,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INObjectResolutionResult.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INParameter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INParameter.h
---- /tmp/59329-18111/Intents.framework/Headers/INParameter.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INParameter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INParameter.h
+--- /tmp/70810-24984/Intents.framework/Headers/INParameter.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INParameter.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INParameter.h
@@ -3601,8 +3601,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INParameter.h /Applications
  @interface INParameter : NSObject <NSSecureCoding, NSCopying>
  
  + (instancetype)parameterForClass:(Class)aClass keyPath:(NSString *)keyPath;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPauseWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPauseWorkoutIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INPauseWorkoutIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPauseWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPauseWorkoutIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPauseWorkoutIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPauseWorkoutIntent.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPauseWorkoutIntent.h
@@ -3613,8 +3613,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPauseWorkoutIntent.h /App
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPauseWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPauseWorkoutIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INPauseWorkoutIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPauseWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPauseWorkoutIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPauseWorkoutIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPauseWorkoutIntentResponse.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPauseWorkoutIntentResponse.h
@@ -3625,8 +3625,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPauseWorkoutIntentRespons
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPayBillIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPayBillIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INPayBillIntent.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPayBillIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPayBillIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPayBillIntent.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPayBillIntent.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPayBillIntent.h
@@ -3637,8 +3637,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPayBillIntent.h /Applicat
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPayBillIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPayBillIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INPayBillIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPayBillIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPayBillIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPayBillIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPayBillIntentResponse.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPayBillIntentResponse.h
@@ -3649,8 +3649,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPayBillIntentResponse.h /
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentAccount.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAccount.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentAccount.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentAccount.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAccount.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentAccount.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAccount.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentAccount.h
@@ -3661,8 +3661,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentAccount.h /Applica
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentAccountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAccountResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentAccountResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentAccountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAccountResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentAccountResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAccountResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentAccountResolutionResult.h
@@ -3673,8 +3673,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentAccountResolutionR
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentAmount.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAmount.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentAmount.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentAmount.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAmount.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentAmount.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAmount.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentAmount.h
@@ -3685,8 +3685,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentAmount.h /Applicat
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentAmountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAmountResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentAmountResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentAmountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAmountResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentAmountResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentAmountResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentAmountResolutionResult.h
@@ -3697,8 +3697,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentAmountResolutionRe
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentMethod.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethod.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentMethod.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentMethod.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethod.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentMethod.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethod.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentMethod.h
@@ -3709,8 +3709,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentMethod.h /Applicat
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentMethodResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethodResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentMethodResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentMethodResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethodResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentMethodResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethodResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -3743,8 +3743,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentMethodResolutionRe
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentMethodType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethodType.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentMethodType.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentMethodType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethodType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentMethodType.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentMethodType.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentMethodType.h
@@ -3755,8 +3755,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentMethodType.h /Appl
  //
  
  #ifndef INPaymentMethodType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentRecord.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentRecord.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentRecord.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentRecord.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentRecord.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentRecord.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentRecord.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentRecord.h
@@ -3767,8 +3767,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentRecord.h /Applicat
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentStatus.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentStatus.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentStatus.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentStatus.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentStatus.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentStatus.h
@@ -3779,8 +3779,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentStatus.h /Applicat
  //
  
  #ifndef INPaymentStatus_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentStatusResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentStatusResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPaymentStatusResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPaymentStatusResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentStatusResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPaymentStatusResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPaymentStatusResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPaymentStatusResolutionResult.h
@@ -3791,8 +3791,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPaymentStatusResolutionRe
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPerson+SiriAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson+SiriAdditions.h
---- /tmp/59329-18111/Intents.framework/Headers/INPerson+SiriAdditions.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPerson+SiriAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson+SiriAdditions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPerson+SiriAdditions.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson+SiriAdditions.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPerson+SiriAdditions.h
@@ -3803,8 +3803,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPerson+SiriAdditions.h /A
  //
  
  #import <Intents/INPerson.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPerson.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson.h
---- /tmp/59329-18111/Intents.framework/Headers/INPerson.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPerson.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPerson.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPerson.h
@@ -3839,8 +3839,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPerson.h /Applications/Xc
      INPersonSuggestionTypeSocialProfile,
      INPersonSuggestionTypeInstantMessageAddress
  };
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPersonHandle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonHandle.h
---- /tmp/59329-18111/Intents.framework/Headers/INPersonHandle.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPersonHandle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonHandle.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPersonHandle.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonHandle.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPersonHandle.h
@@ -3875,8 +3875,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPersonHandle.h /Applicati
  - (instancetype)initWithValue:(nullable NSString *)value type:(INPersonHandleType)type;
  
  @end
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPersonHandleLabel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonHandleLabel.h
---- /tmp/59329-18111/Intents.framework/Headers/INPersonHandleLabel.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPersonHandleLabel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonHandleLabel.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPersonHandleLabel.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonHandleLabel.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPersonHandleLabel.h
@@ -3887,8 +3887,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPersonHandleLabel.h /Appl
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPersonRelationship.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonRelationship.h
---- /tmp/59329-18111/Intents.framework/Headers/INPersonRelationship.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPersonRelationship.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonRelationship.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPersonRelationship.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonRelationship.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPersonRelationship.h
@@ -3905,8 +3905,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPersonRelationship.h /App
  INTENTS_EXTERN INPersonRelationship const INPersonRelationshipManager NS_SWIFT_NAME(INPersonRelationship.manager) API_AVAILABLE(ios(10.2), watchos(3.2), macosx(10.12.2));
 +INTENTS_EXTERN INPersonRelationship const INPersonRelationshipSon NS_SWIFT_NAME(INPersonRelationship.son) API_AVAILABLE(ios(13.0), watchos(6.0), macosx(10.15));
 +INTENTS_EXTERN INPersonRelationship const INPersonRelationshipDaughter NS_SWIFT_NAME(INPersonRelationship.daughter) API_AVAILABLE(ios(13.0), watchos(6.0), macosx(10.15));
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPersonResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPersonResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPersonResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPersonResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPersonResolutionResult.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPersonResolutionResult.h
@@ -3926,8 +3926,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPersonResolutionResult.h 
  @interface INPersonResolutionResult : INIntentResolutionResult
  
  // This resolution result is for when the app extension wants to tell Siri to proceed, with a given INPerson. The resolvedPerson can be different than the original INPerson. This allows app extensions to add and correct attributes of the INPerson. For example, an extension may add a nickname from the app.
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPerson_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INPerson_Deprecated.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPerson_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPerson_Deprecated.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPerson_Deprecated.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPerson_Deprecated.h
@@ -3938,8 +3938,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPerson_Deprecated.h /Appl
  //
  
  #import <Intents/INPerson.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPhotoAttributeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPhotoAttributeOptions.h
---- /tmp/59329-18111/Intents.framework/Headers/INPhotoAttributeOptions.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPhotoAttributeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPhotoAttributeOptions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPhotoAttributeOptions.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPhotoAttributeOptions.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPhotoAttributeOptions.h
@@ -3950,8 +3950,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPhotoAttributeOptions.h /
  //
  
  #ifndef INPhotoAttributeOptions_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlacemarkResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlacemarkResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlacemarkResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlacemarkResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlacemarkResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlacemarkResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlacemarkResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPlacemarkResolutionResult.h
@@ -3971,8 +3971,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlacemarkResolutionResult
  @interface INPlacemarkResolutionResult : INIntentResolutionResult
  
  // This resolution result is for when the app extension wants to tell Siri to proceed, with a given CLPlacemark. The resolvedPlacemark can be different than the original CLPlacemark. This allows app extensions to dynamically fill-in details about the CLPlacemark, as appropriate. To make a new CLPlacemark, see <Intents/CLPlacemark+IntentsAdditions.h>. 
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlayMediaIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlayMediaIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntent.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,15 +2,23 @@
  //  INPlayMediaIntent.h
@@ -4060,8 +4060,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntent.h /Applic
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlayMediaIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlayMediaIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntentResponse.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPlayMediaIntentResponse.h
@@ -4081,8 +4081,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntentResponse.h
  @property (readwrite, copy, nullable, NS_NONATOMIC_IOSONLY) NSDictionary<NSString *, id> *nowPlayingInfo;
  
  @end
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntent_Deprecated.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlayMediaIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlayMediaIntent_Deprecated.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaIntent_Deprecated.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -4108,8 +4108,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaIntent_Deprecate
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaMediaItemResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlayMediaMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlayMediaMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaMediaItemResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlayMediaMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaMediaItemResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -4142,8 +4142,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaMediaItemResolut
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaPlaybackSpeedResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaPlaybackSpeedResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlayMediaPlaybackSpeedResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlayMediaPlaybackSpeedResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaPlaybackSpeedResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlayMediaPlaybackSpeedResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlayMediaPlaybackSpeedResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -4173,8 +4173,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlayMediaPlaybackSpeedRes
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlaybackQueueLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackQueueLocation.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlaybackQueueLocation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlaybackQueueLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackQueueLocation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlaybackQueueLocation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackQueueLocation.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -4198,8 +4198,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlaybackQueueLocation.h /
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INPlaybackQueueLocation_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlaybackQueueLocationResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackQueueLocationResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlaybackQueueLocationResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlaybackQueueLocationResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackQueueLocationResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlaybackQueueLocationResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackQueueLocationResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -4229,8 +4229,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlaybackQueueLocationReso
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlaybackRepeatMode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackRepeatMode.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlaybackRepeatMode.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlaybackRepeatMode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackRepeatMode.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlaybackRepeatMode.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackRepeatMode.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPlaybackRepeatMode.h
@@ -4241,8 +4241,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlaybackRepeatMode.h /App
  //
  
  #ifndef INPlaybackRepeatMode_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlaybackRepeatModeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackRepeatModeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INPlaybackRepeatModeResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPlaybackRepeatModeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackRepeatModeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPlaybackRepeatModeResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPlaybackRepeatModeResolutionResult.h	2019-05-19 18:10:21.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -4272,8 +4272,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPlaybackRepeatModeResolut
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPreferences.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPreferences.h
---- /tmp/59329-18111/Intents.framework/Headers/INPreferences.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPreferences.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPreferences.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPreferences.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPreferences.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPreferences.h
@@ -4295,8 +4295,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPreferences.h /Applicatio
  + (NSString *)siriLanguageCode;
  
  @end
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPriceRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPriceRange.h
---- /tmp/59329-18111/Intents.framework/Headers/INPriceRange.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INPriceRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPriceRange.h
+--- /tmp/70810-24984/Intents.framework/Headers/INPriceRange.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INPriceRange.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INPriceRange.h
@@ -4307,8 +4307,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INPriceRange.h /Application
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRadioType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRadioType.h
---- /tmp/59329-18111/Intents.framework/Headers/INRadioType.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRadioType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRadioType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRadioType.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRadioType.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRadioType.h
@@ -4319,8 +4319,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRadioType.h /Applications
  //
  
  #ifndef INRadioType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRadioTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRadioTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INRadioTypeResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRadioTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRadioTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRadioTypeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRadioTypeResolutionResult.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRadioTypeResolutionResult.h
@@ -4331,8 +4331,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRadioTypeResolutionResult
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRecurrenceFrequency.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRecurrenceFrequency.h
---- /tmp/59329-18111/Intents.framework/Headers/INRecurrenceFrequency.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRecurrenceFrequency.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRecurrenceFrequency.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRecurrenceFrequency.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRecurrenceFrequency.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRecurrenceFrequency.h
@@ -4343,8 +4343,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRecurrenceFrequency.h /Ap
  //
  
  #ifndef INRecurrenceFrequency_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRecurrenceRule.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRecurrenceRule.h
---- /tmp/59329-18111/Intents.framework/Headers/INRecurrenceRule.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRecurrenceRule.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRecurrenceRule.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRecurrenceRule.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRecurrenceRule.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRecurrenceRule.h
@@ -4372,8 +4372,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRecurrenceRule.h /Applica
  
  @end
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelativeReference.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeReference.h
---- /tmp/59329-18111/Intents.framework/Headers/INRelativeReference.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRelativeReference.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeReference.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRelativeReference.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeReference.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRelativeReference.h
@@ -4384,8 +4384,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelativeReference.h /Appl
  //
  
  #ifndef INRelativeReference_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelativeReferenceResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeReferenceResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INRelativeReferenceResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRelativeReferenceResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeReferenceResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRelativeReferenceResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeReferenceResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRelativeReferenceResolutionResult.h
@@ -4396,8 +4396,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelativeReferenceResoluti
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelativeSetting.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeSetting.h
---- /tmp/59329-18111/Intents.framework/Headers/INRelativeSetting.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRelativeSetting.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeSetting.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRelativeSetting.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeSetting.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRelativeSetting.h
@@ -4408,8 +4408,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelativeSetting.h /Applic
  //
  
  #ifndef INRelativeSetting_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelativeSettingResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeSettingResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INRelativeSettingResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRelativeSettingResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeSettingResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRelativeSettingResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelativeSettingResolutionResult.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRelativeSettingResolutionResult.h
@@ -4420,8 +4420,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelativeSettingResolution
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelevanceProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevanceProvider.h
---- /tmp/59329-18111/Intents.framework/Headers/INRelevanceProvider.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRelevanceProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevanceProvider.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRelevanceProvider.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevanceProvider.h	2019-05-31 00:59:36.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRelevanceProvider.h
@@ -4576,8 +4576,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelevanceProvider.h /Appl
  - (instancetype)initWithSituation:(INDailyRoutineSituation)situation NS_DESIGNATED_INITIALIZER;
  
  @end
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelevantShortcut.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevantShortcut.h
---- /tmp/59329-18111/Intents.framework/Headers/INRelevantShortcut.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRelevantShortcut.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevantShortcut.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRelevantShortcut.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevantShortcut.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRelevantShortcut.h
@@ -4658,8 +4658,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelevantShortcut.h /Appli
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelevantShortcutStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevantShortcutStore.h
---- /tmp/59329-18111/Intents.framework/Headers/INRelevantShortcutStore.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRelevantShortcutStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevantShortcutStore.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRelevantShortcutStore.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRelevantShortcutStore.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRelevantShortcutStore.h
@@ -4697,8 +4697,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRelevantShortcutStore.h /
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRentalCar.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRentalCar.h
---- /tmp/59329-18111/Intents.framework/Headers/INRentalCar.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRentalCar.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRentalCar.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRentalCar.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRentalCar.h	2019-05-19 18:10:22.000000000 -0700
 @@ -0,0 +1,36 @@
 +//
@@ -4737,8 +4737,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRentalCar.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRentalCarReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRentalCarReservation.h
---- /tmp/59329-18111/Intents.framework/Headers/INRentalCarReservation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRentalCarReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRentalCarReservation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRentalCarReservation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRentalCarReservation.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,46 @@
 +//
@@ -4787,8 +4787,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRentalCarReservation.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentCurrencyAmountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentCurrencyAmountResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentCurrencyAmountResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRequestPaymentCurrencyAmountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentCurrencyAmountResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRequestPaymentCurrencyAmountResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentCurrencyAmountResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestPaymentCurrencyAmountResolutionResult.h
@@ -4799,8 +4799,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentCurrencyAmo
  //
  
  #import <Intents/INCurrencyAmountResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRequestPaymentIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRequestPaymentIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentIntent.h	2019-05-31 00:59:40.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestPaymentIntent.h
@@ -4811,8 +4811,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentIntent.h /A
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRequestPaymentIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRequestPaymentIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestPaymentIntentResponse.h
@@ -4823,8 +4823,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentIntentRespo
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentPayerResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentPayerResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentPayerResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRequestPaymentPayerResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentPayerResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRequestPaymentPayerResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestPaymentPayerResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestPaymentPayerResolutionResult.h
@@ -4835,8 +4835,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestPaymentPayerResolu
  //
  
  #import <Intents/INPersonResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRequestRideIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRequestRideIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntent.h	2019-06-01 13:41:56.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestRideIntent.h
@@ -4847,8 +4847,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntent.h /Appl
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRequestRideIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRequestRideIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntentResponse.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestRideIntentResponse.h
@@ -4867,8 +4867,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntentResponse
  } API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx);
  
  NS_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntent_Deprecated.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRequestRideIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRequestRideIntent_Deprecated.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRequestRideIntent_Deprecated.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestRideIntent_Deprecated.h
@@ -4879,8 +4879,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRequestRideIntent_Depreca
  //
  
  #import <Intents/INRequestRideIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservation.h
---- /tmp/59329-18111/Intents.framework/Headers/INReservation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INReservation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservation.h	2019-05-19 18:10:26.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -4911,8 +4911,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INReservation.h /Applicatio
 +@property (readonly, copy, nullable, NS_NONATOMIC_IOSONLY) NSArray<INReservationAction *> *actions;
 +@end
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INReservationAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationAction.h
---- /tmp/59329-18111/Intents.framework/Headers/INReservationAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INReservationAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationAction.h
+--- /tmp/70810-24984/Intents.framework/Headers/INReservationAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationAction.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -4949,8 +4949,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INReservationAction.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INReservationActionType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationActionType.h
---- /tmp/59329-18111/Intents.framework/Headers/INReservationActionType.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INReservationActionType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationActionType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INReservationActionType.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationActionType.h	2019-05-19 18:10:27.000000000 -0700
 @@ -0,0 +1,19 @@
 +//
@@ -4972,8 +4972,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INReservationActionType.h /
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INReservationActionType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INReservationStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationStatus.h
---- /tmp/59329-18111/Intents.framework/Headers/INReservationStatus.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INReservationStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationStatus.h
+--- /tmp/70810-24984/Intents.framework/Headers/INReservationStatus.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INReservationStatus.h	2019-05-19 18:10:21.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -4998,8 +4998,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INReservationStatus.h /Appl
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INReservationStatus_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurant.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurant.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurant.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurant.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurant.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurant.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurant.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRestaurant.h
@@ -5010,8 +5010,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurant.h /Application
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuest.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuest.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurantGuest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuest.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurantGuest.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuest.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRestaurantGuest.h
@@ -5022,8 +5022,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuest.h /Applic
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuestDisplayPreferences.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuestDisplayPreferences.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuestDisplayPreferences.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurantGuestDisplayPreferences.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuestDisplayPreferences.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurantGuestDisplayPreferences.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuestDisplayPreferences.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRestaurantGuestDisplayPreferences.h
@@ -5034,8 +5034,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuestDisplayPre
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuestResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuestResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuestResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurantGuestResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuestResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurantGuestResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantGuestResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRestaurantGuestResolutionResult.h
@@ -5046,8 +5046,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantGuestResolution
  //
  //  This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantOffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantOffer.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurantOffer.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurantOffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantOffer.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurantOffer.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantOffer.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRestaurantOffer.h
@@ -5058,8 +5058,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantOffer.h /Applic
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservation.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurantReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurantReservation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservation.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,42 @@
 +//
@@ -5104,8 +5104,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservation.h /
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservationBooking.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservationBooking.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservationBooking.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurantReservationBooking.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservationBooking.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurantReservationBooking.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservationBooking.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRestaurantReservationBooking.h
@@ -5116,8 +5116,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservationBook
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservationUserBooking.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservationUserBooking.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservationUserBooking.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurantReservationUserBooking.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservationUserBooking.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurantReservationUserBooking.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantReservationUserBooking.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRestaurantReservationUserBooking.h
@@ -5128,8 +5128,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantReservationUser
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INRestaurantResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRestaurantResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRestaurantResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRestaurantResolutionResult.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRestaurantResolutionResult.h
@@ -5140,8 +5140,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRestaurantResolutionResul
  //
  //  This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INResumeWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INResumeWorkoutIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INResumeWorkoutIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INResumeWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INResumeWorkoutIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INResumeWorkoutIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INResumeWorkoutIntent.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INResumeWorkoutIntent.h
@@ -5152,8 +5152,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INResumeWorkoutIntent.h /Ap
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INResumeWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INResumeWorkoutIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INResumeWorkoutIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INResumeWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INResumeWorkoutIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INResumeWorkoutIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INResumeWorkoutIntentResponse.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INResumeWorkoutIntentResponse.h
@@ -5164,8 +5164,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INResumeWorkoutIntentRespon
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideCompletionStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideCompletionStatus.h
---- /tmp/59329-18111/Intents.framework/Headers/INRideCompletionStatus.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRideCompletionStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideCompletionStatus.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRideCompletionStatus.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideCompletionStatus.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRideCompletionStatus.h
@@ -5176,8 +5176,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideCompletionStatus.h /A
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideDriver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideDriver.h
---- /tmp/59329-18111/Intents.framework/Headers/INRideDriver.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRideDriver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideDriver.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRideDriver.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideDriver.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRideDriver.h
@@ -5188,8 +5188,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideDriver.h /Application
  //
  
  #import <Intents/INPerson.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideDriver_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideDriver_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INRideDriver_Deprecated.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRideDriver_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideDriver_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRideDriver_Deprecated.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideDriver_Deprecated.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRideDriver_Deprecated.h
@@ -5200,8 +5200,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideDriver_Deprecated.h /
  //
  
  #import <Intents/INRideDriver.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideFareLineItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideFareLineItem.h
---- /tmp/59329-18111/Intents.framework/Headers/INRideFareLineItem.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRideFareLineItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideFareLineItem.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRideFareLineItem.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideFareLineItem.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRideFareLineItem.h
@@ -5212,8 +5212,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideFareLineItem.h /Appli
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideFeedbackTypeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideFeedbackTypeOptions.h
---- /tmp/59329-18111/Intents.framework/Headers/INRideFeedbackTypeOptions.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRideFeedbackTypeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideFeedbackTypeOptions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRideFeedbackTypeOptions.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideFeedbackTypeOptions.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRideFeedbackTypeOptions.h
@@ -5224,8 +5224,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideFeedbackTypeOptions.h
  //
  
  #ifndef INRideFeedbackTypeOptions_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideOption.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideOption.h
---- /tmp/59329-18111/Intents.framework/Headers/INRideOption.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRideOption.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideOption.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRideOption.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideOption.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRideOption.h
@@ -5236,8 +5236,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideOption.h /Application
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRidePartySizeOption.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRidePartySizeOption.h
---- /tmp/59329-18111/Intents.framework/Headers/INRidePartySizeOption.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRidePartySizeOption.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRidePartySizeOption.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRidePartySizeOption.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRidePartySizeOption.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRidePartySizeOption.h
@@ -5248,8 +5248,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRidePartySizeOption.h /Ap
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRidePhase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRidePhase.h
---- /tmp/59329-18111/Intents.framework/Headers/INRidePhase.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRidePhase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRidePhase.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRidePhase.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRidePhase.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRidePhase.h
@@ -5260,8 +5260,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRidePhase.h /Applications
  //
  
  #ifndef INRidePhase_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideStatus.h
---- /tmp/59329-18111/Intents.framework/Headers/INRideStatus.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRideStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideStatus.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRideStatus.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideStatus.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRideStatus.h
@@ -5272,8 +5272,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideStatus.h /Application
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideVehicle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideVehicle.h
---- /tmp/59329-18111/Intents.framework/Headers/INRideVehicle.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INRideVehicle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideVehicle.h
+--- /tmp/70810-24984/Intents.framework/Headers/INRideVehicle.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INRideVehicle.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRideVehicle.h
@@ -5284,8 +5284,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INRideVehicle.h /Applicatio
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSaveProfileInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSaveProfileInCarIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntent.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSaveProfileInCarIntent.h
@@ -5296,8 +5296,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntent.h 
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSaveProfileInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSaveProfileInCarIntentResponse.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntentResponse.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSaveProfileInCarIntentResponse.h
@@ -5308,8 +5308,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntentRes
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntent_Deprecated.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSaveProfileInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSaveProfileInCarIntent_Deprecated.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSaveProfileInCarIntent_Deprecated.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSaveProfileInCarIntent_Deprecated.h
@@ -5320,8 +5320,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSaveProfileInCarIntent_De
  //
  
  #import <Intents/INSaveProfileInCarIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchCallHistoryIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchCallHistoryIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntent.h	2019-05-31 00:58:00.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchCallHistoryIntent.h
@@ -5386,8 +5386,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntent.h
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchCallHistoryIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchCallHistoryIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntentResponse.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchCallHistoryIntentResponse.h
@@ -5422,8 +5422,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntentRe
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntent_Deprecated.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchCallHistoryIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchCallHistoryIntent_Deprecated.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchCallHistoryIntent_Deprecated.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchCallHistoryIntent_Deprecated.h
@@ -5447,8 +5447,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchCallHistoryIntent_D
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForAccountsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForAccountsIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForAccountsIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForAccountsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForAccountsIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForAccountsIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForAccountsIntent.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForAccountsIntent.h
@@ -5459,8 +5459,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForAccountsIntent.h
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForAccountsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForAccountsIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForAccountsIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForAccountsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForAccountsIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForAccountsIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForAccountsIntentResponse.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForAccountsIntentResponse.h
@@ -5471,8 +5471,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForAccountsIntentRe
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForBillsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForBillsIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForBillsIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForBillsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForBillsIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForBillsIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForBillsIntent.h	2019-05-31 00:57:58.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForBillsIntent.h
@@ -5483,8 +5483,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForBillsIntent.h /A
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForBillsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForBillsIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForBillsIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForBillsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForBillsIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForBillsIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForBillsIntentResponse.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForBillsIntentResponse.h
@@ -5495,8 +5495,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForBillsIntentRespo
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaIntent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForMediaIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForMediaIntent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaIntent.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,87 @@
 +//
@@ -5586,8 +5586,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaIntent.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForMediaIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForMediaIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaIntentResponse.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -5631,8 +5631,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaIntentRespo
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaMediaItemResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForMediaMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaMediaItemResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForMediaMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMediaMediaItemResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -5665,8 +5665,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMediaMediaItemRe
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntent.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForMessagesIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForMessagesIntent.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntent.h	2019-06-01 13:39:36.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForMessagesIntent.h
@@ -5730,8 +5730,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntent.h
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForMessagesIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForMessagesIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntentResponse.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForMessagesIntentResponse.h
@@ -5757,8 +5757,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntentRe
  @interface INSearchForMessagesIntentResponse : INIntentResponse
  
  - (id)init NS_UNAVAILABLE;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntent_Deprecated.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForMessagesIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForMessagesIntent_Deprecated.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForMessagesIntent_Deprecated.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestRideIntent_Deprecated.h
@@ -5769,8 +5769,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForMessagesIntent_D
  //
  
  #import <Intents/INSearchForMessagesIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForNotebookItemsIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForNotebookItemsIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntent.h	2019-05-31 00:59:41.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForNotebookItemsIntent.h
@@ -5836,8 +5836,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsInt
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForNotebookItemsIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForNotebookItemsIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntentResponse.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForNotebookItemsIntentResponse.h
@@ -5848,8 +5848,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsInt
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsIntent_Deprecated.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForNotebookItemsIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForNotebookItemsIntent_Deprecated.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForNotebookItemsIntent_Deprecated.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,8 +2,7 @@
  //  INSearchForNotebookItemsIntent_Deprecated.h
@@ -5878,8 +5878,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForNotebookItemsInt
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForPhotosIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForPhotosIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForPhotosIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForPhotosIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForPhotosIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForPhotosIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForPhotosIntent.h	2019-05-31 00:57:44.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForPhotosIntent.h
@@ -5890,8 +5890,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForPhotosIntent.h /
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForPhotosIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForPhotosIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSearchForPhotosIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSearchForPhotosIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForPhotosIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSearchForPhotosIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSearchForPhotosIntentResponse.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSearchForPhotosIntentResponse.h
@@ -5902,8 +5902,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSearchForPhotosIntentResp
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSeat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSeat.h
---- /tmp/59329-18111/Intents.framework/Headers/INSeat.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSeat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSeat.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSeat.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSeat.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,33 @@
 +//
@@ -5939,8 +5939,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSeat.h /Applications/Xcod
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendMessageIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendMessageIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntent.h	2019-05-31 00:59:41.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendMessageIntent.h
@@ -6008,8 +6008,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntent.h /Appl
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendMessageIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendMessageIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntentResponse.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendMessageIntentResponse.h
@@ -6046,8 +6046,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntentResponse
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntent_Deprecated.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendMessageIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendMessageIntent_Deprecated.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageIntent_Deprecated.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INRequestRideIntent_Deprecated.h
@@ -6070,8 +6070,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendMessageIntent_Depreca
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendMessageRecipientResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageRecipientResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendMessageRecipientResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendMessageRecipientResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageRecipientResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendMessageRecipientResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendMessageRecipientResolutionResult.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendMessageRecipientResolutionResult.h
@@ -6103,8 +6103,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendMessageRecipientResol
  @interface INSendMessageRecipientResolutionResult : INPersonResolutionResult
  
  + (instancetype)unsupportedForReason:(INSendMessageRecipientUnsupportedReason)reason NS_SWIFT_NAME(unsupported(forReason:));
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendPaymentCurrencyAmountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentCurrencyAmountResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendPaymentCurrencyAmountResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendPaymentCurrencyAmountResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentCurrencyAmountResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendPaymentCurrencyAmountResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentCurrencyAmountResolutionResult.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendPaymentCurrencyAmountResolutionResult.h
@@ -6115,8 +6115,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendPaymentCurrencyAmount
  //
  
  #import <Intents/INCurrencyAmountResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendPaymentIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendPaymentIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendPaymentIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendPaymentIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentIntent.h	2019-05-31 00:59:31.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendPaymentIntent.h
@@ -6127,8 +6127,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendPaymentIntent.h /Appl
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendPaymentIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendPaymentIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendPaymentIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendPaymentIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentIntentResponse.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendPaymentIntentResponse.h
@@ -6139,8 +6139,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendPaymentIntentResponse
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendPaymentPayeeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentPayeeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendPaymentPayeeResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendPaymentPayeeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentPayeeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendPaymentPayeeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendPaymentPayeeResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendPaymentPayeeResolutionResult.h
@@ -6151,8 +6151,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendPaymentPayeeResolutio
  //
  
  #import <Intents/INPersonResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendRideFeedbackIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendRideFeedbackIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendRideFeedbackIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendRideFeedbackIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendRideFeedbackIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendRideFeedbackIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendRideFeedbackIntent.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendRideFeedbackIntent.h
@@ -6172,8 +6172,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendRideFeedbackIntent.h 
  
  @property (readonly, copy, NS_NONATOMIC_IOSONLY) NSString *rideIdentifier; // Specifies the identifier of the ride to send feedback for.
  @property (readwrite, copy, nullable, NS_NONATOMIC_IOSONLY) NSNumber *rating; // Will be between 0 and 10 inclusive.
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendRideFeedbackIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendRideFeedbackIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSendRideFeedbackIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSendRideFeedbackIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendRideFeedbackIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSendRideFeedbackIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSendRideFeedbackIntentResponse.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSendRideFeedbackIntentResponse.h
@@ -6184,8 +6184,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSendRideFeedbackIntentRes
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetAudioSourceInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetAudioSourceInCarIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetAudioSourceInCarIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetAudioSourceInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetAudioSourceInCarIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetAudioSourceInCarIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetAudioSourceInCarIntent.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetAudioSourceInCarIntent.h
@@ -6196,8 +6196,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetAudioSourceInCarIntent
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetAudioSourceInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetAudioSourceInCarIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetAudioSourceInCarIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetAudioSourceInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetAudioSourceInCarIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetAudioSourceInCarIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetAudioSourceInCarIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetAudioSourceInCarIntentResponse.h
@@ -6208,8 +6208,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetAudioSourceInCarIntent
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetCarLockStatusIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetCarLockStatusIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetCarLockStatusIntent.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetCarLockStatusIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetCarLockStatusIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetCarLockStatusIntent.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetCarLockStatusIntent.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetCarLockStatusIntent.h
@@ -6220,8 +6220,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetCarLockStatusIntent.h 
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetCarLockStatusIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetCarLockStatusIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetCarLockStatusIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetCarLockStatusIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetCarLockStatusIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetCarLockStatusIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetCarLockStatusIntentResponse.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetCarLockStatusIntentResponse.h
@@ -6232,8 +6232,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetCarLockStatusIntentRes
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetClimateSettingsInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetClimateSettingsInCarIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntent.h	2019-05-31 00:57:54.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetClimateSettingsInCarIntent.h
@@ -6244,8 +6244,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIn
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetClimateSettingsInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetClimateSettingsInCarIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntentResponse.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetClimateSettingsInCarIntentResponse.h
@@ -6256,8 +6256,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIn
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIntent_Deprecated.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetClimateSettingsInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetClimateSettingsInCarIntent_Deprecated.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetClimateSettingsInCarIntent_Deprecated.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetClimateSettingsInCarIntent_Deprecated.h
@@ -6268,8 +6268,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetClimateSettingsInCarIn
  //
  
  #import <Intents/INSetClimateSettingsInCarIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent.h	2019-06-01 13:42:06.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetDefrosterSettingsInCarIntent.h
@@ -6280,8 +6280,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCar
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCarIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetDefrosterSettingsInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetDefrosterSettingsInCarIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntentResponse.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetDefrosterSettingsInCarIntentResponse.h
@@ -6292,8 +6292,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCar
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent_Deprecated.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent_Deprecated.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetDefrosterSettingsInCarIntent_Deprecated.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetDefrosterSettingsInCarIntent_Deprecated.h
@@ -6304,8 +6304,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetDefrosterSettingsInCar
  //
  
  #import <Intents/INSetDefrosterSettingsInCarIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetMessageAttributeIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetMessageAttributeIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetMessageAttributeIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetMessageAttributeIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetMessageAttributeIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetMessageAttributeIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetMessageAttributeIntent.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetMessageAttributeIntent.h
@@ -6316,8 +6316,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetMessageAttributeIntent
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetMessageAttributeIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetMessageAttributeIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetMessageAttributeIntentResponse.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetMessageAttributeIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetMessageAttributeIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetMessageAttributeIntentResponse.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetMessageAttributeIntentResponse.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetMessageAttributeIntentResponse.h
@@ -6328,8 +6328,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetMessageAttributeIntent
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetProfileInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetProfileInCarIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntent.h	2019-05-31 00:59:32.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetProfileInCarIntent.h
@@ -6340,8 +6340,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntent.h /
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetProfileInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetProfileInCarIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntentResponse.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetProfileInCarIntentResponse.h
@@ -6352,8 +6352,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntentResp
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntent_Deprecated.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetProfileInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetProfileInCarIntent_Deprecated.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetProfileInCarIntent_Deprecated.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetProfileInCarIntent_Deprecated.h
@@ -6364,8 +6364,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetProfileInCarIntent_Dep
  //
  
  #import <Intents/INSetProfileInCarIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetRadioStationIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetRadioStationIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetRadioStationIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetRadioStationIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetRadioStationIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetRadioStationIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetRadioStationIntent.h	2019-05-31 00:59:40.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetRadioStationIntent.h
@@ -6376,8 +6376,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetRadioStationIntent.h /
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetRadioStationIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetRadioStationIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetRadioStationIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetRadioStationIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetRadioStationIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetRadioStationIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetRadioStationIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetRadioStationIntentResponse.h
@@ -6388,8 +6388,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetRadioStationIntentResp
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetSeatSettingsInCarIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetSeatSettingsInCarIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntent.h	2019-06-01 13:39:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetSeatSettingsInCarIntent.h
@@ -6400,8 +6400,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarInten
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetSeatSettingsInCarIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetSeatSettingsInCarIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntentResponse.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetSeatSettingsInCarIntentResponse.h
@@ -6412,8 +6412,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarInten
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarIntent_Deprecated.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetSeatSettingsInCarIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetSeatSettingsInCarIntent_Deprecated.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetSeatSettingsInCarIntent_Deprecated.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetSeatSettingsInCarIntent_Deprecated.h
@@ -6424,8 +6424,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetSeatSettingsInCarInten
  //
  
  #import <Intents/INSetSeatSettingsInCarIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetTaskAttributeIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetTaskAttributeIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntent.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,17 +2,21 @@
  //  INSetTaskAttributeIntent.h
@@ -6488,8 +6488,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntent.h 
  - (void)resolveSpatialEventTriggerForSetTaskAttribute:(INSetTaskAttributeIntent *)intent
                      withCompletion:(void (^)(INSpatialEventTriggerResolutionResult *resolutionResult))completion NS_SWIFT_NAME(resolveSpatialEventTrigger(for:with:));
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntentResponse.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetTaskAttributeIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetTaskAttributeIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntentResponse.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSetTaskAttributeIntentResponse.h
@@ -6500,8 +6500,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntentRes
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntent_Deprecated.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSetTaskAttributeIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSetTaskAttributeIntent_Deprecated.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSetTaskAttributeIntent_Deprecated.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -6525,8 +6525,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSetTaskAttributeIntent_De
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INShortcut.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INShortcut.h
---- /tmp/59329-18111/Intents.framework/Headers/INShortcut.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INShortcut.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INShortcut.h
+--- /tmp/70810-24984/Intents.framework/Headers/INShortcut.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INShortcut.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INShortcut.h
@@ -6555,8 +6555,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INShortcut.h /Applications/
   @return Will return @c nil (and log an error) if the intent isn't valid.
   */
  - (nullable instancetype)initWithIntent:(INIntent *)intent;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSiriAuthorizationStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSiriAuthorizationStatus.h
---- /tmp/59329-18111/Intents.framework/Headers/INSiriAuthorizationStatus.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSiriAuthorizationStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSiriAuthorizationStatus.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSiriAuthorizationStatus.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSiriAuthorizationStatus.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSiriAuthorizationStatus.h
@@ -6567,8 +6567,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSiriAuthorizationStatus.h
  //
  
  #ifndef INSiriAuthorizationStatus_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksIntent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSnoozeTasksIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSnoozeTasksIntent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksIntent.h	2019-05-31 00:59:36.000000000 -0700
 @@ -0,0 +1,94 @@
 +//
@@ -6665,8 +6665,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksIntent.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSnoozeTasksIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSnoozeTasksIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksIntentResponse.h	2019-05-19 18:10:23.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
@@ -6709,8 +6709,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksIntentResponse
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksTaskResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksTaskResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksTaskResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSnoozeTasksTaskResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksTaskResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSnoozeTasksTaskResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSnoozeTasksTaskResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
@@ -6739,8 +6739,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSnoozeTasksTaskResolution
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSortType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSortType.h
---- /tmp/59329-18111/Intents.framework/Headers/INSortType.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSortType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSortType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSortType.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSortType.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSortType.h
@@ -6751,8 +6751,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSortType.h /Applications/
  //
  
  #ifndef INSortType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpatialEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEvent.h
---- /tmp/59329-18111/Intents.framework/Headers/INSpatialEvent.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSpatialEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEvent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSpatialEvent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEvent.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSpatialEvent.h
@@ -6763,8 +6763,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpatialEvent.h /Applicati
  //
  
  #ifndef INSpatialEvent_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpatialEventTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEventTrigger.h
---- /tmp/59329-18111/Intents.framework/Headers/INSpatialEventTrigger.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSpatialEventTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEventTrigger.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSpatialEventTrigger.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEventTrigger.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSpatialEventTrigger.h
@@ -6775,8 +6775,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpatialEventTrigger.h /Ap
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpatialEventTriggerResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEventTriggerResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INSpatialEventTriggerResolutionResult.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSpatialEventTriggerResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEventTriggerResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSpatialEventTriggerResolutionResult.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpatialEventTriggerResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSpatialEventTriggerResolutionResult.h
@@ -6787,8 +6787,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpatialEventTriggerResolu
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpeakable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakable.h
---- /tmp/59329-18111/Intents.framework/Headers/INSpeakable.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSpeakable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakable.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSpeakable.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakable.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,11 +2,12 @@
  //  INSpeakable.h
@@ -6812,8 +6812,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpeakable.h /Applications
 +@property (readonly, strong, nullable, NS_NONATOMIC_IOSONLY) NSString *identifier API_DEPRECATED("Please use vocabularyIdentifier", ios(10.0, 11.0), watchos(3.2, 4.0));
  
  @end
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpeakableString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakableString.h
---- /tmp/59329-18111/Intents.framework/Headers/INSpeakableString.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSpeakableString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakableString.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSpeakableString.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakableString.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSpeakableString.h
@@ -6845,8 +6845,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpeakableString.h /Applic
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpeakableStringResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakableStringResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INSpeakableStringResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSpeakableStringResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakableStringResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSpeakableStringResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeakableStringResolutionResult.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INSpeakableStringResolutionResult.h
@@ -6866,8 +6866,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpeakableStringResolution
  @interface INSpeakableStringResolutionResult : INIntentResolutionResult
  
  // This resolution result is for when the app extension wants to tell Siri to proceed, with a given INSpeakableString. The resolvedString can be different than the original INSpeakableString. This allows app extensions to add a pronunciationHint, or otherwise tweak the string.
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpeedResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeedResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INSpeedResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INSpeedResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeedResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INSpeedResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INSpeedResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -6898,8 +6898,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INSpeedResolutionResult.h /
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartAudioCallIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartAudioCallIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntent.h	2019-06-01 13:39:33.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartAudioCallIntent.h
@@ -6946,8 +6946,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntent.h /A
  
  - (void)resolveContactsForStartAudioCall:(INStartAudioCallIntent *)intent
                      withCompletion:(void (^)(NSArray<INPersonResolutionResult *> *resolutionResults))completion NS_SWIFT_NAME(resolveContacts(for:with:));
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntentResponse.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartAudioCallIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartAudioCallIntentResponse.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartAudioCallIntentResponse.h
@@ -6975,8 +6975,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntentRespo
  @interface INStartAudioCallIntentResponse : INIntentResponse
  
  - (id)init NS_UNAVAILABLE;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntent_Deprecated.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntent_Deprecated.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartAudioCallIntent_Deprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntent_Deprecated.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartAudioCallIntent_Deprecated.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartAudioCallIntent_Deprecated.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartAudioCallIntent_Deprecated.h
@@ -6996,8 +6996,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartAudioCallIntent_Depr
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartCallCallCapabilityResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallCallCapabilityResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartCallCallCapabilityResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartCallCallCapabilityResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallCallCapabilityResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartCallCallCapabilityResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallCallCapabilityResolutionResult.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -7028,8 +7028,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartCallCallCapabilityRe
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartCallContactResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallContactResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartCallContactResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartCallContactResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallContactResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartCallContactResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallContactResolutionResult.h	2019-05-19 18:10:21.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -7064,8 +7064,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartCallContactResolutio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartCallIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartCallIntent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartCallIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartCallIntent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallIntent.h	2019-05-31 00:57:49.000000000 -0700
 @@ -0,0 +1,105 @@
 +//
@@ -7173,8 +7173,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartCallIntent.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartCallIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartCallIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartCallIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartCallIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartCallIntentResponse.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -7218,8 +7218,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartCallIntentResponse.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartPhotoPlaybackIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartPhotoPlaybackIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartPhotoPlaybackIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartPhotoPlaybackIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartPhotoPlaybackIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartPhotoPlaybackIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartPhotoPlaybackIntent.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartPhotoPlaybackIntent.h
@@ -7230,8 +7230,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartPhotoPlaybackIntent.
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartPhotoPlaybackIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartPhotoPlaybackIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartPhotoPlaybackIntentResponse.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartPhotoPlaybackIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartPhotoPlaybackIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartPhotoPlaybackIntentResponse.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartPhotoPlaybackIntentResponse.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartPhotoPlaybackIntentResponse.h
@@ -7242,8 +7242,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartPhotoPlaybackIntentR
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartVideoCallIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartVideoCallIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartVideoCallIntent.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartVideoCallIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartVideoCallIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartVideoCallIntent.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartVideoCallIntent.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartVideoCallIntent.h
@@ -7276,8 +7276,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartVideoCallIntent.h /A
  @protocol INStartVideoCallIntentHandling <NSObject>
  
  @required
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartVideoCallIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartVideoCallIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartVideoCallIntentResponse.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartVideoCallIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartVideoCallIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartVideoCallIntentResponse.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartVideoCallIntentResponse.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartVideoCallIntentResponse.h
@@ -7306,8 +7306,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartVideoCallIntentRespo
  @interface INStartVideoCallIntentResponse : INIntentResponse
  
  - (id)init NS_UNAVAILABLE;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartWorkoutIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartWorkoutIntent.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartWorkoutIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartWorkoutIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartWorkoutIntent.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartWorkoutIntent.h	2019-05-31 00:59:39.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartWorkoutIntent.h
@@ -7318,8 +7318,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartWorkoutIntent.h /App
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartWorkoutIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INStartWorkoutIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStartWorkoutIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartWorkoutIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStartWorkoutIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStartWorkoutIntentResponse.h	2019-05-19 18:10:21.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INStartWorkoutIntentResponse.h
@@ -7330,8 +7330,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStartWorkoutIntentRespons
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStringResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStringResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INStringResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INStringResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStringResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INStringResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INStringResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,14 +2,14 @@
  //  INStringResolutionResult.h
@@ -7350,8 +7350,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INStringResolutionResult.h 
  @interface INStringResolutionResult : INIntentResolutionResult
  
  // This resolution result is for when the app extension wants to tell Siri to proceed, with a given string. The resolvedString can be different than the original string. This allows app extensions to apply business logic constraints to the string.
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTask.h
---- /tmp/59329-18111/Intents.framework/Headers/INTask.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTask.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTask.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTask.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,11 +2,12 @@
  //  INTask.h
@@ -7395,8 +7395,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTask.h /Applications/Xcod
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskList.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskList.h
---- /tmp/59329-18111/Intents.framework/Headers/INTaskList.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTaskList.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskList.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTaskList.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskList.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTaskList.h
@@ -7407,8 +7407,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskList.h /Applications/
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskListResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskListResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INTaskListResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTaskListResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskListResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTaskListResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskListResolutionResult.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTaskListResolutionResult.h
@@ -7419,8 +7419,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskListResolutionResult.
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskPriority.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskPriority.h
---- /tmp/59329-18111/Intents.framework/Headers/INTaskPriority.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTaskPriority.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskPriority.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTaskPriority.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskPriority.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -7443,8 +7443,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskPriority.h /Applicati
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INTaskPriority_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskPriorityResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskPriorityResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INTaskPriorityResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTaskPriorityResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskPriorityResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTaskPriorityResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskPriorityResolutionResult.h	2019-05-19 18:10:30.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -7474,8 +7474,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskPriorityResolutionRes
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INTaskResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTaskResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTaskResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTaskResolutionResult.h
@@ -7486,8 +7486,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskResolutionResult.h /A
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskStatus.h
---- /tmp/59329-18111/Intents.framework/Headers/INTaskStatus.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTaskStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskStatus.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTaskStatus.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskStatus.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTaskStatus.h
@@ -7498,8 +7498,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskStatus.h /Application
  //
  
  #ifndef INTaskStatus_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskStatusResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskStatusResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INTaskStatusResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTaskStatusResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskStatusResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTaskStatusResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskStatusResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTaskStatusResolutionResult.h
@@ -7510,8 +7510,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskStatusResolutionResul
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskType.h
---- /tmp/59329-18111/Intents.framework/Headers/INTaskType.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTaskType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTaskType.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTaskType.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTaskType.h
@@ -7522,8 +7522,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTaskType.h /Applications/
  //
  
  #ifndef INTaskType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemperatureResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemperatureResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INTemperatureResolutionResult.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTemperatureResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemperatureResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTemperatureResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemperatureResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,13 +2,11 @@
  //  INTemperatureResolutionResult.h
@@ -7540,8 +7540,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemperatureResolutionResu
  NS_ASSUME_NONNULL_BEGIN
  
  API_AVAILABLE(ios(10.0), watchos(3.2)) API_UNAVAILABLE(macosx)
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTrigger.h
---- /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTrigger.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTemporalEventTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTrigger.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTemporalEventTrigger.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTrigger.h	2019-05-19 18:10:23.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTemporalEventTrigger.h
@@ -7552,8 +7552,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTrigger.h /A
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerResolutionResult.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTemporalEventTriggerResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTemporalEventTriggerResolutionResult.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerResolutionResult.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTemporalEventTriggerResolutionResult.h
@@ -7564,8 +7564,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerResol
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerTypeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerTypeOptions.h
---- /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerTypeOptions.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTemporalEventTriggerTypeOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerTypeOptions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTemporalEventTriggerTypeOptions.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerTypeOptions.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -7588,8 +7588,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerTypeO
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INTemporalEventTriggerTypeOptions_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerTypeOptionsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerTypeOptionsResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerTypeOptionsResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTemporalEventTriggerTypeOptionsResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerTypeOptionsResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTemporalEventTriggerTypeOptionsResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTemporalEventTriggerTypeOptionsResolutionResult.h	2019-05-19 18:10:23.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -7619,8 +7619,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTemporalEventTriggerTypeO
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTermsAndConditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTermsAndConditions.h
---- /tmp/59329-18111/Intents.framework/Headers/INTermsAndConditions.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTermsAndConditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTermsAndConditions.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTermsAndConditions.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTermsAndConditions.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTermsAndConditions.h
@@ -7631,8 +7631,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTermsAndConditions.h /App
  //
  // This API requires you to work with Apple Maps before your application can use it. For information on how to get started, please go to MapsConnect.
  //
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTextNoteContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTextNoteContent.h
---- /tmp/59329-18111/Intents.framework/Headers/INTextNoteContent.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTextNoteContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTextNoteContent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTextNoteContent.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTextNoteContent.h	2019-05-19 18:10:29.000000000 -0700
 @@ -2,14 +2,14 @@
  //  INTextNoteContent.h
@@ -7651,8 +7651,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTextNoteContent.h /Applic
  @interface INTextNoteContent : INNoteContent <NSSecureCoding, NSCopying>
  
  - (instancetype)initWithText:(NSString *)text;
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTicketedEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEvent.h
---- /tmp/59329-18111/Intents.framework/Headers/INTicketedEvent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTicketedEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEvent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTicketedEvent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEvent.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,38 @@
 +//
@@ -7693,8 +7693,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTicketedEvent.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTicketedEventCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEventCategory.h
---- /tmp/59329-18111/Intents.framework/Headers/INTicketedEventCategory.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTicketedEventCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEventCategory.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTicketedEventCategory.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEventCategory.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,19 @@
 +//
@@ -7716,8 +7716,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTicketedEventCategory.h /
 +} API_AVAILABLE(ios(13.0), watchos(6.0)) API_UNAVAILABLE(macosx);
 +
 +#endif // INTicketedEventCategory_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTicketedEventReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEventReservation.h
---- /tmp/59329-18111/Intents.framework/Headers/INTicketedEventReservation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTicketedEventReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEventReservation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTicketedEventReservation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTicketedEventReservation.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,39 @@
 +//
@@ -7759,8 +7759,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTicketedEventReservation.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTimeIntervalResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTimeIntervalResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INTimeIntervalResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTimeIntervalResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTimeIntervalResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTimeIntervalResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTimeIntervalResolutionResult.h	2019-05-19 18:10:24.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -7786,8 +7786,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTimeIntervalResolutionRes
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTrainReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTrainReservation.h
---- /tmp/59329-18111/Intents.framework/Headers/INTrainReservation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTrainReservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTrainReservation.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTrainReservation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTrainReservation.h	2019-05-19 18:10:29.000000000 -0700
 @@ -0,0 +1,38 @@
 +//
@@ -7828,8 +7828,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTrainReservation.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTrainTrip.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTrainTrip.h
---- /tmp/59329-18111/Intents.framework/Headers/INTrainTrip.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTrainTrip.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTrainTrip.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTrainTrip.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTrainTrip.h	2019-05-19 18:10:30.000000000 -0700
 @@ -0,0 +1,48 @@
 +//
@@ -7880,8 +7880,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTrainTrip.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTransferMoneyIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTransferMoneyIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INTransferMoneyIntent.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTransferMoneyIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTransferMoneyIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTransferMoneyIntent.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTransferMoneyIntent.h	2019-06-01 13:39:32.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTransferMoneyIntent.h
@@ -7892,8 +7892,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTransferMoneyIntent.h /Ap
  //
  
  #import <Intents/INIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTransferMoneyIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTransferMoneyIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INTransferMoneyIntentResponse.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INTransferMoneyIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTransferMoneyIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INTransferMoneyIntentResponse.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INTransferMoneyIntentResponse.h	2019-05-19 18:10:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INTransferMoneyIntentResponse.h
@@ -7904,8 +7904,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INTransferMoneyIntentRespon
  //
  
  #import <Intents/INIntentResponse.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INURLResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INURLResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INURLResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INURLResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INURLResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INURLResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INURLResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -7936,8 +7936,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INURLResolutionResult.h /Ap
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUpcomingMediaManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpcomingMediaManager.h
---- /tmp/59329-18111/Intents.framework/Headers/INUpcomingMediaManager.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INUpcomingMediaManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpcomingMediaManager.h
+--- /tmp/70810-24984/Intents.framework/Headers/INUpcomingMediaManager.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpcomingMediaManager.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INUpcomingMediaManager.h
@@ -7948,8 +7948,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUpcomingMediaManager.h /A
  //
  
  #import <Intents/INPlayMediaIntent.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityIntent.h
---- /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityIntent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INUpdateMediaAffinityIntent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityIntent.h
+--- /tmp/70810-24984/Intents.framework/Headers/INUpdateMediaAffinityIntent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityIntent.h	2019-05-31 00:59:38.000000000 -0700
 @@ -0,0 +1,96 @@
 +//
@@ -8048,8 +8048,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityIntent
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityIntentResponse.h
---- /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INUpdateMediaAffinityIntentResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityIntentResponse.h
+--- /tmp/70810-24984/Intents.framework/Headers/INUpdateMediaAffinityIntentResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityIntentResponse.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,36 @@
 +//
@@ -8088,8 +8088,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityIntent
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityMediaItemResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INUpdateMediaAffinityMediaItemResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityMediaItemResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INUpdateMediaAffinityMediaItemResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUpdateMediaAffinityMediaItemResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
@@ -8122,8 +8122,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUpdateMediaAffinityMediaI
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUserContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUserContext.h
---- /tmp/59329-18111/Intents.framework/Headers/INUserContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INUserContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUserContext.h
+--- /tmp/70810-24984/Intents.framework/Headers/INUserContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INUserContext.h	2019-05-19 18:10:23.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -8148,8 +8148,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INUserContext.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVisualCodeType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVisualCodeType.h
---- /tmp/59329-18111/Intents.framework/Headers/INVisualCodeType.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INVisualCodeType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVisualCodeType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INVisualCodeType.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVisualCodeType.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INVisualCodeType.h
@@ -8160,8 +8160,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVisualCodeType.h /Applica
  //
  
  #ifndef INVisualCodeType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVisualCodeTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVisualCodeTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INVisualCodeTypeResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INVisualCodeTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVisualCodeTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INVisualCodeTypeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVisualCodeTypeResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INVisualCodeTypeResolutionResult.h
@@ -8172,8 +8172,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVisualCodeTypeResolutionR
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVocabulary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVocabulary.h
---- /tmp/59329-18111/Intents.framework/Headers/INVocabulary.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INVocabulary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVocabulary.h
+--- /tmp/70810-24984/Intents.framework/Headers/INVocabulary.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVocabulary.h	2019-05-31 00:59:36.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INVocabulary.h
@@ -8245,8 +8245,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVocabulary.h /Application
  
  @end
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVoiceShortcut.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVoiceShortcut.h
---- /tmp/59329-18111/Intents.framework/Headers/INVoiceShortcut.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INVoiceShortcut.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVoiceShortcut.h
+--- /tmp/70810-24984/Intents.framework/Headers/INVoiceShortcut.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVoiceShortcut.h	2019-05-19 18:10:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INVoiceShortcut.h
@@ -8257,8 +8257,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVoiceShortcut.h /Applicat
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVoiceShortcutCenter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVoiceShortcutCenter.h
---- /tmp/59329-18111/Intents.framework/Headers/INVoiceShortcutCenter.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INVoiceShortcutCenter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVoiceShortcutCenter.h
+--- /tmp/70810-24984/Intents.framework/Headers/INVoiceShortcutCenter.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVoiceShortcutCenter.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INVoiceShortcutCenter.h
@@ -8287,8 +8287,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVoiceShortcutCenter.h /Ap
   */
  - (void)setShortcutSuggestions:(NSArray<INShortcut *> *)suggestions;
  
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVolumeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVolumeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INVolumeResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INVolumeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVolumeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INVolumeResolutionResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INVolumeResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -8319,8 +8319,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INVolumeResolutionResult.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutGoalUnitType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutGoalUnitType.h
---- /tmp/59329-18111/Intents.framework/Headers/INWorkoutGoalUnitType.h	2019-06-05 16:02:17.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INWorkoutGoalUnitType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutGoalUnitType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INWorkoutGoalUnitType.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutGoalUnitType.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INWorkoutGoalUnitType.h
@@ -8331,8 +8331,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutGoalUnitType.h /Ap
  //
  
  #ifndef INWorkoutGoalUnitType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutGoalUnitTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutGoalUnitTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INWorkoutGoalUnitTypeResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INWorkoutGoalUnitTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutGoalUnitTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INWorkoutGoalUnitTypeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutGoalUnitTypeResolutionResult.h	2019-05-19 18:10:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INWorkoutGoalUnitTypeResolutionResult.h
@@ -8343,8 +8343,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutGoalUnitTypeResolu
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutLocationType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutLocationType.h
---- /tmp/59329-18111/Intents.framework/Headers/INWorkoutLocationType.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INWorkoutLocationType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutLocationType.h
+--- /tmp/70810-24984/Intents.framework/Headers/INWorkoutLocationType.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutLocationType.h	2019-05-19 18:10:24.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INWorkoutLocationType.h
@@ -8355,8 +8355,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutLocationType.h /Ap
  //
  
  #ifndef INWorkoutLocationType_h
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutLocationTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutLocationTypeResolutionResult.h
---- /tmp/59329-18111/Intents.framework/Headers/INWorkoutLocationTypeResolutionResult.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INWorkoutLocationTypeResolutionResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutLocationTypeResolutionResult.h
+--- /tmp/70810-24984/Intents.framework/Headers/INWorkoutLocationTypeResolutionResult.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutLocationTypeResolutionResult.h	2019-05-19 18:10:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INWorkoutLocationTypeResolutionResult.h
@@ -8367,8 +8367,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutLocationTypeResolu
  //
  
  #import <Intents/INIntentResolutionResult.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutNameIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutNameIdentifier.h
---- /tmp/59329-18111/Intents.framework/Headers/INWorkoutNameIdentifier.h	2019-06-05 16:02:14.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/INWorkoutNameIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutNameIdentifier.h
+--- /tmp/70810-24984/Intents.framework/Headers/INWorkoutNameIdentifier.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INWorkoutNameIdentifier.h	2019-06-01 13:39:35.000000000 -0700
 @@ -2,7 +2,7 @@
  //  INWorkoutNameIdentifier.h
@@ -8379,8 +8379,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/INWorkoutNameIdentifier.h /
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/Intents.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents.apinotes
---- /tmp/59329-18111/Intents.framework/Headers/Intents.apinotes	2019-03-01 17:24:51.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/Intents.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents.apinotes
+--- /tmp/70810-24984/Intents.framework/Headers/Intents.apinotes	2019-03-01 17:24:51.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents.apinotes	2019-05-29 15:40:52.000000000 -0700
 @@ -1,5 +1,8 @@
  ---
@@ -8801,8 +8801,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/Intents.apinotes /Applicati
  Tags:
  - Name: INIntentErrorCode
    NSErrorDomain: INIntentErrorDomain
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/Intents.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents.h
---- /tmp/59329-18111/Intents.framework/Headers/Intents.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/Intents.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents.h
+--- /tmp/70810-24984/Intents.framework/Headers/Intents.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents.h	2019-06-01 13:39:35.000000000 -0700
 @@ -2,7 +2,7 @@
  //  Intents.h
@@ -8898,8 +8898,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/Intents.h /Applications/Xco
 +#import <Intents/INSetTaskAttributeIntent_Deprecated.h>
 +#import <Intents/INAddTasksIntent_Deprecated.h>
 +
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/IntentsDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/IntentsDefines.h
---- /tmp/59329-18111/Intents.framework/Headers/IntentsDefines.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/IntentsDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/IntentsDefines.h
+--- /tmp/70810-24984/Intents.framework/Headers/IntentsDefines.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/IntentsDefines.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  IntentsDefines.h
@@ -8910,8 +8910,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/IntentsDefines.h /Applicati
  //
  
  #import <Availability.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/Intents_Generated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents_Generated.h
---- /tmp/59329-18111/Intents.framework/Headers/Intents_Generated.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/Intents_Generated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents_Generated.h
+--- /tmp/70810-24984/Intents.framework/Headers/Intents_Generated.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/Intents_Generated.h	2019-06-01 13:42:04.000000000 -0700
 @@ -2,11 +2,17 @@
  //  Intents_Generated.h
@@ -9037,8 +9037,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/Intents_Generated.h /Applic
  #import <Intents/INVisualCodeType.h>
  #import <Intents/INVisualCodeTypeResolutionResult.h>
  #import <Intents/INWorkoutGoalUnitType.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/NSExtensionContext+ShareExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSExtensionContext+ShareExtension.h
---- /tmp/59329-18111/Intents.framework/Headers/NSExtensionContext+ShareExtension.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/NSExtensionContext+ShareExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSExtensionContext+ShareExtension.h
+--- /tmp/70810-24984/Intents.framework/Headers/NSExtensionContext+ShareExtension.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSExtensionContext+ShareExtension.h	2019-05-19 18:10:25.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -9061,8 +9061,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/NSExtensionContext+ShareExt
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/NSString+Intents.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSString+Intents.h
---- /tmp/59329-18111/Intents.framework/Headers/NSString+Intents.h	2019-06-05 16:02:15.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/NSString+Intents.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSString+Intents.h
+--- /tmp/70810-24984/Intents.framework/Headers/NSString+Intents.h	2019-06-05 16:45:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSString+Intents.h	2019-05-19 18:10:22.000000000 -0700
 @@ -2,7 +2,7 @@
  //  NSString+Intents.h
@@ -9073,8 +9073,8 @@ diff -ruN /tmp/59329-18111/Intents.framework/Headers/NSString+Intents.h /Applica
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/59329-18111/Intents.framework/Headers/NSUserActivity+IntentsAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSUserActivity+IntentsAdditions.h
---- /tmp/59329-18111/Intents.framework/Headers/NSUserActivity+IntentsAdditions.h	2019-06-05 16:02:16.000000000 -0700
+diff -ruN /tmp/70810-24984/Intents.framework/Headers/NSUserActivity+IntentsAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSUserActivity+IntentsAdditions.h
+--- /tmp/70810-24984/Intents.framework/Headers/NSUserActivity+IntentsAdditions.h	2019-06-05 16:45:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/NSUserActivity+IntentsAdditions.h	2019-05-19 18:10:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  NSUserActivity+IntentsAdditions.h

@@ -1,8 +1,8 @@
 #CoreVideo.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h
---- /tmp/66002-6304/CoreVideo.framework/Headers/CVBase.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreVideo.framework/Headers/CVBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h
+--- /tmp/77478-20930/CoreVideo.framework/Headers/CVBase.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h	2019-05-31 01:00:45.000000000 -0700
 @@ -22,73 +22,7 @@
  
@@ -145,8 +145,8 @@ diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVBase.h /Applications/Xco
  
  #if TARGET_OS_IPHONE
  	#define COREVIDEO_USE_IOSURFACEREF		COREVIDEO_TRUE
-diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVHostTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h
---- /tmp/66002-6304/CoreVideo.framework/Headers/CVHostTime.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreVideo.framework/Headers/CVHostTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h
+--- /tmp/77478-20930/CoreVideo.framework/Headers/CVHostTime.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h	2019-05-31 00:59:29.000000000 -0700
 @@ -5,6 +5,9 @@
   *  Copyright (c) 2004-2014 Apple Inc. All rights reserved.
@@ -184,8 +184,8 @@ diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVHostTime.h /Applications
  
  #if defined(__cplusplus)
  }
-diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVImageBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h
---- /tmp/66002-6304/CoreVideo.framework/Headers/CVImageBuffer.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreVideo.framework/Headers/CVImageBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h
+--- /tmp/77478-20930/CoreVideo.framework/Headers/CVImageBuffer.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h	2019-06-01 22:39:36.000000000 -0700
 @@ -118,6 +118,10 @@
  // Can be set to kCFBooleanTrue as a hint that the alpha channel is fully opaque.  Not used if the pixel format type has no alpha channel.
@@ -198,8 +198,8 @@ diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVImageBuffer.h /Applicati
  // Returns the standard integer code point corresponding to a given CoreVideo YCbCrMatrix constant string (in the kCVImageBufferYCbCrMatrix_... family).  Returns 2 (the code point for "unknown") if the string is NULL or not recognized.
  CV_EXPORT int CVYCbCrMatrixGetIntegerCodePointForString( CV_NULLABLE CFStringRef yCbCrMatrixString ) API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0));
  // Returns the standard integer code point corresponding to a given CoreVideo ColorPrimaries constant string (in the kCVImageBufferColorPrimaries_... family).  Returns 2 (the code point for "unknown") if the string is NULL or not recognized.
-diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVMetalTexture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVMetalTexture.h
---- /tmp/66002-6304/CoreVideo.framework/Headers/CVMetalTexture.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreVideo.framework/Headers/CVMetalTexture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVMetalTexture.h
+--- /tmp/77478-20930/CoreVideo.framework/Headers/CVMetalTexture.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVMetalTexture.h	2019-05-18 18:31:32.000000000 -0700
 @@ -70,16 +70,22 @@
      @param      upperLeft  - array of two floats where the s and t normalized texture coordinates of the upper right corner of the image will be stored
@@ -228,8 +228,8 @@ diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVMetalTexture.h /Applicat
  
  #endif // COREVIDEO_SUPPORTS_METAL
  	
-diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBuffer.h
---- /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelBuffer.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreVideo.framework/Headers/CVPixelBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBuffer.h
+--- /tmp/77478-20930/CoreVideo.framework/Headers/CVPixelBuffer.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBuffer.h	2019-06-01 13:44:13.000000000 -0700
 @@ -159,10 +159,10 @@
  	CV_EXPORT const CFStringRef CV_NONNULL kCVPixelBufferOpenGLCompatibilityKey API_AVAILABLE(macosx(10.4), ios(4.0), tvos(9.0), watchos(4.0));   // CFBoolean
@@ -268,8 +268,8 @@ diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelBuffer.h /Applicati
      CVPixelBufferReleasePlanarBytesCallback CV_NULLABLE releaseCallback,
      void * CV_NULLABLE releaseRefCon,
      CFDictionaryRef CV_NULLABLE pixelBufferAttributes,
-diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h
---- /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h
+--- /tmp/77478-20930/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h	2019-06-01 22:41:26.000000000 -0700
 @@ -0,0 +1,93 @@
 +/*
@@ -365,8 +365,8 @@ diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h /
 +#endif
 +
 +#endif
-diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelFormatDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelFormatDescription.h
---- /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelFormatDescription.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreVideo.framework/Headers/CVPixelFormatDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelFormatDescription.h
+--- /tmp/77478-20930/CoreVideo.framework/Headers/CVPixelFormatDescription.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelFormatDescription.h	2019-06-01 13:44:13.000000000 -0700
 @@ -111,7 +111,7 @@
  CV_EXPORT const CFStringRef CV_NONNULL kCVPixelFormatCGBitmapContextCompatibility API_AVAILABLE(macosx(10.4), ios(4.0), tvos(9.0), watchos(4.0));
@@ -377,8 +377,8 @@ diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CVPixelFormatDescription.h
      
  /* This callback routine implements code to handle the functionality of CVPixelBufferFillExtendedPixels.  
     For custom pixel formats where you will never need to use that call, this is not required. */
-diff -ruN /tmp/66002-6304/CoreVideo.framework/Headers/CoreVideo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h
---- /tmp/66002-6304/CoreVideo.framework/Headers/CoreVideo.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreVideo.framework/Headers/CoreVideo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h
+--- /tmp/77478-20930/CoreVideo.framework/Headers/CoreVideo.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h	2019-05-31 00:59:29.000000000 -0700
 @@ -29,6 +29,7 @@
  #include <CoreVideo/CVPixelBuffer.h>

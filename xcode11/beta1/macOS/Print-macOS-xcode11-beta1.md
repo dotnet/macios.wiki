@@ -1,8 +1,8 @@
 #Print.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/Print.framework/Headers/PMApplication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/PMApplication.h
---- /tmp/59329-18111/Carbon.framework/Frameworks/Print.framework/Headers/PMApplication.h	2019-06-05 16:02:10.000000000 -0700
+diff -ruN /tmp/70810-24984/Carbon.framework/Frameworks/Print.framework/Headers/PMApplication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/PMApplication.h
+--- /tmp/70810-24984/Carbon.framework/Frameworks/Print.framework/Headers/PMApplication.h	2019-06-05 16:45:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/PMApplication.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,311 +0,0 @@
 -/*
@@ -316,8 +316,8 @@ diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/Print.framework/Headers/P
 -
 -#endif /* __PMAPPLICATION__ */
 -
-diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/Print.framework/Headers/Print.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/Print.h
---- /tmp/59329-18111/Carbon.framework/Frameworks/Print.framework/Headers/Print.h	2019-06-05 16:02:10.000000000 -0700
+diff -ruN /tmp/70810-24984/Carbon.framework/Frameworks/Print.framework/Headers/Print.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/Print.h
+--- /tmp/70810-24984/Carbon.framework/Frameworks/Print.framework/Headers/Print.h	2019-06-05 16:45:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/Print.h	2019-05-18 17:07:28.000000000 -0700
 @@ -14,20 +14,5 @@
  #ifndef __PRINT__
@@ -340,8 +340,8 @@ diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/Print.framework/Headers/P
 -
  #endif /* __PRINT__ */
  
-diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/Print.framework/Headers/Print.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/Print.r
---- /tmp/59329-18111/Carbon.framework/Frameworks/Print.framework/Headers/Print.r	2019-02-22 20:16:04.000000000 -0800
+diff -ruN /tmp/70810-24984/Carbon.framework/Frameworks/Print.framework/Headers/Print.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/Print.r
+--- /tmp/70810-24984/Carbon.framework/Frameworks/Print.framework/Headers/Print.r	2019-02-22 20:16:04.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/Print.framework/Headers/Print.r	1969-12-31 16:00:00.000000000 -0800
 @@ -1,28 +0,0 @@
 -/*

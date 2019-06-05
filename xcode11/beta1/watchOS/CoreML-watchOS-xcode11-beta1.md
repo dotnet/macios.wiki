@@ -1,8 +1,8 @@
 #CoreML.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/CoreML.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h
---- /tmp/66002-6304/CoreML.framework/Headers/CoreML.h	2019-06-05 16:03:14.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/CoreML.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h
+--- /tmp/77478-20930/CoreML.framework/Headers/CoreML.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h	2019-05-31 01:00:10.000000000 -0700
 @@ -9,6 +9,7 @@
  
@@ -28,8 +28,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/CoreML.h /Applications/Xcode1
 +#import <CoreML/MLNumericConstraint.h>
 +#import <CoreML/MLParameterDescription.h>
 +#import <CoreML/MLParameterKey.h>
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLCustomModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLCustomModel.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLCustomModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLCustomModel.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h	2019-05-31 01:00:09.000000000 -0700
 @@ -1,5 +1,5 @@
  //
@@ -47,8 +47,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLCustomModel.h /Applications
  - (nullable id<MLBatchProvider>)predictionsFromBatch:(id<MLBatchProvider>)inputBatch
                                               options:(MLPredictionOptions *)options
                                                 error:(NSError **)error;
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLDictionaryConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLDictionaryConstraint.h	2019-06-05 16:03:14.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLDictionaryConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLDictionaryConstraint.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h	2019-05-31 01:00:11.000000000 -0700
 @@ -18,7 +18,7 @@
   */
@@ -59,8 +59,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLDictionaryConstraint.h /App
  
  /// Required key type, described as MLFeatureType
  @property (readonly, nonatomic) MLFeatureType keyType;
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLExport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLExport.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLExport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLExport.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h	2019-05-31 01:00:09.000000000 -0700
 @@ -2,7 +2,6 @@
  //  MLExport.h
@@ -70,8 +70,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLExport.h /Applications/Xcod
  //  Copyright © 2018 Apple Inc. All rights reserved.
  //
  
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLFeatureDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLFeatureDescription.h	2019-06-05 16:03:14.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLFeatureDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLFeatureDescription.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h	2019-05-31 01:00:09.000000000 -0700
 @@ -21,7 +21,7 @@
   */
@@ -82,8 +82,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLFeatureDescription.h /Appli
  
  /// Name of feature
  @property (readonly, nonatomic, copy) NSString *name;
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h	2019-05-31 01:00:10.000000000 -0700
 @@ -0,0 +1,63 @@
 +//
@@ -149,8 +149,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLFeatureValue+MLImageConvers
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLImageConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLImageConstraint.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLImageConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLImageConstraint.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h	2019-05-31 01:00:11.000000000 -0700
 @@ -17,7 +17,7 @@
   */
@@ -161,8 +161,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLImageConstraint.h /Applicat
  
  /// The required or default height of the image
  @property (readonly, nonatomic) NSInteger pixelsHigh;
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLImageSize.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLImageSize.h	2019-06-05 16:03:14.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLImageSize.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLImageSize.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h	2019-05-31 01:00:11.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -173,8 +173,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLImageSize.h /Applications/X
  
  @property (readonly) NSInteger pixelsWide;
  
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLImageSizeConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLImageSizeConstraint.h	2019-06-05 16:03:14.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLImageSizeConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLImageSizeConstraint.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h	2019-05-31 01:00:10.000000000 -0700
 @@ -13,7 +13,7 @@
  
@@ -185,8 +185,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLImageSizeConstraint.h /Appl
  
  @property (readonly, nonatomic) MLImageSizeConstraintType type;
  
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLKey.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLKey.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h	2019-05-31 01:00:10.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
@@ -220,8 +220,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLKey.h /Applications/Xcode11
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLMetricKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLMetricKey.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLMetricKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLMetricKey.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h	2019-05-31 01:00:10.000000000 -0700
 @@ -0,0 +1,37 @@
 +//
@@ -261,8 +261,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLMetricKey.h /Applications/X
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLModel.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLModel.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h	2019-05-31 01:00:10.000000000 -0700
 @@ -45,12 +45,16 @@
  - (nullable id<MLFeatureProvider>)predictionFromFeatures:(id<MLFeatureProvider>)input
@@ -283,8 +283,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLModel.h /Applications/Xcode
  - (nullable id<MLBatchProvider>)predictionsFromBatch:(id<MLBatchProvider>)inputBatch
                                               options:(MLPredictionOptions *)options
                                                 error:(NSError **)error API_AVAILABLE(macos(10.14), ios(12.0), watchos(5.0), tvos(12.0));
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLModelConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLModelConfiguration.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLModelConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLModelConfiguration.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h	2019-05-31 01:00:10.000000000 -0700
 @@ -2,7 +2,6 @@
  //  MLModelConfiguration.h
@@ -363,8 +363,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLModelConfiguration.h /Appli
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLModelDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLModelDescription.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLModelDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLModelDescription.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h	2019-05-31 01:00:11.000000000 -0700
 @@ -12,13 +12,16 @@
  
@@ -407,8 +407,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLModelDescription.h /Applica
 +
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLModelError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLModelError.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLModelError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLModelError.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h	2019-05-31 01:00:11.000000000 -0700
 @@ -16,7 +16,8 @@
      MLModelErrorFeatureType = 1,
@@ -420,8 +420,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLModelError.h /Applications/
  } MLModelError API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLMultiArrayConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLMultiArrayConstraint.h	2019-06-05 16:03:14.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLMultiArrayConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLMultiArrayConstraint.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h	2019-05-31 01:00:11.000000000 -0700
 @@ -17,7 +17,7 @@
   */
@@ -432,8 +432,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLMultiArrayConstraint.h /App
  
  // Required or default shape of multiarray
  @property (readonly, nonatomic) NSArray<NSNumber *> *shape;
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h	2019-06-05 16:03:14.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h	2019-05-31 01:00:09.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -444,8 +444,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h
  
  @property (readonly, nonatomic) MLMultiArrayShapeConstraintType type;
  
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLNumericConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLNumericConstraint.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLNumericConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLNumericConstraint.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h	2019-05-31 01:00:11.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
@@ -479,8 +479,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLNumericConstraint.h /Applic
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLParameterDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLParameterDescription.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLParameterDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLParameterDescription.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h	2019-05-31 01:00:09.000000000 -0700
 @@ -0,0 +1,33 @@
 +//
@@ -516,8 +516,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLParameterDescription.h /App
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLParameterKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLParameterKey.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLParameterKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLParameterKey.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h	2019-05-31 01:00:10.000000000 -0700
 @@ -0,0 +1,62 @@
 +//
@@ -582,8 +582,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLParameterKey.h /Application
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLSequenceConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLSequenceConstraint.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLSequenceConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLSequenceConstraint.h	2019-06-05 16:46:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h	2019-05-31 01:00:10.000000000 -0700
 @@ -17,7 +17,7 @@
   */
@@ -594,8 +594,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLSequenceConstraint.h /Appli
  
  // Description all sequence elements / values must match
  @property (readonly, nonatomic) MLFeatureDescription *valueDescription;
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLTask.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLTask.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h	2019-05-31 01:00:10.000000000 -0700
 @@ -0,0 +1,56 @@
 +//
@@ -654,8 +654,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLTask.h /Applications/Xcode1
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLUpdateContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLUpdateContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLUpdateContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLUpdateContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h	2019-05-31 01:00:10.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -699,8 +699,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLUpdateContext.h /Applicatio
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLUpdateProgressEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLUpdateProgressEvent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLUpdateProgressEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLUpdateProgressEvent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h	2019-05-31 01:00:10.000000000 -0700
 @@ -0,0 +1,25 @@
 +//
@@ -728,8 +728,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLUpdateProgressEvent.h /Appl
 +};
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLUpdateProgressHandlers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLUpdateProgressHandlers.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLUpdateProgressHandlers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLUpdateProgressHandlers.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h	2019-05-31 01:00:09.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -766,8 +766,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLUpdateProgressHandlers.h /A
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLUpdateTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLUpdateTask.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLUpdateTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLUpdateTask.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h	2019-05-31 01:00:11.000000000 -0700
 @@ -0,0 +1,49 @@
 +//
@@ -819,8 +819,8 @@ diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLUpdateTask.h /Applications/
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/CoreML.framework/Headers/MLWritable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h
---- /tmp/66002-6304/CoreML.framework/Headers/MLWritable.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreML.framework/Headers/MLWritable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h
+--- /tmp/77478-20930/CoreML.framework/Headers/MLWritable.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h	2019-05-31 01:00:10.000000000 -0700
 @@ -0,0 +1,22 @@
 +//

@@ -1,9 +1,8 @@
-# DeviceCheck.framework
-## Sebastien
+#DeviceCheck.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/DeviceCheck.framework/Headers/DCDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h
---- /tmp/56682-11169/DeviceCheck.framework/Headers/DCDevice.h	2019-06-05 16:01:28.000000000 -0700
+diff -ruN /tmp/68177-12107/DeviceCheck.framework/Headers/DCDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h
+--- /tmp/68177-12107/DeviceCheck.framework/Headers/DCDevice.h	2019-06-05 16:44:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h	2019-06-01 13:41:48.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -14,8 +13,8 @@ diff -ruN /tmp/56682-11169/DeviceCheck.framework/Headers/DCDevice.h /Application
  @interface DCDevice : NSObject
  
  /**
-diff -ruN /tmp/56682-11169/DeviceCheck.framework/Headers/DCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h
---- /tmp/56682-11169/DeviceCheck.framework/Headers/DCError.h	2019-06-05 16:01:28.000000000 -0700
+diff -ruN /tmp/68177-12107/DeviceCheck.framework/Headers/DCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h
+--- /tmp/68177-12107/DeviceCheck.framework/Headers/DCError.h	2019-06-05 16:44:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h	2019-06-01 13:41:48.000000000 -0700
 @@ -9,12 +9,12 @@
  

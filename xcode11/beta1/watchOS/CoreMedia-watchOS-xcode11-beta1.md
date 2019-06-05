@@ -1,8 +1,8 @@
 #CoreMedia.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMAttachment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMAttachment.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMAttachment.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMAttachment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMAttachment.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMAttachment.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMAttachment.h	2019-06-01 22:40:01.000000000 -0700
 @@ -0,0 +1,118 @@
 +/*
@@ -123,8 +123,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMAttachment.h /Application
 +#endif
 +
 +#endif // CMATTACHMENT_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMAudioClock.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMAudioClock.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMAudioClock.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMAudioClock.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMAudioClock.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMAudioClock.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMAudioClock.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,46 @@
 +/*
@@ -173,8 +173,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMAudioClock.h /Application
 +#endif
 +
 +#endif // __CMAUDIOCLOCK__
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMBase.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMBase.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBase.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,336 @@
 +/*
@@ -513,8 +513,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMBase.h /Applications/Xcod
 +#endif
 +
 +#endif // CMBASE_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMBlockBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBlockBuffer.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMBlockBuffer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMBlockBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBlockBuffer.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMBlockBuffer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBlockBuffer.h	2019-06-01 22:38:15.000000000 -0700
 @@ -0,0 +1,571 @@
 +/*
@@ -1088,8 +1088,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMBlockBuffer.h /Applicatio
 +#endif
 +
 +#endif // CMBLOCKBUFFER_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMBufferQueue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBufferQueue.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMBufferQueue.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMBufferQueue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBufferQueue.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMBufferQueue.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBufferQueue.h	2019-06-01 13:40:11.000000000 -0700
 @@ -0,0 +1,946 @@
 +/*
@@ -2038,8 +2038,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMBufferQueue.h /Applicatio
 +#endif
 +
 +#endif // CMBUFFERQUEUE_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMFormatDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMFormatDescription.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMFormatDescription.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMFormatDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMFormatDescription.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMFormatDescription.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMFormatDescription.h	2019-05-23 22:12:11.000000000 -0700
 @@ -0,0 +1,1724 @@
 +/*
@@ -3766,8 +3766,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMFormatDescription.h /Appl
 +#endif
 +		
 +#endif // FIGFORMATDESCRIPTION_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMFormatDescriptionBridge.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMFormatDescriptionBridge.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMFormatDescriptionBridge.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMFormatDescriptionBridge.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMFormatDescriptionBridge.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMFormatDescriptionBridge.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMFormatDescriptionBridge.h	2019-05-23 22:12:11.000000000 -0700
 @@ -0,0 +1,724 @@
 +/*
@@ -4494,8 +4494,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMFormatDescriptionBridge.h
 +#endif
 +
 +#endif // CMFORMATDESCRIPTIONBRIDGE_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMMemoryPool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMMemoryPool.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMMemoryPool.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMMemoryPool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMMemoryPool.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMMemoryPool.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMMemoryPool.h	2019-05-31 00:59:53.000000000 -0700
 @@ -0,0 +1,104 @@
 +/*
@@ -4602,8 +4602,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMMemoryPool.h /Application
 +#endif
 +
 +#endif // CMMEMORYPOOL_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMMetadata.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMMetadata.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMMetadata.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMMetadata.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMMetadata.h	2019-06-01 22:38:14.000000000 -0700
 @@ -0,0 +1,553 @@
 +/*
@@ -5159,8 +5159,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMMetadata.h /Applications/
 +#endif
 +	
 +#endif // CMMETADATA_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMSampleBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSampleBuffer.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMSampleBuffer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMSampleBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSampleBuffer.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMSampleBuffer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSampleBuffer.h	2019-05-23 22:12:11.000000000 -0700
 @@ -0,0 +1,1934 @@
 +/*
@@ -7097,8 +7097,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMSampleBuffer.h /Applicati
 +#endif
 +	
 +#endif // CMSAMPLEBUFFER_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMSimpleQueue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSimpleQueue.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMSimpleQueue.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMSimpleQueue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSimpleQueue.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMSimpleQueue.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSimpleQueue.h	2019-06-01 22:40:02.000000000 -0700
 @@ -0,0 +1,203 @@
 +/*
@@ -7304,8 +7304,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMSimpleQueue.h /Applicatio
 +#endif
 +
 +#endif // ! CMSIMPLEQUEUE_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMSync.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSync.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMSync.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMSync.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSync.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMSync.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSync.h	2019-05-23 22:12:11.000000000 -0700
 @@ -0,0 +1,725 @@
 +/*
@@ -8033,8 +8033,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMSync.h /Applications/Xcod
 +#endif
 +
 +#endif // __CMSYNC__
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMTextMarkup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTextMarkup.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMTextMarkup.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMTextMarkup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTextMarkup.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMTextMarkup.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTextMarkup.h	2019-06-01 22:40:02.000000000 -0700
 @@ -0,0 +1,420 @@
 +/*
@@ -8457,8 +8457,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMTextMarkup.h /Application
 +#endif
 +
 +#endif // CMTEXTMARKUP_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTime.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMTime.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTime.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMTime.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTime.h	2019-06-01 13:40:10.000000000 -0700
 @@ -0,0 +1,633 @@
 +/*
@@ -9094,8 +9094,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMTime.h /Applications/Xcod
 +#endif
 +	
 +#endif // CMTIME_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMTimeRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTimeRange.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CMTimeRange.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CMTimeRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTimeRange.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CMTimeRange.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMTimeRange.h	2019-05-31 00:58:17.000000000 -0700
 @@ -0,0 +1,444 @@
 +/*
@@ -9542,8 +9542,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CMTimeRange.h /Applications
 +#endif
 +	
 +#endif // CMTIMERANGE_H
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CoreMedia.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.apinotes
---- /tmp/66002-6304CoreMedia.framework/Headers/CoreMedia.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CoreMedia.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.apinotes
+--- /tmp/77478-20930CoreMedia.framework/Headers/CoreMedia.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.apinotes	2019-05-24 21:04:50.000000000 -0700
 @@ -0,0 +1,1249 @@
 +---
@@ -10795,8 +10795,8 @@ diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CoreMedia.apinotes /Applica
 +    SwiftWrapper: none
 +  - Name: CMTimeCodeDescriptionFlavor
 +    SwiftWrapper: none
-diff -ruN /tmp/66002-6304CoreMedia.framework/Headers/CoreMedia.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.h
---- /tmp/66002-6304CoreMedia.framework/Headers/CoreMedia.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930CoreMedia.framework/Headers/CoreMedia.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.h
+--- /tmp/77478-20930CoreMedia.framework/Headers/CoreMedia.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CoreMedia.h	2019-05-31 00:59:53.000000000 -0700
 @@ -0,0 +1,31 @@
 +/* 

@@ -1,8 +1,8 @@
 #ModelIO.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/ModelIO.framework/Headers/MDLAnimatedValueTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLAnimatedValueTypes.h
---- /tmp/59329-18111/ModelIO.framework/Headers/MDLAnimatedValueTypes.h	2019-06-05 16:02:36.000000000 -0700
+diff -ruN /tmp/70810-24984/ModelIO.framework/Headers/MDLAnimatedValueTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLAnimatedValueTypes.h
+--- /tmp/70810-24984/ModelIO.framework/Headers/MDLAnimatedValueTypes.h	2019-06-05 16:45:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLAnimatedValueTypes.h	2019-06-01 13:40:10.000000000 -0700
 @@ -184,6 +184,25 @@
  @end
@@ -30,8 +30,8 @@ diff -ruN /tmp/59329-18111/ModelIO.framework/Headers/MDLAnimatedValueTypes.h /Ap
  API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0))
  MDL_EXPORT
  @interface MDLAnimatedMatrix4x4 : MDLAnimatedValue
-diff -ruN /tmp/59329-18111/ModelIO.framework/Headers/MDLTransformStack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLTransformStack.h
---- /tmp/59329-18111/ModelIO.framework/Headers/MDLTransformStack.h	2019-06-05 16:02:36.000000000 -0700
+diff -ruN /tmp/70810-24984/ModelIO.framework/Headers/MDLTransformStack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLTransformStack.h
+--- /tmp/70810-24984/ModelIO.framework/Headers/MDLTransformStack.h	2019-06-05 16:45:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLTransformStack.h	2019-06-01 22:38:14.000000000 -0700
 @@ -79,6 +79,13 @@
  @property (nonatomic, readonly) MDLAnimatedMatrix4x4* animatedValue;

@@ -1,8 +1,8 @@
 #QTKit.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/QTKit.framework/Headers/QTKitDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks//QTKit.framework/Headers/QTKitDefines.h
---- /tmp/59329-18111/QTKit.framework/Headers/QTKitDefines.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/QTKit.framework/Headers/QTKitDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks//QTKit.framework/Headers/QTKitDefines.h
+--- /tmp/70810-24984/QTKit.framework/Headers/QTKitDefines.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks//QTKit.framework/Headers/QTKitDefines.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,407 +0,0 @@
 -/*
@@ -412,8 +412,8 @@ diff -ruN /tmp/59329-18111/QTKit.framework/Headers/QTKitDefines.h /Applications/
 -};
 -
 -#endif	/* __LP64__ */
-diff -ruN /tmp/59329-18111/QTKit.framework/Headers/QTMovieModernizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks//QTKit.framework/Headers/QTMovieModernizer.h
---- /tmp/59329-18111/QTKit.framework/Headers/QTMovieModernizer.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/QTKit.framework/Headers/QTMovieModernizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks//QTKit.framework/Headers/QTMovieModernizer.h
+--- /tmp/70810-24984/QTKit.framework/Headers/QTMovieModernizer.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks//QTKit.framework/Headers/QTMovieModernizer.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,177 +0,0 @@
 -/*

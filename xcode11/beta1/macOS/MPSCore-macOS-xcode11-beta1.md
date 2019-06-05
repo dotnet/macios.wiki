@@ -1,8 +1,8 @@
 #MPSCore.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCommandBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCommandBuffer.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCommandBuffer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCommandBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCommandBuffer.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCommandBuffer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCommandBuffer.h	2019-06-01 13:49:33.000000000 -0700
 @@ -0,0 +1,242 @@
 +//
@@ -247,8 +247,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
 +#endif
 +
 +#endif /* MPSCommandBuffer_h */
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCore.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCore.h	2019-06-05 16:02:02.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCore.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCore.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCore.h	2019-05-18 18:15:01.000000000 -0700
 @@ -14,8 +14,10 @@
  #import <MPSCore/MPSCoreTypes.h>
@@ -261,8 +261,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
 +#import <MPSCore/MPSNDArray.h>
  
  #endif /* MPSCore_h */
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCoreTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCoreTypes.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCoreTypes.h	2019-06-05 16:02:02.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCoreTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCoreTypes.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCoreTypes.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSCoreTypes.h	2019-06-01 13:44:13.000000000 -0700
 @@ -31,6 +31,7 @@
  #if defined(DOXYGEN)
@@ -530,8 +530,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
      
  /*! @abstract   A way of extending a NSCoder to enable the setting of MTLDevice for unarchived objects
   *  @discussion When a object is initialized by a NSCoder, it calls -initWithCoder:, which is 
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSImage.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSImage.h	2019-06-05 16:02:02.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSImage.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSImage.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSImage.h	2019-06-01 13:49:33.000000000 -0700
 @@ -25,7 +25,7 @@
   *  @abstract   A MPSImageDescriptor object describes a attributes of MPSImage and is used to
@@ -857,8 +857,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
  
  /*! @abstract       Help MPS decide which allocations to make ahead of time
   *  @discussion     The texture cache that underlies the MPSTemporaryImage can automatically allocate new storage as
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernel.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernel.h	2019-06-05 16:02:02.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernel.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernel.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernel.h	2019-06-01 13:44:17.000000000 -0700
 @@ -11,6 +11,7 @@
  #define MPSKernel_h
@@ -886,8 +886,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
  
  
  @end
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernelTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernelTypes.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernelTypes.h	2019-06-05 16:02:02.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernelTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernelTypes.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernelTypes.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKernelTypes.h	2019-06-01 13:39:45.000000000 -0700
 @@ -9,27 +9,42 @@
  #ifndef MPSKernelTypes_h
@@ -1591,8 +1591,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
      return result;
  }
  
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKeyedUnarchiver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKeyedUnarchiver.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKeyedUnarchiver.h	2019-06-05 16:02:02.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKeyedUnarchiver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKeyedUnarchiver.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKeyedUnarchiver.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSKeyedUnarchiver.h	2019-06-01 22:41:23.000000000 -0700
 @@ -16,7 +16,7 @@
  
@@ -1658,8 +1658,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
  
  @end
      
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSMatrix.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSMatrix.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSMatrix.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSMatrix.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSMatrix.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSMatrix.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSMatrix.h	2019-06-01 13:49:33.000000000 -0700
 @@ -0,0 +1,653 @@
 +//
@@ -2315,8 +2315,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
 +
 +
 +#endif /* MPSMatrix_h */
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSNDArray.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSNDArray.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSNDArray.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSNDArray.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSNDArray.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSNDArray.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSNDArray.h	2019-06-01 13:49:33.000000000 -0700
 @@ -0,0 +1,468 @@
 +//
@@ -2787,8 +2787,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.
 +@end
 +
 +#endif /* MPSNDArray_h */
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSState.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSState.h	2019-06-05 16:02:02.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSState.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSState.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSCore.framework/Headers/MPSState.h	2019-06-01 22:41:23.000000000 -0700
 @@ -19,7 +19,7 @@
  @class MPSKernel;

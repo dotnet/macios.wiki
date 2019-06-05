@@ -1,8 +1,8 @@
 #IncomingCallNotifications.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICBase.h
---- /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICBase.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICBase.h
+--- /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICBase.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICBase.h	2019-06-01 13:41:42.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -25,8 +25,8 @@ diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICBase.h /
 +#define IC_CLASS_AVAILABLE(...) IC_EXTERN API_AVAILABLE(__VA_ARGS__)
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICHandle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICHandle.h
---- /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICHandle.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICHandle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICHandle.h
+--- /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICHandle.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICHandle.h	2019-06-01 13:41:43.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
@@ -60,8 +60,8 @@ diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICHandle.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotification.h
---- /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotification.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotification.h
+--- /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICNotification.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotification.h	2019-06-01 13:41:43.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -96,8 +96,8 @@ diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotifica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotificationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotificationManager.h
---- /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotificationManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICNotificationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotificationManager.h
+--- /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICNotificationManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotificationManager.h	2019-06-01 13:41:42.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
@@ -147,8 +147,8 @@ diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotifica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotificationManagerConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotificationManagerConfiguration.h
---- /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotificationManagerConfiguration.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICNotificationManagerConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotificationManagerConfiguration.h
+--- /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICNotificationManagerConfiguration.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICNotificationManagerConfiguration.h	2019-06-01 13:41:43.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -173,8 +173,8 @@ diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICNotifica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICTypes.h
---- /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICTypes.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICTypes.h
+--- /tmp/68177-12107IncomingCallNotifications.framework/Headers/ICTypes.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/ICTypes.h	2019-06-01 13:41:42.000000000 -0700
 @@ -0,0 +1,19 @@
 +//
@@ -196,8 +196,8 @@ diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/ICTypes.h 
 +} API_AVAILABLE(ios(13.0));
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169IncomingCallNotifications.framework/Headers/IncomingCallNotifications.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/IncomingCallNotifications.h
---- /tmp/56682-11169IncomingCallNotifications.framework/Headers/IncomingCallNotifications.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107IncomingCallNotifications.framework/Headers/IncomingCallNotifications.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/IncomingCallNotifications.h
+--- /tmp/68177-12107IncomingCallNotifications.framework/Headers/IncomingCallNotifications.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IncomingCallNotifications.framework/Headers/IncomingCallNotifications.h	2019-06-01 13:41:42.000000000 -0700
 @@ -0,0 +1,15 @@
 +//

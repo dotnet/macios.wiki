@@ -1,8 +1,8 @@
 #CoreAudioTypes.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169CoreAudioTypes.framework/Headers/AudioSessionTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/AudioSessionTypes.h
---- /tmp/56682-11169CoreAudioTypes.framework/Headers/AudioSessionTypes.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107CoreAudioTypes.framework/Headers/AudioSessionTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/AudioSessionTypes.h
+--- /tmp/68177-12107CoreAudioTypes.framework/Headers/AudioSessionTypes.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/AudioSessionTypes.h	2019-05-31 00:58:18.000000000 -0700
 @@ -0,0 +1,81 @@
 +/*!
@@ -86,8 +86,8 @@ diff -ruN /tmp/56682-11169CoreAudioTypes.framework/Headers/AudioSessionTypes.h /
 +};
 +
 +#endif // CoreAudioTypes_AudioSessionTypes_h
-diff -ruN /tmp/56682-11169CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h
---- /tmp/56682-11169CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h
+--- /tmp/68177-12107CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h	2019-06-01 22:41:26.000000000 -0700
 @@ -0,0 +1,1451 @@
 +/*!
@@ -1541,8 +1541,8 @@ diff -ruN /tmp/56682-11169CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h 
 +#pragma clang diagnostic pop
 +
 +#endif // CoreAudioTypes_CoreAudioBaseTypes_h
-diff -ruN /tmp/56682-11169CoreAudioTypes.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioTypes.h
---- /tmp/56682-11169CoreAudioTypes.framework/Headers/CoreAudioTypes.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107CoreAudioTypes.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioTypes.h
+--- /tmp/68177-12107CoreAudioTypes.framework/Headers/CoreAudioTypes.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioTypes.h	2019-06-01 13:42:41.000000000 -0700
 @@ -0,0 +1,9 @@
 +/*!

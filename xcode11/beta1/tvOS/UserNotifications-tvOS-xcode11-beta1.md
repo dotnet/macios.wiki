@@ -1,8 +1,8 @@
 #UserNotifications.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/NSString+UserNotifications.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/NSString+UserNotifications.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/NSString+UserNotifications.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/NSString+UserNotifications.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/NSString+UserNotifications.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/NSString+UserNotifications.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/NSString+UserNotifications.h	2019-06-01 22:38:16.000000000 -0700
 @@ -12,7 +12,7 @@
  @interface NSString (UNUserNotificationCenterSupport)
@@ -13,8 +13,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/NSString+UserNoti
  
  @end
  
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNError.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNError.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNError.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNError.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNError.h	2019-06-01 22:38:16.000000000 -0700
 @@ -7,7 +7,7 @@
  
@@ -31,8 +31,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNError.h /Applic
      UNErrorCodeNotificationInvalidNoContent,
 -} __IOS_AVAILABLE(10.0) __TVOS_AVAILABLE(10.0) __WATCHOS_AVAILABLE(3.0) __OSX_AVAILABLE(10.14);
 +} __API_AVAILABLE(macos(10.14), ios(10.0), watchos(3.0), tvos(10.0));
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotification.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotification.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotification.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotification.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotification.h	2019-06-01 22:38:16.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -43,8 +43,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotification.h 
  @interface UNNotification : NSObject <NSCopying, NSSecureCoding>
  
  // The date displayed on the notification.
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationAction.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationAction.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationAction.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationAction.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationAction.h	2019-06-01 22:38:16.000000000 -0700
 @@ -19,11 +19,11 @@
  
@@ -70,8 +70,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationAct
  @interface UNTextInputNotificationAction : UNNotificationAction
  
  // Use -[NSString localizedUserNotificationStringForKey:arguments:] to provide a string that will be localized at the time that the notification is presented.
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationAttachment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationAttachment.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationAttachment.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationAttachment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationAttachment.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationAttachment.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationAttachment.h	2019-06-01 22:38:16.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -104,8 +104,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationAtt
  
  NS_ASSUME_NONNULL_END
   
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationCategory.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationCategory.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationCategory.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationCategory.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationCategory.h	2019-06-01 22:40:03.000000000 -0700
 @@ -20,15 +20,19 @@
      UNNotificationCategoryOptionAllowInCarPlay __API_UNAVAILABLE(macos) = (1 << 1),
@@ -167,8 +167,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationCat
  
  - (instancetype)init NS_UNAVAILABLE;
  
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationContent.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationContent.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationContent.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationContent.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationContent.h	2019-06-01 22:38:16.000000000 -0700
 @@ -12,91 +12,97 @@
  
@@ -290,8 +290,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationCon
  
  @end
  
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationRequest.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationRequest.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationRequest.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationRequest.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationRequest.h	2019-06-01 22:38:16.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -314,8 +314,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationReq
  + (instancetype)requestWithIdentifier:(NSString *)identifier content:(UNNotificationContent *)content trigger:(nullable UNNotificationTrigger *)trigger;
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationResponse.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationResponse.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationResponse.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationResponse.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationResponse.h	2019-06-01 22:38:16.000000000 -0700
 @@ -11,10 +11,10 @@
  
@@ -340,8 +340,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationRes
  @interface UNTextInputNotificationResponse : UNNotificationResponse
  
  // The text entered or chosen by the user.
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationServiceExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationServiceExtension.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationServiceExtension.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationServiceExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationServiceExtension.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationServiceExtension.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationServiceExtension.h	2019-06-01 22:38:16.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -352,8 +352,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationSer
  @interface UNNotificationServiceExtension : NSObject
  
  // Call contentHandler with the modified notification content to deliver. If the handler is not called before the service's time expires then the unmodified notification will be delivered.
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationSettings.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationSettings.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationSettings.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationSettings.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationSettings.h	2019-06-01 22:38:16.000000000 -0700
 @@ -20,8 +20,8 @@
      UNAuthorizationStatusAuthorized,
@@ -437,8 +437,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationSet
  
  - (instancetype)init NS_UNAVAILABLE;
  
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationSound.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationSound.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationSound.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationSound.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationSound.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationSound.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationSound.h	2019-06-01 22:38:16.000000000 -0700
 @@ -11,26 +11,26 @@
  
@@ -474,8 +474,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationSou
  
  - (instancetype)init NS_UNAVAILABLE;
  
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationTrigger.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationTrigger.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationTrigger.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNNotificationTrigger.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationTrigger.h	2019-06-01 22:41:24.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -526,8 +526,8 @@ diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNNotificationTri
  
  @end
  
-diff -ruN /tmp/64254-22290/UserNotifications.framework/Headers/UNUserNotificationCenter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNUserNotificationCenter.h
---- /tmp/64254-22290/UserNotifications.framework/Headers/UNUserNotificationCenter.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/UserNotifications.framework/Headers/UNUserNotificationCenter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNUserNotificationCenter.h
+--- /tmp/75715-31464/UserNotifications.framework/Headers/UNUserNotificationCenter.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNUserNotificationCenter.h	2019-06-01 13:42:43.000000000 -0700
 @@ -24,16 +24,17 @@
      UNAuthorizationOptionSound   = (1 << 1),

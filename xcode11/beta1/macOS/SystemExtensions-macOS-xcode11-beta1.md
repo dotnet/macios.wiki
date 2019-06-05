@@ -1,8 +1,8 @@
 #SystemExtensions.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111SystemExtensions.framework/Headers/SystemExtensions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemExtensions.framework/Headers/SystemExtensions.h
---- /tmp/59329-18111SystemExtensions.framework/Headers/SystemExtensions.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984SystemExtensions.framework/Headers/SystemExtensions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemExtensions.framework/Headers/SystemExtensions.h
+--- /tmp/70810-24984SystemExtensions.framework/Headers/SystemExtensions.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemExtensions.framework/Headers/SystemExtensions.h	2019-05-27 12:29:11.000000000 -0700
 @@ -0,0 +1,220 @@
 +//  SystemExtensions.h

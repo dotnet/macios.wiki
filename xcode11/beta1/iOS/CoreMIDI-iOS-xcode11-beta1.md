@@ -1,8 +1,8 @@
 #CoreMIDI.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/CoreMIDI.framework/Headers/CoreMIDI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/CoreMIDI.h
---- /tmp/56682-11169/CoreMIDI.framework/Headers/CoreMIDI.h	2019-06-05 16:01:45.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreMIDI.framework/Headers/CoreMIDI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/CoreMIDI.h
+--- /tmp/68177-12107/CoreMIDI.framework/Headers/CoreMIDI.h	2019-06-05 16:45:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/CoreMIDI.h	2019-06-01 13:43:03.000000000 -0700
 @@ -3,7 +3,7 @@
   
@@ -13,8 +13,8 @@ diff -ruN /tmp/56682-11169/CoreMIDI.framework/Headers/CoreMIDI.h /Applications/X
   
   	Bugs?:  	For bug reports, consult the following page on
   				the World Wide Web:
-diff -ruN /tmp/56682-11169/CoreMIDI.framework/Headers/MIDINetworkSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDINetworkSession.h
---- /tmp/56682-11169/CoreMIDI.framework/Headers/MIDINetworkSession.h	2019-06-05 16:01:45.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreMIDI.framework/Headers/MIDINetworkSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDINetworkSession.h
+--- /tmp/68177-12107/CoreMIDI.framework/Headers/MIDINetworkSession.h	2019-06-05 16:45:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDINetworkSession.h	2019-05-18 17:28:39.000000000 -0700
 @@ -15,11 +15,11 @@
  #ifndef __MIDINetworkSession_h__
@@ -38,8 +38,8 @@ diff -ruN /tmp/56682-11169/CoreMIDI.framework/Headers/MIDINetworkSession.h /Appl
 +#endif // defined(__OBJC__)
  
  #endif /* __MIDINetworkSession_h__ */
-diff -ruN /tmp/56682-11169/CoreMIDI.framework/Headers/MIDIServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDIServices.h
---- /tmp/56682-11169/CoreMIDI.framework/Headers/MIDIServices.h	2019-06-05 16:01:45.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreMIDI.framework/Headers/MIDIServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDIServices.h
+--- /tmp/68177-12107/CoreMIDI.framework/Headers/MIDIServices.h	2019-06-05 16:45:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDIServices.h	2019-05-18 17:28:39.000000000 -0700
 @@ -603,7 +603,7 @@
  		A setup editor may allow the user to set the names of both driver-owned and external

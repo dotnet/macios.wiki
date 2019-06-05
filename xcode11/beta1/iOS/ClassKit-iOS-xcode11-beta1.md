@@ -1,8 +1,8 @@
 #ClassKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/ClassKit.framework/Headers/CLSDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSDefines.h
---- /tmp/56682-11169/ClassKit.framework/Headers/CLSDefines.h	2019-06-05 16:01:36.000000000 -0700
+diff -ruN /tmp/68177-12107/ClassKit.framework/Headers/CLSDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSDefines.h
+--- /tmp/68177-12107/ClassKit.framework/Headers/CLSDefines.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSDefines.h	2019-06-01 13:43:38.000000000 -0700
 @@ -37,6 +37,7 @@
   @constant  CLSErrorCodeLimits                       Limits exceeded.
@@ -12,8 +12,8 @@ diff -ruN /tmp/56682-11169/ClassKit.framework/Headers/CLSDefines.h /Applications
   */
  typedef NS_ERROR_ENUM(CLSErrorCodeDomain, CLSErrorCode) {
      CLSErrorCodeNone = 0,
-diff -ruN /tmp/56682-11169/ClassKit.framework/Headers/CLSObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSObject.h
---- /tmp/56682-11169/ClassKit.framework/Headers/CLSObject.h	2019-06-05 16:01:36.000000000 -0700
+diff -ruN /tmp/68177-12107/ClassKit.framework/Headers/CLSObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSObject.h
+--- /tmp/68177-12107/ClassKit.framework/Headers/CLSObject.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSObject.h	2019-06-01 13:43:38.000000000 -0700
 @@ -31,4 +31,5 @@
  

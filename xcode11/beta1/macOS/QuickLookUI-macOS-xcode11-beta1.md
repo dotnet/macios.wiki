@@ -1,8 +1,8 @@
 #QuickLookUI.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h
---- /tmp/59329-18111/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h	2019-06-05 16:02:01.000000000 -0700
+diff -ruN /tmp/70810-24984/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h
+--- /tmp/70810-24984/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h	2019-06-05 16:45:19.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h	2019-05-22 02:17:02.000000000 -0700
 @@ -1,6 +1,6 @@
  //

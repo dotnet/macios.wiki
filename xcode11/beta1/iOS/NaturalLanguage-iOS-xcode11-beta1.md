@@ -1,8 +1,8 @@
 #NaturalLanguage.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLEmbedding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NLEmbedding.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NLEmbedding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NLEmbedding.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h	2019-06-01 22:37:48.000000000 -0700
 @@ -0,0 +1,55 @@
 +/*    NLEmbedding.h
@@ -60,8 +60,8 @@ diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLEmbedding.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLGazetteer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NLGazetteer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NLGazetteer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NLGazetteer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h	2019-06-01 13:41:48.000000000 -0700
 @@ -0,0 +1,32 @@
 +/*    NLGazetteer.h
@@ -96,8 +96,8 @@ diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLGazetteer.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLLanguage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NLLanguage.h	2019-06-05 16:01:25.000000000 -0700
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NLLanguage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NLLanguage.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h	2019-05-23 14:59:23.000000000 -0700
 @@ -1,5 +1,5 @@
  /*    NLLanguage.h
@@ -106,8 +106,8 @@ diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLLanguage.h /Appli
  */
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h	2019-06-05 16:01:25.000000000 -0700
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h	2019-06-01 13:41:49.000000000 -0700
 @@ -1,5 +1,5 @@
  /*    NLLanguageRecognizer.h
@@ -116,8 +116,8 @@ diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLLanguageRecognize
  */
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NLModel.h	2019-06-05 16:01:25.000000000 -0700
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NLModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NLModel.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h	2019-06-01 13:41:48.000000000 -0700
 @@ -1,12 +1,11 @@
  /*    NLModel.h
@@ -134,8 +134,8 @@ diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLModel.h /Applicat
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTagScheme.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTagScheme.h	2019-06-05 16:01:25.000000000 -0700
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NLTagScheme.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NLTagScheme.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h	2019-05-23 14:59:23.000000000 -0700
 @@ -1,5 +1,5 @@
  /*    NLTagScheme.h
@@ -152,8 +152,8 @@ diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTagScheme.h /Appl
  
  /* An NLTag is a tag associated with a given tag scheme that can be returned by NLTagger. Each tag scheme has its own set of tags. For NLTagSchemeTokenType, NLTagSchemeLexicalClass, NLTagSchemeNameType, and NLTagSchemeNameTypeOrLexicalClass, tags will be taken from the lists below (clients may use == comparison). Tags for NLTagSchemeLemma are lemmas from the language. Tags for NLTagSchemeLanguage are standard language abbreviations. Tags for NLTagSchemeScript are standard script abbreviations
  */
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTagger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTagger.h	2019-06-05 16:01:25.000000000 -0700
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NLTagger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NLTagger.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h	2019-05-23 14:59:23.000000000 -0700
 @@ -1,9 +1,10 @@
  /*    NLTagger.h
@@ -194,8 +194,8 @@ diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTagger.h /Applica
  
  @end
  
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTokenizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTokenizer.h	2019-06-05 16:01:25.000000000 -0700
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NLTokenizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NLTokenizer.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h	2019-06-01 13:41:48.000000000 -0700
 @@ -1,5 +1,5 @@
  /*    NLTokenizer.h
@@ -204,8 +204,8 @@ diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NLTokenizer.h /Appl
  */
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/56682-11169/NaturalLanguage.framework/Headers/NaturalLanguage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h
---- /tmp/56682-11169/NaturalLanguage.framework/Headers/NaturalLanguage.h	2019-06-05 16:01:25.000000000 -0700
+diff -ruN /tmp/68177-12107/NaturalLanguage.framework/Headers/NaturalLanguage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h
+--- /tmp/68177-12107/NaturalLanguage.framework/Headers/NaturalLanguage.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h	2019-06-01 13:41:48.000000000 -0700
 @@ -1,8 +1,10 @@
  /*    NaturalLanguage.h

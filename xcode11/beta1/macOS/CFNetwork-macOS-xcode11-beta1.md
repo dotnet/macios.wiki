@@ -1,8 +1,8 @@
 #CFNetwork.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/CFNetwork.framework/Headers/CFHTTPStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFHTTPStream.h
---- /tmp/59329-18111/CFNetwork.framework/Headers/CFHTTPStream.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/CFNetwork.framework/Headers/CFHTTPStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFHTTPStream.h
+--- /tmp/70810-24984/CFNetwork.framework/Headers/CFHTTPStream.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFHTTPStream.h	2019-06-01 13:40:18.000000000 -0700
 @@ -292,29 +292,6 @@
  CFN_EXPORT CFReadStreamRef 
@@ -34,8 +34,8 @@ diff -ruN /tmp/59329-18111/CFNetwork.framework/Headers/CFHTTPStream.h /Applicati
  #if PRAGMA_ENUM_ALWAYSINT
  	#pragma enumsalwaysint reset
  #endif
-diff -ruN /tmp/59329-18111/CFNetwork.framework/Headers/CFNetServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFNetServices.h
---- /tmp/59329-18111/CFNetwork.framework/Headers/CFNetServices.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/CFNetwork.framework/Headers/CFNetServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFNetServices.h
+--- /tmp/70810-24984/CFNetwork.framework/Headers/CFNetServices.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFNetServices.h	2019-06-01 13:40:19.000000000 -0700
 @@ -1430,6 +1430,7 @@
  CFNetServiceRegister(CFNetServiceRef theService, CFStreamError * __nullable error) CF_DEPRECATED(10_2, 10_4, NA, NA);
@@ -118,8 +118,8 @@ diff -ruN /tmp/59329-18111/CFNetwork.framework/Headers/CFNetServices.h /Applicat
  #endif  /* defined(__MACH__) */
  
  
-diff -ruN /tmp/59329-18111/CFNetwork.framework/Headers/CFNetworkDefs.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFNetworkDefs.h
---- /tmp/59329-18111/CFNetwork.framework/Headers/CFNetworkDefs.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/CFNetwork.framework/Headers/CFNetworkDefs.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFNetworkDefs.h
+--- /tmp/70810-24984/CFNetwork.framework/Headers/CFNetworkDefs.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFNetworkDefs.h	2019-05-18 18:23:48.000000000 -0700
 @@ -18,6 +18,7 @@
  
@@ -129,8 +129,8 @@ diff -ruN /tmp/59329-18111/CFNetwork.framework/Headers/CFNetworkDefs.h /Applicat
  
  /* Standard incantation for exporting/importing DLL symbols */
  #if defined(__WIN32__)
-diff -ruN /tmp/59329-18111/CFNetwork.framework/Headers/CFSocketStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFSocketStream.h
---- /tmp/59329-18111/CFNetwork.framework/Headers/CFSocketStream.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/CFNetwork.framework/Headers/CFSocketStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFSocketStream.h
+--- /tmp/70810-24984/CFNetwork.framework/Headers/CFSocketStream.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CFNetwork.framework/Headers/CFSocketStream.h	2019-06-01 22:40:08.000000000 -0700
 @@ -175,6 +175,8 @@
  CFN_EXPORT const CFStringRef kCFStreamNetworkServiceTypeBackground CF_AVAILABLE(10_7, 5_0);   // background

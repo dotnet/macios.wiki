@@ -1,8 +1,8 @@
 #HomeKit.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessControl.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMAccessControl.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMAccessControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessControl.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMAccessControl.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessControl.h	2019-06-01 22:38:50.000000000 -0700
 @@ -13,7 +13,7 @@
  /*!
@@ -13,8 +13,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessControl.h /Applicat
  @interface HMAccessControl : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessory.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMAccessory.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMAccessory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessory.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMAccessory.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessory.h	2019-06-01 13:40:57.000000000 -0700
 @@ -25,7 +25,7 @@
   *             one relationship between a physical accessory and an object of this
@@ -34,8 +34,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessory.h /Applications
  @protocol HMAccessoryDelegate <NSObject>
  
  @optional
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryBrowser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryBrowser.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryBrowser.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMAccessoryBrowser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryBrowser.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMAccessoryBrowser.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryBrowser.h	2019-06-01 22:38:51.000000000 -0700
 @@ -19,7 +19,7 @@
   * @brief This class is used to discover new accessories in the home
@@ -55,8 +55,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryBrowser.h /Appli
  @protocol HMAccessoryBrowserDelegate <NSObject>
  
  @optional
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryCategory.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryCategory.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMAccessoryCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryCategory.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMAccessoryCategory.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryCategory.h	2019-06-01 22:38:51.000000000 -0700
 @@ -6,15 +6,15 @@
  //
@@ -76,8 +76,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryCategory.h /Appl
  @interface HMAccessoryCategory : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryProfile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryProfile.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryProfile.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMAccessoryProfile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryProfile.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMAccessoryProfile.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryProfile.h	2019-06-01 22:38:50.000000000 -0700
 @@ -16,7 +16,7 @@
  /*!
@@ -88,8 +88,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessoryProfile.h /Appli
  @interface HMAccessoryProfile : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessorySetupPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessorySetupPayload.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMAccessorySetupPayload.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMAccessorySetupPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessorySetupPayload.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMAccessorySetupPayload.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessorySetupPayload.h	2019-06-01 22:38:50.000000000 -0700
 @@ -8,10 +8,10 @@
  #import <Foundation/Foundation.h>
@@ -112,8 +112,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAccessorySetupPayload.h /
 +- (nullable instancetype)initWithURL:(nullable NSURL *)setupPayloadURL;
  
  @end
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAction.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMAction.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAction.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMAction.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAction.h	2019-06-01 22:38:50.000000000 -0700
 @@ -11,7 +11,7 @@
  /*!
@@ -124,8 +124,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMAction.h /Applications/Xc
  @interface HMAction : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMActionSet.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMActionSet.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMActionSet.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMActionSet.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMActionSet.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMActionSet.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMActionSet.h	2019-06-01 22:40:49.000000000 -0700
 @@ -17,7 +17,7 @@
   * @brief This class represents a collection of action objects that can be executed. 
@@ -190,8 +190,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMActionSet.h /Applications
 +HM_EXTERN HMActionSetType const HMActionSetTypeShortcutsOwned API_DEPRECATED_WITH_REPLACEMENT("HMActionSetTypeTriggerOwned", macos(10.15, 10.15), ios(13.0, 13.0), watchos(6.0, 6.0), tvos(13.0, 13.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCalendarEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCalendarEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCalendarEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCalendarEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCalendarEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCalendarEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCalendarEvent.h	2019-06-01 22:38:50.000000000 -0700
 @@ -4,15 +4,15 @@
  //  Copyright (c) 2017 Apple Inc. All rights reserved.
@@ -220,8 +220,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCalendarEvent.h /Applicat
  @interface HMMutableCalendarEvent : HMCalendarEvent
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraAudioControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraAudioControl.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraAudioControl.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraAudioControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraAudioControl.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraAudioControl.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraAudioControl.h	2019-06-01 22:38:51.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -232,8 +232,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraAudioControl.h /App
  @interface HMCameraAudioControl : HMCameraControl
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraControl.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraControl.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraControl.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraControl.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraControl.h	2019-06-01 22:38:51.000000000 -0700
 @@ -13,7 +13,7 @@
  /*!
@@ -244,8 +244,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraControl.h /Applicat
  @interface HMCameraControl : NSObject
  
  @end
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraProfile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraProfile.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraProfile.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraProfile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraProfile.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraProfile.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraProfile.h	2019-06-01 22:38:51.000000000 -0700
 @@ -22,7 +22,7 @@
   *
@@ -256,8 +256,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraProfile.h /Applicat
  @interface HMCameraProfile : HMAccessoryProfile
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSettingsControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSettingsControl.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSettingsControl.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraSettingsControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSettingsControl.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraSettingsControl.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSettingsControl.h	2019-06-01 22:38:50.000000000 -0700
 @@ -15,7 +15,7 @@
  /*!
@@ -268,8 +268,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSettingsControl.h /
  @interface HMCameraSettingsControl : HMCameraControl
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSnapshot.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSnapshot.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSnapshot.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraSnapshot.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSnapshot.h	2019-06-01 22:38:50.000000000 -0700
 @@ -14,7 +14,7 @@
  /*!
@@ -280,8 +280,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSnapshot.h /Applica
  @interface HMCameraSnapshot : HMCameraSource
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSnapshotControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSnapshotControl.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSnapshotControl.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraSnapshotControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSnapshotControl.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraSnapshotControl.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSnapshotControl.h	2019-06-01 22:38:50.000000000 -0700
 @@ -17,7 +17,7 @@
  /*!
@@ -310,8 +310,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSnapshotControl.h /
   */
  - (void)cameraSnapshotControlDidUpdateMostRecentSnapshot:(HMCameraSnapshotControl *)cameraSnapshotControl;
  
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSource.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSource.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSource.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraSource.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraSource.h	2019-06-01 22:38:50.000000000 -0700
 @@ -13,7 +13,7 @@
  /*!
@@ -322,8 +322,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraSource.h /Applicati
  @interface HMCameraSource : NSObject
  
  @end
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraStream.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraStream.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraStream.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraStream.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraStream.h	2019-06-01 22:38:50.000000000 -0700
 @@ -15,7 +15,7 @@
  /*!
@@ -334,8 +334,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraStream.h /Applicati
  @interface HMCameraStream : HMCameraSource
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraStreamControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraStreamControl.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraStreamControl.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraStreamControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraStreamControl.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraStreamControl.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraStreamControl.h	2019-06-01 22:38:50.000000000 -0700
 @@ -5,9 +5,9 @@
  //  Copyright © 2016 Apple Inc. All rights reserved.
@@ -357,8 +357,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraStreamControl.h /Ap
  @interface HMCameraStreamControl : HMCameraControl
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraView.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCameraView.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCameraView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraView.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCameraView.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraView.h	2019-06-01 22:38:50.000000000 -0700
 @@ -20,7 +20,7 @@
   * @abstract This view can render a camera source.
@@ -369,8 +369,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCameraView.h /Application
  @interface HMCameraView : UIView
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristic.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristic.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristic.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristic.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristic.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristic.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristic.h	2019-06-01 22:38:50.000000000 -0700
 @@ -6,8 +6,8 @@
  //
@@ -391,8 +391,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristic.h /Applica
  @interface HMCharacteristic : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristicEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristicEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicEvent.h	2019-06-01 22:38:50.000000000 -0700
 @@ -17,7 +17,7 @@
   * @brief This class represents an event that is evaluated based on the value of a characteristic
@@ -412,8 +412,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicEvent.h /Ap
  @interface HMMutableCharacteristicEvent<TriggerValueType : id<NSCopying>> : HMCharacteristicEvent
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicMetadata.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicMetadata.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristicMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicMetadata.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristicMetadata.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicMetadata.h	2019-06-01 22:40:47.000000000 -0700
 @@ -15,7 +15,7 @@
   *		  further information about a characteristic’s value, which can be used
@@ -424,8 +424,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicMetadata.h 
  @interface HMCharacteristicMetadata : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicThresholdRangeEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicThresholdRangeEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicThresholdRangeEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristicThresholdRangeEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicThresholdRangeEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristicThresholdRangeEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicThresholdRangeEvent.h	2019-06-01 22:38:50.000000000 -0700
 @@ -18,7 +18,7 @@
   * @brief This class represents an event when a characteristic's value falls within the specified 
@@ -454,8 +454,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicThresholdRa
  @interface HMMutableCharacteristicThresholdRangeEvent : HMCharacteristicThresholdRangeEvent
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicWriteAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicWriteAction.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicWriteAction.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristicWriteAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicWriteAction.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMCharacteristicWriteAction.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCharacteristicWriteAction.h	2019-06-01 22:38:51.000000000 -0700
 @@ -6,8 +6,8 @@
  //
@@ -486,16 +486,16 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMCharacteristicWriteAction
  
  /*!
   * @brief The characteristic associated with the action.
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMDefines.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMDefines.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMDefines.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMDefines.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMDefines.h	2019-06-01 22:38:51.000000000 -0700
 @@ -13,3 +13,4 @@
  #endif
  #endif
  
 +typedef void (^HMErrorBlock)(NSError * _Nullable error);
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMDurationEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMDurationEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMDurationEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMDurationEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMDurationEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMDurationEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMDurationEvent.h	2019-06-01 22:38:50.000000000 -0700
 @@ -12,7 +12,7 @@
  /*!
@@ -515,8 +515,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMDurationEvent.h /Applicat
  @interface HMMutableDurationEvent : HMDurationEvent
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMError.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMError.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMError.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMError.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMError.h	2019-05-31 01:00:19.000000000 -0700
 @@ -113,6 +113,8 @@
      HMErrorCodeIncompatibleAccessory                   API_AVAILABLE(ios(11.3)) = 93,
@@ -527,8 +527,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMError.h /Applications/Xco
  } API_AVAILABLE(ios(8.0), watchos(2.0), tvos(10.0)) API_UNAVAILABLE(macos);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMEvent.h	2019-06-01 22:38:50.000000000 -0700
 @@ -15,7 +15,7 @@
  /*!
@@ -539,8 +539,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMEvent.h /Applications/Xco
  @interface HMEvent : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMEventTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMEventTrigger.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMEventTrigger.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMEventTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMEventTrigger.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMEventTrigger.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMEventTrigger.h	2019-06-01 13:40:57.000000000 -0700
 @@ -7,9 +7,9 @@
  
@@ -593,8 +593,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMEventTrigger.h /Applicati
   *
   * @return Predicate object representing a condition to evaluate before executing the action set.
   */
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMHome.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHome.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMHome.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMHome.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHome.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMHome.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHome.h	2019-06-01 22:40:47.000000000 -0700
 @@ -46,7 +46,7 @@
   *             all the rooms, zones, service groups, users, triggers, and action sets in
@@ -613,8 +613,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMHome.h /Applications/Xcod
   *
   * @param completion Block that is invoked once the request is processed.
   *                   Accessories provides the list of added accessories.
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMHomeAccessControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHomeAccessControl.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMHomeAccessControl.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMHomeAccessControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHomeAccessControl.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMHomeAccessControl.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHomeAccessControl.h	2019-06-01 22:38:51.000000000 -0700
 @@ -13,7 +13,7 @@
  /*!
@@ -625,8 +625,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMHomeAccessControl.h /Appl
  @interface HMHomeAccessControl : HMAccessControl
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMHomeManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHomeManager.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMHomeManager.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMHomeManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHomeManager.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMHomeManager.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMHomeManager.h	2019-06-01 22:40:49.000000000 -0700
 @@ -10,6 +10,7 @@
  
@@ -645,8 +645,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMHomeManager.h /Applicatio
  @interface HMHomeManager : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMLocationEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMLocationEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMLocationEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMLocationEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMLocationEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMLocationEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMLocationEvent.h	2019-06-01 22:38:51.000000000 -0700
 @@ -17,7 +17,7 @@
   * @brief This class represents an event that is evaluated based on entry to and/or
@@ -666,8 +666,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMLocationEvent.h /Applicat
  @interface HMMutableLocationEvent : HMLocationEvent
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMNumberRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMNumberRange.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMNumberRange.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMNumberRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMNumberRange.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMNumberRange.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMNumberRange.h	2019-06-01 22:38:51.000000000 -0700
 @@ -14,7 +14,7 @@
   * @brief This class describes a range of numbers: [min, max]
@@ -678,8 +678,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMNumberRange.h /Applicatio
  @interface HMNumberRange : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMPresenceEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMPresenceEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMPresenceEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMPresenceEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMPresenceEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMPresenceEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMPresenceEvent.h	2019-06-01 22:38:50.000000000 -0700
 @@ -13,7 +13,7 @@
  /*!
@@ -699,8 +699,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMPresenceEvent.h /Applicat
  @interface HMMutablePresenceEvent : HMPresenceEvent
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMRoom.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMRoom.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMRoom.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMRoom.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMRoom.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMRoom.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMRoom.h	2019-06-01 22:38:51.000000000 -0700
 @@ -15,7 +15,7 @@
  /*!
@@ -711,8 +711,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMRoom.h /Applications/Xcod
  @interface HMRoom : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMService.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMService.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMService.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMService.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMService.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMService.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMService.h	2019-06-01 22:40:49.000000000 -0700
 @@ -6,7 +6,6 @@
  //
@@ -731,8 +731,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMService.h /Applications/X
  @interface HMService : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMServiceGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMServiceGroup.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMServiceGroup.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMServiceGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMServiceGroup.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMServiceGroup.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMServiceGroup.h	2019-06-01 22:38:50.000000000 -0700
 @@ -19,7 +19,7 @@
   *             This allows for association of a set of accessory services into a group.
@@ -743,8 +743,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMServiceGroup.h /Applicati
  @interface HMServiceGroup : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMSignificantTimeEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMSignificantTimeEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMSignificantTimeEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMSignificantTimeEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMSignificantTimeEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMSignificantTimeEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMSignificantTimeEvent.h	2019-06-01 22:38:51.000000000 -0700
 @@ -4,16 +4,15 @@
  //  Copyright (c) 2017 Apple Inc. All rights reserved.
@@ -792,8 +792,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMSignificantTimeEvent.h /A
   *               properties of the NSDateComponents must be negative value. e.g. To specify 30 mins before sunset, the
   *               'minute' property must be set to -30.
   */
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMTimeEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTimeEvent.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMTimeEvent.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMTimeEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTimeEvent.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMTimeEvent.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTimeEvent.h	2019-06-01 22:38:51.000000000 -0700
 @@ -6,7 +6,6 @@
  //
@@ -812,8 +812,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMTimeEvent.h /Applications
  @interface HMTimeEvent : HMEvent
  
  @end
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMTimerTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTimerTrigger.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMTimerTrigger.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMTimerTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTimerTrigger.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMTimerTrigger.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTimerTrigger.h	2019-05-31 00:58:45.000000000 -0700
 @@ -6,7 +6,6 @@
  //
@@ -832,8 +832,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMTimerTrigger.h /Applicati
  @interface HMTimerTrigger : HMTrigger
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTrigger.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMTrigger.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMTrigger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTrigger.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMTrigger.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMTrigger.h	2019-06-01 22:38:50.000000000 -0700
 @@ -18,7 +18,7 @@
   * @discussion This class describes a trigger which is an event that can
@@ -844,8 +844,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMTrigger.h /Applications/X
  @interface HMTrigger : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMUser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMUser.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMUser.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMUser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMUser.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMUser.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMUser.h	2019-06-01 22:38:50.000000000 -0700
 @@ -15,7 +15,7 @@
  /*!
@@ -856,8 +856,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMUser.h /Applications/Xcod
  @interface HMUser : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMZone.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMZone.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HMZone.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HMZone.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMZone.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HMZone.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMZone.h	2019-06-01 22:38:51.000000000 -0700
 @@ -20,7 +20,7 @@
   *             Eg. "Living Room" and "Kitchen" rooms can be grouped together
@@ -868,8 +868,8 @@ diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HMZone.h /Applications/Xcod
  @interface HMZone : NSObject
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/HomeKit.framework/Headers/HomeKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HomeKit.h
---- /tmp/64254-22290/HomeKit.framework/Headers/HomeKit.h	2019-06-05 16:03:00.000000000 -0700
+diff -ruN /tmp/75715-31464/HomeKit.framework/Headers/HomeKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HomeKit.h
+--- /tmp/75715-31464/HomeKit.framework/Headers/HomeKit.h	2019-06-05 16:46:07.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HomeKit.h	2019-06-01 22:38:50.000000000 -0700
 @@ -24,6 +24,7 @@
  #import <HomeKit/HMUser.h>

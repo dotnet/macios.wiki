@@ -1,8 +1,8 @@
 #CoreWLAN.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CWConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWConfiguration.h
---- /tmp/59329-18111/CoreWLAN.framework/Headers/CWConfiguration.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreWLAN.framework/Headers/CWConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWConfiguration.h
+--- /tmp/70810-24984/CoreWLAN.framework/Headers/CWConfiguration.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWConfiguration.h	2019-05-23 22:04:04.000000000 -0700
 @@ -27,8 +27,6 @@
      @private
@@ -13,8 +13,8 @@ diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CWConfiguration.h /Applica
  	
          NSOrderedSet<CWNetworkProfile *>    *_networkProfiles;
      
-diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CWInterface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWInterface.h
---- /tmp/59329-18111/CoreWLAN.framework/Headers/CWInterface.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreWLAN.framework/Headers/CWInterface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWInterface.h
+--- /tmp/70810-24984/CoreWLAN.framework/Headers/CWInterface.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWInterface.h	2019-05-23 22:04:04.000000000 -0700
 @@ -8,6 +8,7 @@
  
@@ -24,8 +24,8 @@ diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CWInterface.h /Application
  
  @class CWNetwork;
  
-diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CWNetwork.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetwork.h
---- /tmp/59329-18111/CoreWLAN.framework/Headers/CWNetwork.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreWLAN.framework/Headers/CWNetwork.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetwork.h
+--- /tmp/70810-24984/CoreWLAN.framework/Headers/CWNetwork.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetwork.h	2019-05-23 22:04:04.000000000 -0700
 @@ -66,7 +66,7 @@
   * @abstract 
@@ -36,8 +36,8 @@ diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CWNetwork.h /Applications/
  
  /*!
   * @property
-diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CWNetworkProfile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetworkProfile.h
---- /tmp/59329-18111/CoreWLAN.framework/Headers/CWNetworkProfile.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreWLAN.framework/Headers/CWNetworkProfile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetworkProfile.h
+--- /tmp/70810-24984/CoreWLAN.framework/Headers/CWNetworkProfile.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CWNetworkProfile.h	2019-05-23 22:04:04.000000000 -0700
 @@ -19,6 +19,8 @@
  NS_CLASS_AVAILABLE_MAC(10_7)
@@ -90,8 +90,8 @@ diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CWNetworkProfile.h /Applic
  
  /*!
   * @property
-diff -ruN /tmp/59329-18111/CoreWLAN.framework/Headers/CoreWLANTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CoreWLANTypes.h
---- /tmp/59329-18111/CoreWLAN.framework/Headers/CoreWLANTypes.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreWLAN.framework/Headers/CoreWLANTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CoreWLANTypes.h
+--- /tmp/70810-24984/CoreWLAN.framework/Headers/CoreWLANTypes.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CoreWLANTypes.h	2019-05-23 22:04:04.000000000 -0700
 @@ -242,6 +242,15 @@
   * @constant kCWSecurityWPA2Enterprise

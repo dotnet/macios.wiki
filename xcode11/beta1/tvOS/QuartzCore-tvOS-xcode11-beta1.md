@@ -1,8 +1,8 @@
 #QuartzCore.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAAnimation.h	2019-06-05 16:02:56.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAAnimation.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h	2019-06-01 22:38:00.000000000 -0700
 @@ -11,10 +11,10 @@
  
@@ -19,8 +19,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAAnimation.h /Applicati
  
  /** The base animation class. **/
  
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CABase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CABase.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CABase.h	2019-06-05 16:02:56.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CABase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CABase.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CABase.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CABase.h	2019-06-01 22:37:59.000000000 -0700
 @@ -86,9 +86,11 @@
  #endif
@@ -34,8 +34,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CABase.h /Applications/X
  #  define CA_TESTABLE CA_HIDDEN
  #  define CA_TESTABLE_CLASS CA_HIDDEN
  #endif
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CADisplayLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CADisplayLink.h	2019-06-05 16:02:55.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CADisplayLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CADisplayLink.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h	2019-06-01 22:38:00.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -55,8 +55,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CADisplayLink.h /Applica
  
  /* When true the object is prevented from firing. Initial state is
   * false. */
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAEmitterLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterLayer.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAEmitterLayer.h	2019-06-05 16:02:55.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAEmitterLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterLayer.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAEmitterLayer.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterLayer.h	2019-05-24 20:27:14.000000000 -0700
 @@ -16,9 +16,9 @@
  
@@ -71,8 +71,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAEmitterLayer.h /Applic
  
  @class CAEmitterCell;
  
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAGradientLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAGradientLayer.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAGradientLayer.h	2019-06-05 16:02:56.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAGradientLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAGradientLayer.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAGradientLayer.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAGradientLayer.h	2019-06-01 22:37:59.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -83,8 +83,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAGradientLayer.h /Appli
  
  API_AVAILABLE(macos(10.6), ios(3.0), watchos(2.0), tvos(9.0))
  @interface CAGradientLayer : CALayer
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CALayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CALayer.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CALayer.h	2019-06-05 16:02:55.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CALayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CALayer.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CALayer.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CALayer.h	2019-06-01 13:39:49.000000000 -0700
 @@ -15,9 +15,10 @@
  
@@ -133,8 +133,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CALayer.h /Applications/
  /** Layer event names. **/
  
  CA_EXTERN NSString * const kCAOnOrderIn
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAMediaTiming.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTiming.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAMediaTiming.h	2019-06-05 16:02:55.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAMediaTiming.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTiming.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAMediaTiming.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTiming.h	2019-06-01 22:38:00.000000000 -0700
 @@ -27,7 +27,7 @@
  
@@ -145,8 +145,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAMediaTiming.h /Applica
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAMediaTimingFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTimingFunction.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAMediaTimingFunction.h	2019-06-05 16:02:55.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAMediaTimingFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTimingFunction.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAMediaTimingFunction.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTimingFunction.h	2019-06-01 22:38:00.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -157,8 +157,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAMediaTimingFunction.h 
  
  /* Represents one segment of a function describing a timing curve. The
   * function maps an input time normalized to the range [0,1] to an
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAMetalLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-05 16:02:56.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAMetalLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-01 22:38:00.000000000 -0700
 @@ -29,7 +29,7 @@
  /* This is an object that conforms to the MTLTexture protocol and will
@@ -245,8 +245,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAMetalLayer.h /Applicat
  
  @end
  
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAScrollLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAScrollLayer.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAScrollLayer.h	2019-06-05 16:02:55.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAScrollLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAScrollLayer.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAScrollLayer.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAScrollLayer.h	2019-06-01 22:38:00.000000000 -0700
 @@ -7,7 +7,7 @@
  
@@ -257,8 +257,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAScrollLayer.h /Applica
  
  API_AVAILABLE(macos(10.5), ios(2.0), watchos(2.0), tvos(9.0))
  @interface CAScrollLayer : CALayer
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAShapeLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAShapeLayer.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAShapeLayer.h	2019-06-05 16:02:55.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAShapeLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAShapeLayer.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAShapeLayer.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAShapeLayer.h	2019-06-01 13:39:50.000000000 -0700
 @@ -7,9 +7,9 @@
  
@@ -273,8 +273,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAShapeLayer.h /Applicat
  
  /* The shape layer draws a cubic Bezier spline in its coordinate space.
   *
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CATextLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CATextLayer.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CATextLayer.h	2019-06-05 16:02:55.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CATextLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CATextLayer.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CATextLayer.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CATextLayer.h	2019-06-01 22:38:00.000000000 -0700
 @@ -11,8 +11,8 @@
  
@@ -301,8 +301,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CATextLayer.h /Applicati
  
  @property(nullable) CFTypeRef font;
  
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAValueFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAValueFunction.h
---- /tmp/64254-22290/QuartzCore.framework/Headers/CAValueFunction.h	2019-06-05 16:02:56.000000000 -0700
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/CAValueFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAValueFunction.h
+--- /tmp/75715-31464/QuartzCore.framework/Headers/CAValueFunction.h	2019-06-05 16:46:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAValueFunction.h	2019-06-01 22:37:59.000000000 -0700
 @@ -6,7 +6,7 @@
  #import <QuartzCore/CABase.h>
@@ -313,8 +313,8 @@ diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/CAValueFunction.h /Appli
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/64254-22290/QuartzCore.framework/Headers/QuartzCore.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes
---- /tmp/64254-22290/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-03-01 17:20:03.000000000 -0800
+diff -ruN /tmp/75715-31464/QuartzCore.framework/Headers/QuartzCore.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes
+--- /tmp/75715-31464/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-03-01 17:20:03.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-05-24 20:20:06.000000000 -0700
 @@ -281,3 +281,9 @@
    SwiftName: round

@@ -1,8 +1,8 @@
 #AVFAudio.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioBuffer.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioBuffer.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioBuffer.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioBuffer.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioBuffer.h	2019-05-31 01:00:00.000000000 -0700
 @@ -189,8 +189,8 @@
  /*!	@property packetCount
@@ -15,8 +15,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  */
  @property (nonatomic) AVAudioPacketCount packetCount;
  
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h	2019-05-31 00:58:28.000000000 -0700
 @@ -154,7 +154,6 @@
  	@class AVAudioConverter
@@ -26,8 +26,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  */
  OS_EXPORT API_AVAILABLE(macos(10.11), ios(9.0), watchos(2.0), tvos(9.0))
  @interface AVAudioConverter : NSObject {
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEngine.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEngine.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEngine.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEngine.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEngine.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEngine.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEngine.h	2019-06-01 22:40:15.000000000 -0700
 @@ -493,6 +493,12 @@
  */
@@ -51,8 +51,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  		The format of the output PCM audio data from the engine
  	@param maximumFrameCount
  		The maximum number of PCM sample frames the engine will be asked to produce in any single
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEnvironmentNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEnvironmentNode.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEnvironmentNode.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEnvironmentNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEnvironmentNode.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEnvironmentNode.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioEnvironmentNode.h	2019-05-22 21:37:49.000000000 -0700
 @@ -154,6 +154,37 @@
  @end
@@ -140,8 +140,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  /*! @property outputVolume
  	@abstract The mixer's output volume.
  	@discussion
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioIONode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioIONode.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioIONode.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioIONode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioIONode.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioIONode.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioIONode.h	2019-06-01 13:42:54.000000000 -0700
 @@ -77,6 +77,35 @@
  @property (nonatomic, readonly, nullable) AudioUnit audioUnit;
@@ -212,8 +212,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  @end
  
  /*! @class AVAudioOutputNode
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioMixing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioMixing.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioMixing.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioMixing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioMixing.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioMixing.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioMixing.h	2019-05-31 00:58:28.000000000 -0700
 @@ -107,8 +107,9 @@
          AVAudio3DMixingRenderingAlgorithmEqualPowerPanning is the simplest panning algorithm and also 
@@ -342,8 +342,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  /*! @property rate
      @abstract Changes the playback rate of the input signal
      @discussion
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioNode.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioNode.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioNode.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioNode.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioNode.h	2019-05-31 00:58:28.000000000 -0700
 @@ -120,8 +120,6 @@
  	@abstract Destroy a tap.
@@ -354,8 +354,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  */
  - (void)removeTapOnBus:(AVAudioNodeBus)bus;
  
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayer.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayer.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayer.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayer.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayer.h	2019-06-01 22:40:16.000000000 -0700
 @@ -10,19 +10,14 @@
  #import <AVFoundation/AVAudioFormat.h>
@@ -400,8 +400,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  
  @end
  
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayerNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayerNode.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayerNode.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayerNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayerNode.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayerNode.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioPlayerNode.h	2019-06-01 22:38:26.000000000 -0700
 @@ -297,7 +297,6 @@
  	@abstract Prepares previously scheduled file regions or buffers for playback.
@@ -411,8 +411,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  */		
  - (void)prepareWithFrameCount:(AVAudioFrameCount)frameCount;
  
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioRecorder.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioRecorder.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioRecorder.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioRecorder.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioRecorder.h	2019-06-01 22:40:15.000000000 -0700
 @@ -10,10 +10,7 @@
  #import <AVFoundation/AVAudioFormat.h>
@@ -464,8 +464,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  @protocol AVAudioRecorderDelegate <NSObject>
  @optional 
  
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSequencer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSequencer.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSequencer.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSequencer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSequencer.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSequencer.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSequencer.h	2019-05-31 00:58:28.000000000 -0700
 @@ -5,8 +5,6 @@
  	Copyright (c) 2015 Apple Inc. All Rights Reserved.
@@ -513,8 +513,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  NS_ASSUME_NONNULL_END
 -
 -#endif // !TARGET_OS_BRIDGE
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSession.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSession.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSession.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSession.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSession.h	2019-06-01 22:41:24.000000000 -0700
 @@ -13,6 +13,7 @@
  #import <Foundation/NSDate.h> /* for NSTimeInterval */
@@ -746,8 +746,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  NS_ASSUME_NONNULL_END
  
  #elif defined(__OBJC__) && TARGET_OS_OSX
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSinkNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSinkNode.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSinkNode.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSinkNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSinkNode.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSinkNode.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSinkNode.h	2019-05-31 01:00:01.000000000 -0700
 @@ -0,0 +1,73 @@
 +//
@@ -823,8 +823,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
 +NS_ASSUME_NONNULL_END
 +
 +#endif
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSourceNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSourceNode.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSourceNode.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSourceNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSourceNode.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSourceNode.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioSourceNode.h	2019-06-01 13:40:24.000000000 -0700
 @@ -0,0 +1,95 @@
 +//
@@ -922,8 +922,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
 +NS_ASSUME_NONNULL_END
 +
 +#endif
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioTypes.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioTypes.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioTypes.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioTypes.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioTypes.h	2019-06-01 22:38:27.000000000 -0700
 @@ -60,7 +60,7 @@
  /*!	@typedef AVAudioNodeBus
@@ -974,8 +974,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  */
  NS_INLINE AVAudio3DAngularOrientation AVAudioMake3DAngularOrientation(float yaw, float pitch, float roll) {
      AVAudio3DAngularOrientation o;
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnit.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnit.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnit.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnit.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnit.h	2019-05-22 21:37:49.000000000 -0700
 @@ -54,6 +54,7 @@
      @param url
@@ -985,8 +985,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
      @discussion
          If the .aupreset file cannot be successfully loaded, an error is returned.
  */
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitComponent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitComponent.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitComponent.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitComponent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitComponent.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitComponent.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitComponent.h	2019-05-31 00:58:29.000000000 -0700
 @@ -5,8 +5,6 @@
   Copyright (c) 2014-2015 Apple Inc. All Rights Reserved.
@@ -1003,8 +1003,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  NS_ASSUME_NONNULL_END
 -
 -#endif // !TARGET_OS_BRIDGE
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitEffect.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitEffect.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitEffect.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitEffect.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitEffect.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitEffect.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitEffect.h	2019-05-31 01:00:01.000000000 -0700
 @@ -29,7 +29,7 @@
      @abstract Create an AVAudioUnitEffect object.
@@ -1015,8 +1015,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
      @discussion
      The componentType must be one of these types
      kAudioUnitType_Effect
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitGenerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitGenerator.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitGenerator.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitGenerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitGenerator.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitGenerator.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitGenerator.h	2019-05-31 01:00:01.000000000 -0700
 @@ -26,7 +26,7 @@
      @abstract Create an AVAudioUnitGenerator object.
@@ -1027,8 +1027,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
      @discussion
      The componentType must be kAudioUnitType_Generator or kAudioUnitType_RemoteGenerator
  */
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitMIDIInstrument.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitMIDIInstrument.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitMIDIInstrument.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitMIDIInstrument.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitMIDIInstrument.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitMIDIInstrument.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitMIDIInstrument.h	2019-06-01 22:38:26.000000000 -0700
 @@ -139,8 +139,6 @@
      Range: 0 -> 127
@@ -1039,8 +1039,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
   */
  - (void)sendProgramChange:(uint8_t)program bankMSB:(uint8_t)bankMSB bankLSB:(uint8_t)bankLSB onChannel:(uint8_t)channel;
  
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitTimeEffect.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitTimeEffect.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitTimeEffect.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitTimeEffect.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitTimeEffect.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitTimeEffect.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioUnitTimeEffect.h	2019-05-31 01:00:01.000000000 -0700
 @@ -25,7 +25,7 @@
      @abstract create an AVAudioUnitTimeEffect object
@@ -1051,8 +1051,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
      @discussion 
      The componentType must be kAudioUnitType_FormatConverter
  */
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVFAudio.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVFAudio.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVFAudio.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVFAudio.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVFAudio.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVFAudio.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVFAudio.h	2019-05-31 01:00:01.000000000 -0700
 @@ -20,6 +20,8 @@
  #import <AVFAudio/AVAudioRecorder.h>
@@ -1073,8 +1073,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  #import <AVFAudio/AVAudioSession.h>
 -#import <AVFAudio/AVSpeechSynthesis.h>
  #endif
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVMIDIPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVMIDIPlayer.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVMIDIPlayer.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVMIDIPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVMIDIPlayer.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVMIDIPlayer.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVMIDIPlayer.h	2019-05-31 01:00:01.000000000 -0700
 @@ -5,8 +5,6 @@
   	Copyright (c) 2014-2015 Apple Inc. All Rights Reserved.
@@ -1091,8 +1091,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/H
  NS_ASSUME_NONNULL_END
 -
 -#endif // !TARGET_OS_BRIDGE
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVSpeechSynthesis.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVSpeechSynthesis.h
---- /tmp/66002-6304/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVSpeechSynthesis.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVSpeechSynthesis.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVSpeechSynthesis.h
+--- /tmp/77478-20930/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVSpeechSynthesis.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVSpeechSynthesis.h	2019-06-01 13:42:54.000000000 -0700
 @@ -3,17 +3,15 @@
   

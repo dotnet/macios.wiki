@@ -1,8 +1,8 @@
 #PassKit.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/PassKit.framework/Headers/PKAddPaymentPassRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPaymentPassRequest.h
---- /tmp/66002-6304/PassKit.framework/Headers/PKAddPaymentPassRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/PassKit.framework/Headers/PKAddPaymentPassRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPaymentPassRequest.h
+--- /tmp/77478-20930/PassKit.framework/Headers/PKAddPaymentPassRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPaymentPassRequest.h	2019-05-31 00:59:25.000000000 -0700
 @@ -0,0 +1,77 @@
 +//
@@ -82,8 +82,8 @@ diff -ruN /tmp/66002-6304/PassKit.framework/Headers/PKAddPaymentPassRequest.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/PassKit.framework/Headers/PKError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKError.h
---- /tmp/66002-6304/PassKit.framework/Headers/PKError.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/PassKit.framework/Headers/PKError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKError.h
+--- /tmp/77478-20930/PassKit.framework/Headers/PKError.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKError.h	2019-05-31 00:59:25.000000000 -0700
 @@ -42,5 +42,11 @@
  extern PKPaymentErrorKey const PKPaymentErrorContactFieldUserInfoKey  API_AVAILABLE(ios(11.0), watchos(4.0)); // a PKContactField the error relates to. Use with PKPaymentShippingContactInvalidError
@@ -97,8 +97,8 @@ diff -ruN /tmp/66002-6304/PassKit.framework/Headers/PKError.h /Applications/Xcod
 +
  NS_ASSUME_NONNULL_END
  #endif // __PKERROR_H
-diff -ruN /tmp/66002-6304/PassKit.framework/Headers/PKPayment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPayment.h
---- /tmp/66002-6304/PassKit.framework/Headers/PKPayment.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/PassKit.framework/Headers/PKPayment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPayment.h
+--- /tmp/77478-20930/PassKit.framework/Headers/PKPayment.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPayment.h	2019-05-31 01:00:46.000000000 -0700
 @@ -4,9 +4,9 @@
  //  Copyright (c) 2014 Apple, Inc. All rights reserved.
@@ -136,8 +136,8 @@ diff -ruN /tmp/66002-6304/PassKit.framework/Headers/PKPayment.h /Applications/Xc
  
  // The shipping method that the user chose.  This property is only set when the
  // application has set the shippingMethods property of the PKPaymentRequest.
-diff -ruN /tmp/66002-6304/PassKit.framework/Headers/PKPaymentRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequest.h
---- /tmp/66002-6304/PassKit.framework/Headers/PKPaymentRequest.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/PassKit.framework/Headers/PKPaymentRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequest.h
+--- /tmp/77478-20930/PassKit.framework/Headers/PKPaymentRequest.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequest.h	2019-06-01 13:44:16.000000000 -0700
 @@ -7,7 +7,7 @@
  #import <Foundation/Foundation.h>

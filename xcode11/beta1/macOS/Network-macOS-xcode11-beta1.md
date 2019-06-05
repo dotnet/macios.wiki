@@ -1,8 +1,8 @@
 #Network.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/Network.framework/Headers/Network.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/Network.h
---- /tmp/59329-18111/Network.framework/Headers/Network.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/Network.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/Network.h
+--- /tmp/70810-24984/Network.framework/Headers/Network.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/Network.h	2019-05-18 18:19:53.000000000 -0700
 @@ -1,8 +1,8 @@
  //
@@ -45,8 +45,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/Network.h /Applications/Xco
  
 -#endif // __NW_NETWORK_BASE_H__
 +#endif // __NW_H__
-diff -ruN /tmp/59329-18111/Network.framework/Headers/advertise_descriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/advertise_descriptor.h
---- /tmp/59329-18111/Network.framework/Headers/advertise_descriptor.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/advertise_descriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/advertise_descriptor.h
+--- /tmp/70810-24984/Network.framework/Headers/advertise_descriptor.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/advertise_descriptor.h	2019-05-31 00:59:51.000000000 -0700
 @@ -2,16 +2,22 @@
  //  advertise_descriptor.h
@@ -162,8 +162,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/advertise_descriptor.h /App
  __END_DECLS
  NW_ASSUME_NONNULL_END
  
-diff -ruN /tmp/59329-18111/Network.framework/Headers/browse_descriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browse_descriptor.h
---- /tmp/59329-18111/Network.framework/Headers/browse_descriptor.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Network.framework/Headers/browse_descriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browse_descriptor.h
+--- /tmp/70810-24984/Network.framework/Headers/browse_descriptor.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browse_descriptor.h	2019-05-18 18:19:53.000000000 -0700
 @@ -0,0 +1,131 @@
 +//
@@ -297,8 +297,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/browse_descriptor.h /Applic
 +NW_ASSUME_NONNULL_END
 +
 +#endif // __NW_BROWSE_DESCRIPTOR_H__
-diff -ruN /tmp/59329-18111/Network.framework/Headers/browse_result.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browse_result.h
---- /tmp/59329-18111/Network.framework/Headers/browse_result.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Network.framework/Headers/browse_result.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browse_result.h
+--- /tmp/70810-24984/Network.framework/Headers/browse_result.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browse_result.h	2019-06-01 22:38:08.000000000 -0700
 @@ -0,0 +1,207 @@
 +//
@@ -508,8 +508,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/browse_result.h /Applicatio
 +NW_ASSUME_NONNULL_END
 +
 +#endif // __NW_BROWSE_RESULT_H__
-diff -ruN /tmp/59329-18111/Network.framework/Headers/browser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browser.h
---- /tmp/59329-18111/Network.framework/Headers/browser.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Network.framework/Headers/browser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browser.h
+--- /tmp/70810-24984/Network.framework/Headers/browser.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/browser.h	2019-06-01 22:38:07.000000000 -0700
 @@ -0,0 +1,277 @@
 +//
@@ -789,8 +789,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/browser.h /Applications/Xco
 +NW_ASSUME_NONNULL_END
 +
 +#endif /* defined(__NW_BROWSER_H__) */
-diff -ruN /tmp/59329-18111/Network.framework/Headers/connection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/connection.h
---- /tmp/59329-18111/Network.framework/Headers/connection.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/connection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/connection.h
+--- /tmp/70810-24984/Network.framework/Headers/connection.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/connection.h	2019-06-01 22:39:52.000000000 -0700
 @@ -2,12 +2,16 @@
  //  connection.h
@@ -828,8 +828,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/connection.h /Applications/
   *		and the callback is only delivering the completed event; or, (2) the connection encountered
   *		an error and there is no data to deliver. Note that the content may be non-NULL even in the
   *		case of an error if there was some data received before the error was encountered. The caller
-diff -ruN /tmp/59329-18111/Network.framework/Headers/connection_report.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/connection_report.h
---- /tmp/59329-18111/Network.framework/Headers/connection_report.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Network.framework/Headers/connection_report.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/connection_report.h
+--- /tmp/70810-24984/Network.framework/Headers/connection_report.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/connection_report.h	2019-06-01 13:40:00.000000000 -0700
 @@ -0,0 +1,761 @@
 +//
@@ -1593,8 +1593,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/connection_report.h /Applic
 +NW_ASSUME_NONNULL_END
 +
 +#endif /* defined(__NW_CONNECTION_REPORT_H__) */
-diff -ruN /tmp/59329-18111/Network.framework/Headers/content_context.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/content_context.h
---- /tmp/59329-18111/Network.framework/Headers/content_context.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/content_context.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/content_context.h
+--- /tmp/70810-24984/Network.framework/Headers/content_context.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/content_context.h	2019-05-31 00:59:51.000000000 -0700
 @@ -2,12 +2,16 @@
  //  content_context.h
@@ -1614,8 +1614,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/content_context.h /Applicat
  #include <Network/protocol_options.h>
  #include <Network/nw_object.h>
  
-diff -ruN /tmp/59329-18111/Network.framework/Headers/endpoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/endpoint.h
---- /tmp/59329-18111/Network.framework/Headers/endpoint.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/endpoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/endpoint.h
+--- /tmp/70810-24984/Network.framework/Headers/endpoint.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/endpoint.h	2019-06-01 22:38:07.000000000 -0700
 @@ -2,13 +2,19 @@
  //  endpoint.h
@@ -1730,8 +1730,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/endpoint.h /Applications/Xc
  __END_DECLS
  
  NW_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/Network.framework/Headers/error.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/error.h
---- /tmp/59329-18111/Network.framework/Headers/error.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/error.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/error.h
+--- /tmp/70810-24984/Network.framework/Headers/error.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/error.h	2019-05-18 18:19:53.000000000 -0700
 @@ -2,12 +2,16 @@
  //  error.h
@@ -1751,8 +1751,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/error.h /Applications/Xcode
  #include <Network/nw_object.h>
  #include <dns_sd.h>
  
-diff -ruN /tmp/59329-18111/Network.framework/Headers/ethernet_channel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ethernet_channel.h
---- /tmp/59329-18111/Network.framework/Headers/ethernet_channel.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Network.framework/Headers/ethernet_channel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ethernet_channel.h
+--- /tmp/70810-24984/Network.framework/Headers/ethernet_channel.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ethernet_channel.h	2019-05-31 00:58:14.000000000 -0700
 @@ -0,0 +1,294 @@
 +//
@@ -2049,8 +2049,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/ethernet_channel.h /Applica
 +__END_DECLS
 +
 +#endif /* __NW_ETHERNET_CHANNEL_H__ */
-diff -ruN /tmp/59329-18111/Network.framework/Headers/framer_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/framer_options.h
---- /tmp/59329-18111/Network.framework/Headers/framer_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Network.framework/Headers/framer_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/framer_options.h
+--- /tmp/70810-24984/Network.framework/Headers/framer_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/framer_options.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,1113 @@
 +//
@@ -3166,8 +3166,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/framer_options.h /Applicati
 +__END_DECLS
 +
 +#endif // __NW_FRAMER_OPTIONS_H__
-diff -ruN /tmp/59329-18111/Network.framework/Headers/interface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/interface.h
---- /tmp/59329-18111/Network.framework/Headers/interface.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/interface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/interface.h
+--- /tmp/70810-24984/Network.framework/Headers/interface.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/interface.h	2019-05-18 18:19:53.000000000 -0700
 @@ -2,11 +2,15 @@
  //  interface.h
@@ -3186,8 +3186,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/interface.h /Applications/X
  #include <Network/nw_object.h>
  
  #include <stdbool.h>
-diff -ruN /tmp/59329-18111/Network.framework/Headers/ip_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ip_options.h
---- /tmp/59329-18111/Network.framework/Headers/ip_options.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/ip_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ip_options.h
+--- /tmp/70810-24984/Network.framework/Headers/ip_options.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ip_options.h	2019-05-18 18:19:53.000000000 -0700
 @@ -2,12 +2,16 @@
  //  ip_options.h
@@ -3255,8 +3255,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/ip_options.h /Applications/
  #pragma mark - Metadata
  
  /*!
-diff -ruN /tmp/59329-18111/Network.framework/Headers/listener.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/listener.h
---- /tmp/59329-18111/Network.framework/Headers/listener.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/listener.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/listener.h
+--- /tmp/70810-24984/Network.framework/Headers/listener.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/listener.h	2019-06-01 22:39:53.000000000 -0700
 @@ -2,12 +2,16 @@
  //  listener.h
@@ -3339,8 +3339,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/listener.h /Applications/Xc
   * @function nw_listener_set_advertise_descriptor
   *
   * @abstract
-diff -ruN /tmp/59329-18111/Network.framework/Headers/nw_object.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/nw_object.h
---- /tmp/59329-18111/Network.framework/Headers/nw_object.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/nw_object.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/nw_object.h
+--- /tmp/70810-24984/Network.framework/Headers/nw_object.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/nw_object.h	2019-05-18 18:19:54.000000000 -0700
 @@ -2,11 +2,15 @@
  //  nw_object.h
@@ -3380,8 +3380,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/nw_object.h /Applications/X
  
 -#endif // nw_object_h
 +#endif // __NW_OBJECT_H__
-diff -ruN /tmp/59329-18111/Network.framework/Headers/parameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/parameters.h
---- /tmp/59329-18111/Network.framework/Headers/parameters.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/parameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/parameters.h
+--- /tmp/70810-24984/Network.framework/Headers/parameters.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/parameters.h	2019-05-31 00:58:14.000000000 -0700
 @@ -2,12 +2,16 @@
  //  parameters.h
@@ -3535,8 +3535,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/parameters.h /Applications/
  /*!
   * @typedef nw_parameters_expired_dns_behavior_t
   * @abstract
-diff -ruN /tmp/59329-18111/Network.framework/Headers/path.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/path.h
---- /tmp/59329-18111/Network.framework/Headers/path.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/path.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/path.h
+--- /tmp/70810-24984/Network.framework/Headers/path.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/path.h	2019-06-01 13:42:29.000000000 -0700
 @@ -2,12 +2,16 @@
  //  path.h
@@ -3613,8 +3613,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/path.h /Applications/Xcode1
  NW_ASSUME_NONNULL_END
  
  __END_DECLS
-diff -ruN /tmp/59329-18111/Network.framework/Headers/path_monitor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/path_monitor.h
---- /tmp/59329-18111/Network.framework/Headers/path_monitor.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/path_monitor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/path_monitor.h
+--- /tmp/70810-24984/Network.framework/Headers/path_monitor.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/path_monitor.h	2019-06-01 22:39:53.000000000 -0700
 @@ -2,12 +2,16 @@
  //  path_monitor.h
@@ -3634,8 +3634,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/path_monitor.h /Application
  #include <Network/path.h>
  #include <Network/interface.h>
  #include <Network/nw_object.h>
-diff -ruN /tmp/59329-18111/Network.framework/Headers/protocol_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/protocol_options.h
---- /tmp/59329-18111/Network.framework/Headers/protocol_options.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/protocol_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/protocol_options.h
+--- /tmp/70810-24984/Network.framework/Headers/protocol_options.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/protocol_options.h	2019-05-18 18:19:53.000000000 -0700
 @@ -2,12 +2,16 @@
  //  protocol_options.h
@@ -3655,8 +3655,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/protocol_options.h /Applica
  #include <Network/nw_object.h>
  #include <stdint.h>
  #include <stdbool.h>
-diff -ruN /tmp/59329-18111/Network.framework/Headers/tcp_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/tcp_options.h
---- /tmp/59329-18111/Network.framework/Headers/tcp_options.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/tcp_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/tcp_options.h
+--- /tmp/70810-24984/Network.framework/Headers/tcp_options.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/tcp_options.h	2019-05-31 00:59:52.000000000 -0700
 @@ -2,12 +2,16 @@
  //  tcp_options.h
@@ -3676,8 +3676,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/tcp_options.h /Applications
  #include <Network/protocol_options.h>
  
  #include <uuid/uuid.h>
-diff -ruN /tmp/59329-18111/Network.framework/Headers/tls_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/tls_options.h
---- /tmp/59329-18111/Network.framework/Headers/tls_options.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/tls_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/tls_options.h
+--- /tmp/70810-24984/Network.framework/Headers/tls_options.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/tls_options.h	2019-05-18 18:19:53.000000000 -0700
 @@ -2,12 +2,16 @@
  //  tls_options.h
@@ -3697,8 +3697,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/tls_options.h /Applications
  #include <Network/protocol_options.h>
  
  #include <Security/Security.h>
-diff -ruN /tmp/59329-18111/Network.framework/Headers/txt_record.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/txt_record.h
---- /tmp/59329-18111/Network.framework/Headers/txt_record.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Network.framework/Headers/txt_record.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/txt_record.h
+--- /tmp/70810-24984/Network.framework/Headers/txt_record.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/txt_record.h	2019-06-01 22:39:53.000000000 -0700
 @@ -0,0 +1,431 @@
 +//
@@ -4132,8 +4132,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/txt_record.h /Applications/
 +NW_ASSUME_NONNULL_END
 +
 +#endif /* __NW_TXT_RECORD_H__ */
-diff -ruN /tmp/59329-18111/Network.framework/Headers/udp_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/udp_options.h
---- /tmp/59329-18111/Network.framework/Headers/udp_options.h	2019-06-05 16:01:55.000000000 -0700
+diff -ruN /tmp/70810-24984/Network.framework/Headers/udp_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/udp_options.h
+--- /tmp/70810-24984/Network.framework/Headers/udp_options.h	2019-06-05 16:45:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/udp_options.h	2019-05-18 18:19:53.000000000 -0700
 @@ -2,12 +2,16 @@
  //  udp_options.h
@@ -4153,8 +4153,8 @@ diff -ruN /tmp/59329-18111/Network.framework/Headers/udp_options.h /Applications
  #include <Network/protocol_options.h>
  
  #include <uuid/uuid.h>
-diff -ruN /tmp/59329-18111/Network.framework/Headers/ws_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ws_options.h
---- /tmp/59329-18111/Network.framework/Headers/ws_options.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/Network.framework/Headers/ws_options.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ws_options.h
+--- /tmp/70810-24984/Network.framework/Headers/ws_options.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Network.framework/Headers/ws_options.h	2019-06-01 13:40:00.000000000 -0700
 @@ -0,0 +1,738 @@
 +//

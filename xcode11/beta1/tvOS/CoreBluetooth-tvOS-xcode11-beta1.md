@@ -1,14 +1,14 @@
 #CoreBluetooth.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBAdvertisementData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBAdvertisementData.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBAdvertisementData.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBAdvertisementData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBAdvertisementData.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBAdvertisementData.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBAdvertisementData.h	2019-06-01 22:38:17.000000000 -0700
 @@ -70,7 +70,7 @@
   *  @see        startAdvertising:
   *
   */
--CB_EXTERN NSString * const CBAdvertisementDataOverflowServiceUUIDsKey API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBAdvertisementDataOverflowServiceUUIDsKey API_AVAILABLE(macos(10.9), ios(6.0));
 +CB_EXTERN NSString * const CBAdvertisementDataOverflowServiceUUIDsKey NS_AVAILABLE(10_9, 6_0);
  
  
@@ -17,7 +17,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBAdvertisementData.h
   *				whether or not a peripheral is connectable in that instant.
   *
   */
--CB_EXTERN NSString * const CBAdvertisementDataIsConnectable API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBAdvertisementDataIsConnectable API_AVAILABLE(macos(10.9), ios(7.0));
 +CB_EXTERN NSString * const CBAdvertisementDataIsConnectable NS_AVAILABLE(10_9, 7_0);
  
  
@@ -26,12 +26,12 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBAdvertisementData.h
   *  @discussion A list of one or more <code>CBUUID</code> objects, representing <code>CBService</code> UUIDs.
   *
   */
--CB_EXTERN NSString * const CBAdvertisementDataSolicitedServiceUUIDsKey API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBAdvertisementDataSolicitedServiceUUIDsKey API_AVAILABLE(macos(10.9), ios(7.0));
 +CB_EXTERN NSString * const CBAdvertisementDataSolicitedServiceUUIDsKey NS_AVAILABLE(10_9, 7_0);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCentralManager.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManager.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBCentralManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCentralManager.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBCentralManager.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCentralManager.h	2019-06-01 13:40:15.000000000 -0700
 @@ -41,6 +41,32 @@
  	CBCentralManagerStatePoweredOn = CBManagerStatePoweredOn,
@@ -70,7 +70,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManager.h /A
   *  @discussion Whether or not the central is currently scanning.
   *
   */
--@property(nonatomic, assign, readonly) BOOL isScanning API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-@property(nonatomic, assign, readonly) BOOL isScanning API_AVAILABLE(macos(10.13), ios(9.0));
 +@property(nonatomic, assign, readonly) BOOL isScanning NS_AVAILABLE(10_13, 9_0);
 +
 +/*!
@@ -89,7 +89,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManager.h /A
   */
  - (instancetype)initWithDelegate:(nullable id<CBCentralManagerDelegate>)delegate
  						   queue:(nullable dispatch_queue_t)queue
--						 options:(nullable NSDictionary<NSString *, id> *)options API_AVAILABLE(mac(10.9), ios(mac(10.9))) NS_DESIGNATED_INITIALIZER;
+-						 options:(nullable NSDictionary<NSString *, id> *)options API_AVAILABLE(macos(10.9), ios(7.0)) NS_DESIGNATED_INITIALIZER;
 +						 options:(nullable NSDictionary<NSString *, id> *)options NS_AVAILABLE(10_9, 7_0) NS_DESIGNATED_INITIALIZER;
  
  /*!
@@ -98,7 +98,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManager.h /A
   *	@return				A list of <code>CBPeripheral</code> objects.
   *
   */
--- (NSArray<CBPeripheral *> *)retrievePeripheralsWithIdentifiers:(NSArray<NSUUID *> *)identifiers API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (NSArray<CBPeripheral *> *)retrievePeripheralsWithIdentifiers:(NSArray<NSUUID *> *)identifiers API_AVAILABLE(macos(10.9), ios(7.0));
 +- (NSArray<CBPeripheral *> *)retrievePeripheralsWithIdentifiers:(NSArray<NSUUID *> *)identifiers NS_AVAILABLE(10_9, 7_0);
  
  /*!
@@ -107,7 +107,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManager.h /A
   *	@return		A list of <code>CBPeripheral</code> objects.
   *
   */
--- (NSArray<CBPeripheral *> *)retrieveConnectedPeripheralsWithServices:(NSArray<CBUUID *> *)serviceUUIDs API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (NSArray<CBPeripheral *> *)retrieveConnectedPeripheralsWithServices:(NSArray<CBUUID *> *)serviceUUIDs API_AVAILABLE(macos(10.9), ios(7.0));
 +- (NSArray<CBPeripheral *> *)retrieveConnectedPeripheralsWithServices:(NSArray<CBUUID *> *)serviceUUIDs NS_AVAILABLE(10_9, 7_0);
  
  /*!
@@ -172,14 +172,14 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManager.h /A
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConstants.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCentralManagerConstants.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConstants.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBCentralManagerConstants.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCentralManagerConstants.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBCentralManagerConstants.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCentralManagerConstants.h	2019-06-01 13:42:44.000000000 -0700
 @@ -19,7 +19,7 @@
   *  @see		initWithDelegate:queue:options:
   *
   */
--CB_EXTERN NSString * const CBCentralManagerOptionShowPowerAlertKey API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBCentralManagerOptionShowPowerAlertKey API_AVAILABLE(macos(10.9), ios(7.0));
 +CB_EXTERN NSString * const CBCentralManagerOptionShowPowerAlertKey NS_AVAILABLE(10_9, 7_0);
  
  /*!
@@ -188,7 +188,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
   *  @seealso	centralManager:willRestoreState:
   *
   */
--CB_EXTERN NSString * const CBCentralManagerOptionRestoreIdentifierKey API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-CB_EXTERN NSString * const CBCentralManagerOptionRestoreIdentifierKey API_AVAILABLE(macos(10.13), ios(7.0));
 +CB_EXTERN NSString * const CBCentralManagerOptionRestoreIdentifierKey NS_AVAILABLE(10_13, 7_0);
  
  /*!
@@ -197,7 +197,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
   *  @see        scanForPeripheralsWithServices:options:
   *
   */
--CB_EXTERN NSString * const CBCentralManagerScanOptionSolicitedServiceUUIDsKey API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBCentralManagerScanOptionSolicitedServiceUUIDsKey API_AVAILABLE(macos(10.9), ios(7.0));
 +CB_EXTERN NSString * const CBCentralManagerScanOptionSolicitedServiceUUIDsKey NS_AVAILABLE(10_9, 7_0);
  
  /*!
@@ -206,7 +206,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
   *  @see        connectPeripheral:
   *
   */
--CB_EXTERN NSString * const CBConnectPeripheralOptionNotifyOnConnectionKey API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-CB_EXTERN NSString * const CBConnectPeripheralOptionNotifyOnConnectionKey API_AVAILABLE(macos(10.13), ios(6.0));
 +CB_EXTERN NSString * const CBConnectPeripheralOptionNotifyOnConnectionKey NS_AVAILABLE(10_13, 6_0);
  
  /*!
@@ -215,7 +215,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
   *  @see        connectPeripheral:
   *
   */
--CB_EXTERN NSString * const CBConnectPeripheralOptionNotifyOnNotificationKey API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-CB_EXTERN NSString * const CBConnectPeripheralOptionNotifyOnNotificationKey API_AVAILABLE(macos(10.13), ios(6.0));
 +CB_EXTERN NSString * const CBConnectPeripheralOptionNotifyOnNotificationKey NS_AVAILABLE(10_13, 6_0);
  
  
@@ -224,7 +224,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
   *  @see        connectPeripheral:
   *
   */
--CB_EXTERN NSString * const CBConnectPeripheralOptionStartDelayKey API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-CB_EXTERN NSString * const CBConnectPeripheralOptionStartDelayKey API_AVAILABLE(macos(10.13), ios(6.0));
 +CB_EXTERN NSString * const CBConnectPeripheralOptionStartDelayKey NS_AVAILABLE(10_13, 6_0);
 +
 +/*!
@@ -253,7 +253,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
   *	@seealso	connectPeripheral:options:
   *
   */
--CB_EXTERN NSString * const CBCentralManagerRestoredStatePeripheralsKey API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-CB_EXTERN NSString * const CBCentralManagerRestoredStatePeripheralsKey API_AVAILABLE(macos(10.13), ios(7.0));
 +CB_EXTERN NSString * const CBCentralManagerRestoredStatePeripheralsKey NS_AVAILABLE(10_13, 7_0);
  
  /*!
@@ -262,7 +262,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
   *	@seealso	scanForPeripheralsWithServices:options:
   *
   */
--CB_EXTERN NSString * const CBCentralManagerRestoredStateScanServicesKey API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-CB_EXTERN NSString * const CBCentralManagerRestoredStateScanServicesKey API_AVAILABLE(macos(10.13), ios(7.0));
 +CB_EXTERN NSString * const CBCentralManagerRestoredStateScanServicesKey NS_AVAILABLE(10_13, 7_0);
  
  /*!
@@ -271,7 +271,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
   *	@seealso	scanForPeripheralsWithServices:options:
   *
   */
--CB_EXTERN NSString * const CBCentralManagerRestoredStateScanOptionsKey API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-CB_EXTERN NSString * const CBCentralManagerRestoredStateScanOptionsKey API_AVAILABLE(macos(10.13), ios(7.0));
 +CB_EXTERN NSString * const CBCentralManagerRestoredStateScanOptionsKey NS_AVAILABLE(10_13, 7_0);
 +
 +
@@ -303,20 +303,20 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCentralManagerConst
 +CB_EXTERN CBConnectionEventMatchingOption const CBConnectionEventMatchingOptionPeripheralUUIDs NS_AVAILABLE_IOS(13_0);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCharacteristic.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCharacteristic.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBCharacteristic.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBCharacteristic.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCharacteristic.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBCharacteristic.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBCharacteristic.h	2019-06-01 22:38:17.000000000 -0700
 @@ -159,7 +159,7 @@
   *
   *  @discussion For notifying characteristics, the set of currently subscribed centrals.
   */
--@property(retain, readonly, nullable) NSArray<CBCentral *> *subscribedCentrals API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-@property(retain, readonly, nullable) NSArray<CBCentral *> *subscribedCentrals API_AVAILABLE(macos(10.9), ios(7.0));
 +@property(retain, readonly, nullable) NSArray<CBCentral *> *subscribedCentrals NS_AVAILABLE(10_9, 7_0);
  
  @property(assign, readwrite, nonatomic) CBCharacteristicProperties properties;
  @property(retain, readwrite, nullable) NSData *value;
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBManager.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBManager.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBManager.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBManager.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBManager.h	2019-06-01 22:38:17.000000000 -0700
 @@ -27,6 +27,7 @@
   *  @constant CBManagerStatePoweredOff    Bluetooth is currently powered off.
@@ -359,27 +359,27 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBManager.h /Applicat
 +@property(nonatomic, assign, readonly) CBManagerAuthorization authorization;
 +
  @end
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeer.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeer.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBPeer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeer.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBPeer.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeer.h	2019-06-01 22:38:17.000000000 -0700
 @@ -21,7 +21,7 @@
   *
   *  @discussion The unique, persistent identifier associated with the peer.
   */
--@property(readonly, nonatomic) NSUUID *identifier API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-@property(readonly, nonatomic) NSUUID *identifier API_AVAILABLE(macos(10.13), ios(7.0));
 +@property(readonly, nonatomic) NSUUID *identifier NS_AVAILABLE(10_13, 7_0);
  
  @end
  
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheral.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheral.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheral.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBPeripheral.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheral.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBPeripheral.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheral.h	2019-06-01 22:40:05.000000000 -0700
 @@ -29,8 +29,8 @@
  	CBPeripheralStateDisconnected = 0,
  	CBPeripheralStateConnecting,
  	CBPeripheralStateConnected,
--	CBPeripheralStateDisconnecting API_AVAILABLE(mac(10.13), ios(mac(10.13))),
--} API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-	CBPeripheralStateDisconnecting API_AVAILABLE(macos(10.13), ios(9.0)),
+-} API_AVAILABLE(macos(10.9), ios(7.0));
 +	CBPeripheralStateDisconnecting NS_AVAILABLE(10_13, 9_0),
 +} NS_AVAILABLE(10_9, 7_0);
  
@@ -412,7 +412,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheral.h /Appli
   *
   *  @see		writeValue:forCharacteristic:type:
   */
--- (NSUInteger)maximumWriteValueLengthForType:(CBCharacteristicWriteType)type API_AVAILABLE(mac(10.12), ios(mac(10.12)));
+-- (NSUInteger)maximumWriteValueLengthForType:(CBCharacteristicWriteType)type API_AVAILABLE(macos(10.12), ios(9.0));
 +- (NSUInteger)maximumWriteValueLengthForType:(CBCharacteristicWriteType)type NS_AVAILABLE(10_12, 9_0);
  
  /*!
@@ -421,7 +421,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheral.h /Appli
   *
   *  @see				peripheral:didWriteValueForCharacteristic:error:
   */
--- (void)openL2CAPChannel:(CBL2CAPPSM)PSM API_AVAILABLE(mac(10.14), ios(mac(10.14)));
+-- (void)openL2CAPChannel:(CBL2CAPPSM)PSM API_AVAILABLE(macos(10.14), ios(11.0));
 +- (void)openL2CAPChannel:(CBL2CAPPSM)PSM NS_AVAILABLE(10_14, 11_0);
  @end
  
@@ -430,7 +430,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheral.h /Appli
   *
   *  @discussion			This method is invoked when the @link name @/link of <i>peripheral</i> changes.
   */
--- (void)peripheralDidUpdateName:(CBPeripheral *)peripheral API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)peripheralDidUpdateName:(CBPeripheral *)peripheral API_AVAILABLE(macos(10.9), ios(6.0));
 +- (void)peripheralDidUpdateName:(CBPeripheral *)peripheral NS_AVAILABLE(10_9, 6_0);
  
  /*!
@@ -439,7 +439,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheral.h /Appli
   *						At this point, the designated <code>CBService</code> objects have been invalidated.
   *						Services can be re-discovered via @link discoverServices: @/link.
   */
--- (void)peripheral:(CBPeripheral *)peripheral didModifyServices:(NSArray<CBService *> *)invalidatedServices API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)peripheral:(CBPeripheral *)peripheral didModifyServices:(NSArray<CBService *> *)invalidatedServices API_AVAILABLE(macos(10.9), ios(7.0));
 +- (void)peripheral:(CBPeripheral *)peripheral didModifyServices:(NSArray<CBService *> *)invalidatedServices NS_AVAILABLE(10_9, 7_0);
  
  /*!
@@ -448,13 +448,13 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheral.h /Appli
   *
   *  @discussion			This method returns the result of a @link readRSSI: @/link call.
   */
--- (void)peripheral:(CBPeripheral *)peripheral didReadRSSI:(NSNumber *)RSSI error:(nullable NSError *)error API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-- (void)peripheral:(CBPeripheral *)peripheral didReadRSSI:(NSNumber *)RSSI error:(nullable NSError *)error API_AVAILABLE(macos(10.13), ios(8.0));
 +- (void)peripheral:(CBPeripheral *)peripheral didReadRSSI:(NSNumber *)RSSI error:(nullable NSError *)error NS_AVAILABLE(10_13, 8_0);
  
  /*!
   *  @method peripheral:didDiscoverServices:
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheralManager.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManager.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBPeripheralManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheralManager.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBPeripheralManager.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheralManager.h	2019-06-01 22:38:17.000000000 -0700
 @@ -37,7 +37,7 @@
  	CBPeripheralManagerAuthorizationStatusRestricted,
@@ -469,7 +469,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManager.h
   *
   *  @see		CBPeripheralManagerAuthorizationStatus
   */
--+ (CBPeripheralManagerAuthorizationStatus)authorizationStatus API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-+ (CBPeripheralManagerAuthorizationStatus)authorizationStatus API_AVAILABLE(macos(10.9), ios(7.0));
 ++ (CBPeripheralManagerAuthorizationStatus)authorizationStatus NS_DEPRECATED(10_9, 10_15, 7_0, 13_0, "Use CBManagerAuthorization instead");
 +
  
@@ -479,7 +479,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManager.h
   */
  - (instancetype)initWithDelegate:(nullable id<CBPeripheralManagerDelegate>)delegate
  						   queue:(nullable dispatch_queue_t)queue
--						 options:(nullable NSDictionary<NSString *, id> *)options API_AVAILABLE(mac(10.9), ios(mac(10.9))) NS_DESIGNATED_INITIALIZER __TVOS_PROHIBITED __WATCHOS_PROHIBITED;
+-						 options:(nullable NSDictionary<NSString *, id> *)options API_AVAILABLE(macos(10.9), ios(7.0)) NS_DESIGNATED_INITIALIZER __TVOS_PROHIBITED __WATCHOS_PROHIBITED;
 +						 options:(nullable NSDictionary<NSString *, id> *)options NS_AVAILABLE(10_9, 7_0) NS_DESIGNATED_INITIALIZER __TVOS_PROHIBITED __WATCHOS_PROHIBITED;
  
  /*!
@@ -488,7 +488,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManager.h
   *					responsibility to handle PSM discovery on the client.
   *
   */
--- (void)publishL2CAPChannelWithEncryption:(BOOL)encryptionRequired API_AVAILABLE(mac(10.14), ios(mac(10.14)));
+-- (void)publishL2CAPChannelWithEncryption:(BOOL)encryptionRequired API_AVAILABLE(macos(10.14), ios(11.0));
 +- (void)publishL2CAPChannelWithEncryption:(BOOL)encryptionRequired NS_AVAILABLE(10_14, 11_0);
  
  /*!
@@ -497,7 +497,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManager.h
   *					using this PSM will be closed.
   *
   */
--- (void)unpublishL2CAPChannel:(CBL2CAPPSM)PSM API_AVAILABLE(mac(10.14), ios(mac(10.14)));
+-- (void)unpublishL2CAPChannel:(CBL2CAPPSM)PSM API_AVAILABLE(macos(10.14), ios(11.0));
 +- (void)unpublishL2CAPChannel:(CBL2CAPPSM)PSM NS_AVAILABLE(10_14, 11_0);
  
  @end
@@ -510,14 +510,14 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManager.h
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManagerConstants.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheralManagerConstants.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManagerConstants.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBPeripheralManagerConstants.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheralManagerConstants.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBPeripheralManagerConstants.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBPeripheralManagerConstants.h	2019-06-01 22:38:17.000000000 -0700
 @@ -19,7 +19,7 @@
   *  @see		initWithDelegate:queue:options:
   *
   */
--CB_EXTERN NSString * const CBPeripheralManagerOptionShowPowerAlertKey API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBPeripheralManagerOptionShowPowerAlertKey API_AVAILABLE(macos(10.9), ios(7.0));
 +CB_EXTERN NSString * const CBPeripheralManagerOptionShowPowerAlertKey NS_AVAILABLE(10_9, 7_0);
  
  /*!
@@ -526,7 +526,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManagerCo
   *  @seealso	centralManager:willRestoreState:
   *
   */
--CB_EXTERN NSString * const CBPeripheralManagerOptionRestoreIdentifierKey API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBPeripheralManagerOptionRestoreIdentifierKey API_AVAILABLE(macos(10.9), ios(7.0));
 +CB_EXTERN NSString * const CBPeripheralManagerOptionRestoreIdentifierKey NS_AVAILABLE(10_9, 7_0);
  
  /*!
@@ -535,7 +535,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManagerCo
   *  @seealso	addService:
   *
   */
--CB_EXTERN NSString * const CBPeripheralManagerRestoredStateServicesKey API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBPeripheralManagerRestoredStateServicesKey API_AVAILABLE(macos(10.9), ios(7.0));
 +CB_EXTERN NSString * const CBPeripheralManagerRestoredStateServicesKey NS_AVAILABLE(10_9, 7_0);
  
  /*!
@@ -544,18 +544,18 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBPeripheralManagerCo
   *  @seealso	startAdvertising:
   *
   */
--CB_EXTERN NSString * const CBPeripheralManagerRestoredStateAdvertisementDataKey API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-CB_EXTERN NSString * const CBPeripheralManagerRestoredStateAdvertisementDataKey API_AVAILABLE(macos(10.9), ios(7.0));
 +CB_EXTERN NSString * const CBPeripheralManagerRestoredStateAdvertisementDataKey NS_AVAILABLE(10_9, 7_0);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBUUID.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBUUID.h
---- /tmp/64254-22290/CoreBluetooth.framework/Headers/CBUUID.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreBluetooth.framework/Headers/CBUUID.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBUUID.h
+--- /tmp/75715-31464/CoreBluetooth.framework/Headers/CBUUID.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBUUID.h	2019-06-01 22:38:17.000000000 -0700
 @@ -65,7 +65,7 @@
   *				containing this characteristic.  Servers can publish this characteristic with the UUID
   *				ABDD3056-28FA-441D-A470-55A75A52553A
   */
--CB_EXTERN NSString * const CBUUIDL2CAPPSMCharacteristicString API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-CB_EXTERN NSString * const CBUUIDL2CAPPSMCharacteristicString API_AVAILABLE(macos(10.13), ios(11.0));
 +CB_EXTERN NSString * const CBUUIDL2CAPPSMCharacteristicString NS_AVAILABLE(10_13, 11_0);
  
  /*!
@@ -564,7 +564,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBUUID.h /Application
   *      The UUID as NSString.
   *
   */
--@property(nonatomic, readonly) NSString *UUIDString API_AVAILABLE(mac(10.10), ios(mac(10.10)));
+-@property(nonatomic, readonly) NSString *UUIDString API_AVAILABLE(macos(10.10), ios(7.1));
 +@property(nonatomic, readonly) NSString *UUIDString NS_AVAILABLE(10_10, 7_1);
  
  /*!
@@ -573,7 +573,7 @@ diff -ruN /tmp/64254-22290/CoreBluetooth.framework/Headers/CBUUID.h /Application
   *      Creates a CBUUID with an NSUUID.
   *
   */
--+ (CBUUID *)UUIDWithNSUUID:(NSUUID *)theUUID API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-+ (CBUUID *)UUIDWithNSUUID:(NSUUID *)theUUID API_AVAILABLE(macos(10.9), ios(7.0));
 ++ (CBUUID *)UUIDWithNSUUID:(NSUUID *)theUUID NS_AVAILABLE(10_9, 7_0);
  
  @end

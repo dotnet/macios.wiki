@@ -1,8 +1,8 @@
 #AVKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h
---- /tmp/56682-11169/AVKit.framework/Headers/AVKit.h	2019-06-05 16:01:43.000000000 -0700
+diff -ruN /tmp/68177-12107/AVKit.framework/Headers/AVKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h
+--- /tmp/68177-12107/AVKit.framework/Headers/AVKit.h	2019-06-05 16:45:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h	2019-06-01 13:42:10.000000000 -0700
 @@ -14,9 +14,12 @@
  #if TARGET_OS_IPHONE
@@ -18,8 +18,8 @@ diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVKit.h /Applications/Xcode11
  #import <AVKit/AVPlayerView.h>
  #endif // TARGET_OS_IPHONE
 +#import <AVKit/AVRoutePickerView.h>
-diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVPictureInPictureController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPictureInPictureController.h
---- /tmp/56682-11169/AVKit.framework/Headers/AVPictureInPictureController.h	2019-06-05 16:01:43.000000000 -0700
+diff -ruN /tmp/68177-12107/AVKit.framework/Headers/AVPictureInPictureController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPictureInPictureController.h
+--- /tmp/68177-12107/AVKit.framework/Headers/AVPictureInPictureController.h	2019-06-05 16:45:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPictureInPictureController.h	2019-05-22 02:04:43.000000000 -0700
 @@ -14,16 +14,21 @@
  
@@ -101,8 +101,8 @@ diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVPictureInPictureController.
  @protocol AVPictureInPictureControllerDelegate <NSObject>
  @optional
  
-diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVPlaybackRouteSelecting.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlaybackRouteSelecting.h
---- /tmp/56682-11169/AVKit.framework/Headers/AVPlaybackRouteSelecting.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/AVKit.framework/Headers/AVPlaybackRouteSelecting.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlaybackRouteSelecting.h
+--- /tmp/68177-12107/AVKit.framework/Headers/AVPlaybackRouteSelecting.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlaybackRouteSelecting.h	2019-06-01 13:42:10.000000000 -0700
 @@ -0,0 +1,46 @@
 +/*
@@ -151,8 +151,8 @@ diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVPlaybackRouteSelecting.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVPlayerItem+AVKitAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerItem+AVKitAdditions.h
---- /tmp/56682-11169/AVKit.framework/Headers/AVPlayerItem+AVKitAdditions.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/AVKit.framework/Headers/AVPlayerItem+AVKitAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerItem+AVKitAdditions.h
+--- /tmp/68177-12107/AVKit.framework/Headers/AVPlayerItem+AVKitAdditions.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerItem+AVKitAdditions.h	2019-06-01 13:42:09.000000000 -0700
 @@ -0,0 +1,27 @@
 +/*
@@ -182,8 +182,8 @@ diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVPlayerItem+AVKitAdditions.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVPlayerViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerViewController.h
---- /tmp/56682-11169/AVKit.framework/Headers/AVPlayerViewController.h	2019-06-05 16:01:43.000000000 -0700
+diff -ruN /tmp/68177-12107/AVKit.framework/Headers/AVPlayerViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerViewController.h
+--- /tmp/68177-12107/AVKit.framework/Headers/AVPlayerViewController.h	2019-06-05 16:45:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerViewController.h	2019-06-01 13:39:41.000000000 -0700
 @@ -19,7 +19,7 @@
  	@abstract	AVPlayerViewController is a subclass of UIViewController that can be used to display the visual content of an AVPlayer object and the standard playback controls.
@@ -237,8 +237,8 @@ diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVPlayerViewController.h /App
  	@method		playerViewControllerWillStartPictureInPicture:
  	@param		playerViewController
  				The player view controller.
-diff -ruN /tmp/56682-11169/AVKit.framework/Headers/AVRoutePickerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h
---- /tmp/56682-11169/AVKit.framework/Headers/AVRoutePickerView.h	2019-06-05 16:01:43.000000000 -0700
+diff -ruN /tmp/68177-12107/AVKit.framework/Headers/AVRoutePickerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h
+--- /tmp/68177-12107/AVKit.framework/Headers/AVRoutePickerView.h	2019-06-05 16:45:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h	2019-06-01 13:42:10.000000000 -0700
 @@ -18,7 +18,7 @@
  	@abstract	AVRoutePickerView is a subclass of UIView that displays controls for picking playback routes.

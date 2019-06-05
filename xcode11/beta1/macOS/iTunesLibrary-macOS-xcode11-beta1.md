@@ -1,8 +1,8 @@
 #iTunesLibrary.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/iTunesLibrary.framework/Headers/ITLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/iTunesLibrary.framework/Headers/ITLibrary.h
---- /tmp/59329-18111/iTunesLibrary.framework/Headers/ITLibrary.h	2019-06-05 16:02:48.000000000 -0700
+diff -ruN /tmp/70810-24984/iTunesLibrary.framework/Headers/ITLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/iTunesLibrary.framework/Headers/ITLibrary.h
+--- /tmp/70810-24984/iTunesLibrary.framework/Headers/ITLibrary.h	2019-06-05 16:45:56.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/iTunesLibrary.framework/Headers/ITLibrary.h	2019-05-24 21:34:53.000000000 -0700
 @@ -49,9 +49,8 @@
  	@abstract A class representing an iTunes library whose metadata is being queried.

@@ -1,8 +1,8 @@
 #GameController.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCController.h
---- /tmp/64254-22290/GameController.framework/Headers/GCController.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCController.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCController.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCController.h	2019-06-01 22:37:55.000000000 -0700
 @@ -5,8 +5,11 @@
  //  Copyright (c) 2012 Apple Inc. All rights reserved.
@@ -144,7 +144,7 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCController.h /Appl
   @see gamepad
   @see extendedGamepad
   */
--@property (nonatomic, retain, readonly, nullable) GCMotion *motion API_AVAILABLE(mac(10.10), ios(mac(10.10)));
+-@property (nonatomic, retain, readonly, nullable) GCMotion *motion API_AVAILABLE(macos(10.10), ios(8.0));
 +@property (nonatomic, retain, readonly, nullable) GCMotion *motion API_AVAILABLE(macos(10.10), ios(8.0), tvos(8.0));
 +
 +/**
@@ -188,8 +188,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCController.h /Appl
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerAxisInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerAxisInput.h
---- /tmp/64254-22290/GameController.framework/Headers/GCControllerAxisInput.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCControllerAxisInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerAxisInput.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCControllerAxisInput.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerAxisInput.h	2019-06-01 22:37:56.000000000 -0700
 @@ -5,12 +5,13 @@
  //  Copyright (c) 2012 Apple Inc. All rights reserved.
@@ -223,8 +223,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerAxisInpu
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerButtonInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerButtonInput.h
---- /tmp/64254-22290/GameController.framework/Headers/GCControllerButtonInput.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCControllerButtonInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerButtonInput.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCControllerButtonInput.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerButtonInput.h	2019-06-01 22:37:55.000000000 -0700
 @@ -5,6 +5,8 @@
  //  Copyright (c) 2012 Apple Inc. All rights reserved.
@@ -239,7 +239,7 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerButtonIn
   will get called less often than the valueChangedHandler with the additional feature of the pressed state
   being different to the last time it was called.
   */
--@property (nonatomic, copy, nullable) GCControllerButtonValueChangedHandler pressedChangedHandler API_AVAILABLE(mac(10.10), ios(mac(10.10)));
+-@property (nonatomic, copy, nullable) GCControllerButtonValueChangedHandler pressedChangedHandler API_AVAILABLE(macos(10.10), ios(8.0));
 +@property (nonatomic, copy, nullable) GCControllerButtonValueChangedHandler pressedChangedHandler API_AVAILABLE(macos(10.10), ios(8.0), tvos(8.0));
  
  /**
@@ -260,8 +260,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerButtonIn
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerDirectionPad.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerDirectionPad.h
---- /tmp/64254-22290/GameController.framework/Headers/GCControllerDirectionPad.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCControllerDirectionPad.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerDirectionPad.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCControllerDirectionPad.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerDirectionPad.h	2019-06-01 22:37:55.000000000 -0700
 @@ -5,9 +5,12 @@
  //  Copyright (c) 2012 Apple Inc. All rights reserved.
@@ -294,8 +294,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerDirectio
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerElement.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerElement.h
---- /tmp/64254-22290/GameController.framework/Headers/GCControllerElement.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCControllerElement.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerElement.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCControllerElement.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCControllerElement.h	2019-06-01 22:37:55.000000000 -0700
 @@ -12,18 +12,14 @@
  /**
@@ -317,8 +317,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCControllerElement.
  
  /**
   Check if the element can support more than just digital values, such as decimal ranges between 0 and 1.
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCEventViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCEventViewController.h
---- /tmp/64254-22290/GameController.framework/Headers/GCEventViewController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCEventViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCEventViewController.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCEventViewController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCEventViewController.h	2019-06-01 22:37:55.000000000 -0700
 @@ -0,0 +1,50 @@
 +//
@@ -371,8 +371,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCEventViewControlle
 +@property (nonatomic, assign) BOOL controllerUserInteractionEnabled;
 +
 +@end
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCExtendedGamepad.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtendedGamepad.h
---- /tmp/64254-22290/GameController.framework/Headers/GCExtendedGamepad.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCExtendedGamepad.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtendedGamepad.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCExtendedGamepad.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtendedGamepad.h	2019-06-01 22:37:55.000000000 -0700
 @@ -5,12 +5,16 @@
  //  Copyright (c) 2012 Apple Inc. All rights reserved.
@@ -433,8 +433,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCExtendedGamepad.h 
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCExtendedGamepadSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtendedGamepadSnapshot.h
---- /tmp/64254-22290/GameController.framework/Headers/GCExtendedGamepadSnapshot.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCExtendedGamepadSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtendedGamepadSnapshot.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCExtendedGamepadSnapshot.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtendedGamepadSnapshot.h	2019-06-01 22:37:56.000000000 -0700
 @@ -20,7 +20,7 @@
  
@@ -528,8 +528,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCExtendedGamepadSna
 -NSData *__nullable NSDataFromGCExtendedGamepadSnapShotDataV100(GCExtendedGamepadSnapShotDataV100 *__nullable snapshotData) __attribute__((deprecated("NSDataFromGCExtendedGamepadSnapShotDataV100 has been deprecated, use NSDataFromGCExtendedGamepadSnapshotData instead")));
 +NSData *__nullable NSDataFromGCExtendedGamepadSnapShotDataV100(GCExtendedGamepadSnapShotDataV100 *__nullable snapshotData) API_DEPRECATED("GCExtendedGamepadSnapshot has been deprecated, use [GCController controllerWithExtendedGamepad] instead", macos(10.11, 10.15), ios(9.0, 13.0), tvos(9.0, 13.0));
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCExtern.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtern.h
---- /tmp/64254-22290/GameController.framework/Headers/GCExtern.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCExtern.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtern.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCExtern.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCExtern.h	2019-06-01 22:37:55.000000000 -0700
 @@ -0,0 +1,14 @@
 +//
@@ -546,8 +546,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCExtern.h /Applicat
 +#endif
 +
 +#define GAMECONTROLLER_EXPORT API_AVAILABLE(macos(10.9), ios(7.0), tvos(7.0))
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCGamepad.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCGamepad.h
---- /tmp/64254-22290/GameController.framework/Headers/GCGamepad.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCGamepad.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCGamepad.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCGamepad.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCGamepad.h	2019-06-01 22:37:55.000000000 -0700
 @@ -5,12 +5,16 @@
  //  Copyright (c) 2012 Apple Inc. All rights reserved.
@@ -588,8 +588,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCGamepad.h /Applica
  
  /**
   Set this block if you want to be notified when a value on a element changed. If multiple elements have changed this block will be called
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCGamepadSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCGamepadSnapshot.h
---- /tmp/64254-22290/GameController.framework/Headers/GCGamepadSnapshot.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCGamepadSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCGamepadSnapshot.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCGamepadSnapshot.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCGamepadSnapshot.h	2019-06-01 22:37:55.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -635,8 +635,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCGamepadSnapshot.h 
 +NSData *__nullable NSDataFromGCGamepadSnapShotDataV100(GCGamepadSnapShotDataV100 *__nullable snapshotData) API_DEPRECATED("GCGamepad has been deprecated, use GCExtendedGamepad instead", macos(10.9, 10.15), ios(7.0, 13.0), tvos(7.0, 13.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCMicroGamepad.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMicroGamepad.h
---- /tmp/64254-22290/GameController.framework/Headers/GCMicroGamepad.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCMicroGamepad.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMicroGamepad.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCMicroGamepad.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMicroGamepad.h	2019-05-24 19:47:22.000000000 -0700
 @@ -5,12 +5,16 @@
  //  Copyright (c) 2014 Apple Inc. All rights reserved.
@@ -717,8 +717,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCMicroGamepad.h /Ap
  
  @end
  
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCMicroGamepadSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMicroGamepadSnapshot.h
---- /tmp/64254-22290/GameController.framework/Headers/GCMicroGamepadSnapshot.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCMicroGamepadSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMicroGamepadSnapshot.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCMicroGamepadSnapshot.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMicroGamepadSnapshot.h	2019-06-01 22:37:55.000000000 -0700
 @@ -21,7 +21,7 @@
   
@@ -799,8 +799,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCMicroGamepadSnapsh
 +NSData *__nullable NSDataFromGCMicroGamepadSnapShotDataV100(GCMicroGamepadSnapShotDataV100 *__nullable snapshotData) API_DEPRECATED("GCMicroGamepadSnapshot has been deprecated, use [GCController controllerWithMicroGamepad] instead", macos(10.11, 10.15), ios(9.0, 13.0), tvos(9.0, 13.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCMotion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMotion.h
---- /tmp/64254-22290/GameController.framework/Headers/GCMotion.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCMotion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMotion.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCMotion.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCMotion.h	2019-06-01 13:42:13.000000000 -0700
 @@ -5,7 +5,7 @@
  //  Copyright (c) 2012 Apple Inc. All rights reserved.
@@ -887,8 +887,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCMotion.h /Applicat
  
  @end
  
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCRay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCRay.h
---- /tmp/64254-22290/GameController.framework/Headers/GCRay.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GCRay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCRay.h
+--- /tmp/75715-31464/GameController.framework/Headers/GCRay.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCRay.h	2019-06-01 22:37:55.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -914,8 +914,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GCRay.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GameController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GameController.h
---- /tmp/64254-22290/GameController.framework/Headers/GameController.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GameController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GameController.h
+--- /tmp/75715-31464/GameController.framework/Headers/GameController.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GameController.h	2019-06-01 22:37:55.000000000 -0700
 @@ -6,15 +6,17 @@
  //
@@ -944,8 +944,8 @@ diff -ruN /tmp/64254-22290/GameController.framework/Headers/GameController.h /Ap
 +
  #import <GameController/GCController.h>
 +#import <GameController/GCEventViewController.h>
-diff -ruN /tmp/64254-22290/GameController.framework/Headers/GameControllerExtern.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GameControllerExtern.h
---- /tmp/64254-22290/GameController.framework/Headers/GameControllerExtern.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/GameController.framework/Headers/GameControllerExtern.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GameControllerExtern.h
+--- /tmp/75715-31464/GameController.framework/Headers/GameControllerExtern.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GameControllerExtern.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,15 +0,0 @@
 -//

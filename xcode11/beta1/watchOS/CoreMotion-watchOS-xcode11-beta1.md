@@ -1,8 +1,8 @@
 #CoreMotion.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAccelerometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAccelerometer.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMAccelerometer.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMAccelerometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAccelerometer.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMAccelerometer.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAccelerometer.h	2019-05-31 00:59:24.000000000 -0700
 @@ -40,7 +40,7 @@
   *    Contains a single accelerometer measurement.
@@ -13,8 +13,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAccelerometer.h /Applic
  @interface CMAccelerometerData : CMLogItem
  {
  @private
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAltimeter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltimeter.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMAltimeter.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMAltimeter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltimeter.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMAltimeter.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltimeter.h	2019-05-31 00:59:24.000000000 -0700
 @@ -19,7 +19,7 @@
   *  Discussion:
@@ -43,8 +43,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAltimeter.h /Applicatio
  
  /*
   *  startRelativeAltitudeUpdatesToQueue:withHandler:
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAltitude.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltitude.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMAltitude.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMAltitude.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltitude.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMAltitude.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltitude.h	2019-05-31 00:59:24.000000000 -0700
 @@ -18,7 +18,7 @@
   *  Discussion:
@@ -55,8 +55,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAltitude.h /Application
  @interface CMAltitudeData : CMLogItem
  
  /*
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAttitude.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAttitude.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMAttitude.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMAttitude.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAttitude.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMAttitude.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAttitude.h	2019-05-31 00:59:24.000000000 -0700
 @@ -72,7 +72,7 @@
  	CMAttitudeReferenceFrameXTrueNorthZVertical = 1 << 3
@@ -67,8 +67,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAttitude.h /Application
  @interface CMAttitude : NSObject <NSCopying, NSSecureCoding>
  {
  @private
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAuthorization.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMAuthorization.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAuthorization.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMAuthorization.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAuthorization.h	2019-05-31 00:59:24.000000000 -0700
 @@ -25,4 +25,4 @@
  	CMAuthorizationStatusRestricted,
@@ -76,8 +76,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAuthorization.h /Applic
  	CMAuthorizationStatusAuthorized
 -} NS_ENUM_AVAILABLE(NA, 11_0) __WATCHOS_AVAILABLE(4.0) API_UNAVAILABLE(tvos);
 +} API_AVAILABLE(ios(11.0), watchos(4.0));
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAvailability.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMAvailability.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAvailability.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMAvailability.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAvailability.h	2019-05-31 00:59:24.000000000 -0700
 @@ -5,6 +5,8 @@
   *  Copyright (c) 2013 Apple Inc. All rights reserved.
@@ -94,8 +94,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMAvailability.h /Applica
  #define COREMOTION_EXPORT __attribute__((visibility ("default")))
 +
 +#endif // CMAvailability_h
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMDeviceMotion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMDeviceMotion.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMDeviceMotion.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMDeviceMotion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMDeviceMotion.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMDeviceMotion.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMDeviceMotion.h	2019-05-31 00:59:24.000000000 -0700
 @@ -56,7 +56,7 @@
   *    A CMDeviceMotion object contains basic information about the device's
@@ -124,8 +124,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMDeviceMotion.h /Applica
  
  @end
  
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMErrorDomain.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMErrorDomain.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMErrorDomain.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMErrorDomain.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMErrorDomain.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMErrorDomain.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMErrorDomain.h	2019-05-31 00:59:24.000000000 -0700
 @@ -16,6 +16,6 @@
   *  Discussion:
@@ -135,8 +135,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMErrorDomain.h /Applicat
 +CM_EXTERN NSString *const CMErrorDomain API_AVAILABLE(ios(4.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMGyro.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMGyro.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMGyro.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMGyro.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMGyro.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMGyro.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMGyro.h	2019-05-31 00:59:24.000000000 -0700
 @@ -49,7 +49,7 @@
   *    Contains a single gyro measurement.
@@ -147,8 +147,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMGyro.h /Applications/Xc
  @interface CMGyroData : CMLogItem
  {
  @private
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMLogItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMLogItem.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMLogItem.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMLogItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMLogItem.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMLogItem.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMLogItem.h	2019-05-31 00:59:24.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -159,8 +159,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMLogItem.h /Applications
  @interface CMLogItem : NSObject <NSSecureCoding, NSCopying>
  {
  @private
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMMagnetometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMagnetometer.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMMagnetometer.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMMagnetometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMagnetometer.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMMagnetometer.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMagnetometer.h	2019-05-31 00:59:24.000000000 -0700
 @@ -39,7 +39,7 @@
   *  Discussion:
@@ -171,8 +171,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMMagnetometer.h /Applica
  @interface CMMagnetometerData : CMLogItem
  {
  @private
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionActivity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivity.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionActivity.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMMotionActivity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivity.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMMotionActivity.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivity.h	2019-05-31 00:59:24.000000000 -0700
 @@ -46,7 +46,7 @@
   *    Note in this case all of the properties are NO.
@@ -192,8 +192,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionActivity.h /Appli
  
  @end
  
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionActivityManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivityManager.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionActivityManager.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMMotionActivityManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivityManager.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMMotionActivityManager.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivityManager.h	2019-05-31 00:59:24.000000000 -0700
 @@ -18,7 +18,7 @@
   *  Discussion:
@@ -231,8 +231,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionActivityManager.h
  
  /*
   * queryActivityStartingFrom:to:toQueue:withHandler:
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionManager.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionManager.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMMotionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionManager.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMMotionManager.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionManager.h	2019-06-01 13:39:16.000000000 -0700
 @@ -74,7 +74,7 @@
   *  Discussion:
@@ -360,8 +360,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMMotionManager.h /Applic
  
  @end
  
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMPedometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMPedometer.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMPedometer.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMPedometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMPedometer.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMPedometer.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMPedometer.h	2019-05-31 00:57:38.000000000 -0700
 @@ -20,7 +20,7 @@
   *      object contains a step count. On supported platforms it also contains
@@ -498,8 +498,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMPedometer.h /Applicatio
  
  @end
  
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMSensorRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMSensorRecorder.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMSensorRecorder.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMSensorRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMSensorRecorder.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMSensorRecorder.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMSensorRecorder.h	2019-05-31 00:59:24.000000000 -0700
 @@ -19,7 +19,7 @@
   * Discussion:
@@ -537,8 +537,8 @@ diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMSensorRecorder.h /Appli
  
  /*
   * isAuthorizedForRecording
-diff -ruN /tmp/66002-6304/CoreMotion.framework/Headers/CMStepCounter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMStepCounter.h
---- /tmp/66002-6304/CoreMotion.framework/Headers/CMStepCounter.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreMotion.framework/Headers/CMStepCounter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMStepCounter.h
+--- /tmp/77478-20930/CoreMotion.framework/Headers/CMStepCounter.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMStepCounter.h	2019-05-31 00:59:24.000000000 -0700
 @@ -27,7 +27,7 @@
   *      Typedef of block to be invoked on every update.  The total step count since startStepCountingUpdatesToQueue

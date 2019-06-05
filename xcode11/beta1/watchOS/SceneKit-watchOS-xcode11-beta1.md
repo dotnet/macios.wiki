@@ -1,8 +1,8 @@
 #SceneKit.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNAnimation.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNAnimation.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h	2019-05-31 00:58:30.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNAnimation.h
@@ -13,8 +13,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNAnimation.h /Application
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNAudioSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNAudioSource.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNAudioSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNAudioSource.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h	2019-06-01 22:38:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNAudioSource.h
@@ -25,8 +25,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNAudioSource.h /Applicati
  //
  
  #import <SceneKit/SCNNode.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNBoundingVolume.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNBoundingVolume.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNBoundingVolume.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNBoundingVolume.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNBoundingVolume.h
@@ -37,8 +37,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNBoundingVolume.h /Applic
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNCamera.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNCamera.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h	2019-05-31 01:00:03.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNCamera.h
@@ -167,8 +167,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNCamera.h /Applications/X
  
  @end
  
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNCameraController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNCameraController.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNCameraController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNCameraController.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNCameraController.h
@@ -179,8 +179,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNCameraController.h /Appl
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNConstraint.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNConstraint.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNConstraint.h
@@ -200,8 +200,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNConstraint.h /Applicatio
   */
  @property(nonatomic, getter=isIncremental) BOOL incremental API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
  
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNGeometry.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNGeometry.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h	2019-06-01 13:40:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNGeometry.h
@@ -221,8 +221,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNGeometry.h /Applications
   */
  @property(nonatomic, retain, nullable) SCNGeometryElement *edgeCreasesElement API_AVAILABLE(macos(10.10));
  
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNHitTest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNHitTest.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNHitTest.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNHitTest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNHitTest.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNHitTest.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNHitTest.h	2019-05-19 20:55:40.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNHitTest.h
@@ -256,8 +256,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNHitTest.h /Applications/
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNJavascript.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNJavascript.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNJavascript.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNJavascript.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNJavascript.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNJavascript.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNJavascript.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNJavascript.h
@@ -268,8 +268,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNJavascript.h /Applicatio
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNLevelOfDetail.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNLevelOfDetail.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNLevelOfDetail.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNLevelOfDetail.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNLevelOfDetail.h
@@ -280,8 +280,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNLevelOfDetail.h /Applica
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNLight.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLight.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNLight.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNLight.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLight.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNLight.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLight.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNLight.h
@@ -418,8 +418,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNLight.h /Applications/Xc
  
 -
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNMaterial.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterial.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNMaterial.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNMaterial.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterial.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNMaterial.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterial.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNMaterial.h
@@ -456,8 +456,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNMaterial.h /Applications
  // MARK: -
  
  /*! 
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNMaterialProperty.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNMaterialProperty.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNMaterialProperty.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNMaterialProperty.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h	2019-05-19 20:55:41.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNMaterialProperty.h
@@ -491,8 +491,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNMaterialProperty.h /Appl
   @property mappingChannel
   @abstract Determines the receiver's mapping channel. Defaults to 0.
   @discussion Geometries potentially have multiple sources of texture coordinates. Every source has a unique mapping channel index. The mapping channel allows to select which source of texture coordinates is used to map the content of the receiver. 
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNMorpher.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNMorpher.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNMorpher.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNMorpher.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h	2019-05-31 01:00:03.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNMorpher.h
@@ -503,8 +503,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNMorpher.h /Applications/
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNNode.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNNode.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNNode.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNNode.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNNode.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNNode.h
@@ -515,8 +515,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNNode.h /Applications/Xco
  //
  
  #import <SceneKit/SCNAnimation.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNParametricGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParametricGeometry.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNParametricGeometry.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNParametricGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParametricGeometry.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNParametricGeometry.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParametricGeometry.h	2019-06-01 13:42:55.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNParametricGeometry.h
@@ -527,8 +527,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNParametricGeometry.h /Ap
  //
  
  #import <SceneKit/SCNGeometry.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNParticleSystem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNParticleSystem.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNParticleSystem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNParticleSystem.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h	2019-06-01 22:38:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNParticleSystem.h
@@ -548,8 +548,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNParticleSystem.h /Applic
  
  // Specifies which property to use as input for the input mode "SCNParticleInputModeOverOtherProperty".
  @property(nonatomic, copy, nullable) SCNParticleProperty inputProperty;
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsBehavior.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBehavior.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsBehavior.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsBehavior.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBehavior.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsBehavior.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBehavior.h	2019-06-01 13:42:56.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsBehavior.h
@@ -560,8 +560,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsBehavior.h /Appli
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsBody.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsBody.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsBody.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsBody.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h	2019-06-01 13:42:55.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsBody.h
@@ -572,8 +572,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsBody.h /Applicati
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsContact.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsContact.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsContact.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsContact.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsContact.h
@@ -584,8 +584,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsContact.h /Applic
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsField.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsField.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsField.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsField.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h	2019-05-19 20:55:41.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsField.h
@@ -596,8 +596,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsField.h /Applicat
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsShape.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsShape.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsShape.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsShape.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h	2019-05-31 01:00:03.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsShape.h
@@ -608,8 +608,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsShape.h /Applicat
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsWorld.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsWorld.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsWorld.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNPhysicsWorld.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsWorld.h
@@ -620,8 +620,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNPhysicsWorld.h /Applicat
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNReferenceNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNReferenceNode.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNReferenceNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNReferenceNode.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNReferenceNode.h
@@ -632,8 +632,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNReferenceNode.h /Applica
  //
  
  #import <SceneKit/SCNNode.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNRenderer.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNRenderer.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNRenderer.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNRenderer.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNRenderer.h	2019-05-31 01:00:03.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNRenderer.h
@@ -678,8 +678,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNRenderer.h /Applications
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNScene.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNScene.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNScene.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNScene.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNScene.h	2019-05-31 00:58:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNScene.h
@@ -742,8 +742,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNScene.h /Applications/Xc
  @end
  
  
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNSceneRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNSceneRenderer.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNSceneRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNSceneRenderer.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h	2019-06-01 22:41:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNSceneRenderer.h
@@ -836,8 +836,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNSceneRenderer.h /Applica
  
  /*!
   @protocol SCNSceneRendererDelegate
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNSceneSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNSceneSource.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNSceneSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNSceneSource.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h	2019-06-01 22:40:17.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNSceneSource.h
@@ -859,8 +859,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNSceneSource.h /Applicati
   */
  SCN_EXPORT SCNSceneSourceLoadingOption const SCNSceneSourceLoadingOptionPreserveOriginalTopology API_AVAILABLE(macos(10.12), ios(10.0), tvos(10.0));
  
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNShadable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNShadable.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNShadable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNShadable.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h	2019-06-01 22:41:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNShadable.h
@@ -960,8 +960,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNShadable.h /Applications
   | } _surface;
   |
   | Access: ReadWrite
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNSkinner.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSkinner.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNSkinner.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNSkinner.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSkinner.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNSkinner.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSkinner.h	2019-05-31 01:00:03.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNSkinner.h
@@ -972,8 +972,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNSkinner.h /Applications/
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNTechnique.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTechnique.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNTechnique.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNTechnique.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTechnique.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNTechnique.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTechnique.h	2019-05-31 00:58:31.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNTechnique.h
@@ -1026,8 +1026,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNTechnique.h /Application
  @end
  
  
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTransaction.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SCNTransaction.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTransaction.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SCNTransaction.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTransaction.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNTransaction.h
@@ -1038,8 +1038,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SCNTransaction.h /Applicati
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SceneKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SceneKit.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SceneKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SceneKit.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SceneKit.h
@@ -1057,8 +1057,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SceneKit.h /Applications/Xc
 +
 +//deprecated
 +#import <SceneKit/SceneKitDeprecated.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SceneKitAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitAvailability.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SceneKitAvailability.h	2019-06-05 16:03:27.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SceneKitAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitAvailability.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SceneKitAvailability.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitAvailability.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SceneKitAvailability.h
@@ -1069,8 +1069,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SceneKitAvailability.h /App
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SceneKitDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitDeprecated.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SceneKitDeprecated.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SceneKitDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitDeprecated.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SceneKitDeprecated.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitDeprecated.h	2019-05-31 01:00:47.000000000 -0700
 @@ -0,0 +1,76 @@
 +//
@@ -1149,8 +1149,8 @@ diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SceneKitDeprecated.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/SceneKit.framework/Headers/SceneKitTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h
---- /tmp/66002-6304/SceneKit.framework/Headers/SceneKitTypes.h	2019-06-05 16:03:28.000000000 -0700
+diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SceneKitTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h
+--- /tmp/77478-20930/SceneKit.framework/Headers/SceneKitTypes.h	2019-06-05 16:46:30.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,24 +2,37 @@
  //  SceneKitTypes.h

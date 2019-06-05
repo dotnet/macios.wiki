@@ -1,8 +1,8 @@
 #SystemConfiguration.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/SystemConfiguration.framework/Headers/CaptiveNetwork.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/CaptiveNetwork.h
---- /tmp/64254-22290/SystemConfiguration.framework/Headers/CaptiveNetwork.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/SystemConfiguration.framework/Headers/CaptiveNetwork.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/CaptiveNetwork.h
+--- /tmp/75715-31464/SystemConfiguration.framework/Headers/CaptiveNetwork.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/CaptiveNetwork.h	2019-05-18 18:16:36.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -19,8 +19,8 @@ diff -ruN /tmp/64254-22290/SystemConfiguration.framework/Headers/CaptiveNetwork.
      API_AVAILABLE(ios(4.1))
      API_UNAVAILABLE(macos, tvos, watchos);
  
-diff -ruN /tmp/64254-22290/SystemConfiguration.framework/Headers/SCNetworkConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SCNetworkConfiguration.h
---- /tmp/64254-22290/SystemConfiguration.framework/Headers/SCNetworkConfiguration.h	2019-06-05 16:03:04.000000000 -0700
+diff -ruN /tmp/75715-31464/SystemConfiguration.framework/Headers/SCNetworkConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SCNetworkConfiguration.h
+--- /tmp/75715-31464/SystemConfiguration.framework/Headers/SCNetworkConfiguration.h	2019-06-05 16:46:10.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SCNetworkConfiguration.h	2019-06-01 13:41:01.000000000 -0700
 @@ -577,13 +577,15 @@
  		media subtype and options.
@@ -49,8 +49,8 @@ diff -ruN /tmp/64254-22290/SystemConfiguration.framework/Headers/SCNetworkConfig
  	@result TRUE if the configuration was updated; FALSE if an error was encountered.
   */
  Boolean
-diff -ruN /tmp/64254-22290/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h
---- /tmp/64254-22290/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h
+--- /tmp/75715-31464/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h	2019-06-01 22:38:53.000000000 -0700
 @@ -252,11 +252,10 @@
   *   kSCPropNetPPPDisconnectOnLogout                    "DisconnectOnLogout"           CFNumber (0 or 1)
@@ -119,8 +119,8 @@ diff -ruN /tmp/64254-22290/SystemConfiguration.framework/Headers/SCSchemaDefinit
  #define kSCPropNetPPPAuthEAPPlugins kSCPropNetPPPAuthEAPPlugins
  
  /*!
-diff -ruN /tmp/64254-22290/SystemConfiguration.framework/Headers/SystemConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SystemConfiguration.h
---- /tmp/64254-22290/SystemConfiguration.framework/Headers/SystemConfiguration.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/SystemConfiguration.framework/Headers/SystemConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SystemConfiguration.h
+--- /tmp/75715-31464/SystemConfiguration.framework/Headers/SystemConfiguration.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SystemConfiguration.h	2019-06-01 13:41:01.000000000 -0700
 @@ -169,8 +169,9 @@
  /*!

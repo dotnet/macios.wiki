@@ -3,8 +3,8 @@ while (<>) {
 	($mac, $ios) = /NS_AVAILABLE\(([0-9_]+), ?([0-9_]+)\)/;
 	$mac =~ s/_/\./;
 	$ios =~ s/_/\./;
-	$mac = "mac($mac)";
-	$ios = "ios($mac)";
+	$mac = "macos($mac)";
+	$ios = "ios($ios)";
 	$_ =~ s/NS_AVAILABLE\(([0-9_]+), ?([0-9_]+)\)/API_AVAILABLE($mac, $ios)/;
     }
     if (/NS_AVAILABLE_IOS\(/){

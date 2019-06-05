@@ -1,8 +1,8 @@
 #PushKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/PushKit.framework/Headers/PKPushCredentials.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h
---- /tmp/56682-11169/PushKit.framework/Headers/PKPushCredentials.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/PushKit.framework/Headers/PKPushCredentials.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h
+--- /tmp/68177-12107/PushKit.framework/Headers/PKPushCredentials.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h	2019-06-01 13:44:16.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -13,8 +13,8 @@ diff -ruN /tmp/56682-11169/PushKit.framework/Headers/PKPushCredentials.h /Applic
  @interface PKPushCredentials : NSObject
  
  @property (readonly,copy) PKPushType type;
-diff -ruN /tmp/56682-11169/PushKit.framework/Headers/PKPushPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h
---- /tmp/56682-11169/PushKit.framework/Headers/PKPushPayload.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/PushKit.framework/Headers/PKPushPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h
+--- /tmp/68177-12107/PushKit.framework/Headers/PKPushPayload.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h	2019-06-01 13:44:16.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -25,8 +25,8 @@ diff -ruN /tmp/56682-11169/PushKit.framework/Headers/PKPushPayload.h /Applicatio
  @interface PKPushPayload : NSObject
  
  @property (readonly,copy) PKPushType type;
-diff -ruN /tmp/56682-11169/PushKit.framework/Headers/PKPushRegistry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h
---- /tmp/56682-11169/PushKit.framework/Headers/PKPushRegistry.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/PushKit.framework/Headers/PKPushRegistry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h
+--- /tmp/68177-12107/PushKit.framework/Headers/PKPushRegistry.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h	2019-05-31 01:00:45.000000000 -0700
 @@ -13,9 +13,9 @@
  /* PKPushType constants can be used to register for a PKPushType-specific push token or to identify received push

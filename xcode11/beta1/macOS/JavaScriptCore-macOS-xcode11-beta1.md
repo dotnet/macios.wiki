@@ -1,8 +1,8 @@
 #JavaScriptCore.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContext.h
---- /tmp/59329-18111/JavaScriptCore.framework/Headers/JSContext.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/JavaScriptCore.framework/Headers/JSContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContext.h
+--- /tmp/70810-24984/JavaScriptCore.framework/Headers/JSContext.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContext.h	2019-05-23 22:29:05.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -65,8 +65,8 @@ diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSContext.h /Applica
  @end
  
  #endif
-diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSContextRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContextRef.h
---- /tmp/59329-18111/JavaScriptCore.framework/Headers/JSContextRef.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/JavaScriptCore.framework/Headers/JSContextRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContextRef.h
+--- /tmp/70810-24984/JavaScriptCore.framework/Headers/JSContextRef.h	2019-06-05 16:45:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSContextRef.h	2019-06-01 13:41:12.000000000 -0700
 @@ -53,7 +53,7 @@
   JSContextGroup's run loop once it has been created.
@@ -148,8 +148,8 @@ diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSContextRef.h /Appl
  
  #ifdef __cplusplus
  }
-diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSManagedValue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSManagedValue.h
---- /tmp/59329-18111/JavaScriptCore.framework/Headers/JSManagedValue.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/JavaScriptCore.framework/Headers/JSManagedValue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSManagedValue.h
+--- /tmp/70810-24984/JavaScriptCore.framework/Headers/JSManagedValue.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSManagedValue.h	2019-05-23 22:29:06.000000000 -0700
 @@ -57,7 +57,7 @@
  @result The new JSManagedValue.
@@ -160,8 +160,8 @@ diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSManagedValue.h /Ap
  
  /*!
  @method
-diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSObjectRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSObjectRef.h
---- /tmp/59329-18111/JavaScriptCore.framework/Headers/JSObjectRef.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/JavaScriptCore.framework/Headers/JSObjectRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSObjectRef.h
+--- /tmp/70810-24984/JavaScriptCore.framework/Headers/JSObjectRef.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSObjectRef.h	2019-05-23 22:29:06.000000000 -0700
 @@ -441,7 +441,7 @@
   @discussion The behavior of this function does not exactly match the behavior of the built-in Array constructor. Specifically, if one argument 
@@ -199,8 +199,8 @@ diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSObjectRef.h /Appli
  
  /*!
  @function
-diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSTypedArray.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSTypedArray.h
---- /tmp/59329-18111/JavaScriptCore.framework/Headers/JSTypedArray.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/JavaScriptCore.framework/Headers/JSTypedArray.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSTypedArray.h
+--- /tmp/70810-24984/JavaScriptCore.framework/Headers/JSTypedArray.h	2019-06-05 16:45:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSTypedArray.h	2019-06-01 13:43:41.000000000 -0700
 @@ -45,7 +45,7 @@
   @param exception    A pointer to a JSValueRef in which to store an exception, if any. Pass NULL if you do not care to store an exception.
@@ -310,8 +310,8 @@ diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSTypedArray.h /Appl
  
  #ifdef __cplusplus
  }
-diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSValue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValue.h
---- /tmp/59329-18111/JavaScriptCore.framework/Headers/JSValue.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/JavaScriptCore.framework/Headers/JSValue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValue.h
+--- /tmp/70810-24984/JavaScriptCore.framework/Headers/JSValue.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValue.h	2019-05-23 22:29:06.000000000 -0700
 @@ -349,13 +349,13 @@
  @property
@@ -329,8 +329,8 @@ diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSValue.h /Applicati
  
  /*!
  @method
-diff -ruN /tmp/59329-18111/JavaScriptCore.framework/Headers/JSValueRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValueRef.h
---- /tmp/59329-18111/JavaScriptCore.framework/Headers/JSValueRef.h	2019-06-05 16:02:46.000000000 -0700
+diff -ruN /tmp/70810-24984/JavaScriptCore.framework/Headers/JSValueRef.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValueRef.h
+--- /tmp/70810-24984/JavaScriptCore.framework/Headers/JSValueRef.h	2019-06-05 16:45:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValueRef.h	2019-06-01 13:41:11.000000000 -0700
 @@ -51,7 +51,7 @@
      kJSTypeNumber,

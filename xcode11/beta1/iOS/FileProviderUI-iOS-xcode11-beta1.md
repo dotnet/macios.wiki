@@ -1,8 +1,8 @@
 #FileProviderUI.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h
---- /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h
+--- /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h	2019-06-01 13:43:02.000000000 -0700
 @@ -16,13 +16,16 @@
  
@@ -22,8 +22,8 @@ diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionC
  
  @property (readonly, copy, nullable) NSFileProviderDomainIdentifier domainIdentifier;
  
-diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionController.h
---- /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIActionExtensionController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionController.h
+--- /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIActionExtensionController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionController.h	2019-06-01 13:43:02.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -54,8 +54,8 @@ diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionC
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionViewController.h
---- /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionViewController.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIActionExtensionViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionViewController.h
+--- /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIActionExtensionViewController.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionViewController.h	2019-06-01 13:43:02.000000000 -0700
 @@ -5,16 +5,30 @@
  //  Copyright © 2016 Apple Inc. All rights reserved.
@@ -91,8 +91,8 @@ diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIActionExtensionV
  
  @property (nonatomic, readonly, strong) FPUIActionExtensionContext *extensionContext;
  
-diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIBase.h
---- /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIBase.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIBase.h
+--- /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIBase.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIBase.h	2019-06-01 13:43:02.000000000 -0700
 @@ -1,11 +1,12 @@
  //
@@ -109,8 +109,8 @@ diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FPUIBase.h /Applicat
  #define FPUI_EXPORT __attribute__((visibility("default")))
 -#define FPUI_AVAILABLE FPUI_EXPORT API_AVAILABLE(ios(11.0))
 +#define FPUI_AVAILABLE(...) FPUI_EXPORT API_AVAILABLE(__VA_ARGS__)
-diff -ruN /tmp/56682-11169/FileProviderUI.framework/Headers/FileProviderUI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FileProviderUI.h
---- /tmp/56682-11169/FileProviderUI.framework/Headers/FileProviderUI.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FileProviderUI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FileProviderUI.h
+--- /tmp/68177-12107/FileProviderUI.framework/Headers/FileProviderUI.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FileProviderUI.h	2019-06-01 13:43:02.000000000 -0700
 @@ -8,5 +8,6 @@
  #import <Foundation/Foundation.h>

@@ -1,8 +1,8 @@
 #CoreFoundation.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAttributedString.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFAttributedString.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAttributedString.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFAttributedString.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAttributedString.h	2019-05-31 00:58:15.000000000 -0700
 @@ -1,3 +1,12 @@
 +// This source file is part of the Swift.org open source project
@@ -17,8 +17,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFAttributedString.h 
  /*	CFAttributedString.h
  	Copyright (c) 2004-2018, Apple Inc. All rights reserved.
  */
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAvailability.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFAvailability.h	2019-06-05 16:03:25.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAvailability.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFAvailability.h	2019-06-05 16:46:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAvailability.h	2019-05-31 00:59:52.000000000 -0700
 @@ -10,23 +10,23 @@
  #if !defined(__COREFOUNDATION_CFAVAILABILITY__)
@@ -98,8 +98,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFAvailability.h /App
  // Enums and Options
  #if __has_attribute(enum_extensibility)
  #define __CF_ENUM_ATTRIBUTES __attribute__((enum_extensibility(open)))
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFBase.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFBase.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFBase.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFBase.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFBase.h	2019-06-01 22:39:57.000000000 -0700
 @@ -68,16 +68,16 @@
  #include <stdbool.h>
@@ -147,8 +147,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFBase.h /Application
  #endif
  
  CF_EXTERN_C_END
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFBundle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFBundle.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFBundle.h	2019-06-05 16:03:25.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFBundle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFBundle.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFBundle.h	2019-06-05 16:46:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFBundle.h	2019-05-31 00:58:16.000000000 -0700
 @@ -311,7 +311,7 @@
  #endif
@@ -174,8 +174,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFBundle.h /Applicati
  
  CF_EXTERN_C_END
  CF_IMPLICIT_BRIDGING_DISABLED
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFByteOrder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFByteOrder.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFByteOrder.h	2019-06-05 16:03:25.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFByteOrder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFByteOrder.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFByteOrder.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFByteOrder.h	2019-05-31 00:59:53.000000000 -0700
 @@ -11,7 +11,7 @@
  #define __COREFOUNDATION_CFBYTEORDER__ 1
@@ -186,8 +186,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFByteOrder.h /Applic
  #include <libkern/OSByteOrder.h>
  #define CF_USE_OSBYTEORDER_H 1
  #endif
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFDate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFDate.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFDate.h	2019-06-05 16:03:25.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFDate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFDate.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFDate.h	2019-06-05 16:46:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFDate.h	2019-06-01 22:38:12.000000000 -0700
 @@ -67,7 +67,7 @@
      SInt8 hour;
@@ -256,8 +256,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFDate.h /Application
  
  CF_EXTERN_C_END
  
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFFileSecurity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFFileSecurity.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFFileSecurity.h	2019-06-05 16:03:25.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFFileSecurity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFFileSecurity.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFFileSecurity.h	2019-06-05 16:46:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFFileSecurity.h	2019-06-01 22:38:11.000000000 -0700
 @@ -7,7 +7,7 @@
  
@@ -268,8 +268,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFFileSecurity.h /App
  
  #if !defined(__COREFOUNDATION_CFFILESECURITY__)
  #define __COREFOUNDATION_CFFILESECURITY__ 1
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFRunLoop.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFRunLoop.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFRunLoop.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFRunLoop.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFRunLoop.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFRunLoop.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFRunLoop.h	2019-06-01 13:42:36.000000000 -0700
 @@ -14,7 +14,7 @@
  #include <CoreFoundation/CFArray.h>
@@ -289,8 +289,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFRunLoop.h /Applicat
      mach_port_t	(*getPort)(void *info);
      void *	(*perform)(void *msg, CFIndex size, CFAllocatorRef allocator, void *info);
  #else
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFString.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFString.h	2019-06-05 16:03:26.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFString.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFString.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFString.h	2019-05-31 00:59:52.000000000 -0700
 @@ -150,39 +150,50 @@
  
@@ -366,8 +366,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFString.h /Applicati
  #define CF_FORMAT_FUNCTION(F,A) __attribute__((format(CFString, F, A)))
  #define CF_FORMAT_ARGUMENT(A) __attribute__((format_arg(A)))
  #else
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFURL.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFURL.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFURL.h	2019-06-05 16:03:25.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFURL.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFURL.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFURL.h	2019-06-05 16:46:29.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFURL.h	2019-06-01 22:39:58.000000000 -0700
 @@ -254,8 +254,7 @@
  /* corresponding characters.  If charactersToLeaveEscaped is NULL, */
@@ -447,8 +447,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFURL.h /Applications
  
  CF_EXTERN_C_END
  CF_IMPLICIT_BRIDGING_DISABLED
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFURLEnumerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFURLEnumerator.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFURLEnumerator.h	2019-06-05 16:03:25.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFURLEnumerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFURLEnumerator.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFURLEnumerator.h	2019-06-05 16:46:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFURLEnumerator.h	2019-05-23 22:04:04.000000000 -0700
 @@ -5,7 +5,7 @@
  
@@ -467,8 +467,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFURLEnumerator.h /Ap
  };
  
  /* CFURLEnumeratorCreateForDirectoryURL - Creates a directory enumerator, flat or recursive. Client specifies the directory URL to enumerate, a bit array of options, and an optional array of property keys to pre-fetch for the found URLs. Specifying pre-fetch properties allows the implementation to optimize device access by using bulk operations when available. Pre-fetching more properties than are actually needed may degrade performance.
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFUserNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFUserNotification.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFUserNotification.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFUserNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFUserNotification.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFUserNotification.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFUserNotification.h	2019-05-31 00:58:15.000000000 -0700
 @@ -0,0 +1,185 @@
 +/*	CFUserNotification.h
@@ -656,8 +656,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFUserNotification.h 
 +
 +#endif /* ! __COREFOUNDATION_CFUSERNOTIFICATION__ */
 +
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFXMLNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFXMLNode.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFXMLNode.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFXMLNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFXMLNode.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFXMLNode.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFXMLNode.h	2019-05-23 22:04:04.000000000 -0700
 @@ -0,0 +1,201 @@
 +/*	CFXMLNode.h
@@ -861,8 +861,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFXMLNode.h /Applicat
 +#endif /* ! __COREFOUNDATION_CFXMLNODE__ */
 +
 +#endif /* TARGET_OS_OSX */
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFXMLParser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFXMLParser.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CFXMLParser.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CFXMLParser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFXMLParser.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CFXMLParser.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFXMLParser.h	2019-05-31 00:58:15.000000000 -0700
 @@ -0,0 +1,278 @@
 +/*	CFXMLParser.h
@@ -1143,8 +1143,8 @@ diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CFXMLParser.h /Applic
 +#endif /* ! __COREFOUNDATION_CFXMLPARSER__ */
 +
 +#endif /* TARGET_OS_OSX */
-diff -ruN /tmp/66002-6304/CoreFoundation.framework/Headers/CoreFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CoreFoundation.h
---- /tmp/66002-6304/CoreFoundation.framework/Headers/CoreFoundation.h	2019-06-05 16:03:25.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreFoundation.framework/Headers/CoreFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CoreFoundation.h
+--- /tmp/77478-20930/CoreFoundation.framework/Headers/CoreFoundation.h	2019-06-05 16:46:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CoreFoundation.h	2019-05-31 00:59:52.000000000 -0700
 @@ -69,7 +69,7 @@
  #include <CoreFoundation/CFUtilities.h>

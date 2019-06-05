@@ -1,8 +1,8 @@
 #LocalAuthentication.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAContext.h
---- /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h	2019-06-05 16:02:41.000000000 -0700
+diff -ruN /tmp/70810-24984/LocalAuthentication.framework/Headers/LAContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAContext.h
+--- /tmp/70810-24984/LocalAuthentication.framework/Headers/LAContext.h	2019-06-05 16:45:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAContext.h	2019-05-25 22:26:00.000000000 -0700
 @@ -29,7 +29,7 @@
      ///             either at login window or in the preference sheets or even in application by the means of
@@ -78,7 +78,7 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Ap
  ///             used for policy evaluation and an attempt to do so will fail with LAErrorInvalidContext.
  ///
  ///             Invalidating a context that has been already invalidated has no effect.
--- (void)invalidate API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-- (void)invalidate API_AVAILABLE(macos(10.11), ios(9.0));
 +- (void)invalidate API_AVAILABLE(macos(10.11), ios(9.0), watchos(3.0), tvos(10.0));
  
  typedef NS_ENUM(NSInteger, LACredentialType)
@@ -98,7 +98,7 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Ap
  /// @return YES if the credential was set successfully, NO otherwise.
  ///
  - (BOOL)setCredential:(nullable NSData *)credential
--                 type:(LACredentialType)type API_AVAILABLE(mac(10.11), ios(mac(10.11))) __WATCHOS_AVAILABLE(3.0) __TVOS_AVAILABLE(11.0);
+-                 type:(LACredentialType)type API_AVAILABLE(macos(10.11), ios(9.0)) __WATCHOS_AVAILABLE(3.0) __TVOS_AVAILABLE(11.0);
 +                 type:(LACredentialType)type API_AVAILABLE(macos(10.11), ios(9.0), watchos(3.0), tvos(10.0));
  
  /// Reveals if credential was set with this context.
@@ -107,7 +107,7 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Ap
  ///
  /// @return YES on success, NO otherwise.
  ///
--- (BOOL)isCredentialSet:(LACredentialType)type API_AVAILABLE(mac(10.11), ios(mac(10.11))) __WATCHOS_AVAILABLE(3.0) __TVOS_AVAILABLE(11.0);
+-- (BOOL)isCredentialSet:(LACredentialType)type API_AVAILABLE(macos(10.11), ios(9.0)) __WATCHOS_AVAILABLE(3.0) __TVOS_AVAILABLE(11.0);
 +- (BOOL)isCredentialSet:(LACredentialType)type API_AVAILABLE(macos(10.11), ios(9.0), watchos(3.0), tvos(10.0));
  
  typedef NS_ENUM(NSInteger, LAAccessControlOperation)
@@ -131,7 +131,7 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Ap
                      operation:(LAAccessControlOperation)operation
                localizedReason:(NSString *)localizedReason
                          reply:(void(^)(BOOL success, NSError * __nullable error))reply
--                        API_AVAILABLE(mac(10.11), ios(mac(10.11))) __WATCHOS_AVAILABLE(3.0) __TVOS_UNAVAILABLE;
+-                        API_AVAILABLE(macos(10.11), ios(9.0)) __WATCHOS_AVAILABLE(3.0) __TVOS_UNAVAILABLE;
 +                        API_AVAILABLE(macos(10.11), ios(9.0), watchos(3.0)) API_UNAVAILABLE(tvos);
  
  /// Fallback button title.
@@ -146,7 +146,7 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Ap
  /// Cancel button title.
  /// @discussion Allows cancel button title customization. A default title "Cancel" is used when
  ///             this property is left nil or is set to empty string.
--@property (nonatomic, nullable, copy) NSString *localizedCancelTitle API_AVAILABLE(mac(10.12), ios(mac(10.12)));
+-@property (nonatomic, nullable, copy) NSString *localizedCancelTitle API_AVAILABLE(macos(10.12), ios(10.0));
 -
 -/// Allows setting the limit for the number of failures during biometric authentication.
 -///
@@ -165,7 +165,7 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Ap
  ///
  /// @warning Please note that the value returned by this property can change exceptionally between major OS versions even if
  ///          the state of biometry has not changed.
--@property (nonatomic, nullable, readonly) NSData *evaluatedPolicyDomainState API_AVAILABLE(mac(10.11), ios(mac(10.11))) __WATCHOS_UNAVAILABLE __TVOS_UNAVAILABLE;
+-@property (nonatomic, nullable, readonly) NSData *evaluatedPolicyDomainState API_AVAILABLE(macos(10.11), ios(9.0)) __WATCHOS_UNAVAILABLE __TVOS_UNAVAILABLE;
 +@property (nonatomic, nullable, readonly) NSData *evaluatedPolicyDomainState API_AVAILABLE(macos(10.11), ios(9.0)) API_UNAVAILABLE(watchos, tvos);
  
  /// Time interval for accepting a successful Touch ID or Face ID device unlock (on the lock screen) from the past.
@@ -174,7 +174,7 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Ap
  ///             the accepted interval.
  ///
  /// @see LATouchIDAuthenticationMaximumAllowableReuseDuration
--@property (nonatomic) NSTimeInterval touchIDAuthenticationAllowableReuseDuration API_AVAILABLE(mac(10.12), ios(mac(10.12))) __WATCHOS_UNAVAILABLE __TVOS_UNAVAILABLE;
+-@property (nonatomic) NSTimeInterval touchIDAuthenticationAllowableReuseDuration API_AVAILABLE(macos(10.12), ios(9.0)) __WATCHOS_UNAVAILABLE __TVOS_UNAVAILABLE;
 +@property (nonatomic) NSTimeInterval touchIDAuthenticationAllowableReuseDuration API_AVAILABLE(macos(10.12), ios(9.0)) API_UNAVAILABLE(watchos, tvos);
  
  /// Allows setting the default localized authentication reason on context.
@@ -188,8 +188,8 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAContext.h /Ap
  } API_AVAILABLE(macos(10.13.2), ios(11.0)) API_UNAVAILABLE(watchos, tvos);
  
  
-diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAError.h
---- /tmp/59329-18111/LocalAuthentication.framework/Headers/LAError.h	2019-06-05 16:02:41.000000000 -0700
+diff -ruN /tmp/70810-24984/LocalAuthentication.framework/Headers/LAError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAError.h
+--- /tmp/70810-24984/LocalAuthentication.framework/Headers/LAError.h	2019-06-05 16:45:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAError.h	2019-05-25 22:26:00.000000000 -0700
 @@ -39,26 +39,29 @@
  
@@ -227,8 +227,8 @@ diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAError.h /Appl
  
  /// LocalAuthentication error domain.
  extern NSString *const __nonnull LAErrorDomain
-diff -ruN /tmp/59329-18111/LocalAuthentication.framework/Headers/LAPublicDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAPublicDefines.h
---- /tmp/59329-18111/LocalAuthentication.framework/Headers/LAPublicDefines.h	2019-06-05 16:02:41.000000000 -0700
+diff -ruN /tmp/70810-24984/LocalAuthentication.framework/Headers/LAPublicDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAPublicDefines.h
+--- /tmp/70810-24984/LocalAuthentication.framework/Headers/LAPublicDefines.h	2019-06-05 16:45:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAPublicDefines.h	2019-05-25 22:26:01.000000000 -0700
 @@ -9,12 +9,10 @@
  #define LocalAuthentication_LAPublicDefines_h

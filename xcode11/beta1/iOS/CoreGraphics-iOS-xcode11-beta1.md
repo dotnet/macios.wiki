@@ -1,8 +1,8 @@
 #CoreGraphics.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGBase.h
---- /tmp/56682-11169/CoreGraphics.framework/Headers/CGBase.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGBase.h
+--- /tmp/68177-12107/CoreGraphics.framework/Headers/CGBase.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGBase.h	2019-06-01 22:38:06.000000000 -0700
 @@ -46,9 +46,9 @@
  
@@ -29,8 +29,8 @@ diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGBase.h /Applications
  /* 'cg_nullable' will be dropped for new Swift clients. All others get currently the old behavior */
  
  #if defined(__swift__)
-diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGColor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColor.h
---- /tmp/56682-11169/CoreGraphics.framework/Headers/CGColor.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGColor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColor.h
+--- /tmp/68177-12107/CoreGraphics.framework/Headers/CGColor.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColor.h	2019-06-01 22:39:49.000000000 -0700
 @@ -43,6 +43,15 @@
    CGFloat yellow, CGFloat black, CGFloat alpha)
@@ -48,8 +48,8 @@ diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGColor.h /Application
  /* Return a constant color. As `CGColorGetConstantColor' is not a "Copy" or
     "Create" function, it does not necessarily return a new reference each
     time it's called. As a consequence, you should not release the returned
-diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGColorConversionInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorConversionInfo.h
---- /tmp/56682-11169/CoreGraphics.framework/Headers/CGColorConversionInfo.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGColorConversionInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorConversionInfo.h
+--- /tmp/68177-12107/CoreGraphics.framework/Headers/CGColorConversionInfo.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorConversionInfo.h	2019-06-01 13:42:25.000000000 -0700
 @@ -31,6 +31,9 @@
  CG_EXTERN CGColorConversionInfoRef __nullable CGColorConversionInfoCreate(cg_nullable CGColorSpaceRef src, cg_nullable CGColorSpaceRef dst)
@@ -61,8 +61,8 @@ diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGColorConversionInfo.
  /* Create CGColorConversionInfoRef from a list of CG color spaces, transform types and rendering intents.
   * ColorSpaces are iterated from first to last. The list of triples:
   * {CGColorSpaceRef, CGColorConversionInfoTransformType, CGColorRenderingIntent} must be terminated with NULL
-diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGColorSpace.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h
---- /tmp/56682-11169/CoreGraphics.framework/Headers/CGColorSpace.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGColorSpace.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h
+--- /tmp/68177-12107/CoreGraphics.framework/Headers/CGColorSpace.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h	2019-06-01 13:42:26.000000000 -0700
 @@ -122,6 +122,17 @@
  CG_EXTERN const CFStringRef kCGColorSpaceDCIP3
@@ -90,8 +90,8 @@ diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGColorSpace.h /Applic
  /* Return true if `space' can be used as a destination color space; false
   otherwise. */
  
-diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGGeometry.h
---- /tmp/56682-11169/CoreGraphics.framework/Headers/CGGeometry.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGGeometry.h
+--- /tmp/68177-12107/CoreGraphics.framework/Headers/CGGeometry.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGGeometry.h	2019-06-01 13:42:26.000000000 -0700
 @@ -157,7 +157,7 @@
  /* Standardize `rect' -- i.e., convert it to an equivalent rect which has
@@ -136,8 +136,8 @@ diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGGeometry.h /Applicat
      CG_AVAILABLE_STARTING(10.0, 2.0);
  
  /* Make two new rectangles, `slice' and `remainder', by dividing `rect' with
-diff -ruN /tmp/56682-11169/CoreGraphics.framework/Headers/CGPDFContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFContext.h
---- /tmp/56682-11169/CoreGraphics.framework/Headers/CGPDFContext.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGPDFContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFContext.h
+--- /tmp/68177-12107/CoreGraphics.framework/Headers/CGPDFContext.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFContext.h	2019-05-31 00:59:49.000000000 -0700
 @@ -302,6 +302,165 @@
  CG_EXTERN void CGPDFContextSetOutline(CGContextRef context, __nullable CFDictionaryRef outline)

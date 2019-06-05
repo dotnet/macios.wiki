@@ -1,8 +1,8 @@
 #CoreAudio.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
---- /tmp/64254-22290/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-06-05 16:03:05.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
+--- /tmp/75715-31464/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-06-05 16:46:11.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-06-01 22:38:18.000000000 -0700
 @@ -1,1408 +1,4 @@
  /*==================================================================================================

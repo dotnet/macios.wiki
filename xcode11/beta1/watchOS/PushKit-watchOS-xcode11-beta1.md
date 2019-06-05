@@ -1,8 +1,8 @@
 #PushKit.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304PushKit.framework/Headers/PKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKDefines.h
---- /tmp/66002-6304PushKit.framework/Headers/PKDefines.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930PushKit.framework/Headers/PKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKDefines.h
+--- /tmp/77478-20930PushKit.framework/Headers/PKDefines.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKDefines.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,16 @@
 +//
@@ -21,8 +21,8 @@ diff -ruN /tmp/66002-6304PushKit.framework/Headers/PKDefines.h /Applications/Xco
 +#endif
 +
 +typedef NSString *PKPushType NS_STRING_ENUM;
-diff -ruN /tmp/66002-6304PushKit.framework/Headers/PKPushCredentials.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h
---- /tmp/66002-6304PushKit.framework/Headers/PKPushCredentials.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930PushKit.framework/Headers/PKPushCredentials.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h
+--- /tmp/77478-20930PushKit.framework/Headers/PKPushCredentials.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h	2019-05-31 01:00:46.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -46,8 +46,8 @@ diff -ruN /tmp/66002-6304PushKit.framework/Headers/PKPushCredentials.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304PushKit.framework/Headers/PKPushPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h
---- /tmp/66002-6304PushKit.framework/Headers/PKPushPayload.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930PushKit.framework/Headers/PKPushPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h
+--- /tmp/77478-20930PushKit.framework/Headers/PKPushPayload.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h	2019-05-31 01:00:46.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -71,8 +71,8 @@ diff -ruN /tmp/66002-6304PushKit.framework/Headers/PKPushPayload.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304PushKit.framework/Headers/PKPushRegistry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h
---- /tmp/66002-6304PushKit.framework/Headers/PKPushRegistry.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930PushKit.framework/Headers/PKPushRegistry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h
+--- /tmp/77478-20930PushKit.framework/Headers/PKPushRegistry.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h	2019-05-31 01:00:45.000000000 -0700
 @@ -0,0 +1,135 @@
 +//
@@ -210,8 +210,8 @@ diff -ruN /tmp/66002-6304PushKit.framework/Headers/PKPushRegistry.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304PushKit.framework/Headers/PushKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.apinotes
---- /tmp/66002-6304PushKit.framework/Headers/PushKit.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930PushKit.framework/Headers/PushKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.apinotes
+--- /tmp/77478-20930PushKit.framework/Headers/PushKit.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.apinotes	2019-05-19 17:57:03.000000000 -0700
 @@ -0,0 +1,43 @@
 +---
@@ -257,8 +257,8 @@ diff -ruN /tmp/66002-6304PushKit.framework/Headers/PushKit.apinotes /Application
 +    - Selector: 'pushTokenForType:'
 +      MethodKind: Instance
 +      SwiftName: 'pushToken(forType:)'
-diff -ruN /tmp/66002-6304PushKit.framework/Headers/PushKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.h
---- /tmp/66002-6304PushKit.framework/Headers/PushKit.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930PushKit.framework/Headers/PushKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.h
+--- /tmp/77478-20930PushKit.framework/Headers/PushKit.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,11 @@
 +//

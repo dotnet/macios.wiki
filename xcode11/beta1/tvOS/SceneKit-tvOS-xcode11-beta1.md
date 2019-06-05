@@ -1,8 +1,8 @@
 #SceneKit.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/ModelIO.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/ModelIO.h
---- /tmp/64254-22290/SceneKit.framework/Headers/ModelIO.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/ModelIO.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/ModelIO.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/ModelIO.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/ModelIO.h	2019-06-01 22:38:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  ModelIO.h
@@ -13,8 +13,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/ModelIO.h /Applications/Xc
  //
  
  #import <ModelIO/ModelIO.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNAnimation.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNAnimation.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h	2019-05-19 20:55:40.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNAnimation.h
@@ -25,8 +25,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNAnimation.h /Applicatio
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNAudioSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNAudioSource.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNAudioSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNAudioSource.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAudioSource.h	2019-06-01 22:38:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNAudioSource.h
@@ -37,8 +37,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNAudioSource.h /Applicat
  //
  
  #import <SceneKit/SCNNode.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNBoundingVolume.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNBoundingVolume.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNBoundingVolume.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNBoundingVolume.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNBoundingVolume.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNBoundingVolume.h
@@ -49,8 +49,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNBoundingVolume.h /Appli
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNCAAnimationExtensions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCAAnimationExtensions.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNCAAnimationExtensions.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNCAAnimationExtensions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCAAnimationExtensions.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNCAAnimationExtensions.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCAAnimationExtensions.h	2019-06-01 22:38:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNCAAnimationExtensions.h
@@ -61,8 +61,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNCAAnimationExtensions.h
  //
  
  #import <SceneKit/SCNAnimation.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNCamera.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNCamera.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCamera.h	2019-05-31 01:00:03.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNCamera.h
@@ -191,8 +191,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNCamera.h /Applications/
  
  @end
  
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNCameraController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNCameraController.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNCameraController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNCameraController.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNCameraController.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNCameraController.h
@@ -203,8 +203,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNCameraController.h /App
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNConstraint.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNConstraint.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNConstraint.h	2019-05-19 20:55:40.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNConstraint.h
@@ -224,8 +224,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNConstraint.h /Applicati
   */
  @property(nonatomic, getter=isIncremental) BOOL incremental API_AVAILABLE(macos(10.13), ios(11.0), tvos(11.0), watchos(4.0));
  
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNGeometry.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNGeometry.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNGeometry.h	2019-06-01 13:40:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNGeometry.h
@@ -245,8 +245,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNGeometry.h /Application
   */
  @property(nonatomic, retain, nullable) SCNGeometryElement *edgeCreasesElement API_AVAILABLE(macos(10.10));
  
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNHitTest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNHitTest.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNHitTest.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNHitTest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNHitTest.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNHitTest.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNHitTest.h	2019-05-19 20:55:40.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNHitTest.h
@@ -280,8 +280,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNHitTest.h /Applications
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNJavascript.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNJavascript.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNJavascript.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNJavascript.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNJavascript.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNJavascript.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNJavascript.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNJavascript.h
@@ -292,8 +292,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNJavascript.h /Applicati
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNLevelOfDetail.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNLevelOfDetail.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNLevelOfDetail.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNLevelOfDetail.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLevelOfDetail.h	2019-06-01 22:38:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNLevelOfDetail.h
@@ -304,8 +304,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNLevelOfDetail.h /Applic
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNLight.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLight.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNLight.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNLight.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLight.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNLight.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNLight.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNLight.h
@@ -442,8 +442,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNLight.h /Applications/X
  
 -
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNMaterial.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterial.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNMaterial.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNMaterial.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterial.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNMaterial.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterial.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNMaterial.h
@@ -480,8 +480,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNMaterial.h /Application
  // MARK: -
  
  /*! 
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNMaterialProperty.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNMaterialProperty.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNMaterialProperty.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNMaterialProperty.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterialProperty.h	2019-05-19 20:55:41.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNMaterialProperty.h
@@ -515,8 +515,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNMaterialProperty.h /App
   @property mappingChannel
   @abstract Determines the receiver's mapping channel. Defaults to 0.
   @discussion Geometries potentially have multiple sources of texture coordinates. Every source has a unique mapping channel index. The mapping channel allows to select which source of texture coordinates is used to map the content of the receiver. 
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNMorpher.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNMorpher.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNMorpher.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNMorpher.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMorpher.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNMorpher.h
@@ -527,8 +527,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNMorpher.h /Applications
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNNode.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNNode.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNNode.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNNode.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNNode.h	2019-05-19 20:55:40.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNNode.h
@@ -547,8 +547,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNNode.h /Applications/Xc
  
  /*! @group Rendering arguments
      @discussion These keys are used for the 'semantic' argument of -[SCNProgram setSemantic:forSymbol:options:]
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNParametricGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParametricGeometry.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNParametricGeometry.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNParametricGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParametricGeometry.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNParametricGeometry.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParametricGeometry.h	2019-06-01 13:42:55.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNParametricGeometry.h
@@ -559,8 +559,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNParametricGeometry.h /A
  //
  
  #import <SceneKit/SCNGeometry.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNParticleSystem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNParticleSystem.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNParticleSystem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNParticleSystem.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNParticleSystem.h	2019-06-01 22:38:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNParticleSystem.h
@@ -580,8 +580,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNParticleSystem.h /Appli
  
  // Specifies which property to use as input for the input mode "SCNParticleInputModeOverOtherProperty".
  @property(nonatomic, copy, nullable) SCNParticleProperty inputProperty;
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsBehavior.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBehavior.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsBehavior.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsBehavior.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBehavior.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsBehavior.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBehavior.h	2019-06-01 13:42:56.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsBehavior.h
@@ -592,8 +592,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsBehavior.h /Appl
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsBody.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsBody.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsBody.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsBody.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsBody.h	2019-06-01 13:42:55.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsBody.h
@@ -604,8 +604,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsBody.h /Applicat
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsContact.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsContact.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsContact.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsContact.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsContact.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsContact.h
@@ -616,8 +616,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsContact.h /Appli
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsField.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsField.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsField.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsField.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsField.h	2019-05-19 20:55:41.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsField.h
@@ -628,8 +628,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsField.h /Applica
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsShape.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsShape.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsShape.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsShape.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsShape.h	2019-06-01 22:38:29.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsShape.h
@@ -640,8 +640,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsShape.h /Applica
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsWorld.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsWorld.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsWorld.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNPhysicsWorld.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNPhysicsWorld.h	2019-05-31 01:00:02.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNPhysicsWorld.h
@@ -652,8 +652,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNPhysicsWorld.h /Applica
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNReferenceNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNReferenceNode.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNReferenceNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNReferenceNode.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNReferenceNode.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNReferenceNode.h
@@ -664,8 +664,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNReferenceNode.h /Applic
  //
  
  #import <SceneKit/SCNNode.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNRenderer.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNRenderer.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNRenderer.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNRenderer.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNRenderer.h	2019-06-01 22:40:18.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNRenderer.h
@@ -710,8 +710,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNRenderer.h /Application
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNScene.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNScene.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNScene.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNScene.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNScene.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNScene.h	2019-06-01 22:38:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNScene.h
@@ -774,8 +774,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNScene.h /Applications/X
  @end
  
  API_AVAILABLE(macos(10.9), ios(10.0), tvos(10.0)) API_UNAVAILABLE(watchos)
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNSceneRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNSceneRenderer.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNSceneRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNSceneRenderer.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneRenderer.h	2019-06-01 22:41:26.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNSceneRenderer.h
@@ -868,8 +868,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNSceneRenderer.h /Applic
  
  /*!
   @protocol SCNSceneRendererDelegate
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNSceneSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNSceneSource.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNSceneSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNSceneSource.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSceneSource.h	2019-06-01 22:40:17.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNSceneSource.h
@@ -891,8 +891,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNSceneSource.h /Applicat
   */
  SCN_EXPORT SCNSceneSourceLoadingOption const SCNSceneSourceLoadingOptionPreserveOriginalTopology API_AVAILABLE(macos(10.12), ios(10.0), tvos(10.0));
  
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNShadable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNShadable.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNShadable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNShadable.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h	2019-06-01 22:41:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNShadable.h
@@ -992,8 +992,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNShadable.h /Application
   | } _surface;
   |
   | Access: ReadWrite
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNSkinner.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSkinner.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNSkinner.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNSkinner.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSkinner.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNSkinner.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNSkinner.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNSkinner.h
@@ -1004,8 +1004,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNSkinner.h /Applications
  //
  
  #import <SceneKit/SceneKitTypes.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNTechnique.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTechnique.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNTechnique.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNTechnique.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTechnique.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNTechnique.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTechnique.h	2019-05-31 00:58:31.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNTechnique.h
@@ -1058,8 +1058,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNTechnique.h /Applicatio
  @end
  
  
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTransaction.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNTransaction.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTransaction.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNTransaction.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNTransaction.h	2019-06-01 22:38:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNTransaction.h
@@ -1070,8 +1070,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNTransaction.h /Applicat
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SCNView.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SCNView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SCNView.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNView.h	2019-06-01 22:41:25.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SCNView.h
@@ -1121,8 +1121,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SCNView.h /Applications/Xc
  
  /*!
   @property antialiasingMode
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SceneKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SceneKit.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SceneKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SceneKit.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKit.h	2019-06-01 22:38:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SceneKit.h
@@ -1140,8 +1140,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SceneKit.h /Applications/X
 +
 +//deprecated
 +#import <SceneKit/SceneKitDeprecated.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SceneKitAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitAvailability.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SceneKitAvailability.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SceneKitAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitAvailability.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SceneKitAvailability.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitAvailability.h	2019-06-01 22:38:28.000000000 -0700
 @@ -2,7 +2,7 @@
  //  SceneKitAvailability.h
@@ -1152,8 +1152,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SceneKitAvailability.h /Ap
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SceneKitDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitDeprecated.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SceneKitDeprecated.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SceneKitDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitDeprecated.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SceneKitDeprecated.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitDeprecated.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,88 @@
 +//
@@ -1244,8 +1244,8 @@ diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SceneKitDeprecated.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/SceneKit.framework/Headers/SceneKitTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h
---- /tmp/64254-22290/SceneKit.framework/Headers/SceneKitTypes.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/SceneKit.framework/Headers/SceneKitTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h
+--- /tmp/75715-31464/SceneKit.framework/Headers/SceneKitTypes.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SceneKitTypes.h	2019-06-01 13:42:55.000000000 -0700
 @@ -2,26 +2,39 @@
  //  SceneKitTypes.h

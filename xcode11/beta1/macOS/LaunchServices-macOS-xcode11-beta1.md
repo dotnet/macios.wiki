@@ -1,8 +1,8 @@
 #LaunchServices.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/IconsCore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/IconsCore.h
---- /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/IconsCore.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/IconsCore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/IconsCore.h
+--- /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/IconsCore.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/IconsCore.h	2019-05-24 21:36:43.000000000 -0700
 @@ -259,38 +259,38 @@
  /* Special folders */
@@ -559,8 +559,8 @@ diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.fram
  
  
  
-diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfo.h
---- /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfo.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfo.h
+--- /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfo.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfo.h	2019-05-24 21:36:43.000000000 -0700
 @@ -49,6 +49,7 @@
  /* ======================================================================================================== */
@@ -678,8 +678,8 @@ diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.fram
  
  
  
-diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfoDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfoDeprecated.h
---- /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfoDeprecated.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfoDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfoDeprecated.h
+--- /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfoDeprecated.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSInfoDeprecated.h	2019-05-24 21:36:43.000000000 -0700
 @@ -55,31 +55,15 @@
    kLSItemInfoExtensionIsHidden		__OS_AVAILABILITY_MSG(macosx, deprecated=10.11, "Use the URL resource property kCFURLHasHiddenExtensionKey or NSURLHasHiddenExtensionKey instead.") = 0x00100000 /* Item has a hidden extension*/
@@ -1030,8 +1030,8 @@ diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.fram
  
  
  
-diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpen.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpen.h
---- /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpen.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpen.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpen.h
+--- /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpen.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpen.h	2019-05-24 21:36:43.000000000 -0700
 @@ -78,7 +78,7 @@
    const AEDesc * __nullable     passThruParams;         /* passed untouched to application as optional parameter*/
@@ -1060,8 +1060,8 @@ diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.fram
  #endif
  
  
-diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpenDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpenDeprecated.h
---- /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpenDeprecated.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpenDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpenDeprecated.h
+--- /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpenDeprecated.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSOpenDeprecated.h	2019-05-24 21:36:43.000000000 -0700
 @@ -26,11 +26,11 @@
  
@@ -1143,8 +1143,8 @@ diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.fram
  #endif
  
  
-diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSQuarantine.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSQuarantine.h
---- /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSQuarantine.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSQuarantine.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSQuarantine.h
+--- /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSQuarantine.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/LSQuarantine.h	2019-05-24 21:36:43.000000000 -0700
 @@ -101,7 +101,7 @@
   *    CarbonLib:        not available
@@ -1254,8 +1254,8 @@ diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.fram
  
  
  
-diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTCoreTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTCoreTypes.h
---- /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTCoreTypes.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTCoreTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTCoreTypes.h
+--- /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTCoreTypes.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTCoreTypes.h	2019-06-01 22:38:09.000000000 -0700
 @@ -95,13 +95,13 @@
   *    UTI: public.disk-image
@@ -1650,8 +1650,8 @@ diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.fram
  
  
  
-diff -ruN /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTType.h
---- /tmp/59329-18111/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTType.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTType.h
+--- /tmp/70810-24984/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTType.h	2019-06-05 16:45:32.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Headers/UTType.h	2019-06-01 13:40:02.000000000 -0700
 @@ -210,39 +210,39 @@
  /*

@@ -1,8 +1,8 @@
 #CoreAudio.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioDriverPlugIn.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioDriverPlugIn.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/AudioDriverPlugIn.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/AudioDriverPlugIn.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioDriverPlugIn.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/AudioDriverPlugIn.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioDriverPlugIn.h	2019-05-23 22:14:13.000000000 -0700
 @@ -44,6 +44,8 @@
  {
@@ -22,8 +22,8 @@ diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioDriverPlugIn.h /Appl
  #if defined(__cplusplus)
  }
  #endif
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardware.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardware.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardware.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/AudioHardware.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardware.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/AudioHardware.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardware.h	2019-05-23 22:14:13.000000000 -0700
 @@ -81,7 +81,7 @@
  #pragma mark Includes
@@ -79,8 +79,8 @@ diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardware.h /Applicat
                          The AudioDeviceIOBlock to register.  Note that this block will be
                          Block_copy'd and the reference maintained until a matching call to
                          AudioDeviceDestroyIOProcID is made.
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwareBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwareBase.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwareBase.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/AudioHardwareBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwareBase.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/AudioHardwareBase.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwareBase.h	2019-05-23 22:14:13.000000000 -0700
 @@ -25,7 +25,7 @@
  //==================================================================================================
@@ -91,8 +91,8 @@ diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwareBase.h /Appl
  
  //==================================================================================================
  
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwareDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwareDeprecated.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwareDeprecated.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/AudioHardwareDeprecated.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwareDeprecated.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/AudioHardwareDeprecated.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwareDeprecated.h	2019-05-23 22:14:13.000000000 -0700
 @@ -16,7 +16,7 @@
  //  Includes
@@ -128,8 +128,8 @@ diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwareDeprecated.h
                          The buffer containing the data to be used to change the property's value.
      @result         An OSStatus indicating success or failure.
  */
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwarePlugIn.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwarePlugIn.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwarePlugIn.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/AudioHardwarePlugIn.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwarePlugIn.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/AudioHardwarePlugIn.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioHardwarePlugIn.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,1106 +0,0 @@
 -/*==================================================================================================
@@ -1238,8 +1238,8 @@ diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioHardwarePlugIn.h /Ap
 -CF_ASSUME_NONNULL_END
 -
 -#endif  //  CoreAudio_AudioHardwarePlugIn_h
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioServerPlugIn.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioServerPlugIn.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/AudioServerPlugIn.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/AudioServerPlugIn.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioServerPlugIn.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/AudioServerPlugIn.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/AudioServerPlugIn.h	2019-05-23 22:14:13.000000000 -0700
 @@ -93,7 +93,7 @@
  #pragma mark -
@@ -1250,8 +1250,8 @@ diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/AudioServerPlugIn.h /Appl
  #include <CoreAudio/AudioHardwareBase.h>
  #include <CoreFoundation/CoreFoundation.h>
  #if COREFOUNDATION_CFPLUGINCOM_SEPARATE
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/CoreAudio.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudio.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/CoreAudio.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/CoreAudio.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudio.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/CoreAudio.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudio.h	2019-05-23 22:14:13.000000000 -0700
 @@ -14,14 +14,8 @@
  #if !defined(CoreAudio_CoreAudio_h)
@@ -1271,8 +1271,8 @@ diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/CoreAudio.h /Applications
 +#include <CoreAudio/HostTime.h>
  
  #endif
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-05-23 22:14:13.000000000 -0700
 @@ -1,1408 +1,4 @@
  /*==================================================================================================
@@ -2685,8 +2685,8 @@ diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/CoreAudioTypes.h /Applica
 -
 -#endif  //  CoreAudio_CoreAudioTypes_h
 +#include <CoreAudioTypes/CoreAudioTypes.h>
-diff -ruN /tmp/59329-18111/CoreAudio.framework/Headers/HostTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/HostTime.h
---- /tmp/59329-18111/CoreAudio.framework/Headers/HostTime.h	2019-06-05 16:02:26.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreAudio.framework/Headers/HostTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/HostTime.h
+--- /tmp/70810-24984/CoreAudio.framework/Headers/HostTime.h	2019-06-05 16:45:38.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/HostTime.h	2019-05-23 22:14:13.000000000 -0700
 @@ -27,11 +27,7 @@
  #pragma mark Includes

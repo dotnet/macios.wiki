@@ -1,9 +1,8 @@
-# DeviceCheck.framework
-## Sebastien
+#DeviceCheck.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111DeviceCheck.framework/Headers/DCDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h
---- /tmp/59329-18111DeviceCheck.framework/Headers/DCDevice.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984DeviceCheck.framework/Headers/DCDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h
+--- /tmp/70810-24984DeviceCheck.framework/Headers/DCDevice.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h	2019-05-21 23:52:35.000000000 -0700
 @@ -0,0 +1,33 @@
 +//
@@ -39,8 +38,8 @@ diff -ruN /tmp/59329-18111DeviceCheck.framework/Headers/DCDevice.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111DeviceCheck.framework/Headers/DCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h
---- /tmp/59329-18111DeviceCheck.framework/Headers/DCError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984DeviceCheck.framework/Headers/DCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h
+--- /tmp/70810-24984DeviceCheck.framework/Headers/DCError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h	2019-05-21 23:52:35.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -63,8 +62,8 @@ diff -ruN /tmp/59329-18111DeviceCheck.framework/Headers/DCError.h /Applications/
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/59329-18111DeviceCheck.framework/Headers/DeviceCheck.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DeviceCheck.h
---- /tmp/59329-18111DeviceCheck.framework/Headers/DeviceCheck.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984DeviceCheck.framework/Headers/DeviceCheck.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DeviceCheck.h
+--- /tmp/70810-24984DeviceCheck.framework/Headers/DeviceCheck.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DeviceCheck.h	2019-05-21 23:52:35.000000000 -0700
 @@ -0,0 +1,10 @@
 +//

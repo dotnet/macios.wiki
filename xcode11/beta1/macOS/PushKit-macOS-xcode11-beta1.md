@@ -1,8 +1,8 @@
 #PushKit.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111PushKit.framework/Headers/PKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKDefines.h
---- /tmp/59329-18111PushKit.framework/Headers/PKDefines.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984PushKit.framework/Headers/PKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKDefines.h
+--- /tmp/70810-24984PushKit.framework/Headers/PKDefines.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKDefines.h	2019-05-18 17:08:05.000000000 -0700
 @@ -0,0 +1,16 @@
 +//
@@ -21,8 +21,8 @@ diff -ruN /tmp/59329-18111PushKit.framework/Headers/PKDefines.h /Applications/Xc
 +#endif
 +
 +typedef NSString *PKPushType NS_STRING_ENUM;
-diff -ruN /tmp/59329-18111PushKit.framework/Headers/PKPushCredentials.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h
---- /tmp/59329-18111PushKit.framework/Headers/PKPushCredentials.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984PushKit.framework/Headers/PKPushCredentials.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h
+--- /tmp/70810-24984PushKit.framework/Headers/PKPushCredentials.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushCredentials.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -46,8 +46,8 @@ diff -ruN /tmp/59329-18111PushKit.framework/Headers/PKPushCredentials.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111PushKit.framework/Headers/PKPushPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h
---- /tmp/59329-18111PushKit.framework/Headers/PKPushPayload.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984PushKit.framework/Headers/PKPushPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h
+--- /tmp/70810-24984PushKit.framework/Headers/PKPushPayload.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushPayload.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -71,8 +71,8 @@ diff -ruN /tmp/59329-18111PushKit.framework/Headers/PKPushPayload.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111PushKit.framework/Headers/PKPushRegistry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h
---- /tmp/59329-18111PushKit.framework/Headers/PKPushRegistry.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984PushKit.framework/Headers/PKPushRegistry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h
+--- /tmp/70810-24984PushKit.framework/Headers/PKPushRegistry.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKPushRegistry.h	2019-05-31 01:00:45.000000000 -0700
 @@ -0,0 +1,135 @@
 +//
@@ -210,8 +210,8 @@ diff -ruN /tmp/59329-18111PushKit.framework/Headers/PKPushRegistry.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111PushKit.framework/Headers/PushKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.apinotes
---- /tmp/59329-18111PushKit.framework/Headers/PushKit.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984PushKit.framework/Headers/PushKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.apinotes
+--- /tmp/70810-24984PushKit.framework/Headers/PushKit.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.apinotes	2019-05-18 17:07:34.000000000 -0700
 @@ -0,0 +1,43 @@
 +---
@@ -257,8 +257,8 @@ diff -ruN /tmp/59329-18111PushKit.framework/Headers/PushKit.apinotes /Applicatio
 +    - Selector: 'pushTokenForType:'
 +      MethodKind: Instance
 +      SwiftName: 'pushToken(forType:)'
-diff -ruN /tmp/59329-18111PushKit.framework/Headers/PushKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.h
---- /tmp/59329-18111PushKit.framework/Headers/PushKit.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984PushKit.framework/Headers/PushKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.h
+--- /tmp/70810-24984PushKit.framework/Headers/PushKit.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PushKit.framework/Headers/PushKit.h	2019-05-18 17:08:05.000000000 -0700
 @@ -0,0 +1,11 @@
 +//

@@ -1,8 +1,8 @@
 #CoreVideo.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVBase.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVBase.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h	2019-05-31 01:00:45.000000000 -0700
 @@ -22,73 +22,7 @@
  
@@ -145,8 +145,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVBase.h /Applications/Xc
  
  #if TARGET_OS_IPHONE
  	#define COREVIDEO_USE_IOSURFACEREF		COREVIDEO_TRUE
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVHostTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVHostTime.h	2019-06-05 16:02:04.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVHostTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVHostTime.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVHostTime.h	2019-05-18 18:31:32.000000000 -0700
 @@ -5,6 +5,9 @@
   *  Copyright (c) 2004-2014 Apple Inc. All rights reserved.
@@ -184,8 +184,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVHostTime.h /Application
  
  #if defined(__cplusplus)
  }
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVImageBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVImageBuffer.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVImageBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVImageBuffer.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVImageBuffer.h	2019-06-01 22:39:36.000000000 -0700
 @@ -118,6 +118,10 @@
  // Can be set to kCFBooleanTrue as a hint that the alpha channel is fully opaque.  Not used if the pixel format type has no alpha channel.
@@ -198,8 +198,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVImageBuffer.h /Applicat
  // Returns the standard integer code point corresponding to a given CoreVideo YCbCrMatrix constant string (in the kCVImageBufferYCbCrMatrix_... family).  Returns 2 (the code point for "unknown") if the string is NULL or not recognized.
  CV_EXPORT int CVYCbCrMatrixGetIntegerCodePointForString( CV_NULLABLE CFStringRef yCbCrMatrixString ) API_AVAILABLE(macosx(10.13), ios(11.0), tvos(11.0), watchos(4.0));
  // Returns the standard integer code point corresponding to a given CoreVideo ColorPrimaries constant string (in the kCVImageBufferColorPrimaries_... family).  Returns 2 (the code point for "unknown") if the string is NULL or not recognized.
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVMetalTexture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVMetalTexture.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVMetalTexture.h	2019-06-05 16:02:04.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVMetalTexture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVMetalTexture.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVMetalTexture.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVMetalTexture.h	2019-05-18 18:31:32.000000000 -0700
 @@ -70,16 +70,22 @@
      @param      upperLeft  - array of two floats where the s and t normalized texture coordinates of the upper right corner of the image will be stored
@@ -228,8 +228,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVMetalTexture.h /Applica
  
  #endif // COREVIDEO_SUPPORTS_METAL
  	
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLBuffer.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLBuffer.h	2019-06-05 16:02:04.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVOpenGLBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLBuffer.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVOpenGLBuffer.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLBuffer.h	2019-06-01 13:49:32.000000000 -0700
 @@ -25,15 +25,15 @@
  extern "C" {
@@ -297,8 +297,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLBuffer.h /Applica
  
  #if defined(__cplusplus)
  }
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLBufferPool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLBufferPool.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLBufferPool.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVOpenGLBufferPool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLBufferPool.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVOpenGLBufferPool.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLBufferPool.h	2019-06-01 13:49:32.000000000 -0700
 @@ -26,13 +26,13 @@
  
@@ -371,8 +371,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLBufferPool.h /App
  
  #if defined(__cplusplus)
  }
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLTexture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLTexture.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLTexture.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVOpenGLTexture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLTexture.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVOpenGLTexture.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLTexture.h	2019-06-01 13:49:32.000000000 -0700
 @@ -37,7 +37,7 @@
  */
@@ -443,8 +443,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLTexture.h /Applic
  
  #if defined(__cplusplus)
  }
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLTextureCache.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLTextureCache.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLTextureCache.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVOpenGLTextureCache.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLTextureCache.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVOpenGLTextureCache.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVOpenGLTextureCache.h	2019-06-01 13:49:32.000000000 -0700
 @@ -33,12 +33,12 @@
     size is something reasonable for the GPU being used.   The automatic behaviour can be overridden below.  Note that setting
@@ -509,8 +509,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVOpenGLTextureCache.h /A
  
  #if defined(__cplusplus)
  }
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBuffer.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelBuffer.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVPixelBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBuffer.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVPixelBuffer.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBuffer.h	2019-06-01 13:44:13.000000000 -0700
 @@ -159,10 +159,10 @@
  	CV_EXPORT const CFStringRef CV_NONNULL kCVPixelBufferOpenGLCompatibilityKey API_AVAILABLE(macosx(10.4), ios(4.0), tvos(9.0), watchos(4.0));   // CFBoolean
@@ -549,8 +549,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelBuffer.h /Applicat
      CVPixelBufferReleasePlanarBytesCallback CV_NULLABLE releaseCallback,
      void * CV_NULLABLE releaseRefCon,
      CFDictionaryRef CV_NULLABLE pixelBufferAttributes,
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h	2019-06-01 22:41:26.000000000 -0700
 @@ -24,10 +24,12 @@
  #if COREVIDEO_USE_IOSURFACEREF
@@ -588,8 +588,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelBufferIOSurface.h 
  #endif // COREVIDEO_SUPPORTS_IOSURFACE
  
  
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelFormatDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelFormatDescription.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelFormatDescription.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVPixelFormatDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelFormatDescription.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CVPixelFormatDescription.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVPixelFormatDescription.h	2019-06-01 13:44:13.000000000 -0700
 @@ -111,7 +111,7 @@
  CV_EXPORT const CFStringRef CV_NONNULL kCVPixelFormatCGBitmapContextCompatibility API_AVAILABLE(macosx(10.4), ios(4.0), tvos(9.0), watchos(4.0));
@@ -600,8 +600,8 @@ diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CVPixelFormatDescription.
      
  /* This callback routine implements code to handle the functionality of CVPixelBufferFillExtendedPixels.  
     For custom pixel formats where you will never need to use that call, this is not required. */
-diff -ruN /tmp/59329-18111/CoreVideo.framework/Headers/CoreVideo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h
---- /tmp/59329-18111/CoreVideo.framework/Headers/CoreVideo.h	2019-06-05 16:02:04.000000000 -0700
+diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CoreVideo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h
+--- /tmp/70810-24984/CoreVideo.framework/Headers/CoreVideo.h	2019-06-05 16:45:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CoreVideo.h	2019-05-18 18:31:32.000000000 -0700
 @@ -29,6 +29,7 @@
  #include <CoreVideo/CVPixelBuffer.h>

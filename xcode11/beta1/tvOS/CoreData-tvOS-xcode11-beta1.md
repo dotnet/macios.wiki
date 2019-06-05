@@ -1,8 +1,8 @@
 #CoreData.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/CoreData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreData.h
---- /tmp/64254-22290/CoreData.framework/Headers/CoreData.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/CoreData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreData.h
+--- /tmp/75715-31464/CoreData.framework/Headers/CoreData.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreData.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -28,8 +28,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/CoreData.h /Applications/X
 +#import <CoreData/NSPersistentCloudKitContainer.h>
 +#import <CoreData/NSPersistentCloudKitContainerOptions.h>
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/CoreDataDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreDataDefines.h
---- /tmp/64254-22290/CoreData.framework/Headers/CoreDataDefines.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/CoreDataDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreDataDefines.h
+--- /tmp/75715-31464/CoreData.framework/Headers/CoreDataDefines.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreDataDefines.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -40,8 +40,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/CoreDataDefines.h /Applica
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/CoreDataErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreDataErrors.h
---- /tmp/64254-22290/CoreData.framework/Headers/CoreDataErrors.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/CoreDataErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreDataErrors.h
+--- /tmp/75715-31464/CoreData.framework/Headers/CoreDataErrors.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreDataErrors.h	2019-06-01 22:40:22.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -52,8 +52,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/CoreDataErrors.h /Applicat
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSAtomicStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAtomicStore.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSAtomicStore.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSAtomicStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAtomicStore.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSAtomicStore.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAtomicStore.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -80,8 +80,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSAtomicStore.h /Applicati
  }
  
  // API method that may be overriden by subclasses for custom initialization
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSAtomicStoreCacheNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAtomicStoreCacheNode.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSAtomicStoreCacheNode.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSAtomicStoreCacheNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAtomicStoreCacheNode.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSAtomicStoreCacheNode.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAtomicStoreCacheNode.h	2019-06-01 22:38:33.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -106,8 +106,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSAtomicStoreCacheNode.h /
  }
  
  /* The designated initializer for the cache node. */
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSAttributeDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAttributeDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSAttributeDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSAttributeDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAttributeDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSAttributeDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSAttributeDescription.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -128,8 +128,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSAttributeDescription.h /
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSBatchDeleteRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSBatchDeleteRequest.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSBatchDeleteRequest.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSBatchDeleteRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSBatchDeleteRequest.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSBatchDeleteRequest.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSBatchDeleteRequest.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -153,8 +153,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSBatchDeleteRequest.h /Ap
  }
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSBatchUpdateRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSBatchUpdateRequest.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSBatchUpdateRequest.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSBatchUpdateRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSBatchUpdateRequest.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSBatchUpdateRequest.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSBatchUpdateRequest.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -185,8 +185,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSBatchUpdateRequest.h /Ap
  }
  
  + (instancetype)batchUpdateRequestWithEntityName:(NSString*)entityName;
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSCoreDataCoreSpotlightDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSCoreDataCoreSpotlightDelegate.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSCoreDataCoreSpotlightDelegate.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSCoreDataCoreSpotlightDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSCoreDataCoreSpotlightDelegate.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSCoreDataCoreSpotlightDelegate.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSCoreDataCoreSpotlightDelegate.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,9 @@
  /*
@@ -199,8 +199,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSCoreDataCoreSpotlightDel
  
 +#import <Foundation/NSArray.h>
 +
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSDerivedAttributeDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSDerivedAttributeDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSDerivedAttributeDescription.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSDerivedAttributeDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSDerivedAttributeDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSDerivedAttributeDescription.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSDerivedAttributeDescription.h	2019-06-01 22:38:31.000000000 -0700
 @@ -0,0 +1,43 @@
 +/*
@@ -246,8 +246,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSDerivedAttributeDescript
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSEntityDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSEntityDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSEntityDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSEntityDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityDescription.h	2019-05-24 19:53:07.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -258,8 +258,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSEntityDescription.h /App
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSEntityMapping.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityMapping.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSEntityMapping.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSEntityMapping.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityMapping.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSEntityMapping.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityMapping.h	2019-05-24 19:53:06.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -300,8 +300,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSEntityMapping.h /Applica
  }
  
  /* Returns/sets the name of the mapping. The name is used only as a means of distinguishing mappings in a model.  If not specified, defaults to the string composed by the source entity name followed by the destination entity name (ex. SourceName->DestinationName)
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSEntityMigrationPolicy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityMigrationPolicy.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSEntityMigrationPolicy.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSEntityMigrationPolicy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityMigrationPolicy.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSEntityMigrationPolicy.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSEntityMigrationPolicy.h	2019-05-31 00:58:35.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -312,8 +312,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSEntityMigrationPolicy.h 
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSExpressionDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSExpressionDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSExpressionDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSExpressionDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSExpressionDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSExpressionDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSExpressionDescription.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -345,8 +345,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSExpressionDescription.h 
  }
  
  @property (nullable, strong) NSExpression *expression;
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchIndexDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchIndexDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSFetchIndexDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSFetchIndexDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchIndexDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSFetchIndexDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchIndexDescription.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -357,8 +357,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchIndexDescription.h 
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchIndexElementDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchIndexElementDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSFetchIndexElementDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSFetchIndexElementDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchIndexElementDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSFetchIndexElementDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchIndexElementDescription.h	2019-06-01 22:38:33.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -369,8 +369,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchIndexElementDescrip
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchRequest.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSFetchRequest.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSFetchRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchRequest.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSFetchRequest.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchRequest.h	2019-05-31 01:00:07.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -381,8 +381,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchRequest.h /Applicat
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchRequestExpression.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchRequestExpression.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSFetchRequestExpression.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSFetchRequestExpression.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchRequestExpression.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSFetchRequestExpression.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchRequestExpression.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -413,8 +413,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchRequestExpression.h
  }
  
  /* Returns an expression which will evaluate to the result of executing a fetch request on a context.  The first argument must be an expression which evaluates to an NSFetchRequest *, and the second must be an expression which evaluates to an NSManagedObjectContext *.  If the desired result is simply the count for the request, the "countOnly" argument should be YES.
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchedPropertyDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedPropertyDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSFetchedPropertyDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSFetchedPropertyDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedPropertyDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSFetchedPropertyDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedPropertyDescription.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -439,8 +439,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchedPropertyDescripti
  }
  
  // As part of the predicate for a fetched property, you can use the two variables $FETCH_SOURCE (which is the managed object fetching the property) and $FETCHED_PROPERTY (which is the NSFetchedPropertyDescription instance).
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchedResultsController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedResultsController.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSFetchedResultsController.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSFetchedResultsController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedResultsController.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSFetchedResultsController.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedResultsController.h	2019-06-01 13:40:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -519,8 +519,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSFetchedResultsController
  
  /* Notifies the delegate that a fetched object has been changed due to an add, remove, move, or update. Enables NSFetchedResultsController change tracking.
  	controller - controller instance that noticed the change on its fetched objects
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSIncrementalStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSIncrementalStore.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSIncrementalStore.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSIncrementalStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSIncrementalStore.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSIncrementalStore.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSIncrementalStore.h	2019-06-01 22:40:23.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -531,8 +531,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSIncrementalStore.h /Appl
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSIncrementalStoreNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSIncrementalStoreNode.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSIncrementalStoreNode.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSIncrementalStoreNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSIncrementalStoreNode.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSIncrementalStoreNode.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSIncrementalStoreNode.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -543,8 +543,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSIncrementalStoreNode.h /
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSManagedObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObject.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSManagedObject.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSManagedObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObject.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSManagedObject.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObject.h	2019-06-01 13:40:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -555,8 +555,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSManagedObject.h /Applica
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectContext.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectContext.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSManagedObjectContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectContext.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSManagedObjectContext.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectContext.h	2019-05-31 01:00:06.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -567,8 +567,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectContext.h /
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectID.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectID.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectID.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSManagedObjectID.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectID.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSManagedObjectID.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectID.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -579,8 +579,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectID.h /Appli
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectModel.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectModel.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSManagedObjectModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectModel.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSManagedObjectModel.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSManagedObjectModel.h	2019-06-01 22:40:23.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -591,8 +591,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSManagedObjectModel.h /Ap
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSMappingModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMappingModel.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSMappingModel.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSMappingModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMappingModel.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSMappingModel.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMappingModel.h	2019-06-01 22:38:33.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -622,8 +622,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSMappingModel.h /Applicat
  }
  
  /* Returns the mapping model to translate data from the source to the destination model.  This method is a companion to the mergedModelFromBundles: methods;  in this case, the framework uses the version information from the models to locate the appropriate mapping model in the available bundles.  If the mapping model for the models cannot be found, this method returns nil. 
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSMergePolicy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMergePolicy.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSMergePolicy.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSMergePolicy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMergePolicy.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSMergePolicy.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMergePolicy.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -634,8 +634,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSMergePolicy.h /Applicati
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSMigrationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMigrationManager.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSMigrationManager.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSMigrationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMigrationManager.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSMigrationManager.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSMigrationManager.h	2019-05-31 01:00:07.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -646,8 +646,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSMigrationManager.h /Appl
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentCloudKitContainer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentCloudKitContainer.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentCloudKitContainer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentCloudKitContainer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentCloudKitContainer.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentCloudKitContainer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentCloudKitContainer.h	2019-06-01 22:38:32.000000000 -0700
 @@ -0,0 +1,41 @@
 +/*
@@ -691,8 +691,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentCloudKitContai
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentCloudKitContainerOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentCloudKitContainerOptions.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentCloudKitContainerOptions.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentCloudKitContainerOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentCloudKitContainerOptions.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentCloudKitContainerOptions.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentCloudKitContainerOptions.h	2019-06-01 22:38:33.000000000 -0700
 @@ -0,0 +1,42 @@
 +/*
@@ -737,8 +737,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentCloudKitContai
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentContainer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentContainer.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentContainer.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentContainer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentContainer.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentContainer.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentContainer.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -763,8 +763,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentContainer.h /A
  }
  
  + (instancetype)persistentContainerWithName:(NSString *)name;
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryChange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryChange.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryChange.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentHistoryChange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryChange.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentHistoryChange.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryChange.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -798,8 +798,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryChange.
  @property (readonly) int64_t changeID;
  @property (readonly,copy) NSManagedObjectID *changedObjectID;
  @property (readonly) NSPersistentHistoryChangeType changeType;
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryChangeRequest.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryChangeRequest.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentHistoryChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryChangeRequest.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentHistoryChangeRequest.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryChangeRequest.h	2019-06-01 22:38:33.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -826,8 +826,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryChangeR
  
  @end
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryToken.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryToken.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryToken.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentHistoryToken.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryToken.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentHistoryToken.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryToken.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -838,8 +838,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryToken.h
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryTransaction.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryTransaction.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentHistoryTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryTransaction.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentHistoryTransaction.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentHistoryTransaction.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -869,8 +869,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentHistoryTransac
  @property (readonly,copy) NSDate *timestamp;
  @property (nullable,readonly,copy) NSArray<NSPersistentHistoryChange *>*changes;
  @property (readonly) int64_t transactionNumber;
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStore.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStore.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStore.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStore.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStore.h	2019-06-01 22:38:33.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -881,8 +881,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStore.h /Appli
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreCoordinator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreCoordinator.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreCoordinator.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStoreCoordinator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreCoordinator.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStoreCoordinator.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreCoordinator.h	2019-05-31 01:00:07.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -923,8 +923,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreCoordinat
  
  /* Allows to access the metadata stored in a persistent store without warming up a CoreData stack; the guaranteed keys in this dictionary are NSStoreTypeKey and NSStoreUUIDKey. If storeType is nil, Core Data will guess which store class should be used to get/set the store file's metadata. 
   */
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStoreDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStoreDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreDescription.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -963,8 +963,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreDescripti
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreRequest.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreRequest.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStoreRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreRequest.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStoreRequest.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreRequest.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -975,8 +975,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreRequest.h
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreResult.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreResult.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStoreResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreResult.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPersistentStoreResult.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreResult.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -987,8 +987,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPersistentStoreResult.h 
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPropertyDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPropertyDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPropertyDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPropertyDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPropertyDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPropertyDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPropertyDescription.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -999,8 +999,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPropertyDescription.h /A
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPropertyMapping.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPropertyMapping.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSPropertyMapping.h	2019-06-05 16:03:11.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSPropertyMapping.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPropertyMapping.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSPropertyMapping.h	2019-06-05 16:46:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPropertyMapping.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -1031,8 +1031,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSPropertyMapping.h /Appli
  }
  
  /* Returns/sets the name of the property in the destination entity for the mapping.  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSQueryGenerationToken.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSQueryGenerationToken.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSQueryGenerationToken.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSQueryGenerationToken.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSQueryGenerationToken.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSQueryGenerationToken.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSQueryGenerationToken.h	2019-06-01 22:38:33.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -1043,8 +1043,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSQueryGenerationToken.h /
      All rights reserved.
  */
  #import <Foundation/NSArray.h>
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSRelationshipDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSRelationshipDescription.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSRelationshipDescription.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSRelationshipDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSRelationshipDescription.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSRelationshipDescription.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSRelationshipDescription.h	2019-06-01 22:38:31.000000000 -0700
 @@ -1,7 +1,7 @@
  /*
@@ -1055,8 +1055,8 @@ diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSRelationshipDescription.
      All rights reserved.
  */
  
-diff -ruN /tmp/64254-22290/CoreData.framework/Headers/NSSaveChangesRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSSaveChangesRequest.h
---- /tmp/64254-22290/CoreData.framework/Headers/NSSaveChangesRequest.h	2019-06-05 16:03:10.000000000 -0700
+diff -ruN /tmp/75715-31464/CoreData.framework/Headers/NSSaveChangesRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSSaveChangesRequest.h
+--- /tmp/75715-31464/CoreData.framework/Headers/NSSaveChangesRequest.h	2019-06-05 16:46:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSSaveChangesRequest.h	2019-06-01 22:38:32.000000000 -0700
 @@ -1,7 +1,7 @@
  /*

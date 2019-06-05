@@ -1,8 +1,8 @@
 #WebKit.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/CarbonUtils.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/CarbonUtils.h
---- /tmp/59329-18111/WebKit.framework/Headers/CarbonUtils.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/CarbonUtils.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/CarbonUtils.h
+--- /tmp/70810-24984/WebKit.framework/Headers/CarbonUtils.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/CarbonUtils.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,61 +0,0 @@
 -/*
@@ -66,8 +66,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/CarbonUtils.h /Applications/
 -
 -#endif
 -#endif // __HIWEBCARBONUTILS__
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/HIWebView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/HIWebView.h
---- /tmp/59329-18111/WebKit.framework/Headers/HIWebView.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/HIWebView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/HIWebView.h
+--- /tmp/70810-24984/WebKit.framework/Headers/HIWebView.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/HIWebView.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,103 +0,0 @@
 -/*
@@ -173,8 +173,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/HIWebView.h /Applications/Xc
 -
 -#endif
 -#endif /* __HIWebView__ */
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/NSAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/NSAttributedString.h
---- /tmp/59329-18111/WebKit.framework/Headers/NSAttributedString.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/NSAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/NSAttributedString.h
+--- /tmp/70810-24984/WebKit.framework/Headers/NSAttributedString.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/NSAttributedString.h	2019-06-01 13:40:13.000000000 -0700
 @@ -0,0 +1,117 @@
 +/*
@@ -294,8 +294,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/NSAttributedString.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKBackForwardList.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKBackForwardList.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKBackForwardList.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKBackForwardList.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKBackForwardList.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKBackForwardList.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKBackForwardList.h	2019-05-24 00:04:33.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -321,8 +321,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKBackForwardList.h /Applica
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKBackForwardListItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKBackForwardListItem.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKBackForwardListItem.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKBackForwardListItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKBackForwardListItem.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKBackForwardListItem.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKBackForwardListItem.h	2019-05-24 00:04:33.000000000 -0700
 @@ -25,15 +25,13 @@
  
@@ -347,8 +347,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKBackForwardListItem.h /App
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKContentRuleList.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKContentRuleList.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKContentRuleList.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKContentRuleList.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKContentRuleList.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKContentRuleList.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKContentRuleList.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,16 +25,12 @@
  
@@ -368,8 +368,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKContentRuleList.h /Applica
  @end
 -
 -#endif // WK_API_ENABLED
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKContentRuleListStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKContentRuleListStore.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKContentRuleListStore.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKContentRuleListStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKContentRuleListStore.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKContentRuleListStore.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKContentRuleListStore.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,13 +25,11 @@
  
@@ -392,8 +392,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKContentRuleListStore.h /Ap
  @end
 -
 -#endif // WK_API_ENABLED
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKDataDetectorTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKDataDetectorTypes.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKDataDetectorTypes.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKDataDetectorTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKDataDetectorTypes.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKDataDetectorTypes.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKDataDetectorTypes.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -410,8 +410,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKDataDetectorTypes.h /Appli
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKError.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKError.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKError.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKError.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKError.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,14 +25,12 @@
  
@@ -459,8 +459,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKError.h /Applications/Xcod
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFoundation.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKFoundation.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFoundation.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKFoundation.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFoundation.h	2019-05-24 00:04:34.000000000 -0700
 @@ -26,14 +26,6 @@
  #import <Availability.h>
@@ -477,8 +477,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKFoundation.h /Applications
  #ifdef __cplusplus
  #define WK_EXTERN extern "C" __attribute__((visibility ("default")))
  #else
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKFrameInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFrameInfo.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKFrameInfo.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKFrameInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFrameInfo.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKFrameInfo.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFrameInfo.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -515,8 +515,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKFrameInfo.h /Applications/
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKHTTPCookieStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKHTTPCookieStore.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKHTTPCookieStore.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKHTTPCookieStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKHTTPCookieStore.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKHTTPCookieStore.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKHTTPCookieStore.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,15 +25,13 @@
  
@@ -550,8 +550,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKHTTPCookieStore.h /Applica
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKNavigation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigation.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKNavigation.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKNavigation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigation.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKNavigation.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigation.h	2019-05-24 00:04:33.000000000 -0700
 @@ -25,18 +25,21 @@
  
@@ -580,8 +580,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKNavigation.h /Applications
 -#endif
 +
 +@end
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKNavigationAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationAction.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKNavigationAction.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKNavigationAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationAction.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKNavigationAction.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationAction.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -613,8 +613,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKNavigationAction.h /Applic
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKNavigationDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationDelegate.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKNavigationDelegate.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKNavigationDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationDelegate.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKNavigationDelegate.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationDelegate.h	2019-06-01 13:42:41.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -691,8 +691,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKNavigationDelegate.h /Appl
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKNavigationResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationResponse.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKNavigationResponse.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKNavigationResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationResponse.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKNavigationResponse.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigationResponse.h	2019-05-24 00:04:33.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -718,8 +718,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKNavigationResponse.h /Appl
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKOpenPanelParameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKOpenPanelParameters.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKOpenPanelParameters.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKOpenPanelParameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKOpenPanelParameters.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKOpenPanelParameters.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKOpenPanelParameters.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,7 +25,7 @@
  
@@ -748,8 +748,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKOpenPanelParameters.h /App
  
  @end
  
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKPreferences.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreferences.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKPreferences.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKPreferences.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreferences.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKPreferences.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreferences.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -801,8 +801,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKPreferences.h /Application
 +@property (nonatomic) BOOL plugInsEnabled API_DEPRECATED("Plug-ins are no longer supported", macos(10.10, 10.15));
 +
 +@end
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKPreviewActionItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewActionItem.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKPreviewActionItem.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKPreviewActionItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewActionItem.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKPreviewActionItem.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewActionItem.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,7 +25,7 @@
  
@@ -813,8 +813,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKPreviewActionItem.h /Appli
  
  #import <UIKit/UIViewController.h>
  
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKPreviewActionItemIdentifiers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewActionItemIdentifiers.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKPreviewActionItemIdentifiers.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKPreviewActionItemIdentifiers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewActionItemIdentifiers.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKPreviewActionItemIdentifiers.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewActionItemIdentifiers.h	2019-05-24 00:04:33.000000000 -0700
 @@ -26,7 +26,7 @@
  
@@ -825,8 +825,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKPreviewActionItemIdentifie
  
  #import <Foundation/Foundation.h>
  
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKPreviewElementInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewElementInfo.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKPreviewElementInfo.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKPreviewElementInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewElementInfo.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKPreviewElementInfo.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewElementInfo.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,7 +25,7 @@
  
@@ -837,8 +837,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKPreviewElementInfo.h /Appl
  
  #import <Foundation/Foundation.h>
  
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKProcessPool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKProcessPool.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKProcessPool.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKProcessPool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKProcessPool.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKProcessPool.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKProcessPool.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -859,8 +859,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKProcessPool.h /Application
  @end
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKScriptMessage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKScriptMessage.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKScriptMessage.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKScriptMessage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKScriptMessage.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKScriptMessage.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKScriptMessage.h	2019-05-24 00:04:33.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -886,8 +886,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKScriptMessage.h /Applicati
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKScriptMessageHandler.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKScriptMessageHandler.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKScriptMessageHandler.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKScriptMessageHandler.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKScriptMessageHandler.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKScriptMessageHandler.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKScriptMessageHandler.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -904,8 +904,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKScriptMessageHandler.h /Ap
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKSecurityOrigin.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKSecurityOrigin.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKSecurityOrigin.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKSecurityOrigin.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKSecurityOrigin.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKSecurityOrigin.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKSecurityOrigin.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -931,8 +931,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKSecurityOrigin.h /Applicat
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKSnapshotConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKSnapshotConfiguration.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKSnapshotConfiguration.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKSnapshotConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKSnapshotConfiguration.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKSnapshotConfiguration.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKSnapshotConfiguration.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,14 +25,12 @@
  
@@ -966,8 +966,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKSnapshotConfiguration.h /A
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKUIDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUIDelegate.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKUIDelegate.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKUIDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUIDelegate.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKUIDelegate.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUIDelegate.h	2019-06-01 13:42:42.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -1009,8 +1009,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKUIDelegate.h /Applications
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKURLSchemeHandler.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKURLSchemeHandler.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKURLSchemeHandler.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKURLSchemeHandler.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKURLSchemeHandler.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKURLSchemeHandler.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKURLSchemeHandler.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -1036,8 +1036,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKURLSchemeHandler.h /Applic
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKURLSchemeTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKURLSchemeTask.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKURLSchemeTask.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKURLSchemeTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKURLSchemeTask.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKURLSchemeTask.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKURLSchemeTask.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,13 +25,11 @@
  
@@ -1060,8 +1060,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKURLSchemeTask.h /Applicati
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKUserContentController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUserContentController.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKUserContentController.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKUserContentController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUserContentController.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKUserContentController.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUserContentController.h	2019-05-24 00:04:33.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -1104,8 +1104,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKUserContentController.h /A
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKUserScript.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUserScript.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKUserScript.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKUserScript.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUserScript.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKUserScript.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKUserScript.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -1136,8 +1136,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKUserScript.h /Applications
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKWebView.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKWebView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKWebView.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h	2019-05-24 00:05:21.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -1234,8 +1234,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebView.h /Applications/Xc
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebViewConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebViewConfiguration.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKWebViewConfiguration.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKWebViewConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebViewConfiguration.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKWebViewConfiguration.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebViewConfiguration.h	2019-05-24 00:05:21.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -1349,8 +1349,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebViewConfiguration.h /Ap
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebpagePreferences.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebpagePreferences.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKWebpagePreferences.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKWebpagePreferences.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebpagePreferences.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKWebpagePreferences.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebpagePreferences.h	2019-05-24 00:04:34.000000000 -0700
 @@ -0,0 +1,62 @@
 +/*
@@ -1415,8 +1415,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebpagePreferences.h /Appl
 +
 +
 +@end
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebsiteDataRecord.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebsiteDataRecord.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKWebsiteDataRecord.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKWebsiteDataRecord.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebsiteDataRecord.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKWebsiteDataRecord.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebsiteDataRecord.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,44 +25,42 @@
  
@@ -1480,8 +1480,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebsiteDataRecord.h /Appli
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebsiteDataStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebsiteDataStore.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKWebsiteDataStore.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKWebsiteDataStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebsiteDataStore.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKWebsiteDataStore.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebsiteDataStore.h	2019-05-24 00:04:34.000000000 -0700
 @@ -25,8 +25,6 @@
  
@@ -1513,8 +1513,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWebsiteDataStore.h /Applic
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWindowFeatures.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWindowFeatures.h
---- /tmp/59329-18111/WebKit.framework/Headers/WKWindowFeatures.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WKWindowFeatures.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWindowFeatures.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WKWindowFeatures.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWindowFeatures.h	2019-05-24 00:04:35.000000000 -0700
 @@ -25,15 +25,13 @@
  
@@ -1539,8 +1539,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WKWindowFeatures.h /Applicat
  NS_ASSUME_NONNULL_END
 -
 -#endif
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WebDownload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebDownload.h
---- /tmp/59329-18111/WebKit.framework/Headers/WebDownload.h	2019-06-05 16:02:20.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WebDownload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebDownload.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WebDownload.h	2019-06-05 16:45:33.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebDownload.h	2019-06-01 13:49:34.000000000 -0700
 @@ -32,7 +32,11 @@
  #ifndef WebDownload_h
@@ -1554,8 +1554,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WebDownload.h /Applications/
  
  @class NSWindow;
  @class WebDownloadInternal;
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WebKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.apinotes
---- /tmp/59329-18111/WebKit.framework/Headers/WebKit.apinotes	2019-03-12 22:21:28.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WebKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.apinotes
+--- /tmp/70810-24984/WebKit.framework/Headers/WebKit.apinotes	2019-03-12 22:21:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.apinotes	2019-05-23 23:59:46.000000000 -0700
 @@ -200,3 +200,5 @@
  Tags:
@@ -1563,8 +1563,8 @@ diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WebKit.apinotes /Application
    NSErrorDomain: WKErrorDomain
 +- Name: WKContentMode
 +  SwiftName: WKWebpagePreferences.ContentMode
-diff -ruN /tmp/59329-18111/WebKit.framework/Headers/WebKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h
---- /tmp/59329-18111/WebKit.framework/Headers/WebKit.h	2019-06-05 16:02:21.000000000 -0700
+diff -ruN /tmp/70810-24984/WebKit.framework/Headers/WebKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h
+--- /tmp/70810-24984/WebKit.framework/Headers/WebKit.h	2019-06-05 16:45:34.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h	2019-05-24 00:04:35.000000000 -0700
 @@ -52,6 +52,7 @@
  #import <WebKit/WKUserScript.h>

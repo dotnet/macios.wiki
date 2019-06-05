@@ -1,8 +1,8 @@
 #SoundAnalysis.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNAnalyzer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNAnalyzer.h
---- /tmp/66002-6304SoundAnalysis.framework/Headers/SNAnalyzer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930SoundAnalysis.framework/Headers/SNAnalyzer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNAnalyzer.h
+--- /tmp/77478-20930SoundAnalysis.framework/Headers/SNAnalyzer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNAnalyzer.h	2019-06-01 13:41:53.000000000 -0700
 @@ -0,0 +1,128 @@
 +//
@@ -133,8 +133,8 @@ diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNAnalyzer.h /Applicati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNClassificationResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassificationResult.h
---- /tmp/66002-6304SoundAnalysis.framework/Headers/SNClassificationResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930SoundAnalysis.framework/Headers/SNClassificationResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassificationResult.h
+--- /tmp/77478-20930SoundAnalysis.framework/Headers/SNClassificationResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassificationResult.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,58 @@
 +//
@@ -195,8 +195,8 @@ diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNClassificationResult.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNClassifySoundRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassifySoundRequest.h
---- /tmp/66002-6304SoundAnalysis.framework/Headers/SNClassifySoundRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930SoundAnalysis.framework/Headers/SNClassifySoundRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassifySoundRequest.h
+--- /tmp/77478-20930SoundAnalysis.framework/Headers/SNClassifySoundRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassifySoundRequest.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
@@ -239,8 +239,8 @@ diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNClassifySoundRequest.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNDefines.h
---- /tmp/66002-6304SoundAnalysis.framework/Headers/SNDefines.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930SoundAnalysis.framework/Headers/SNDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNDefines.h
+--- /tmp/77478-20930SoundAnalysis.framework/Headers/SNDefines.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNDefines.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
@@ -260,8 +260,8 @@ diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNDefines.h /Applicatio
 +#endif
 +
 +#endif /* SNDEFINES_H */
-diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNError.h
---- /tmp/66002-6304SoundAnalysis.framework/Headers/SNError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930SoundAnalysis.framework/Headers/SNError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNError.h
+--- /tmp/77478-20930SoundAnalysis.framework/Headers/SNError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNError.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -284,8 +284,8 @@ diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNError.h /Applications
 +    SNErrorCodeInvalidFormat,
 +    SNErrorCodeInvalidModel
 +};
-diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNRequest.h
---- /tmp/66002-6304SoundAnalysis.framework/Headers/SNRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930SoundAnalysis.framework/Headers/SNRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNRequest.h
+--- /tmp/77478-20930SoundAnalysis.framework/Headers/SNRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNRequest.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
@@ -305,8 +305,8 @@ diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNRequest.h /Applicatio
 +SN_EXPORT API_AVAILABLE(macos(10.15), ios(13.0), tvos(13.0), watchos(6.0))
 +@protocol SNRequest <NSObject>
 +@end
-diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNResult.h
---- /tmp/66002-6304SoundAnalysis.framework/Headers/SNResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930SoundAnalysis.framework/Headers/SNResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNResult.h
+--- /tmp/77478-20930SoundAnalysis.framework/Headers/SNResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNResult.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
@@ -356,8 +356,8 @@ diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SNResult.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304SoundAnalysis.framework/Headers/SoundAnalysis.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SoundAnalysis.h
---- /tmp/66002-6304SoundAnalysis.framework/Headers/SoundAnalysis.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930SoundAnalysis.framework/Headers/SoundAnalysis.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SoundAnalysis.h
+--- /tmp/77478-20930SoundAnalysis.framework/Headers/SoundAnalysis.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SoundAnalysis.h	2019-05-31 00:59:30.000000000 -0700
 @@ -0,0 +1,21 @@
 +//

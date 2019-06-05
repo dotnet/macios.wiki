@@ -1,8 +1,8 @@
 #ExecutionPolicy.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111ExecutionPolicy.framework/Headers/EPDeveloperTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/EPDeveloperTool.h
---- /tmp/59329-18111ExecutionPolicy.framework/Headers/EPDeveloperTool.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984ExecutionPolicy.framework/Headers/EPDeveloperTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/EPDeveloperTool.h
+--- /tmp/70810-24984ExecutionPolicy.framework/Headers/EPDeveloperTool.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/EPDeveloperTool.h	2019-05-22 21:37:28.000000000 -0700
 @@ -0,0 +1,46 @@
 +//
@@ -51,8 +51,8 @@ diff -ruN /tmp/59329-18111ExecutionPolicy.framework/Headers/EPDeveloperTool.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111ExecutionPolicy.framework/Headers/EPErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/EPErrors.h
---- /tmp/59329-18111ExecutionPolicy.framework/Headers/EPErrors.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984ExecutionPolicy.framework/Headers/EPErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/EPErrors.h
+--- /tmp/70810-24984ExecutionPolicy.framework/Headers/EPErrors.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/EPErrors.h	2019-05-22 21:37:28.000000000 -0700
 @@ -0,0 +1,12 @@
 +//
@@ -67,8 +67,8 @@ diff -ruN /tmp/59329-18111ExecutionPolicy.framework/Headers/EPErrors.h /Applicat
 +    EPErrorGeneric = 1,
 +    EPErrorNotADeveloperTool,
 +} API_AVAILABLE(macos(10.15));
-diff -ruN /tmp/59329-18111ExecutionPolicy.framework/Headers/ExecutionPolicy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/ExecutionPolicy.h
---- /tmp/59329-18111ExecutionPolicy.framework/Headers/ExecutionPolicy.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984ExecutionPolicy.framework/Headers/ExecutionPolicy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/ExecutionPolicy.h
+--- /tmp/70810-24984ExecutionPolicy.framework/Headers/ExecutionPolicy.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExecutionPolicy.framework/Headers/ExecutionPolicy.h	2019-05-22 21:37:28.000000000 -0700
 @@ -0,0 +1,36 @@
 +//

@@ -1,8 +1,8 @@
 #CoreAudio.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
---- /tmp/66002-6304/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-06-05 16:03:23.000000000 -0700
+diff -ruN /tmp/77478-20930/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
+--- /tmp/77478-20930/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-06-05 16:46:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-05-31 00:59:55.000000000 -0700
 @@ -1,1408 +1,4 @@
  /*==================================================================================================

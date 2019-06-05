@@ -1,8 +1,8 @@
 #CoreAudioKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/AUViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h
---- /tmp/56682-11169/CoreAudioKit.framework/Headers/AUViewController.h	2019-06-05 16:01:36.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreAudioKit.framework/Headers/AUViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h
+--- /tmp/68177-12107/CoreAudioKit.framework/Headers/AUViewController.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h	2019-05-18 20:22:00.000000000 -0700
 @@ -4,6 +4,7 @@
  //
@@ -60,8 +60,8 @@ diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/AUViewController.h /Ap
 +
 +#endif
 +
-diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/CABTMIDICentralViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTMIDICentralViewController.h
---- /tmp/56682-11169/CoreAudioKit.framework/Headers/CABTMIDICentralViewController.h	2019-06-05 16:01:36.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreAudioKit.framework/Headers/CABTMIDICentralViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTMIDICentralViewController.h
+--- /tmp/68177-12107/CoreAudioKit.framework/Headers/CABTMIDICentralViewController.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTMIDICentralViewController.h	2019-06-01 13:41:48.000000000 -0700
 @@ -10,6 +10,6 @@
  
@@ -71,8 +71,8 @@ diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/CABTMIDICentralViewCon
 +API_AVAILABLE(ios(8.0)) API_UNAVAILABLE(macos, watchos)
  @interface CABTMIDICentralViewController : UITableViewController
  @end
-diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/CABTMIDILocalPeripheralViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTMIDILocalPeripheralViewController.h
---- /tmp/56682-11169/CoreAudioKit.framework/Headers/CABTMIDILocalPeripheralViewController.h	2019-06-05 16:01:36.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreAudioKit.framework/Headers/CABTMIDILocalPeripheralViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTMIDILocalPeripheralViewController.h
+--- /tmp/68177-12107/CoreAudioKit.framework/Headers/CABTMIDILocalPeripheralViewController.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTMIDILocalPeripheralViewController.h	2019-06-01 13:41:48.000000000 -0700
 @@ -10,6 +10,6 @@
  
@@ -82,8 +82,8 @@ diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/CABTMIDILocalPeriphera
 +API_AVAILABLE(ios(8.0)) API_UNAVAILABLE(macos, tvos, watchos)
  @interface CABTMIDILocalPeripheralViewController : UIViewController
  @end
-diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/CAInterAppAudioSwitcherView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterAppAudioSwitcherView.h
---- /tmp/56682-11169/CoreAudioKit.framework/Headers/CAInterAppAudioSwitcherView.h	2019-06-05 16:01:36.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreAudioKit.framework/Headers/CAInterAppAudioSwitcherView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterAppAudioSwitcherView.h
+--- /tmp/68177-12107/CoreAudioKit.framework/Headers/CAInterAppAudioSwitcherView.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterAppAudioSwitcherView.h	2019-06-01 13:44:16.000000000 -0700
 @@ -12,9 +12,9 @@
  #import <AudioUnit/AudioUnit.h>
@@ -97,8 +97,8 @@ diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/CAInterAppAudioSwitche
  @interface CAInterAppAudioSwitcherView : UIView
  @property (getter = isShowingAppNames) BOOL showingAppNames; // Defaults to NO
  
-diff -ruN /tmp/56682-11169/CoreAudioKit.framework/Headers/CAInterAppAudioTransportView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterAppAudioTransportView.h
---- /tmp/56682-11169/CoreAudioKit.framework/Headers/CAInterAppAudioTransportView.h	2019-06-05 16:01:36.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreAudioKit.framework/Headers/CAInterAppAudioTransportView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterAppAudioTransportView.h
+--- /tmp/68177-12107/CoreAudioKit.framework/Headers/CAInterAppAudioTransportView.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterAppAudioTransportView.h	2019-06-01 13:44:16.000000000 -0700
 @@ -11,9 +11,10 @@
  #import <UIKit/UIKit.h>

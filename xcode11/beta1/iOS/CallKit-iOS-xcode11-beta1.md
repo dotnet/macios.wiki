@@ -1,8 +1,8 @@
 #CallKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -13,8 +13,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXAction.h /Applications/Xc
  @interface CXAction : NSObject <NSCopying, NSSecureCoding>
  
  /// Unique ID
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXAnswerCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAnswerCallAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXAnswerCallAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXAnswerCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAnswerCallAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXAnswerCallAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXAnswerCallAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -25,8 +25,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXAnswerCallAction.h /Appli
  @interface CXAnswerCallAction : CXCallAction
  
  /// Normally, providers can just call -[CXAction fulfill] to indicate action fulfillment. Use this method to note a specific date that the call connected. A call is considered connected when both caller and callee can start communicating.
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCall.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCall.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXCall.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXCall.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCall.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXCall.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCall.h	2019-06-01 13:44:16.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -46,8 +46,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCall.h /Applications/Xcod
  
  @end
  
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXCallAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXCallAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -58,8 +58,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallAction.h /Application
  @interface CXCallAction : CXAction
  
  @property (nonatomic, readonly, copy) NSUUID *callUUID;
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallController.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXCallController.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXCallController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallController.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXCallController.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallController.h	2019-06-01 13:44:16.000000000 -0700
 @@ -14,7 +14,7 @@
  @class CXCallObserver;
@@ -88,8 +88,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallController.h /Applica
  
  @end
  
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryExtensionContext.h	2019-06-01 13:44:16.000000000 -0700
 @@ -13,13 +13,14 @@
  
@@ -152,8 +152,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryExtensionCon
  
  - (void)completeRequestWithCompletionHandler:(nullable void (^)(BOOL expired))completion;
  
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryManager.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryManager.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXCallDirectoryManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryManager.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXCallDirectoryManager.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryManager.h	2019-06-01 13:44:16.000000000 -0700
 @@ -14,9 +14,9 @@
      CXCallDirectoryEnabledStatusUnknown = 0,
@@ -167,8 +167,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryManager.h /A
  @interface CXCallDirectoryManager : NSObject
  
  @property (readonly, class) CXCallDirectoryManager *sharedInstance;
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryProvider.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryProvider.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXCallDirectoryProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryProvider.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXCallDirectoryProvider.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallDirectoryProvider.h	2019-06-01 13:44:16.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -179,8 +179,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallDirectoryProvider.h /
  @interface CXCallDirectoryProvider : NSObject <NSExtensionRequestHandling>
  
  - (void)beginRequestWithExtensionContext:(CXCallDirectoryExtensionContext *)context;
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallObserver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallObserver.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXCallObserver.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXCallObserver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallObserver.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXCallObserver.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallObserver.h	2019-06-01 13:44:16.000000000 -0700
 @@ -13,13 +13,14 @@
  @class CXCall;
@@ -198,8 +198,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallObserver.h /Applicati
  @interface CXCallObserver : NSObject
  
  /// Retrieve the current call list, blocking on initial state retrieval if necessary
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallUpdate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallUpdate.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXCallUpdate.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXCallUpdate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallUpdate.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXCallUpdate.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXCallUpdate.h	2019-06-01 13:44:16.000000000 -0700
 @@ -14,7 +14,7 @@
  
@@ -210,8 +210,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXCallUpdate.h /Application
  @interface CXCallUpdate : NSObject <NSCopying>
  
  /// Handle for the remote party (for an incoming call, the caller; for an outgoing call, the callee)
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXEndCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXEndCallAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXEndCallAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXEndCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXEndCallAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXEndCallAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXEndCallAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -222,8 +222,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXEndCallAction.h /Applicat
  @interface CXEndCallAction : CXCallAction
  
  /// Normally, providers can just call -[CXAction fulfill] to indicate action fulfillment. Use this method to note a specific date that the call ended.
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXError.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXError.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXError.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXError.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXError.h	2019-06-01 13:44:16.000000000 -0700
 @@ -10,14 +10,14 @@
  
@@ -275,8 +275,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXError.h /Applications/Xco
 +} API_AVAILABLE(ios(10.0), uikitformac(13.0)) API_UNAVAILABLE( tvos) API_UNAVAILABLE(macos, watchos);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXHandle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXHandle.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXHandle.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXHandle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXHandle.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXHandle.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXHandle.h	2019-06-01 13:44:16.000000000 -0700
 @@ -14,9 +14,9 @@
      CXHandleTypeGeneric = 1,
@@ -299,8 +299,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXHandle.h /Applications/Xc
  
  @end
  
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXPlayDTMFCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXPlayDTMFCallAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXPlayDTMFCallAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXPlayDTMFCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXPlayDTMFCallAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXPlayDTMFCallAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXPlayDTMFCallAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -11,11 +11,11 @@
      CXPlayDTMFCallActionTypeSingleTone = 1, // The user tapped a digit on the in-call keypad
@@ -316,8 +316,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXPlayDTMFCallAction.h /App
  @interface CXPlayDTMFCallAction : CXCallAction
  
  - (instancetype)initWithCallUUID:(NSUUID *)callUUID digits:(NSString *)digits type:(CXPlayDTMFCallActionType)type NS_DESIGNATED_INITIALIZER;
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProvider.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXProvider.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProvider.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXProvider.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProvider.h	2019-06-01 13:44:16.000000000 -0700
 @@ -16,6 +16,8 @@
  @class CXProvider;
@@ -362,8 +362,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXProvider.h /Applications/
  - (void)invalidate;
  
  /// List of all transactions that are incomplete.
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXProviderConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProviderConfiguration.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXProviderConfiguration.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXProviderConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProviderConfiguration.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXProviderConfiguration.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXProviderConfiguration.h	2019-06-01 13:44:16.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -383,8 +383,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXProviderConfiguration.h /
  
  @property (nonatomic) BOOL supportsVideo; // Default NO
  
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXSetGroupCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetGroupCallAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXSetGroupCallAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXSetGroupCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetGroupCallAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXSetGroupCallAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetGroupCallAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -395,8 +395,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXSetGroupCallAction.h /App
  @interface CXSetGroupCallAction : CXCallAction
  
  - (instancetype)initWithCallUUID:(NSUUID *)callUUID callUUIDToGroupWith:(nullable NSUUID *)callUUIDToGroupWith NS_DESIGNATED_INITIALIZER;
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXSetHeldCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetHeldCallAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXSetHeldCallAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXSetHeldCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetHeldCallAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXSetHeldCallAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetHeldCallAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -407,8 +407,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXSetHeldCallAction.h /Appl
  @interface CXSetHeldCallAction : CXCallAction
  
  - (instancetype)initWithCallUUID:(NSUUID *)callUUID onHold:(BOOL)onHold NS_DESIGNATED_INITIALIZER;
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXSetMutedCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetMutedCallAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXSetMutedCallAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXSetMutedCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetMutedCallAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXSetMutedCallAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXSetMutedCallAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -419,8 +419,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXSetMutedCallAction.h /App
  @interface CXSetMutedCallAction : CXCallAction
  
  - (instancetype)initWithCallUUID:(NSUUID *)callUUID muted:(BOOL)muted NS_DESIGNATED_INITIALIZER;
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXStartCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXStartCallAction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXStartCallAction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXStartCallAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXStartCallAction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXStartCallAction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXStartCallAction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -431,8 +431,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXStartCallAction.h /Applic
  @interface CXStartCallAction : CXCallAction
  
  - (instancetype)initWithCallUUID:(NSUUID *)callUUID handle:(CXHandle *)handle NS_DESIGNATED_INITIALIZER;
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXTransaction.h
---- /tmp/56682-11169/CallKit.framework/Headers/CXTransaction.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CXTransaction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXTransaction.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CXTransaction.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CXTransaction.h	2019-06-01 13:44:16.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -443,8 +443,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CXTransaction.h /Applicatio
  @interface CXTransaction : NSObject <NSCopying, NSSecureCoding>
  
  /// Unique ID
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CallKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.apinotes
---- /tmp/56682-11169/CallKit.framework/Headers/CallKit.apinotes	2019-03-01 18:01:14.000000000 -0800
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CallKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.apinotes
+--- /tmp/68177-12107/CallKit.framework/Headers/CallKit.apinotes	2019-03-01 18:01:14.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.apinotes	2019-05-22 19:54:35.000000000 -0700
 @@ -5,6 +5,18 @@
    Properties:
@@ -465,8 +465,8 @@ diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CallKit.apinotes /Applicati
  Tags:
  - Name: CXErrorCode
    NSErrorDomain: CXErrorDomain
-diff -ruN /tmp/56682-11169/CallKit.framework/Headers/CallKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.h
---- /tmp/56682-11169/CallKit.framework/Headers/CallKit.h	2019-06-05 16:01:42.000000000 -0700
+diff -ruN /tmp/68177-12107/CallKit.framework/Headers/CallKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.h
+--- /tmp/68177-12107/CallKit.framework/Headers/CallKit.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CallKit.framework/Headers/CallKit.h	2019-06-01 13:42:09.000000000 -0700
 @@ -9,11 +9,14 @@
  

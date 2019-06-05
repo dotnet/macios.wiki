@@ -1,9 +1,8 @@
-# DeviceCheck.framework
-## Sebastien
+#DeviceCheck.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/DeviceCheck.framework/Headers/DCDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h
---- /tmp/64254-22290/DeviceCheck.framework/Headers/DCDevice.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/DeviceCheck.framework/Headers/DCDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h
+--- /tmp/75715-31464/DeviceCheck.framework/Headers/DCDevice.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h	2019-06-01 22:37:47.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -14,8 +13,8 @@ diff -ruN /tmp/64254-22290/DeviceCheck.framework/Headers/DCDevice.h /Application
  @interface DCDevice : NSObject
  
  /**
-diff -ruN /tmp/64254-22290/DeviceCheck.framework/Headers/DCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h
---- /tmp/64254-22290/DeviceCheck.framework/Headers/DCError.h	2019-06-05 16:03:03.000000000 -0700
+diff -ruN /tmp/75715-31464/DeviceCheck.framework/Headers/DCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h
+--- /tmp/75715-31464/DeviceCheck.framework/Headers/DCError.h	2019-06-05 16:46:09.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCError.h	2019-06-01 22:37:47.000000000 -0700
 @@ -9,12 +9,12 @@
  

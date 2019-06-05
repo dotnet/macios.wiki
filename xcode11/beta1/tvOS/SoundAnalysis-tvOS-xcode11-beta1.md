@@ -1,8 +1,8 @@
 #SoundAnalysis.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNAnalyzer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNAnalyzer.h
---- /tmp/64254-22290SoundAnalysis.framework/Headers/SNAnalyzer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464SoundAnalysis.framework/Headers/SNAnalyzer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNAnalyzer.h
+--- /tmp/75715-31464SoundAnalysis.framework/Headers/SNAnalyzer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNAnalyzer.h	2019-06-01 13:41:53.000000000 -0700
 @@ -0,0 +1,128 @@
 +//
@@ -133,8 +133,8 @@ diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNAnalyzer.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNClassificationResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassificationResult.h
---- /tmp/64254-22290SoundAnalysis.framework/Headers/SNClassificationResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464SoundAnalysis.framework/Headers/SNClassificationResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassificationResult.h
+--- /tmp/75715-31464SoundAnalysis.framework/Headers/SNClassificationResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassificationResult.h	2019-06-01 22:37:52.000000000 -0700
 @@ -0,0 +1,58 @@
 +//
@@ -195,8 +195,8 @@ diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNClassificationResult
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNClassifySoundRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassifySoundRequest.h
---- /tmp/64254-22290SoundAnalysis.framework/Headers/SNClassifySoundRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464SoundAnalysis.framework/Headers/SNClassifySoundRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassifySoundRequest.h
+--- /tmp/75715-31464SoundAnalysis.framework/Headers/SNClassifySoundRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNClassifySoundRequest.h	2019-06-01 22:37:51.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
@@ -239,8 +239,8 @@ diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNClassifySoundRequest
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNDefines.h
---- /tmp/64254-22290SoundAnalysis.framework/Headers/SNDefines.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464SoundAnalysis.framework/Headers/SNDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNDefines.h
+--- /tmp/75715-31464SoundAnalysis.framework/Headers/SNDefines.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNDefines.h	2019-06-01 22:37:52.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
@@ -260,8 +260,8 @@ diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNDefines.h /Applicati
 +#endif
 +
 +#endif /* SNDEFINES_H */
-diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNError.h
---- /tmp/64254-22290SoundAnalysis.framework/Headers/SNError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464SoundAnalysis.framework/Headers/SNError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNError.h
+--- /tmp/75715-31464SoundAnalysis.framework/Headers/SNError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNError.h	2019-06-01 22:37:51.000000000 -0700
 @@ -0,0 +1,20 @@
 +//
@@ -284,8 +284,8 @@ diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNError.h /Application
 +    SNErrorCodeInvalidFormat,
 +    SNErrorCodeInvalidModel
 +};
-diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNRequest.h
---- /tmp/64254-22290SoundAnalysis.framework/Headers/SNRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464SoundAnalysis.framework/Headers/SNRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNRequest.h
+--- /tmp/75715-31464SoundAnalysis.framework/Headers/SNRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNRequest.h	2019-06-01 22:37:51.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
@@ -305,8 +305,8 @@ diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNRequest.h /Applicati
 +SN_EXPORT API_AVAILABLE(macos(10.15), ios(13.0), tvos(13.0), watchos(6.0))
 +@protocol SNRequest <NSObject>
 +@end
-diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNResult.h
---- /tmp/64254-22290SoundAnalysis.framework/Headers/SNResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464SoundAnalysis.framework/Headers/SNResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNResult.h
+--- /tmp/75715-31464SoundAnalysis.framework/Headers/SNResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNResult.h	2019-06-01 22:37:51.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
@@ -356,8 +356,8 @@ diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SNResult.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290SoundAnalysis.framework/Headers/SoundAnalysis.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SoundAnalysis.h
---- /tmp/64254-22290SoundAnalysis.framework/Headers/SoundAnalysis.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464SoundAnalysis.framework/Headers/SoundAnalysis.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SoundAnalysis.h
+--- /tmp/75715-31464SoundAnalysis.framework/Headers/SoundAnalysis.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SoundAnalysis.h	2019-06-01 22:37:52.000000000 -0700
 @@ -0,0 +1,21 @@
 +//

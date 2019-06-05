@@ -1,8 +1,8 @@
 #IdentityLookup.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILBase.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILBase.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILBase.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILBase.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILBase.h	2019-05-20 22:50:38.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -23,8 +23,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILBase.h /Application
 +#endif
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILCallClassificationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCallClassificationRequest.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILCallClassificationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILCallClassificationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCallClassificationRequest.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILCallClassificationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCallClassificationRequest.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,24 @@
 +//
@@ -51,8 +51,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILCallClassificationR
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILCallCommunication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCallCommunication.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILCallCommunication.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILCallCommunication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCallCommunication.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILCallCommunication.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCallCommunication.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -76,8 +76,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILCallCommunication.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationActions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationActions.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationActions.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILClassificationActions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationActions.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILClassificationActions.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationActions.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
@@ -106,8 +106,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationActio
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationRequest.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILClassificationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationRequest.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILClassificationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationRequest.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -128,8 +128,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationReque
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationResponse.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILClassificationResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationResponse.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILClassificationResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILClassificationResponse.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,43 @@
 +//
@@ -175,8 +175,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILClassificationRespo
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILCommunication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCommunication.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILCommunication.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILCommunication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCommunication.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILCommunication.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILCommunication.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -207,8 +207,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILCommunication.h /Ap
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageClassificationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageClassificationRequest.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageClassificationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageClassificationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageClassificationRequest.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageClassificationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageClassificationRequest.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,24 @@
 +//
@@ -235,8 +235,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageClassificati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageCommunication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageCommunication.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageCommunication.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageCommunication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageCommunication.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageCommunication.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageCommunication.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,24 @@
 +//
@@ -263,8 +263,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageCommunicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterAction.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterAction.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterAction.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterAction.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterAction.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,24 @@
 +//
@@ -291,8 +291,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterAction
 +} API_AVAILABLE(ios(11.0), uikitformac(13.0)) API_UNAVAILABLE( tvos) API_UNAVAILABLE(macos, watchos);
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterError.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterError.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterError.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -327,8 +327,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterError.
 +} API_AVAILABLE(ios(11.0), uikitformac(13.0)) API_UNAVAILABLE( tvos) API_UNAVAILABLE(macos, watchos);
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterExtension.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterExtension.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterExtension.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterExtension.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterExtension.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -349,8 +349,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterExtens
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterExtensionContext.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterExtensionContext.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterExtensionContext.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -385,8 +385,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterExtens
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryHandling.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryHandling.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterQueryHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryHandling.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterQueryHandling.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryHandling.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
@@ -436,8 +436,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryH
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryRequest.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterQueryRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryRequest.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterQueryRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryRequest.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -467,8 +467,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryR
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryResponse.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterQueryResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryResponse.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILMessageFilterQueryResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILMessageFilterQueryResponse.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -494,8 +494,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILMessageFilterQueryR
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILNetworkResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILNetworkResponse.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/ILNetworkResponse.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/ILNetworkResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILNetworkResponse.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/ILNetworkResponse.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/ILNetworkResponse.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -525,8 +525,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/ILNetworkResponse.h /
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/IdentityLookup.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/IdentityLookup.apinotes
---- /tmp/59329-18111IdentityLookup.framework/Headers/IdentityLookup.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/IdentityLookup.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/IdentityLookup.apinotes
+--- /tmp/70810-24984IdentityLookup.framework/Headers/IdentityLookup.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/IdentityLookup.apinotes	2019-05-20 22:50:01.000000000 -0700
 @@ -0,0 +1,19 @@
 +---
@@ -548,8 +548,8 @@ diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/IdentityLookup.apinot
 +  NSErrorDomain: ILMessageFilterErrorDomain
 +- Name: ILCommunicationType
 +  SwiftName: ILCommunication.CommunicationType
-diff -ruN /tmp/59329-18111IdentityLookup.framework/Headers/IdentityLookup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/IdentityLookup.h
---- /tmp/59329-18111IdentityLookup.framework/Headers/IdentityLookup.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984IdentityLookup.framework/Headers/IdentityLookup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/IdentityLookup.h
+--- /tmp/70810-24984IdentityLookup.framework/Headers/IdentityLookup.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/IdentityLookup.framework/Headers/IdentityLookup.h	2019-05-20 22:50:37.000000000 -0700
 @@ -0,0 +1,33 @@
 +//

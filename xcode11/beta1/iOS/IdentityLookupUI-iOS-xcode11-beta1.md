@@ -1,8 +1,8 @@
 #IdentityLookupUI.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionContext.h
---- /tmp/56682-11169/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionContext.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionContext.h
+--- /tmp/68177-12107/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionContext.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionContext.h	2019-06-01 13:44:18.000000000 -0700
 @@ -13,8 +13,7 @@
  @class ILClassificationResponse;
@@ -14,8 +14,8 @@ diff -ruN /tmp/56682-11169/IdentityLookupUI.framework/Headers/ILClassificationUI
  @interface ILClassificationUIExtensionContext : NSExtensionContext
  
  @property (nonatomic, getter=isReadyForClassificationResponse) BOOL readyForClassificationResponse;
-diff -ruN /tmp/56682-11169/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionViewController.h
---- /tmp/56682-11169/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionViewController.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionViewController.h
+--- /tmp/68177-12107/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionViewController.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IdentityLookupUI.framework/Headers/ILClassificationUIExtensionViewController.h	2019-06-01 13:44:18.000000000 -0700
 @@ -15,7 +15,7 @@
  @class ILClassificationRequest;

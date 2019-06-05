@@ -1,20 +1,20 @@
 #MapKit.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotation.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKAnnotation.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotation.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKAnnotation.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotation.h	2019-05-18 20:23:48.000000000 -0700
 @@ -24,7 +24,7 @@
  @property (nonatomic, readonly, copy, nullable) NSString *subtitle;
  
  // Called as a result of dragging an annotation view.
--- (void)setCoordinate:(CLLocationCoordinate2D)newCoordinate API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)setCoordinate:(CLLocationCoordinate2D)newCoordinate API_AVAILABLE(macos(10.9), ios(4.0));
 +- (void)setCoordinate:(CLLocationCoordinate2D)newCoordinate NS_AVAILABLE(10_9, 4_0);
  
  @end
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKAnnotationView.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKAnnotationView.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h	2019-06-01 13:39:42.000000000 -0700
 @@ -26,22 +26,22 @@
      MKAnnotationViewDragStateDragging,      // View is dragging ("lift" animations are complete)
@@ -23,10 +23,10 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKAnnotationView.h /Applicat
 -} NS_ENUM_AVAILABLE(10_9, 4_0) __TVOS_PROHIBITED __WATCHOS_PROHIBITED;
 +} NS_ENUM_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(tvos, watchos);
  
--typedef float MKFeatureDisplayPriority NS_TYPED_EXTENSIBLE_ENUM API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
--static const MKFeatureDisplayPriority MKFeatureDisplayPriorityRequired API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 1000;
--static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultHigh API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 750;
--static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultLow API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 250;
+-typedef float MKFeatureDisplayPriority NS_TYPED_EXTENSIBLE_ENUM API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
+-static const MKFeatureDisplayPriority MKFeatureDisplayPriorityRequired API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 1000;
+-static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultHigh API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 750;
+-static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultLow API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 250;
 +typedef float MKFeatureDisplayPriority NS_TYPED_EXTENSIBLE_ENUM NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos);
 +static const MKFeatureDisplayPriority MKFeatureDisplayPriorityRequired NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos) = 1000;
 +static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultHigh NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos) = 750;
@@ -35,7 +35,7 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKAnnotationView.h /Applicat
  typedef NS_ENUM(NSInteger, MKAnnotationViewCollisionMode) {
      MKAnnotationViewCollisionModeRectangle,
      MKAnnotationViewCollisionModeCircle
--} API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
+-} API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
 +} NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos);
  
  @protocol MKAnnotation;
@@ -50,7 +50,7 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKAnnotationView.h /Applicat
  // Classes that override must call super.
  - (void)prepareForReuse;
  
--- (void)prepareForDisplay NS_REQUIRES_SUPER API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-- (void)prepareForDisplay NS_REQUIRES_SUPER API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
 +- (void)prepareForDisplay NS_REQUIRES_SUPER NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
  @property (nonatomic, strong, nullable) id <MKAnnotation> annotation;
@@ -59,47 +59,47 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKAnnotationView.h /Applicat
  
  // The detail accessory view to be used in the standard callout.
  #if TARGET_OS_IPHONE
--@property (nonatomic, strong, nullable) UIView *detailCalloutAccessoryView API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-@property (nonatomic, strong, nullable) UIView *detailCalloutAccessoryView API_AVAILABLE(macos(10.11), ios(9.0));
 +@property (nonatomic, strong, nullable) UIView *detailCalloutAccessoryView NS_AVAILABLE(10_11, 9_0);
  #else
--@property (nonatomic, strong, nullable) NSView *detailCalloutAccessoryView API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-@property (nonatomic, strong, nullable) NSView *detailCalloutAccessoryView API_AVAILABLE(macos(10.11), ios(9.0));
 +@property (nonatomic, strong, nullable) NSView *detailCalloutAccessoryView NS_AVAILABLE(10_11, 9_0);
  #endif
  
  // If YES and the underlying id<MKAnnotation> responds to setCoordinate:, 
  // the user will be able to drag this annotation view around the map.
--@property (nonatomic, getter=isDraggable) BOOL draggable API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-@property (nonatomic, getter=isDraggable) BOOL draggable API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_PROHIBITED;
 +@property (nonatomic, getter=isDraggable) BOOL draggable NS_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(tvos);
  
  // Automatically set to MKAnnotationViewDragStateStarting, Canceling, and Ending when necessary.
  // Implementer is responsible for transitioning to Dragging and None states as appropriate.
--@property (nonatomic) MKAnnotationViewDragState dragState API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-@property (nonatomic) MKAnnotationViewDragState dragState API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_PROHIBITED;
 +@property (nonatomic) MKAnnotationViewDragState dragState NS_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(tvos);
  
  // Developers targeting iOS 4.2 and after must use setDragState:animated: instead of setDragState:.
--- (void)setDragState:(MKAnnotationViewDragState)newDragState animated:(BOOL)animated API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-- (void)setDragState:(MKAnnotationViewDragState)newDragState animated:(BOOL)animated API_AVAILABLE(macos(10.9), ios(4.2)) __TVOS_PROHIBITED;
 +- (void)setDragState:(MKAnnotationViewDragState)newDragState animated:(BOOL)animated NS_AVAILABLE(10_9, 4_2) API_UNAVAILABLE(tvos);
  
  // Annotation views with equal non-nil identifiers can cluster together.
--@property (nonatomic, copy, nullable) NSString *clusteringIdentifier  API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-@property (nonatomic, copy, nullable) NSString *clusteringIdentifier  API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
 +@property (nonatomic, copy, nullable) NSString *clusteringIdentifier  NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
  // If non-nil this is the annotation view this view is clustered into.
--@property (nonatomic, weak, readonly, nullable) MKAnnotationView *clusterAnnotationView API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-@property (nonatomic, weak, readonly, nullable) MKAnnotationView *clusterAnnotationView API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
 +@property (nonatomic, weak, readonly, nullable) MKAnnotationView *clusterAnnotationView NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
  // Default is MKFeatureDisplayPriorityRequired, other values opts into collision occlusion by priority.
--@property (nonatomic) MKFeatureDisplayPriority displayPriority API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-@property (nonatomic) MKFeatureDisplayPriority displayPriority API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
 +@property (nonatomic) MKFeatureDisplayPriority displayPriority NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
  // Default collision mode is rectangle.
--@property (nonatomic) MKAnnotationViewCollisionMode collisionMode API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-@property (nonatomic) MKAnnotationViewCollisionMode collisionMode API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
 +@property (nonatomic) MKAnnotationViewCollisionMode collisionMode NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
  @end
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKCircle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKCircle.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKCircle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKCircle.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h	2019-05-18 20:23:48.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -110,8 +110,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKCircle.h /Applications/Xco
  @interface MKCircle : MKShape <MKOverlay>
  
  + (instancetype)circleWithCenterCoordinate:(CLLocationCoordinate2D)coord
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKCircleRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKCircleRenderer.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKCircleRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKCircleRenderer.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h	2019-05-18 20:23:48.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -122,8 +122,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKCircleRenderer.h /Applicat
  @interface MKCircleRenderer : MKOverlayPathRenderer
  
  - (instancetype)initWithCircle:(MKCircle *)circle;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKClusterAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKClusterAnnotation.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKClusterAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKClusterAnnotation.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h	2019-05-18 20:23:48.000000000 -0700
 @@ -9,7 +9,7 @@
  
@@ -134,8 +134,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKClusterAnnotation.h /Appli
  @interface MKClusterAnnotation : NSObject <MKAnnotation>
  
  @property (nonatomic, copy, nullable) NSString *title;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirections.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKDirections.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKDirections.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKDirections.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h	2019-05-18 20:23:48.000000000 -0700
 @@ -16,7 +16,7 @@
  typedef void (^MKDirectionsHandler)(MKDirectionsResponse * __nullable response, NSError * __nullable error);
@@ -146,8 +146,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirections.h /Applications
  @interface MKDirections : NSObject
  
  // The request will be copied during initialization, so any changes made to the request
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsRequest.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKDirectionsRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKDirectionsRequest.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h	2019-05-18 20:23:48.000000000 -0700
 @@ -11,33 +11,33 @@
  
@@ -158,26 +158,26 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsRequest.h /Appli
  @interface MKDirectionsRequest : NSObject
  
  @property (nonatomic, strong, nullable) MKMapItem *source;
--- (void)setSource:(nullable MKMapItem *)source API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)setSource:(nullable MKMapItem *)source API_AVAILABLE(macos(10.9), ios(7.0));
 +- (void)setSource:(nullable MKMapItem *)source NS_AVAILABLE(10_9, 7_0);
  
  @property (nonatomic, strong, nullable) MKMapItem *destination;
--- (void)setDestination:(nullable MKMapItem *)destination API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)setDestination:(nullable MKMapItem *)destination API_AVAILABLE(macos(10.9), ios(7.0));
 +- (void)setDestination:(nullable MKMapItem *)destination NS_AVAILABLE(10_9, 7_0);
  
  @end
  
  @interface MKDirectionsRequest (MKRequestOptions)
  
--@property (nonatomic) MKDirectionsTransportType transportType API_AVAILABLE(mac(10.9), ios(mac(10.9))); // Default is MKDirectionsTransportTypeAny
+-@property (nonatomic) MKDirectionsTransportType transportType API_AVAILABLE(macos(10.9), ios(7.0)); // Default is MKDirectionsTransportTypeAny
 +@property (nonatomic) MKDirectionsTransportType transportType NS_AVAILABLE(10_9, 7_0); // Default is MKDirectionsTransportTypeAny
  
--@property (nonatomic) BOOL requestsAlternateRoutes API_AVAILABLE(mac(10.9), ios(mac(10.9))); // if YES and there is more than one reasonable way to route from source to destination, allow the route server to return multiple routes. Default is NO.
+-@property (nonatomic) BOOL requestsAlternateRoutes API_AVAILABLE(macos(10.9), ios(7.0)); // if YES and there is more than one reasonable way to route from source to destination, allow the route server to return multiple routes. Default is NO.
 +@property (nonatomic) BOOL requestsAlternateRoutes NS_AVAILABLE(10_9, 7_0); // if YES and there is more than one reasonable way to route from source to destination, allow the route server to return multiple routes. Default is NO.
  
  // Set either departure or arrival date to hint to the route server when the trip will take place.
--@property (nonatomic, copy, nullable) NSDate *departureDate API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--@property (nonatomic, copy, nullable) NSDate *arrivalDate API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-@property (nonatomic, copy, nullable) NSDate *departureDate API_AVAILABLE(macos(10.9), ios(7.0));
+-@property (nonatomic, copy, nullable) NSDate *arrivalDate API_AVAILABLE(macos(10.9), ios(7.0));
 +@property (nonatomic, copy, nullable) NSDate *departureDate NS_AVAILABLE(10_9, 7_0);
 +@property (nonatomic, copy, nullable) NSDate *arrivalDate NS_AVAILABLE(10_9, 7_0);
  
@@ -185,15 +185,15 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsRequest.h /Appli
  
  @interface MKDirectionsRequest (MKDirectionsURL)
  
--- (instancetype)initWithContentsOfURL:(NSURL *)url API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--+ (BOOL)isDirectionsRequestURL:(NSURL *)url API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (instancetype)initWithContentsOfURL:(NSURL *)url API_AVAILABLE(macos(10.9), ios(6.0));
+-+ (BOOL)isDirectionsRequestURL:(NSURL *)url API_AVAILABLE(macos(10.9), ios(6.0));
 +- (instancetype)initWithContentsOfURL:(NSURL *)url NS_AVAILABLE(10_9, 6_0);
 ++ (BOOL)isDirectionsRequestURL:(NSURL *)url NS_AVAILABLE(10_9, 6_0);
  
  @end
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsResponse.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKDirectionsResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKDirectionsResponse.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h	2019-05-18 20:23:48.000000000 -0700
 @@ -16,7 +16,7 @@
  
@@ -234,10 +234,10 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsResponse.h /Appl
  @property (nonatomic, readonly) MKMapItem *source;
  @property (nonatomic, readonly) MKMapItem *destination;
  @property (nonatomic, readonly) NSTimeInterval expectedTravelTime;
--@property (nonatomic, readonly) CLLocationDistance distance API_AVAILABLE(mac(10.11), ios(mac(10.11))); // overall route distance in meters
--@property (nonatomic, readonly) NSDate *expectedArrivalDate API_AVAILABLE(mac(10.11), ios(mac(10.11)));
--@property (nonatomic, readonly) NSDate *expectedDepartureDate API_AVAILABLE(mac(10.11), ios(mac(10.11)));
--@property (nonatomic, readonly) MKDirectionsTransportType transportType API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-@property (nonatomic, readonly) CLLocationDistance distance API_AVAILABLE(macos(10.11), ios(9.0)); // overall route distance in meters
+-@property (nonatomic, readonly) NSDate *expectedArrivalDate API_AVAILABLE(macos(10.11), ios(9.0));
+-@property (nonatomic, readonly) NSDate *expectedDepartureDate API_AVAILABLE(macos(10.11), ios(9.0));
+-@property (nonatomic, readonly) MKDirectionsTransportType transportType API_AVAILABLE(macos(10.11), ios(9.0));
 +@property (nonatomic, readonly) CLLocationDistance distance NS_AVAILABLE(10_11, 9_0); // overall route distance in meters
 +@property (nonatomic, readonly) NSDate *expectedArrivalDate NS_AVAILABLE(10_11, 9_0);
 +@property (nonatomic, readonly) NSDate *expectedDepartureDate NS_AVAILABLE(10_11, 9_0);
@@ -245,8 +245,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsResponse.h /Appl
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsTypes.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKDirectionsTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKDirectionsTypes.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h	2019-05-18 20:23:48.000000000 -0700
 @@ -12,4 +12,4 @@
      MKDirectionsTransportTypeWalking = 1 << 1,
@@ -254,8 +254,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKDirectionsTypes.h /Applica
      MKDirectionsTransportTypeAny = 0x0FFFFFFF
 -} NS_ENUM_AVAILABLE(10_9, 7_0) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
 +} NS_ENUM_AVAILABLE(10_9, 7_0) __TVOS_AVAILABLE(9_2) API_UNAVAILABLE(watchos);
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKGeoJSONSerialization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKGeoJSONSerialization.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKGeoJSONSerialization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKGeoJSONSerialization.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h	2019-05-18 20:23:48.000000000 -0700
 @@ -0,0 +1,60 @@
 +//
@@ -318,8 +318,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKGeoJSONSerialization.h /Ap
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKGeodesicPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKGeodesicPolyline.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKGeodesicPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKGeodesicPolyline.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h	2019-05-18 20:23:48.000000000 -0700
 @@ -13,7 +13,7 @@
   An MKGeodesicPolyline follows the shortest path along the surface of the earth,
@@ -330,35 +330,35 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKGeodesicPolyline.h /Applic
  @interface MKGeodesicPolyline : MKPolyline
  
  + (instancetype)polylineWithPoints:(const MKMapPoint *)points count:(NSUInteger)count;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKGeometry.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKGeometry.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h	2019-06-01 22:37:53.000000000 -0700
 @@ -67,21 +67,21 @@
  typedef CGFloat MKZoomScale;
  #endif
  
--MK_EXTERN const MKMapSize MKMapSizeWorld API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN const MKMapSize MKMapSizeWorld API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN const MKMapSize MKMapSizeWorld NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  // The rect that contains every map point in the world.
--MK_EXTERN const MKMapRect MKMapRectWorld API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN const MKMapRect MKMapRectWorld API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN const MKMapRect MKMapRectWorld NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  
  // Conversion between unprojected and projected coordinates
--MK_EXTERN MKMapPoint MKMapPointForCoordinate(CLLocationCoordinate2D coordinate) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
--MK_EXTERN CLLocationCoordinate2D MKCoordinateForMapPoint(MKMapPoint mapPoint) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapPoint MKMapPointForCoordinate(CLLocationCoordinate2D coordinate) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN CLLocationCoordinate2D MKCoordinateForMapPoint(MKMapPoint mapPoint) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN MKMapPoint MKMapPointForCoordinate(CLLocationCoordinate2D coordinate) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN CLLocationCoordinate2D MKCoordinateForMapPoint(MKMapPoint mapPoint) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  
  // Conversion between distances and projected coordinates
--MK_EXTERN CLLocationDistance MKMetersPerMapPointAtLatitude(CLLocationDegrees latitude) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
--MK_EXTERN double MKMapPointsPerMeterAtLatitude(CLLocationDegrees latitude) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN CLLocationDistance MKMetersPerMapPointAtLatitude(CLLocationDegrees latitude) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN double MKMapPointsPerMeterAtLatitude(CLLocationDegrees latitude) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN CLLocationDistance MKMetersPerMapPointAtLatitude(CLLocationDegrees latitude) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN double MKMapPointsPerMeterAtLatitude(CLLocationDegrees latitude) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  
--MK_EXTERN CLLocationDistance MKMetersBetweenMapPoints(MKMapPoint a, MKMapPoint b) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN CLLocationDistance MKMetersBetweenMapPoints(MKMapPoint a, MKMapPoint b) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN CLLocationDistance MKMetersBetweenMapPoints(MKMapPoint a, MKMapPoint b) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  
--MK_EXTERN const MKMapRect MKMapRectNull API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN const MKMapRect MKMapRectNull API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN const MKMapRect MKMapRectNull NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  
  #if (__IPHONE_4_0 <= __IPHONE_OS_VERSION_MAX_ALLOWED || __MAC_10_9 <= __MAC_OS_X_VERSION_MAX_ALLOWED)
@@ -367,15 +367,15 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKGeometry.h /Applications/X
  }
  #endif
  
--MK_EXTERN MKMapRect MKMapRectUnion(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
--MK_EXTERN MKMapRect MKMapRectIntersection(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
--MK_EXTERN MKMapRect MKMapRectInset(MKMapRect rect, double dx, double dy) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
--MK_EXTERN MKMapRect MKMapRectOffset(MKMapRect rect, double dx, double dy) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
--MK_EXTERN void MKMapRectDivide(MKMapRect rect, MKMapRect *slice, MKMapRect *remainder, double amount, CGRectEdge edge) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapRect MKMapRectUnion(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapRect MKMapRectIntersection(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapRect MKMapRectInset(MKMapRect rect, double dx, double dy) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapRect MKMapRectOffset(MKMapRect rect, double dx, double dy) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN void MKMapRectDivide(MKMapRect rect, MKMapRect *slice, MKMapRect *remainder, double amount, CGRectEdge edge) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 -
--MK_EXTERN BOOL MKMapRectContainsPoint(MKMapRect rect, MKMapPoint point) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
--MK_EXTERN BOOL MKMapRectContainsRect(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
--MK_EXTERN BOOL MKMapRectIntersectsRect(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN BOOL MKMapRectContainsPoint(MKMapRect rect, MKMapPoint point) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN BOOL MKMapRectContainsRect(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN BOOL MKMapRectIntersectsRect(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN MKMapRect MKMapRectUnion(MKMapRect rect1, MKMapRect rect2) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN MKMapRect MKMapRectIntersection(MKMapRect rect1, MKMapRect rect2) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN MKMapRect MKMapRectInset(MKMapRect rect, double dx, double dy) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
@@ -386,16 +386,16 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKGeometry.h /Applications/X
 +MK_EXTERN BOOL MKMapRectContainsRect(MKMapRect rect1, MKMapRect rect2) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN BOOL MKMapRectIntersectsRect(MKMapRect rect1, MKMapRect rect2) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  
--MK_EXTERN MKCoordinateRegion MKCoordinateRegionForMapRect(MKMapRect rect) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKCoordinateRegion MKCoordinateRegionForMapRect(MKMapRect rect) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN MKCoordinateRegion MKCoordinateRegionForMapRect(MKMapRect rect) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  
--MK_EXTERN BOOL MKMapRectSpans180thMeridian(MKMapRect rect) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN BOOL MKMapRectSpans180thMeridian(MKMapRect rect) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN BOOL MKMapRectSpans180thMeridian(MKMapRect rect) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  // For map rects that span the 180th meridian, this returns the portion of the rect
  // that lies outside of the world rect wrapped around to the other side of the
  // world.  The portion of the rect that lies inside the world rect can be 
  // determined with MKMapRectIntersection(rect, MKMapRectWorld).
--MK_EXTERN MKMapRect MKMapRectRemainder(MKMapRect rect) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapRect MKMapRectRemainder(MKMapRect rect) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2);
 +MK_EXTERN MKMapRect MKMapRectRemainder(MKMapRect rect) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
  
  
@@ -411,8 +411,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKGeometry.h /Applications/X
  
  @end
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearch.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKLocalSearch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKLocalSearch.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h	2019-05-18 20:23:48.000000000 -0700
 @@ -14,7 +14,7 @@
  
@@ -423,8 +423,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearch.h /Application
  @interface MKLocalSearch : NSObject
  
  // The request will be copied during initialization, so any changes made to the request
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchCompleter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchCompleter.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKLocalSearchCompleter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKLocalSearchCompleter.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h	2019-05-18 20:23:48.000000000 -0700
 @@ -11,19 +11,28 @@
  NS_ASSUME_NONNULL_BEGIN
@@ -480,13 +480,13 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchCompleter.h /Ap
  @end
  
  @interface MKLocalSearchRequest ()
--- (instancetype)initWithCompletion:(MKLocalSearchCompletion *)completion API_AVAILABLE(mac(10.11_4), ios(mac(10.11_4))) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
+-- (instancetype)initWithCompletion:(MKLocalSearchCompletion *)completion API_AVAILABLE(macos(10.11_4), ios(9.3)) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
 +- (instancetype)initWithCompletion:(MKLocalSearchCompletion *)completion NS_DESIGNATED_INITIALIZER NS_AVAILABLE(10_11_4, 9_3) __TVOS_AVAILABLE(9_2) API_UNAVAILABLE(watchos);
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchRequest.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKLocalSearchRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKLocalSearchRequest.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h	2019-05-18 20:23:48.000000000 -0700
 @@ -8,14 +8,28 @@
  #import <MapKit/MKFoundation.h>
@@ -518,8 +518,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchRequest.h /Appl
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchResponse.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKLocalSearchResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKLocalSearchResponse.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h	2019-05-18 20:23:48.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -530,8 +530,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKLocalSearchResponse.h /App
  @interface MKLocalSearchResponse : NSObject
  
  // An array of MKMapItems sorted by relevance in descending order
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMapCamera.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMapCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMapCamera.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h	2019-05-18 20:23:48.000000000 -0700
 @@ -15,13 +15,14 @@
  
@@ -554,13 +554,13 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapCamera.h /Applications/
  + (instancetype)cameraLookingAtCenterCoordinate:(CLLocationCoordinate2D)centerCoordinate
                                     fromDistance:(CLLocationDistance)distance
                                            pitch:(CGFloat)pitch
--                                        heading:(CLLocationDirection)heading API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-                                        heading:(CLLocationDirection)heading API_AVAILABLE(macos(10.11), ios(9.0));
 +                                        heading:(CLLocationDirection)heading NS_AVAILABLE(10_11, 9_0);
  
  
  @end
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapCameraBoundary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMapCameraBoundary.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMapCameraBoundary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMapCameraBoundary.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h	2019-05-18 20:23:48.000000000 -0700
 @@ -0,0 +1,29 @@
 +//
@@ -592,8 +592,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapCameraBoundary.h /Appli
 +NS_ASSUME_NONNULL_END
 +
 +#endif
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapCameraZoomRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMapCameraZoomRange.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMapCameraZoomRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMapCameraZoomRange.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h	2019-05-18 20:23:48.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
@@ -628,8 +628,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapCameraZoomRange.h /Appl
 +NS_ASSUME_NONNULL_END
 +
 +#endif
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMapItem.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMapItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMapItem.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h	2019-05-18 20:23:48.000000000 -0700
 @@ -7,6 +7,7 @@
  
@@ -643,7 +643,7 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapItem.h /Applications/Xc
  
  @property (nonatomic, strong, nullable) NSURL *url;
  
--@property (nonatomic, copy, nullable) NSTimeZone *timeZone API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-@property (nonatomic, copy, nullable) NSTimeZone *timeZone API_AVAILABLE(macos(10.11), ios(9.0));
 +@property (nonatomic, copy, nullable) NSTimeZone *timeZone NS_AVAILABLE(10_11, 9_0);
 +
 +@property (nonatomic, copy, nullable) MKPointOfInterestCategory pointOfInterestCategory API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
@@ -658,43 +658,43 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapItem.h /Applications/Xc
  
  @end
  
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeKey     API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED; // Key to a directions mode
--MK_EXTERN NSString * const MKLaunchOptionsMapTypeKey            API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED __WATCHOS_PROHIBITED; // Key to an NSNumber corresponding to a MKMapType
--MK_EXTERN NSString * const MKLaunchOptionsShowsTrafficKey       API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED __WATCHOS_PROHIBITED; // Key to a boolean NSNumber
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeKey     API_AVAILABLE(macos(10.9), ios(6.0)) __TVOS_PROHIBITED; // Key to a directions mode
+-MK_EXTERN NSString * const MKLaunchOptionsMapTypeKey            API_AVAILABLE(macos(10.9), ios(6.0)) __TVOS_PROHIBITED __WATCHOS_PROHIBITED; // Key to an NSNumber corresponding to a MKMapType
+-MK_EXTERN NSString * const MKLaunchOptionsShowsTrafficKey       API_AVAILABLE(macos(10.9), ios(6.0)) __TVOS_PROHIBITED __WATCHOS_PROHIBITED; // Key to a boolean NSNumber
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeKey     NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos); // Key to a directions mode
 +MK_EXTERN NSString * const MKLaunchOptionsMapTypeKey            NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos, watchos); // Key to an NSNumber corresponding to a MKMapType
 +MK_EXTERN NSString * const MKLaunchOptionsShowsTrafficKey       NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos, watchos); // Key to a boolean NSNumber
  
  // Directions modes
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDefault API_AVAILABLE(mac(10.12), ios(mac(10.12))) __TVOS_PROHIBITED __WATCHOS_AVAILABLE(3_0); // Will pick the best directions mode, given the user's preferences
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDriving API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeWalking API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeTransit API_AVAILABLE(mac(10.11), ios(mac(10.11))) __TVOS_PROHIBITED;
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDefault API_AVAILABLE(macos(10.12), ios(10.0)) __TVOS_PROHIBITED __WATCHOS_AVAILABLE(3_0); // Will pick the best directions mode, given the user's preferences
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDriving API_AVAILABLE(macos(10.9), ios(6.0)) __TVOS_PROHIBITED;
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeWalking API_AVAILABLE(macos(10.9), ios(6.0)) __TVOS_PROHIBITED;
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeTransit API_AVAILABLE(macos(10.11), ios(9.0)) __TVOS_PROHIBITED;
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDefault NS_AVAILABLE(10_12, 10_0) __WATCHOS_AVAILABLE(3_0) API_UNAVAILABLE(tvos); // Will pick the best directions mode, given the user's preferences
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDriving NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos);
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeWalking NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos);
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeTransit NS_AVAILABLE(10_11, 9_0) API_UNAVAILABLE(tvos);
  
  // If center and span are present, having a camera as well is undefined
--MK_EXTERN NSString * const MKLaunchOptionsMapCenterKey          API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED; // Key to an NSValue-encoded CLLocationCoordinate2D
--MK_EXTERN NSString * const MKLaunchOptionsMapSpanKey            API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED; // Key to an NSValue-encoded MKCoordinateSpan
+-MK_EXTERN NSString * const MKLaunchOptionsMapCenterKey          API_AVAILABLE(macos(10.9), ios(6.0)) __TVOS_PROHIBITED; // Key to an NSValue-encoded CLLocationCoordinate2D
+-MK_EXTERN NSString * const MKLaunchOptionsMapSpanKey            API_AVAILABLE(macos(10.9), ios(6.0)) __TVOS_PROHIBITED; // Key to an NSValue-encoded MKCoordinateSpan
 +MK_EXTERN NSString * const MKLaunchOptionsMapCenterKey          NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos); // Key to an NSValue-encoded CLLocationCoordinate2D
 +MK_EXTERN NSString * const MKLaunchOptionsMapSpanKey            NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos); // Key to an NSValue-encoded MKCoordinateSpan
  
--MK_EXTERN NSString * const MKLaunchOptionsCameraKey             API_AVAILABLE(mac(10.10), ios(mac(10.10))) __TVOS_PROHIBITED; // Key to MKMapCamera object
+-MK_EXTERN NSString * const MKLaunchOptionsCameraKey             API_AVAILABLE(macos(10.10), ios(7.1)) __TVOS_PROHIBITED; // Key to MKMapCamera object
 +MK_EXTERN NSString * const MKLaunchOptionsCameraKey             NS_AVAILABLE(10_10, 7_1) API_UNAVAILABLE(tvos); // Key to MKMapCamera object
  
  
  @interface MKMapItem (MKMapItemSerialization) <NSSecureCoding>
  @end
  
--MK_EXTERN NSString * const MKMapItemTypeIdentifier API_AVAILABLE(mac(10.13), ios(mac(10.13)));
+-MK_EXTERN NSString * const MKMapItemTypeIdentifier API_AVAILABLE(macos(10.13), ios(11.0));
 +MK_EXTERN NSString * const MKMapItemTypeIdentifier NS_AVAILABLE(10_13, 11_0);
  
  
  #if TARGET_OS_IOS
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshot.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMapSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMapSnapshot.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h	2019-05-18 20:23:48.000000000 -0700
 @@ -16,12 +16,13 @@
  
@@ -711,8 +711,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshot.h /Application
  #else
  @property (nonatomic, readonly) NSImage *image;
  @property (nonatomic, readonly) NSAppearance *appearance API_AVAILABLE(macos(10.14)) API_UNAVAILABLE(ios, tvos, watchos);
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshotOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshotOptions.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMapSnapshotOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMapSnapshotOptions.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h	2019-05-18 20:23:48.000000000 -0700
 @@ -13,9 +13,11 @@
  #import <MapKit/MKTypes.h>
@@ -747,8 +747,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshotOptions.h /Appl
  #endif
  
  @end
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshotter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshotter.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMapSnapshotter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMapSnapshotter.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h	2019-05-18 20:23:48.000000000 -0700
 @@ -14,7 +14,7 @@
  
@@ -759,8 +759,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapSnapshotter.h /Applicat
  @interface MKMapSnapshotter : NSObject
  
  - (instancetype)initWithOptions:(MKMapSnapshotOptions *)options NS_DESIGNATED_INITIALIZER;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMapView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMapView.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h	2019-06-01 13:44:13.000000000 -0700
 @@ -20,7 +20,10 @@
  
@@ -782,8 +782,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
 +	MKUserTrackingModeFollowWithHeading API_UNAVAILABLE(tvos), // the map follows the user's location and heading
 +} NS_ENUM_AVAILABLE(NA, 5_0) __TVOS_AVAILABLE(9_2) API_UNAVAILABLE(watchos);
  
--MK_EXTERN NSString * const MKMapViewDefaultAnnotationViewReuseIdentifier API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
--MK_EXTERN NSString * const MKMapViewDefaultClusterAnnotationViewReuseIdentifier API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-MK_EXTERN NSString * const MKMapViewDefaultAnnotationViewReuseIdentifier API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
+-MK_EXTERN NSString * const MKMapViewDefaultClusterAnnotationViewReuseIdentifier API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
 +MK_EXTERN NSString * const MKMapViewDefaultAnnotationViewReuseIdentifier NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
 +MK_EXTERN NSString * const MKMapViewDefaultClusterAnnotationViewReuseIdentifier NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
@@ -797,8 +797,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  - (MKMapRect)mapRectThatFits:(MKMapRect)mapRect edgePadding:(NSEdgeInsets)insets;
  #endif
  
--@property (nonatomic, copy) MKMapCamera *camera API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)setCamera:(MKMapCamera *)camera animated:(BOOL)animated API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-@property (nonatomic, copy) MKMapCamera *camera API_AVAILABLE(macos(10.9), ios(7.0));
+-- (void)setCamera:(MKMapCamera *)camera animated:(BOOL)animated API_AVAILABLE(macos(10.9), ios(7.0));
 +@property (nonatomic, copy) MKMapCamera *camera NS_AVAILABLE(10_9, 7_0);
 +- (void)setCamera:(MKMapCamera *)camera animated:(BOOL)animated NS_AVAILABLE(10_9, 7_0);
 +
@@ -814,8 +814,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  @property (nonatomic, getter=isZoomEnabled) BOOL zoomEnabled;
  @property (nonatomic, getter=isScrollEnabled) BOOL scrollEnabled;
  // Rotate and pitch are enabled by default on Mac OS X and on iOS 7.0 and later.
--@property (nonatomic, getter=isRotateEnabled) BOOL rotateEnabled API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
--@property (nonatomic, getter=isPitchEnabled) BOOL pitchEnabled API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-@property (nonatomic, getter=isRotateEnabled) BOOL rotateEnabled API_AVAILABLE(macos(10.9), ios(7.0)) __TVOS_PROHIBITED;
+-@property (nonatomic, getter=isPitchEnabled) BOOL pitchEnabled API_AVAILABLE(macos(10.9), ios(7.0)) __TVOS_PROHIBITED;
 +@property (nonatomic, getter=isRotateEnabled) BOOL rotateEnabled NS_AVAILABLE(10_9, 7_0) API_UNAVAILABLE(tvos);
 +@property (nonatomic, getter=isPitchEnabled) BOOL pitchEnabled NS_AVAILABLE(10_9, 7_0) API_UNAVAILABLE(tvos);
  
@@ -826,14 +826,14 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  #endif
  
  
--@property (nonatomic) BOOL showsCompass API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
--@property (nonatomic) BOOL showsScale API_AVAILABLE(mac(10.10), ios(mac(10.10)));
+-@property (nonatomic) BOOL showsCompass API_AVAILABLE(macos(10.9), ios(9.0)) __TVOS_PROHIBITED;
+-@property (nonatomic) BOOL showsScale API_AVAILABLE(macos(10.10), ios(9.0));
 +@property (nonatomic) BOOL showsCompass NS_AVAILABLE(10_9, 9_0) API_UNAVAILABLE(tvos);
 +@property (nonatomic) BOOL showsScale NS_AVAILABLE(10_10, 9_0);
  
--@property (nonatomic) BOOL showsPointsOfInterest API_AVAILABLE(mac(10.9), ios(mac(10.9))); // Affects MKMapTypeStandard and MKMapTypeHybrid
--@property (nonatomic) BOOL showsBuildings API_AVAILABLE(mac(10.9), ios(mac(10.9))); // Affects MKMapTypeStandard
--@property (nonatomic) BOOL showsTraffic API_AVAILABLE(mac(10.11), ios(mac(10.11))); // Affects MKMapTypeStandard and MKMapTypeHybrid
+-@property (nonatomic) BOOL showsPointsOfInterest API_AVAILABLE(macos(10.9), ios(7.0)); // Affects MKMapTypeStandard and MKMapTypeHybrid
+-@property (nonatomic) BOOL showsBuildings API_AVAILABLE(macos(10.9), ios(7.0)); // Affects MKMapTypeStandard
+-@property (nonatomic) BOOL showsTraffic API_AVAILABLE(macos(10.11), ios(9.0)); // Affects MKMapTypeStandard and MKMapTypeHybrid
 +@property (nonatomic, copy, nullable) MKPointOfInterestFilter *pointOfInterestFilter API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +@property (nonatomic) BOOL showsPointsOfInterest API_DEPRECATED("Use pointOfInterestFilter", macos(10.9, 10.15), ios(7.0, 13.0), tvos(9.0, 13.0)) API_UNAVAILABLE(watchos); // Affects MKMapTypeStandard and MKMapTypeHybrid
 +@property (nonatomic) BOOL showsBuildings NS_AVAILABLE(10_9, 7_0); // Affects MKMapTypeStandard
@@ -845,7 +845,7 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  - (void)removeAnnotations:(NSArray<id<MKAnnotation>> *)annotations;
  
  @property (nonatomic, readonly) NSArray<id<MKAnnotation>> *annotations;
--- (NSSet<id<MKAnnotation>> *)annotationsInMapRect:(MKMapRect)mapRect API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (NSSet<id<MKAnnotation>> *)annotationsInMapRect:(MKMapRect)mapRect API_AVAILABLE(macos(10.9), ios(4.2));
 +- (NSSet<id<MKAnnotation>> *)annotationsInMapRect:(MKMapRect)mapRect NS_AVAILABLE(10_9, 4_2);
  
  // Currently displayed view for an annotation; returns nil if the view for the annotation isn't being displayed.
@@ -854,11 +854,11 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  - (nullable MKAnnotationView *)dequeueReusableAnnotationViewWithIdentifier:(NSString *)identifier;
  
  // Used by the delegate to acquire a reusable annotation view, or create a new view for registered class, in lieu of allocating a new one. Throws an exception if view could not be aquired.
--- (MKAnnotationView *)dequeueReusableAnnotationViewWithIdentifier:(NSString *)identifier forAnnotation:(id<MKAnnotation>)annotation API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-- (MKAnnotationView *)dequeueReusableAnnotationViewWithIdentifier:(NSString *)identifier forAnnotation:(id<MKAnnotation>)annotation API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
 +- (MKAnnotationView *)dequeueReusableAnnotationViewWithIdentifier:(NSString *)identifier forAnnotation:(id<MKAnnotation>)annotation NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
  // Register a MKAnnotationView subclass to be instantiated when dequeueReusableAnnotationViewWithIdentifier: does not have a view to reuse.
--- (void)registerClass:(nullable Class)viewClass forAnnotationViewWithReuseIdentifier:(NSString *)identifier API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-- (void)registerClass:(nullable Class)viewClass forAnnotationViewWithReuseIdentifier:(NSString *)identifier API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0);
 +- (void)registerClass:(nullable Class)viewClass forAnnotationViewWithReuseIdentifier:(NSString *)identifier NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
  // Select or deselect a given annotation.  Asks the delegate for the corresponding annotation view if necessary.
@@ -867,7 +867,7 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  @property (nonatomic, readonly) CGRect annotationVisibleRect;
  
  // Position the map such that the provided array of annotations are all visible to the fullest extent possible.
--- (void)showAnnotations:(NSArray<id<MKAnnotation>> *)annotations animated:(BOOL)animated API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)showAnnotations:(NSArray<id<MKAnnotation>> *)annotations animated:(BOOL)animated API_AVAILABLE(macos(10.9), ios(7.0));
 +- (void)showAnnotations:(NSArray<id<MKAnnotation>> *)annotations animated:(BOOL)animated NS_AVAILABLE(10_9, 7_0);
  
  @end
@@ -883,34 +883,34 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  // Overlays are models used to represent areas to be drawn on top of the map.
  // This is in contrast to annotations, which represent points on the map.
  // Implement -mapView:rendererForOverlay: on MKMapViewDelegate to return the renderer for each overlay.
--- (void)addOverlay:(id <MKOverlay>)overlay level:(MKOverlayLevel)level API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays level:(MKOverlayLevel)level API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)addOverlay:(id <MKOverlay>)overlay level:(MKOverlayLevel)level API_AVAILABLE(macos(10.9), ios(7.0));
+-- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays level:(MKOverlayLevel)level API_AVAILABLE(macos(10.9), ios(7.0));
 +- (void)addOverlay:(id <MKOverlay>)overlay level:(MKOverlayLevel)level NS_AVAILABLE(10_9, 7_0);
 +- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays level:(MKOverlayLevel)level NS_AVAILABLE(10_9, 7_0);
  
--- (void)removeOverlay:(id <MKOverlay>)overlay API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)removeOverlays:(NSArray<id<MKOverlay>> *)overlays API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)removeOverlay:(id <MKOverlay>)overlay API_AVAILABLE(macos(10.9), ios(4.0));
+-- (void)removeOverlays:(NSArray<id<MKOverlay>> *)overlays API_AVAILABLE(macos(10.9), ios(4.0));
 +- (void)removeOverlay:(id <MKOverlay>)overlay NS_AVAILABLE(10_9, 4_0);
 +- (void)removeOverlays:(NSArray<id<MKOverlay>> *)overlays NS_AVAILABLE(10_9, 4_0);
  
--- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index level:(MKOverlayLevel)level API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index level:(MKOverlayLevel)level API_AVAILABLE(macos(10.9), ios(7.0));
 +- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index level:(MKOverlayLevel)level NS_AVAILABLE(10_9, 7_0);
  
--- (void)insertOverlay:(id <MKOverlay>)overlay aboveOverlay:(id <MKOverlay>)sibling API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)insertOverlay:(id <MKOverlay>)overlay belowOverlay:(id <MKOverlay>)sibling API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)insertOverlay:(id <MKOverlay>)overlay aboveOverlay:(id <MKOverlay>)sibling API_AVAILABLE(macos(10.9), ios(4.0));
+-- (void)insertOverlay:(id <MKOverlay>)overlay belowOverlay:(id <MKOverlay>)sibling API_AVAILABLE(macos(10.9), ios(4.0));
 +- (void)insertOverlay:(id <MKOverlay>)overlay aboveOverlay:(id <MKOverlay>)sibling NS_AVAILABLE(10_9, 4_0);
 +- (void)insertOverlay:(id <MKOverlay>)overlay belowOverlay:(id <MKOverlay>)sibling NS_AVAILABLE(10_9, 4_0);
  
--- (void)exchangeOverlay:(id <MKOverlay>)overlay1 withOverlay:(id <MKOverlay>)overlay2 API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)exchangeOverlay:(id <MKOverlay>)overlay1 withOverlay:(id <MKOverlay>)overlay2 API_AVAILABLE(macos(10.9), ios(7.0));
 +- (void)exchangeOverlay:(id <MKOverlay>)overlay1 withOverlay:(id <MKOverlay>)overlay2 NS_AVAILABLE(10_9, 7_0);
  
--@property (nonatomic, readonly) NSArray<id<MKOverlay>> *overlays API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (NSArray<id<MKOverlay>> *)overlaysInLevel:(MKOverlayLevel)level API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-@property (nonatomic, readonly) NSArray<id<MKOverlay>> *overlays API_AVAILABLE(macos(10.9), ios(4.0));
+-- (NSArray<id<MKOverlay>> *)overlaysInLevel:(MKOverlayLevel)level API_AVAILABLE(macos(10.9), ios(7.0));
 +@property (nonatomic, readonly) NSArray<id<MKOverlay>> *overlays NS_AVAILABLE(10_9, 4_0);
 +- (NSArray<id<MKOverlay>> *)overlaysInLevel:(MKOverlayLevel)level NS_AVAILABLE(10_9, 7_0);
  
  // Current renderer for overlay; returns nil if the overlay is not shown.
--- (nullable MKOverlayRenderer *)rendererForOverlay:(id <MKOverlay>)overlay API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (nullable MKOverlayRenderer *)rendererForOverlay:(id <MKOverlay>)overlay API_AVAILABLE(macos(10.9), ios(7.0));
 +- (nullable MKOverlayRenderer *)rendererForOverlay:(id <MKOverlay>)overlay NS_AVAILABLE(10_9, 7_0);
  
  #if TARGET_OS_IPHONE
@@ -921,13 +921,13 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  #endif
  
  // These methods operate implicitly on overlays in MKOverlayLevelAboveLabels and may be deprecated in a future release in favor of the methods that specify the level.
--- (void)addOverlay:(id <MKOverlay>)overlay API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)addOverlay:(id <MKOverlay>)overlay API_AVAILABLE(macos(10.9), ios(4.0));
+-- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays API_AVAILABLE(macos(10.9), ios(4.0));
 +- (void)addOverlay:(id <MKOverlay>)overlay NS_AVAILABLE(10_9, 4_0);
 +- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays NS_AVAILABLE(10_9, 4_0);
  
--- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)exchangeOverlayAtIndex:(NSUInteger)index1 withOverlayAtIndex:(NSUInteger)index2 API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index API_AVAILABLE(macos(10.9), ios(4.0));
+-- (void)exchangeOverlayAtIndex:(NSUInteger)index1 withOverlayAtIndex:(NSUInteger)index2 API_AVAILABLE(macos(10.9), ios(4.0));
 +- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index NS_AVAILABLE(10_9, 4_0);
 +- (void)exchangeOverlayAtIndex:(NSUInteger)index1 withOverlayAtIndex:(NSUInteger)index2 NS_AVAILABLE(10_9, 4_0);
  
@@ -942,8 +942,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  - (void)mapViewDidFinishLoadingMap:(MKMapView *)mapView;
  - (void)mapViewDidFailLoadingMap:(MKMapView *)mapView withError:(NSError *)error;
  
--- (void)mapViewWillStartRenderingMap:(MKMapView *)mapView API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)mapViewDidFinishRenderingMap:(MKMapView *)mapView fullyRendered:(BOOL)fullyRendered API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapViewWillStartRenderingMap:(MKMapView *)mapView API_AVAILABLE(macos(10.9), ios(7.0));
+-- (void)mapViewDidFinishRenderingMap:(MKMapView *)mapView fullyRendered:(BOOL)fullyRendered API_AVAILABLE(macos(10.9), ios(7.0));
 +- (void)mapViewWillStartRenderingMap:(MKMapView *)mapView NS_AVAILABLE(10_9, 7_0);
 +- (void)mapViewDidFinishRenderingMap:(MKMapView *)mapView fullyRendered:(BOOL)fullyRendered NS_AVAILABLE(10_9, 7_0);
  
@@ -957,30 +957,30 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
 +- (void)mapView:(MKMapView *)mapView annotationView:(MKAnnotationView *)view calloutAccessoryControlTapped:(UIControl *)control API_UNAVAILABLE(tvos);
  #endif
  
--- (void)mapView:(MKMapView *)mapView didSelectAnnotationView:(MKAnnotationView *)view API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)mapView:(MKMapView *)mapView didDeselectAnnotationView:(MKAnnotationView *)view API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapView:(MKMapView *)mapView didSelectAnnotationView:(MKAnnotationView *)view API_AVAILABLE(macos(10.9), ios(4.0));
+-- (void)mapView:(MKMapView *)mapView didDeselectAnnotationView:(MKAnnotationView *)view API_AVAILABLE(macos(10.9), ios(4.0));
 +- (void)mapView:(MKMapView *)mapView didSelectAnnotationView:(MKAnnotationView *)view NS_AVAILABLE(10_9, 4_0);
 +- (void)mapView:(MKMapView *)mapView didDeselectAnnotationView:(MKAnnotationView *)view NS_AVAILABLE(10_9, 4_0);
  
--- (void)mapViewWillStartLocatingUser:(MKMapView *)mapView API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)mapViewDidStopLocatingUser:(MKMapView *)mapView API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)mapView:(MKMapView *)mapView didUpdateUserLocation:(MKUserLocation *)userLocation API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)mapView:(MKMapView *)mapView didFailToLocateUserWithError:(NSError *)error API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapViewWillStartLocatingUser:(MKMapView *)mapView API_AVAILABLE(macos(10.9), ios(4.0));
+-- (void)mapViewDidStopLocatingUser:(MKMapView *)mapView API_AVAILABLE(macos(10.9), ios(4.0));
+-- (void)mapView:(MKMapView *)mapView didUpdateUserLocation:(MKUserLocation *)userLocation API_AVAILABLE(macos(10.9), ios(4.0));
+-- (void)mapView:(MKMapView *)mapView didFailToLocateUserWithError:(NSError *)error API_AVAILABLE(macos(10.9), ios(4.0));
 +- (void)mapViewWillStartLocatingUser:(MKMapView *)mapView NS_AVAILABLE(10_9, 4_0);
 +- (void)mapViewDidStopLocatingUser:(MKMapView *)mapView NS_AVAILABLE(10_9, 4_0);
 +- (void)mapView:(MKMapView *)mapView didUpdateUserLocation:(MKUserLocation *)userLocation NS_AVAILABLE(10_9, 4_0);
 +- (void)mapView:(MKMapView *)mapView didFailToLocateUserWithError:(NSError *)error NS_AVAILABLE(10_9, 4_0);
  
  - (void)mapView:(MKMapView *)mapView annotationView:(MKAnnotationView *)view didChangeDragState:(MKAnnotationViewDragState)newState 
--   fromOldState:(MKAnnotationViewDragState)oldState API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-   fromOldState:(MKAnnotationViewDragState)oldState API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_PROHIBITED;
 +   fromOldState:(MKAnnotationViewDragState)oldState NS_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(tvos);
  
  #if TARGET_OS_IPHONE
  - (void)mapView:(MKMapView *)mapView didChangeUserTrackingMode:(MKUserTrackingMode)mode animated:(BOOL)animated NS_AVAILABLE(NA, 5_0);
  #endif
  
--- (MKOverlayRenderer *)mapView:(MKMapView *)mapView rendererForOverlay:(id <MKOverlay>)overlay API_AVAILABLE(mac(10.9), ios(mac(10.9)));
--- (void)mapView:(MKMapView *)mapView didAddOverlayRenderers:(NSArray<MKOverlayRenderer *> *)renderers API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (MKOverlayRenderer *)mapView:(MKMapView *)mapView rendererForOverlay:(id <MKOverlay>)overlay API_AVAILABLE(macos(10.9), ios(7.0));
+-- (void)mapView:(MKMapView *)mapView didAddOverlayRenderers:(NSArray<MKOverlayRenderer *> *)renderers API_AVAILABLE(macos(10.9), ios(7.0));
 +- (MKOverlayRenderer *)mapView:(MKMapView *)mapView rendererForOverlay:(id <MKOverlay>)overlay NS_AVAILABLE(10_9, 7_0);
 +- (void)mapView:(MKMapView *)mapView didAddOverlayRenderers:(NSArray<MKOverlayRenderer *> *)renderers NS_AVAILABLE(10_9, 7_0);
  
@@ -995,13 +995,13 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMapView.h /Applications/Xc
  #endif
  
  // Return nil for default MKClusterAnnotation, it is illegal to return a cluster annotation not containing the identical array of member annotations given.
--- (MKClusterAnnotation *)mapView:(MKMapView *)mapView clusterAnnotationForMemberAnnotations:(NSArray<id<MKAnnotation>>*)memberAnnotations API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
+-- (MKClusterAnnotation *)mapView:(MKMapView *)mapView clusterAnnotationForMemberAnnotations:(NSArray<id<MKAnnotation>>*)memberAnnotations API_AVAILABLE(macos(10.13), ios(11.0)) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
 +- (MKClusterAnnotation *)mapView:(MKMapView *)mapView clusterAnnotationForMemberAnnotations:(NSArray<id<MKAnnotation>>*)memberAnnotations NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos);
  
  @end
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMultiPoint.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMultiPoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMultiPoint.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h	2019-05-18 20:23:48.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -1012,8 +1012,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPoint.h /Applications
  @interface MKMultiPoint : MKShape
  
  - (MKMapPoint *)points NS_RETURNS_INNER_POINTER;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolygon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolygon.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMultiPolygon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMultiPolygon.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h	2019-05-18 20:23:48.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -1039,8 +1039,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolygon.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolygonRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolygonRenderer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMultiPolygonRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMultiPolygonRenderer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h	2019-05-18 20:23:48.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -1065,8 +1065,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolygonRenderer.h /Ap
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolyline.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMultiPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMultiPolyline.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h	2019-05-18 20:23:48.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -1092,8 +1092,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolyline.h /Applicati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolylineRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolylineRenderer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKMultiPolylineRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKMultiPolylineRenderer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h	2019-05-18 20:23:48.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -1118,8 +1118,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKMultiPolylineRenderer.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKOverlay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKOverlay.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKOverlay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKOverlay.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h	2019-05-18 20:23:48.000000000 -0700
 @@ -12,7 +12,7 @@
  
@@ -1134,13 +1134,13 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKOverlay.h /Applications/Xc
  - (BOOL)intersectsMapRect:(MKMapRect)mapRect;
  
  // If this method is implemented and returns YES, MKMapView may use it as a hint to skip loading or drawing the built in map content in the area covered by this overlay.
--- (BOOL)canReplaceMapContent API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (BOOL)canReplaceMapContent API_AVAILABLE(macos(10.9), ios(7.0));
 +- (BOOL)canReplaceMapContent NS_AVAILABLE(10_9, 7_0);
  
  @end
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKOverlayPathRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKOverlayPathRenderer.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKOverlayPathRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKOverlayPathRenderer.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h	2019-05-18 20:23:48.000000000 -0700
 @@ -15,7 +15,7 @@
  
@@ -1168,8 +1168,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKOverlayPathRenderer.h /App
  // subclassers should override this to create a path and then set it on
  // themselves with self.path = newPath;
  - (void)createPath;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKOverlayRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKOverlayRenderer.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKOverlayRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKOverlayRenderer.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h	2019-05-18 20:23:48.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -1195,12 +1195,12 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKOverlayRenderer.h /Applica
  // Road widths are typically not drawn to scale on the map.  This function
  // returns the approximate width in points of roads at the specified zoomScale.
  // The result of this function is suitable for use with CGContextSetLineWidth.
--MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
+-MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) API_AVAILABLE(macos(10.9), ios(4.0)) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
 +MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2) API_UNAVAILABLE(watchos);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPinAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPinAnnotationView.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPinAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPinAnnotationView.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h	2019-05-18 20:23:48.000000000 -0700
 @@ -15,32 +15,32 @@
      MKPinAnnotationColorRed = 0,
@@ -1216,26 +1216,26 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPinAnnotationView.h /Appli
  @interface MKPinAnnotationView : MKAnnotationView
  
  #if TARGET_OS_IPHONE
--+ (UIColor *)redPinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
--+ (UIColor *)greenPinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
--+ (UIColor *)purplePinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-+ (UIColor *)redPinColor API_AVAILABLE(macos(10.11), ios(9.0));
+-+ (UIColor *)greenPinColor API_AVAILABLE(macos(10.11), ios(9.0));
+-+ (UIColor *)purplePinColor API_AVAILABLE(macos(10.11), ios(9.0));
 ++ (UIColor *)redPinColor NS_AVAILABLE(10_11, 9_0);
 ++ (UIColor *)greenPinColor NS_AVAILABLE(10_11, 9_0);
 ++ (UIColor *)purplePinColor NS_AVAILABLE(10_11, 9_0);
  #else
--+ (NSColor *)redPinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
--+ (NSColor *)greenPinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
--+ (NSColor *)purplePinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-+ (NSColor *)redPinColor API_AVAILABLE(macos(10.11), ios(9.0));
+-+ (NSColor *)greenPinColor API_AVAILABLE(macos(10.11), ios(9.0));
+-+ (NSColor *)purplePinColor API_AVAILABLE(macos(10.11), ios(9.0));
 ++ (NSColor *)redPinColor NS_AVAILABLE(10_11, 9_0);
 ++ (NSColor *)greenPinColor NS_AVAILABLE(10_11, 9_0);
 ++ (NSColor *)purplePinColor NS_AVAILABLE(10_11, 9_0);
  #endif
  
  #if TARGET_OS_IPHONE
--@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) UIColor *pinTintColor API_AVAILABLE(mac(10.11), ios(mac(10.11))) UI_APPEARANCE_SELECTOR;
+-@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) UIColor *pinTintColor API_AVAILABLE(macos(10.11), ios(9.0)) UI_APPEARANCE_SELECTOR;
 +@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) UIColor *pinTintColor NS_AVAILABLE(10_11, 9_0) UI_APPEARANCE_SELECTOR;
  #else
--@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) NSColor *pinTintColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) NSColor *pinTintColor API_AVAILABLE(macos(10.11), ios(9.0));
 +@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) NSColor *pinTintColor NS_AVAILABLE(10_11, 9_0);
  #endif
  
@@ -1246,14 +1246,14 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPinAnnotationView.h /Appli
  
  @end
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPlacemark.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPlacemark.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPlacemark.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPlacemark.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPlacemark.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPlacemark.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPlacemark.h	2019-05-18 20:23:48.000000000 -0700
 @@ -16,7 +16,7 @@
  NS_CLASS_AVAILABLE(10_9, 3_0) __TVOS_AVAILABLE(9_2)
  @interface MKPlacemark : CLPlacemark <MKAnnotation>
  
--- (instancetype)initWithCoordinate:(CLLocationCoordinate2D)coordinate API_AVAILABLE(mac(10.12), ios(mac(10.12))) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
+-- (instancetype)initWithCoordinate:(CLLocationCoordinate2D)coordinate API_AVAILABLE(macos(10.12), ios(10.0)) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
 +- (instancetype)initWithCoordinate:(CLLocationCoordinate2D)coordinate NS_AVAILABLE(10_12, 10_0) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
  
  // An address dictionary is a dictionary in the same form as returned by 
@@ -1262,13 +1262,13 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPlacemark.h /Applications/
                   addressDictionary:(nullable NSDictionary<NSString *, id> *)addressDictionary;
  
  - (instancetype)initWithCoordinate:(CLLocationCoordinate2D)coordinate
--                 postalAddress:(nonnull CNPostalAddress *)postalAddress API_AVAILABLE(mac(10.12), ios(mac(10.12))) __WATCHOS_AVAILABLE(3_0) __TVOS_UNAVAILABLE;
+-                 postalAddress:(nonnull CNPostalAddress *)postalAddress API_AVAILABLE(macos(10.12), ios(10.0)) __WATCHOS_AVAILABLE(3_0) __TVOS_UNAVAILABLE;
 +                 postalAddress:(nonnull CNPostalAddress *)postalAddress NS_AVAILABLE(10_12, 10_0) __WATCHOS_AVAILABLE(3_0) __TVOS_UNAVAILABLE;
  
  // To create an MKPlacemark from a CLPlacemark, call [MKPlacemark initWithPlacemark:] passing the CLPlacemark instance that is returned by CLGeocoder.
  // See CLGeocoder.h and CLPlacemark.h in CoreLocation for more information.
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPointAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPointAnnotation.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPointAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPointAnnotation.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h	2019-05-18 20:23:48.000000000 -0700
 @@ -12,9 +12,13 @@
  
@@ -1285,8 +1285,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPointAnnotation.h /Applica
  @property (nonatomic, assign) CLLocationCoordinate2D coordinate;
  
  @end
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPointOfInterestCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPointOfInterestCategory.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPointOfInterestCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPointOfInterestCategory.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h	2019-06-01 22:39:38.000000000 -0700
 @@ -0,0 +1,53 @@
 +//
@@ -1342,8 +1342,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPointOfInterestCategory.h 
 +MK_EXTERN MKPointOfInterestCategory const MKPointOfInterestCategoryUniversity API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +MK_EXTERN MKPointOfInterestCategory const MKPointOfInterestCategoryWinery API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +MK_EXTERN MKPointOfInterestCategory const MKPointOfInterestCategoryZoo API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPointOfInterestFilter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPointOfInterestFilter.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPointOfInterestFilter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPointOfInterestFilter.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h	2019-05-18 20:23:48.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -1373,8 +1373,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPointOfInterestFilter.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPolygon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPolygon.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPolygon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPolygon.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h	2019-05-18 20:23:48.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -1394,8 +1394,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPolygon.h /Applications/Xc
  
  @end
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPolygonRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPolygonRenderer.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPolygonRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPolygonRenderer.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h	2019-05-18 20:23:48.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -1406,8 +1406,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPolygonRenderer.h /Applica
  @interface MKPolygonRenderer : MKOverlayPathRenderer
  
  - (instancetype)initWithPolygon:(MKPolygon *)polygon;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPolyline.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPolyline.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h	2019-05-18 20:23:48.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -1418,8 +1418,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPolyline.h /Applications/X
  @interface MKPolyline : MKMultiPoint <MKOverlay>
  
  + (instancetype)polylineWithPoints:(const MKMapPoint *)points count:(NSUInteger)count;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPolylineRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKPolylineRenderer.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKPolylineRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKPolylineRenderer.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h	2019-05-18 20:23:48.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -1430,8 +1430,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKPolylineRenderer.h /Applic
  @interface MKPolylineRenderer : MKOverlayPathRenderer
  
  - (instancetype)initWithPolyline:(MKPolyline *)polyline;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKShape.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKShape.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKShape.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKShape.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h	2019-05-18 20:23:48.000000000 -0700
 @@ -10,7 +10,7 @@
  
@@ -1442,8 +1442,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKShape.h /Applications/Xcod
  @interface MKShape : NSObject <MKAnnotation>
  
  @property (nonatomic, copy, nullable) NSString *title;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKTileOverlay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKTileOverlay.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKTileOverlay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKTileOverlay.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h	2019-05-18 20:23:48.000000000 -0700
 @@ -11,20 +11,20 @@
  NS_ASSUME_NONNULL_BEGIN
@@ -1472,8 +1472,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKTileOverlay.h /Application
  
  @property (nonatomic) BOOL canReplaceMapContent;
  
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKTileOverlayRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKTileOverlayRenderer.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKTileOverlayRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKTileOverlayRenderer.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h	2019-05-18 20:23:49.000000000 -0700
 @@ -11,7 +11,7 @@
  
@@ -1484,8 +1484,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKTileOverlayRenderer.h /App
  @interface MKTileOverlayRenderer : MKOverlayRenderer
  
  - (instancetype)initWithTileOverlay:(MKTileOverlay *)overlay;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKTypes.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKTypes.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h	2019-05-18 20:23:48.000000000 -0700
 @@ -16,7 +16,7 @@
      MKMapTypeSatelliteFlyover NS_ENUM_AVAILABLE(10_11, 9_0),
@@ -1514,8 +1514,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKTypes.h /Applications/Xcod
 +} API_AVAILABLE(ios(11.0), tvos(11.0)) API_UNAVAILABLE(macos, watchos);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKUserLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h
---- /tmp/59329-18111/MapKit.framework/Headers/MKUserLocation.h	2019-06-05 16:02:45.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKUserLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MKUserLocation.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h	2019-05-18 20:23:48.000000000 -0700
 @@ -13,7 +13,7 @@
  
@@ -1530,13 +1530,13 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MKUserLocation.h /Applicatio
  @property (readonly, nonatomic, nullable) CLLocation *location;
  
  // Returns nil if not in MKUserTrackingModeFollowWithHeading
--@property (readonly, nonatomic, nullable) CLHeading *heading API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-@property (readonly, nonatomic, nullable) CLHeading *heading API_AVAILABLE(macos(10.9), ios(5.0)) __TVOS_PROHIBITED;
 +@property (readonly, nonatomic, nullable) CLHeading *heading NS_AVAILABLE(10_9, 5_0) API_UNAVAILABLE(tvos);
  
  // The title to be displayed for the user location annotation.
  @property (nonatomic, copy, nullable) NSString *title;
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MapKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes
---- /tmp/59329-18111/MapKit.framework/Headers/MapKit.apinotes	2019-03-13 18:12:43.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MapKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes
+--- /tmp/70810-24984/MapKit.framework/Headers/MapKit.apinotes	2019-03-13 18:12:43.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes	2019-05-29 15:48:15.000000000 -0700
 @@ -1,6 +1,17 @@
  ---
@@ -1615,8 +1615,8 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MapKit.apinotes /Application
  Typedefs:
  - Name: MKDirectionsHandler
    SwiftName: MKDirections.DirectionsHandler
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MapKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h
---- /tmp/59329-18111/MapKit.framework/Headers/MapKit.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MapKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h
+--- /tmp/70810-24984/MapKit.framework/Headers/MapKit.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h	2019-06-01 13:49:32.000000000 -0700
 @@ -24,6 +24,10 @@
  #import <MapKit/MKShape.h>
@@ -1653,14 +1653,14 @@ diff -ruN /tmp/59329-18111/MapKit.framework/Headers/MapKit.h /Applications/Xcode
 +#endif // TARGET_OS_IOS || TARGET_OS_UIKITFORMAC
  
  #endif // __has_include(<MapKit/MKMapView.h>)
-diff -ruN /tmp/59329-18111/MapKit.framework/Headers/NSUserActivity+MKMapItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/NSUserActivity+MKMapItem.h
---- /tmp/59329-18111/MapKit.framework/Headers/NSUserActivity+MKMapItem.h	2019-06-05 16:02:44.000000000 -0700
+diff -ruN /tmp/70810-24984/MapKit.framework/Headers/NSUserActivity+MKMapItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/NSUserActivity+MKMapItem.h
+--- /tmp/70810-24984/MapKit.framework/Headers/NSUserActivity+MKMapItem.h	2019-06-05 16:45:53.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/NSUserActivity+MKMapItem.h	2019-05-18 20:23:48.000000000 -0700
 @@ -11,6 +11,6 @@
  
  @interface NSUserActivity (MKMapItem)
  
--@property (nonatomic, strong) MKMapItem *mapItem API_AVAILABLE(mac(10.12), ios(mac(10.12))) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
+-@property (nonatomic, strong) MKMapItem *mapItem API_AVAILABLE(macos(10.12), ios(10.0)) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
 +@property (nonatomic, strong) MKMapItem *mapItem NS_AVAILABLE(10_12, 10_0) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
  
  @end

@@ -1,8 +1,8 @@
 #NewsstandKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/NewsstandKit.framework/Headers/NKAssetDownload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKAssetDownload.h
---- /tmp/56682-11169/NewsstandKit.framework/Headers/NKAssetDownload.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/NewsstandKit.framework/Headers/NKAssetDownload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKAssetDownload.h
+--- /tmp/68177-12107/NewsstandKit.framework/Headers/NKAssetDownload.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKAssetDownload.h	2019-06-01 13:42:41.000000000 -0700
 @@ -22,7 +22,8 @@
   in the URL specified by -[NKIssue contentURL].
@@ -14,8 +14,8 @@ diff -ruN /tmp/56682-11169/NewsstandKit.framework/Headers/NKAssetDownload.h /App
  
  /*!
   @property   issue
-diff -ruN /tmp/56682-11169/NewsstandKit.framework/Headers/NKIssue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKIssue.h
---- /tmp/56682-11169/NewsstandKit.framework/Headers/NKIssue.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/NewsstandKit.framework/Headers/NKIssue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKIssue.h
+--- /tmp/68177-12107/NewsstandKit.framework/Headers/NKIssue.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKIssue.h	2019-06-01 13:42:41.000000000 -0700
 @@ -13,13 +13,13 @@
   @constant   NKIssueDownloadCompletedNotification
@@ -43,8 +43,8 @@ diff -ruN /tmp/56682-11169/NewsstandKit.framework/Headers/NKIssue.h /Application
  
  /*!
   @property   downloadingAssets
-diff -ruN /tmp/56682-11169/NewsstandKit.framework/Headers/NKLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKLibrary.h
---- /tmp/56682-11169/NewsstandKit.framework/Headers/NKLibrary.h	2019-06-05 16:01:25.000000000 -0700
+diff -ruN /tmp/68177-12107/NewsstandKit.framework/Headers/NKLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKLibrary.h
+--- /tmp/68177-12107/NewsstandKit.framework/Headers/NKLibrary.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKLibrary.h	2019-06-01 13:42:41.000000000 -0700
 @@ -21,7 +21,8 @@
   -[NKAssetDownload downloadWithDelegate:].
@@ -56,8 +56,8 @@ diff -ruN /tmp/56682-11169/NewsstandKit.framework/Headers/NKLibrary.h /Applicati
  
  /*!
   @property   issues
-diff -ruN /tmp/56682-11169/NewsstandKit.framework/Headers/NKNSURLConnectionAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKNSURLConnectionAdditions.h
---- /tmp/56682-11169/NewsstandKit.framework/Headers/NKNSURLConnectionAdditions.h	2019-06-05 16:01:24.000000000 -0700
+diff -ruN /tmp/68177-12107/NewsstandKit.framework/Headers/NKNSURLConnectionAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKNSURLConnectionAdditions.h
+--- /tmp/68177-12107/NewsstandKit.framework/Headers/NKNSURLConnectionAdditions.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKNSURLConnectionAdditions.h	2019-06-01 13:42:41.000000000 -0700
 @@ -16,12 +16,13 @@
   @discussion This category provides a convenient way to look up an

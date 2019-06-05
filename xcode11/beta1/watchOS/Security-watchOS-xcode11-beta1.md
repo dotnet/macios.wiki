@@ -1,8 +1,8 @@
 #Security.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/Security.framework/Headers/CipherSuite.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h
---- /tmp/66002-6304/Security.framework/Headers/CipherSuite.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/CipherSuite.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h
+--- /tmp/77478-20930/Security.framework/Headers/CipherSuite.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h	2019-05-31 01:00:47.000000000 -0700
 @@ -36,12 +36,12 @@
   * Defined as enum for debugging, but in the protocol
@@ -52,8 +52,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/CipherSuite.h /Applications
 +};
 +
  #endif	/* !_SECURITY_CIPHERSUITE_H_ */
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecAccessControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecAccessControl.h
---- /tmp/66002-6304/Security.framework/Headers/SecAccessControl.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecAccessControl.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecAccessControl.h
+--- /tmp/77478-20930/Security.framework/Headers/SecAccessControl.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecAccessControl.h	2019-06-01 22:38:29.000000000 -0700
 @@ -70,7 +70,10 @@
   
@@ -100,8 +100,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecAccessControl.h /Applica
  
  CF_IMPLICIT_BRIDGING_DISABLED
  CF_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecBase.h
---- /tmp/66002-6304/Security.framework/Headers/SecBase.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecBase.h
+--- /tmp/77478-20930/Security.framework/Headers/SecBase.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecBase.h	2019-06-01 22:41:26.000000000 -0700
 @@ -26,11 +26,11 @@
  
@@ -543,8 +543,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecBase.h /Applications/Xco
  CF_IMPLICIT_BRIDGING_DISABLED
  CF_ASSUME_NONNULL_END
  
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecCertificate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecCertificate.h
---- /tmp/66002-6304/Security.framework/Headers/SecCertificate.h	2019-06-05 16:03:18.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecCertificate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecCertificate.h
+--- /tmp/77478-20930/Security.framework/Headers/SecCertificate.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecCertificate.h	2019-06-01 13:49:35.000000000 -0700
 @@ -150,6 +150,7 @@
   @abstract Retrieves the public key for a given certificate.
@@ -599,8 +599,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecCertificate.h /Applicati
  
  /*!
      @function SecCertificateCopyValues
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecImportExport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecImportExport.h
---- /tmp/66002-6304/Security.framework/Headers/SecImportExport.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecImportExport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecImportExport.h
+--- /tmp/77478-20930/Security.framework/Headers/SecImportExport.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecImportExport.h	2019-05-31 01:00:46.000000000 -0700
 @@ -149,7 +149,7 @@
  /*
@@ -651,8 +651,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecImportExport.h /Applicat
  
  /*
   * SecItemImport()
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecItem.h
---- /tmp/66002-6304/Security.framework/Headers/SecItem.h	2019-06-05 16:03:18.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecItem.h
+--- /tmp/77478-20930/Security.framework/Headers/SecItem.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecItem.h	2019-05-31 01:00:47.000000000 -0700
 @@ -85,8 +85,8 @@
      kSecClassGenericPassword item attributes:
@@ -742,8 +742,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecItem.h /Applications/Xco
           SecKeyGenerateKeyPair call with kSecAttrTokenID set to
           kSecAttrTokenIDSecureEnclave in the parameters dictionary, it is not
           possible to import pregenerated keys to kSecAttrTokenIDSecureEnclave token.
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecKey.h
---- /tmp/66002-6304/Security.framework/Headers/SecKey.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecKey.h
+--- /tmp/77478-20930/Security.framework/Headers/SecKey.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecKey.h	2019-05-31 01:00:04.000000000 -0700
 @@ -302,7 +302,7 @@
          SecAccessRef _Nullable initialAccess,
@@ -763,8 +763,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecKey.h /Applications/Xcod
  
  /*!
      @function SecKeyGetCSSMKey
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecPolicy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecPolicy.h
---- /tmp/66002-6304/Security.framework/Headers/SecPolicy.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecPolicy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecPolicy.h
+--- /tmp/77478-20930/Security.framework/Headers/SecPolicy.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecPolicy.h	2019-06-01 13:44:15.000000000 -0700
 @@ -73,9 +73,9 @@
      __OSX_AVAILABLE_BUT_DEPRECATED(__MAC_10_7, __MAC_10_9, __IPHONE_NA, __IPHONE_NA);
@@ -796,8 +796,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecPolicy.h /Applications/X
  #include <Security/cssmtype.h>
  
  CF_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocol.h
---- /tmp/66002-6304/Security.framework/Headers/SecProtocol.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocol.h
+--- /tmp/77478-20930/Security.framework/Headers/SecProtocol.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocol.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,32 +0,0 @@
 -/*
@@ -832,8 +832,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecProtocol.h /Applications
 -#include <Security/SecProtocolMetadata.h>
 -
 -#endif // SecProtocol_h
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecProtocolMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolMetadata.h
---- /tmp/66002-6304/Security.framework/Headers/SecProtocolMetadata.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecProtocolMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolMetadata.h
+--- /tmp/77478-20930/Security.framework/Headers/SecProtocolMetadata.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolMetadata.h	2019-06-01 13:49:35.000000000 -0700
 @@ -26,8 +26,7 @@
  
@@ -932,8 +932,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecProtocolMetadata.h /Appl
   * @function sec_protocol_metadata_peers_are_equal
   *
   * @abstract
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecProtocolOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolOptions.h
---- /tmp/66002-6304/Security.framework/Headers/SecProtocolOptions.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecProtocolOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolOptions.h
+--- /tmp/77478-20930/Security.framework/Headers/SecProtocolOptions.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolOptions.h	2019-06-01 22:41:25.000000000 -0700
 @@ -25,12 +25,11 @@
  #define SecProtocolOptions_h
@@ -1172,8 +1172,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecProtocolOptions.h /Appli
  
  /*!
   * @block sec_protocol_challenge_t
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecProtocolTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolTypes.h
---- /tmp/66002-6304/Security.framework/Headers/SecProtocolTypes.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecProtocolTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolTypes.h
+--- /tmp/77478-20930/Security.framework/Headers/SecProtocolTypes.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolTypes.h	2019-06-01 13:40:28.000000000 -0700
 @@ -28,6 +28,8 @@
  #include <Security/SecTrust.h>
@@ -1417,8 +1417,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecProtocolTypes.h /Applica
 +__END_DECLS
 +
  #endif // SecProtocolTypes_h
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecSharedCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecSharedCredential.h
---- /tmp/66002-6304/Security.framework/Headers/SecSharedCredential.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecSharedCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecSharedCredential.h
+--- /tmp/77478-20930/Security.framework/Headers/SecSharedCredential.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecSharedCredential.h	2019-05-31 01:00:46.000000000 -0700
 @@ -52,7 +52,7 @@
          shared password. You use this key to get a value of type CFStringRef
@@ -1456,8 +1456,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecSharedCredential.h /Appl
  
  
  #endif /* __BLOCKS__ */
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecTrust.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecTrust.h
---- /tmp/66002-6304/Security.framework/Headers/SecTrust.h	2019-06-05 16:03:19.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecTrust.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecTrust.h
+--- /tmp/77478-20930/Security.framework/Headers/SecTrust.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecTrust.h	2019-05-31 00:58:31.000000000 -0700
 @@ -269,13 +269,14 @@
      @abstract Sets the anchor certificates for a given trust.
@@ -1554,8 +1554,8 @@ diff -ruN /tmp/66002-6304/Security.framework/Headers/SecTrust.h /Applications/Xc
  #include <Security/cssmtype.h>
  #include <Security/cssmapple.h>
  
-diff -ruN /tmp/66002-6304/Security.framework/Headers/SecureTransport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h
---- /tmp/66002-6304/Security.framework/Headers/SecureTransport.h	2019-06-05 16:03:18.000000000 -0700
+diff -ruN /tmp/77478-20930/Security.framework/Headers/SecureTransport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h
+--- /tmp/77478-20930/Security.framework/Headers/SecureTransport.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h	2019-06-01 22:38:30.000000000 -0700
 @@ -1,5 +1,5 @@
  /*

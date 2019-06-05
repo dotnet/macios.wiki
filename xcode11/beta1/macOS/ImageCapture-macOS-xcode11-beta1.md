@@ -1,8 +1,8 @@
 #ImageCapture.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICAApplication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICAApplication.h
---- /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICAApplication.h	2019-06-05 16:02:10.000000000 -0700
+diff -ruN /tmp/70810-24984/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICAApplication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICAApplication.h
+--- /tmp/70810-24984/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICAApplication.h	2019-06-05 16:45:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICAApplication.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,1804 +0,0 @@
 -//------------------------------------------------------------------------------------------------------------------------------
@@ -1809,8 +1809,8 @@ diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/He
 -#endif /* __ICAAPPLICATION__ */
 -
 -//------------------------------------------------------------------------------------------------------------------------------
-diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICACamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICACamera.h
---- /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICACamera.h	2019-06-05 16:02:10.000000000 -0700
+diff -ruN /tmp/70810-24984/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICACamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICACamera.h
+--- /tmp/70810-24984/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICACamera.h	2019-06-05 16:45:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICACamera.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,294 +0,0 @@
 -/*------------------------------------------------------------------------------------------------------------------------------
@@ -2107,8 +2107,8 @@ diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/He
 -#endif /* __ICACAMERA__ */
 -
 -//------------------------------------------------------------------------------------------------------------------------------
-diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICADevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICADevice.h
---- /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICADevice.h	2019-06-05 16:02:10.000000000 -0700
+diff -ruN /tmp/70810-24984/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICADevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICADevice.h
+--- /tmp/70810-24984/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICADevice.h	2019-06-05 16:45:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ICADevice.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,161 +0,0 @@
 -/*------------------------------------------------------------------------------------------------------------------------------
@@ -2272,8 +2272,8 @@ diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/He
 -#endif /* __ICADEVICE__ */
 -
 -//------------------------------------------------------------------------------------------------------------------------------
-diff -ruN /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ImageCapture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ImageCapture.h
---- /tmp/59329-18111/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ImageCapture.h	2019-06-05 16:02:10.000000000 -0700
+diff -ruN /tmp/70810-24984/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ImageCapture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ImageCapture.h
+--- /tmp/70810-24984/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ImageCapture.h	2019-06-05 16:45:26.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Frameworks/ImageCapture.framework/Headers/ImageCapture.h	2019-05-23 22:25:56.000000000 -0700
 @@ -1,21 +1,11 @@
 -//------------------------------------------------------------------------------------------------------------------------------

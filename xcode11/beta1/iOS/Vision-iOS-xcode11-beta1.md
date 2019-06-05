@@ -1,8 +1,8 @@
 #Vision.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNClassifyImageRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNClassifyImageRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNClassifyImageRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNClassifyImageRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNClassifyImageRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNClassifyImageRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNClassifyImageRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -0,0 +1,46 @@
 +//
@@ -51,8 +51,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNClassifyImageRequest.h /Ap
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNCoreMLRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNCoreMLRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNCoreMLRequest.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNCoreMLRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNCoreMLRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNCoreMLRequest.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNCoreMLRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -33,11 +33,22 @@
  
@@ -87,8 +87,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNCoreMLRequest.h /Applicati
  
  @property (nonatomic)VNImageCropAndScaleOption imageCropAndScaleOption;
  
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectAnimalRectanglesRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectAnimalRectanglesRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNDetectAnimalRectanglesRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNDetectAnimalRectanglesRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectAnimalRectanglesRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNDetectAnimalRectanglesRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectAnimalRectanglesRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -0,0 +1,43 @@
 +//
@@ -134,8 +134,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectAnimalRectanglesRequ
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectFaceCaptureQualityRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectFaceCaptureQualityRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNDetectFaceCaptureQualityRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNDetectFaceCaptureQualityRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectFaceCaptureQualityRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNDetectFaceCaptureQualityRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectFaceCaptureQualityRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -172,8 +172,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectFaceCaptureQualityRe
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectFaceLandmarksRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectFaceLandmarksRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNDetectFaceLandmarksRequest.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNDetectFaceLandmarksRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectFaceLandmarksRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNDetectFaceLandmarksRequest.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectFaceLandmarksRequest.h	2019-06-01 13:42:59.000000000 -0700
 @@ -13,12 +13,32 @@
  
@@ -217,8 +217,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectFaceLandmarksRequest
 +
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectHumanRectanglesRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectHumanRectanglesRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNDetectHumanRectanglesRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNDetectHumanRectanglesRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectHumanRectanglesRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNDetectHumanRectanglesRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectHumanRectanglesRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -249,8 +249,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectHumanRectanglesReque
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectTextRectanglesRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectTextRectanglesRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNDetectTextRectanglesRequest.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNDetectTextRectanglesRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectTextRectanglesRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNDetectTextRectanglesRequest.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNDetectTextRectanglesRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -30,4 +30,5 @@
  API_AVAILABLE(macos(10.14), ios(12.0), tvos(12.0))
@@ -258,8 +258,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNDetectTextRectanglesReques
  
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNError.h
---- /tmp/56682-11169/Vision.framework/Headers/VNError.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNError.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNError.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNError.h	2019-06-01 13:43:00.000000000 -0700
 @@ -29,5 +29,6 @@
      VNErrorInvalidImage,
@@ -269,8 +269,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNError.h /Applications/Xcod
 +    VNErrorUnsupportedRevision API_AVAILABLE(macos(10.14), ios(12.0), tvos(12.0)),
 +    VNErrorDataUnavailable  API_AVAILABLE(macos(10.15), ios(13.0), tvos(13.0))
  };
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNFaceLandmarks.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNFaceLandmarks.h
---- /tmp/56682-11169/Vision.framework/Headers/VNFaceLandmarks.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNFaceLandmarks.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNFaceLandmarks.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNFaceLandmarks.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNFaceLandmarks.h	2019-06-01 22:40:20.000000000 -0700
 @@ -11,6 +11,7 @@
  #import <Vision/VNTypes.h>
@@ -337,8 +337,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNFaceLandmarks.h /Applicati
  
  - (instancetype) init NS_UNAVAILABLE;
  
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNGenerateAttentionBasedSaliencyImageRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateAttentionBasedSaliencyImageRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNGenerateAttentionBasedSaliencyImageRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNGenerateAttentionBasedSaliencyImageRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateAttentionBasedSaliencyImageRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNGenerateAttentionBasedSaliencyImageRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateAttentionBasedSaliencyImageRequest.h	2019-06-01 13:42:59.000000000 -0700
 @@ -0,0 +1,28 @@
 +//
@@ -369,8 +369,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNGenerateAttentionBasedSali
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNGenerateImageFeaturePrintRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateImageFeaturePrintRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNGenerateImageFeaturePrintRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNGenerateImageFeaturePrintRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateImageFeaturePrintRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNGenerateImageFeaturePrintRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateImageFeaturePrintRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -0,0 +1,39 @@
 +//
@@ -412,8 +412,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNGenerateImageFeaturePrintR
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNGenerateObjectnessBasedSaliencyImageRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateObjectnessBasedSaliencyImageRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNGenerateObjectnessBasedSaliencyImageRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNGenerateObjectnessBasedSaliencyImageRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateObjectnessBasedSaliencyImageRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNGenerateObjectnessBasedSaliencyImageRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNGenerateObjectnessBasedSaliencyImageRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -0,0 +1,25 @@
 +//
@@ -441,8 +441,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNGenerateObjectnessBasedSal
 +static const NSUInteger VNGenerateObjectnessBasedSaliencyImageRequestRevision1 = 1;
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNImageRegistrationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNImageRegistrationRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNImageRegistrationRequest.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNImageRegistrationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNImageRegistrationRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNImageRegistrationRequest.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNImageRegistrationRequest.h	2019-06-01 13:42:59.000000000 -0700
 @@ -32,6 +32,7 @@
  @end
@@ -460,8 +460,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNImageRegistrationRequest.h
  static const NSUInteger VNHomographicImageRegistrationRequestRevision1 = 1;
  
  
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNObservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNObservation.h
---- /tmp/56682-11169/Vision.framework/Headers/VNObservation.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNObservation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNObservation.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNObservation.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNObservation.h	2019-05-18 18:46:58.000000000 -0700
 @@ -95,12 +95,17 @@
  @property (readonly, nonatomic, strong, nullable)  VNFaceLandmarks2D *landmarks;
@@ -687,8 +687,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNObservation.h /Application
 +
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNRecognizeTextRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRecognizeTextRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNRecognizeTextRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNRecognizeTextRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRecognizeTextRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNRecognizeTextRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRecognizeTextRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -0,0 +1,71 @@
 +//
@@ -762,8 +762,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNRecognizeTextRequest.h /Ap
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNRequest.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNRequest.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNRequest.h	2019-06-01 13:40:31.000000000 -0700
 @@ -94,6 +94,11 @@
  /*! @abstract Provides the current revison supported by the request. */
@@ -812,8 +812,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNRequest.h /Applications/Xc
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNTrackObjectRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTrackObjectRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNTrackObjectRequest.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNTrackObjectRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTrackObjectRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNTrackObjectRequest.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTrackObjectRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -37,8 +37,8 @@
   */
@@ -835,8 +835,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNTrackObjectRequest.h /Appl
 +
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNTrackingRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTrackingRequest.h
---- /tmp/56682-11169/Vision.framework/Headers/VNTrackingRequest.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNTrackingRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTrackingRequest.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNTrackingRequest.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTrackingRequest.h	2019-06-01 13:43:00.000000000 -0700
 @@ -39,7 +39,7 @@
  
@@ -847,8 +847,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNTrackingRequest.h /Applica
   */
  @property (readwrite, nonatomic, assign) VNRequestTrackingLevel trackingLevel;
  
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTypes.h
---- /tmp/56682-11169/Vision.framework/Headers/VNTypes.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTypes.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNTypes.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNTypes.h	2019-06-01 13:42:59.000000000 -0700
 @@ -20,7 +20,7 @@
  {
@@ -871,8 +871,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNTypes.h /Applications/Xcod
 +	VNElementTypeFloat   = 1,		// IEEE 754 single-precision floating point value
 +	VNElementTypeDouble  = 2,		// IEEE 754 double-precision floating point value
 +};
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNUtils.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNUtils.h
---- /tmp/56682-11169/Vision.framework/Headers/VNUtils.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/VNUtils.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNUtils.h
+--- /tmp/68177-12107/Vision.framework/Headers/VNUtils.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNUtils.h	2019-05-18 18:46:58.000000000 -0700
 @@ -10,6 +10,8 @@
  #import <simd/simd.h>
@@ -898,8 +898,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/VNUtils.h /Applications/Xcod
 +
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/Vision.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/Vision.apinotes
---- /tmp/56682-11169/Vision.framework/Headers/Vision.apinotes	2019-03-01 17:43:05.000000000 -0800
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/Vision.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/Vision.apinotes
+--- /tmp/68177-12107/Vision.framework/Headers/Vision.apinotes	2019-03-01 17:43:05.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/Vision.apinotes	2019-05-20 02:34:50.000000000 -0700
 @@ -44,6 +44,16 @@
      PropertyKind: Instance
@@ -941,8 +941,8 @@ diff -ruN /tmp/56682-11169/Vision.framework/Headers/Vision.apinotes /Application
  
  SwiftVersions:
  - Version: 4
-diff -ruN /tmp/56682-11169/Vision.framework/Headers/Vision.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/Vision.h
---- /tmp/56682-11169/Vision.framework/Headers/Vision.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/Vision.framework/Headers/Vision.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/Vision.h
+--- /tmp/68177-12107/Vision.framework/Headers/Vision.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/Vision.h	2019-06-01 13:42:59.000000000 -0700
 @@ -14,12 +14,18 @@
  #import <Vision/VNRequest.h>

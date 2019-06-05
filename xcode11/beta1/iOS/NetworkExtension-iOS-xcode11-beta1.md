@@ -1,8 +1,8 @@
 #NetworkExtension.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEAppProxyProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEAppProxyProvider.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEAppProxyProvider.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEAppProxyProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEAppProxyProvider.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEAppProxyProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEAppProxyProvider.h	2019-06-01 13:42:35.000000000 -0700
 @@ -12,6 +12,8 @@
  NS_ASSUME_NONNULL_BEGIN
@@ -33,8 +33,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEAppProxyProvider
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEDNSProxyManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEDNSProxyManager.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEDNSProxyManager.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEDNSProxyManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEDNSProxyManager.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEDNSProxyManager.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEDNSProxyManager.h	2019-06-01 13:40:04.000000000 -0700
 @@ -39,13 +39,13 @@
  	NEDNSProxyManagerErrorConfigurationStale = 3,
@@ -115,8 +115,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEDNSProxyManager.
  
  @end
  
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEDNSProxyProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEDNSProxyProvider.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEDNSProxyProvider.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEDNSProxyProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEDNSProxyProvider.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEDNSProxyProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEDNSProxyProvider.h	2019-05-18 18:35:15.000000000 -0700
 @@ -25,7 +25,7 @@
   *
@@ -182,8 +182,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEDNSProxyProvider
  
  @end
  
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterControlProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterControlProvider.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterControlProvider.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterControlProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterControlProvider.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterControlProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterControlProvider.h	2019-06-01 13:40:04.000000000 -0700
 @@ -66,7 +66,7 @@
   * @param flow An NEFilterFlow object containing details about the flow that requires a rules update.
@@ -207,8 +207,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterControlPro
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterDataProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterDataProvider.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterDataProvider.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterDataProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterDataProvider.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterDataProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterDataProvider.h	2019-06-01 13:42:33.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -364,8 +364,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterDataProvid
  @end
  
  /*!
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterFlow.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterFlow.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterFlow.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterFlow.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterFlow.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterFlow.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterFlow.h	2019-06-01 13:42:34.000000000 -0700
 @@ -7,6 +7,8 @@
  #error "Please import the NetworkExtension module instead of this file directly."
@@ -479,8 +479,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterFlow.h /Ap
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterManager.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterManager.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterManager.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterManager.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterManager.h	2019-05-18 18:35:16.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -535,8 +535,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterManager.h 
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterPacketProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterPacketProvider.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterPacketProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterPacketProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterPacketProvider.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterPacketProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterPacketProvider.h	2019-06-01 13:42:33.000000000 -0700
 @@ -0,0 +1,99 @@
 +/*
@@ -638,8 +638,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterPacketProv
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterProvider.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterProvider.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterProvider.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterProvider.h	2019-06-01 13:40:04.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -849,8 +849,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterProvider.h
  
  @end
  
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterProviderConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterProviderConfiguration.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterProviderConfiguration.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterProviderConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterProviderConfiguration.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterProviderConfiguration.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterProviderConfiguration.h	2019-05-18 18:35:15.000000000 -0700
 @@ -20,13 +20,19 @@
   * @property filterBrowsers
@@ -899,8 +899,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterProviderCo
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterRule.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterRule.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterRule.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterRule.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterRule.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterRule.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterRule.h	2019-06-01 13:42:34.000000000 -0700
 @@ -0,0 +1,46 @@
 +/*
@@ -949,8 +949,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterRule.h /Ap
 +
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterSettings.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterSettings.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterSettings.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterSettings.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterSettings.h	2019-06-01 13:42:34.000000000 -0700
 @@ -0,0 +1,54 @@
 +/*
@@ -1007,8 +1007,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFilterSettings.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFlowMetaData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFlowMetaData.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEFlowMetaData.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFlowMetaData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFlowMetaData.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFlowMetaData.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFlowMetaData.h	2019-06-01 13:42:34.000000000 -0700
 @@ -28,6 +28,12 @@
   */
@@ -1023,8 +1023,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEFlowMetaData.h /
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h	2019-06-01 13:40:04.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -1078,8 +1078,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEHotspotConfigura
  	NEHotspotConfigurationErrorInvalid 				= 0,
  	NEHotspotConfigurationErrorInvalidSSID 				= 1,
  	NEHotspotConfigurationErrorInvalidWPAPassphrase 		= 2,
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NENetworkRule.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NENetworkRule.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NENetworkRule.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NENetworkRule.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NENetworkRule.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NENetworkRule.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NENetworkRule.h	2019-05-18 18:35:15.000000000 -0700
 @@ -0,0 +1,143 @@
 +/*
@@ -1225,8 +1225,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NENetworkRule.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEPacket.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEPacket.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEPacket.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEPacket.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEPacket.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEPacket.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEPacket.h	2019-06-01 13:42:33.000000000 -0700
 @@ -8,6 +8,8 @@
  #endif
@@ -1250,8 +1250,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEPacket.h /Applic
   * @property metadata
   * @discussion Metadata about the source application and flow for this packet.
   *	This property will only be non-nil when the routing method for the NEPacketTunnelProvider
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEProvider.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEProvider.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEProvider.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEProvider.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEProvider.h	2019-05-18 18:35:15.000000000 -0700
 @@ -53,6 +53,10 @@
  	NEProviderStopReasonUserSwitch = 13,
@@ -1299,8 +1299,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEProvider.h /Appl
   * @property defaultPath
   * @discussion The current default path for connections created by the provider. Use KVO to watch for network changes.
   */
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETransparentProxyManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETransparentProxyManager.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NETransparentProxyManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETransparentProxyManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETransparentProxyManager.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NETransparentProxyManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETransparentProxyManager.h	2019-06-01 13:42:34.000000000 -0700
 @@ -0,0 +1,39 @@
 +/*
@@ -1342,8 +1342,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETransparentProxy
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETransparentProxyNetworkSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETransparentProxyNetworkSettings.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NETransparentProxyNetworkSettings.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETransparentProxyNetworkSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETransparentProxyNetworkSettings.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NETransparentProxyNetworkSettings.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETransparentProxyNetworkSettings.h	2019-06-01 13:42:33.000000000 -0700
 @@ -0,0 +1,62 @@
 +/*
@@ -1408,8 +1408,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETransparentProxy
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h	2019-06-01 13:42:34.000000000 -0700
 @@ -19,7 +19,7 @@
   * @interface NETunnelNetworkSettings
@@ -1420,8 +1420,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETunnelNetworkSet
   *
   * Instances of this class are thread safe.
   */
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETunnelProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProvider.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NETunnelProvider.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProvider.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProvider.h	2019-06-01 13:42:34.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -1439,16 +1439,16 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETunnelProvider.h
  } API_AVAILABLE(macos(10.11), ios(9.0)) API_UNAVAILABLE(watchos, tvos);
  
  
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h	2019-06-01 13:42:34.000000000 -0700
 @@ -42,4 +42,3 @@
  @end
  
  NS_ASSUME_NONNULL_END
 -
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEVPNProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocol.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEVPNProtocol.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocol.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocol.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocol.h	2019-06-01 13:42:34.000000000 -0700
 @@ -72,6 +72,18 @@
   */
@@ -1469,8 +1469,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEVPNProtocol.h /A
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h	2019-06-05 16:01:40.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h	2019-05-18 18:35:16.000000000 -0700
 @@ -1,5 +1,5 @@
  /*
@@ -1522,8 +1522,8 @@ diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/NetworkExtension.framework/Headers/NetworkExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h
---- /tmp/56682-11169/NetworkExtension.framework/Headers/NetworkExtension.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NetworkExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h
+--- /tmp/68177-12107/NetworkExtension.framework/Headers/NetworkExtension.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h	2019-06-01 13:42:34.000000000 -0700
 @@ -1,5 +1,5 @@
  /*

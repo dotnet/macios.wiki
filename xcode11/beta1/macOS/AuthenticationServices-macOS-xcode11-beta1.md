@@ -1,8 +1,8 @@
 #AuthenticationServices.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorization.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorization.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,37 @@
 +//
@@ -42,8 +42,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,68 @@
 +//
@@ -114,8 +114,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
@@ -165,8 +165,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,24 @@
 +//
@@ -193,8 +193,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationController.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationController.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,74 @@
 +//
@@ -271,8 +271,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -293,8 +293,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
@@ -320,8 +320,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +} API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0), watchos(6.0));
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -365,8 +365,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	2019-05-24 00:10:52.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -390,8 +390,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
@@ -411,8 +411,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
@@ -433,8 +433,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,98 @@
 +//
@@ -535,8 +535,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -566,8 +566,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -614,8 +614,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	2019-05-24 00:10:52.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
@@ -653,8 +653,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -678,8 +678,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASAuthorizati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	2019-06-01 22:41:27.000000000 -0700
 @@ -0,0 +1,87 @@
 +//
@@ -769,8 +769,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialI
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -807,8 +807,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialI
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,52 @@
 +//
@@ -863,8 +863,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialP
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -911,8 +911,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASCredentialS
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASFoundation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASFoundation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -937,8 +937,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASFoundation.
 +#import <AppKit/AppKit.h>
 +typedef NSWindow * ASPresentationAnchor;
 +#endif
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASPasswordCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASPasswordCredential.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASPasswordCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASPasswordCredential.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -982,8 +982,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASPasswordCre
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,64 @@
 +//
@@ -1050,8 +1050,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASPasswordCre
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,112 @@
 +//
@@ -1166,8 +1166,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenti
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,36 @@
 +//
@@ -1206,8 +1206,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenti
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	2019-05-24 00:10:51.000000000 -0700
 @@ -0,0 +1,16 @@
 +//
@@ -1226,8 +1226,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenti
 +- (void)beginHandlingWebAuthenticationSessionRequest:(ASWebAuthenticationSessionRequest *)request;
 +- (void)cancelWebAuthenticationSessionRequest:(ASWebAuthenticationSessionRequest *)request;
 +@end
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	2019-05-24 00:10:52.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
@@ -1252,8 +1252,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/ASWebAuthenti
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/AuthenticationServices.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes
---- /tmp/59329-18111AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/AuthenticationServices.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.apinotes	2019-05-24 00:08:45.000000000 -0700
 @@ -0,0 +1,13 @@
 +Name: AuthenticationServices
@@ -1269,8 +1269,8 @@ diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/Authenticatio
 +      - Selector: "replaceCredentialIdentitiesWithIdentities:completion:"
 +        MethodKind: Instance
 +        SwiftName: "replaceCredentialIdentities(with:completion:)"
-diff -ruN /tmp/59329-18111AuthenticationServices.framework/Headers/AuthenticationServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h
---- /tmp/59329-18111AuthenticationServices.framework/Headers/AuthenticationServices.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984AuthenticationServices.framework/Headers/AuthenticationServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h
+--- /tmp/70810-24984AuthenticationServices.framework/Headers/AuthenticationServices.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h	2019-06-01 13:49:35.000000000 -0700
 @@ -0,0 +1,43 @@
 +//

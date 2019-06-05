@@ -1,8 +1,8 @@
 #AudioToolbox.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUAudioUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUAudioUnit.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AUAudioUnit.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AUAudioUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUAudioUnit.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AUAudioUnit.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUAudioUnit.h	2019-06-01 22:39:31.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AUAudioUnit.h>)
@@ -260,8 +260,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUAudioUnit.h /Applica
 +#else
 +#include <AudioToolboxCore/AUAudioUnit.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUAudioUnitImplementation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUAudioUnitImplementation.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AUAudioUnitImplementation.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AUAudioUnitImplementation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUAudioUnitImplementation.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AUAudioUnitImplementation.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUAudioUnitImplementation.h	2019-06-01 13:41:47.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AUAudioUnitImplementation.h>)
@@ -313,8 +313,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUAudioUnitImplementat
 +#else
 +#include <AudioToolboxCore/AUAudioUnitImplementation.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUComponent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUComponent.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AUComponent.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AUComponent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUComponent.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AUComponent.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUComponent.h	2019-06-01 13:44:12.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AUComponent.h>)
@@ -622,8 +622,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUComponent.h /Applica
 +#else
 +#include <AudioToolboxCore/AUComponent.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUGraph.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUGraph.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AUGraph.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AUGraph.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUGraph.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AUGraph.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUGraph.h	2019-06-01 13:41:48.000000000 -0700
 @@ -28,14 +28,7 @@
  #ifndef AudioToolbox_AUGraph_h
@@ -793,8 +793,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUGraph.h /Application
  */
  extern OSStatus
  AUGraphStart(			AUGraph		inGraph)						AUGRAPH_DEPRECATED(10.0);
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUParameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUParameters.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AUParameters.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AUParameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUParameters.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AUParameters.h	2019-06-05 16:45:02.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AUParameters.h	2019-05-22 21:54:45.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AUParameters.h>)
@@ -856,8 +856,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AUParameters.h /Applic
 +#else
 +#include <AudioToolboxCore/AUParameters.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioCodec.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioCodec.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioCodec.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioCodec.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioCodec.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioCodec.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioCodec.h	2019-06-01 22:37:47.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioCodec.h>)
@@ -947,8 +947,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioCodec.h /Applicat
 +#else
 +#include <AudioToolboxCore/AudioCodec.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioComponent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioComponent.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioComponent.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioComponent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioComponent.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioComponent.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioComponent.h	2019-06-01 22:37:47.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioComponent.h>)
@@ -1053,8 +1053,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioComponent.h /Appl
 +#else
 +#include <AudioToolboxCore/AudioComponent.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioConverter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioConverter.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioConverter.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioConverter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioConverter.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioConverter.h	2019-06-05 16:45:02.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioConverter.h	2019-06-01 13:39:19.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioConverter.h>)
@@ -1390,8 +1390,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioConverter.h /Appl
 +#else
 +#include <AudioToolboxCore/AudioConverter.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFile.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFile.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioFile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFile.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioFile.h	2019-06-05 16:45:02.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFile.h	2019-06-01 13:41:48.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioFile.h>)
@@ -1762,8 +1762,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFile.h /Applicati
 +#else
 +#include <AudioToolboxCore/AudioFile.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFileStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFileStream.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFileStream.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioFileStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFileStream.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioFileStream.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFileStream.h	2019-06-01 22:39:30.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioFileStream.h>)
@@ -1863,8 +1863,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFileStream.h /App
 +#else
 +#include <AudioToolboxCore/AudioFileStream.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFormat.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFormat.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFormat.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioFormat.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioFormat.h	2019-06-01 13:39:18.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioFormat.h>)
@@ -2008,8 +2008,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioFormat.h /Applica
 +#else
 +#include <AudioToolboxCore/AudioFormat.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioOutputUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioOutputUnit.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioOutputUnit.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioOutputUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioOutputUnit.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioOutputUnit.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioOutputUnit.h	2019-06-01 13:41:47.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioOutputUnit.h>)
@@ -2036,8 +2036,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioOutputUnit.h /App
 +#else
 +#include <AudioToolboxCore/AudioOutputUnit.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioQueue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioQueue.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioQueue.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioQueue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioQueue.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioQueue.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioQueue.h	2019-06-01 13:44:16.000000000 -0700
 @@ -27,13 +27,8 @@
  #define AudioToolbox_AudioQueue_h
@@ -2281,8 +2281,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioQueue.h /Applicat
      @param      inAQ
          The output queue from which to obtain output.
      @param      inTimestamp
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioServices.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioServices.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioServices.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioServices.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioServices.h	2019-06-01 22:41:25.000000000 -0700
 @@ -17,20 +17,14 @@
  
@@ -2449,8 +2449,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioServices.h /Appli
  
  CF_ASSUME_NONNULL_END
      
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioSession.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioSession.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioSession.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioSession.h	2019-06-05 16:45:02.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioSession.h	2019-06-01 13:41:48.000000000 -0700
 @@ -579,7 +579,7 @@
  		kAudioSessionProperty_OutputDestination                     = 'odst',   // CFNumberRef      (get/set)
@@ -2461,8 +2461,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioSession.h /Applic
  	};
      
  	//==================================================================================================
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioToolbox.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioToolbox.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioToolbox.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioToolbox.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioToolbox.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioToolbox.h	2019-06-05 16:45:02.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioToolbox.h	2019-06-01 13:39:19.000000000 -0700
 @@ -1,7 +1,7 @@
  /*!
@@ -2610,8 +2610,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioToolbox.h /Applic
  														API_AVAILABLE(macos(10.8), ios(7.0), watchos(2.0), tvos(9.0));
  	
  #define kInstrumentInfoKey_Name		"name"
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnit.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnit.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnit.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioUnit.h	2019-06-05 16:45:02.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnit.h	2019-06-01 13:41:48.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioUnit.h>)
@@ -2672,8 +2672,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnit.h /Applicati
 +#else
 +#include <AudioToolboxCore/AudioUnit.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnitParameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnitParameters.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnitParameters.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioUnitParameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnitParameters.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioUnitParameters.h	2019-06-05 16:45:02.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnitParameters.h	2019-06-01 22:41:26.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioUnitParameters.h>)
@@ -2876,8 +2876,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnitParameters.h 
 +#else
 +#include <AudioToolboxCore/AudioUnitParameters.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnitProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnitProperties.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnitProperties.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/AudioUnitProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnitProperties.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/AudioUnitProperties.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/AudioUnitProperties.h	2019-06-01 22:39:30.000000000 -0700
 @@ -1,7 +1,8 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/AudioUnitProperties.h>)
@@ -3288,8 +3288,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/AudioUnitProperties.h 
 +#else
 +#include <AudioToolboxCore/AudioUnitProperties.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/CAFFile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/CAFFile.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/CAFFile.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/CAFFile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/CAFFile.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/CAFFile.h	2019-06-05 16:45:02.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/CAFFile.h	2019-06-01 13:39:19.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/CAFFile.h>)
@@ -3325,8 +3325,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/CAFFile.h /Application
 +#else
 +#include <AudioToolboxCore/CAFFile.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/CAShow.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/CAShow.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/CAShow.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/CAShow.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/CAShow.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/CAShow.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/CAShow.h	2019-06-01 13:41:47.000000000 -0700
 @@ -0,0 +1,34 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/CAShow.h>)
@@ -3363,8 +3363,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/CAShow.h /Applications
 +#else
 +#include <AudioToolboxCore/CAShow.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/ExtendedAudioFile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/ExtendedAudioFile.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/ExtendedAudioFile.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/ExtendedAudioFile.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/ExtendedAudioFile.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/ExtendedAudioFile.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/ExtendedAudioFile.h	2019-06-01 13:41:48.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/ExtendedAudioFile.h>)
@@ -3430,8 +3430,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/ExtendedAudioFile.h /A
 +#else
 +#include <AudioToolboxCore/ExtendedAudioFile.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/MusicDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/MusicDevice.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/MusicDevice.h	2019-06-05 16:01:38.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/MusicDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/MusicDevice.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/MusicDevice.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/MusicDevice.h	2019-05-22 21:54:45.000000000 -0700
 @@ -1,3 +1,4 @@
 +#if (defined(USE_AUDIOTOOLBOX_PUBLIC_HEADERS) && USE_AUDIOTOOLBOX_PUBLIC_HEADERS) || !__has_include(<AudioToolboxCore/MusicDevice.h>)
@@ -3550,8 +3550,8 @@ diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/MusicDevice.h /Applica
 +#else
 +#include <AudioToolboxCore/MusicDevice.h>
 +#endif
-diff -ruN /tmp/56682-11169/AudioToolbox.framework/Headers/MusicPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/MusicPlayer.h
---- /tmp/56682-11169/AudioToolbox.framework/Headers/MusicPlayer.h	2019-06-05 16:01:37.000000000 -0700
+diff -ruN /tmp/68177-12107/AudioToolbox.framework/Headers/MusicPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/MusicPlayer.h
+--- /tmp/68177-12107/AudioToolbox.framework/Headers/MusicPlayer.h	2019-06-05 16:45:01.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AudioToolbox.framework/Headers/MusicPlayer.h	2019-06-01 22:39:31.000000000 -0700
 @@ -47,6 +47,9 @@
  #endif

@@ -1,8 +1,8 @@
 #CoreMotion.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAccelerometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAccelerometer.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMAccelerometer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMAccelerometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAccelerometer.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMAccelerometer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAccelerometer.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,61 @@
 +/*
@@ -66,8 +66,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAccelerometer.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAltimeter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltimeter.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMAltimeter.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMAltimeter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltimeter.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMAltimeter.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltimeter.h	2019-05-29 22:06:34.000000000 -0700
 @@ -0,0 +1,72 @@
 +/*
@@ -142,8 +142,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAltimeter.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAltitude.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltitude.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMAltitude.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMAltitude.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltitude.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMAltitude.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltitude.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,44 @@
 +/*
@@ -190,8 +190,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAltitude.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAttitude.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAttitude.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMAttitude.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMAttitude.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAttitude.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMAttitude.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAttitude.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,138 @@
 +/*
@@ -332,8 +332,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAttitude.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAuthorization.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMAuthorization.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAuthorization.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMAuthorization.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAuthorization.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,28 @@
 +/*
@@ -364,8 +364,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAuthorization.h /Applic
 +	CMAuthorizationStatusDenied,
 +	CMAuthorizationStatusAuthorized
 +} API_AVAILABLE(ios(11.0), watchos(4.0));
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAvailability.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMAvailability.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMAvailability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAvailability.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMAvailability.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAvailability.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,22 @@
 +/*
@@ -390,8 +390,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMAvailability.h /Applica
 +#define COREMOTION_EXPORT __attribute__((visibility ("default")))
 +
 +#endif // CMAvailability_h
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMDeviceMotion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMDeviceMotion.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMDeviceMotion.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMDeviceMotion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMDeviceMotion.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMDeviceMotion.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMDeviceMotion.h	2019-05-29 22:06:34.000000000 -0700
 @@ -0,0 +1,129 @@
 +/*
@@ -523,8 +523,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMDeviceMotion.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMError.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMError.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMError.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,28 @@
 +/*
@@ -555,8 +555,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMError.h /Applications/X
 +	CMErrorNotEntitled,
 +	CMErrorNotAuthorized
 +} CMError;
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMErrorDomain.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMErrorDomain.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMErrorDomain.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMErrorDomain.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMErrorDomain.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMErrorDomain.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMErrorDomain.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,21 @@
 +/*
@@ -580,8 +580,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMErrorDomain.h /Applicat
 +CM_EXTERN NSString *const CMErrorDomain API_AVAILABLE(ios(4.0));
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMGyro.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMGyro.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMGyro.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMGyro.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMGyro.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMGyro.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMGyro.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,70 @@
 +/*
@@ -654,8 +654,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMGyro.h /Applications/Xc
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMLogItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMLogItem.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMLogItem.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMLogItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMLogItem.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMLogItem.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMLogItem.h	2019-05-29 22:06:34.000000000 -0700
 @@ -0,0 +1,33 @@
 +/*
@@ -691,8 +691,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMLogItem.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMagnetometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMagnetometer.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMMagnetometer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMMagnetometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMagnetometer.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMMagnetometer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMagnetometer.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,62 @@
 +/*
@@ -757,8 +757,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMagnetometer.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMotionActivity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivity.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMMotionActivity.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMMotionActivity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivity.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMMotionActivity.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivity.h	2019-05-29 22:06:34.000000000 -0700
 @@ -0,0 +1,122 @@
 +/*
@@ -883,8 +883,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMotionActivity.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMotionActivityManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivityManager.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMMotionActivityManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMMotionActivityManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivityManager.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMMotionActivityManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionActivityManager.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,113 @@
 +/*
@@ -1000,8 +1000,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMotionActivityManager.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMotionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionManager.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMMotionManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMMotionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionManager.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMMotionManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMotionManager.h	2019-06-01 13:39:16.000000000 -0700
 @@ -0,0 +1,414 @@
 +/*
@@ -1418,8 +1418,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMotionManager.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMovementDisorderManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMovementDisorderManager.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMMovementDisorderManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMMovementDisorderManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMovementDisorderManager.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMMovementDisorderManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMMovementDisorderManager.h	2019-06-01 13:39:16.000000000 -0700
 @@ -0,0 +1,175 @@
 +//
@@ -1597,8 +1597,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMMovementDisorderManager
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMPedometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMPedometer.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMPedometer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMPedometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMPedometer.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMPedometer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMPedometer.h	2019-05-31 00:57:38.000000000 -0700
 @@ -0,0 +1,326 @@
 +/*
@@ -1927,8 +1927,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMPedometer.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMSensorRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMSensorRecorder.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMSensorRecorder.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMSensorRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMSensorRecorder.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMSensorRecorder.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMSensorRecorder.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,118 @@
 +/*
@@ -2049,8 +2049,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMSensorRecorder.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMStepCounter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMStepCounter.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CMStepCounter.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CMStepCounter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMStepCounter.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CMStepCounter.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMStepCounter.h	2019-05-29 22:06:34.000000000 -0700
 @@ -0,0 +1,103 @@
 +/*
@@ -2156,8 +2156,8 @@ diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CMStepCounter.h /Applicat
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/59329-18111CoreMotion.framework/Headers/CoreMotion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CoreMotion.h
---- /tmp/59329-18111CoreMotion.framework/Headers/CoreMotion.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984CoreMotion.framework/Headers/CoreMotion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CoreMotion.h
+--- /tmp/70810-24984CoreMotion.framework/Headers/CoreMotion.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CoreMotion.h	2019-05-29 22:06:34.000000000 -0700
 @@ -0,0 +1,33 @@
 +/*

@@ -1,8 +1,8 @@
 #CoreTelephony.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/CoreTelephony.framework/Headers/CTTelephonyNetworkInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreTelephony.framework/Headers/CTTelephonyNetworkInfo.h
---- /tmp/56682-11169/CoreTelephony.framework/Headers/CTTelephonyNetworkInfo.h	2019-06-05 16:01:35.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreTelephony.framework/Headers/CTTelephonyNetworkInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreTelephony.framework/Headers/CTTelephonyNetworkInfo.h
+--- /tmp/68177-12107/CoreTelephony.framework/Headers/CTTelephonyNetworkInfo.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreTelephony.framework/Headers/CTTelephonyNetworkInfo.h	2019-06-01 13:42:32.000000000 -0700
 @@ -29,26 +29,49 @@
   * Description:

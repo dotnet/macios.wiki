@@ -1,8 +1,8 @@
 #CarPlay.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPInterfaceController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPInterfaceController.h
---- /tmp/56682-11169/CarPlay.framework/Headers/CPInterfaceController.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/CarPlay.framework/Headers/CPInterfaceController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPInterfaceController.h
+--- /tmp/68177-12107/CarPlay.framework/Headers/CPInterfaceController.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPInterfaceController.h	2019-06-01 13:43:06.000000000 -0700
 @@ -26,6 +26,12 @@
   */
@@ -17,8 +17,8 @@ diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPInterfaceController.h /Ap
  #pragma mark - Templates
  
  /**
-diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPManeuver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPManeuver.h
---- /tmp/56682-11169/CarPlay.framework/Headers/CPManeuver.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/CarPlay.framework/Headers/CPManeuver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPManeuver.h
+--- /tmp/68177-12107/CarPlay.framework/Headers/CPManeuver.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPManeuver.h	2019-06-01 13:43:06.000000000 -0700
 @@ -21,10 +21,17 @@
  /**
@@ -39,8 +39,8 @@ diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPManeuver.h /Applications/
   */
  @property (nullable, nonatomic, strong) UIImage *junctionImage;
  
-diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPMapTemplate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPMapTemplate.h
---- /tmp/56682-11169/CarPlay.framework/Headers/CPMapTemplate.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/CarPlay.framework/Headers/CPMapTemplate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPMapTemplate.h
+--- /tmp/68177-12107/CarPlay.framework/Headers/CPMapTemplate.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPMapTemplate.h	2019-06-01 13:43:07.000000000 -0700
 @@ -59,7 +59,7 @@
  @property (nonatomic, strong) UIColor *guidanceBackgroundColor;
@@ -60,8 +60,8 @@ diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPMapTemplate.h /Applicatio
  
  @end
  
-diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPNavigationAlert.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPNavigationAlert.h
---- /tmp/56682-11169/CarPlay.framework/Headers/CPNavigationAlert.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/CarPlay.framework/Headers/CPNavigationAlert.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPNavigationAlert.h
+--- /tmp/68177-12107/CarPlay.framework/Headers/CPNavigationAlert.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPNavigationAlert.h	2019-06-01 13:40:37.000000000 -0700
 @@ -60,6 +60,13 @@
                               imageSet:(nullable CPImageSet *)imageSet
@@ -85,8 +85,8 @@ diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPNavigationAlert.h /Applic
  @property (nonatomic, readonly, strong) CPAlertAction *primaryAction;
  @property (nullable, nonatomic, readonly, strong) CPAlertAction *secondaryAction;
  @property (nonatomic, readonly) NSTimeInterval duration;
-diff -ruN /tmp/56682-11169/CarPlay.framework/Headers/CPWindow.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPWindow.h
---- /tmp/56682-11169/CarPlay.framework/Headers/CPWindow.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/CarPlay.framework/Headers/CPWindow.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPWindow.h
+--- /tmp/68177-12107/CarPlay.framework/Headers/CPWindow.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPWindow.h	2019-06-01 13:43:06.000000000 -0700
 @@ -9,6 +9,8 @@
  

@@ -1,8 +1,8 @@
 #VideoSubscriberAccount.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/VideoSubscriberAccount.framework/Headers/VSAccountManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/VideoSubscriberAccount.framework/Headers/VSAccountManager.h
---- /tmp/59329-18111/VideoSubscriberAccount.framework/Headers/VSAccountManager.h	2019-06-05 16:02:18.000000000 -0700
+diff -ruN /tmp/70810-24984/VideoSubscriberAccount.framework/Headers/VSAccountManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/VideoSubscriberAccount.framework/Headers/VSAccountManager.h
+--- /tmp/70810-24984/VideoSubscriberAccount.framework/Headers/VSAccountManager.h	2019-06-05 16:45:31.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/VideoSubscriberAccount.framework/Headers/VSAccountManager.h	2019-06-01 13:44:19.000000000 -0700
 @@ -21,6 +21,9 @@
  

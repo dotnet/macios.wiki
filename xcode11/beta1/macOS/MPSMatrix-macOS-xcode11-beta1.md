@@ -1,8 +1,8 @@
 #MPSMatrix.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrix.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrix.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrix.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrix.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrix.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrix.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrix.h	2019-05-18 18:15:02.000000000 -0700
 @@ -12,4 +12,5 @@
  #import <MPSMatrix/MPSMatrixCombination.h>
@@ -10,8 +10,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatri
  #import <MPSMatrix/MPSMatrixFindTopK.h>
 +#import <MPSMatrix/MPSMatrixRandom.h>
  
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixCombination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixCombination.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixCombination.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixCombination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixCombination.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixCombination.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixCombination.h	2019-06-01 13:49:33.000000000 -0700
 @@ -44,13 +44,13 @@
   *              The MPSMatriceCopyDescriptor provides a container to list the operations.
@@ -82,8 +82,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatri
  
  @end
  
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixDecomposition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixDecomposition.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixDecomposition.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixDecomposition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixDecomposition.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixDecomposition.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixDecomposition.h	2019-06-01 13:49:33.000000000 -0700
 @@ -34,10 +34,10 @@
  typedef NS_ENUM( int, MPSMatrixDecompositionStatus)
@@ -118,8 +118,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatri
  @interface MPSMatrixDecompositionCholesky : MPSMatrixUnaryKernel
  
  /*!
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixFindTopK.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixFindTopK.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixFindTopK.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixFindTopK.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixFindTopK.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixFindTopK.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixFindTopK.h	2019-06-01 13:49:34.000000000 -0700
 @@ -27,7 +27,7 @@
   *
@@ -130,8 +130,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatri
  @interface MPSMatrixFindTopK : MPSMatrixUnaryKernel
  
  /*! @property   sourceRows
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixMultiplication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixMultiplication.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixMultiplication.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixMultiplication.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixMultiplication.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixMultiplication.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixMultiplication.h	2019-06-01 13:49:33.000000000 -0700
 @@ -10,6 +10,7 @@
  
@@ -168,8 +168,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatri
  @interface MPSMatrixVectorMultiplication : MPSMatrixBinaryKernel
  
  /*!
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixRandom.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixRandom.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixRandom.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixRandom.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixRandom.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixRandom.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixRandom.h	2019-06-01 13:44:14.000000000 -0700
 @@ -0,0 +1,227 @@
 +//
@@ -399,8 +399,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatri
 +@end  /* MPSMatrixRandomPhilox */
 +
 +#endif /* MPSMatrixRandom_h */
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSoftMax.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSoftMax.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSoftMax.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSoftMax.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSoftMax.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSoftMax.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSoftMax.h	2019-06-01 13:44:14.000000000 -0700
 @@ -30,7 +30,7 @@
   *              of the matrix as feature channels, that is the sum runs over column indices.
@@ -456,8 +456,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatri
  @interface MPSMatrixLogSoftMaxGradient : MPSMatrixSoftMaxGradient
  
  @end // MPSMatrixLogSoftMaxGradient
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSolve.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSolve.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSolve.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSolve.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSolve.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSolve.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixSolve.h	2019-06-01 22:41:24.000000000 -0700
 @@ -29,7 +29,7 @@
   *              equations are to be solved.  X is the resulting matrix of
@@ -486,8 +486,8 @@ diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatri
  @interface MPSMatrixSolveCholesky : MPSMatrixBinaryKernel
  /*!
   *  @abstract   Initialize an MPSMatrixSolveCholesky object on a device
-diff -ruN /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixTypes.h
---- /tmp/59329-18111/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixTypes.h	2019-06-05 16:02:03.000000000 -0700
+diff -ruN /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixTypes.h
+--- /tmp/70810-24984/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixTypes.h	2019-06-05 16:45:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSMatrix.framework/Headers/MPSMatrixTypes.h	2019-06-01 13:44:14.000000000 -0700
 @@ -12,643 +12,24 @@
  #ifndef __METAL_VERSION__

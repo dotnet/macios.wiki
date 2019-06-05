@@ -1,8 +1,8 @@
 #AVKit.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVContentProposal.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVContentProposal.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVContentProposal.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVContentProposal.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVContentProposal.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVContentProposal.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVContentProposal.h	2019-06-01 22:37:52.000000000 -0700
 @@ -3,7 +3,7 @@
  	
@@ -40,8 +40,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVContentProposal.h /Applicat
  
  @end
  
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVContentProposalViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVContentProposalViewController.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVContentProposalViewController.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVContentProposalViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVContentProposalViewController.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVContentProposalViewController.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVContentProposalViewController.h	2019-06-01 22:37:52.000000000 -0700
 @@ -3,7 +3,7 @@
  	
@@ -79,8 +79,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVContentProposalViewControll
  
  @end
  
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVDisplayManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVDisplayManager.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVDisplayManager.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVDisplayManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVDisplayManager.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVDisplayManager.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVDisplayManager.h	2019-06-01 22:37:52.000000000 -0700
 @@ -32,7 +32,7 @@
  AVKIT_EXTERN NSNotificationName const AVDisplayManagerModeSwitchSettingsChangedNotification API_AVAILABLE(tvos(11.3));
@@ -91,8 +91,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVDisplayManager.h /Applicati
  @interface AVDisplayManager : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVError.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVError.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVError.h	2019-06-01 22:37:52.000000000 -0700
 @@ -0,0 +1,40 @@
 +/*
@@ -135,8 +135,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVError.h /Applications/Xcode
 +	AVKitErrorContentDisallowedByPasscode 	= -1101,
 +	AVKitErrorContentDisallowedByProfile 	= -1102,
 +} API_AVAILABLE(ios(9.0), tvos(13.0)) API_UNAVAILABLE(macos, watchos);
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVInterstitialTimeRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVInterstitialTimeRange.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVInterstitialTimeRange.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVInterstitialTimeRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVInterstitialTimeRange.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVInterstitialTimeRange.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVInterstitialTimeRange.h	2019-06-01 22:37:52.000000000 -0700
 @@ -18,7 +18,7 @@
  	@discussion	An AVInterstitialTimeRange identifies a portion of an asset as an interstitial. When the asset is presented, the time range of this interstitial content will be collapsed in the user interface timeline to a single dot, scrubbing will skip over this range, and the duration will be subtracted from the time remaining in the video as displayed to the user.
@@ -147,8 +147,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVInterstitialTimeRange.h /Ap
  @interface AVInterstitialTimeRange : NSObject <NSCopying, NSSecureCoding>
  
  /*!
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVKit.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVKit.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h	2019-06-01 22:37:52.000000000 -0700
 @@ -3,7 +3,7 @@
  	
@@ -167,8 +167,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVKit.h /Applications/Xcode11
  #import <AVKit/AVInterstitialTimeRange.h>
  #import <AVKit/AVNavigationMarkersGroup.h>
  #import <AVKit/AVPlayerItem.h>
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVNavigationMarkersGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVNavigationMarkersGroup.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVNavigationMarkersGroup.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVNavigationMarkersGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVNavigationMarkersGroup.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVNavigationMarkersGroup.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVNavigationMarkersGroup.h	2019-06-01 22:37:52.000000000 -0700
 @@ -20,7 +20,7 @@
  	@abstract	AVNavigationMarkersGroup represents a group of navigation markers.
@@ -179,8 +179,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVNavigationMarkersGroup.h /A
  @interface AVNavigationMarkersGroup : NSObject
  
  /*!
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVPlayerItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerItem.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVPlayerItem.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVPlayerItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerItem.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVPlayerItem.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerItem.h	2019-06-01 22:39:37.000000000 -0700
 @@ -3,7 +3,7 @@
  	
@@ -226,8 +226,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVPlayerItem.h /Applications/
  //
  // The following APIs are deprecated.
  // These will stop working (have no effect) in a future release.
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVPlayerViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerViewController.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVPlayerViewController.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVPlayerViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerViewController.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVPlayerViewController.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPlayerViewController.h	2019-06-01 22:39:37.000000000 -0700
 @@ -3,7 +3,7 @@
  	
@@ -327,8 +327,8 @@ diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVPlayerViewController.h /App
  	@method		playerViewController:shouldPresentContentProposal:
  	@abstract	Should return YES, if implemented, to allow presentation of the content proposal.
  	@discussion	The delegate may wish to create a custom view controller when this is called.
-diff -ruN /tmp/64254-22290/AVKit.framework/Headers/AVRoutePickerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h
---- /tmp/64254-22290/AVKit.framework/Headers/AVRoutePickerView.h	2019-06-05 16:03:08.000000000 -0700
+diff -ruN /tmp/75715-31464/AVKit.framework/Headers/AVRoutePickerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h
+--- /tmp/75715-31464/AVKit.framework/Headers/AVRoutePickerView.h	2019-06-05 16:46:14.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVRoutePickerView.h	2019-06-01 22:37:52.000000000 -0700
 @@ -18,7 +18,7 @@
  	@abstract	AVRoutePickerView is a subclass of UIView that displays controls for picking playback routes.

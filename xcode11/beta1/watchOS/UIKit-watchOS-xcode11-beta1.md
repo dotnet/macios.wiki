@@ -1,8 +1,8 @@
 #UIKit.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSAttributedString.h
---- /tmp/66002-6304/UIKit.framework/Headers/NSAttributedString.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/NSAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSAttributedString.h
+--- /tmp/77478-20930/UIKit.framework/Headers/NSAttributedString.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSAttributedString.h	2019-05-29 22:09:39.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSAttributedString.h>)
@@ -10,60 +10,7 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSAttributedString.h /Applicat
  //
  //  NSAttributedString.h
  //  UIKit
-@@ -17,30 +17,30 @@
- /************************ Attributes ************************/
- 
- // Predefined character attributes for text. If the key is not present in the dictionary, it indicates the default value described below.
--UIKIT_EXTERN NSAttributedStringKey const NSFontAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));                // UIFont, default Helvetica(Neue) 12
--UIKIT_EXTERN NSAttributedStringKey const NSParagraphStyleAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));      // NSParagraphStyle, default defaultParagraphStyle
--UIKIT_EXTERN NSAttributedStringKey const NSForegroundColorAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));     // UIColor, default blackColor
--UIKIT_EXTERN NSAttributedStringKey const NSBackgroundColorAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));     // UIColor, default nil: no background
--UIKIT_EXTERN NSAttributedStringKey const NSLigatureAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));            // NSNumber containing integer, default 1: default ligatures, 0: no ligatures
--UIKIT_EXTERN NSAttributedStringKey const NSKernAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));                // NSNumber containing floating point value, in points; amount to modify default kerning. 0 means kerning is disabled.
--UIKIT_EXTERN NSAttributedStringKey const NSStrikethroughStyleAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // NSNumber containing integer, default 0: no strikethrough
--UIKIT_EXTERN NSAttributedStringKey const NSUnderlineStyleAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));      // NSNumber containing integer, default 0: no underline
--UIKIT_EXTERN NSAttributedStringKey const NSStrokeColorAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));         // UIColor, default nil: same as foreground color
--UIKIT_EXTERN NSAttributedStringKey const NSStrokeWidthAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));         // NSNumber containing floating point value, in percent of font point size, default 0: no stroke; positive for stroke alone, negative for stroke and fill (a typical value for outlined text would be 3.0)
--UIKIT_EXTERN NSAttributedStringKey const NSShadowAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));              // NSShadow, default nil: no shadow
--UIKIT_EXTERN NSAttributedStringKey const NSTextEffectAttributeName API_AVAILABLE(mac(10.10), ios(mac(10.10)));          // NSString, default nil: no text effect
--
--UIKIT_EXTERN NSAttributedStringKey const NSAttachmentAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));          // NSTextAttachment, default nil
--UIKIT_EXTERN NSAttributedStringKey const NSLinkAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));                // NSURL (preferred) or NSString
--UIKIT_EXTERN NSAttributedStringKey const NSBaselineOffsetAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));      // NSNumber containing floating point value, in points; offset from baseline, default 0
--UIKIT_EXTERN NSAttributedStringKey const NSUnderlineColorAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));      // UIColor, default nil: same as foreground color
--UIKIT_EXTERN NSAttributedStringKey const NSStrikethroughColorAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // UIColor, default nil: same as foreground color
--UIKIT_EXTERN NSAttributedStringKey const NSObliquenessAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));         // NSNumber containing floating point value; skew to be applied to glyphs, default 0: no skew
--UIKIT_EXTERN NSAttributedStringKey const NSExpansionAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0)));           // NSNumber containing floating point value; log of expansion factor to be applied to glyphs, default 0: no expansion
-+UIKIT_EXTERN NSAttributedStringKey const NSFontAttributeName API_AVAILABLE(macos(10.0), ios(6.0));                // UIFont, default Helvetica(Neue) 12
-+UIKIT_EXTERN NSAttributedStringKey const NSParagraphStyleAttributeName API_AVAILABLE(macos(10.0), ios(6.0));      // NSParagraphStyle, default defaultParagraphStyle
-+UIKIT_EXTERN NSAttributedStringKey const NSForegroundColorAttributeName API_AVAILABLE(macos(10.0), ios(6.0));     // UIColor, default blackColor
-+UIKIT_EXTERN NSAttributedStringKey const NSBackgroundColorAttributeName API_AVAILABLE(macos(10.0), ios(6.0));     // UIColor, default nil: no background
-+UIKIT_EXTERN NSAttributedStringKey const NSLigatureAttributeName API_AVAILABLE(macos(10.0), ios(6.0));            // NSNumber containing integer, default 1: default ligatures, 0: no ligatures
-+UIKIT_EXTERN NSAttributedStringKey const NSKernAttributeName API_AVAILABLE(macos(10.0), ios(6.0));                // NSNumber containing floating point value, in points; amount to modify default kerning. 0 means kerning is disabled.
-+UIKIT_EXTERN NSAttributedStringKey const NSStrikethroughStyleAttributeName API_AVAILABLE(macos(10.0), ios(6.0));  // NSNumber containing integer, default 0: no strikethrough
-+UIKIT_EXTERN NSAttributedStringKey const NSUnderlineStyleAttributeName API_AVAILABLE(macos(10.0), ios(6.0));      // NSNumber containing integer, default 0: no underline
-+UIKIT_EXTERN NSAttributedStringKey const NSStrokeColorAttributeName API_AVAILABLE(macos(10.0), ios(6.0));         // UIColor, default nil: same as foreground color
-+UIKIT_EXTERN NSAttributedStringKey const NSStrokeWidthAttributeName API_AVAILABLE(macos(10.0), ios(6.0));         // NSNumber containing floating point value, in percent of font point size, default 0: no stroke; positive for stroke alone, negative for stroke and fill (a typical value for outlined text would be 3.0)
-+UIKIT_EXTERN NSAttributedStringKey const NSShadowAttributeName API_AVAILABLE(macos(10.0), ios(6.0));              // NSShadow, default nil: no shadow
-+UIKIT_EXTERN NSAttributedStringKey const NSTextEffectAttributeName API_AVAILABLE(macos(10.10), ios(7.0));          // NSString, default nil: no text effect
-+
-+UIKIT_EXTERN NSAttributedStringKey const NSAttachmentAttributeName API_AVAILABLE(macos(10.0), ios(7.0));          // NSTextAttachment, default nil
-+UIKIT_EXTERN NSAttributedStringKey const NSLinkAttributeName API_AVAILABLE(macos(10.0), ios(7.0));                // NSURL (preferred) or NSString
-+UIKIT_EXTERN NSAttributedStringKey const NSBaselineOffsetAttributeName API_AVAILABLE(macos(10.0), ios(7.0));      // NSNumber containing floating point value, in points; offset from baseline, default 0
-+UIKIT_EXTERN NSAttributedStringKey const NSUnderlineColorAttributeName API_AVAILABLE(macos(10.0), ios(7.0));      // UIColor, default nil: same as foreground color
-+UIKIT_EXTERN NSAttributedStringKey const NSStrikethroughColorAttributeName API_AVAILABLE(macos(10.0), ios(7.0));  // UIColor, default nil: same as foreground color
-+UIKIT_EXTERN NSAttributedStringKey const NSObliquenessAttributeName API_AVAILABLE(macos(10.0), ios(7.0));         // NSNumber containing floating point value; skew to be applied to glyphs, default 0: no skew
-+UIKIT_EXTERN NSAttributedStringKey const NSExpansionAttributeName API_AVAILABLE(macos(10.0), ios(7.0));           // NSNumber containing floating point value; log of expansion factor to be applied to glyphs, default 0: no expansion
- 
--UIKIT_EXTERN NSAttributedStringKey const NSWritingDirectionAttributeName API_AVAILABLE(mac(10.6), ios(mac(10.6)));    // NSArray of NSNumbers representing the nested levels of writing direction overrides as defined by Unicode LRE, RLE, LRO, and RLO characters.  The control characters can be obtained by masking NSWritingDirection and NSWritingDirectionFormatType values.  LRE: NSWritingDirectionLeftToRight|NSWritingDirectionEmbedding, RLE: NSWritingDirectionRightToLeft|NSWritingDirectionEmbedding, LRO: NSWritingDirectionLeftToRight|NSWritingDirectionOverride, RLO: NSWritingDirectionRightToLeft|NSWritingDirectionOverride,
-+UIKIT_EXTERN NSAttributedStringKey const NSWritingDirectionAttributeName API_AVAILABLE(macos(10.6), ios(7.0));    // NSArray of NSNumbers representing the nested levels of writing direction overrides as defined by Unicode LRE, RLE, LRO, and RLO characters.  The control characters can be obtained by masking NSWritingDirection and NSWritingDirectionFormatType values.  LRE: NSWritingDirectionLeftToRight|NSWritingDirectionEmbedding, RLE: NSWritingDirectionRightToLeft|NSWritingDirectionEmbedding, LRO: NSWritingDirectionLeftToRight|NSWritingDirectionOverride, RLO: NSWritingDirectionRightToLeft|NSWritingDirectionOverride,
- 
--UIKIT_EXTERN NSAttributedStringKey const NSVerticalGlyphFormAttributeName API_AVAILABLE(mac(10.7), ios(mac(10.7)));   // An NSNumber containing an integer value.  0 means horizontal text.  1 indicates vertical text.  If not specified, it could follow higher-level vertical orientation settings.  Currently on iOS, it's always horizontal.  The behavior for any other value is undefined.
-+UIKIT_EXTERN NSAttributedStringKey const NSVerticalGlyphFormAttributeName API_AVAILABLE(macos(10.7), ios(6.0));   // An NSNumber containing an integer value.  0 means horizontal text.  1 indicates vertical text.  If not specified, it could follow higher-level vertical orientation settings.  Currently on iOS, it's always horizontal.  The behavior for any other value is undefined.
- 
- 
- 
-@@ -50,34 +50,34 @@
+@@ -50,23 +50,23 @@
  typedef NS_OPTIONS(NSInteger, NSUnderlineStyle) {
      NSUnderlineStyleNone                                    = 0x00,
      NSUnderlineStyleSingle                                  = 0x01,
@@ -97,100 +44,43 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSAttributedString.h /Applicat
  
  // NSTextEffectAttributeName values
  typedef NSString * NSTextEffectStyle NS_TYPED_ENUM;
--UIKIT_EXTERN NSTextEffectStyle const NSTextEffectLetterpressStyle API_AVAILABLE(mac(10.10), ios(mac(10.10)));
-+UIKIT_EXTERN NSTextEffectStyle const NSTextEffectLetterpressStyle API_AVAILABLE(macos(10.10), ios(7.0));
+@@ -98,6 +98,12 @@
+ UIKIT_EXTERN NSTextLayoutSectionKey const NSTextLayoutSectionOrientation API_AVAILABLE(macos(10.7), ios(7.0)); // NSNumber containing NSTextLayoutOrientation value. default: NSTextLayoutOrientationHorizontal
+ UIKIT_EXTERN NSTextLayoutSectionKey const NSTextLayoutSectionRange API_AVAILABLE(macos(10.7), ios(7.0)); // NSValue containing NSRange representing a character range. default: a range covering the whole document
  
- 
- /************************ Attribute fixing ************************/
- 
- @interface NSMutableAttributedString (NSAttributedStringAttributeFixing)
- // This method fixes attribute inconsistencies inside range.  It ensures NSFontAttributeName covers the characters, NSParagraphStyleAttributeName is only changing at paragraph boundaries, and NSTextAttachmentAttributeName is assigned to NSAttachmentCharacter.  NSTextStorage automatically invokes this method via -ensureAttributesAreFixedInRange:.
--- (void)fixAttributesInRange:(NSRange)range API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (void)fixAttributesInRange:(NSRange)range API_AVAILABLE(macos(10.0), ios(7.0));
- 
- @end
- 
-@@ -87,47 +87,60 @@
- typedef NSString * NSAttributedStringDocumentType NS_TYPED_EXTENSIBLE_ENUM;
- 
- // Supported document types for the NSDocumentTypeDocumentAttribute key in the document attributes dictionary.
--UIKIT_EXTERN NSAttributedStringDocumentType const NSPlainTextDocumentType API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--UIKIT_EXTERN NSAttributedStringDocumentType const NSRTFTextDocumentType  API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--UIKIT_EXTERN NSAttributedStringDocumentType const NSRTFDTextDocumentType API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--UIKIT_EXTERN NSAttributedStringDocumentType const NSHTMLTextDocumentType  API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+UIKIT_EXTERN NSAttributedStringDocumentType const NSPlainTextDocumentType API_AVAILABLE(macos(10.0), ios(7.0));
-+UIKIT_EXTERN NSAttributedStringDocumentType const NSRTFTextDocumentType  API_AVAILABLE(macos(10.0), ios(7.0));
-+UIKIT_EXTERN NSAttributedStringDocumentType const NSRTFDTextDocumentType API_AVAILABLE(macos(10.0), ios(7.0));
-+UIKIT_EXTERN NSAttributedStringDocumentType const NSHTMLTextDocumentType  API_AVAILABLE(macos(10.0), ios(7.0));
- 
- typedef NSString * NSTextLayoutSectionKey NS_TYPED_ENUM;
- 
- // Keys for NSLayoutOrientationSectionsAttribute.
--UIKIT_EXTERN NSTextLayoutSectionKey const NSTextLayoutSectionOrientation API_AVAILABLE(mac(10.7), ios(mac(10.7))); // NSNumber containing NSTextLayoutOrientation value. default: NSTextLayoutOrientationHorizontal
--UIKIT_EXTERN NSTextLayoutSectionKey const NSTextLayoutSectionRange API_AVAILABLE(mac(10.7), ios(mac(10.7))); // NSValue containing NSRange representing a character range. default: a range covering the whole document
-+UIKIT_EXTERN NSTextLayoutSectionKey const NSTextLayoutSectionOrientation API_AVAILABLE(macos(10.7), ios(7.0)); // NSNumber containing NSTextLayoutOrientation value. default: NSTextLayoutOrientationHorizontal
-+UIKIT_EXTERN NSTextLayoutSectionKey const NSTextLayoutSectionRange API_AVAILABLE(macos(10.7), ios(7.0)); // NSValue containing NSRange representing a character range. default: a range covering the whole document
-+
 +// Supported values for NSTextScalingDocumentAttribute, NSSourceTextScalingDocumentAttribute, NSTargetTextScalingDocumentOption, NSSourceTextScalingDocumentOption
 +typedef NS_ENUM(NSInteger, NSTextScalingType) {
 +    NSTextScalingStandard = 0,  // Font sizes throughout the document should appear visually similar to how they would render on macOS and non-Apple platforms
 +    NSTextScalingiOS  // Font sizes throughout the document should appear visually similar to how they would render on iOS
 +} API_AVAILABLE(macos(10.15), ios(13.0));
- 
++
  typedef NSString * NSAttributedStringDocumentAttributeKey NS_TYPED_EXTENSIBLE_ENUM;
  
  // Keys for options and document attributes dictionaries.  They are in and out document properties used by both read/write methods.
- 
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSDocumentTypeDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"DocumentType", one of the document types declared above.  For reader methods, this key in options can specify the document type for interpreting the contents.  Upon return, the document attributes can contain this key for indicating the actual format used to read the contents.  For write methods, this key specifies the format for generating the data.
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSDocumentTypeDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"DocumentType", one of the document types declared above.  For reader methods, this key in options can specify the document type for interpreting the contents.  Upon return, the document attributes can contain this key for indicating the actual format used to read the contents.  For write methods, this key specifies the format for generating the data.
- 
- 
- // NSPlainTextDocumentType document attributes
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSCharacterEncodingDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"CharacterEncoding", NSNumber containing integer specifying NSStringEncoding for the file; default for plain text is the default encoding.  This key in options can specify the string encoding for reading the data.  Upon return, the document attributes can contain the actual encoding used.  For writing methods, this value is used for generating the plain text data.
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSDefaultAttributesDocumentAttribute API_AVAILABLE(mac(10.11), ios(mac(10.11)));  // @"DefaultAttributes", NSDictionary containing attributes to be applied to plain files.  Used by reader methods.  This key in options can specify the default attributes applied to the entire document contents.  The document attributes can contain this key indicating the actual attributes used.
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSCharacterEncodingDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"CharacterEncoding", NSNumber containing integer specifying NSStringEncoding for the file; default for plain text is the default encoding.  This key in options can specify the string encoding for reading the data.  Upon return, the document attributes can contain the actual encoding used.  For writing methods, this value is used for generating the plain text data.
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSDefaultAttributesDocumentAttribute API_AVAILABLE(macos(10.11), ios(7.0));  // @"DefaultAttributes", NSDictionary containing attributes to be applied to plain files.  Used by reader methods.  This key in options can specify the default attributes applied to the entire document contents.  The document attributes can contain this key indicating the actual attributes used.
- 
- 
- // NSRTFTextDocumentType and NSRTFDTextDocumentType document attributes
+@@ -114,7 +120,7 @@
  // Document dimension
  // They are document attributes used by read/write methods.
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSPaperSizeDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"PaperSize", NSValue containing CGSize (in points)
+ UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSPaperSizeDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"PaperSize", NSValue containing CGSize (in points)
 -UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSPaperMarginDocumentAttribute NS_AVAILABLE_IOS(7_0);  // @"PaperMargin", NSValue containing UIEdgeInsets
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSPaperSizeDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"PaperSize", NSValue containing CGSize (in points)
 +UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSPaperMarginDocumentAttribute API_AVAILABLE(ios(7.0));  // @"PaperMargin", NSValue containing UIEdgeInsets
  
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSViewSizeDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"ViewSize", NSValue containing CGSize (in points)
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSViewZoomDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"ViewZoom", NSNumber containing floating point value (100 == 100% zoom)
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSViewModeDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"ViewMode", NSNumber containing integer; 0 = normal; 1 = page layout
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSViewSizeDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"ViewSize", NSValue containing CGSize (in points)
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSViewZoomDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"ViewZoom", NSNumber containing floating point value (100 == 100% zoom)
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSViewModeDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"ViewMode", NSNumber containing integer; 0 = normal; 1 = page layout
+ UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSViewSizeDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"ViewSize", NSValue containing CGSize (in points)
+ UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSViewZoomDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"ViewZoom", NSNumber containing floating point value (100 == 100% zoom)
+@@ -128,6 +134,13 @@
+ UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSDefaultTabIntervalDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"DefaultTabInterval", NSNumber containing floating point value, representing the document-wide default tab stop interval, in points
+ UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSTextLayoutSectionsAttribute API_AVAILABLE(macos(10.7), ios(7.0));  // NSArray of dictionaries.  Each dictionary describing a layout orientation section.  The dictionary can have two attributes: NSTextLayoutSectionOrientation and NSTextLayoutSectionRange.  When there is a gap between sections, it's assumed to have NSTextLayoutOrientationHorizontal.
  
- // Document settings
- // They are document attributes used by read/write methods.
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSReadOnlyDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"ReadOnly", NSNumber containing integer; if missing, or 0 or negative, not readonly; 1 or more, readonly. Note that this has nothing to do with the file system protection on the file, but instead, on how the file should be displayed to the user
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSBackgroundColorDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"BackgroundColor", UIColor, representing the document-wide page background color
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSHyphenationFactorDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"HyphenationFactor", NSNumber containing floating point value (0=off, 1=full hyphenation)
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSDefaultTabIntervalDocumentAttribute API_AVAILABLE(mac(10.0), ios(mac(10.0)));  // @"DefaultTabInterval", NSNumber containing floating point value, representing the document-wide default tab stop interval, in points
--UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSTextLayoutSectionsAttribute API_AVAILABLE(mac(10.7), ios(mac(10.7)));  // NSArray of dictionaries.  Each dictionary describing a layout orientation section.  The dictionary can have two attributes: NSTextLayoutSectionOrientation and NSTextLayoutSectionRange.  When there is a gap between sections, it's assumed to have NSTextLayoutOrientationHorizontal.
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSReadOnlyDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"ReadOnly", NSNumber containing integer; if missing, or 0 or negative, not readonly; 1 or more, readonly. Note that this has nothing to do with the file system protection on the file, but instead, on how the file should be displayed to the user
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSBackgroundColorDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"BackgroundColor", UIColor, representing the document-wide page background color
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSHyphenationFactorDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"HyphenationFactor", NSNumber containing floating point value (0=off, 1=full hyphenation)
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSDefaultTabIntervalDocumentAttribute API_AVAILABLE(macos(10.0), ios(7.0));  // @"DefaultTabInterval", NSNumber containing floating point value, representing the document-wide default tab stop interval, in points
-+UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSTextLayoutSectionsAttribute API_AVAILABLE(macos(10.7), ios(7.0));  // NSArray of dictionaries.  Each dictionary describing a layout orientation section.  The dictionary can have two attributes: NSTextLayoutSectionOrientation and NSTextLayoutSectionRange.  When there is a gap between sections, it's assumed to have NSTextLayoutOrientationHorizontal.
-+
 +// Document text scaling and Cocoa version
 +// They are document attributes used by read/write methods.
 +UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSTextScalingDocumentAttribute API_AVAILABLE(macos(10.15), ios(13.0));  // @"TextScaling", one of the text scaling types declared above. Only affects RTF documents.  For reading methods, this indicates the type of text scaling used in the returned attributed string.  For write methods, this attribute can be used in two different ways: (1) Passing only this attribute will overwrite the text scaling metadata in the document, but will not perform any conversion on the font sizes in the document, or (2) Passing both this attribute and NSSourceTextScalingDocumentAttribute will convert the font sizes in the document from the source text scaling type to the text scaling type specified by this attribute.
- 
++
 +UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSSourceTextScalingDocumentAttribute API_AVAILABLE(macos(10.15), ios(13.0));  // @"SourceTextScaling", one of the text scaling types declared above. Only affects RTF documents.  For writing methods, this indicates the type of text scaling in the attributed string that will be used as the base type for conversion.  Use this in conjunction with NSTextScalingDocumentAttribute to convert font point sizes between text scalings when writing attributed strings to RTF.  This attribute is optional and does nothing unless NSTextScalingDocumentAttribute is also specified.
 +
 +UIKIT_EXTERN NSAttributedStringDocumentAttributeKey const NSCocoaVersionDocumentAttribute API_AVAILABLE(macos(10.4), ios(13.0));  // @"CocoaRTFVersion", NSNumber containing integer.  Stores the version of Cocoa the file was created with.  NSNumber containing float.  Absence of this value indicates file not labelled as being created by Cocoa or its predecessors.  Values less than 100 are pre-Mac OS X; 100 is Mac OS X 10.0 and 10.1; 102 is Mac OS X 10.2 and 10.3; values greater than 102 correspond to values of NSAppKitVersionNumber on 10.4-10.14 systems.  Beginning with iOS 13 and macOS 10.15, this version number does not have a one-to-one correspondence with any single system framework version, but is guaranteed to monotonically increase with each OS version.
  
  typedef NSString * NSAttributedStringDocumentReadingOptionKey NS_TYPED_EXTENSIBLE_ENUM;
  
-@@ -135,32 +148,35 @@
+@@ -135,6 +148,9 @@
  UIKIT_EXTERN NSAttributedStringDocumentReadingOptionKey const NSDefaultAttributesDocumentOption;  // @"DefaultAttributes", for plain text only; NSDictionary containing attributes to be applied to plain files
  UIKIT_EXTERN NSAttributedStringDocumentReadingOptionKey const NSCharacterEncodingDocumentOption;  // @"CharacterEncoding", for plain text and HTML; NSNumber containing integer specifying NSStringEncoding to be used to interpret the file
  
@@ -200,38 +90,6 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSAttributedString.h /Applicat
  
  
  @interface NSAttributedString (NSAttributedStringDocumentFormats)
- // Methods initializing the receiver contents with an external document data.  options specify document attributes for interpreting the document contents.  NSDocumentTypeDocumentAttribute, NSCharacterEncodingDocumentAttribute, and NSDefaultAttributesDocumentAttribute are supported options key.  When they are not specified, these methods will examine the data and do their best to detect the appropriate attributes.  If dict is non-NULL, it will return a dictionary with various document-wide attributes accessible via NS...DocumentAttribute keys.
--- (nullable instancetype)initWithURL:(NSURL *)url options:(NSDictionary<NSAttributedStringDocumentReadingOptionKey, id> *)options documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> * __nullable * __nullable)dict error:(NSError **)error API_AVAILABLE(mac(10.4), ios(mac(10.4)));
--- (nullable instancetype)initWithData:(NSData *)data options:(NSDictionary<NSAttributedStringDocumentReadingOptionKey, id> *)options documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> * __nullable * __nullable)dict error:(NSError **)error API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (nullable instancetype)initWithURL:(NSURL *)url options:(NSDictionary<NSAttributedStringDocumentReadingOptionKey, id> *)options documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> * __nullable * __nullable)dict error:(NSError **)error API_AVAILABLE(macos(10.4), ios(9.0));
-+- (nullable instancetype)initWithData:(NSData *)data options:(NSDictionary<NSAttributedStringDocumentReadingOptionKey, id> *)options documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> * __nullable * __nullable)dict error:(NSError **)error API_AVAILABLE(macos(10.0), ios(7.0));
- 
- // Generates an NSData object for the receiver contents in range.  It requires a document attributes dict specifying at least the NSDocumentTypeDocumentAttribute to determine the format to be written.
--- (nullable NSData *)dataFromRange:(NSRange)range documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> *)dict error:(NSError **)error API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (nullable NSData *)dataFromRange:(NSRange)range documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> *)dict error:(NSError **)error API_AVAILABLE(macos(10.0), ios(7.0));
- 
- // Returns an NSFileWrapper object for the receiver contents in range.  It requires a document attributes dict specifying at least the NSDocumentTypeDocumentAttribute to determine the format to be written.  The method returns a directory file wrapper for those document types represented by a file package such as NSRTFDTextDocumentType; otherwise, it returns a regular-file file wrapper.
--- (nullable NSFileWrapper *)fileWrapperFromRange:(NSRange)range documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> *)dict error:(NSError **)error API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (nullable NSFileWrapper *)fileWrapperFromRange:(NSRange)range documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> *)dict error:(NSError **)error API_AVAILABLE(macos(10.0), ios(7.0));
- 
- @end
- 
- @interface NSMutableAttributedString (NSMutableAttributedStringDocumentFormats)
- // Methods replacing the receiver contents with an external document data.  options specify document attributes for interpreting the document contents.  NSDocumentTypeDocumentAttribute, NSCharacterEncodingDocumentAttribute, and NSDefaultAttributesDocumentAttribute are supported options key.  When they are not specified, these methods will examine the data and do their best to detect the appropriate attributes.  If dict is non-NULL, it will return a dictionary with various document-wide attributes accessible via NS...DocumentAttribute keys.
- - (BOOL)readFromURL:(NSURL *)url options:(NSDictionary<NSAttributedStringDocumentReadingOptionKey, id> *)opts documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> * __nullable * __nullable)dict error:(NSError **)error  API_AVAILABLE(macosx(10.5), ios(9.0), watchos(2.0), tvos(9.0));
--- (BOOL)readFromData:(NSData *)data options:(NSDictionary<NSAttributedStringDocumentReadingOptionKey, id> *)opts documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> * __nullable * __nullable)dict error:(NSError **)error API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (BOOL)readFromData:(NSData *)data options:(NSDictionary<NSAttributedStringDocumentReadingOptionKey, id> *)opts documentAttributes:(NSDictionary<NSAttributedStringDocumentAttributeKey, id> * __nullable * __nullable)dict error:(NSError **)error API_AVAILABLE(macos(10.0), ios(7.0));
- @end
- 
- 
- /************************ Misc methods ************************/
- @interface NSAttributedString (NSAttributedStringKitAdditions)
- // Returns YES if the receiver contains a property configured (NSAttachmentAttributeName with NSAttachmentCharacter) in range
--- (BOOL)containsAttachmentsInRange:(NSRange)range API_AVAILABLE(mac(10.11), ios(mac(10.11)));
-+- (BOOL)containsAttachmentsInRange:(NSRange)range API_AVAILABLE(macos(10.11), ios(9.0));
- @end
- 
- @interface NSAttributedString (NSAttributedString_ItemProvider) <NSItemProviderReading, NSItemProviderWriting>
 @@ -181,14 +197,14 @@
  typedef NS_ENUM(NSInteger, NSTextWritingDirection) {
      NSTextWritingDirectionEmbedding     = (0 << 1),
@@ -250,8 +108,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSAttributedString.h /Applicat
  @end
  NS_ASSUME_NONNULL_END
  
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSDataAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSDataAsset.h
---- /tmp/66002-6304/UIKit.framework/Headers/NSDataAsset.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/NSDataAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSDataAsset.h
+--- /tmp/77478-20930/UIKit.framework/Headers/NSDataAsset.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSDataAsset.h	2019-05-31 01:00:12.000000000 -0700
 @@ -0,0 +1,38 @@
 +#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/NSDataAsset.h>)
@@ -292,8 +150,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSDataAsset.h /Applications/Xc
 +#else
 +#import <UIKitCore/NSDataAsset.h>
 +#endif
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h
---- /tmp/66002-6304/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h
+--- /tmp/77478-20930/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	2019-05-31 01:00:12.000000000 -0700
 @@ -1,9 +1,9 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSItemProvider+UIKitAdditions.h>)
@@ -307,8 +165,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.
  //
  
  #import <Foundation/Foundation.h>
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSParagraphStyle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSParagraphStyle.h
---- /tmp/66002-6304/UIKit.framework/Headers/NSParagraphStyle.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/NSParagraphStyle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSParagraphStyle.h
+--- /tmp/77478-20930/UIKit.framework/Headers/NSParagraphStyle.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSParagraphStyle.h	2019-05-31 01:00:12.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSParagraphStyle.h>)
@@ -316,7 +174,7 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSParagraphStyle.h /Applicatio
  //
  //  NSParagraphStyle.h
  //  UIKit
-@@ -15,13 +15,25 @@
+@@ -15,11 +15,23 @@
  
  NS_ASSUME_NONNULL_BEGIN
  
@@ -334,16 +192,12 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSParagraphStyle.h /Applicatio
 +
  // NSTextTab
  typedef NSString * NSTextTabOptionKey NS_TYPED_ENUM;
--UIKIT_EXTERN NSTextTabOptionKey const NSTabColumnTerminatorsAttributeName API_AVAILABLE(mac(10.0), ios(mac(10.0))); // An attribute for NSTextTab options.  The value is NSCharacterSet.  The character set is used to determine the tab column terminating character.  The tab and newline characters are implied even if not included in the character set.
-+UIKIT_EXTERN NSTextTabOptionKey const NSTabColumnTerminatorsAttributeName API_AVAILABLE(macos(10.0), ios(7.0)); // An attribute for NSTextTab options.  The value is NSCharacterSet.  The character set is used to determine the tab column terminating character.  The tab and newline characters are implied even if not included in the character set.
+ UIKIT_EXTERN NSTextTabOptionKey const NSTabColumnTerminatorsAttributeName API_AVAILABLE(macos(10.0), ios(7.0)); // An attribute for NSTextTab options.  The value is NSCharacterSet.  The character set is used to determine the tab column terminating character.  The tab and newline characters are implied even if not included in the character set.
  
 -NS_CLASS_AVAILABLE(10_0, 7_0) @interface NSTextTab : NSObject <NSCopying, NSCoding, NSSecureCoding>
 +UIKIT_EXTERN API_AVAILABLE(macos(10.0), ios(7.0)) @interface NSTextTab : NSObject <NSCopying, NSCoding, NSSecureCoding>
  
--+ (NSCharacterSet *)columnTerminatorsForLocale:(nullable NSLocale *)aLocale API_AVAILABLE(mac(10.11), ios(mac(10.11))); // Returns the column terminators for locale. Passing nil returns an instance corresponding to +[NSLocale systemLocale]. For matching user's formatting preferences, pass +[NSLocale currentLocale]. Can be used as the value for NSTabColumnTerminatorsAttributeName to make a decimal tab stop.
-++ (NSCharacterSet *)columnTerminatorsForLocale:(nullable NSLocale *)aLocale API_AVAILABLE(macos(10.11), ios(7.0)); // Returns the column terminators for locale. Passing nil returns an instance corresponding to +[NSLocale systemLocale]. For matching user's formatting preferences, pass +[NSLocale currentLocale]. Can be used as the value for NSTabColumnTerminatorsAttributeName to make a decimal tab stop.
- 
- - (instancetype)initWithTextAlignment:(NSTextAlignment)alignment location:(CGFloat)loc options:(NSDictionary<NSTextTabOptionKey, id> *)options NS_DESIGNATED_INITIALIZER; // Initializes a text tab with the text alignment, location, and options.  The text alignment is used to determine the position of text inside the tab column.
+ + (NSCharacterSet *)columnTerminatorsForLocale:(nullable NSLocale *)aLocale API_AVAILABLE(macos(10.11), ios(7.0)); // Returns the column terminators for locale. Passing nil returns an instance corresponding to +[NSLocale systemLocale]. For matching user's formatting preferences, pass +[NSLocale currentLocale]. Can be used as the value for NSTabColumnTerminatorsAttributeName to make a decimal tab stop.
  
 @@ -33,17 +45,7 @@
  
@@ -364,17 +218,7 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSParagraphStyle.h /Applicatio
  
  @property (class, readonly, copy, NS_NONATOMIC_IOSONLY) NSParagraphStyle *defaultParagraphStyle; // This class property returns a shared and cached NSParagraphStyle instance with the default style settings, with same value as the result of [[NSParagraphStyle alloc] init].
  
-@@ -72,14 +74,14 @@
- // Specifies the threshold for hyphenation.  Valid values lie between 0.0 and 1.0 inclusive.  Hyphenation will be attempted when the ratio of the text width as broken without hyphenation to the width of the line fragment is less than the hyphenation factor.  When this takes on its default value of 0.0, the layout manager's hyphenation factor is used instead.  When both are 0.0, hyphenation is disabled.
- @property (readonly, NS_NONATOMIC_IOSONLY) float hyphenationFactor;
- 
--@property (readonly,copy, NS_NONATOMIC_IOSONLY) NSArray<NSTextTab *> *tabStops API_AVAILABLE(mac(10.0), ios(mac(10.0))); // An array of NSTextTabs. Contents should be ordered by location. The default value is an array of 12 left-aligned tabs at 28pt interval
--@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat defaultTabInterval API_AVAILABLE(mac(10.0), ios(mac(10.0))); // The default tab interval used for locations beyond the last element in tabStops
-+@property (readonly,copy, NS_NONATOMIC_IOSONLY) NSArray<NSTextTab *> *tabStops API_AVAILABLE(macos(10.0), ios(7.0)); // An array of NSTextTabs. Contents should be ordered by location. The default value is an array of 12 left-aligned tabs at 28pt interval
-+@property (readonly, NS_NONATOMIC_IOSONLY) CGFloat defaultTabInterval API_AVAILABLE(macos(10.0), ios(7.0)); // The default tab interval used for locations beyond the last element in tabStops
- 
--@property (readonly, NS_NONATOMIC_IOSONLY) BOOL allowsDefaultTighteningForTruncation API_AVAILABLE(mac(10.11), ios(mac(10.11))); // Tightens inter-character spacing in attempt to fit lines wider than the available space if the line break mode is one of the truncation modes before starting to truncate. NO by default. The maximum amount of tightening performed is determined by the system based on contexts such as font, line width, etc.
-+@property (readonly, NS_NONATOMIC_IOSONLY) BOOL allowsDefaultTighteningForTruncation API_AVAILABLE(macos(10.11), ios(9.0)); // Tightens inter-character spacing in attempt to fit lines wider than the available space if the line break mode is one of the truncation modes before starting to truncate. NO by default. The maximum amount of tightening performed is determined by the system based on contexts such as font, line width, etc.
+@@ -79,7 +81,7 @@
  @end
  
  
@@ -383,29 +227,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSParagraphStyle.h /Applicatio
  
  @property (NS_NONATOMIC_IOSONLY) CGFloat lineSpacing;
  @property (NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacing;
-@@ -94,14 +96,14 @@
- @property (NS_NONATOMIC_IOSONLY) CGFloat lineHeightMultiple;
- @property (NS_NONATOMIC_IOSONLY) CGFloat paragraphSpacingBefore;
- @property (NS_NONATOMIC_IOSONLY) float hyphenationFactor;
--@property (null_resettable, copy, NS_NONATOMIC_IOSONLY) NSArray<NSTextTab *> *tabStops API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--@property (NS_NONATOMIC_IOSONLY) CGFloat defaultTabInterval API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--@property (NS_NONATOMIC_IOSONLY) BOOL allowsDefaultTighteningForTruncation API_AVAILABLE(mac(10.11), ios(mac(10.11)));
-+@property (null_resettable, copy, NS_NONATOMIC_IOSONLY) NSArray<NSTextTab *> *tabStops API_AVAILABLE(macos(10.0), ios(7.0));
-+@property (NS_NONATOMIC_IOSONLY) CGFloat defaultTabInterval API_AVAILABLE(macos(10.0), ios(7.0));
-+@property (NS_NONATOMIC_IOSONLY) BOOL allowsDefaultTighteningForTruncation API_AVAILABLE(macos(10.11), ios(9.0));
- 
--- (void)addTabStop:(NSTextTab *)anObject API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--- (void)removeTabStop:(NSTextTab *)anObject API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (void)addTabStop:(NSTextTab *)anObject API_AVAILABLE(macos(10.0), ios(9.0));
-+- (void)removeTabStop:(NSTextTab *)anObject API_AVAILABLE(macos(10.0), ios(9.0));
- 
--- (void)setParagraphStyle:(NSParagraphStyle *)obj API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (void)setParagraphStyle:(NSParagraphStyle *)obj API_AVAILABLE(macos(10.0), ios(9.0));
- 
- @end
- 
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSStringDrawing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSStringDrawing.h
---- /tmp/66002-6304/UIKit.framework/Headers/NSStringDrawing.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/NSStringDrawing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSStringDrawing.h
+--- /tmp/77478-20930/UIKit.framework/Headers/NSStringDrawing.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSStringDrawing.h	2019-06-01 22:38:48.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSStringDrawing.h>)
@@ -422,28 +245,7 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSStringDrawing.h /Application
  
  // Minimum scale factor for drawWithRect:options:context: and boundingRectWithSize:options:context: methods. If this property is set, the extended string drawing methods will attempt to draw the attributed string in the given bounds by proportionally scaling the font(s) in the attributed string
  @property (NS_NONATOMIC_IOSONLY) CGFloat minimumScaleFactor;
-@@ -31,42 +31,42 @@
- @end
- 
- @interface NSString(NSStringDrawing)
--- (CGSize)sizeWithAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--- (void)drawAtPoint:(CGPoint)point withAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--- (void)drawInRect:(CGRect)rect withAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (CGSize)sizeWithAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs API_AVAILABLE(macos(10.0), ios(7.0));
-+- (void)drawAtPoint:(CGPoint)point withAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs API_AVAILABLE(macos(10.0), ios(7.0));
-+- (void)drawInRect:(CGRect)rect withAttributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attrs API_AVAILABLE(macos(10.0), ios(7.0));
- @end
- 
- @interface NSAttributedString(NSStringDrawing)
--- (CGSize)size API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--- (void)drawAtPoint:(CGPoint)point API_AVAILABLE(mac(10.0), ios(mac(10.0)));
--- (void)drawInRect:(CGRect)rect API_AVAILABLE(mac(10.0), ios(mac(10.0)));
-+- (CGSize)size API_AVAILABLE(macos(10.0), ios(6.0));
-+- (void)drawAtPoint:(CGPoint)point API_AVAILABLE(macos(10.0), ios(6.0));
-+- (void)drawInRect:(CGRect)rect API_AVAILABLE(macos(10.0), ios(6.0));
- @end
- 
- typedef NS_OPTIONS(NSInteger, NSStringDrawingOptions) {
+@@ -46,9 +46,9 @@
      NSStringDrawingUsesLineFragmentOrigin = 1 << 0, // The specified origin is the line fragment origin, not the base line origin
      NSStringDrawingUsesFontLeading = 1 << 1, // Uses the font leading for calculating line heights
      NSStringDrawingUsesDeviceMetrics = 1 << 3, // Uses image glyph bounds instead of typographic bounds
@@ -455,20 +257,7 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSStringDrawing.h /Application
  
  
  // NOTE: All of the following methods will default to drawing on a baseline, limiting drawing to a single line.
- // To correctly draw and size multi-line text, pass NSStringDrawingUsesLineFragmentOrigin in the options parameter.
- @interface NSString (NSExtendedStringDrawing)
--- (void)drawWithRect:(CGRect)rect options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attributes context:(nullable NSStringDrawingContext *)context API_AVAILABLE(mac(10.11), ios(mac(10.11)));
--- (CGRect)boundingRectWithSize:(CGSize)size options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attributes context:(nullable NSStringDrawingContext *)context API_AVAILABLE(mac(10.11), ios(mac(10.11)));
-+- (void)drawWithRect:(CGRect)rect options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attributes context:(nullable NSStringDrawingContext *)context API_AVAILABLE(macos(10.11), ios(7.0));
-+- (CGRect)boundingRectWithSize:(CGSize)size options:(NSStringDrawingOptions)options attributes:(nullable NSDictionary<NSAttributedStringKey, id> *)attributes context:(nullable NSStringDrawingContext *)context API_AVAILABLE(macos(10.11), ios(7.0));
- @end
- 
- @interface NSAttributedString (NSExtendedStringDrawing)
--- (void)drawWithRect:(CGRect)rect options:(NSStringDrawingOptions)options context:(nullable NSStringDrawingContext *)context API_AVAILABLE(mac(10.11), ios(mac(10.11)));
--- (CGRect)boundingRectWithSize:(CGSize)size options:(NSStringDrawingOptions)options context:(nullable NSStringDrawingContext *)context API_AVAILABLE(mac(10.11), ios(mac(10.11)));
-+- (void)drawWithRect:(CGRect)rect options:(NSStringDrawingOptions)options context:(nullable NSStringDrawingContext *)context API_AVAILABLE(macos(10.11), ios(6.0));
-+- (CGRect)boundingRectWithSize:(CGSize)size options:(NSStringDrawingOptions)options context:(nullable NSStringDrawingContext *)context API_AVAILABLE(macos(10.11), ios(6.0));
- @end
+@@ -65,8 +65,8 @@
  
  /************************ Deprecated ************************/
  @interface NSStringDrawingContext (NSStringDrawingContextDeprecated)
@@ -479,8 +268,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSStringDrawing.h /Application
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSText.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSText.h
---- /tmp/66002-6304/UIKit.framework/Headers/NSText.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/NSText.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSText.h
+--- /tmp/77478-20930/UIKit.framework/Headers/NSText.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSText.h	2019-05-31 01:00:47.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSText.h>)
@@ -537,8 +326,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/NSText.h /Applications/Xcode11
  NS_ASSUME_NONNULL_END
  
  #else
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIAccessibilityConstants.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIAccessibilityConstants.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIAccessibilityConstants.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIAccessibilityConstants.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIAccessibilityConstants.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIAccessibilityConstants.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIAccessibilityConstants.h	2019-05-29 22:09:37.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIAccessibilityConstants.h>)
@@ -743,8 +532,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIAccessibilityConstants.h /Ap
  
  #ifdef __swift__
  // This struct is not available in Objective-C. Its only purpose is to create a namespace for accessibility symbols in Swift.
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIBezierPath.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIBezierPath.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIBezierPath.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIBezierPath.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIBezierPath.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIBezierPath.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIBezierPath.h	2019-05-31 01:00:12.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIBezierPath.h>)
@@ -800,8 +589,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIBezierPath.h /Applications/X
  
  // Transforming paths
  
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIColor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIColor.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIColor.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIColor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIColor.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIColor.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIColor.h	2019-06-01 13:40:47.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIColor.h>)
@@ -938,8 +727,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIColor.h /Applications/Xcode1
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIFont.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFont.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIFont.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIFont.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFont.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIFont.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFont.h	2019-06-01 22:40:42.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIFont.h>)
@@ -1012,8 +801,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIFont.h /Applications/Xcode11
  
  @end
  
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIFontDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIFontDescriptor.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIFontDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIFontDescriptor.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontDescriptor.h	2019-05-31 01:00:12.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIFontDescriptor.h>)
@@ -1191,8 +980,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIFontDescriptor.h /Applicatio
  
  NS_ASSUME_NONNULL_END
  
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIFontMetrics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontMetrics.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIFontMetrics.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIFontMetrics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontMetrics.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIFontMetrics.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIFontMetrics.h	2019-05-31 01:00:12.000000000 -0700
 @@ -1,9 +1,9 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIFontMetrics.h>)
@@ -1221,8 +1010,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIFontMetrics.h /Applications/
  
  @end
  
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIGeometry.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIGeometry.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIGeometry.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIGeometry.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIGeometry.h	2019-05-29 22:09:36.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIGeometry.h>)
@@ -1363,8 +1152,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIGeometry.h /Applications/Xco
  
  @end
  
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIGraphics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIGraphics.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIGraphics.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIGraphics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIGraphics.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIGraphics.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIGraphics.h	2019-05-31 01:00:11.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIGraphics.h>)
@@ -1410,8 +1199,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIGraphics.h /Applications/Xco
  
  NS_ASSUME_NONNULL_END
  
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImage.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIImage.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImage.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIImage.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImage.h	2019-06-01 22:40:29.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIImage.h>)
@@ -1682,8 +1471,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIImage.h /Applications/Xcode1
  
  @end
  #endif
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIImageConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImageConfiguration.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIImageConfiguration.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIImageConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImageConfiguration.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIImageConfiguration.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImageConfiguration.h	2019-05-31 01:00:11.000000000 -0700
 @@ -0,0 +1,45 @@
 +#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UIImageConfiguration.h>)
@@ -1731,8 +1520,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIImageConfiguration.h /Applic
 +#else
 +#import <UIKitCore/UIImageConfiguration.h>
 +#endif
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIImageSymbolConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImageSymbolConfiguration.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIImageSymbolConfiguration.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIImageSymbolConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImageSymbolConfiguration.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIImageSymbolConfiguration.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImageSymbolConfiguration.h	2019-05-31 01:00:11.000000000 -0700
 @@ -0,0 +1,88 @@
 +#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UIImageSymbolConfiguration.h>)
@@ -1823,8 +1612,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIImageSymbolConfiguration.h /
 +#else
 +#import <UIKitCore/UIImageSymbolConfiguration.h>
 +#endif
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes
---- /tmp/66002-6304/UIKit.framework/Headers/UIKit.apinotes	2019-03-01 17:56:56.000000000 -0800
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes
+--- /tmp/77478-20930/UIKit.framework/Headers/UIKit.apinotes	2019-03-01 17:56:56.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes	2019-05-29 15:58:35.000000000 -0700
 @@ -5,6 +5,73 @@
  ---
@@ -2212,8 +2001,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIKit.apinotes /Applications/X
    - Name: UITrackingRunLoopMode
      SwiftName: UITrackingRunLoopMode
    - Name: UIFontSymbolicTrait
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIKit.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIKit.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h	2019-05-31 01:00:11.000000000 -0700
 @@ -2,7 +2,7 @@
  //  UIKit.h
@@ -2232,8 +2021,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIKit.h /Applications/Xcode11-
 +#if __has_include(<UIKit/ShareSheet.h>)
 +#import <UIKit/ShareSheet.h>
 +#endif
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIKitCore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitCore.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIKitCore.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIKitCore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitCore.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIKitCore.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitCore.h	2019-06-01 13:44:15.000000000 -0700
 @@ -18,11 +18,17 @@
  #import <UIKit/UIAccessibilityContentSizeCategoryImageAdjusting.h>
@@ -2420,8 +2209,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIKitCore.h /Applications/Xcod
 +#if __has_include(<UIKit/UITextFormattingCoordinator.h>)
 +#import <UIKit/UITextFormattingCoordinator.h>
 +#endif
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIKitDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitDefines.h
---- /tmp/66002-6304/UIKit.framework/Headers/UIKitDefines.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UIKitDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitDefines.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UIKitDefines.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitDefines.h	2019-05-31 01:00:11.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIKitDefines.h>)
@@ -2454,8 +2243,8 @@ diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UIKitDefines.h /Applications/X
  #if __swift__
  #define UIKIT_SWIFT_FORWARD_DECLARE(DECLARATION) DECLARATION;
  #else
-diff -ruN /tmp/66002-6304/UIKit.framework/Headers/UILocalNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UILocalNotification.h
---- /tmp/66002-6304/UIKit.framework/Headers/UILocalNotification.h	2019-06-05 16:03:15.000000000 -0700
+diff -ruN /tmp/77478-20930/UIKit.framework/Headers/UILocalNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UILocalNotification.h
+--- /tmp/77478-20930/UIKit.framework/Headers/UILocalNotification.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UILocalNotification.h	2019-05-31 01:00:12.000000000 -0700
 @@ -1,4 +1,4 @@
 -#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UILocalNotification.h>)

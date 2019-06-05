@@ -1,8 +1,8 @@
 #MediaPlayer.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPContentItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPContentItem.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPContentItem.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPContentItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPContentItem.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPContentItem.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPContentItem.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright (c) 2013 Apple Inc. All rights reserved.
@@ -14,8 +14,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPContentItem.h /Applic
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPError.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPError.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPError.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPError.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPError.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright © 2015 Apple Inc. All rights reserved.
@@ -27,8 +27,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPError.h /Applications
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaEntity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaEntity.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaEntity.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaEntity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaEntity.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaEntity.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaEntity.h	2019-06-01 13:43:23.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright 2010 Apple, Inc. All rights reserved.
@@ -40,8 +40,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaEntity.h /Applic
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaItem.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaItem.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaItem.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaItem.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaItem.h	2019-06-01 13:40:52.000000000 -0700
 @@ -5,9 +5,9 @@
  //  Copyright 2008 Apple, Inc. All rights reserved.
@@ -55,8 +55,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaItem.h /Applicat
  #import <MediaPlayer/MPMediaEntity.h>
  
  NS_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaItemCollection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaItemCollection.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaItemCollection.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaItemCollection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaItemCollection.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaItemCollection.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaItemCollection.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,9 @@
  //  Copyright 2008 Apple, Inc. All rights reserved.
@@ -69,8 +69,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaItemCollection.h
  #import <MediaPlayer/MPMediaItem.h>
  
  NS_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaLibrary.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaLibrary.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaLibrary.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaLibrary.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaLibrary.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright 2008 Apple, Inc. All rights reserved.
@@ -82,8 +82,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaLibrary.h /Appli
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaPlayback.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaPlayback.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaPlayback.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaPlayback.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaPlayback.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaPlayback.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaPlayback.h	2019-06-01 13:43:23.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright 2009-2010 Apple, Inc. All rights reserved.
@@ -95,8 +95,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaPlayback.h /Appl
  
  @protocol MPMediaPlayback
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaPlaylist.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaPlaylist.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaPlaylist.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaPlaylist.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaPlaylist.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaPlaylist.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaPlaylist.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright 2008 Apple, Inc. All rights reserved.
@@ -108,8 +108,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaPlaylist.h /Appl
  #import <MediaPlayer/MPMediaItemCollection.h>
  
  NS_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaQuery.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaQuery.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaQuery.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaQuery.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaQuery.h	2019-05-19 21:02:17.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright 2008 Apple, Inc. All rights reserved.
@@ -121,8 +121,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaQuery.h /Applica
  #import <MediaPlayer/MPMediaItem.h>
  #import <MediaPlayer/MPMediaItemCollection.h>
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaQuerySection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaQuerySection.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaQuerySection.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaQuerySection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaQuerySection.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMediaQuerySection.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMediaQuerySection.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright 2010 Apple, Inc. All rights reserved.
@@ -134,8 +134,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMediaQuerySection.h /
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerApplicationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerApplicationController.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerApplicationController.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMusicPlayerApplicationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerApplicationController.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMusicPlayerApplicationController.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerApplicationController.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,7 +5,9 @@
  //  Copyright © 2016-2017 Apple Inc. All rights reserved.
@@ -148,8 +148,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerApplicatio
  #import <MediaPlayer/MPMusicPlayerController.h>
  
  NS_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerController.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerController.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMusicPlayerController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerController.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMusicPlayerController.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerController.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright © 2008-2017 Apple Inc. All rights reserved.
@@ -161,8 +161,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerController
  #import <MediaPlayer/MPMediaItemCollection.h>
  #import <MediaPlayer/MPMediaItem.h>
  #import <MediaPlayer/MPMediaQuery.h>
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerQueueDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerQueueDescriptor.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerQueueDescriptor.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPMusicPlayerQueueDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerQueueDescriptor.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPMusicPlayerQueueDescriptor.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPMusicPlayerQueueDescriptor.h	2019-06-01 13:43:23.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright © 2016-2017 Apple Inc. All rights reserved.
@@ -174,8 +174,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPMusicPlayerQueueDescr
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPNowPlayingInfoCenter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPNowPlayingInfoCenter.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPNowPlayingInfoCenter.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPNowPlayingInfoCenter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPNowPlayingInfoCenter.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPNowPlayingInfoCenter.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPNowPlayingInfoCenter.h	2019-06-01 13:49:36.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright 2011 Apple, Inc. All rights reserved.
@@ -196,8 +196,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPNowPlayingInfoCenter.
  
  @end
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPNowPlayingInfoLanguageOption.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPNowPlayingInfoLanguageOption.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPNowPlayingInfoLanguageOption.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPNowPlayingInfoLanguageOption.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPNowPlayingInfoLanguageOption.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPNowPlayingInfoLanguageOption.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPNowPlayingInfoLanguageOption.h	2019-05-19 21:02:17.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright © 2015 Apple Inc. All rights reserved.
@@ -209,8 +209,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPNowPlayingInfoLanguag
  #import <MediaPlayer/AVFoundation+MPNowPlayingInfoLanguageOptionAdditions.h>
  
  NS_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentDataSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentDataSource.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentDataSource.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPPlayableContentDataSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentDataSource.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPPlayableContentDataSource.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentDataSource.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright (c) 2013 Apple Inc. All rights reserved.
@@ -222,8 +222,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentDataSo
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentDelegate.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentDelegate.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPPlayableContentDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentDelegate.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPPlayableContentDelegate.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentDelegate.h	2019-06-01 13:43:23.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright (c) 2013 Apple Inc. All rights reserved.
@@ -235,8 +235,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentDelega
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentManager.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentManager.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPPlayableContentManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentManager.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPPlayableContentManager.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentManager.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,10 +5,10 @@
  //  Copyright (c) 2013 Apple Inc. All rights reserved.
@@ -250,8 +250,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentManage
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentManagerContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentManagerContext.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentManagerContext.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPPlayableContentManagerContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentManagerContext.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPPlayableContentManagerContext.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPPlayableContentManagerContext.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright © 2015 Apple Inc. All rights reserved.
@@ -263,8 +263,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPPlayableContentManage
  
  /// MPPlayableContentManagerContext represents the current state of
  /// the playable content endpoint. A context is retrievable from an instance
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommand.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommand.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommand.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPRemoteCommand.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommand.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPRemoteCommand.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommand.h	2019-05-31 00:58:42.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright (c) 2013 Apple, Inc. All rights reserved.
@@ -276,8 +276,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommand.h /Appl
  #import <MediaPlayer/MPRemoteControlTypes.h>
  
  NS_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommandCenter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommandCenter.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommandCenter.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPRemoteCommandCenter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommandCenter.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPRemoteCommandCenter.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommandCenter.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright (c) 2013 Apple, Inc. All rights reserved.
@@ -298,8 +298,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommandCenter.h
  
  @end
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommandEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommandEvent.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommandEvent.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPRemoteCommandEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommandEvent.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPRemoteCommandEvent.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteCommandEvent.h	2019-05-19 20:56:17.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright (c) 2013 Apple, Inc. All rights reserved.
@@ -311,8 +311,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteCommandEvent.h 
  #import <MediaPlayer/MPNowPlayingInfoLanguageOption.h>
  #import <MediaPlayer/MPRemoteControlTypes.h>
  
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteControlTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteControlTypes.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteControlTypes.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPRemoteControlTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteControlTypes.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPRemoteControlTypes.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPRemoteControlTypes.h	2019-06-01 13:43:22.000000000 -0700
 @@ -5,8 +5,8 @@
  //  Copyright (c) 2016 Apple, Inc. All rights reserved.
@@ -324,8 +324,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPRemoteControlTypes.h 
  
  typedef NS_ENUM(NSInteger, MPShuffleType) {
      MPShuffleTypeOff,           /// Nothing is shuffled during playback.
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPVolumeSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPVolumeSettings.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPVolumeSettings.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPVolumeSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPVolumeSettings.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPVolumeSettings.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPVolumeSettings.h	2019-06-01 13:43:22.000000000 -0700
 @@ -2,12 +2,12 @@
  //  MPVolumeSettings.h
@@ -342,8 +342,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPVolumeSettings.h /App
  
  MP_EXTERN void MPVolumeSettingsAlertShow(void) MP_DEPRECATED("Use MPVolumeView to present volume controls.", ios(2.0, 11.3)) MP_PROHIBITED(tvos, watchos);
  MP_EXTERN void MPVolumeSettingsAlertHide(void) MP_DEPRECATED("Use MPVolumeView to present volume controls.", ios(2.0, 11.3)) MP_PROHIBITED(tvos, watchos);
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPVolumeView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPVolumeView.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MPVolumeView.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MPVolumeView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPVolumeView.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MPVolumeView.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MPVolumeView.h	2019-06-01 13:43:22.000000000 -0700
 @@ -17,14 +17,14 @@
  @interface MPVolumeView : UIView <NSCoding>
@@ -387,8 +387,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MPVolumeView.h /Applica
  
  NS_ASSUME_NONNULL_END
  #endif
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MediaPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayer.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MediaPlayer.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MediaPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayer.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MediaPlayer.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayer.h	2019-06-01 13:43:23.000000000 -0700
 @@ -2,13 +2,13 @@
  //  MediaPlayer.h
@@ -428,8 +428,8 @@ diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MediaPlayer.h /Applicat
  #import <MediaPlayer/MPRemoteCommand.h>
  #import <MediaPlayer/MPRemoteCommandCenter.h>
  #import <MediaPlayer/MPRemoteCommandEvent.h>
-diff -ruN /tmp/56682-11169/MediaPlayer.framework/Headers/MediaPlayerDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayerDefines.h
---- /tmp/56682-11169/MediaPlayer.framework/Headers/MediaPlayerDefines.h	2019-06-05 16:01:21.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaPlayer.framework/Headers/MediaPlayerDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayerDefines.h
+--- /tmp/68177-12107/MediaPlayer.framework/Headers/MediaPlayerDefines.h	2019-06-05 16:44:48.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaPlayer.framework/Headers/MediaPlayerDefines.h	2019-06-01 13:43:22.000000000 -0700
 @@ -2,18 +2,20 @@
  //  MediaPlayerDefines.h

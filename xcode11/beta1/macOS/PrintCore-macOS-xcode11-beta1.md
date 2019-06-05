@@ -1,8 +1,8 @@
 #PrintCore.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PDEPluginInterface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PDEPluginInterface.h
---- /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PDEPluginInterface.h	2019-06-05 16:02:04.000000000 -0700
+diff -ruN /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PDEPluginInterface.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PDEPluginInterface.h
+--- /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PDEPluginInterface.h	2019-06-05 16:45:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PDEPluginInterface.h	2019-05-18 18:39:33.000000000 -0700
 @@ -29,7 +29,7 @@
  @class NSView;
@@ -40,8 +40,8 @@ diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.fr
  
  /*!
   * @method		printSettings
-diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMDefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMDefinitions.h
---- /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMDefinitions.h	2019-06-05 16:02:04.000000000 -0700
+diff -ruN /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMDefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMDefinitions.h
+--- /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMDefinitions.h	2019-06-05 16:45:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMDefinitions.h	2019-05-18 18:39:33.000000000 -0700
 @@ -24,9 +24,6 @@
  #pragma once
@@ -74,8 +74,8 @@ diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.fr
 -
  #endif /* __PMDEFINITIONS__ */
  
-diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMErrors.h
---- /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMErrors.h	2019-06-05 16:02:04.000000000 -0700
+diff -ruN /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMErrors.h
+--- /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMErrors.h	2019-06-05 16:45:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMErrors.h	2019-05-18 18:39:33.000000000 -0700
 @@ -45,7 +45,6 @@
      kPMInvalidPrintSettings     = -30875,        	/* the printsettings reference is invalid */
@@ -85,8 +85,8 @@ diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.fr
  
      kPMInvalidPrintSession      = -30879,          	/* the print session is invalid */
      kPMInvalidPrinter           = -30880,        	/* the printer reference is invalid */
-diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintAETypes.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintAETypes.r
---- /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintAETypes.r	2019-02-22 19:15:04.000000000 -0800
+diff -ruN /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintAETypes.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintAETypes.r
+--- /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintAETypes.r	2019-02-22 19:15:04.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintAETypes.r	1969-12-31 16:00:00.000000000 -0800
 @@ -1,101 +0,0 @@
 -/*
@@ -190,8 +190,8 @@ diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.fr
 -
 -
 -#endif		// __PMPrintAETypes_R__
-diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintingDialogExtensions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintingDialogExtensions.h
---- /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintingDialogExtensions.h	2019-06-05 16:02:04.000000000 -0700
+diff -ruN /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintingDialogExtensions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintingDialogExtensions.h
+--- /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintingDialogExtensions.h	2019-06-05 16:45:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PMPrintingDialogExtensions.h	2019-05-18 18:39:33.000000000 -0700
 @@ -62,6 +62,7 @@
  /* Unimplemented Standard */
@@ -201,8 +201,8 @@ diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.fr
  
  /* Key to represent information about display order for Cocoa summary info */
  #define	SUMMARY_DISPLAY_ORDER		CFSTR("Summary Display Order")
-diff -ruN /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PrintCore.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PrintCore.r
---- /tmp/59329-18111/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PrintCore.r	2019-02-22 19:15:04.000000000 -0800
+diff -ruN /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PrintCore.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PrintCore.r
+--- /tmp/70810-24984/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PrintCore.r	2019-02-22 19:15:04.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ApplicationServices.framework/Frameworks/PrintCore.framework/Headers/PrintCore.r	1969-12-31 16:00:00.000000000 -0800
 @@ -1,27 +0,0 @@
 -/*

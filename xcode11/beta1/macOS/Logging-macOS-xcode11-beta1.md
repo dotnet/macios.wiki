@@ -1,8 +1,8 @@
 #Logging.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111Logging.framework/Headers/Entry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Entry.h
---- /tmp/59329-18111Logging.framework/Headers/Entry.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/Entry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Entry.h
+--- /tmp/70810-24984Logging.framework/Headers/Entry.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Entry.h	2019-06-01 22:40:55.000000000 -0700
 @@ -0,0 +1,208 @@
 +/*
@@ -213,8 +213,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/Entry.h /Applications/Xcode1
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* LOGGING_OS_LOG_ENTRY_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/EntryActivity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryActivity.h
---- /tmp/59329-18111Logging.framework/Headers/EntryActivity.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/EntryActivity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryActivity.h
+--- /tmp/70810-24984Logging.framework/Headers/EntryActivity.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryActivity.h	2019-05-18 17:34:36.000000000 -0700
 @@ -0,0 +1,36 @@
 +/*
@@ -253,8 +253,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/EntryActivity.h /Application
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* LOGGING_OS_LOG_ENTRY_ACTIVITY_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/EntryBoundary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryBoundary.h
---- /tmp/59329-18111Logging.framework/Headers/EntryBoundary.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/EntryBoundary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryBoundary.h
+--- /tmp/70810-24984Logging.framework/Headers/EntryBoundary.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryBoundary.h	2019-05-18 17:34:36.000000000 -0700
 @@ -0,0 +1,33 @@
 +/*
@@ -290,8 +290,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/EntryBoundary.h /Application
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* LOGGING_OS_LOG_ENTRY_BOUNDARY_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/EntryLog.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryLog.h
---- /tmp/59329-18111Logging.framework/Headers/EntryLog.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/EntryLog.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryLog.h
+--- /tmp/70810-24984Logging.framework/Headers/EntryLog.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntryLog.h	2019-05-18 17:34:36.000000000 -0700
 @@ -0,0 +1,53 @@
 +/*
@@ -347,8 +347,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/EntryLog.h /Applications/Xco
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* LOGGING_OS_LOG_ENTRY_LOG_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/EntrySignpost.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntrySignpost.h
---- /tmp/59329-18111Logging.framework/Headers/EntrySignpost.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/EntrySignpost.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntrySignpost.h
+--- /tmp/70810-24984Logging.framework/Headers/EntrySignpost.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/EntrySignpost.h	2019-05-18 17:34:36.000000000 -0700
 @@ -0,0 +1,67 @@
 +/*
@@ -418,8 +418,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/EntrySignpost.h /Application
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* LOGGING_OS_LOG_ENTRY_SIGNPOST_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/Enumerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Enumerator.h
---- /tmp/59329-18111Logging.framework/Headers/Enumerator.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/Enumerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Enumerator.h
+--- /tmp/70810-24984Logging.framework/Headers/Enumerator.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Enumerator.h	2019-05-18 17:34:36.000000000 -0700
 @@ -0,0 +1,58 @@
 +/*
@@ -480,8 +480,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/Enumerator.h /Applications/X
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* LOGGING_OS_LOG_ENUMERATOR_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/Logging.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Logging.h
---- /tmp/59329-18111Logging.framework/Headers/Logging.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/Logging.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Logging.h
+--- /tmp/70810-24984Logging.framework/Headers/Logging.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Logging.h	2019-05-18 17:34:36.000000000 -0700
 @@ -0,0 +1,23 @@
 +/*
@@ -507,8 +507,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/Logging.h /Applications/Xcod
 +#import "Store.h"
 +
 +#endif /* LOGGING_LOGGING_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/MessageComponent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/MessageComponent.h
---- /tmp/59329-18111Logging.framework/Headers/MessageComponent.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/MessageComponent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/MessageComponent.h
+--- /tmp/70810-24984Logging.framework/Headers/MessageComponent.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/MessageComponent.h	2019-05-18 17:34:37.000000000 -0700
 @@ -0,0 +1,136 @@
 +/*
@@ -647,8 +647,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/MessageComponent.h /Applicat
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* LOGGING_OS_LOG_MESSAGE_COMPONENT_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/Position.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Position.h
---- /tmp/59329-18111Logging.framework/Headers/Position.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/Position.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Position.h
+--- /tmp/70810-24984Logging.framework/Headers/Position.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Position.h	2019-05-18 17:34:36.000000000 -0700
 @@ -0,0 +1,33 @@
 +/*
@@ -684,8 +684,8 @@ diff -ruN /tmp/59329-18111Logging.framework/Headers/Position.h /Applications/Xco
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* LOGGING_OS_LOG_POSITION_H */
-diff -ruN /tmp/59329-18111Logging.framework/Headers/Store.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Store.h
---- /tmp/59329-18111Logging.framework/Headers/Store.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984Logging.framework/Headers/Store.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Store.h
+--- /tmp/70810-24984Logging.framework/Headers/Store.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Logging.framework/Headers/Store.h	2019-06-01 13:41:05.000000000 -0700
 @@ -0,0 +1,187 @@
 +/*

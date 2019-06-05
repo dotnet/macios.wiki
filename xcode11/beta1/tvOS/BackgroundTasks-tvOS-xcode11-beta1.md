@@ -1,8 +1,8 @@
 #BackgroundTasks.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BGDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGDefines.h
---- /tmp/64254-22290BackgroundTasks.framework/Headers/BGDefines.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464BackgroundTasks.framework/Headers/BGDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGDefines.h
+--- /tmp/75715-31464BackgroundTasks.framework/Headers/BGDefines.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGDefines.h	2019-06-01 22:38:08.000000000 -0700
 @@ -0,0 +1,15 @@
 +//
@@ -20,8 +20,8 @@ diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BGDefines.h /Applica
 +#define BG_EXTERN extern __attribute__((visibility("default")))
 +#endif
 +
-diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BGTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTask.h
---- /tmp/64254-22290BackgroundTasks.framework/Headers/BGTask.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464BackgroundTasks.framework/Headers/BGTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTask.h
+--- /tmp/75715-31464BackgroundTasks.framework/Headers/BGTask.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTask.h	2019-06-01 22:38:08.000000000 -0700
 @@ -0,0 +1,62 @@
 +//
@@ -86,8 +86,8 @@ diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BGTask.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BGTaskRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTaskRequest.h
---- /tmp/64254-22290BackgroundTasks.framework/Headers/BGTaskRequest.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464BackgroundTasks.framework/Headers/BGTaskRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTaskRequest.h
+--- /tmp/75715-31464BackgroundTasks.framework/Headers/BGTaskRequest.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTaskRequest.h	2019-06-01 22:38:08.000000000 -0700
 @@ -0,0 +1,75 @@
 +//
@@ -165,8 +165,8 @@ diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BGTaskRequest.h /App
 +NS_ASSUME_NONNULL_END
 +
 +
-diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BGTaskScheduler.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTaskScheduler.h
---- /tmp/64254-22290BackgroundTasks.framework/Headers/BGTaskScheduler.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464BackgroundTasks.framework/Headers/BGTaskScheduler.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTaskScheduler.h
+--- /tmp/75715-31464BackgroundTasks.framework/Headers/BGTaskScheduler.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BGTaskScheduler.h	2019-06-01 22:38:08.000000000 -0700
 @@ -0,0 +1,82 @@
 +//
@@ -251,8 +251,8 @@ diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BGTaskScheduler.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BackgroundTasks.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BackgroundTasks.apinotes
---- /tmp/64254-22290BackgroundTasks.framework/Headers/BackgroundTasks.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464BackgroundTasks.framework/Headers/BackgroundTasks.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BackgroundTasks.apinotes
+--- /tmp/75715-31464BackgroundTasks.framework/Headers/BackgroundTasks.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BackgroundTasks.apinotes	2019-05-29 19:02:55.000000000 -0700
 @@ -0,0 +1,24 @@
 +Name: BackgroundTasks
@@ -279,8 +279,8 @@ diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BackgroundTasks.apin
 +Tags:
 +- Name: BGTaskSchedulerErrorCode
 +  SwiftName: BGTaskScheduler.Error
-diff -ruN /tmp/64254-22290BackgroundTasks.framework/Headers/BackgroundTasks.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BackgroundTasks.h
---- /tmp/64254-22290BackgroundTasks.framework/Headers/BackgroundTasks.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/75715-31464BackgroundTasks.framework/Headers/BackgroundTasks.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BackgroundTasks.h
+--- /tmp/75715-31464BackgroundTasks.framework/Headers/BackgroundTasks.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/BackgroundTasks.framework/Headers/BackgroundTasks.h	2019-06-01 22:38:08.000000000 -0700
 @@ -0,0 +1,13 @@
 +//

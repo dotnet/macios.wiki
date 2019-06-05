@@ -2,8 +2,8 @@
 ##Vincent
 
 ``` diff
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARAnchor.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARAnchor.h	2019-06-05 16:01:20.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARAnchor.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARAnchor.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARAnchor.h	2019-06-01 13:43:28.000000000 -0700
 @@ -45,6 +45,13 @@
  @property (nonatomic, nullable, readonly) NSString *name API_AVAILABLE(ios(12.0));
@@ -19,8 +19,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARAnchor.h /Applications/Xcod
   The transformation matrix that defines the anchor’s rotation, translation and scale in world coordinates.
   */
  @property (nonatomic, readonly) simd_float4x4 transform;
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARBody2D.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARBody2D.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARBody2D.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARBody2D.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARBody2D.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARBody2D.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARBody2D.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
@@ -54,8 +54,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARBody2D.h /Applications/Xcod
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARBodyAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARBodyAnchor.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARBodyAnchor.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARBodyAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARBodyAnchor.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARBodyAnchor.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARBodyAnchor.h	2019-06-01 13:43:28.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
@@ -102,8 +102,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARBodyAnchor.h /Applications/
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCamera.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARCamera.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCamera.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARCamera.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCamera.h	2019-06-01 13:40:58.000000000 -0700
 @@ -102,6 +102,16 @@
  @property (nonatomic, readonly) CGSize imageResolution;
@@ -122,8 +122,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARCamera.h /Applications/Xcod
   The projection matrix of the camera.
   @discussion The projection matrix assumes no far clipping plane limit.
  */
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARCoachingOverlayView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCoachingOverlayView.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARCoachingOverlayView.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARCoachingOverlayView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCoachingOverlayView.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARCoachingOverlayView.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCoachingOverlayView.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,135 @@
 +//
@@ -261,8 +261,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARCoachingOverlayView.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARCollaborationData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCollaborationData.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARCollaborationData.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARCollaborationData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCollaborationData.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARCollaborationData.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCollaborationData.h	2019-06-01 13:43:28.000000000 -0700
 @@ -0,0 +1,42 @@
 +//
@@ -307,8 +307,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARCollaborationData.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARConfiguration.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARConfiguration.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARConfiguration.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARConfiguration.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARConfiguration.h	2019-06-01 13:43:28.000000000 -0700
 @@ -16,6 +16,42 @@
  @class ARWorldMap;
@@ -585,8 +585,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARConfiguration.h /Applicatio
 +
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARError.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARError.h	2019-06-05 16:01:20.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARError.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARError.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARError.h	2019-06-01 13:43:29.000000000 -0700
 @@ -44,6 +44,9 @@
      /** Invalid configuration. */
@@ -598,8 +598,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARError.h /Applications/Xcode
      /** Insufficient features. */
      ARErrorCodeInsufficientFeatures          API_AVAILABLE(ios(12.0)) = 400,
      
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARFrame.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARFrame.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARFrame.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARFrame.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARFrame.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARFrame.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARFrame.h	2019-06-01 13:40:58.000000000 -0700
 @@ -10,16 +10,38 @@
  #import <UIKit/UIApplication.h>
@@ -723,8 +723,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARFrame.h /Applications/Xcode
  /** Unavailable */
  - (instancetype)init NS_UNAVAILABLE;
  + (instancetype)new NS_UNAVAILABLE;
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARImageAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARImageAnchor.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARImageAnchor.h	2019-06-05 16:01:20.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARImageAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARImageAnchor.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARImageAnchor.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARImageAnchor.h	2019-06-01 13:43:29.000000000 -0700
 @@ -22,6 +22,14 @@
   */
@@ -741,8 +741,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARImageAnchor.h /Applications
  /** Unavailable */
  - (instancetype)initWithTransform:(simd_float4x4)transform NS_UNAVAILABLE;
  - (instancetype)initWithName:(NSString *)name transform:(simd_float4x4)transform NS_UNAVAILABLE;
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARKit.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARKit.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARKit.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARKit.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARKit.h	2019-06-01 13:43:28.000000000 -0700
 @@ -21,7 +21,11 @@
  #import <ARKit/ARReferenceImage.h>
@@ -775,8 +775,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARKit.h /Applications/Xcode11
 +#import <ARKit/ARMatteGenerator.h>
 +
 +#import <ARKit/ARQuickLookPreviewItem.h>
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARMatteGenerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARMatteGenerator.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARMatteGenerator.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARMatteGenerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARMatteGenerator.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARMatteGenerator.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARMatteGenerator.h	2019-06-01 13:43:28.000000000 -0700
 @@ -0,0 +1,75 @@
 +//
@@ -854,8 +854,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARMatteGenerator.h /Applicati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARParticipantAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARParticipantAnchor.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARParticipantAnchor.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARParticipantAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARParticipantAnchor.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARParticipantAnchor.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARParticipantAnchor.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
@@ -885,8 +885,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARParticipantAnchor.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARPlaneAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARPlaneAnchor.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARPlaneAnchor.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARPlaneAnchor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARPlaneAnchor.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARPlaneAnchor.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARPlaneAnchor.h	2019-06-01 13:43:28.000000000 -0700
 @@ -49,7 +49,9 @@
      ARPlaneClassificationFloor,
@@ -899,8 +899,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARPlaneAnchor.h /Applications
  } NS_REFINED_FOR_SWIFT;
  
  /**
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARQuickLookPreviewItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARQuickLookPreviewItem.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARQuickLookPreviewItem.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARQuickLookPreviewItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARQuickLookPreviewItem.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARQuickLookPreviewItem.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARQuickLookPreviewItem.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,55 @@
 +//
@@ -958,8 +958,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARQuickLookPreviewItem.h /App
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARRaycastQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARRaycastQuery.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARRaycastQuery.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARRaycastQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARRaycastQuery.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARRaycastQuery.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARRaycastQuery.h	2019-06-01 13:43:28.000000000 -0700
 @@ -0,0 +1,91 @@
 +//
@@ -1053,8 +1053,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARRaycastQuery.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARRaycastResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARRaycastResult.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARRaycastResult.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARRaycastResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARRaycastResult.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARRaycastResult.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARRaycastResult.h	2019-06-01 13:43:28.000000000 -0700
 @@ -0,0 +1,50 @@
 +//
@@ -1107,8 +1107,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARRaycastResult.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARReferenceImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARReferenceImage.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARReferenceImage.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARReferenceImage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARReferenceImage.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARReferenceImage.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARReferenceImage.h	2019-06-01 13:43:28.000000000 -0700
 @@ -31,6 +31,22 @@
  @property (nonatomic, readonly) CGSize physicalSize;
@@ -1133,8 +1133,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARReferenceImage.h /Applicati
   Creates a new reference image.
   
   @param image The reference image as CGImage.
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARReferenceObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARReferenceObject.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARReferenceObject.h	2019-06-05 16:01:20.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARReferenceObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARReferenceObject.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARReferenceObject.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARReferenceObject.h	2019-06-01 13:43:29.000000000 -0700
 @@ -44,6 +44,13 @@
  @property (nonatomic, readonly) simd_float3 scale;
@@ -1150,8 +1150,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARReferenceObject.h /Applicat
   The feature points of the object.
   */
  @property (nonatomic, strong, readonly) ARPointCloud *rawFeaturePoints;
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSCNView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSCNView.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARSCNView.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARSCNView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSCNView.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARSCNView.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSCNView.h	2019-06-01 13:40:58.000000000 -0700
 @@ -8,6 +8,7 @@
  #import <SceneKit/SceneKit.h>
@@ -1210,8 +1210,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSCNView.h /Applications/Xco
  @end
  
  
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSKView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSKView.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARSKView.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARSKView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSKView.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARSKView.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSKView.h	2019-06-01 13:43:28.000000000 -0700
 @@ -79,7 +79,7 @@
   @discussion The view draws the camera background, and projects and maps anchors to nodes.
@@ -1222,8 +1222,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSKView.h /Applications/Xcod
  
  /**
   Specifies the view’s delegate.
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSession.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARSession.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSession.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARSession.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSession.h	2019-06-01 13:43:29.000000000 -0700
 @@ -13,9 +13,14 @@
  @class ARAnchor;
@@ -1355,8 +1355,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSession.h /Applications/Xco
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSkeleton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSkeleton.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARSkeleton.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARSkeleton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSkeleton.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARSkeleton.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSkeleton.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,114 @@
 +//
@@ -1473,8 +1473,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSkeleton.h /Applications/Xc
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSkeletonDefinition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSkeletonDefinition.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARSkeletonDefinition.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARSkeletonDefinition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSkeletonDefinition.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARSkeletonDefinition.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARSkeletonDefinition.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,81 @@
 +//
@@ -1558,8 +1558,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARSkeletonDefinition.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARTrackedRaycast.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARTrackedRaycast.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARTrackedRaycast.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARTrackedRaycast.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARTrackedRaycast.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARTrackedRaycast.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARTrackedRaycast.h	2019-06-01 13:43:28.000000000 -0700
 @@ -0,0 +1,38 @@
 +//
@@ -1600,8 +1600,8 @@ diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARTrackedRaycast.h /Applicati
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/ARKit.framework/Headers/ARVideoFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARVideoFormat.h
---- /tmp/56682-11169/ARKit.framework/Headers/ARVideoFormat.h	2019-06-05 16:01:19.000000000 -0700
+diff -ruN /tmp/68177-12107/ARKit.framework/Headers/ARVideoFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARVideoFormat.h
+--- /tmp/68177-12107/ARKit.framework/Headers/ARVideoFormat.h	2019-06-05 16:44:47.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARVideoFormat.h	2019-06-01 13:43:28.000000000 -0700
 @@ -7,6 +7,7 @@
  

@@ -1,8 +1,8 @@
 #MPSImage.framework
 
 ``` diff
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConversion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConversion.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConversion.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConversion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConversion.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConversion.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConversion.h	2019-06-01 22:41:24.000000000 -0700
 @@ -19,7 +19,7 @@
   *  @discussion The MPSImageConversion filter performs a conversion from source to destination
@@ -13,8 +13,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageConversion : MPSUnaryImageKernel
  
  /*! @property   sourceAlpha
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConvolution.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConvolution.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConvolution.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConvolution.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConvolution.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConvolution.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageConvolution.h	2019-06-01 13:49:33.000000000 -0700
 @@ -45,7 +45,7 @@
   *
@@ -189,8 +189,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageLaplacianPyramidAdd : MPSImageLaplacianPyramid
  @end
  
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageCopy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageCopy.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageCopy.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageCopy.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageCopy.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageCopy.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageCopy.h	2019-06-01 13:44:14.000000000 -0700
 @@ -26,7 +26,7 @@
   *              image height * number of featureChannels in the image.
@@ -228,8 +228,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  
  
  
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageDistanceTransform.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageDistanceTransform.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageDistanceTransform.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageDistanceTransform.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageDistanceTransform.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageDistanceTransform.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageDistanceTransform.h	2019-06-01 22:41:24.000000000 -0700
 @@ -16,7 +16,7 @@
   *  @class      MPSImageEuclideanDistanceTransform
@@ -240,8 +240,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageEuclideanDistanceTransform : MPSUnaryImageKernel
  
  /*!
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageGuidedFilter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageGuidedFilter.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageGuidedFilter.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageGuidedFilter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageGuidedFilter.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageGuidedFilter.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageGuidedFilter.h	2019-06-01 13:49:33.000000000 -0700
 @@ -33,7 +33,7 @@
   *              Guided Filter is described at https://arxiv.org/pdf/1505.00996.pdf.
@@ -252,8 +252,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageGuidedFilter : MPSKernel
  
  /*! @property   kernelDiameter
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageHistogram.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageHistogram.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageHistogram.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageHistogram.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageHistogram.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageHistogram.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageHistogram.h	2019-06-01 13:49:33.000000000 -0700
 @@ -29,7 +29,7 @@
   *  @discussion The MPSImageHistogram computes the histogram of an image.
@@ -327,8 +327,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  
  /*!
   *  @abstract Encode the transform function to a command buffer using a MTLComputeCommandEncoder.
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageIntegral.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageIntegral.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageIntegral.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageIntegral.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageIntegral.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageIntegral.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageIntegral.h	2019-06-01 22:41:24.000000000 -0700
 @@ -26,7 +26,7 @@
   *
@@ -348,8 +348,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageIntegralOfSquares : MPSUnaryImageKernel
  
  @end    /* MPSImageIntegralOfSquares */
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKernel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKernel.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKernel.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKernel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKernel.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKernel.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKernel.h	2019-06-01 13:44:17.000000000 -0700
 @@ -124,7 +124,7 @@
   *  @dependency This depends on Metal.framework
@@ -404,8 +404,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  
  
  /*!
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKeypoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKeypoint.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKeypoint.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKeypoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKeypoint.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKeypoint.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageKeypoint.h	2019-06-01 13:44:14.000000000 -0700
 @@ -38,7 +38,7 @@
   *              The pixel format of the source image must be MTLPixelFormatR8Unorm.
@@ -416,8 +416,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageFindKeypoints : MPSKernel
  
  /*! @property   keypointRangeInfo
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMath.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMath.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMath.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMath.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMath.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMath.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMath.h	2019-06-01 22:41:24.000000000 -0700
 @@ -53,7 +53,7 @@
   *              
@@ -481,8 +481,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageDivide : MPSImageArithmetic
  
  /*!
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMedian.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMedian.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMedian.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMedian.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMedian.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMedian.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMedian.h	2019-06-01 22:41:24.000000000 -0700
 @@ -22,7 +22,7 @@
   *              NOTE: The MPSImageMedian filter currently only supports images with <= 8 bits/channel.
@@ -502,8 +502,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  
  
  /* You must use initWithDevice:kernelDiameter: instead. */
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMorphology.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMorphology.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMorphology.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMorphology.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMorphology.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMorphology.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageMorphology.h	2019-06-01 13:44:14.000000000 -0700
 @@ -18,7 +18,7 @@
   *              in the source image. If there are multiple channels in the source image, each channel is processed independently.
@@ -559,8 +559,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageErode : MPSImageDilate
  @end
  
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageReduce.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageReduce.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageReduce.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageReduce.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageReduce.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageReduce.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageReduce.h	2019-06-01 13:44:14.000000000 -0700
 @@ -25,7 +25,7 @@
   *                   - Reduce row sum
@@ -643,8 +643,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageReduceColumnSum : MPSImageReduceUnary
  
  /*!
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageResampling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageResampling.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageResampling.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageResampling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageResampling.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageResampling.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageResampling.h	2019-06-01 13:49:33.000000000 -0700
 @@ -26,7 +26,7 @@
   *                    Lanczos
@@ -720,8 +720,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  
  @end
  
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageStatistics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageStatistics.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageStatistics.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageStatistics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageStatistics.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageStatistics.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageStatistics.h	2019-06-01 13:44:14.000000000 -0700
 @@ -21,7 +21,7 @@
   *                  - max value is written at pixel location (1, 0)
@@ -750,8 +750,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageStatisticsMean : MPSUnaryImageKernel
  
  /*! @property   clipRectSource
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageThreshold.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageThreshold.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageThreshold.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageThreshold.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageThreshold.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageThreshold.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageThreshold.h	2019-06-01 13:44:14.000000000 -0700
 @@ -20,7 +20,7 @@
   *              The ThresholdBinary function is:
@@ -843,8 +843,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  
  /* You must use initWithDevice:thresholdValue:linearGrayColorTransform: instead */
  -(nonnull instancetype) initWithDevice:(nonnull id<MTLDevice>)device            NS_UNAVAILABLE;
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTranspose.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTranspose.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTranspose.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTranspose.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTranspose.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTranspose.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTranspose.h	2019-06-01 22:41:24.000000000 -0700
 @@ -17,7 +17,7 @@
   *
@@ -855,8 +855,8 @@ diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage
  @interface  MPSImageTranspose : MPSUnaryImageKernel
  
  @end    /* MPSImageTranspose */
-diff -ruN /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTypes.h
---- /tmp/64254-22290/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTypes.h	2019-06-05 16:02:57.000000000 -0700
+diff -ruN /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTypes.h
+--- /tmp/75715-31464/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTypes.h	2019-06-05 16:46:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/MetalPerformanceShaders.framework/Frameworks/MPSImage.framework/Headers/MPSImageTypes.h	2019-06-01 22:41:24.000000000 -0700
 @@ -57,9 +57,9 @@
  typedef NS_ENUM( NSUInteger, MPSAlphaType )

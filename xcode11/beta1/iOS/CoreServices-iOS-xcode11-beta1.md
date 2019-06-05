@@ -1,8 +1,8 @@
 #CoreServices.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/CoreServices.framework/Headers/UTCoreTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTCoreTypes.h
---- /tmp/56682-11169/CoreServices.framework/Headers/UTCoreTypes.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreServices.framework/Headers/UTCoreTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTCoreTypes.h
+--- /tmp/68177-12107/CoreServices.framework/Headers/UTCoreTypes.h	2019-06-05 16:44:58.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTCoreTypes.h	2019-06-01 22:38:09.000000000 -0700
 @@ -95,13 +95,13 @@
   *    UTI: public.disk-image
@@ -397,8 +397,8 @@ diff -ruN /tmp/56682-11169/CoreServices.framework/Headers/UTCoreTypes.h /Applica
  
  
  
-diff -ruN /tmp/56682-11169/CoreServices.framework/Headers/UTType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTType.h
---- /tmp/56682-11169/CoreServices.framework/Headers/UTType.h	2019-06-05 16:01:34.000000000 -0700
+diff -ruN /tmp/68177-12107/CoreServices.framework/Headers/UTType.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTType.h
+--- /tmp/68177-12107/CoreServices.framework/Headers/UTType.h	2019-06-05 16:44:58.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreServices.framework/Headers/UTType.h	2019-06-01 13:40:02.000000000 -0700
 @@ -210,39 +210,39 @@
  /*

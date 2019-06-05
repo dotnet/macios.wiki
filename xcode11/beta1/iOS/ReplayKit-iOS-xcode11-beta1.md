@@ -1,8 +1,8 @@
 #ReplayKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/ReplayKit.framework/Headers/RPBroadcastExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcastExtension.h
---- /tmp/56682-11169/ReplayKit.framework/Headers/RPBroadcastExtension.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/ReplayKit.framework/Headers/RPBroadcastExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcastExtension.h
+--- /tmp/68177-12107/ReplayKit.framework/Headers/RPBroadcastExtension.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPBroadcastExtension.h	2019-06-01 22:39:36.000000000 -0700
 @@ -5,11 +5,12 @@
  //  Copyright © 2016 Apple Inc. All rights reserved.
@@ -18,8 +18,8 @@ diff -ruN /tmp/56682-11169/ReplayKit.framework/Headers/RPBroadcastExtension.h /A
  NS_ASSUME_NONNULL_BEGIN
  /*! 
      @category NSExtensionContext (RPBroadcastExtension)
-diff -ruN /tmp/56682-11169/ReplayKit.framework/Headers/RPError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPError.h
---- /tmp/56682-11169/ReplayKit.framework/Headers/RPError.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/ReplayKit.framework/Headers/RPError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPError.h
+--- /tmp/68177-12107/ReplayKit.framework/Headers/RPError.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPError.h	2019-06-01 13:41:52.000000000 -0700
 @@ -8,7 +8,7 @@
  #import <Foundation/Foundation.h>
@@ -38,8 +38,8 @@ diff -ruN /tmp/56682-11169/ReplayKit.framework/Headers/RPError.h /Applications/X
 +    RPRecordingErrorVideoMixingFailure = -5818, // Failed during recording due to audio/video mixing failure
 +    RPRecordingErrorPhotoFailure = -5819 // Failed during saving to camera roll
  };
-diff -ruN /tmp/56682-11169/ReplayKit.framework/Headers/RPPreviewViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPPreviewViewController.h
---- /tmp/56682-11169/ReplayKit.framework/Headers/RPPreviewViewController.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/ReplayKit.framework/Headers/RPPreviewViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPPreviewViewController.h
+--- /tmp/68177-12107/ReplayKit.framework/Headers/RPPreviewViewController.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPPreviewViewController.h	2019-06-01 13:41:52.000000000 -0700
 @@ -1,5 +1,5 @@
  //
@@ -48,8 +48,8 @@ diff -ruN /tmp/56682-11169/ReplayKit.framework/Headers/RPPreviewViewController.h
  //  ReplayKit
  //
  //  Copyright © 2015 Apple Inc. All rights reserved.
-diff -ruN /tmp/56682-11169/ReplayKit.framework/Headers/RPScreenRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPScreenRecorder.h
---- /tmp/56682-11169/ReplayKit.framework/Headers/RPScreenRecorder.h	2019-06-05 16:01:29.000000000 -0700
+diff -ruN /tmp/68177-12107/ReplayKit.framework/Headers/RPScreenRecorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPScreenRecorder.h
+--- /tmp/68177-12107/ReplayKit.framework/Headers/RPScreenRecorder.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPScreenRecorder.h	2019-05-18 20:55:19.000000000 -0700
 @@ -15,8 +15,8 @@
  

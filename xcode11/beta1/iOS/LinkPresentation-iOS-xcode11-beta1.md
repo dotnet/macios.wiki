@@ -1,8 +1,8 @@
 #LinkPresentation.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPError.h
---- /tmp/56682-11169LinkPresentation.framework/Headers/LPError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107LinkPresentation.framework/Headers/LPError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPError.h
+--- /tmp/68177-12107LinkPresentation.framework/Headers/LPError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPError.h	2019-06-01 13:42:59.000000000 -0700
 @@ -0,0 +1,25 @@
 +//
@@ -30,8 +30,8 @@ diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPError.h /Applicat
 +    /** LPErrorMetadataFetchTimedOut indicates that the metadata fetch took longer than allowed. */
 +    LPErrorMetadataFetchTimedOut
 +} API_AVAILABLE(macos(10.15), ios(13.0), watchos(6.0));
-diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPFoundation.h
---- /tmp/56682-11169LinkPresentation.framework/Headers/LPFoundation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107LinkPresentation.framework/Headers/LPFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPFoundation.h
+--- /tmp/68177-12107LinkPresentation.framework/Headers/LPFoundation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPFoundation.h	2019-06-01 13:42:59.000000000 -0700
 @@ -0,0 +1,16 @@
 +//
@@ -50,8 +50,8 @@ diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPFoundation.h /App
 +#define LP_EXTERN extern __attribute__((visibility ("default")))
 +#define LP_EXTERN_C extern
 +#endif
-diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPLinkMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPLinkMetadata.h
---- /tmp/56682-11169LinkPresentation.framework/Headers/LPLinkMetadata.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107LinkPresentation.framework/Headers/LPLinkMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPLinkMetadata.h
+--- /tmp/68177-12107LinkPresentation.framework/Headers/LPLinkMetadata.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPLinkMetadata.h	2019-06-01 13:42:59.000000000 -0700
 @@ -0,0 +1,58 @@
 +//
@@ -112,8 +112,8 @@ diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPLinkMetadata.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPLinkView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPLinkView.h
---- /tmp/56682-11169LinkPresentation.framework/Headers/LPLinkView.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107LinkPresentation.framework/Headers/LPLinkView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPLinkView.h
+--- /tmp/68177-12107LinkPresentation.framework/Headers/LPLinkView.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPLinkView.h	2019-06-01 13:42:59.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
@@ -163,8 +163,8 @@ diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPLinkView.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPMetadataProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPMetadataProvider.h
---- /tmp/56682-11169LinkPresentation.framework/Headers/LPMetadataProvider.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107LinkPresentation.framework/Headers/LPMetadataProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPMetadataProvider.h
+--- /tmp/68177-12107LinkPresentation.framework/Headers/LPMetadataProvider.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LPMetadataProvider.h	2019-06-01 13:42:59.000000000 -0700
 @@ -0,0 +1,70 @@
 +//
@@ -237,8 +237,8 @@ diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LPMetadataProvider.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169LinkPresentation.framework/Headers/LinkPresentation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LinkPresentation.h
---- /tmp/56682-11169LinkPresentation.framework/Headers/LinkPresentation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107LinkPresentation.framework/Headers/LinkPresentation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LinkPresentation.h
+--- /tmp/68177-12107LinkPresentation.framework/Headers/LinkPresentation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LinkPresentation.framework/Headers/LinkPresentation.h	2019-06-01 13:42:59.000000000 -0700
 @@ -0,0 +1,11 @@
 +//

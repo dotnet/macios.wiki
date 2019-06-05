@@ -1,8 +1,8 @@
 #PhotosUI.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHContentEditingController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHContentEditingController.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PHContentEditingController.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHContentEditingController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHContentEditingController.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PHContentEditingController.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHContentEditingController.h	2019-06-01 13:49:32.000000000 -0700
 @@ -7,7 +7,10 @@
  
@@ -21,8 +21,8 @@ diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHContentEditingController
  
 +API_AVAILABLE_END API_UNAVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHEditingExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHEditingExtensionContext.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PHEditingExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHEditingExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHEditingExtensionContext.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PHEditingExtensionContext.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHEditingExtensionContext.h	2019-06-01 13:49:32.000000000 -0700
 @@ -0,0 +1,13 @@
 +//
@@ -38,8 +38,8 @@ diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHEditingExtensionContext.
 +@interface PHEditingExtensionContext : NSExtensionContext
 +
 +@end
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHLivePhotoView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHLivePhotoView.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PHLivePhotoView.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHLivePhotoView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHLivePhotoView.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PHLivePhotoView.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHLivePhotoView.h	2019-05-29 21:31:30.000000000 -0700
 @@ -5,27 +5,32 @@
  //  Copyright © 2015 Apple Inc. All rights reserved.
@@ -110,8 +110,8 @@ diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHLivePhotoView.h /Applica
 -
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectExtensionContext.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectExtensionContext.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectExtensionContext.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectExtensionContext.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectExtensionContext.h	2019-05-29 21:31:30.000000000 -0700
 @@ -14,12 +14,13 @@
  @class PHProjectInfo;
@@ -134,8 +134,8 @@ diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectExtensionContext.
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectExtensionController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectExtensionController.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectExtensionController.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectExtensionController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectExtensionController.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectExtensionController.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectExtensionController.h	2019-05-29 21:31:30.000000000 -0700
 @@ -11,8 +11,8 @@
  @class PHProjectExtensionContext;
@@ -153,8 +153,8 @@ diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectExtensionControll
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectInfo.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectInfo.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectInfo.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectInfo.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectInfo.h	2019-05-29 21:31:30.000000000 -0700
 @@ -15,6 +15,7 @@
  @class PHProjectElement;
@@ -258,8 +258,8 @@ diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectInfo.h /Applicati
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectTypeDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectTypeDescription.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectTypeDescription.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectTypeDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectTypeDescription.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectTypeDescription.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectTypeDescription.h	2019-05-29 21:31:30.000000000 -0700
 @@ -9,6 +9,7 @@
  #import <PhotosUI/PhotosUITypes.h>
@@ -283,8 +283,8 @@ diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectTypeDescription.h
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectTypeDescriptionDataSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectTypeDescriptionDataSource.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectTypeDescriptionDataSource.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectTypeDescriptionDataSource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectTypeDescriptionDataSource.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PHProjectTypeDescriptionDataSource.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHProjectTypeDescriptionDataSource.h	2019-05-29 21:31:30.000000000 -0700
 @@ -8,7 +8,8 @@
  #import <PhotosUI/PHProjectTypeDescription.h>
@@ -311,8 +311,8 @@ diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PHProjectTypeDescriptionDa
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/59329-18111/PhotosUI.framework/Headers/PhotosUI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PhotosUI.h
---- /tmp/59329-18111/PhotosUI.framework/Headers/PhotosUI.h	2019-06-05 16:02:12.000000000 -0700
+diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PhotosUI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PhotosUI.h
+--- /tmp/70810-24984/PhotosUI.framework/Headers/PhotosUI.h	2019-06-05 16:45:28.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PhotosUI.h	2019-05-29 21:31:30.000000000 -0700
 @@ -2,16 +2,23 @@
  //  PhotosUI.h

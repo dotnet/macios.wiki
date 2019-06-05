@@ -1,8 +1,8 @@
 #Metal.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLArgument.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgument.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLArgument.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLArgument.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgument.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLArgument.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgument.h	2019-06-01 13:44:15.000000000 -0700
 @@ -11,104 +11,104 @@
  
@@ -200,8 +200,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLArgument.h /Applications/X
  // for threadgroup memory arguments
  @property (readonly) NSUInteger     threadgroupMemoryAlignment;
  @property (readonly) NSUInteger     threadgroupMemoryDataSize; // sizeof(T) for T *argName
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLArgumentEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgumentEncoder.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLArgumentEncoder.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLArgumentEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgumentEncoder.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLArgumentEncoder.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgumentEncoder.h	2019-06-01 13:44:19.000000000 -0700
 @@ -109,14 +109,25 @@
   * @method setRenderPipelineState:atIndex
@@ -240,8 +240,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLArgumentEncoder.h /Applica
  
  @end
  
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLBlitCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLBlitCommandEncoder.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLBlitCommandEncoder.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLBlitCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLBlitCommandEncoder.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLBlitCommandEncoder.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLBlitCommandEncoder.h	2019-06-01 22:41:25.000000000 -0700
 @@ -12,6 +12,7 @@
  #import <Metal/MTLBuffer.h>
@@ -336,8 +336,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLBlitCommandEncoder.h /Appl
 +
  @end
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLBuffer.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLBuffer.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLBuffer.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLBuffer.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLBuffer.h	2019-06-01 13:44:19.000000000 -0700
 @@ -59,7 +59,7 @@
   It is not valid to invoke this method on buffers of other storage modes.
@@ -348,8 +348,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLBuffer.h /Applications/Xco
  
  /*!
   @method newTextureWithDescriptor:offset:bytesPerRow:
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLCaptureManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCaptureManager.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLCaptureManager.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLCaptureManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCaptureManager.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLCaptureManager.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCaptureManager.h	2019-06-01 13:43:39.000000000 -0700
 @@ -15,9 +15,64 @@
  @protocol MTLCommandQueue;
@@ -443,8 +443,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLCaptureManager.h /Applicat
  
  // Stops a capture started from startCaptureWithDevice:/startCaptureWithCommandQueue:/startCaptureWithScope: or from Xcode’s capture button
  - (void)stopCapture;
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLCommandBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandBuffer.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLCommandBuffer.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLCommandBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandBuffer.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLCommandBuffer.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandBuffer.h	2019-06-01 22:41:27.000000000 -0700
 @@ -19,7 +19,6 @@
  @protocol MTLDrawable;
@@ -496,8 +496,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLCommandBuffer.h /Applicati
  
  /*!
   @method enqueue
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandEncoder.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLCommandEncoder.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandEncoder.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLCommandEncoder.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandEncoder.h	2019-06-01 13:44:19.000000000 -0700
 @@ -28,7 +28,7 @@
  {
@@ -508,8 +508,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLCommandEncoder.h /Applicat
  } API_AVAILABLE(macos(10.14), ios(12.0));
  
  /*!
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLCommandQueue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandQueue.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLCommandQueue.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLCommandQueue.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandQueue.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLCommandQueue.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandQueue.h	2019-06-01 13:43:39.000000000 -0700
 @@ -32,6 +32,7 @@
  */
@@ -525,8 +525,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLCommandQueue.h /Applicatio
  @end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLComputeCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLComputeCommandEncoder.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLComputeCommandEncoder.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLComputeCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLComputeCommandEncoder.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLComputeCommandEncoder.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLComputeCommandEncoder.h	2019-06-01 13:44:19.000000000 -0700
 @@ -29,8 +29,6 @@
  	uint32_t  stageInSize[3];
@@ -612,8 +612,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLComputeCommandEncoder.h /A
 -
  @end
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLComputePipeline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLComputePipeline.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLComputePipeline.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLComputePipeline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLComputePipeline.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLComputePipeline.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLComputePipeline.h	2019-06-01 13:44:19.000000000 -0700
 @@ -61,6 +61,11 @@
  @property (readonly) MTLPipelineBufferDescriptorArray *buffers API_AVAILABLE(macos(10.13), ios(11.0));
@@ -643,8 +643,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLComputePipeline.h /Applica
  
  @end
  
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDevice.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLDevice.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDevice.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLDevice.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDevice.h	2019-06-01 13:44:19.000000000 -0700
 @@ -46,6 +46,7 @@
  @protocol MTLIndirectRenderCommandEncoder;
@@ -975,8 +975,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLDevice.h /Applications/Xco
 +
  @end
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLDrawable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDrawable.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLDrawable.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLDrawable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDrawable.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLDrawable.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDrawable.h	2019-06-01 13:44:19.000000000 -0700
 @@ -36,27 +36,27 @@
   @abstract Present this drawable while setting a minimum duration in seconds before allowing this drawable to appear on the display.
@@ -1010,8 +1010,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLDrawable.h /Applications/X
  
  @end
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLHeap.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLHeap.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLHeap.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLHeap.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLHeap.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLHeap.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLHeap.h	2019-06-01 22:38:56.000000000 -0700
 @@ -15,6 +15,24 @@
  NS_ASSUME_NONNULL_BEGIN
@@ -1140,8 +1140,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLHeap.h /Applications/Xcode
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLIndirectCommandBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLIndirectCommandBuffer.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLIndirectCommandBuffer.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLIndirectCommandBuffer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLIndirectCommandBuffer.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLIndirectCommandBuffer.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLIndirectCommandBuffer.h	2019-06-01 13:44:19.000000000 -0700
 @@ -21,9 +21,27 @@
      MTLIndirectCommandTypeDrawIndexed         = (1 << 1),
@@ -1200,8 +1200,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLIndirectCommandBuffer.h /A
  
  @end
  
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLIndirectCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLIndirectCommandEncoder.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLIndirectCommandEncoder.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLIndirectCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLIndirectCommandEncoder.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLIndirectCommandEncoder.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLIndirectCommandEncoder.h	2019-06-01 13:44:19.000000000 -0700
 @@ -17,7 +17,7 @@
   */
@@ -1245,8 +1245,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLIndirectCommandEncoder.h /
  
  NS_ASSUME_NONNULL_END
  
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLLibrary.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLLibrary.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLLibrary.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLLibrary.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLLibrary.h	2019-06-01 13:44:19.000000000 -0700
 @@ -166,11 +166,12 @@
  
@@ -1280,8 +1280,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLLibrary.h /Applications/Xc
  
  /*!
   @property functionNames
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLPixelFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLPixelFormat.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLPixelFormat.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLPixelFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLPixelFormat.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLPixelFormat.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLPixelFormat.h	2019-06-01 22:41:25.000000000 -0700
 @@ -18,7 +18,7 @@
      MTLPixelFormatA8Unorm      = 1,
@@ -1509,8 +1509,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLPixelFormat.h /Application
  
  } API_AVAILABLE(macos(10.11), ios(8.0));
  
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLRenderCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderCommandEncoder.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLRenderCommandEncoder.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLRenderCommandEncoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderCommandEncoder.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLRenderCommandEncoder.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderCommandEncoder.h	2019-06-01 13:44:15.000000000 -0700
 @@ -119,6 +119,7 @@
   @discussion MTLRenderCommandEncoder is a container for graphics rendering state and the code to translate the state into a command format that the device can execute. 
@@ -1690,8 +1690,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLRenderCommandEncoder.h /Ap
  
  
  
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLRenderPass.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderPass.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLRenderPass.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLRenderPass.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderPass.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLRenderPass.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderPass.h	2019-06-01 13:44:15.000000000 -0700
 @@ -16,6 +16,7 @@
  NS_ASSUME_NONNULL_BEGIN
@@ -1781,8 +1781,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLRenderPass.h /Applications
  @end
  
  // Inline definitions
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLRenderPipeline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderPipeline.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLRenderPipeline.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLRenderPipeline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderPipeline.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLRenderPipeline.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLRenderPipeline.h	2019-06-01 13:44:15.000000000 -0700
 @@ -130,7 +130,7 @@
  
@@ -1868,8 +1868,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLRenderPipeline.h /Applicat
  
  - (void)reset;
  
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLResource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLResource.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLResource.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLResource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLResource.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLResource.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLResource.h	2019-06-01 13:44:19.000000000 -0700
 @@ -80,11 +80,24 @@
  typedef NS_ENUM(NSUInteger, MTLStorageMode)
@@ -1984,8 +1984,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLResource.h /Applications/X
   @property allocatedSize
   @abstrace The size in bytes occupied by this resource
  */
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLSampler.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLSampler.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLSampler.h	2019-06-05 16:01:18.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLSampler.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLSampler.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLSampler.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLSampler.h	2019-06-01 13:49:35.000000000 -0700
 @@ -75,7 +75,7 @@
   @abstract Specify the color value that will be clamped to when the sampler address mode is MTLSamplerAddressModeClampToBorderColor.
@@ -2021,8 +2021,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLSampler.h /Applications/Xc
  /*!
   @property label
   @abstract A string to help identify the created object.
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLTexture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLTexture.h
---- /tmp/56682-11169/Metal.framework/Headers/MTLTexture.h	2019-06-05 16:01:17.000000000 -0700
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/MTLTexture.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLTexture.h
+--- /tmp/68177-12107/Metal.framework/Headers/MTLTexture.h	2019-06-05 16:44:45.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLTexture.h	2019-06-01 22:38:55.000000000 -0700
 @@ -14,6 +14,7 @@
  
@@ -2180,8 +2180,8 @@ diff -ruN /tmp/56682-11169/Metal.framework/Headers/MTLTexture.h /Applications/Xc
  
  @end
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169/Metal.framework/Headers/Metal.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes
---- /tmp/56682-11169/Metal.framework/Headers/Metal.apinotes	2019-03-01 16:14:13.000000000 -0800
+diff -ruN /tmp/68177-12107/Metal.framework/Headers/Metal.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes
+--- /tmp/68177-12107/Metal.framework/Headers/Metal.apinotes	2019-03-01 16:14:13.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes	2019-05-19 18:57:26.000000000 -0700
 @@ -624,6 +624,12 @@
    - Selector: 'newSharedEventWithHandle:'

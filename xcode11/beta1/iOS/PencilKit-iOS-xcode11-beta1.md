@@ -1,8 +1,8 @@
 #PencilKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKCanvasView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKCanvasView.h
---- /tmp/56682-11169PencilKit.framework/Headers/PKCanvasView.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PKCanvasView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKCanvasView.h
+--- /tmp/68177-12107PencilKit.framework/Headers/PKCanvasView.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKCanvasView.h	2019-06-01 13:42:13.000000000 -0700
 @@ -0,0 +1,84 @@
 +//
@@ -89,8 +89,8 @@ diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKCanvasView.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKDrawing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKDrawing.h
---- /tmp/56682-11169PencilKit.framework/Headers/PKDrawing.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PKDrawing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKDrawing.h
+--- /tmp/68177-12107PencilKit.framework/Headers/PKDrawing.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKDrawing.h	2019-06-01 13:42:14.000000000 -0700
 @@ -0,0 +1,77 @@
 +//
@@ -170,8 +170,8 @@ diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKDrawing.h /Applications/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKEraserTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKEraserTool.h
---- /tmp/56682-11169PencilKit.framework/Headers/PKEraserTool.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PKEraserTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKEraserTool.h
+--- /tmp/68177-12107PencilKit.framework/Headers/PKEraserTool.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKEraserTool.h	2019-06-01 13:42:13.000000000 -0700
 @@ -0,0 +1,29 @@
 +//
@@ -203,8 +203,8 @@ diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKEraserTool.h /Applicatio
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKInkingTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKInkingTool.h
---- /tmp/56682-11169PencilKit.framework/Headers/PKInkingTool.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PKInkingTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKInkingTool.h
+--- /tmp/68177-12107PencilKit.framework/Headers/PKInkingTool.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKInkingTool.h	2019-06-01 13:42:14.000000000 -0700
 @@ -0,0 +1,72 @@
 +//
@@ -279,8 +279,8 @@ diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKInkingTool.h /Applicatio
 +
 +@end
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKLassoTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKLassoTool.h
---- /tmp/56682-11169PencilKit.framework/Headers/PKLassoTool.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PKLassoTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKLassoTool.h
+--- /tmp/68177-12107PencilKit.framework/Headers/PKLassoTool.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKLassoTool.h	2019-06-01 13:42:13.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -304,8 +304,8 @@ diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKLassoTool.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKTool.h
---- /tmp/56682-11169PencilKit.framework/Headers/PKTool.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PKTool.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKTool.h
+--- /tmp/68177-12107PencilKit.framework/Headers/PKTool.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKTool.h	2019-06-01 13:42:13.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
@@ -329,8 +329,8 @@ diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKTool.h /Applications/Xco
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKToolPicker.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPicker.h
---- /tmp/56682-11169PencilKit.framework/Headers/PKToolPicker.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PKToolPicker.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPicker.h
+--- /tmp/68177-12107PencilKit.framework/Headers/PKToolPicker.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPicker.h	2019-06-01 13:42:13.000000000 -0700
 @@ -0,0 +1,83 @@
 +//
@@ -416,8 +416,8 @@ diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PKToolPicker.h /Applicatio
 +
 +@end
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PencilKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PencilKit.apinotes
---- /tmp/56682-11169PencilKit.framework/Headers/PencilKit.apinotes	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PencilKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PencilKit.apinotes
+--- /tmp/68177-12107PencilKit.framework/Headers/PencilKit.apinotes	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PencilKit.apinotes	2019-05-26 20:13:26.000000000 -0700
 @@ -0,0 +1,15 @@
 +---
@@ -435,8 +435,8 @@ diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PencilKit.apinotes /Applic
 +- Name: PKInkingTool
 +  SwiftName: PKInkingToolReference
 +  SwiftBridge: PKInkingTool
-diff -ruN /tmp/56682-11169PencilKit.framework/Headers/PencilKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PencilKit.h
---- /tmp/56682-11169PencilKit.framework/Headers/PencilKit.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PencilKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PencilKit.h
+--- /tmp/68177-12107PencilKit.framework/Headers/PencilKit.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PencilKit.h	2019-06-01 13:42:13.000000000 -0700
 @@ -0,0 +1,19 @@
 +//

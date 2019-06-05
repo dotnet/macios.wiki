@@ -1,8 +1,8 @@
 #MediaAccessibility.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169/MediaAccessibility.framework/Headers/MACaptionAppearance.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h
---- /tmp/56682-11169/MediaAccessibility.framework/Headers/MACaptionAppearance.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaAccessibility.framework/Headers/MACaptionAppearance.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h
+--- /tmp/68177-12107/MediaAccessibility.framework/Headers/MACaptionAppearance.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h	2019-06-01 13:39:16.000000000 -0700
 @@ -36,12 +36,12 @@
   @constant kMACaptionAppearanceDomainDefault
@@ -179,8 +179,8 @@ diff -ruN /tmp/56682-11169/MediaAccessibility.framework/Headers/MACaptionAppeara
  
  #pragma mark Text Preferences
  /*——————————————————————————————————————————————————————————————————————————————————————*/
-diff -ruN /tmp/56682-11169/MediaAccessibility.framework/Headers/MADefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h
---- /tmp/56682-11169/MediaAccessibility.framework/Headers/MADefinitions.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaAccessibility.framework/Headers/MADefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h
+--- /tmp/68177-12107/MediaAccessibility.framework/Headers/MADefinitions.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h	2019-06-01 13:41:44.000000000 -0700
 @@ -8,21 +8,21 @@
  
@@ -211,8 +211,8 @@ diff -ruN /tmp/56682-11169/MediaAccessibility.framework/Headers/MADefinitions.h 
  #endif
  
  #define MA_EXPORT MA_EXTERN MA_VISIBLE
-diff -ruN /tmp/56682-11169/MediaAccessibility.framework/Headers/MAImageCaptioning.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h
---- /tmp/56682-11169/MediaAccessibility.framework/Headers/MAImageCaptioning.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107/MediaAccessibility.framework/Headers/MAImageCaptioning.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h
+--- /tmp/68177-12107/MediaAccessibility.framework/Headers/MAImageCaptioning.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h	2019-06-01 13:41:45.000000000 -0700
 @@ -0,0 +1,55 @@
 +/*!
@@ -270,8 +270,8 @@ diff -ruN /tmp/56682-11169/MediaAccessibility.framework/Headers/MAImageCaptionin
 +CF_ASSUME_NONNULL_END
 +
 +#endif /* MediaAccessibility_MAImageCaptioning_h */
-diff -ruN /tmp/56682-11169/MediaAccessibility.framework/Headers/MediaAccessibility.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h
---- /tmp/56682-11169/MediaAccessibility.framework/Headers/MediaAccessibility.h	2019-06-05 16:01:41.000000000 -0700
+diff -ruN /tmp/68177-12107/MediaAccessibility.framework/Headers/MediaAccessibility.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h
+--- /tmp/68177-12107/MediaAccessibility.framework/Headers/MediaAccessibility.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h	2019-06-01 13:41:44.000000000 -0700
 @@ -7,5 +7,6 @@
  #include <MediaAccessibility/MADefinitions.h>

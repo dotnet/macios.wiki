@@ -1,8 +1,8 @@
 #Carbon.framework
 
 ``` diff
-diff -ruN /tmp/59329-18111/Carbon.framework/Headers/Carbon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Headers/Carbon.h
---- /tmp/59329-18111/Carbon.framework/Headers/Carbon.h	2019-06-05 16:02:09.000000000 -0700
+diff -ruN /tmp/70810-24984/Carbon.framework/Headers/Carbon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Headers/Carbon.h
+--- /tmp/70810-24984/Carbon.framework/Headers/Carbon.h	2019-06-05 16:45:25.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Headers/Carbon.h	2019-05-28 17:40:34.000000000 -0700
 @@ -5,7 +5,7 @@
   
@@ -67,8 +67,8 @@ diff -ruN /tmp/59329-18111/Carbon.framework/Headers/Carbon.h /Applications/Xcode
 -
  #endif /* __CARBON__ */
 -
-diff -ruN /tmp/59329-18111/Carbon.framework/Headers/Carbon.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Headers/Carbon.r
---- /tmp/59329-18111/Carbon.framework/Headers/Carbon.r	2019-03-07 20:25:38.000000000 -0800
+diff -ruN /tmp/70810-24984/Carbon.framework/Headers/Carbon.r /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Headers/Carbon.r
+--- /tmp/70810-24984/Carbon.framework/Headers/Carbon.r	2019-03-07 20:25:38.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Carbon.framework/Headers/Carbon.r	2019-05-28 17:40:25.000000000 -0700
 @@ -5,7 +5,7 @@
   

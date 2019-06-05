@@ -1,8 +1,8 @@
 #MetricKit.framework
 
 ``` diff
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXAppLaunchMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppLaunchMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXAppLaunchMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXAppLaunchMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppLaunchMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXAppLaunchMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppLaunchMetric.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,39 @@
 +//
@@ -44,8 +44,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXAppLaunchMetric.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXAppResponsivenessMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppResponsivenessMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXAppResponsivenessMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXAppResponsivenessMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppResponsivenessMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXAppResponsivenessMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppResponsivenessMetric.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -82,8 +82,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXAppResponsivenessMetric.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXAppRunTimeMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppRunTimeMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXAppRunTimeMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXAppRunTimeMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppRunTimeMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXAppRunTimeMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAppRunTimeMetric.h	2019-06-01 13:42:31.000000000 -0700
 @@ -0,0 +1,54 @@
 +//
@@ -140,8 +140,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXAppRunTimeMetric.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXAverage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAverage.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXAverage.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXAverage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAverage.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXAverage.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXAverage.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,45 @@
 +//
@@ -189,8 +189,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXAverage.h /Applications/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXCPUMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXCPUMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXCPUMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXCPUMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXCPUMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXCPUMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXCPUMetric.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
@@ -224,8 +224,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXCPUMetric.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXCellularConditionMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXCellularConditionMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXCellularConditionMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXCellularConditionMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXCellularConditionMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXCellularConditionMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXCellularConditionMetric.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -262,8 +262,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXCellularConditionMetric.
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXDiskIOMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXDiskIOMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXDiskIOMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXDiskIOMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXDiskIOMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXDiskIOMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXDiskIOMetric.h	2019-06-01 13:42:31.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
@@ -297,8 +297,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXDiskIOMetric.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXDisplayMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXDisplayMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXDisplayMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXDisplayMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXDisplayMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXDisplayMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXDisplayMetric.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
@@ -335,8 +335,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXDisplayMetric.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXGPUMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXGPUMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXGPUMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXGPUMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXGPUMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXGPUMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXGPUMetric.h	2019-06-01 13:42:31.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
@@ -370,8 +370,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXGPUMetric.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXHistogram.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXHistogram.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXHistogram.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXHistogram.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXHistogram.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXHistogram.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXHistogram.h	2019-06-01 13:42:31.000000000 -0700
 @@ -0,0 +1,64 @@
 +//
@@ -438,8 +438,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXHistogram.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXLocationActivityMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXLocationActivityMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXLocationActivityMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXLocationActivityMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXLocationActivityMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXLocationActivityMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXLocationActivityMetric.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,66 @@
 +//
@@ -508,8 +508,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXLocationActivityMetric.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMemoryMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMemoryMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXMemoryMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXMemoryMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMemoryMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXMemoryMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMemoryMetric.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,39 @@
 +//
@@ -551,8 +551,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMemoryMetric.h /Applicat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMetaData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetaData.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXMetaData.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXMetaData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetaData.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXMetaData.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetaData.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,60 @@
 +//
@@ -615,8 +615,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMetaData.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetric.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,37 @@
 +//
@@ -656,8 +656,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMetric.h /Applications/X
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMetricManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetricManager.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXMetricManager.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXMetricManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetricManager.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXMetricManager.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetricManager.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,93 @@
 +//
@@ -753,8 +753,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMetricManager.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMetricPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetricPayload.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXMetricPayload.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXMetricPayload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetricPayload.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXMetricPayload.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXMetricPayload.h	2019-06-01 22:39:54.000000000 -0700
 @@ -0,0 +1,160 @@
 +//
@@ -917,8 +917,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXMetricPayload.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXNetworkTransferMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXNetworkTransferMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXNetworkTransferMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXNetworkTransferMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXNetworkTransferMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXNetworkTransferMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXNetworkTransferMetric.h	2019-06-01 13:42:31.000000000 -0700
 @@ -0,0 +1,54 @@
 +//
@@ -975,8 +975,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXNetworkTransferMetric.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXSignpost.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpost.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXSignpost.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXSignpost.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpost.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXSignpost.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpost.h	2019-06-01 22:39:54.000000000 -0700
 @@ -0,0 +1,122 @@
 +//
@@ -1101,8 +1101,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXSignpost.h /Applications
 +#endif
 +
 +#endif //MXSignpost_h
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXSignpostMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpostMetric.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXSignpostMetric.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXSignpostMetric.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpostMetric.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXSignpostMetric.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpostMetric.h	2019-06-01 13:42:31.000000000 -0700
 @@ -0,0 +1,92 @@
 +//
@@ -1197,8 +1197,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXSignpostMetric.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXSignpost_Private.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpost_Private.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXSignpost_Private.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXSignpost_Private.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpost_Private.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXSignpost_Private.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXSignpost_Private.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
@@ -1242,8 +1242,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXSignpost_Private.h /Appl
 +#endif
 +
 +#endif /* MXSignpost_Private_h */
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXUnit.h
---- /tmp/56682-11169MetricKit.framework/Headers/MXUnit.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MXUnit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXUnit.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MXUnit.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MXUnit.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,36 @@
 +//
@@ -1282,8 +1282,8 @@ diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MXUnit.h /Applications/Xco
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/56682-11169MetricKit.framework/Headers/MetricKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MetricKit.h
---- /tmp/56682-11169MetricKit.framework/Headers/MetricKit.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/68177-12107MetricKit.framework/Headers/MetricKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MetricKit.h
+--- /tmp/68177-12107MetricKit.framework/Headers/MetricKit.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MetricKit.framework/Headers/MetricKit.h	2019-06-01 13:42:30.000000000 -0700
 @@ -0,0 +1,27 @@
 +//

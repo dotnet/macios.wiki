@@ -1,8 +1,8 @@
 #AVFoundation.framework
 
 ``` diff
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAnimation.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAnimation.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAnimation.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAnimation.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAnimation.h	2019-05-31 00:59:59.000000000 -0700
 @@ -0,0 +1,47 @@
 +/*
@@ -52,8 +52,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAnimation.h /Applicat
 +                    property of an AVPlayerLayer or AVCaptureVideoPreviewLayer instance.
 + */
 +AVF_EXPORT AVLayerVideoGravity const AVLayerVideoGravityResize API_AVAILABLE(macos(10.7), ios(4.0), tvos(9.0)) API_UNAVAILABLE(watchos);
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAsset.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAsset.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAsset.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAsset.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAsset.h	2019-05-22 22:13:00.000000000 -0700
 @@ -0,0 +1,815 @@
 +/*
@@ -871,8 +871,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAsset.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetCache.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetCache.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetCache.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetCache.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetCache.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetCache.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetCache.h	2019-05-31 00:59:57.000000000 -0700
 @@ -25,7 +25,7 @@
  		AVAssetCaches are vended by AVURLAsset's assetCache property.
@@ -883,8 +883,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetCache.h /Applica
  @interface AVAssetCache : NSObject
  
  /*
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetDownloadStorageManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetDownloadStorageManager.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetDownloadStorageManager.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetDownloadStorageManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetDownloadStorageManager.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetDownloadStorageManager.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetDownloadStorageManager.h	2019-06-01 22:38:23.000000000 -0700
 @@ -26,7 +26,7 @@
  	@group		AVAssetDownloadedAssetEvictionPriority string constants
@@ -927,8 +927,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetDownloadStorageM
  @interface AVMutableAssetDownloadStorageManagementPolicy : AVAssetDownloadStorageManagementPolicy
  
  /*
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetDownloadTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetDownloadTask.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetDownloadTask.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetDownloadTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetDownloadTask.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetDownloadTask.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetDownloadTask.h	2019-06-01 22:40:12.000000000 -0700
 @@ -0,0 +1,291 @@
 +/*
@@ -1222,8 +1222,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetDownloadTask.h /
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetExportSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetExportSession.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetExportSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetExportSession.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetExportSession.h	2019-06-01 13:40:19.000000000 -0700
 @@ -0,0 +1,371 @@
 +/*
@@ -1597,8 +1597,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetExportSession.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetImageGenerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetImageGenerator.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetImageGenerator.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetImageGenerator.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetImageGenerator.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetImageGenerator.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetImageGenerator.h	2019-06-01 22:40:13.000000000 -0700
 @@ -0,0 +1,191 @@
 +/*
@@ -1792,8 +1792,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetImageGenerator.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetReader.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetReader.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetReader.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetReader.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetReader.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetReader.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetReader.h	2019-05-22 22:12:58.000000000 -0700
 @@ -0,0 +1,210 @@
 +/*
@@ -2006,8 +2006,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetReader.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetReaderOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetReaderOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetReaderOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetReaderOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetReaderOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetReaderOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetReaderOutput.h	2019-06-01 22:38:23.000000000 -0700
 @@ -0,0 +1,611 @@
 +/*
@@ -2621,8 +2621,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetReaderOutput.h /
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetResourceLoader.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetResourceLoader.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetResourceLoader.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetResourceLoader.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetResourceLoader.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetResourceLoader.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetResourceLoader.h	2019-05-22 22:12:59.000000000 -0700
 @@ -0,0 +1,470 @@
 +/*
@@ -3095,8 +3095,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetResourceLoader.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrack.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrack.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetTrack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrack.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetTrack.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrack.h	2019-05-31 00:59:59.000000000 -0700
 @@ -0,0 +1,386 @@
 +/*
@@ -3485,8 +3485,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrack.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrackGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrackGroup.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrackGroup.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetTrackGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrackGroup.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetTrackGroup.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrackGroup.h	2019-05-31 00:59:57.000000000 -0700
 @@ -0,0 +1,50 @@
 +/*
@@ -3539,8 +3539,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrackGroup.h /Ap
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrackSegment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrackSegment.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrackSegment.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetTrackSegment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrackSegment.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetTrackSegment.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetTrackSegment.h	2019-05-31 01:00:00.000000000 -0700
 @@ -0,0 +1,39 @@
 +/*
@@ -3582,8 +3582,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetTrackSegment.h /
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetWriter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetWriter.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetWriter.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetWriter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetWriter.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetWriter.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetWriter.h	2019-05-31 00:59:59.000000000 -0700
 @@ -0,0 +1,522 @@
 +/*
@@ -4108,8 +4108,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetWriter.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetWriterInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetWriterInput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetWriterInput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetWriterInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetWriterInput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAssetWriterInput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetWriterInput.h	2019-05-31 00:59:56.000000000 -0700
 @@ -0,0 +1,861 @@
 +/*
@@ -4973,8 +4973,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAssetWriterInput.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAsynchronousKeyValueLoading.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAsynchronousKeyValueLoading.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAsynchronousKeyValueLoading.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAsynchronousKeyValueLoading.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAsynchronousKeyValueLoading.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAsynchronousKeyValueLoading.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAsynchronousKeyValueLoading.h	2019-06-01 13:40:19.000000000 -0700
 @@ -0,0 +1,70 @@
 +/*
@@ -5047,8 +5047,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAsynchronousKeyValueL
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAudioMix.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAudioMix.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAudioMix.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAudioMix.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAudioMix.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAudioMix.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAudioMix.h	2019-06-01 22:38:24.000000000 -0700
 @@ -0,0 +1,210 @@
 +/*
@@ -5261,8 +5261,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAudioMix.h /Applicati
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAudioProcessingSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAudioProcessingSettings.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVAudioProcessingSettings.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVAudioProcessingSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAudioProcessingSettings.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVAudioProcessingSettings.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAudioProcessingSettings.h	2019-05-31 01:00:00.000000000 -0700
 @@ -0,0 +1,49 @@
 +/*
@@ -5314,8 +5314,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVAudioProcessingSettin
 +AVF_EXPORT AVAudioTimePitchAlgorithm const AVAudioTimePitchAlgorithmTimeDomain API_AVAILABLE(macos(10.9), ios(7.0), tvos(9.0), watchos(1.0));
 +AVF_EXPORT AVAudioTimePitchAlgorithm const AVAudioTimePitchAlgorithmSpectral API_AVAILABLE(macos(10.9), ios(7.0), tvos(9.0), watchos(1.0));
 +AVF_EXPORT AVAudioTimePitchAlgorithm const AVAudioTimePitchAlgorithmVarispeed API_AVAILABLE(macos(10.9), ios(7.0), tvos(9.0), watchos(1.0));
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCameraCalibrationData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCameraCalibrationData.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCameraCalibrationData.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCameraCalibrationData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCameraCalibrationData.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCameraCalibrationData.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCameraCalibrationData.h	2019-06-01 13:40:23.000000000 -0700
 @@ -23,7 +23,7 @@
   @discussion
@@ -5344,8 +5344,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCameraCalibrationData
   
   @discussion
      Due to geometric distortions in the image, the center of the distortion may not be equal to the optical center (principal point) of the lens. When making an image rectilinear, the distortion center should be used rather than the optical center of the image. For more information, see the reference implementation below.
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureAudioDataOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureAudioDataOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureAudioDataOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureAudioDataOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureAudioDataOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureAudioDataOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureAudioDataOutput.h	2019-06-01 22:40:14.000000000 -0700
 @@ -0,0 +1,143 @@
 +/*
@@ -5491,8 +5491,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureAudioDataOutpu
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureAudioPreviewOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureAudioPreviewOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureAudioPreviewOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureAudioPreviewOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureAudioPreviewOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureAudioPreviewOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureAudioPreviewOutput.h	2019-05-31 00:59:59.000000000 -0700
 @@ -0,0 +1,58 @@
 +/*
@@ -5553,8 +5553,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureAudioPreviewOu
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureDataOutputSynchronizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDataOutputSynchronizer.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureDataOutputSynchronizer.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureDataOutputSynchronizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDataOutputSynchronizer.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureDataOutputSynchronizer.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDataOutputSynchronizer.h	2019-06-01 22:40:14.000000000 -0700
 @@ -27,7 +27,7 @@
  
@@ -5565,8 +5565,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureDataOutputSync
   */
  API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(macos) __WATCHOS_PROHIBITED __TVOS_PROHIBITED
  @interface AVCaptureDataOutputSynchronizer : NSObject
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureDevice.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureDevice.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h	2019-06-01 22:41:24.000000000 -0700
 @@ -0,0 +1,2246 @@
 +/*
@@ -7815,8 +7815,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureDevice.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureFileOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureFileOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureFileOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureFileOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureFileOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureFileOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureFileOutput.h	2019-06-01 13:40:19.000000000 -0700
 @@ -0,0 +1,585 @@
 +/*
@@ -8404,8 +8404,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureFileOutput.h /
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureInput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureInput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureInput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureInput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureInput.h	2019-06-01 22:41:26.000000000 -0700
 @@ -0,0 +1,469 @@
 +/*
@@ -8877,8 +8877,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureInput.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureMetadataOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureMetadataOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureMetadataOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureMetadataOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureMetadataOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureMetadataOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureMetadataOutput.h	2019-05-22 22:13:00.000000000 -0700
 @@ -0,0 +1,143 @@
 +/*
@@ -9024,8 +9024,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureMetadataOutput
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureOutput.h	2019-05-31 00:59:57.000000000 -0700
 @@ -0,0 +1,18 @@
 +/*
@@ -9046,8 +9046,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureOutput.h /Appl
 +#import <AVFoundation/AVCapturePhotoOutput.h>
 +#import <AVFoundation/AVCaptureStillImageOutput.h>
 +#import <AVFoundation/AVCaptureVideoDataOutput.h>
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureOutputBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureOutputBase.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureOutputBase.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureOutputBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureOutputBase.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureOutputBase.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureOutputBase.h	2019-06-01 22:40:14.000000000 -0700
 @@ -81,7 +81,7 @@
   
@@ -9084,8 +9084,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureOutputBase.h /
 +} API_AVAILABLE(macos(10.15), ios(11.0)) __WATCHOS_PROHIBITED __TVOS_PROHIBITED;
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCapturePhotoOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCapturePhotoOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCapturePhotoOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCapturePhotoOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCapturePhotoOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCapturePhotoOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCapturePhotoOutput.h	2019-05-31 01:00:46.000000000 -0700
 @@ -0,0 +1,1791 @@
 +/*
@@ -10879,8 +10879,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCapturePhotoOutput.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSession.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSession.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSession.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureSession.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSession.h	2019-06-01 22:41:26.000000000 -0700
 @@ -0,0 +1,985 @@
 +/*
@@ -11868,8 +11868,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSession.h /App
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSessionPreset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSessionPreset.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSessionPreset.h	2019-06-05 16:03:16.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureSessionPreset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSessionPreset.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureSessionPreset.h	2019-06-05 16:46:20.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSessionPreset.h	2019-06-01 22:40:11.000000000 -0700
 @@ -117,7 +117,7 @@
   @discussion
@@ -11889,8 +11889,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSessionPreset.
  
  /*!
   @constant AVCaptureSessionPresetiFrame960x540
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureStillImageOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureStillImageOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureStillImageOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureStillImageOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureStillImageOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureStillImageOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureStillImageOutput.h	2019-06-01 22:41:24.000000000 -0700
 @@ -0,0 +1,332 @@
 +/*
@@ -12225,8 +12225,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureStillImageOutp
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSystemPressure.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSystemPressure.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSystemPressure.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureSystemPressure.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSystemPressure.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureSystemPressure.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureSystemPressure.h	2019-06-01 22:40:11.000000000 -0700
 @@ -17,37 +17,37 @@
   @discussion
@@ -12290,8 +12290,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureSystemPressure
  @interface AVCaptureSystemPressureState : NSObject
  {
  @private
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureVideoDataOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureVideoDataOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureVideoDataOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureVideoDataOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureVideoDataOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureVideoDataOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureVideoDataOutput.h	2019-05-31 01:00:46.000000000 -0700
 @@ -0,0 +1,264 @@
 +/*
@@ -12558,8 +12558,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureVideoDataOutpu
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureVideoPreviewLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureVideoPreviewLayer.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureVideoPreviewLayer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureVideoPreviewLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureVideoPreviewLayer.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCaptureVideoPreviewLayer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureVideoPreviewLayer.h	2019-06-01 13:44:18.000000000 -0700
 @@ -0,0 +1,265 @@
 +/*
@@ -12827,8 +12827,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCaptureVideoPreviewLa
 +NS_ASSUME_NONNULL_END
 +
 +#endif  // __has_include(<QuartzCore/QuartzCore.h>)
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVComposition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVComposition.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVComposition.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVComposition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVComposition.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVComposition.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVComposition.h	2019-06-01 13:40:22.000000000 -0700
 @@ -0,0 +1,310 @@
 +/*
@@ -13141,8 +13141,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVComposition.h /Applic
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCompositionTrack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCompositionTrack.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCompositionTrack.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCompositionTrack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCompositionTrack.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCompositionTrack.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCompositionTrack.h	2019-05-22 22:12:58.000000000 -0700
 @@ -0,0 +1,268 @@
 +/*
@@ -13413,8 +13413,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCompositionTrack.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCompositionTrackSegment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCompositionTrackSegment.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVCompositionTrackSegment.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVCompositionTrackSegment.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCompositionTrackSegment.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVCompositionTrackSegment.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCompositionTrackSegment.h	2019-06-01 13:40:23.000000000 -0700
 @@ -0,0 +1,101 @@
 +/*
@@ -13518,8 +13518,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVCompositionTrackSegme
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVContentKeySession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVContentKeySession.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVContentKeySession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVContentKeySession.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h	2019-06-01 22:40:09.000000000 -0700
 @@ -32,21 +32,27 @@
   @group         AVContentKeySystem string constants
@@ -13751,8 +13751,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVContentKeySession.h /
  @protocol AVContentKeyRecipient
  
  @required
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVDepthData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVDepthData.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVDepthData.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVDepthData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVDepthData.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVDepthData.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVDepthData.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,234 +0,0 @@
 -/*
@@ -13989,8 +13989,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVDepthData.h /Applicat
 -@end
 -
 -NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVError.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVError.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVError.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVError.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVError.h	2019-05-31 00:58:22.000000000 -0700
 @@ -0,0 +1,113 @@
 +/*
@@ -14106,8 +14106,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVError.h /Applications
 +	AVErrorSessionHardwareCostOverage API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(macos, tvos, watchos) = -11872,
 +	AVErrorUnsupportedDeviceActiveFormat API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(macos, tvos, watchos) = -11873,
 +};
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVFoundation.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.apinotes
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVFoundation.apinotes	2019-03-13 17:41:56.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVFoundation.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.apinotes
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVFoundation.apinotes	2019-03-13 17:41:56.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.apinotes	2019-05-19 21:26:02.000000000 -0700
 @@ -127,6 +127,11 @@
    - Name: supportedColorSpaces
@@ -14173,8 +14173,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVFoundation.apinotes /
  SwiftVersions:
  - Version: 3
    Classes:
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVFoundation.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVFoundation.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.h	2019-05-31 00:59:56.000000000 -0700
 @@ -10,15 +10,7 @@
  */
@@ -14224,8 +14224,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVFoundation.h /Applica
  #if TARGET_OS_TV
  #import <AVFoundation/AVDisplayCriteria.h>
  #endif
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaFormat.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMediaFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMediaFormat.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h	2019-05-22 22:12:58.000000000 -0700
 @@ -0,0 +1,508 @@
 +/*
@@ -14736,8 +14736,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaFormat.h /Applic
 +AVF_EXPORT NSString * const AVStreamingKeyDeliveryPersistentContentKeyType API_AVAILABLE(macos(10.11), ios(9.0), tvos(9.0), watchos(2.0));
 +
 +
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaSelection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaSelection.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaSelection.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMediaSelection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaSelection.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMediaSelection.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaSelection.h	2019-05-31 00:59:57.000000000 -0700
 @@ -0,0 +1,73 @@
 +/*
@@ -14813,8 +14813,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaSelection.h /App
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaSelectionGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaSelectionGroup.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaSelectionGroup.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMediaSelectionGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaSelectionGroup.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMediaSelectionGroup.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaSelectionGroup.h	2019-05-31 00:59:57.000000000 -0700
 @@ -0,0 +1,285 @@
 +/*
@@ -15102,8 +15102,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMediaSelectionGroup.h
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataFormat.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataFormat.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMetadataFormat.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataFormat.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMetadataFormat.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataFormat.h	2019-05-31 00:59:59.000000000 -0700
 @@ -0,0 +1,362 @@
 +/*
@@ -15468,8 +15468,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataFormat.h /App
 + */
 +AVF_EXPORT AVMetadataExtraAttributeKey const AVMetadataExtraAttributeInfoKey                 API_AVAILABLE(macos(10.11), ios(9.0), tvos(9.0), watchos(2.0));
 +
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataIdentifiers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataIdentifiers.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataIdentifiers.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMetadataIdentifiers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataIdentifiers.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMetadataIdentifiers.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataIdentifiers.h	2019-06-01 22:40:13.000000000 -0700
 @@ -0,0 +1,293 @@
 +/*
@@ -15765,8 +15765,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataIdentifiers.h
 +AVF_EXPORT AVMetadataIdentifier const AVMetadataIdentifierIcyMetadataStreamTitle                           API_AVAILABLE(macos(10.10), ios(8.0), tvos(9.0), watchos(1.0));
 +AVF_EXPORT AVMetadataIdentifier const AVMetadataIdentifierIcyMetadataStreamURL                             API_AVAILABLE(macos(10.10), ios(8.0), tvos(9.0), watchos(1.0));
 +
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataItem.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataItem.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMetadataItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataItem.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMetadataItem.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataItem.h	2019-05-31 00:59:56.000000000 -0700
 @@ -0,0 +1,337 @@
 +/*
@@ -16106,8 +16106,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataItem.h /Appli
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataObject.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataObject.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMetadataObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataObject.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMetadataObject.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMetadataObject.h	2019-05-31 00:58:22.000000000 -0700
 @@ -0,0 +1,361 @@
 +/*
@@ -16471,8 +16471,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMetadataObject.h /App
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMovie.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMovie.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMovie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMovie.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMovie.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMovie.h	2019-05-22 22:12:59.000000000 -0700
 @@ -0,0 +1,752 @@
 +/*
@@ -17227,8 +17227,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMovie.h /Applications
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMovieTrack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMovieTrack.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVMovieTrack.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVMovieTrack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMovieTrack.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVMovieTrack.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMovieTrack.h	2019-06-01 13:42:50.000000000 -0700
 @@ -0,0 +1,457 @@
 +/*
@@ -17688,8 +17688,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVMovieTrack.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVOutputSettingsAssistant.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVOutputSettingsAssistant.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVOutputSettingsAssistant.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVOutputSettingsAssistant.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVOutputSettingsAssistant.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVOutputSettingsAssistant.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVOutputSettingsAssistant.h	2019-05-22 22:12:58.000000000 -0700
 @@ -0,0 +1,166 @@
 +/*
@@ -17858,8 +17858,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVOutputSettingsAssista
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayer.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayer.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayer.h	2019-06-01 13:42:51.000000000 -0700
 @@ -0,0 +1,865 @@
 +/*
@@ -18727,8 +18727,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayer.h /Application
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItem.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItem.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItem.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerItem.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItem.h	2019-06-01 13:42:50.000000000 -0700
 @@ -0,0 +1,1193 @@
 +/*
@@ -19924,8 +19924,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItem.h /Applica
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemMediaDataCollector.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemMediaDataCollector.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemMediaDataCollector.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerItemMediaDataCollector.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemMediaDataCollector.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerItemMediaDataCollector.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemMediaDataCollector.h	2019-06-01 22:38:25.000000000 -0700
 @@ -0,0 +1,115 @@
 +/*
@@ -20043,8 +20043,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemMediaDataCo
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemOutput.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemOutput.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerItemOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemOutput.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerItemOutput.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemOutput.h	2019-06-01 13:42:50.000000000 -0700
 @@ -0,0 +1,540 @@
 +/*
@@ -20587,8 +20587,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemOutput.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemTrack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemTrack.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemTrack.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerItemTrack.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemTrack.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerItemTrack.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerItemTrack.h	2019-05-31 00:59:58.000000000 -0700
 @@ -0,0 +1,82 @@
 +/*
@@ -20673,8 +20673,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerItemTrack.h /Ap
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerLayer.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerLayer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerLayer.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerLayer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerLayer.h	2019-06-01 13:42:50.000000000 -0700
 @@ -0,0 +1,104 @@
 +/*
@@ -20781,8 +20781,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerLayer.h /Applic
 +NS_ASSUME_NONNULL_END
 +
 +#endif  // __has_include(<QuartzCore/CoreAnimation.h>)
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerLooper.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerLooper.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerLooper.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerLooper.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerLooper.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerLooper.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerLooper.h	2019-06-01 13:40:23.000000000 -0700
 @@ -0,0 +1,177 @@
 +/*
@@ -20962,8 +20962,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerLooper.h /Appli
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerMediaSelectionCriteria.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerMediaSelectionCriteria.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerMediaSelectionCriteria.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerMediaSelectionCriteria.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerMediaSelectionCriteria.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPlayerMediaSelectionCriteria.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPlayerMediaSelectionCriteria.h	2019-06-01 13:42:50.000000000 -0700
 @@ -0,0 +1,75 @@
 +/*
@@ -21041,8 +21041,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPlayerMediaSelectionC
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPortraitEffectsMatte.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPortraitEffectsMatte.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVPortraitEffectsMatte.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVPortraitEffectsMatte.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPortraitEffectsMatte.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVPortraitEffectsMatte.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVPortraitEffectsMatte.h	2019-06-01 13:40:21.000000000 -0700
 @@ -70,7 +70,7 @@
      Returns an AVPortraitEffectsMatte instance wrapping the replacement pixel buffer.
@@ -21053,8 +21053,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVPortraitEffectsMatte.
   @param outError
      On return, if the AVPortraitEffectsMatte cannot be created, points to an NSError describing the problem.
   @result
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVQueuedSampleBufferRendering.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVQueuedSampleBufferRendering.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVQueuedSampleBufferRendering.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVQueuedSampleBufferRendering.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVQueuedSampleBufferRendering.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVQueuedSampleBufferRendering.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVQueuedSampleBufferRendering.h	2019-05-31 01:00:00.000000000 -0700
 @@ -3,7 +3,7 @@
  
@@ -21089,8 +21089,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVQueuedSampleBufferRen
  @protocol AVQueuedSampleBufferRendering <NSObject>
  
  /*!
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferAudioRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferAudioRenderer.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferAudioRenderer.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVSampleBufferAudioRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferAudioRenderer.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVSampleBufferAudioRenderer.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferAudioRenderer.h	2019-06-01 22:38:23.000000000 -0700
 @@ -20,7 +20,7 @@
  	@discussion
@@ -21119,8 +21119,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferAudioRend
  
  @end
  
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferDisplayLayer.h	2019-06-01 13:40:22.000000000 -0700
 @@ -0,0 +1,210 @@
 +/*
@@ -21333,8 +21333,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferDisplayLa
 +NS_ASSUME_NONNULL_END
 +
 +#endif  // __has_include(<QuartzCore/CoreAnimation.h>)
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferRenderSynchronizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferRenderSynchronizer.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferRenderSynchronizer.h	2019-06-05 16:03:17.000000000 -0700
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVSampleBufferRenderSynchronizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferRenderSynchronizer.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVSampleBufferRenderSynchronizer.h	2019-06-05 16:46:21.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSampleBufferRenderSynchronizer.h	2019-06-01 22:38:23.000000000 -0700
 @@ -20,7 +20,7 @@
    @class		AVSampleBufferRenderSynchronizer
@@ -21363,8 +21363,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSampleBufferRenderSyn
  
  /*!
  	@method			setRate:time:
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSemanticSegmentationMatte.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSemanticSegmentationMatte.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVSemanticSegmentationMatte.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVSemanticSegmentationMatte.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSemanticSegmentationMatte.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVSemanticSegmentationMatte.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSemanticSegmentationMatte.h	2019-06-01 22:38:23.000000000 -0700
 @@ -0,0 +1,154 @@
 +/*
@@ -21521,8 +21521,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSemanticSegmentationM
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSynchronizedLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSynchronizedLayer.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVSynchronizedLayer.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVSynchronizedLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSynchronizedLayer.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVSynchronizedLayer.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVSynchronizedLayer.h	2019-05-31 00:59:57.000000000 -0700
 @@ -0,0 +1,75 @@
 +/*
@@ -21600,8 +21600,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVSynchronizedLayer.h /
 +NS_ASSUME_NONNULL_END
 +
 +#endif  // __has_include(<QuartzCore/CoreAnimation.h>)
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVTextStyleRule.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTextStyleRule.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVTextStyleRule.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVTextStyleRule.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTextStyleRule.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVTextStyleRule.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTextStyleRule.h	2019-06-01 22:38:23.000000000 -0700
 @@ -0,0 +1,106 @@
 +/*
@@ -21710,8 +21710,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVTextStyleRule.h /Appl
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTime.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVTime.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVTime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTime.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVTime.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTime.h	2019-05-31 00:59:56.000000000 -0700
 @@ -0,0 +1,53 @@
 +/*
@@ -21767,8 +21767,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVTime.h /Applications/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVTimedMetadataGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTimedMetadataGroup.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVTimedMetadataGroup.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVTimedMetadataGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTimedMetadataGroup.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVTimedMetadataGroup.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVTimedMetadataGroup.h	2019-06-01 13:42:48.000000000 -0700
 @@ -0,0 +1,183 @@
 +/*
@@ -21954,8 +21954,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVTimedMetadataGroup.h 
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVUtilities.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVUtilities.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVUtilities.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVUtilities.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVUtilities.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVUtilities.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVUtilities.h	2019-05-31 01:00:00.000000000 -0700
 @@ -0,0 +1,25 @@
 +/*
@@ -21983,8 +21983,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVUtilities.h /Applicat
 + */
 +
 +AVF_EXPORT CGRect AVMakeRectWithAspectRatioInsideRect(CGSize aspectRatio, CGRect boundingRect) API_AVAILABLE(macos(10.7), ios(4.0), tvos(9.0)) API_UNAVAILABLE(watchos);
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVVideoCompositing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoCompositing.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVVideoCompositing.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVVideoCompositing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoCompositing.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVVideoCompositing.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoCompositing.h	2019-06-01 22:38:22.000000000 -0700
 @@ -0,0 +1,346 @@
 +/*
@@ -22333,8 +22333,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVVideoCompositing.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVVideoComposition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoComposition.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVVideoComposition.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVVideoComposition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoComposition.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVVideoComposition.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoComposition.h	2019-06-01 13:42:50.000000000 -0700
 @@ -0,0 +1,817 @@
 +/*
@@ -23154,8 +23154,8 @@ diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVVideoComposition.h /A
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/66002-6304/AVFoundation.framework/Headers/AVVideoSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoSettings.h
---- /tmp/66002-6304/AVFoundation.framework/Headers/AVVideoSettings.h	1969-12-31 16:00:00.000000000 -0800
+diff -ruN /tmp/77478-20930/AVFoundation.framework/Headers/AVVideoSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoSettings.h
+--- /tmp/77478-20930/AVFoundation.framework/Headers/AVVideoSettings.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoSettings.h	2019-06-01 13:42:49.000000000 -0700
 @@ -0,0 +1,294 @@
 +/*
