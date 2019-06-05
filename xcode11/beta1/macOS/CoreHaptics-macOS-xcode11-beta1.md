@@ -1,9 +1,9 @@
 #CoreHaptics.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticDeviceCapability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticDeviceCapability.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticDeviceCapability.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticDeviceCapability.h	2019-05-18 20:29:19.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticDeviceCapability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticDeviceCapability.h
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticDeviceCapability.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticDeviceCapability.h	2019-05-18 17:29:19.000000000 -0700
 @@ -0,0 +1,93 @@
 +/*==================================================================================================
 + File:       CHHapticDeviceCapability.h
@@ -98,9 +98,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEngine.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEngine.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEngine.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEngine.h	2019-05-18 20:29:19.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticEngine.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEngine.h
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticEngine.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEngine.h	2019-05-18 17:29:19.000000000 -0700
 @@ -0,0 +1,308 @@
 +/*==================================================================================================
 + File:       CHHapticEngine.h
@@ -410,9 +410,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticErrors.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticErrors.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticErrors.h	2019-05-18 20:29:19.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticErrors.h
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticErrors.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticErrors.h	2019-05-18 17:29:19.000000000 -0700
 @@ -0,0 +1,111 @@
 +/*==================================================================================================
 + File:       CHHapticErrors.h
@@ -525,9 +525,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +	CHHapticErrorCodeUnknownError				= -4898,
 +	CHHapticErrorCodeMemoryError				= -4899
 +} API_AVAILABLE(ios(13.0), macos(10.15));
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEvent.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEvent.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEvent.h	2019-05-18 20:29:19.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEvent.h
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticEvent.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticEvent.h	2019-05-18 17:29:19.000000000 -0700
 @@ -0,0 +1,175 @@
 +/*==================================================================================================
 + File:       CHHapticEvent.h
@@ -704,9 +704,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticParameter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticParameter.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticParameter.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticParameter.h	2019-05-18 20:29:19.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticParameter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticParameter.h
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticParameter.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticParameter.h	2019-05-18 17:29:19.000000000 -0700
 @@ -0,0 +1,314 @@
 +/*==================================================================================================
 + File:       CHHapticParameter.h
@@ -1022,9 +1022,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +@end
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPattern.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPattern.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPattern.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPattern.h	2019-05-18 20:29:19.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticPattern.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPattern.h
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticPattern.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPattern.h	2019-05-18 17:29:19.000000000 -0700
 @@ -0,0 +1,177 @@
 +/*==================================================================================================
 + File:       CHHapticPattern.h
@@ -1203,9 +1203,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPatternPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPatternPlayer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPatternPlayer.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPatternPlayer.h	2019-05-18 20:29:19.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticPatternPlayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPatternPlayer.h
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CHHapticPatternPlayer.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticPatternPlayer.h	2019-05-18 17:29:19.000000000 -0700
 @@ -0,0 +1,171 @@
 +/*==================================================================================================
 + File:       CHHapticPatternPlayer.h
@@ -1378,9 +1378,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.apinotes
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.apinotes	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.apinotes	2019-05-18 20:27:54.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CoreHaptics.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.apinotes
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CoreHaptics.apinotes	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.apinotes	2019-05-18 17:27:54.000000000 -0700
 @@ -0,0 +1,18 @@
 +---
 +Name: CoreHaptics
@@ -1400,9 +1400,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +          MethodKind: Instance
 +          SwiftName: "sendParameters(_:atTime:)"
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.h	2019-05-18 20:29:19.000000000 -0400
+diff -ruN /tmp/59329-18111CoreHaptics.framework/Headers/CoreHaptics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.h
+--- /tmp/59329-18111CoreHaptics.framework/Headers/CoreHaptics.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.h	2019-05-18 17:29:19.000000000 -0700
 @@ -0,0 +1,21 @@
 +/*==================================================================================================
 + File:       CoreHaptics.h

@@ -1,9 +1,9 @@
 #AuthenticationServices.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorization.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorization.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,37 @@
 +//
 +//  ASAuthorization.h
@@ -42,9 +42,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,40 @@
 +//
 +//  ASAuthorizationAppleIDButton.h
@@ -86,9 +86,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDCredential.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,68 @@
 +//
 +//  ASAuthorizationAppleIDCredential.h
@@ -158,9 +158,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDProvider.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,47 @@
 +//
 +//  ASAuthorizationAppleIDProvider.h
@@ -209,9 +209,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDRequest.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,24 @@
 +//
 +//  ASAuthorizationAppleIDRequest.h
@@ -237,9 +237,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationController.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationController.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,74 @@
 +//
 +//  ASAuthorizationController.h
@@ -315,9 +315,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationCredential.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
 +//  ASAuthorizationCredential.h
@@ -337,9 +337,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h	2019-06-01 16:43:29.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationError.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationError.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
 +//  ASAuthorizationError.h
@@ -364,9 +364,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +} API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0), watchos(6.0));
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	2019-06-01 16:43:29.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationOpenIDRequest.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
 +//  ASAuthorizationOpenIDRequest.h
@@ -409,9 +409,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordProvider.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
 +//  ASAuthorizationPasswordProvider.h
@@ -434,9 +434,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	2019-06-01 16:43:29.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationPasswordRequest.h	2019-06-01 13:43:29.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
 +//  ASAuthorizationPasswordRequest.h
@@ -455,9 +455,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProvider.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,18 @@
 +//
 +//  ASAuthorizationProvider.h
@@ -477,9 +477,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	2019-06-01 16:44:19.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h	2019-06-01 13:44:19.000000000 -0700
 @@ -0,0 +1,98 @@
 +//
 +//  ASAuthorizationProviderExtensionAuthorizationRequest.h
@@ -579,9 +579,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationRequest.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
 +//  ASAuthorizationRequest.h
@@ -610,9 +610,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnCredential.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
 +//  ASAuthorizationSingleSignOnCredential.h
@@ -658,9 +658,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnProvider.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
 +//  ASAuthorizationSingleSignOnProvider.h
@@ -697,9 +697,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	2019-06-01 16:44:19.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationSingleSignOnRequest.h	2019-06-01 13:44:19.000000000 -0700
 @@ -0,0 +1,21 @@
 +//
 +//  ASAuthorizationSingleSignOnRequest.h
@@ -722,9 +722,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	2019-06-02 01:41:27.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStore.h	2019-06-01 22:41:27.000000000 -0700
 @@ -13,7 +13,7 @@
  @class ASCredentialIdentityStoreState;
  @class ASPasswordCredentialIdentity;
@@ -746,9 +746,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @interface ASCredentialIdentityStore : NSObject
  
  @property (class, nonatomic, readonly) ASCredentialIdentityStore *sharedStore;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	2019-06-01 16:44:19.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialIdentityStoreState.h	2019-06-01 13:44:19.000000000 -0700
 @@ -10,7 +10,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -758,9 +758,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @interface ASCredentialIdentityStoreState : NSObject
  
  /*! @abstract Get the enabled state of the credential identity store.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	2019-06-01 16:44:19.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h	2019-06-01 13:44:19.000000000 -0700
 @@ -12,7 +12,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -782,9 +782,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @interface ASCredentialProviderExtensionContext : NSExtensionContext
  
  /*! @abstract Complete the request by providing the user selected credential.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	2019-06-01 16:49:36.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderViewController.h	2019-06-01 13:49:36.000000000 -0700
 @@ -14,7 +14,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -794,9 +794,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @interface ASCredentialProviderViewController : UIViewController
  
  @property (nonatomic, readonly, strong) ASCredentialProviderExtensionContext *extensionContext;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	2019-06-01 16:44:19.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialServiceIdentifier.h	2019-06-01 13:44:19.000000000 -0700
 @@ -18,9 +18,9 @@
  typedef NS_ENUM(NSInteger, ASCredentialServiceIdentifierType) {
      ASCredentialServiceIdentifierTypeDomain,
@@ -809,9 +809,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @interface ASCredentialServiceIdentifier : NSObject <NSCopying, NSSecureCoding>
  
  /*! @abstract Initializes an ASCredentialServiceIdentifier object.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h	2019-06-01 16:43:29.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASFoundation.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASFoundation.h	2019-06-01 13:43:29.000000000 -0700
 @@ -10,3 +10,13 @@
  #else
  #define AS_EXTERN extern __attribute__((visibility ("default")))
@@ -826,9 +826,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +#import <AppKit/AppKit.h>
 +typedef NSWindow * ASPresentationAnchor;
 +#endif
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASPasswordCredential.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASPasswordCredential.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredential.h	2019-06-01 13:43:30.000000000 -0700
 @@ -6,12 +6,13 @@
  //
  
@@ -845,9 +845,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  /*! @abstract Initializes an ASPasswordCredential object.
   @param user the user.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	2019-06-01 16:44:19.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASPasswordCredentialIdentity.h	2019-06-01 13:44:19.000000000 -0700
 @@ -16,7 +16,7 @@
   An ASPasswordCredentialIdentity is used to describe an identity that can use a service upon successful password based authentication.
   Use this class to save entries into ASCredentialIdentityStore.
@@ -857,9 +857,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  @interface ASPasswordCredentialIdentity : NSObject <NSCopying, NSSecureCoding>
  
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	2019-03-14 11:40:46.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSession.h	2019-06-01 13:49:35.000000000 -0700
 @@ -10,7 +10,9 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -939,9 +939,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	2019-06-01 16:44:19.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionRequest.h	2019-06-01 13:44:19.000000000 -0700
 @@ -0,0 +1,36 @@
 +//
 +//  ASWebAuthenticationSessionRequest.h
@@ -979,9 +979,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionHandling.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,16 @@
 +//
 +//  ASWebAuthenticationSessionWebBrowserSessionHandling.h
@@ -999,9 +999,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +- (void)beginHandlingWebAuthenticationSessionRequest:(ASWebAuthenticationSessionRequest *)request;
 +- (void)cancelWebAuthenticationSessionRequest:(ASWebAuthenticationSessionRequest *)request;
 +@end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	2019-06-01 16:43:30.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASWebAuthenticationSessionWebBrowserSessionManager.h	2019-06-01 13:43:30.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
 +//  ASWebAuthenticationSessionWebBrowserSessionManager.h
@@ -1025,9 +1025,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h	2018-10-19 17:05:47.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h	2019-06-01 16:44:19.000000000 -0400
+diff -ruN /tmp/56682-11169/AuthenticationServices.framework/Headers/AuthenticationServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h
+--- /tmp/56682-11169/AuthenticationServices.framework/Headers/AuthenticationServices.h	2019-06-05 16:01:37.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/AuthenticationServices.h	2019-06-01 13:44:19.000000000 -0700
 @@ -5,12 +5,39 @@
  //  Copyright © 2018 Apple Inc. All rights reserved.
  //

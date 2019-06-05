@@ -1,9 +1,9 @@
 #MediaAccessibility.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h	2018-10-19 17:06:38.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h	2019-06-01 16:39:16.000000000 -0400
+diff -ruN /tmp/59329-18111/MediaAccessibility.framework/Headers/MACaptionAppearance.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h
+--- /tmp/59329-18111/MediaAccessibility.framework/Headers/MACaptionAppearance.h	2019-06-05 16:02:44.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h	2019-06-01 13:39:16.000000000 -0700
 @@ -36,12 +36,12 @@
   @constant kMACaptionAppearanceDomainDefault
      The system defaults which will not change during a user session. These settings should be used for comparison, not to render captions. For example, when rendering a glyph some caption render engines need to get the user-defined font and the system-defined font to determeine the final pixel size to render a glyph. Most render engines will never need to use this domain.
@@ -179,9 +179,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  #pragma mark Text Preferences
  /*——————————————————————————————————————————————————————————————————————————————————————*/
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h	2019-02-22 21:50:20.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h	2019-05-18 21:48:14.000000000 -0400
+diff -ruN /tmp/59329-18111/MediaAccessibility.framework/Headers/MADefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h
+--- /tmp/59329-18111/MediaAccessibility.framework/Headers/MADefinitions.h	2019-06-05 16:02:44.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MADefinitions.h	2019-05-18 18:48:14.000000000 -0700
 @@ -8,21 +8,21 @@
  
  
@@ -211,9 +211,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  #endif
  
  #define MA_EXPORT MA_EXTERN MA_VISIBLE
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h	2019-05-18 21:48:14.000000000 -0400
+diff -ruN /tmp/59329-18111/MediaAccessibility.framework/Headers/MAImageCaptioning.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h
+--- /tmp/59329-18111/MediaAccessibility.framework/Headers/MAImageCaptioning.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MAImageCaptioning.h	2019-05-18 18:48:14.000000000 -0700
 @@ -0,0 +1,55 @@
 +/*!
 + @header
@@ -270,9 +270,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +CF_ASSUME_NONNULL_END
 +
 +#endif /* MediaAccessibility_MAImageCaptioning_h */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h	2018-08-17 18:47:00.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h	2019-05-18 21:48:14.000000000 -0400
+diff -ruN /tmp/59329-18111/MediaAccessibility.framework/Headers/MediaAccessibility.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h
+--- /tmp/59329-18111/MediaAccessibility.framework/Headers/MediaAccessibility.h	2019-06-05 16:02:44.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MediaAccessibility.h	2019-05-18 18:48:14.000000000 -0700
 @@ -7,5 +7,6 @@
  #include <MediaAccessibility/MADefinitions.h>
  #include <MediaAccessibility/MACaptionAppearance.h>

@@ -1,9 +1,9 @@
 #WiFi.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h	2019-06-01 16:41:42.000000000 -0400
+diff -ruN /tmp/56682-11169WiFi.framework/Headers/WFConnectionMonitor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h
+--- /tmp/56682-11169WiFi.framework/Headers/WFConnectionMonitor.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionMonitor.h	2019-06-01 13:41:42.000000000 -0700
 @@ -0,0 +1,70 @@
 +/*!
 + *  @header WFConnectionMonitor.h
@@ -75,9 +75,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h	2019-06-01 16:41:42.000000000 -0400
+diff -ruN /tmp/56682-11169WiFi.framework/Headers/WFConnectionStatus.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h
+--- /tmp/56682-11169WiFi.framework/Headers/WFConnectionStatus.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WFConnectionStatus.h	2019-06-01 13:41:42.000000000 -0700
 @@ -0,0 +1,55 @@
 +/*!
 + *  @header WFConnectionStatus.h
@@ -134,9 +134,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h	2019-06-01 16:41:42.000000000 -0400
+diff -ruN /tmp/56682-11169WiFi.framework/Headers/WiFi.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h
+--- /tmp/56682-11169WiFi.framework/Headers/WiFi.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WiFi.framework/Headers/WiFi.h	2019-06-01 13:41:42.000000000 -0700
 @@ -0,0 +1,14 @@
 +/*!
 + *  @header WiFi.h

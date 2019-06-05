@@ -1,9 +1,9 @@
 #CoreText.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTDefines.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTDefines.h	2019-03-14 10:55:32.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTDefines.h	2019-05-31 03:59:27.000000000 -0400
+diff -ruN /tmp/66002-6304/CoreText.framework/Headers/CTDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTDefines.h
+--- /tmp/66002-6304/CoreText.framework/Headers/CTDefines.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTDefines.h	2019-05-31 00:59:27.000000000 -0700
 @@ -23,17 +23,21 @@
  # define CT_AVAILABLE(...)
  # define CT_UNAVAILABLE(...)
@@ -26,9 +26,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  # define CT_ENUM_UNAVAILABLE(...)
  #endif /* __has_feature(enumerator_attributes) && __has_attribute(availability) */
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFont.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFont.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFont.h	2018-10-16 01:39:37.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFont.h	2019-05-31 03:59:27.000000000 -0400
+diff -ruN /tmp/66002-6304/CoreText.framework/Headers/CTFont.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFont.h
+--- /tmp/66002-6304/CoreText.framework/Headers/CTFont.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFont.h	2019-05-31 00:59:27.000000000 -0700
 @@ -871,7 +871,7 @@
      CTFontRef           font,
      CTFontOrientation   orientation,
@@ -65,9 +65,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
      CFIndex         maxPositions ) CT_AVAILABLE(macos(10.5), ios(3.2), watchos(2.0), tvos(9.0));
  
  /*! --------------------------------------------------------------------------
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontDescriptor.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontDescriptor.h	2018-10-19 17:05:52.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontDescriptor.h	2019-05-31 03:57:40.000000000 -0400
+diff -ruN /tmp/66002-6304/CoreText.framework/Headers/CTFontDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontDescriptor.h
+--- /tmp/66002-6304/CoreText.framework/Headers/CTFontDescriptor.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontDescriptor.h	2019-05-31 00:57:40.000000000 -0700
 @@ -114,26 +114,26 @@
  CT_EXPORT const CFStringRef kCTFontCascadeListAttribute CT_AVAILABLE(macos(10.5), ios(3.2), watchos(2.0), tvos(9.0));
  /*!
@@ -130,9 +130,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
       
      @result     false if it couldn't start the work.
  */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h	2018-10-19 17:06:29.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h	2019-05-31 03:59:26.000000000 -0400
+diff -ruN /tmp/66002-6304/CoreText.framework/Headers/CTFontManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h
+--- /tmp/66002-6304/CoreText.framework/Headers/CTFontManager.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h	2019-05-31 00:59:26.000000000 -0700
 @@ -2,7 +2,7 @@
   *  CTFontManager.h
   *  CoreText
@@ -349,9 +349,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
                  iOS clients should register as an observer of the notification with the local notification center for all changes.
  */
  CT_EXPORT const CFStringRef kCTFontManagerRegisteredFontsChangedNotification CT_AVAILABLE(macos(10.6), ios(7.0), watchos(2.0), tvos(9.0));
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManagerErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManagerErrors.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManagerErrors.h	2018-10-19 17:07:06.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManagerErrors.h	2019-05-31 03:59:26.000000000 -0400
+diff -ruN /tmp/66002-6304/CoreText.framework/Headers/CTFontManagerErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManagerErrors.h
+--- /tmp/66002-6304/CoreText.framework/Headers/CTFontManagerErrors.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManagerErrors.h	2019-05-31 00:59:26.000000000 -0700
 @@ -2,7 +2,7 @@
   *  CTFontManagerErrors.h
   *  CoreText
@@ -380,9 +380,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
      @enum
      @abstract   Font registration errors
      @discussion Errors that would prevent registration of fonts for a specified font file URL.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTGlyphInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTGlyphInfo.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTGlyphInfo.h	2018-10-19 17:07:06.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTGlyphInfo.h	2019-06-01 16:41:49.000000000 -0400
+diff -ruN /tmp/66002-6304/CoreText.framework/Headers/CTGlyphInfo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTGlyphInfo.h
+--- /tmp/66002-6304/CoreText.framework/Headers/CTGlyphInfo.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTGlyphInfo.h	2019-06-01 13:41:49.000000000 -0700
 @@ -116,7 +116,7 @@
      @result     This function will return a reference to a CTGlyphInfo object.
  */
@@ -410,9 +410,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
      CGFontIndex cid,
      CTCharacterCollection collection,
      CFStringRef baseString ) CT_AVAILABLE(macos(10.5), ios(3.2), watchos(2.0), tvos(9.0));
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CoreText.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CoreText.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CoreText.h	2018-10-19 17:07:06.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CoreText.h	2019-05-31 03:59:26.000000000 -0400
+diff -ruN /tmp/66002-6304/CoreText.framework/Headers/CoreText.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CoreText.h
+--- /tmp/66002-6304/CoreText.framework/Headers/CoreText.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CoreText.h	2019-05-31 00:59:26.000000000 -0700
 @@ -2,7 +2,7 @@
   *  CoreText.h
   *  CoreText

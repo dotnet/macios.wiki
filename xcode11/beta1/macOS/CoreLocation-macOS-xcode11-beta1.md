@@ -1,9 +1,9 @@
 #CoreLocation.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h	2019-05-30 01:06:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h	2019-05-29 22:06:35.000000000 -0700
 @@ -0,0 +1,110 @@
 +/*
 + *  CLBeaconIdentityConstraint.h
@@ -115,9 +115,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconRegion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconRegion.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconRegion.h	2018-10-19 17:06:27.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconRegion.h	2019-06-02 01:40:55.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLBeaconRegion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconRegion.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLBeaconRegion.h	2019-06-05 16:02:45.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconRegion.h	2019-06-01 22:40:55.000000000 -0700
 @@ -9,70 +9,68 @@
  #import <Foundation/Foundation.h>
  #import <CoreLocation/CLRegion.h>
@@ -287,9 +287,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /*
   *  accuracy
   *
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLCircularRegion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLCircularRegion.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLCircularRegion.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLCircularRegion.h	2019-05-30 01:06:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLCircularRegion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLCircularRegion.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLCircularRegion.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLCircularRegion.h	2019-05-29 22:06:35.000000000 -0700
 @@ -19,6 +19,7 @@
   *  Discussion:
   *    A circular geographic area.
@@ -298,20 +298,20 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  API_AVAILABLE(macos(10.10), ios(7.0))
  @interface CLCircularRegion : CLRegion
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h	2019-05-30 01:06:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLError.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h	2019-05-29 22:06:35.000000000 -0700
 @@ -45,6 +45,6 @@
   *    When an error with code kCLErrorRegionMonitoringResponseDelayed is received, this key may be populated
   *    in the userInfo dictionary.  The value is a CLRegion that the location service can more effectively monitor.
   */
--extern NSString *const kCLErrorUserInfoAlternateRegionKey NS_AVAILABLE(10_7, 5_0) API_UNAVAILABLE(watchos, tvos);
+-extern NSString *const kCLErrorUserInfoAlternateRegionKey API_AVAILABLE(mac(10.7), ios(mac(10.7))) API_UNAVAILABLE(watchos, tvos);
 +CL_EXTERN NSString *const kCLErrorUserInfoAlternateRegionKey NS_AVAILABLE(10_7, 5_0) API_UNAVAILABLE(watchos, tvos);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLErrorDomain.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLErrorDomain.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLErrorDomain.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLErrorDomain.h	2019-05-30 01:06:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLErrorDomain.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLErrorDomain.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLErrorDomain.h	2019-06-05 16:02:45.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLErrorDomain.h	2019-05-29 22:06:35.000000000 -0700
 @@ -6,6 +6,7 @@
   *
   */
@@ -328,9 +328,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +CL_EXTERN NSString *const kCLErrorDomain;
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLGeocoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLGeocoder.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLGeocoder.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLGeocoder.h	2019-05-30 01:06:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLGeocoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLGeocoder.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLGeocoder.h	2019-06-05 16:02:45.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLGeocoder.h	2019-05-29 22:06:35.000000000 -0700
 @@ -19,6 +19,7 @@
  // geocoding handler, CLPlacemarks are provided in order of most confident to least confident
  typedef void (^CLGeocodeCompletionHandler)(NSArray< CLPlacemark *> * __nullable placemarks, NSError * __nullable error);
@@ -339,9 +339,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  API_AVAILABLE(macos(10.8), ios(5.0))
  @interface CLGeocoder : NSObject
  {
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLHeading.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLHeading.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLHeading.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLHeading.h	2019-05-30 01:06:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLHeading.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLHeading.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLHeading.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLHeading.h	2019-05-29 22:06:35.000000000 -0700
 @@ -29,7 +29,7 @@
   *    to the heading service that no minimum movement filter is desired - ie, client will be informed
   *    of any movement.
@@ -359,9 +359,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  API_AVAILABLE(macos(10.7), ios(3.0)) API_UNAVAILABLE(watchos, tvos)
  @interface CLHeading : NSObject <NSCopying, NSSecureCoding>
  {
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocation.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocation.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocation.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLLocation.h	2019-06-05 16:02:45.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocation.h	2019-06-01 13:49:35.000000000 -0700
 @@ -80,7 +80,7 @@
   *    to the location service that no minimum movement filter is desired - ie, client will be informed
   *    of any movement.
@@ -487,9 +487,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /*
   *  distanceFromLocation:
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManager.h	2018-10-19 17:05:51.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManager.h	2019-06-02 01:41:25.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLLocationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManager.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLLocationManager.h	2019-06-05 16:02:45.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManager.h	2019-06-01 22:41:25.000000000 -0700
 @@ -50,17 +50,19 @@
  	// location services are disabled in Settings.
  	kCLAuthorizationStatusDenied,
@@ -830,9 +830,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  /*
   *  deferredLocationUpdatesAvailable
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManagerDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManagerDelegate.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManagerDelegate.h	2018-10-19 17:06:28.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManagerDelegate.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLLocationManagerDelegate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManagerDelegate.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLLocationManagerDelegate.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManagerDelegate.h	2019-06-01 13:49:35.000000000 -0700
 @@ -63,7 +63,7 @@
   *    Invoked when a new heading is available.
   */
@@ -907,9 +907,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLPlacemark.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLPlacemark.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLPlacemark.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLPlacemark.h	2019-05-30 01:06:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLPlacemark.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLPlacemark.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLPlacemark.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLPlacemark.h	2019-05-29 22:06:35.000000000 -0700
 @@ -23,7 +23,7 @@
   *    Represents placemark data for a geographic location. Placemark data can be
   *    information such as the country, state, city, and street address.
@@ -919,9 +919,18 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  API_AVAILABLE(macos(10.8), ios(5.0))
  @interface CLPlacemark : NSObject <NSCopying, NSSecureCoding>
  {
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLRegion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLRegion.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLRegion.h	2019-02-25 22:58:22.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLRegion.h	2019-05-30 01:06:35.000000000 -0400
+@@ -61,7 +61,7 @@
+  *  Discussion:
+  *		Returns the time zone associated with the placemark.
+  */
+-@property (nonatomic, readonly, copy, nullable) NSTimeZone *timeZone API_AVAILABLE(mac(10.11), ios(mac(10.11)));
++@property (nonatomic, readonly, copy, nullable) NSTimeZone *timeZone NS_AVAILABLE(10_11,9_0);
+ 
+ /*
+  *  addressDictionary
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLRegion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLRegion.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLRegion.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLRegion.h	2019-05-29 22:06:35.000000000 -0700
 @@ -47,6 +47,7 @@
   *  Discussion:
   *    A logical area.
@@ -930,9 +939,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  API_AVAILABLE(macos(10.7), ios(4.0))
  @interface CLRegion : NSObject <NSCopying, NSSecureCoding>
  {
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLVisit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLVisit.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLVisit.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLVisit.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CLVisit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLVisit.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CLVisit.h	2019-06-05 16:02:45.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLVisit.h	2019-06-01 13:49:35.000000000 -0700
 @@ -20,7 +20,8 @@
   *    An instance of this class represents a possibly open-ended event
   *    during which the device was at the specified coordinate.
@@ -943,9 +952,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface CLVisit : NSObject <NSSecureCoding, NSCopying>
  
  /*
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.apinotes
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.apinotes	2018-10-01 22:29:06.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.apinotes	2019-05-30 01:05:34.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CoreLocation.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.apinotes
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CoreLocation.apinotes	2019-02-25 19:57:12.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.apinotes	2019-05-29 22:05:34.000000000 -0700
 @@ -5,6 +5,22 @@
    Properties:
    - Name: ISOcountryCode
@@ -982,9 +991,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  Tags:
  - Name: CLError
    NSErrorDomain: kCLErrorDomain
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.h	2018-10-01 22:29:48.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.h	2019-05-30 01:06:35.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreLocation.framework/Headers/CoreLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.h
+--- /tmp/59329-18111/CoreLocation.framework/Headers/CoreLocation.h	2019-06-05 16:02:45.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.h	2019-05-29 22:06:35.000000000 -0700
 @@ -20,6 +20,7 @@
  #import <CoreLocation/CLRegion.h>
  #import <CoreLocation/CLCircularRegion.h>

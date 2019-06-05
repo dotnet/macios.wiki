@@ -1,9 +1,9 @@
 #CoreAudioKit.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUCustomViewPersistentData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUCustomViewPersistentData.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUCustomViewPersistentData.h	2018-08-17 20:15:49.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUCustomViewPersistentData.h	2019-05-21 23:17:11.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreAudioKit.framework/Headers/AUCustomViewPersistentData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUCustomViewPersistentData.h
+--- /tmp/59329-18111/CoreAudioKit.framework/Headers/AUCustomViewPersistentData.h	2019-06-05 16:02:36.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUCustomViewPersistentData.h	2019-05-21 20:17:11.000000000 -0700
 @@ -11,12 +11,13 @@
                       http://developer.apple.com/bugreporter/
  */
@@ -19,9 +19,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @protocol AUCustomViewPersistentData
  
  /*!
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUGenericView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUGenericView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUGenericView.h	2018-08-17 20:15:49.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUGenericView.h	2019-05-21 23:17:11.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreAudioKit.framework/Headers/AUGenericView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUGenericView.h
+--- /tmp/59329-18111/CoreAudioKit.framework/Headers/AUGenericView.h	2019-06-05 16:02:36.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUGenericView.h	2019-05-21 20:17:11.000000000 -0700
 @@ -28,12 +28,15 @@
  @class AUGenericView
  @abstract  An AUGenericView object retrieves and instantiates a generic user interface view for the given audio unit
@@ -38,9 +38,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /* @property audioUnit
  @abstract Read-only property for the audio unit associated with the view
  @result	  The audio unit associated with the generic view
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUPannerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUPannerView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUPannerView.h	2018-08-17 20:15:49.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUPannerView.h	2019-05-21 23:17:12.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreAudioKit.framework/Headers/AUPannerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUPannerView.h
+--- /tmp/59329-18111/CoreAudioKit.framework/Headers/AUPannerView.h	2019-06-05 16:02:36.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUPannerView.h	2019-05-21 20:17:12.000000000 -0700
 @@ -18,6 +18,8 @@
  @abstract  An AUPannerView object retrieves and instantiates a generic panner view for the given panner unit
  */
@@ -50,9 +50,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface AUPannerView : NSView {}
  /*! @property audioUnit
  	@abstract Read-only property for the audio unit associated with the view
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h	2018-10-19 17:05:49.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h	2019-05-18 23:22:00.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreAudioKit.framework/Headers/AUViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h
+--- /tmp/59329-18111/CoreAudioKit.framework/Headers/AUViewController.h	2019-06-05 16:02:36.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/AUViewController.h	2019-05-18 20:22:00.000000000 -0700
 @@ -4,6 +4,7 @@
  //
  //  Copyright © 2015 Apple Inc. All rights reserved.
@@ -109,9 +109,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +#endif
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTLEMIDIWindowController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTLEMIDIWindowController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTLEMIDIWindowController.h	2018-08-17 20:15:49.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTLEMIDIWindowController.h	2019-05-21 23:17:12.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreAudioKit.framework/Headers/CABTLEMIDIWindowController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTLEMIDIWindowController.h
+--- /tmp/59329-18111/CoreAudioKit.framework/Headers/CABTLEMIDIWindowController.h	2019-06-05 16:02:36.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CABTLEMIDIWindowController.h	2019-05-21 20:17:12.000000000 -0700
 @@ -20,6 +20,7 @@
   
   @discussion To use this class, create an instance of the CABTLEMIDIWindowController, initialize it, and call showWindow: to display the UI.
@@ -120,9 +120,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface CABTLEMIDIWindowController : NSWindowController {
  @private
      CABTLEMIDIImpl     *_impl;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterDeviceAudioViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterDeviceAudioViewController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterDeviceAudioViewController.h	2018-08-17 20:15:49.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterDeviceAudioViewController.h	2019-05-21 23:17:12.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreAudioKit.framework/Headers/CAInterDeviceAudioViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterDeviceAudioViewController.h
+--- /tmp/59329-18111/CoreAudioKit.framework/Headers/CAInterDeviceAudioViewController.h	2019-06-05 16:02:36.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CAInterDeviceAudioViewController.h	2019-05-21 20:17:12.000000000 -0700
 @@ -15,6 +15,7 @@
   
   @discussion To use this class, create an instance of the CAInterDeviceAudioController, get the view and add it as a subview of a NSWindow.
@@ -131,9 +131,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface CAInterDeviceAudioViewController : NSViewController
  @end
  #endif
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CANetworkBrowserWindowController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CANetworkBrowserWindowController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CANetworkBrowserWindowController.h	2018-08-17 20:15:49.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CANetworkBrowserWindowController.h	2019-05-21 23:17:11.000000000 -0400
+diff -ruN /tmp/59329-18111/CoreAudioKit.framework/Headers/CANetworkBrowserWindowController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CANetworkBrowserWindowController.h
+--- /tmp/59329-18111/CoreAudioKit.framework/Headers/CANetworkBrowserWindowController.h	2019-06-05 16:02:36.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioKit.framework/Headers/CANetworkBrowserWindowController.h	2019-05-21 20:17:11.000000000 -0700
 @@ -22,6 +22,7 @@
   
   @discussion To use this class, create an instance of the CANetworkBrowserWindowController, initialize it, and call showWindow: to display the UI.

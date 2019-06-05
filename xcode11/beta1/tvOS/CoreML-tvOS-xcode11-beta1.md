@@ -1,9 +1,9 @@
 #CoreML.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h	2018-10-16 01:39:08.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/CoreML.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h
+--- /tmp/64254-22290/CoreML.framework/Headers/CoreML.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/CoreML.h	2019-06-01 22:38:36.000000000 -0700
 @@ -9,6 +9,7 @@
  
  #import <CoreML/MLFeatureType.h>
@@ -28,9 +28,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +#import <CoreML/MLNumericConstraint.h>
 +#import <CoreML/MLParameterDescription.h>
 +#import <CoreML/MLParameterKey.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h	2018-10-16 01:39:08.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLCustomModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLCustomModel.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLCustomModel.h	2019-06-01 22:38:36.000000000 -0700
 @@ -1,5 +1,5 @@
  //
 -//  MLCustomLayer.h
@@ -47,9 +47,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  - (nullable id<MLBatchProvider>)predictionsFromBatch:(id<MLBatchProvider>)inputBatch
                                               options:(MLPredictionOptions *)options
                                                 error:(NSError **)error;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h	2018-10-16 01:39:08.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLDictionaryConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLDictionaryConstraint.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLDictionaryConstraint.h	2019-06-01 22:38:37.000000000 -0700
 @@ -18,7 +18,7 @@
   */
  API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0))
@@ -59,9 +59,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  /// Required key type, described as MLFeatureType
  @property (readonly, nonatomic) MLFeatureType keyType;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h	2018-10-16 01:39:08.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLExport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLExport.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLExport.h	2019-06-01 22:38:36.000000000 -0700
 @@ -2,7 +2,6 @@
  //  MLExport.h
  //  CoreML_framework
@@ -70,9 +70,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  //  Copyright © 2018 Apple Inc. All rights reserved.
  //
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h	2018-10-16 01:39:08.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLFeatureDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLFeatureDescription.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureDescription.h	2019-06-01 22:38:36.000000000 -0700
 @@ -21,7 +21,7 @@
   */
  API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0))
@@ -82,9 +82,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  /// Name of feature
  @property (readonly, nonatomic, copy) NSString *name;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLFeatureValue+MLImageConversion.h	2019-06-01 22:38:37.000000000 -0700
 @@ -0,0 +1,63 @@
 +//
 +//  MLFeatureValue+MLImageConversion.h
@@ -149,9 +149,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLImageConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLImageConstraint.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageConstraint.h	2019-06-01 22:38:37.000000000 -0700
 @@ -17,7 +17,7 @@
   */
  API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0))
@@ -161,9 +161,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  /// The required or default height of the image
  @property (readonly, nonatomic) NSInteger pixelsHigh;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLImageSize.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLImageSize.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSize.h	2019-06-01 22:38:37.000000000 -0700
 @@ -11,7 +11,7 @@
  
  API_AVAILABLE(macos(10.14), ios(12.0), watchos(5.0), tvos(12.0))
@@ -173,9 +173,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  @property (readonly) NSInteger pixelsWide;
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLImageSizeConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLImageSizeConstraint.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLImageSizeConstraint.h	2019-06-01 22:38:36.000000000 -0700
 @@ -13,7 +13,7 @@
  
  API_AVAILABLE(macos(10.14), ios(12.0), watchos(5.0), tvos(12.0))
@@ -185,9 +185,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  @property (readonly, nonatomic) MLImageSizeConstraintType type;
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLKey.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h	2019-06-01 22:38:36.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
 +//  MLKey.h
@@ -220,9 +220,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLMetricKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLMetricKey.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMetricKey.h	2019-06-01 22:38:36.000000000 -0700
 @@ -0,0 +1,37 @@
 +//
 +//  MLMetricKey.h
@@ -261,9 +261,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLModel.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModel.h	2019-06-01 22:38:37.000000000 -0700
 @@ -45,12 +45,16 @@
  - (nullable id<MLFeatureProvider>)predictionFromFeatures:(id<MLFeatureProvider>)input
                                                     error:(NSError **)error;
@@ -283,9 +283,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  - (nullable id<MLBatchProvider>)predictionsFromBatch:(id<MLBatchProvider>)inputBatch
                                               options:(MLPredictionOptions *)options
                                                 error:(NSError **)error API_AVAILABLE(macos(10.14), ios(12.0), watchos(5.0), tvos(12.0));
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLModelConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLModelConfiguration.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelConfiguration.h	2019-06-01 22:38:37.000000000 -0700
 @@ -2,7 +2,6 @@
  //  MLModelConfiguration.h
  //  CoreML_framework
@@ -363,9 +363,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLModelDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLModelDescription.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelDescription.h	2019-06-01 22:38:37.000000000 -0700
 @@ -12,13 +12,16 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -407,9 +407,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLModelError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLModelError.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLModelError.h	2019-06-01 22:38:37.000000000 -0700
 @@ -16,7 +16,8 @@
      MLModelErrorFeatureType = 1,
      MLModelErrorIO = 3,
@@ -420,9 +420,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  } MLModelError API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0));
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLMultiArrayConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLMultiArrayConstraint.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayConstraint.h	2019-06-01 22:38:37.000000000 -0700
 @@ -17,7 +17,7 @@
   */
  API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0))
@@ -432,9 +432,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  // Required or default shape of multiarray
  @property (readonly, nonatomic) NSArray<NSNumber *> *shape;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLMultiArrayShapeConstraint.h	2019-06-01 22:38:36.000000000 -0700
 @@ -12,7 +12,7 @@
  
  API_AVAILABLE(macos(10.14), ios(12.0), watchos(5.0), tvos(12.0))
@@ -444,9 +444,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  @property (readonly, nonatomic) MLMultiArrayShapeConstraintType type;
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLNumericConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLNumericConstraint.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLNumericConstraint.h	2019-06-01 22:38:37.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
 +//  MLNumericConstraint.h
@@ -479,9 +479,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLParameterDescription.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLParameterDescription.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterDescription.h	2019-06-01 22:38:36.000000000 -0700
 @@ -0,0 +1,33 @@
 +//
 +//  MLParameterDescription.h
@@ -516,9 +516,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLParameterKey.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLParameterKey.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h	2019-06-01 22:38:36.000000000 -0700
 @@ -0,0 +1,62 @@
 +//
 +//  MLParameterKey.h
@@ -582,9 +582,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h	2018-10-16 01:39:09.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLSequenceConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLSequenceConstraint.h	2019-06-05 16:02:56.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLSequenceConstraint.h	2019-06-01 22:38:36.000000000 -0700
 @@ -17,7 +17,7 @@
   */
  API_AVAILABLE(macos(10.14), ios(12.0), watchos(5.0), tvos(12.0))
@@ -594,9 +594,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  // Description all sequence elements / values must match
  @property (readonly, nonatomic) MLFeatureDescription *valueDescription;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLTask.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLTask.h	2019-06-01 22:38:36.000000000 -0700
 @@ -0,0 +1,56 @@
 +//
 +//  MLTask.h
@@ -654,9 +654,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLUpdateContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLUpdateContext.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateContext.h	2019-06-01 22:38:37.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
 +//  MLUpdateContext.h
@@ -699,9 +699,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLUpdateProgressEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLUpdateProgressEvent.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressEvent.h	2019-06-01 22:38:37.000000000 -0700
 @@ -0,0 +1,25 @@
 +//
 +//  MLUpdateProgressEvent.h
@@ -728,9 +728,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +};
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h	2019-06-02 01:38:36.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLUpdateProgressHandlers.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLUpdateProgressHandlers.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateProgressHandlers.h	2019-06-01 22:38:36.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
 +//  MLUpdateProgressHandlers.h
@@ -766,9 +766,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLUpdateTask.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLUpdateTask.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLUpdateTask.h	2019-06-01 22:38:37.000000000 -0700
 @@ -0,0 +1,49 @@
 +//
 +//  MLUpdateTask.h
@@ -819,9 +819,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h	2019-06-02 01:38:37.000000000 -0400
+diff -ruN /tmp/64254-22290/CoreML.framework/Headers/MLWritable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h
+--- /tmp/64254-22290/CoreML.framework/Headers/MLWritable.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLWritable.h	2019-06-01 22:38:37.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
 +//  MLWritable.h

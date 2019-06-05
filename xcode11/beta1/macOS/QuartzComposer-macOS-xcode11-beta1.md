@@ -1,9 +1,9 @@
 #QuartzComposer.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCComposition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCComposition.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCComposition.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCComposition.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCComposition.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCComposition.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCComposition.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCComposition.h	2019-05-22 02:47:41.000000000 -0700
 @@ -12,14 +12,14 @@
  */
  
@@ -141,9 +141,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface QCComposition : NSObject <NSCopying>
  {
  @private
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionParameterView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionParameterView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionParameterView.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionParameterView.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionParameterView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionParameterView.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionParameterView.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionParameterView.h	2019-05-22 02:47:41.000000000 -0700
 @@ -2,6 +2,7 @@
  	Copyright:	(c) 2003-2008 by Apple, Inc., all rights reserved.
  */
@@ -168,9 +168,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface NSObject (QCCompositionParameterViewDelegate)
  
  /*
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerPanel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerPanel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerPanel.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerPanel.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerPanel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerPanel.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerPanel.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerPanel.h	2019-05-22 02:47:41.000000000 -0700
 @@ -2,6 +2,7 @@
  	Copyright:	(c) 2003-2008 by Apple, Inc., all rights reserved.
  */
@@ -191,9 +191,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface QCCompositionPickerPanel : NSPanel
  {
  @private
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerView.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerView.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerView.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerView.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionPickerView.h	2019-05-22 02:47:41.000000000 -0700
 @@ -1,6 +1,7 @@
  /*
  	Copyright:	(c) 2003-2008 by Apple, Inc., all rights reserved.
@@ -225,9 +225,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface NSObject (QCCompositionPickerViewDelegate)
  
  /*
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionRepository.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionRepository.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionRepository.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionRepository.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionRepository.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionRepository.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionRepository.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCCompositionRepository.h	2019-05-22 02:47:41.000000000 -0700
 @@ -2,6 +2,7 @@
  	Copyright:	(c) 2003-2008 by Apple, Inc., all rights reserved.
  */
@@ -256,9 +256,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface QCCompositionRepository : NSObject
  {
  @private
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPatchController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPatchController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPatchController.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPatchController.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPatchController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPatchController.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPatchController.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPatchController.h	2019-05-22 02:47:41.000000000 -0700
 @@ -2,6 +2,7 @@
  	Copyright:	(c) 2003-2010 by Apple Inc.  All rights reserved.
  */
@@ -275,9 +275,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface QCPatchController : NSController
  {
  @private
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugIn.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugIn.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugIn.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugIn.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugIn.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugIn.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugIn.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugIn.h	2019-05-22 02:47:41.000000000 -0700
 @@ -38,66 +38,67 @@
  
  /* Keys for plug-in attributes */
@@ -415,9 +415,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface QCPlugIn (Registry)
  
  /*
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugInViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugInViewController.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugInViewController.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugInViewController.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugInViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugInViewController.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugInViewController.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCPlugInViewController.h	2019-05-22 02:47:41.000000000 -0700
 @@ -2,6 +2,7 @@
  	Copyright:	(c) 2003-2008 by Apple, Inc., all rights reserved.
  */
@@ -442,9 +442,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface QCPlugIn (QCPlugInViewController)
  
  /*
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCRenderer.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCRenderer.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCRenderer.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCRenderer.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCRenderer.h	2019-05-22 02:47:41.000000000 -0700
 @@ -19,13 +19,14 @@
  */
  
@@ -470,9 +470,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface QCRenderer : NSObject <QCCompositionRenderer>
  {
  @private
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCView.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCView.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCView.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCView.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QCView.h	2019-05-22 02:47:41.000000000 -0700
 @@ -18,10 +18,11 @@
  */
  
@@ -487,9 +487,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @interface QCView : NSView <QCCompositionRenderer>
  {
  @private
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QuartzComposerDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QuartzComposerDefines.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QuartzComposerDefines.h	2018-08-17 20:34:58.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QuartzComposerDefines.h	2019-05-22 05:47:41.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QuartzComposerDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QuartzComposerDefines.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QuartzComposerDefines.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuartzComposer.framework/Headers/QuartzComposerDefines.h	2019-05-22 02:47:41.000000000 -0700
 @@ -10,3 +10,11 @@
  #define QC_GL_DEPRECATED(from, to) NS_DEPRECATED_MAC(from, to, "Quartz Composer OpenGL API deprecated. (Define QC_SILENCE_GL_DEPRECATION to silence these warnings)")
  #define QC_GL_CLASS_DEPRECATED(from, to) NS_CLASS_DEPRECATED_MAC(from, to, "Quartz Composer OpenGL API deprecated. (Define QC_SILENCE_GL_DEPRECATION to silence these warnings)")

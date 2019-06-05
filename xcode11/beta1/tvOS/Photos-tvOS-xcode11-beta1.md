@@ -1,9 +1,9 @@
 #Photos.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHAdjustmentData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHAdjustmentData.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h	2019-06-01 22:38:34.000000000 -0700
 @@ -6,11 +6,12 @@
  //
  
@@ -25,9 +25,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h	2019-06-02 01:41:25.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHAsset.h	2019-06-05 16:03:10.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h	2019-06-01 22:41:25.000000000 -0700
 @@ -9,7 +9,6 @@
  #import <Photos/PhotosTypes.h>
  #import <Photos/PHFetchResult.h>
@@ -98,9 +98,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHAssetChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHAssetChangeRequest.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h	2019-06-01 22:38:34.000000000 -0700
 @@ -8,32 +8,26 @@
  #import <Foundation/Foundation.h>
  
@@ -178,9 +178,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h	2019-06-02 01:38:33.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHAssetCollectionChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHAssetCollectionChangeRequest.h	2019-06-05 16:03:10.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h	2019-06-01 22:38:33.000000000 -0700
 @@ -6,6 +6,7 @@
  //
  
@@ -217,9 +217,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHAssetCreationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHAssetCreationRequest.h	2019-06-05 16:03:10.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h	2019-06-01 22:38:34.000000000 -0700
 @@ -7,13 +7,14 @@
  
  #import <Photos/PhotosTypes.h>
@@ -253,9 +253,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHAssetResource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHAssetResource.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h	2019-06-01 22:38:34.000000000 -0700
 @@ -6,14 +6,15 @@
  //
  
@@ -285,9 +285,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h	2019-06-02 01:38:33.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHAssetResourceManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHAssetResourceManager.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h	2019-06-01 22:38:33.000000000 -0700
 @@ -6,28 +6,31 @@
  //
  
@@ -333,9 +333,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHChange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHChange.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h	2019-06-01 22:38:34.000000000 -0700
 @@ -6,7 +6,6 @@
  //
  
@@ -392,9 +392,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h	2019-06-02 01:38:33.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHChangeRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h	2019-06-01 22:38:33.000000000 -0700
 @@ -0,0 +1,12 @@
 +//
 +//  PHChangeRequest.h
@@ -408,9 +408,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +OS_EXPORT API_AVAILABLE(macos(10.15), ios(13), tvos(13))
 +@interface PHChangeRequest : NSObject
 +@end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h	2019-06-02 01:41:25.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHCloudIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHCloudIdentifier.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,43 @@
 +//
 +//  PHCloudIdentifier.h
@@ -455,9 +455,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +#endif
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h	2018-10-16 01:39:44.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h	2019-06-02 01:38:33.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHCollection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHCollection.h	2019-06-05 16:03:10.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h	2019-06-01 22:38:33.000000000 -0700
 @@ -8,18 +8,19 @@
  #import <Photos/PHObject.h>
  #import <Photos/PHFetchResult.h>
@@ -509,9 +509,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h	2019-06-02 01:38:33.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHCollectionListChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHCollectionListChangeRequest.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h	2019-06-01 22:38:33.000000000 -0700
 @@ -6,7 +6,7 @@
  //
  
@@ -540,9 +540,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h	2019-06-02 01:38:33.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHContentEditingInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHContentEditingInput.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h	2019-06-01 22:38:33.000000000 -0700
 @@ -6,20 +6,19 @@
  //
  
@@ -602,9 +602,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHContentEditingOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHContentEditingOutput.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h	2019-06-01 22:38:34.000000000 -0700
 @@ -6,13 +6,14 @@
  //
  
@@ -628,9 +628,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHError.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h	2019-06-01 22:38:34.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
 +//  PHError.h
@@ -654,9 +654,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +};
 +
 +API_AVAILABLE_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHFetchOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHFetchOptions.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h	2019-06-01 22:38:34.000000000 -0700
 @@ -7,13 +7,14 @@
  
  #import <Foundation/Foundation.h>
@@ -698,9 +698,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHFetchResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHFetchResult.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h	2019-06-01 22:38:34.000000000 -0700
 @@ -7,13 +7,14 @@
  
  #import <Foundation/Foundation.h>
@@ -724,9 +724,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h	2019-06-01 16:40:35.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHImageManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHImageManager.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h	2019-06-01 13:40:35.000000000 -0700
 @@ -5,16 +5,22 @@
  //  Copyright (c) 2013-2014 Apple Inc. All rights reserved.
  //
@@ -973,9 +973,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +API_AVAILABLE_END // macos(10.15)
 +API_AVAILABLE_END // ios(8), tvos(10)
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h	2019-06-02 01:38:33.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHLivePhoto.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHLivePhoto.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h	2019-06-01 22:38:33.000000000 -0700
 @@ -1,43 +1,45 @@
  //
  //  PHLivePhoto.h
@@ -1034,9 +1034,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 -
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h	2018-10-16 01:39:44.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h	2019-06-02 01:41:26.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHLivePhotoEditingContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHLivePhotoEditingContext.h	2019-06-05 16:03:10.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h	2019-06-01 22:41:26.000000000 -0700
 @@ -11,6 +11,7 @@
  #import <ImageIO/CGImageProperties.h>
  
@@ -1049,7 +1049,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  typedef NSString * const PHLivePhotoEditingOption NS_STRING_ENUM;
  
--NS_AVAILABLE(10_12, 10_0)
+-API_AVAILABLE(mac(10.12), ios(mac(10.12)))
 +OS_EXPORT
  @interface PHLivePhotoEditingContext : NSObject
  
@@ -1067,7 +1067,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  /// If set to NO (the default) the live photo will always be rendered before playback
  /// If set to YES, the editing context might still choose to render first for performance reasons
  /// This option is ignored by the saveLivePhotoToOutput method
--extern PHLivePhotoEditingOption PHLivePhotoShouldRenderAtPlaybackTime NS_AVAILABLE(10_12, 11_0);
+-extern PHLivePhotoEditingOption PHLivePhotoShouldRenderAtPlaybackTime API_AVAILABLE(mac(10.12), ios(mac(10.12)));
 +extern PHLivePhotoEditingOption PHLivePhotoShouldRenderAtPlaybackTime API_AVAILABLE(ios(11), tvos(11));
  
 +// ------------------------------------------------------------------------
@@ -1085,9 +1085,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHObject.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h	2019-06-01 22:38:34.000000000 -0700
 @@ -6,14 +6,15 @@
  //
  
@@ -1117,9 +1117,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h	2019-06-02 01:38:33.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHPhotoLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHPhotoLibrary.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h	2019-06-01 22:38:33.000000000 -0700
 @@ -9,8 +9,10 @@
  #import <Photos/PhotosTypes.h>
  
@@ -1185,9 +1185,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h	2019-06-02 01:41:25.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHProject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHProject.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,34 @@
 +//
 +//  PHProject.h
@@ -1223,9 +1223,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +#endif
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h	2019-06-02 01:41:25.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PHProjectChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h
+--- /tmp/64254-22290/Photos.framework/Headers/PHProjectChangeRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h	2019-06-01 22:41:25.000000000 -0700
 @@ -0,0 +1,65 @@
 +//
 +//  PHProjectChangeRequest.h
@@ -1292,9 +1292,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +#endif
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h	2019-06-02 01:38:34.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/Photos.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h
+--- /tmp/64254-22290/Photos.framework/Headers/Photos.h	2019-06-05 16:03:10.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h	2019-06-01 22:38:34.000000000 -0700
 @@ -9,6 +9,8 @@
  #define Photos_Photos_h
  
@@ -1313,9 +1313,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +#import <Photos/PHCloudIdentifier.h>
 +
  #endif
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosDefines.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosDefines.h	2018-10-16 01:39:17.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosDefines.h	1969-12-31 19:00:00.000000000 -0500
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PhotosDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosDefines.h
+--- /tmp/64254-22290/Photos.framework/Headers/PhotosDefines.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosDefines.h	1969-12-31 16:00:00.000000000 -0800
 @@ -1,38 +0,0 @@
 -//
 -//  PhotosDefines.h
@@ -1355,9 +1355,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 -#define PHOTOS_ENUM_AVAILABLE_IOS_TVOS_OSX(_ios, _tvos, _osx)          PHOTOS_AVAILABLE_IOS_TVOS_OSX(_ios, _tvos, _osx)
 -#define PHOTOS_ENUM_AVAILABLE_IOS_WATCHOS_TVOS(_ios, _watchos, _tvos)  PHOTOS_AVAILABLE_IOS_WATCHOS_TVOS(_ios, _watchos, _tvos)
 -
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h	2018-10-16 01:39:44.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h	2019-06-02 01:40:25.000000000 -0400
+diff -ruN /tmp/64254-22290/Photos.framework/Headers/PhotosTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h
+--- /tmp/64254-22290/Photos.framework/Headers/PhotosTypes.h	2019-06-05 16:03:09.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h	2019-06-01 22:40:25.000000000 -0700
 @@ -9,23 +9,8 @@
  #define Photos_PhotosTypes_h
  

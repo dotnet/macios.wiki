@@ -1,9 +1,21 @@
 #MapKit.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h	2018-09-25 21:08:51.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h	2019-06-01 16:39:42.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotation.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKAnnotation.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotation.h	2019-05-31 00:59:43.000000000 -0700
+@@ -24,7 +24,7 @@
+ @property (nonatomic, readonly, copy, nullable) NSString *subtitle;
+ 
+ // Called as a result of dragging an annotation view.
+-- (void)setCoordinate:(CLLocationCoordinate2D)newCoordinate API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)setCoordinate:(CLLocationCoordinate2D)newCoordinate NS_AVAILABLE(10_9, 4_0);
+ 
+ @end
+ 
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKAnnotationView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotationView.h	2019-06-01 13:39:42.000000000 -0700
 @@ -26,22 +26,22 @@
      MKAnnotationViewDragStateDragging,      // View is dragging ("lift" animations are complete)
      MKAnnotationViewDragStateCanceling,     // View was not dragged and should return to its starting position (e.g. pin drop)
@@ -11,10 +23,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 -} NS_ENUM_AVAILABLE(10_9, 4_0) __TVOS_PROHIBITED __WATCHOS_PROHIBITED;
 +} NS_ENUM_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(tvos, watchos);
  
--typedef float MKFeatureDisplayPriority NS_TYPED_EXTENSIBLE_ENUM NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
--static const MKFeatureDisplayPriority MKFeatureDisplayPriorityRequired NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 1000;
--static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultHigh NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 750;
--static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultLow NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 250;
+-typedef float MKFeatureDisplayPriority NS_TYPED_EXTENSIBLE_ENUM API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
+-static const MKFeatureDisplayPriority MKFeatureDisplayPriorityRequired API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 1000;
+-static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultHigh API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 750;
+-static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultLow API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED = 250;
 +typedef float MKFeatureDisplayPriority NS_TYPED_EXTENSIBLE_ENUM NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos);
 +static const MKFeatureDisplayPriority MKFeatureDisplayPriorityRequired NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos) = 1000;
 +static const MKFeatureDisplayPriority MKFeatureDisplayPriorityDefaultHigh NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos) = 750;
@@ -23,7 +35,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  typedef NS_ENUM(NSInteger, MKAnnotationViewCollisionMode) {
      MKAnnotationViewCollisionModeRectangle,
      MKAnnotationViewCollisionModeCircle
--} NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
+-} API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
 +} NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos);
  
  @protocol MKAnnotation;
@@ -34,27 +46,61 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKAnnotationView : UIView
  #else
  NS_CLASS_AVAILABLE(10_9, NA)
-@@ -118,14 +118,14 @@
+@@ -56,7 +56,7 @@
+ // Classes that override must call super.
+ - (void)prepareForReuse;
+ 
+-- (void)prepareForDisplay NS_REQUIRES_SUPER API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
++- (void)prepareForDisplay NS_REQUIRES_SUPER NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
+ 
+ @property (nonatomic, strong, nullable) id <MKAnnotation> annotation;
+ 
+@@ -111,33 +111,33 @@
+ 
+ // The detail accessory view to be used in the standard callout.
+ #if TARGET_OS_IPHONE
+-@property (nonatomic, strong, nullable) UIView *detailCalloutAccessoryView API_AVAILABLE(mac(10.11), ios(mac(10.11)));
++@property (nonatomic, strong, nullable) UIView *detailCalloutAccessoryView NS_AVAILABLE(10_11, 9_0);
+ #else
+-@property (nonatomic, strong, nullable) NSView *detailCalloutAccessoryView API_AVAILABLE(mac(10.11), ios(mac(10.11)));
++@property (nonatomic, strong, nullable) NSView *detailCalloutAccessoryView NS_AVAILABLE(10_11, 9_0);
+ #endif
  
  // If YES and the underlying id<MKAnnotation> responds to setCoordinate:, 
  // the user will be able to drag this annotation view around the map.
--@property (nonatomic, getter=isDraggable) BOOL draggable NS_AVAILABLE(10_9, 4_0) __TVOS_PROHIBITED;
+-@property (nonatomic, getter=isDraggable) BOOL draggable API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
 +@property (nonatomic, getter=isDraggable) BOOL draggable NS_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(tvos);
  
  // Automatically set to MKAnnotationViewDragStateStarting, Canceling, and Ending when necessary.
  // Implementer is responsible for transitioning to Dragging and None states as appropriate.
--@property (nonatomic) MKAnnotationViewDragState dragState NS_AVAILABLE(10_9, 4_0) __TVOS_PROHIBITED;
+-@property (nonatomic) MKAnnotationViewDragState dragState API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
 +@property (nonatomic) MKAnnotationViewDragState dragState NS_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(tvos);
  
  // Developers targeting iOS 4.2 and after must use setDragState:animated: instead of setDragState:.
--- (void)setDragState:(MKAnnotationViewDragState)newDragState animated:(BOOL)animated NS_AVAILABLE(10_9, 4_2) __TVOS_PROHIBITED;
+-- (void)setDragState:(MKAnnotationViewDragState)newDragState animated:(BOOL)animated API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
 +- (void)setDragState:(MKAnnotationViewDragState)newDragState animated:(BOOL)animated NS_AVAILABLE(10_9, 4_2) API_UNAVAILABLE(tvos);
  
  // Annotation views with equal non-nil identifiers can cluster together.
- @property (nonatomic, copy, nullable) NSString *clusteringIdentifier  NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h	2019-05-31 03:59:44.000000000 -0400
+-@property (nonatomic, copy, nullable) NSString *clusteringIdentifier  API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
++@property (nonatomic, copy, nullable) NSString *clusteringIdentifier  NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
+ 
+ // If non-nil this is the annotation view this view is clustered into.
+-@property (nonatomic, weak, readonly, nullable) MKAnnotationView *clusterAnnotationView API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
++@property (nonatomic, weak, readonly, nullable) MKAnnotationView *clusterAnnotationView NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
+ 
+ // Default is MKFeatureDisplayPriorityRequired, other values opts into collision occlusion by priority.
+-@property (nonatomic) MKFeatureDisplayPriority displayPriority API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
++@property (nonatomic) MKFeatureDisplayPriority displayPriority NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
+ 
+ // Default collision mode is rectangle.
+-@property (nonatomic) MKAnnotationViewCollisionMode collisionMode API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
++@property (nonatomic) MKAnnotationViewCollisionMode collisionMode NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
+ 
+ @end
+ 
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKCircle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKCircle.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircle.h	2019-05-31 00:59:44.000000000 -0700
 @@ -12,7 +12,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -64,9 +110,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKCircle : MKShape <MKOverlay>
  
  + (instancetype)circleWithCenterCoordinate:(CLLocationCoordinate2D)coord
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKCircleRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKCircleRenderer.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleRenderer.h	2019-05-31 00:59:44.000000000 -0700
 @@ -10,7 +10,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -76,9 +122,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKCircleRenderer : MKOverlayPathRenderer
  
  - (instancetype)initWithCircle:(MKCircle *)circle;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleView.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleView.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKCircleView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKCircleView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKCircleView.h	2019-05-31 00:59:44.000000000 -0700
 @@ -14,7 +14,7 @@
  #import <MapKit/MKOverlayPathView.h>
  
@@ -88,9 +134,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKCircleView : MKOverlayPathView
  
  - (instancetype)initWithCircle:(MKCircle *)circle NS_DEPRECATED_IOS(4_0, 7_0);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKClusterAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKClusterAnnotation.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKClusterAnnotation.h	2019-05-31 00:59:43.000000000 -0700
 @@ -9,7 +9,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -100,9 +146,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKClusterAnnotation : NSObject <MKAnnotation>
  
  @property (nonatomic, copy, nullable) NSString *title;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKDirections.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKDirections.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirections.h	2019-05-31 00:59:44.000000000 -0700
 @@ -16,7 +16,7 @@
  typedef void (^MKDirectionsHandler)(MKDirectionsResponse * __nullable response, NSError * __nullable error);
  typedef void (^MKETAHandler)(MKETAResponse * __nullable response, NSError * __nullable error);
@@ -112,10 +158,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKDirections : NSObject
  
  // The request will be copied during initialization, so any changes made to the request
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h	2019-05-31 03:59:44.000000000 -0400
-@@ -11,7 +11,7 @@
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKDirectionsRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKDirectionsRequest.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsRequest.h	2019-05-31 00:59:44.000000000 -0700
+@@ -11,33 +11,33 @@
  
  NS_ASSUME_NONNULL_BEGIN
  
@@ -124,9 +170,43 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKDirectionsRequest : NSObject
  
  @property (nonatomic, strong, nullable) MKMapItem *source;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h	2019-05-31 03:59:43.000000000 -0400
+-- (void)setSource:(nullable MKMapItem *)source API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)setSource:(nullable MKMapItem *)source NS_AVAILABLE(10_9, 7_0);
+ 
+ @property (nonatomic, strong, nullable) MKMapItem *destination;
+-- (void)setDestination:(nullable MKMapItem *)destination API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)setDestination:(nullable MKMapItem *)destination NS_AVAILABLE(10_9, 7_0);
+ 
+ @end
+ 
+ @interface MKDirectionsRequest (MKRequestOptions)
+ 
+-@property (nonatomic) MKDirectionsTransportType transportType API_AVAILABLE(mac(10.9), ios(mac(10.9))); // Default is MKDirectionsTransportTypeAny
++@property (nonatomic) MKDirectionsTransportType transportType NS_AVAILABLE(10_9, 7_0); // Default is MKDirectionsTransportTypeAny
+ 
+-@property (nonatomic) BOOL requestsAlternateRoutes API_AVAILABLE(mac(10.9), ios(mac(10.9))); // if YES and there is more than one reasonable way to route from source to destination, allow the route server to return multiple routes. Default is NO.
++@property (nonatomic) BOOL requestsAlternateRoutes NS_AVAILABLE(10_9, 7_0); // if YES and there is more than one reasonable way to route from source to destination, allow the route server to return multiple routes. Default is NO.
+ 
+ // Set either departure or arrival date to hint to the route server when the trip will take place.
+-@property (nonatomic, copy, nullable) NSDate *departureDate API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-@property (nonatomic, copy, nullable) NSDate *arrivalDate API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++@property (nonatomic, copy, nullable) NSDate *departureDate NS_AVAILABLE(10_9, 7_0);
++@property (nonatomic, copy, nullable) NSDate *arrivalDate NS_AVAILABLE(10_9, 7_0);
+ 
+ @end
+ 
+ @interface MKDirectionsRequest (MKDirectionsURL)
+ 
+-- (instancetype)initWithContentsOfURL:(NSURL *)url API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-+ (BOOL)isDirectionsRequestURL:(NSURL *)url API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (instancetype)initWithContentsOfURL:(NSURL *)url NS_AVAILABLE(10_9, 6_0);
+++ (BOOL)isDirectionsRequestURL:(NSURL *)url NS_AVAILABLE(10_9, 6_0);
+ 
+ @end
+ 
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKDirectionsResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKDirectionsResponse.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsResponse.h	2019-05-31 00:59:43.000000000 -0700
 @@ -16,7 +16,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -154,7 +234,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKRouteStep : NSObject
  
  @property (nonatomic, readonly) NSString *instructions; // localized written instructions
-@@ -59,7 +59,7 @@
+@@ -59,17 +59,17 @@
  
  @end
  
@@ -163,18 +243,32 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKETAResponse : NSObject
  
  // Source and destination may be filled with additional details compared to the request object.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h	2019-05-31 03:59:43.000000000 -0400
+ @property (nonatomic, readonly) MKMapItem *source;
+ @property (nonatomic, readonly) MKMapItem *destination;
+ @property (nonatomic, readonly) NSTimeInterval expectedTravelTime;
+-@property (nonatomic, readonly) CLLocationDistance distance API_AVAILABLE(mac(10.11), ios(mac(10.11))); // overall route distance in meters
+-@property (nonatomic, readonly) NSDate *expectedArrivalDate API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-@property (nonatomic, readonly) NSDate *expectedDepartureDate API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-@property (nonatomic, readonly) MKDirectionsTransportType transportType API_AVAILABLE(mac(10.11), ios(mac(10.11)));
++@property (nonatomic, readonly) CLLocationDistance distance NS_AVAILABLE(10_11, 9_0); // overall route distance in meters
++@property (nonatomic, readonly) NSDate *expectedArrivalDate NS_AVAILABLE(10_11, 9_0);
++@property (nonatomic, readonly) NSDate *expectedDepartureDate NS_AVAILABLE(10_11, 9_0);
++@property (nonatomic, readonly) MKDirectionsTransportType transportType NS_AVAILABLE(10_11, 9_0);
+ @end
+ 
+ NS_ASSUME_NONNULL_END
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKDirectionsTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKDirectionsTypes.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKDirectionsTypes.h	2019-05-31 00:59:43.000000000 -0700
 @@ -12,4 +12,4 @@
      MKDirectionsTransportTypeWalking = 1 << 1,
      MKDirectionsTransportTypeTransit NS_ENUM_AVAILABLE(10_11, 9_0) = 1 << 2, // Only supported for ETA calculations
      MKDirectionsTransportTypeAny = 0x0FFFFFFF
 -} NS_ENUM_AVAILABLE(10_9, 7_0) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
 +} NS_ENUM_AVAILABLE(10_9, 7_0) __TVOS_AVAILABLE(9_2) API_UNAVAILABLE(watchos);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKGeoJSONSerialization.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKGeoJSONSerialization.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeoJSONSerialization.h	2019-05-31 00:59:43.000000000 -0700
 @@ -0,0 +1,60 @@
 +//
 +//  MKGeoJSONSerialization.h
@@ -236,9 +330,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKGeodesicPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKGeodesicPolyline.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeodesicPolyline.h	2019-05-31 00:59:44.000000000 -0700
 @@ -13,7 +13,7 @@
   An MKGeodesicPolyline follows the shortest path along the surface of the earth,
   which may appear as a curved line when drawn on the projected MKMapView.
@@ -248,9 +342,76 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKGeodesicPolyline : MKPolyline
  
  + (instancetype)polylineWithPoints:(const MKMapPoint *)points count:(NSUInteger)count;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h	2018-10-19 17:06:01.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h	2019-06-02 01:37:53.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKGeometry.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKGeometry.h	2019-06-01 22:37:53.000000000 -0700
+@@ -67,21 +67,21 @@
+ typedef CGFloat MKZoomScale;
+ #endif
+ 
+-MK_EXTERN const MKMapSize MKMapSizeWorld API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN const MKMapSize MKMapSizeWorld NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ // The rect that contains every map point in the world.
+-MK_EXTERN const MKMapRect MKMapRectWorld API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN const MKMapRect MKMapRectWorld NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ 
+ // Conversion between unprojected and projected coordinates
+-MK_EXTERN MKMapPoint MKMapPointForCoordinate(CLLocationCoordinate2D coordinate) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN CLLocationCoordinate2D MKCoordinateForMapPoint(MKMapPoint mapPoint) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN MKMapPoint MKMapPointForCoordinate(CLLocationCoordinate2D coordinate) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++MK_EXTERN CLLocationCoordinate2D MKCoordinateForMapPoint(MKMapPoint mapPoint) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ 
+ // Conversion between distances and projected coordinates
+-MK_EXTERN CLLocationDistance MKMetersPerMapPointAtLatitude(CLLocationDegrees latitude) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN double MKMapPointsPerMeterAtLatitude(CLLocationDegrees latitude) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN CLLocationDistance MKMetersPerMapPointAtLatitude(CLLocationDegrees latitude) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++MK_EXTERN double MKMapPointsPerMeterAtLatitude(CLLocationDegrees latitude) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ 
+-MK_EXTERN CLLocationDistance MKMetersBetweenMapPoints(MKMapPoint a, MKMapPoint b) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN CLLocationDistance MKMetersBetweenMapPoints(MKMapPoint a, MKMapPoint b) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ 
+-MK_EXTERN const MKMapRect MKMapRectNull API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN const MKMapRect MKMapRectNull NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ 
+ #if (__IPHONE_4_0 <= __IPHONE_OS_VERSION_MAX_ALLOWED || __MAC_10_9 <= __MAC_OS_X_VERSION_MAX_ALLOWED)
+ 
+@@ -153,24 +153,24 @@
+ }
+ #endif
+ 
+-MK_EXTERN MKMapRect MKMapRectUnion(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapRect MKMapRectIntersection(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapRect MKMapRectInset(MKMapRect rect, double dx, double dy) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN MKMapRect MKMapRectOffset(MKMapRect rect, double dx, double dy) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN void MKMapRectDivide(MKMapRect rect, MKMapRect *slice, MKMapRect *remainder, double amount, CGRectEdge edge) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-
+-MK_EXTERN BOOL MKMapRectContainsPoint(MKMapRect rect, MKMapPoint point) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN BOOL MKMapRectContainsRect(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
+-MK_EXTERN BOOL MKMapRectIntersectsRect(MKMapRect rect1, MKMapRect rect2) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN MKMapRect MKMapRectUnion(MKMapRect rect1, MKMapRect rect2) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++MK_EXTERN MKMapRect MKMapRectIntersection(MKMapRect rect1, MKMapRect rect2) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++MK_EXTERN MKMapRect MKMapRectInset(MKMapRect rect, double dx, double dy) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++MK_EXTERN MKMapRect MKMapRectOffset(MKMapRect rect, double dx, double dy) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++MK_EXTERN void MKMapRectDivide(MKMapRect rect, MKMapRect *slice, MKMapRect *remainder, double amount, CGRectEdge edge) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++
++MK_EXTERN BOOL MKMapRectContainsPoint(MKMapRect rect, MKMapPoint point) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++MK_EXTERN BOOL MKMapRectContainsRect(MKMapRect rect1, MKMapRect rect2) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
++MK_EXTERN BOOL MKMapRectIntersectsRect(MKMapRect rect1, MKMapRect rect2) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ 
+-MK_EXTERN MKCoordinateRegion MKCoordinateRegionForMapRect(MKMapRect rect) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN MKCoordinateRegion MKCoordinateRegionForMapRect(MKMapRect rect) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ 
+-MK_EXTERN BOOL MKMapRectSpans180thMeridian(MKMapRect rect) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN BOOL MKMapRectSpans180thMeridian(MKMapRect rect) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ // For map rects that span the 180th meridian, this returns the portion of the rect
+ // that lies outside of the world rect wrapped around to the other side of the
+ // world.  The portion of the rect that lies inside the world rect can be 
+ // determined with MKMapRectIntersection(rect, MKMapRectWorld).
+-MK_EXTERN MKMapRect MKMapRectRemainder(MKMapRect rect) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2);
++MK_EXTERN MKMapRect MKMapRectRemainder(MKMapRect rect) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2);
+ 
+ 
+ @interface NSValue (NSValueMapKitGeometryExtensions)
 @@ -178,8 +178,8 @@
  + (NSValue *)valueWithMKCoordinate:(CLLocationCoordinate2D)coordinate __TVOS_AVAILABLE(9_2);
  + (NSValue *)valueWithMKCoordinateSpan:(MKCoordinateSpan)span __TVOS_AVAILABLE(9_2);
@@ -262,9 +423,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKLocalSearch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKLocalSearch.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearch.h	2019-05-31 00:59:44.000000000 -0700
 @@ -14,7 +14,7 @@
  
  typedef void (^MKLocalSearchCompletionHandler)(MKLocalSearchResponse * __nullable response, NSError * __nullable error);
@@ -274,9 +435,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKLocalSearch : NSObject
  
  // The request will be copied during initialization, so any changes made to the request
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKLocalSearchCompleter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKLocalSearchCompleter.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchCompleter.h	2019-05-31 00:59:44.000000000 -0700
 @@ -11,19 +11,28 @@
  NS_ASSUME_NONNULL_BEGIN
  
@@ -331,14 +492,14 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @end
  
  @interface MKLocalSearchRequest ()
--- (instancetype)initWithCompletion:(MKLocalSearchCompletion *)completion NS_AVAILABLE(10_11_4, 9_3) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
+-- (instancetype)initWithCompletion:(MKLocalSearchCompletion *)completion API_AVAILABLE(mac(10.11_4), ios(mac(10.11_4))) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
 +- (instancetype)initWithCompletion:(MKLocalSearchCompletion *)completion NS_DESIGNATED_INITIALIZER NS_AVAILABLE(10_11_4, 9_3) __TVOS_AVAILABLE(9_2) API_UNAVAILABLE(watchos);
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h	2019-05-31 03:59:42.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKLocalSearchRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKLocalSearchRequest.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchRequest.h	2019-05-31 00:59:42.000000000 -0700
 @@ -8,14 +8,28 @@
  #import <MapKit/MKFoundation.h>
  #import <MapKit/MKGeometry.h>
@@ -369,9 +530,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKLocalSearchResponse.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKLocalSearchResponse.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKLocalSearchResponse.h	2019-05-31 00:59:44.000000000 -0700
 @@ -12,7 +12,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -381,9 +542,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKLocalSearchResponse : NSObject
  
  // An array of MKMapItems sorted by relevance in descending order
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMapCamera.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMapCamera.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCamera.h	2019-05-31 00:59:43.000000000 -0700
 @@ -15,13 +15,14 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -401,9 +562,18 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  + (instancetype)camera;
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h	2019-05-31 03:59:43.000000000 -0400
+@@ -32,7 +33,7 @@
+ + (instancetype)cameraLookingAtCenterCoordinate:(CLLocationCoordinate2D)centerCoordinate
+                                    fromDistance:(CLLocationDistance)distance
+                                           pitch:(CGFloat)pitch
+-                                        heading:(CLLocationDirection)heading API_AVAILABLE(mac(10.11), ios(mac(10.11)));
++                                        heading:(CLLocationDirection)heading NS_AVAILABLE(10_11, 9_0);
+ 
+ 
+ @end
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMapCameraBoundary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMapCameraBoundary.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraBoundary.h	2019-05-31 00:59:43.000000000 -0700
 @@ -0,0 +1,29 @@
 +//
 +//  MKMapCameraBoundary.h
@@ -434,9 +604,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +NS_ASSUME_NONNULL_END
 +
 +#endif
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMapCameraZoomRange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMapCameraZoomRange.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapCameraZoomRange.h	2019-05-31 00:59:43.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
 +//  MKMapCameraZoomRange.h
@@ -470,9 +640,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +NS_ASSUME_NONNULL_END
 +
 +#endif
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMapItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMapItem.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapItem.h	2019-05-31 00:59:43.000000000 -0700
 @@ -7,6 +7,7 @@
  
  #import <MapKit/MKFoundation.h>
@@ -481,12 +651,15 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  NS_ASSUME_NONNULL_BEGIN
  
-@@ -24,29 +25,31 @@
+@@ -22,37 +23,39 @@
  
- @property (nonatomic, copy, nullable) NSTimeZone *timeZone NS_AVAILABLE(10_11, 9_0);
+ @property (nonatomic, strong, nullable) NSURL *url;
  
-+@property (nonatomic, copy, nullable) MKPointOfInterestCategory pointOfInterestCategory API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
+-@property (nonatomic, copy, nullable) NSTimeZone *timeZone API_AVAILABLE(mac(10.11), ios(mac(10.11)));
++@property (nonatomic, copy, nullable) NSTimeZone *timeZone NS_AVAILABLE(10_11, 9_0);
 +
++@property (nonatomic, copy, nullable) MKPointOfInterestCategory pointOfInterestCategory API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
+ 
  + (MKMapItem *)mapItemForCurrentLocation;
  - (instancetype)initWithPlacemark:(MKPlacemark *)placemark;
  
@@ -497,37 +670,44 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  @end
  
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeKey     NS_AVAILABLE(10_9, 6_0) __TVOS_PROHIBITED; // Key to a directions mode
--MK_EXTERN NSString * const MKLaunchOptionsMapTypeKey            NS_AVAILABLE(10_9, 6_0) __TVOS_PROHIBITED __WATCHOS_PROHIBITED; // Key to an NSNumber corresponding to a MKMapType
--MK_EXTERN NSString * const MKLaunchOptionsShowsTrafficKey       NS_AVAILABLE(10_9, 6_0) __TVOS_PROHIBITED __WATCHOS_PROHIBITED; // Key to a boolean NSNumber
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeKey     API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED; // Key to a directions mode
+-MK_EXTERN NSString * const MKLaunchOptionsMapTypeKey            API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED __WATCHOS_PROHIBITED; // Key to an NSNumber corresponding to a MKMapType
+-MK_EXTERN NSString * const MKLaunchOptionsShowsTrafficKey       API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED __WATCHOS_PROHIBITED; // Key to a boolean NSNumber
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeKey     NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos); // Key to a directions mode
 +MK_EXTERN NSString * const MKLaunchOptionsMapTypeKey            NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos, watchos); // Key to an NSNumber corresponding to a MKMapType
 +MK_EXTERN NSString * const MKLaunchOptionsShowsTrafficKey       NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos, watchos); // Key to a boolean NSNumber
  
  // Directions modes
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDefault NS_AVAILABLE(10_12, 10_0) __TVOS_PROHIBITED __WATCHOS_AVAILABLE(3_0); // Will pick the best directions mode, given the user's preferences
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDriving NS_AVAILABLE(10_9, 6_0) __TVOS_PROHIBITED;
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeWalking NS_AVAILABLE(10_9, 6_0) __TVOS_PROHIBITED;
--MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeTransit NS_AVAILABLE(10_11, 9_0) __TVOS_PROHIBITED;
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDefault API_AVAILABLE(mac(10.12), ios(mac(10.12))) __TVOS_PROHIBITED __WATCHOS_AVAILABLE(3_0); // Will pick the best directions mode, given the user's preferences
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDriving API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeWalking API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeTransit API_AVAILABLE(mac(10.11), ios(mac(10.11))) __TVOS_PROHIBITED;
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDefault NS_AVAILABLE(10_12, 10_0) __WATCHOS_AVAILABLE(3_0) API_UNAVAILABLE(tvos); // Will pick the best directions mode, given the user's preferences
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeDriving NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos);
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeWalking NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos);
 +MK_EXTERN NSString * const MKLaunchOptionsDirectionsModeTransit NS_AVAILABLE(10_11, 9_0) API_UNAVAILABLE(tvos);
  
  // If center and span are present, having a camera as well is undefined
--MK_EXTERN NSString * const MKLaunchOptionsMapCenterKey          NS_AVAILABLE(10_9, 6_0) __TVOS_PROHIBITED; // Key to an NSValue-encoded CLLocationCoordinate2D
--MK_EXTERN NSString * const MKLaunchOptionsMapSpanKey            NS_AVAILABLE(10_9, 6_0) __TVOS_PROHIBITED; // Key to an NSValue-encoded MKCoordinateSpan
+-MK_EXTERN NSString * const MKLaunchOptionsMapCenterKey          API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED; // Key to an NSValue-encoded CLLocationCoordinate2D
+-MK_EXTERN NSString * const MKLaunchOptionsMapSpanKey            API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED; // Key to an NSValue-encoded MKCoordinateSpan
 +MK_EXTERN NSString * const MKLaunchOptionsMapCenterKey          NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos); // Key to an NSValue-encoded CLLocationCoordinate2D
 +MK_EXTERN NSString * const MKLaunchOptionsMapSpanKey            NS_AVAILABLE(10_9, 6_0) API_UNAVAILABLE(tvos); // Key to an NSValue-encoded MKCoordinateSpan
  
--MK_EXTERN NSString * const MKLaunchOptionsCameraKey             NS_AVAILABLE(10_10, 7_1) __TVOS_PROHIBITED; // Key to MKMapCamera object
+-MK_EXTERN NSString * const MKLaunchOptionsCameraKey             API_AVAILABLE(mac(10.10), ios(mac(10.10))) __TVOS_PROHIBITED; // Key to MKMapCamera object
 +MK_EXTERN NSString * const MKLaunchOptionsCameraKey             NS_AVAILABLE(10_10, 7_1) API_UNAVAILABLE(tvos); // Key to MKMapCamera object
  
  
  @interface MKMapItem (MKMapItemSerialization) <NSSecureCoding>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h	2019-05-31 03:59:43.000000000 -0400
+ @end
+ 
+-MK_EXTERN NSString * const MKMapItemTypeIdentifier API_AVAILABLE(mac(10.13), ios(mac(10.13)));
++MK_EXTERN NSString * const MKMapItemTypeIdentifier NS_AVAILABLE(10_13, 11_0);
+ 
+ 
+ #if TARGET_OS_IOS
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMapSnapshot.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMapSnapshot.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshot.h	2019-05-31 00:59:43.000000000 -0700
 @@ -16,12 +16,13 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -543,9 +723,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  #else
  @property (nonatomic, readonly) NSImage *image;
  @property (nonatomic, readonly) NSAppearance *appearance API_AVAILABLE(macos(10.14)) API_UNAVAILABLE(ios, tvos, watchos);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMapSnapshotOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMapSnapshotOptions.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotOptions.h	2019-05-31 00:59:43.000000000 -0700
 @@ -13,9 +13,11 @@
  #import <MapKit/MKTypes.h>
  #import <MapKit/MKMapView.h>
@@ -579,9 +759,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  #endif
  
  @end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMapSnapshotter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMapSnapshotter.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapSnapshotter.h	2019-05-31 00:59:43.000000000 -0700
 @@ -14,7 +14,7 @@
  
  typedef void (^MKMapSnapshotCompletionHandler)(MKMapSnapshot * __nullable snapshot, NSError * __nullable error);
@@ -591,9 +771,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKMapSnapshotter : NSObject
  
  - (instancetype)initWithOptions:(MKMapSnapshotOptions *)options NS_DESIGNATED_INITIALIZER;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h	2018-10-19 17:06:01.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h	2019-06-01 16:44:13.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMapView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMapView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMapView.h	2019-06-01 13:44:13.000000000 -0700
 @@ -20,7 +20,10 @@
  
  @class MKUserLocation;
@@ -614,8 +794,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +	MKUserTrackingModeFollowWithHeading API_UNAVAILABLE(tvos), // the map follows the user's location and heading
 +} NS_ENUM_AVAILABLE(NA, 5_0) __TVOS_AVAILABLE(9_2) API_UNAVAILABLE(watchos);
  
- MK_EXTERN NSString * const MKMapViewDefaultAnnotationViewReuseIdentifier NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
- MK_EXTERN NSString * const MKMapViewDefaultClusterAnnotationViewReuseIdentifier NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
+-MK_EXTERN NSString * const MKMapViewDefaultAnnotationViewReuseIdentifier API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
+-MK_EXTERN NSString * const MKMapViewDefaultClusterAnnotationViewReuseIdentifier API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
++MK_EXTERN NSString * const MKMapViewDefaultAnnotationViewReuseIdentifier NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
++MK_EXTERN NSString * const MKMapViewDefaultClusterAnnotationViewReuseIdentifier NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
  
  #if TARGET_OS_IPHONE
 -NS_CLASS_AVAILABLE(NA, 3_0) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED
@@ -623,25 +805,29 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKMapView : UIView <NSCoding>
  #else
  NS_CLASS_AVAILABLE(10_9, NA)
-@@ -80,6 +83,12 @@
- @property (nonatomic, copy) MKMapCamera *camera NS_AVAILABLE(10_9, 7_0);
- - (void)setCamera:(MKMapCamera *)camera animated:(BOOL)animated NS_AVAILABLE(10_9, 7_0);
+@@ -77,8 +80,14 @@
+ - (MKMapRect)mapRectThatFits:(MKMapRect)mapRect edgePadding:(NSEdgeInsets)insets;
+ #endif
  
+-@property (nonatomic, copy) MKMapCamera *camera API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)setCamera:(MKMapCamera *)camera animated:(BOOL)animated API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++@property (nonatomic, copy) MKMapCamera *camera NS_AVAILABLE(10_9, 7_0);
++- (void)setCamera:(MKMapCamera *)camera animated:(BOOL)animated NS_AVAILABLE(10_9, 7_0);
++
 +@property (nonatomic, copy, null_resettable) MKMapCameraZoomRange *cameraZoomRange API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +- (void)setCameraZoomRange:(nullable MKMapCameraZoomRange *)cameraZoomRange animated:(BOOL)animated API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +
 +@property (nonatomic, copy, nullable) MKMapCameraBoundary *cameraBoundary API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +- (void)setCameraBoundary:(nullable MKMapCameraBoundary *)cameraBoundary animated:(BOOL)animated API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
-+
+ 
  #if TARGET_OS_IPHONE
  - (CGPoint)convertCoordinate:(CLLocationCoordinate2D)coordinate toPointToView:(nullable UIView *)view;
- - (CLLocationCoordinate2D)convertPoint:(CGPoint)point toCoordinateFromView:(nullable UIView *)view;
-@@ -97,18 +106,19 @@
+@@ -97,20 +106,21 @@
  @property (nonatomic, getter=isZoomEnabled) BOOL zoomEnabled;
  @property (nonatomic, getter=isScrollEnabled) BOOL scrollEnabled;
  // Rotate and pitch are enabled by default on Mac OS X and on iOS 7.0 and later.
--@property (nonatomic, getter=isRotateEnabled) BOOL rotateEnabled NS_AVAILABLE(10_9, 7_0) __TVOS_PROHIBITED;
--@property (nonatomic, getter=isPitchEnabled) BOOL pitchEnabled NS_AVAILABLE(10_9, 7_0) __TVOS_PROHIBITED;
+-@property (nonatomic, getter=isRotateEnabled) BOOL rotateEnabled API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-@property (nonatomic, getter=isPitchEnabled) BOOL pitchEnabled API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
 +@property (nonatomic, getter=isRotateEnabled) BOOL rotateEnabled NS_AVAILABLE(10_9, 7_0) API_UNAVAILABLE(tvos);
 +@property (nonatomic, getter=isPitchEnabled) BOOL pitchEnabled NS_AVAILABLE(10_9, 7_0) API_UNAVAILABLE(tvos);
  
@@ -652,17 +838,52 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  #endif
  
  
--@property (nonatomic) BOOL showsCompass NS_AVAILABLE(10_9, 9_0) __TVOS_PROHIBITED;
+-@property (nonatomic) BOOL showsCompass API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
+-@property (nonatomic) BOOL showsScale API_AVAILABLE(mac(10.10), ios(mac(10.10)));
 +@property (nonatomic) BOOL showsCompass NS_AVAILABLE(10_9, 9_0) API_UNAVAILABLE(tvos);
- @property (nonatomic) BOOL showsScale NS_AVAILABLE(10_10, 9_0);
++@property (nonatomic) BOOL showsScale NS_AVAILABLE(10_10, 9_0);
  
--@property (nonatomic) BOOL showsPointsOfInterest NS_AVAILABLE(10_9, 7_0); // Affects MKMapTypeStandard and MKMapTypeHybrid
+-@property (nonatomic) BOOL showsPointsOfInterest API_AVAILABLE(mac(10.9), ios(mac(10.9))); // Affects MKMapTypeStandard and MKMapTypeHybrid
+-@property (nonatomic) BOOL showsBuildings API_AVAILABLE(mac(10.9), ios(mac(10.9))); // Affects MKMapTypeStandard
+-@property (nonatomic) BOOL showsTraffic API_AVAILABLE(mac(10.11), ios(mac(10.11))); // Affects MKMapTypeStandard and MKMapTypeHybrid
 +@property (nonatomic, copy, nullable) MKPointOfInterestFilter *pointOfInterestFilter API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +@property (nonatomic) BOOL showsPointsOfInterest API_DEPRECATED("Use pointOfInterestFilter", macos(10.9, 10.15), ios(7.0, 13.0), tvos(9.0, 13.0)) API_UNAVAILABLE(watchos); // Affects MKMapTypeStandard and MKMapTypeHybrid
- @property (nonatomic) BOOL showsBuildings NS_AVAILABLE(10_9, 7_0); // Affects MKMapTypeStandard
- @property (nonatomic) BOOL showsTraffic NS_AVAILABLE(10_11, 9_0); // Affects MKMapTypeStandard and MKMapTypeHybrid
++@property (nonatomic) BOOL showsBuildings NS_AVAILABLE(10_9, 7_0); // Affects MKMapTypeStandard
++@property (nonatomic) BOOL showsTraffic NS_AVAILABLE(10_11, 9_0); // Affects MKMapTypeStandard and MKMapTypeHybrid
  
-@@ -166,7 +176,7 @@
+ // Set to YES to add the user location annotation to the map and start updating its location
+ @property (nonatomic) BOOL showsUserLocation;
+@@ -135,7 +145,7 @@
+ - (void)removeAnnotations:(NSArray<id<MKAnnotation>> *)annotations;
+ 
+ @property (nonatomic, readonly) NSArray<id<MKAnnotation>> *annotations;
+-- (NSSet<id<MKAnnotation>> *)annotationsInMapRect:(MKMapRect)mapRect API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (NSSet<id<MKAnnotation>> *)annotationsInMapRect:(MKMapRect)mapRect NS_AVAILABLE(10_9, 4_2);
+ 
+ // Currently displayed view for an annotation; returns nil if the view for the annotation isn't being displayed.
+ - (nullable MKAnnotationView *)viewForAnnotation:(id <MKAnnotation>)annotation;
+@@ -144,10 +154,10 @@
+ - (nullable MKAnnotationView *)dequeueReusableAnnotationViewWithIdentifier:(NSString *)identifier;
+ 
+ // Used by the delegate to acquire a reusable annotation view, or create a new view for registered class, in lieu of allocating a new one. Throws an exception if view could not be aquired.
+-- (MKAnnotationView *)dequeueReusableAnnotationViewWithIdentifier:(NSString *)identifier forAnnotation:(id<MKAnnotation>)annotation API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
++- (MKAnnotationView *)dequeueReusableAnnotationViewWithIdentifier:(NSString *)identifier forAnnotation:(id<MKAnnotation>)annotation NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
+ 
+ // Register a MKAnnotationView subclass to be instantiated when dequeueReusableAnnotationViewWithIdentifier: does not have a view to reuse.
+-- (void)registerClass:(nullable Class)viewClass forAnnotationViewWithReuseIdentifier:(NSString *)identifier API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0);
++- (void)registerClass:(nullable Class)viewClass forAnnotationViewWithReuseIdentifier:(NSString *)identifier NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0);
+ 
+ // Select or deselect a given annotation.  Asks the delegate for the corresponding annotation view if necessary.
+ - (void)selectAnnotation:(id <MKAnnotation>)annotation animated:(BOOL)animated;
+@@ -159,55 +169,55 @@
+ @property (nonatomic, readonly) CGRect annotationVisibleRect;
+ 
+ // Position the map such that the provided array of annotations are all visible to the fullest extent possible.
+-- (void)showAnnotations:(NSArray<id<MKAnnotation>> *)annotations animated:(BOOL)animated API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)showAnnotations:(NSArray<id<MKAnnotation>> *)annotations animated:(BOOL)animated NS_AVAILABLE(10_9, 7_0);
+ 
+ @end
+ 
  typedef NS_ENUM(NSInteger, MKOverlayLevel) {
      MKOverlayLevelAboveRoads = 0, // note that labels include shields and point of interest icons.
      MKOverlayLevelAboveLabels
@@ -671,7 +892,39 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  @interface MKMapView (OverlaysAPI)
  
-@@ -195,7 +205,7 @@
+ // Overlays are models used to represent areas to be drawn on top of the map.
+ // This is in contrast to annotations, which represent points on the map.
+ // Implement -mapView:rendererForOverlay: on MKMapViewDelegate to return the renderer for each overlay.
+-- (void)addOverlay:(id <MKOverlay>)overlay level:(MKOverlayLevel)level API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays level:(MKOverlayLevel)level API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)addOverlay:(id <MKOverlay>)overlay level:(MKOverlayLevel)level NS_AVAILABLE(10_9, 7_0);
++- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays level:(MKOverlayLevel)level NS_AVAILABLE(10_9, 7_0);
+ 
+-- (void)removeOverlay:(id <MKOverlay>)overlay API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)removeOverlays:(NSArray<id<MKOverlay>> *)overlays API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)removeOverlay:(id <MKOverlay>)overlay NS_AVAILABLE(10_9, 4_0);
++- (void)removeOverlays:(NSArray<id<MKOverlay>> *)overlays NS_AVAILABLE(10_9, 4_0);
+ 
+-- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index level:(MKOverlayLevel)level API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index level:(MKOverlayLevel)level NS_AVAILABLE(10_9, 7_0);
+ 
+-- (void)insertOverlay:(id <MKOverlay>)overlay aboveOverlay:(id <MKOverlay>)sibling API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)insertOverlay:(id <MKOverlay>)overlay belowOverlay:(id <MKOverlay>)sibling API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)insertOverlay:(id <MKOverlay>)overlay aboveOverlay:(id <MKOverlay>)sibling NS_AVAILABLE(10_9, 4_0);
++- (void)insertOverlay:(id <MKOverlay>)overlay belowOverlay:(id <MKOverlay>)sibling NS_AVAILABLE(10_9, 4_0);
+ 
+-- (void)exchangeOverlay:(id <MKOverlay>)overlay1 withOverlay:(id <MKOverlay>)overlay2 API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)exchangeOverlay:(id <MKOverlay>)overlay1 withOverlay:(id <MKOverlay>)overlay2 NS_AVAILABLE(10_9, 7_0);
+ 
+-@property (nonatomic, readonly) NSArray<id<MKOverlay>> *overlays API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (NSArray<id<MKOverlay>> *)overlaysInLevel:(MKOverlayLevel)level API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++@property (nonatomic, readonly) NSArray<id<MKOverlay>> *overlays NS_AVAILABLE(10_9, 4_0);
++- (NSArray<id<MKOverlay>> *)overlaysInLevel:(MKOverlayLevel)level NS_AVAILABLE(10_9, 7_0);
+ 
+ // Current renderer for overlay; returns nil if the overlay is not shown.
+-- (nullable MKOverlayRenderer *)rendererForOverlay:(id <MKOverlay>)overlay API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (nullable MKOverlayRenderer *)rendererForOverlay:(id <MKOverlay>)overlay NS_AVAILABLE(10_9, 7_0);
+ 
  #if TARGET_OS_IPHONE
  // Currently displayed view for overlay; returns nil if the view has not been created yet.
  // Prefer using MKOverlayRenderer and -rendererForOverlay.
@@ -680,7 +933,15 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  #endif
  
  // These methods operate implicitly on overlays in MKOverlayLevelAboveLabels and may be deprecated in a future release in favor of the methods that specify the level.
-@@ -207,7 +217,7 @@
+-- (void)addOverlay:(id <MKOverlay>)overlay API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)addOverlay:(id <MKOverlay>)overlay NS_AVAILABLE(10_9, 4_0);
++- (void)addOverlays:(NSArray<id<MKOverlay>> *)overlays NS_AVAILABLE(10_9, 4_0);
+ 
+-- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)exchangeOverlayAtIndex:(NSUInteger)index1 withOverlayAtIndex:(NSUInteger)index2 API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)insertOverlay:(id <MKOverlay>)overlay atIndex:(NSUInteger)index NS_AVAILABLE(10_9, 4_0);
++- (void)exchangeOverlayAtIndex:(NSUInteger)index1 withOverlayAtIndex:(NSUInteger)index2 NS_AVAILABLE(10_9, 4_0);
  
  @end
  
@@ -689,7 +950,18 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @protocol MKMapViewDelegate <NSObject>
  @optional
  
-@@ -235,7 +245,7 @@
+@@ -220,8 +230,8 @@
+ - (void)mapViewDidFinishLoadingMap:(MKMapView *)mapView;
+ - (void)mapViewDidFailLoadingMap:(MKMapView *)mapView withError:(NSError *)error;
+ 
+-- (void)mapViewWillStartRenderingMap:(MKMapView *)mapView API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapViewDidFinishRenderingMap:(MKMapView *)mapView fullyRendered:(BOOL)fullyRendered API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)mapViewWillStartRenderingMap:(MKMapView *)mapView NS_AVAILABLE(10_9, 7_0);
++- (void)mapViewDidFinishRenderingMap:(MKMapView *)mapView fullyRendered:(BOOL)fullyRendered NS_AVAILABLE(10_9, 7_0);
+ 
+ // mapView:viewForAnnotation: provides the view for each annotation.
+ // This method may be called for all or some of the added annotations.
+@@ -235,37 +245,37 @@
  
  #if TARGET_OS_IPHONE
  // mapView:annotationView:calloutAccessoryControlTapped: is called when the user taps on left & right callout accessory UIControls.
@@ -697,17 +969,32 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +- (void)mapView:(MKMapView *)mapView annotationView:(MKAnnotationView *)view calloutAccessoryControlTapped:(UIControl *)control API_UNAVAILABLE(tvos);
  #endif
  
- - (void)mapView:(MKMapView *)mapView didSelectAnnotationView:(MKAnnotationView *)view NS_AVAILABLE(10_9, 4_0);
-@@ -247,7 +257,7 @@
- - (void)mapView:(MKMapView *)mapView didFailToLocateUserWithError:(NSError *)error NS_AVAILABLE(10_9, 4_0);
+-- (void)mapView:(MKMapView *)mapView didSelectAnnotationView:(MKAnnotationView *)view API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapView:(MKMapView *)mapView didDeselectAnnotationView:(MKAnnotationView *)view API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)mapView:(MKMapView *)mapView didSelectAnnotationView:(MKAnnotationView *)view NS_AVAILABLE(10_9, 4_0);
++- (void)mapView:(MKMapView *)mapView didDeselectAnnotationView:(MKAnnotationView *)view NS_AVAILABLE(10_9, 4_0);
+ 
+-- (void)mapViewWillStartLocatingUser:(MKMapView *)mapView API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapViewDidStopLocatingUser:(MKMapView *)mapView API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapView:(MKMapView *)mapView didUpdateUserLocation:(MKUserLocation *)userLocation API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapView:(MKMapView *)mapView didFailToLocateUserWithError:(NSError *)error API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (void)mapViewWillStartLocatingUser:(MKMapView *)mapView NS_AVAILABLE(10_9, 4_0);
++- (void)mapViewDidStopLocatingUser:(MKMapView *)mapView NS_AVAILABLE(10_9, 4_0);
++- (void)mapView:(MKMapView *)mapView didUpdateUserLocation:(MKUserLocation *)userLocation NS_AVAILABLE(10_9, 4_0);
++- (void)mapView:(MKMapView *)mapView didFailToLocateUserWithError:(NSError *)error NS_AVAILABLE(10_9, 4_0);
  
  - (void)mapView:(MKMapView *)mapView annotationView:(MKAnnotationView *)view didChangeDragState:(MKAnnotationViewDragState)newState 
--   fromOldState:(MKAnnotationViewDragState)oldState NS_AVAILABLE(10_9, 4_0) __TVOS_PROHIBITED;
+-   fromOldState:(MKAnnotationViewDragState)oldState API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
 +   fromOldState:(MKAnnotationViewDragState)oldState NS_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(tvos);
  
  #if TARGET_OS_IPHONE
  - (void)mapView:(MKMapView *)mapView didChangeUserTrackingMode:(MKUserTrackingMode)mode animated:(BOOL)animated NS_AVAILABLE(NA, 5_0);
-@@ -258,14 +268,14 @@
+ #endif
+ 
+-- (MKOverlayRenderer *)mapView:(MKMapView *)mapView rendererForOverlay:(id <MKOverlay>)overlay API_AVAILABLE(mac(10.9), ios(mac(10.9)));
+-- (void)mapView:(MKMapView *)mapView didAddOverlayRenderers:(NSArray<MKOverlayRenderer *> *)renderers API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (MKOverlayRenderer *)mapView:(MKMapView *)mapView rendererForOverlay:(id <MKOverlay>)overlay NS_AVAILABLE(10_9, 7_0);
++- (void)mapView:(MKMapView *)mapView didAddOverlayRenderers:(NSArray<MKOverlayRenderer *> *)renderers NS_AVAILABLE(10_9, 7_0);
  
  #if TARGET_OS_IPHONE
  // Prefer -mapView:rendererForOverlay:
@@ -720,14 +1007,14 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  #endif
  
  // Return nil for default MKClusterAnnotation, it is illegal to return a cluster annotation not containing the identical array of member annotations given.
--- (MKClusterAnnotation *)mapView:(MKMapView *)mapView clusterAnnotationForMemberAnnotations:(NSArray<id<MKAnnotation>>*)memberAnnotations NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
+-- (MKClusterAnnotation *)mapView:(MKMapView *)mapView clusterAnnotationForMemberAnnotations:(NSArray<id<MKAnnotation>>*)memberAnnotations API_AVAILABLE(mac(10.13), ios(mac(10.13))) __TVOS_AVAILABLE(11_0) __WATCHOS_PROHIBITED;
 +- (MKClusterAnnotation *)mapView:(MKMapView *)mapView clusterAnnotationForMemberAnnotations:(NSArray<id<MKAnnotation>>*)memberAnnotations NS_AVAILABLE(10_13, 11_0) __TVOS_AVAILABLE(11_0) API_UNAVAILABLE(watchos);
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMarkerAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMarkerAnnotationView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMarkerAnnotationView.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMarkerAnnotationView.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMarkerAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMarkerAnnotationView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMarkerAnnotationView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMarkerAnnotationView.h	2019-05-31 00:59:43.000000000 -0700
 @@ -14,7 +14,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -737,9 +1024,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKMarkerAnnotationView : MKAnnotationView
  
  @property (nonatomic) MKFeatureVisibility titleVisibility;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMultiPoint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMultiPoint.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPoint.h	2019-05-31 00:59:43.000000000 -0700
 @@ -12,7 +12,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -749,9 +1036,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKMultiPoint : MKShape
  
  - (MKMapPoint *)points NS_RETURNS_INNER_POINTER;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMultiPolygon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMultiPolygon.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygon.h	2019-05-31 00:59:43.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
 +//  MKMultiPolygon.h
@@ -776,9 +1063,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMultiPolygonRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMultiPolygonRenderer.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolygonRenderer.h	2019-05-31 00:59:43.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
 +//  MKMultiPolygonRenderer.h
@@ -802,9 +1089,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMultiPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMultiPolyline.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolyline.h	2019-05-31 00:59:43.000000000 -0700
 @@ -0,0 +1,23 @@
 +//
 +//  MKMultiPolyline.h
@@ -829,9 +1116,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKMultiPolylineRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKMultiPolylineRenderer.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKMultiPolylineRenderer.h	2019-05-31 00:59:44.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
 +//  MKMultiPolylineRenderer.h
@@ -855,9 +1142,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKOverlay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKOverlay.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlay.h	2019-05-31 00:59:43.000000000 -0700
 @@ -12,7 +12,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -867,9 +1154,18 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @protocol MKOverlay <MKAnnotation>
  @required
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h	2019-05-31 03:59:43.000000000 -0400
+@@ -29,7 +29,7 @@
+ - (BOOL)intersectsMapRect:(MKMapRect)mapRect;
+ 
+ // If this method is implemented and returns YES, MKMapView may use it as a hint to skip loading or drawing the built in map content in the area covered by this overlay.
+-- (BOOL)canReplaceMapContent API_AVAILABLE(mac(10.9), ios(mac(10.9)));
++- (BOOL)canReplaceMapContent NS_AVAILABLE(10_9, 7_0);
+ 
+ @end
+ 
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKOverlayPathRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKOverlayPathRenderer.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathRenderer.h	2019-05-31 00:59:43.000000000 -0700
 @@ -15,7 +15,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -896,9 +1192,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  // subclassers should override this to create a path and then set it on
  // themselves with self.path = newPath;
  - (void)createPath;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathView.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathView.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKOverlayPathView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKOverlayPathView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayPathView.h	2019-05-31 00:59:43.000000000 -0700
 @@ -14,7 +14,7 @@
  #import <MapKit/MKOverlayView.h>
  
@@ -908,9 +1204,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKOverlayPathView : MKOverlayView
  
  @property (strong) UIColor *fillColor NS_DEPRECATED_IOS(4_0, 7_0);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKOverlayRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKOverlayRenderer.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayRenderer.h	2019-05-31 00:59:44.000000000 -0700
 @@ -11,7 +11,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -935,13 +1231,13 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  // Road widths are typically not drawn to scale on the map.  This function
  // returns the approximate width in points of roads at the specified zoomScale.
  // The result of this function is suitable for use with CGContextSetLineWidth.
--MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
+-MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_AVAILABLE(9_2) __WATCHOS_PROHIBITED;
 +MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) NS_AVAILABLE(10_9, 4_0) __TVOS_AVAILABLE(9_2) API_UNAVAILABLE(watchos);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayView.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayView.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKOverlayView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKOverlayView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKOverlayView.h	2019-05-31 00:59:44.000000000 -0700
 @@ -15,7 +15,7 @@
  
  
@@ -955,14 +1251,14 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  // Road widths are typically not drawn to scale on the map.  This function
  // returns the approximate width in points of roads at the specified zoomScale.
  // The result of this function is suitable for use with CGContextSetLineWidth.
--MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) NS_AVAILABLE(10_9, 4_0) __WATCHOS_PROHIBITED;
+-MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) API_AVAILABLE(mac(10.9), ios(mac(10.9))) __WATCHOS_PROHIBITED;
 +MK_EXTERN CGFloat MKRoadWidthAtZoomScale(MKZoomScale zoomScale) NS_AVAILABLE(10_9, 4_0) API_UNAVAILABLE(watchos);
  
  #endif // MK_SUPPORTS_VIEW_CLASSES
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h	2019-05-31 03:59:44.000000000 -0400
-@@ -15,11 +15,11 @@
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPinAnnotationView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPinAnnotationView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPinAnnotationView.h	2019-05-31 00:59:44.000000000 -0700
+@@ -15,32 +15,32 @@
      MKPinAnnotationColorRed = 0,
      MKPinAnnotationColorGreen,
      MKPinAnnotationColorPurple
@@ -976,7 +1272,28 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKPinAnnotationView : MKAnnotationView
  
  #if TARGET_OS_IPHONE
-@@ -40,7 +40,7 @@
+-+ (UIColor *)redPinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-+ (UIColor *)greenPinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-+ (UIColor *)purplePinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+++ (UIColor *)redPinColor NS_AVAILABLE(10_11, 9_0);
+++ (UIColor *)greenPinColor NS_AVAILABLE(10_11, 9_0);
+++ (UIColor *)purplePinColor NS_AVAILABLE(10_11, 9_0);
+ #else
+-+ (NSColor *)redPinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-+ (NSColor *)greenPinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+-+ (NSColor *)purplePinColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
+++ (NSColor *)redPinColor NS_AVAILABLE(10_11, 9_0);
+++ (NSColor *)greenPinColor NS_AVAILABLE(10_11, 9_0);
+++ (NSColor *)purplePinColor NS_AVAILABLE(10_11, 9_0);
+ #endif
+ 
+ #if TARGET_OS_IPHONE
+-@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) UIColor *pinTintColor API_AVAILABLE(mac(10.11), ios(mac(10.11))) UI_APPEARANCE_SELECTOR;
++@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) UIColor *pinTintColor NS_AVAILABLE(10_11, 9_0) UI_APPEARANCE_SELECTOR;
+ #else
+-@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) NSColor *pinTintColor API_AVAILABLE(mac(10.11), ios(mac(10.11)));
++@property (NS_NONATOMIC_IOSONLY, strong, null_resettable) NSColor *pinTintColor NS_AVAILABLE(10_11, 9_0);
+ #endif
  
  @property (nonatomic) BOOL animatesDrop;
  
@@ -985,9 +1302,30 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPlacemark.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPlacemark.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPlacemark.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPlacemark.h	2019-05-31 00:59:43.000000000 -0700
+@@ -16,7 +16,7 @@
+ NS_CLASS_AVAILABLE(10_9, 3_0) __TVOS_AVAILABLE(9_2)
+ @interface MKPlacemark : CLPlacemark <MKAnnotation>
+ 
+-- (instancetype)initWithCoordinate:(CLLocationCoordinate2D)coordinate API_AVAILABLE(mac(10.12), ios(mac(10.12))) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
++- (instancetype)initWithCoordinate:(CLLocationCoordinate2D)coordinate NS_AVAILABLE(10_12, 10_0) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
+ 
+ // An address dictionary is a dictionary in the same form as returned by 
+ // ABRecordCopyValue(person, kABPersonAddressProperty).
+@@ -24,7 +24,7 @@
+                  addressDictionary:(nullable NSDictionary<NSString *, id> *)addressDictionary;
+ 
+ - (instancetype)initWithCoordinate:(CLLocationCoordinate2D)coordinate
+-                 postalAddress:(nonnull CNPostalAddress *)postalAddress API_AVAILABLE(mac(10.12), ios(mac(10.12))) __WATCHOS_AVAILABLE(3_0) __TVOS_UNAVAILABLE;
++                 postalAddress:(nonnull CNPostalAddress *)postalAddress NS_AVAILABLE(10_12, 10_0) __WATCHOS_AVAILABLE(3_0) __TVOS_UNAVAILABLE;
+ 
+ // To create an MKPlacemark from a CLPlacemark, call [MKPlacemark initWithPlacemark:] passing the CLPlacemark instance that is returned by CLGeocoder.
+ // See CLGeocoder.h and CLPlacemark.h in CoreLocation for more information.
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPointAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPointAnnotation.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointAnnotation.h	2019-05-31 00:59:43.000000000 -0700
 @@ -12,9 +12,13 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1003,9 +1341,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @property (nonatomic, assign) CLLocationCoordinate2D coordinate;
  
  @end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h	2019-06-02 01:39:38.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPointOfInterestCategory.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPointOfInterestCategory.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestCategory.h	2019-06-01 22:39:38.000000000 -0700
 @@ -0,0 +1,53 @@
 +//
 +//  MKPointOfInterestCategory.h
@@ -1060,9 +1398,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +MK_EXTERN MKPointOfInterestCategory const MKPointOfInterestCategoryUniversity API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +MK_EXTERN MKPointOfInterestCategory const MKPointOfInterestCategoryWinery API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
 +MK_EXTERN MKPointOfInterestCategory const MKPointOfInterestCategoryZoo API_AVAILABLE(ios(13.0), macos(10.15), tvos(13.0)) API_UNAVAILABLE(watchos);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPointOfInterestFilter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPointOfInterestFilter.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPointOfInterestFilter.h	2019-05-31 00:59:44.000000000 -0700
 @@ -0,0 +1,27 @@
 +//
 +//  MKPointOfInterestFilter.h
@@ -1091,9 +1429,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPolygon.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPolygon.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygon.h	2019-05-31 00:59:43.000000000 -0700
 @@ -11,7 +11,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1112,9 +1450,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h	2018-10-19 17:07:13.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPolygonRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPolygonRenderer.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonRenderer.h	2019-05-31 00:59:43.000000000 -0700
 @@ -10,7 +10,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1124,9 +1462,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKPolygonRenderer : MKOverlayPathRenderer
  
  - (instancetype)initWithPolygon:(MKPolygon *)polygon;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonView.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonView.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPolygonView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPolygonView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolygonView.h	2019-05-31 00:59:44.000000000 -0700
 @@ -13,7 +13,7 @@
  #import <MapKit/MKOverlayPathView.h>
  
@@ -1136,9 +1474,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKPolygonView : MKOverlayPathView
  
  - (instancetype)initWithPolygon:(MKPolygon *)polygon NS_DEPRECATED_IOS(4_0, 7_0);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPolyline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPolyline.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolyline.h	2019-05-31 00:59:44.000000000 -0700
 @@ -11,7 +11,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1148,9 +1486,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKPolyline : MKMultiPoint <MKOverlay>
  
  + (instancetype)polylineWithPoints:(const MKMapPoint *)points count:(NSUInteger)count;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPolylineRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPolylineRenderer.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineRenderer.h	2019-05-31 00:59:44.000000000 -0700
 @@ -11,7 +11,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1160,9 +1498,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKPolylineRenderer : MKOverlayPathRenderer
  
  - (instancetype)initWithPolyline:(MKPolyline *)polyline;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineView.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineView.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKPolylineView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineView.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKPolylineView.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKPolylineView.h	2019-05-31 00:59:43.000000000 -0700
 @@ -15,7 +15,7 @@
  #import <MapKit/MKOverlayPathView.h>
  
@@ -1172,9 +1510,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKPolylineView : MKOverlayPathView
  
  - (instancetype)initWithPolyline:(MKPolyline *)polyline NS_DEPRECATED_IOS(4_0, 7_0);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKReverseGeocoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKReverseGeocoder.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKReverseGeocoder.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKReverseGeocoder.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKReverseGeocoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKReverseGeocoder.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKReverseGeocoder.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKReverseGeocoder.h	2019-05-31 00:59:43.000000000 -0700
 @@ -15,7 +15,7 @@
  
  // MKReverseGeocoder is now deprecated.
@@ -1193,9 +1531,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @protocol MKReverseGeocoderDelegate <NSObject>
  @required
  - (void)reverseGeocoder:(MKReverseGeocoder *)geocoder didFindPlacemark:(MKPlacemark *)placemark NS_DEPRECATED_IOS(3_0,5_0);
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKShape.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKShape.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKShape.h	2019-05-31 00:59:43.000000000 -0700
 @@ -10,7 +10,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1205,9 +1543,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKShape : NSObject <MKAnnotation>
  
  @property (nonatomic, copy, nullable) NSString *title;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKTileOverlay.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKTileOverlay.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlay.h	2019-05-31 00:59:44.000000000 -0700
 @@ -11,20 +11,20 @@
  NS_ASSUME_NONNULL_BEGIN
  
@@ -1235,9 +1573,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  @property (nonatomic) BOOL canReplaceMapContent;
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKTileOverlayRenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKTileOverlayRenderer.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTileOverlayRenderer.h	2019-05-31 00:59:44.000000000 -0700
 @@ -11,7 +11,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1247,9 +1585,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKTileOverlayRenderer : MKOverlayRenderer
  
  - (instancetype)initWithTileOverlay:(MKTileOverlay *)overlay;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKTypes.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKTypes.h	2019-05-31 00:59:43.000000000 -0700
 @@ -16,7 +16,7 @@
      MKMapTypeSatelliteFlyover NS_ENUM_AVAILABLE(10_11, 9_0),
      MKMapTypeHybridFlyover NS_ENUM_AVAILABLE(10_11, 9_0),
@@ -1277,9 +1615,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +} API_AVAILABLE(ios(11.0), tvos(11.0)) API_UNAVAILABLE(macos, watchos);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h	2019-05-31 03:59:44.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKUserLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKUserLocation.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserLocation.h	2019-05-31 00:59:44.000000000 -0700
 @@ -13,7 +13,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1293,14 +1631,14 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @property (readonly, nonatomic, nullable) CLLocation *location;
  
  // Returns nil if not in MKUserTrackingModeFollowWithHeading
--@property (readonly, nonatomic, nullable) CLHeading *heading NS_AVAILABLE(10_9, 5_0) __TVOS_PROHIBITED;
+-@property (readonly, nonatomic, nullable) CLHeading *heading API_AVAILABLE(mac(10.9), ios(mac(10.9))) __TVOS_PROHIBITED;
 +@property (readonly, nonatomic, nullable) CLHeading *heading NS_AVAILABLE(10_9, 5_0) API_UNAVAILABLE(tvos);
  
  // The title to be displayed for the user location annotation.
  @property (nonatomic, copy, nullable) NSString *title;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserTrackingBarButtonItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserTrackingBarButtonItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserTrackingBarButtonItem.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserTrackingBarButtonItem.h	2019-05-31 03:59:43.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MKUserTrackingBarButtonItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserTrackingBarButtonItem.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MKUserTrackingBarButtonItem.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKUserTrackingBarButtonItem.h	2019-05-31 00:59:43.000000000 -0700
 @@ -15,7 +15,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -1310,9 +1648,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  @interface MKUserTrackingBarButtonItem : UIBarButtonItem
  
  - (instancetype)initWithMapView:(nullable MKMapView *)mapView NS_DESIGNATED_INITIALIZER;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes	2018-10-17 01:13:54.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes	2019-05-29 18:48:15.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MapKit.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes
+--- /tmp/66002-6304/MapKit.framework/Headers/MapKit.apinotes	2019-03-13 18:12:43.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.apinotes	2019-05-29 15:48:15.000000000 -0700
 @@ -1,6 +1,17 @@
  ---
  Name:            MapKit
@@ -1390,9 +1728,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  Typedefs:
  - Name: MKDirectionsHandler
    SwiftName: MKDirections.DirectionsHandler
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h	2019-05-31 04:00:47.000000000 -0400
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/MapKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h
+--- /tmp/66002-6304/MapKit.framework/Headers/MapKit.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/MapKit.h	2019-05-31 01:00:47.000000000 -0700
 @@ -24,6 +24,10 @@
  #import <MapKit/MKShape.h>
  #import <MapKit/MKPointAnnotation.h>
@@ -1428,5 +1766,16 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +#endif // TARGET_OS_IOS || TARGET_OS_UIKITFORMAC
  
  #endif // __has_include(<MapKit/MKMapView.h>)
+diff -ruN /tmp/66002-6304/MapKit.framework/Headers/NSUserActivity+MKMapItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/NSUserActivity+MKMapItem.h
+--- /tmp/66002-6304/MapKit.framework/Headers/NSUserActivity+MKMapItem.h	2019-06-05 16:03:25.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/MapKit.framework/Headers/NSUserActivity+MKMapItem.h	2019-05-31 00:59:44.000000000 -0700
+@@ -11,6 +11,6 @@
+ 
+ @interface NSUserActivity (MKMapItem)
+ 
+-@property (nonatomic, strong) MKMapItem *mapItem API_AVAILABLE(mac(10.12), ios(mac(10.12))) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
++@property (nonatomic, strong) MKMapItem *mapItem NS_AVAILABLE(10_12, 10_0) __TVOS_AVAILABLE(10_0) __WATCHOS_AVAILABLE(3_0);
+ 
+ @end
 
 ```

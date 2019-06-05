@@ -1,9 +1,9 @@
 #CoreAudio.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h	2018-10-19 17:07:27.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-05-31 03:59:55.000000000 -0400
+diff -ruN /tmp/66002-6304/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
+--- /tmp/66002-6304/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-06-05 16:03:23.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h	2019-05-31 00:59:55.000000000 -0700
 @@ -1,1408 +1,4 @@
  /*==================================================================================================
 -    File:       CoreAudio/CoreAudioTypes.h

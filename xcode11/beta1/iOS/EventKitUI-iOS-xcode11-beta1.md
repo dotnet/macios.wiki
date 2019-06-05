@@ -1,9 +1,9 @@
 #EventKitUI.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EKCalendarChooser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EKCalendarChooser.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EKCalendarChooser.h	2018-10-19 17:05:53.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EKCalendarChooser.h	2019-06-01 16:41:43.000000000 -0400
+diff -ruN /tmp/56682-11169/EventKitUI.framework/Headers/EKCalendarChooser.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EKCalendarChooser.h
+--- /tmp/56682-11169/EventKitUI.framework/Headers/EKCalendarChooser.h	2019-06-05 16:01:47.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EKCalendarChooser.h	2019-06-01 13:41:43.000000000 -0700
 @@ -23,9 +23,8 @@
  
  @protocol EKCalendarChooserDelegate;
@@ -16,9 +16,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
  
  - (id)initWithSelectionStyle:(EKCalendarChooserSelectionStyle)selectionStyle
                  displayStyle:(EKCalendarChooserDisplayStyle)displayStyle
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EventKitUIDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EventKitUIDefines.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EventKitUIDefines.h	2018-10-19 17:05:53.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EventKitUIDefines.h	2019-06-01 16:41:43.000000000 -0400
+diff -ruN /tmp/56682-11169/EventKitUI.framework/Headers/EventKitUIDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EventKitUIDefines.h
+--- /tmp/56682-11169/EventKitUI.framework/Headers/EventKitUIDefines.h	2019-06-05 16:01:47.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/EventKitUIDefines.h	2019-06-01 13:41:43.000000000 -0700
 @@ -15,13 +15,25 @@
  #define EVENTKITUI_CLASS_AVAILABLE(_iphoneIntro) __attribute__((visibility("default"))) NS_CLASS_AVAILABLE(NA, _iphoneIntro)
  
@@ -48,9 +48,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform
 +#define EKUI_IS_SIMULATOR (0)
 +#endif
  #endif
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/UIFont+EKDayOccurrenceView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/UIFont+EKDayOccurrenceView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/UIFont+EKDayOccurrenceView.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/UIFont+EKDayOccurrenceView.h	2019-06-01 16:41:43.000000000 -0400
+diff -ruN /tmp/56682-11169/EventKitUI.framework/Headers/UIFont+EKDayOccurrenceView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/UIFont+EKDayOccurrenceView.h
+--- /tmp/56682-11169/EventKitUI.framework/Headers/UIFont+EKDayOccurrenceView.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/EventKitUI.framework/Headers/UIFont+EKDayOccurrenceView.h	2019-06-01 13:41:43.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
 +//  UIFont+EKDayOccurrenceView.h

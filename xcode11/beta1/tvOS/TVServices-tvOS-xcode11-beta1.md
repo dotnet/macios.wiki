@@ -1,10 +1,9 @@
-# TVServices.framework
-## Sebastien
+#TVServices.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVAppProfileDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVAppProfileDescriptor.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVAppProfileDescriptor.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVAppProfileDescriptor.h	2019-06-02 01:38:11.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVAppProfileDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVAppProfileDescriptor.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVAppProfileDescriptor.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVAppProfileDescriptor.h	2019-06-01 22:38:11.000000000 -0700
 @@ -0,0 +1,36 @@
 +//
 +//  TVAppProfileDescriptor.h
@@ -42,9 +41,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +
 +NS_ASSUME_NONNULL_END
 +
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentIdentifier.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentIdentifier.h	2018-10-16 01:39:19.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentIdentifier.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVContentIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentIdentifier.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVContentIdentifier.h	2019-06-05 16:03:07.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentIdentifier.h	2019-06-01 22:38:10.000000000 -0700
 @@ -29,7 +29,7 @@
                  be confused by equal identifier strings in content identifiers with
                  different container hierarchies.
@@ -54,9 +53,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  @interface TVContentIdentifier : NSObject <NSCopying, NSSecureCoding>
  
  /*!
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentItem.h	2018-10-16 01:39:46.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentItem.h	2019-06-02 01:39:56.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVContentItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentItem.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVContentItem.h	2019-06-05 16:03:07.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVContentItem.h	2019-06-01 22:39:56.000000000 -0700
 @@ -24,7 +24,7 @@
                  will not apply to all individual items or groups or types
                  of content.
@@ -75,9 +74,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  
  /*!
   @enum          TVContentItemImageTrait
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVServices.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVServices.h	2018-10-16 01:39:19.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVServices.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVServices.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVServices.h	2019-06-05 16:03:07.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVServices.h	2019-06-01 22:38:10.000000000 -0700
 @@ -12,3 +12,18 @@
  #import <TVServices/TVContentItem.h>
  #import <TVServices/TVTopShelfProvider.h>
@@ -97,9 +96,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +#import <TVServices/TVTopShelfObject.h>
 +#import <TVServices/TVTopShelfSectionedItem.h>
 +#import <TVServices/TVTopShelfSectionedContent.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfAction.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfAction.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfAction.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfAction.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfAction.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfAction.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,29 @@
 +//
 +//  TVTopShelfAction.h
@@ -130,9 +129,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselContent.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselContent.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselContent.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfCarouselContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselContent.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfCarouselContent.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselContent.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,44 @@
 +//
 +//  TVTopShelfCarouselContent.h
@@ -178,9 +177,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselItem.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselItem.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfCarouselItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselItem.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfCarouselItem.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfCarouselItem.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,87 @@
 +//
 +//  TVTopShelfCarouselItem.h
@@ -269,9 +268,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContent.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContent.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContent.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContent.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfContent.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContent.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,17 @@
 +//
 +//  TVTopShelfContent.h
@@ -290,9 +289,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContentProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContentProvider.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContentProvider.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContentProvider.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfContentProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContentProvider.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfContentProvider.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfContentProvider.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,30 @@
 +//
 +//  TVTopShelfContentProvider.h
@@ -324,9 +323,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfInsetContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfInsetContent.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfInsetContent.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfInsetContent.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfInsetContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfInsetContent.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfInsetContent.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfInsetContent.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
 +//  TVTopShelfInsetContent.h
@@ -363,9 +362,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItem.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItem.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItem.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfItem.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItem.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,68 @@
 +//
 +//  TVTopShelfItem.h
@@ -435,9 +434,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItemCollection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItemCollection.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItemCollection.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItemCollection.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfItemCollection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItemCollection.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfItemCollection.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfItemCollection.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,26 @@
 +//
 +//  TVTopShelfItemCollection.h
@@ -465,9 +464,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfNamedAttribute.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfNamedAttribute.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfNamedAttribute.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfNamedAttribute.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfNamedAttribute.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfNamedAttribute.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfNamedAttribute.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfNamedAttribute.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,31 @@
 +//
 +//  TVTopShelfNamedAttribute.h
@@ -500,9 +499,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfObject.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfObject.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfObject.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfObject.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfObject.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfObject.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,25 @@
 +//
 +//  TVTopShelfObject.h
@@ -529,9 +528,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfProvider.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfProvider.h	2018-10-16 01:39:19.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfProvider.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfProvider.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfProvider.h	2019-06-05 16:03:07.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfProvider.h	2019-06-01 22:38:10.000000000 -0700
 @@ -16,7 +16,7 @@
  typedef NS_ENUM(NSInteger, TVTopShelfContentStyle) {
      TVTopShelfContentStyleInset = 1,
@@ -565,9 +564,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
  TV_EXTERN CGSize TVTopShelfImageSizeForShape(TVContentItemImageShape shape, TVTopShelfContentStyle style) NS_AVAILABLE_IOS(9_0);
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedContent.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedContent.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedContent.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfSectionedContent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedContent.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfSectionedContent.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedContent.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,35 @@
 +//
 +//  TVTopShelfSectionedContent.h
@@ -604,9 +603,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedItem.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedItem.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedItem.h	2019-06-02 01:38:10.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfSectionedItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedItem.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVTopShelfSectionedItem.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVTopShelfSectionedItem.h	2019-06-01 22:38:10.000000000 -0700
 @@ -0,0 +1,41 @@
 +//
 +//  TVTopShelfSectionedItem.h
@@ -649,9 +648,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platfor
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVUserManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVUserManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVUserManager.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVUserManager.h	2019-06-02 01:39:56.000000000 -0400
+diff -ruN /tmp/64254-22290/TVServices.framework/Headers/TVUserManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVUserManager.h
+--- /tmp/64254-22290/TVServices.framework/Headers/TVUserManager.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/TVUserManager.h	2019-06-01 22:39:56.000000000 -0700
 @@ -0,0 +1,86 @@
 +//
 +//  TVUserManager.h

@@ -1,9 +1,9 @@
 #Photos.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHAdjustmentData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHAdjustmentData.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h	2019-05-29 21:25:27.000000000 -0700
 @@ -8,8 +8,10 @@
  #import <Foundation/Foundation.h>
  
@@ -22,9 +22,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHAsset.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAsset.h	2019-06-01 13:49:35.000000000 -0700
 @@ -2,7 +2,7 @@
  //  PHAsset.h
  //  Photos
@@ -66,7 +66,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -
  @property (nonatomic, assign, readonly, getter=isFavorite) BOOL favorite;
  
--@property (nonatomic, assign, readonly) PHAssetSourceType sourceType NS_AVAILABLE(10_13, 9_0);
+-@property (nonatomic, assign, readonly) PHAssetSourceType sourceType API_AVAILABLE(mac(10.13), ios(mac(10.13)));
 +@property (nonatomic, strong, readonly, nullable) NSString *burstIdentifier API_AVAILABLE(macos(10.15));
 +@property (nonatomic, assign, readonly) PHAssetBurstSelectionType burstSelectionTypes API_AVAILABLE(macos(10.15));
 +@property (nonatomic, assign, readonly) BOOL representsBurst API_AVAILABLE(macos(10.15));
@@ -96,9 +96,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHAssetChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHAssetChangeRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetChangeRequest.h	2019-05-29 21:25:27.000000000 -0700
 @@ -0,0 +1,100 @@
 +//
 +//  PHAssetChangeRequest.h
@@ -200,9 +200,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHAssetCollectionChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHAssetCollectionChangeRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCollectionChangeRequest.h	2019-05-29 21:25:26.000000000 -0700
 @@ -0,0 +1,58 @@
 +//
 +//  PHAssetCollectionChangeRequest.h
@@ -262,9 +262,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHAssetCreationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHAssetCreationRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetCreationRequest.h	2019-05-29 21:25:27.000000000 -0700
 @@ -0,0 +1,48 @@
 +//
 +//  PHAssetCreationRequest.h
@@ -314,9 +314,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHAssetResource.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHAssetResource.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResource.h	2019-05-29 21:25:27.000000000 -0700
 @@ -0,0 +1,32 @@
 +//
 +//  PHAssetResource.h
@@ -350,9 +350,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHAssetResourceManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHAssetResourceManager.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAssetResourceManager.h	2019-05-29 21:25:26.000000000 -0700
 @@ -0,0 +1,54 @@
 +//
 +//  PHAssetResourceManager.h
@@ -408,9 +408,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHChange.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHChange.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChange.h	2019-05-29 21:25:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  PHChange.h
  //  Photos
@@ -476,9 +476,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHChangeRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHChangeRequest.h	2019-05-29 21:25:26.000000000 -0700
 @@ -0,0 +1,12 @@
 +//
 +//  PHChangeRequest.h
@@ -492,9 +492,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +OS_EXPORT API_AVAILABLE(macos(10.15), ios(13), tvos(13))
 +@interface PHChangeRequest : NSObject
 +@end
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHCloudIdentifier.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHCloudIdentifier.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCloudIdentifier.h	2019-06-01 13:49:35.000000000 -0700
 @@ -8,8 +8,13 @@
  #import <Photos/PHPhotoLibrary.h>
  
@@ -530,9 +530,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h	2019-06-01 16:40:35.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHCollection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHCollection.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollection.h	2019-06-01 13:40:35.000000000 -0700
 @@ -2,26 +2,130 @@
  //  PHCollection.h
  //  Photos
@@ -670,9 +670,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHCollectionListChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHCollectionListChangeRequest.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHCollectionListChangeRequest.h	2019-05-29 21:25:26.000000000 -0700
 @@ -0,0 +1,61 @@
 +//
 +//  PHCollectionListChangeRequest.h
@@ -735,9 +735,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHContentEditingInput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHContentEditingInput.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingInput.h	2019-05-29 21:25:26.000000000 -0700
 @@ -9,22 +9,27 @@
  #import <Photos/PhotosTypes.h>
  
@@ -774,21 +774,21 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  // Input video:
 -@property (readonly, strong, nullable) AVAsset *avAsset NS_DEPRECATED_IOS(8_0, 9_0);
--@property (readonly, strong, nullable) AVAsset *audiovisualAsset NS_AVAILABLE(10_11, 9_0);
+-@property (readonly, strong, nullable) AVAsset *audiovisualAsset API_AVAILABLE(mac(10.11), ios(mac(10.11)));
 +@property (readonly, strong, nullable) AVAsset *avAsset API_DEPRECATED_WITH_REPLACEMENT("-audiovisualAsset", ios(8,9)) API_UNAVAILABLE(macos);
 +@property (readonly, strong, nullable) AVAsset *audiovisualAsset API_AVAILABLE(macos(10.11), ios(9));
  
  // Input Live Photo:
--@property (readonly, strong, nullable) PHLivePhoto *livePhoto NS_AVAILABLE(10_12, 10_0);
+-@property (readonly, strong, nullable) PHLivePhoto *livePhoto API_AVAILABLE(mac(10.12), ios(mac(10.12)));
 +@property (readonly, strong, nullable) PHLivePhoto *livePhoto API_AVAILABLE(macos(10.12), ios(10));
  
  @end
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHContentEditingOutput.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHContentEditingOutput.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHContentEditingOutput.h	2019-05-29 21:25:27.000000000 -0700
 @@ -10,16 +10,19 @@
  @class PHContentEditingInput, PHAdjustmentData;
  
@@ -811,9 +811,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHError.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHError.h	2019-05-29 21:25:26.000000000 -0700
 @@ -0,0 +1,22 @@
 +//
 +//  PHError.h
@@ -837,9 +837,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +};
 +
 +API_AVAILABLE_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHFetchOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHFetchOptions.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchOptions.h	2019-05-29 21:25:27.000000000 -0700
 @@ -2,7 +2,7 @@
  //  PHFetchOptions.h
  //  Photos
@@ -870,11 +870,11 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
  // The asset source types included in the fetch results.  Defaults to PHAssetSourceTypeNone.
  // If set to PHAssetSourceTypeNone the asset source types included in the fetch results are inferred from the type of query performed (see PHAsset fetchAssetsWithOptions:)
--@property (nonatomic, assign) PHAssetSourceType includeAssetSourceTypes NS_AVAILABLE(10_13, 9_0);
+-@property (nonatomic, assign) PHAssetSourceType includeAssetSourceTypes API_AVAILABLE(mac(10.13), ios(mac(10.13)));
 +@property (nonatomic, assign) PHAssetSourceType includeAssetSourceTypes API_AVAILABLE(ios(9));
  
  // Limits the maximum number of objects returned in the fetch result, a value of 0 means no limit.  Defaults to 0.
--@property (nonatomic, assign, readwrite) NSUInteger fetchLimit NS_AVAILABLE(10_13, 9_0);
+-@property (nonatomic, assign, readwrite) NSUInteger fetchLimit API_AVAILABLE(mac(10.13), ios(mac(10.13)));
 +@property (nonatomic, assign, readwrite) NSUInteger fetchLimit API_AVAILABLE(ios(9));
  
  // Whether the owner of this object is interested in incremental change details for the results of this fetch (see PHChange)
@@ -885,9 +885,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHFetchResult.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHFetchResult.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHFetchResult.h	2019-05-29 21:25:27.000000000 -0700
 @@ -2,17 +2,19 @@
  //  PHFetchResult.h
  //  Photos
@@ -916,9 +916,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHImageManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHImageManager.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h	2019-06-01 13:49:35.000000000 -0700
 @@ -2,15 +2,29 @@
  //  PHImageManager.h
  //  Photos
@@ -974,7 +974,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +};
  
  // Progress handler, called in an arbitrary serial queue. Only called when the data is not available locally and is retrieved from iCloud.
--typedef void (^PHAssetImageProgressHandler)(double progress, NSError *__nullable error, BOOL *stop, NSDictionary *__nullable info) NS_AVAILABLE(10_13, 8_0);
+-typedef void (^PHAssetImageProgressHandler)(double progress, NSError *__nullable error, BOOL *stop, NSDictionary *__nullable info) API_AVAILABLE(mac(10.13), ios(mac(10.13)));
 +typedef void (^PHAssetImageProgressHandler)(double progress, NSError *__nullable error, BOOL *stop, NSDictionary *__nullable info);
 +
  
@@ -1042,20 +1042,20 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  #pragma mark - PHImageManager - Fetching
  
  // Uniquely identify a cancellable async request
--typedef int32_t PHImageRequestID NS_AVAILABLE(10_13, 8_0);
+-typedef int32_t PHImageRequestID API_AVAILABLE(mac(10.13), ios(mac(10.13)));
 +typedef int32_t PHImageRequestID;
  static const PHImageRequestID PHInvalidImageRequestID = 0;
  
  // Size to pass when requesting the original image or the largest rendered image available (resizeMode will be ignored)
--extern CGSize const PHImageManagerMaximumSize NS_AVAILABLE(10_13, 8_0);
+-extern CGSize const PHImageManagerMaximumSize API_AVAILABLE(mac(10.13), ios(mac(10.13)));
 +extern CGSize const PHImageManagerMaximumSize;
  
  // Result's handler info dictionary keys
--extern NSString *const PHImageResultIsInCloudKey NS_AVAILABLE(10_13, 8_0); // key (NSNumber): result is in iCloud, meaning a new request will need to get issued (with networkAccessAllowed set) to get the result
--extern NSString *const PHImageResultIsDegradedKey NS_AVAILABLE(10_13, 8_0); // key (NSNumber): result  is a degraded image (only with async requests), meaning other images will be sent unless the request is cancelled in the meanwhile (note that the other request may fail if, for example, data is not available locally and networkAccessAllowed was not specified)
--extern NSString *const PHImageResultRequestIDKey NS_AVAILABLE(10_13, 8_0); // key (NSNumber): Request ID of the request for this result
--extern NSString *const PHImageCancelledKey NS_AVAILABLE(10_13, 8_0); // key (NSNumber): result is not available because the request was cancelled
--extern NSString *const PHImageErrorKey NS_AVAILABLE(10_13, 8_0); // key (NSError): NSFileManager or iCloud Photos errors
+-extern NSString *const PHImageResultIsInCloudKey API_AVAILABLE(mac(10.13), ios(mac(10.13))); // key (NSNumber): result is in iCloud, meaning a new request will need to get issued (with networkAccessAllowed set) to get the result
+-extern NSString *const PHImageResultIsDegradedKey API_AVAILABLE(mac(10.13), ios(mac(10.13))); // key (NSNumber): result  is a degraded image (only with async requests), meaning other images will be sent unless the request is cancelled in the meanwhile (note that the other request may fail if, for example, data is not available locally and networkAccessAllowed was not specified)
+-extern NSString *const PHImageResultRequestIDKey API_AVAILABLE(mac(10.13), ios(mac(10.13))); // key (NSNumber): Request ID of the request for this result
+-extern NSString *const PHImageCancelledKey API_AVAILABLE(mac(10.13), ios(mac(10.13))); // key (NSNumber): result is not available because the request was cancelled
+-extern NSString *const PHImageErrorKey API_AVAILABLE(mac(10.13), ios(mac(10.13))); // key (NSError): NSFileManager or iCloud Photos errors
 +extern NSString *const PHImageResultIsInCloudKey; // key (NSNumber): result is in iCloud, meaning a new request will need to get issued (with networkAccessAllowed set) to get the result
 +extern NSString *const PHImageResultIsDegradedKey; // key (NSNumber): result  is a degraded image (only with async requests), meaning other images will be sent unless the request is cancelled in the meanwhile (note that the other request may fail if, for example, data is not available locally and networkAccessAllowed was not specified)
 +extern NSString *const PHImageResultRequestIDKey; // key (NSNumber): Request ID of the request for this result
@@ -1154,9 +1154,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +API_AVAILABLE_END // macos(10.15)
 +API_AVAILABLE_END // ios(8), tvos(10)
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHLivePhoto.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHLivePhoto.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhoto.h	2019-05-29 21:25:26.000000000 -0700
 @@ -2,25 +2,44 @@
  //  PHLivePhoto.h
  //  Photos
@@ -1210,9 +1210,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h	2019-06-02 01:41:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHLivePhotoEditingContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHLivePhotoEditingContext.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHLivePhotoEditingContext.h	2019-06-01 22:41:26.000000000 -0700
 @@ -1,12 +1,17 @@
  //
 -//  Copyright © 2016 Apple, Inc. All rights reserved.
@@ -1312,7 +1312,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  /// If set to NO (the default) the live photo will always be rendered before playback
  /// If set to YES, the editing context might still choose to render first for performance reasons
  /// This option is ignored by the saveLivePhotoToOutput method
--extern PHLivePhotoEditingOption PHLivePhotoShouldRenderAtPlaybackTime NS_AVAILABLE(10_12, 10_0);
+-extern PHLivePhotoEditingOption PHLivePhotoShouldRenderAtPlaybackTime API_AVAILABLE(mac(10.12), ios(mac(10.12)));
 +extern PHLivePhotoEditingOption PHLivePhotoShouldRenderAtPlaybackTime API_AVAILABLE(ios(11), tvos(11));
  
  // ------------------------------------------------------------------------
@@ -1320,7 +1320,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  // ------------------------------------------------------------------------
  
 -/// The error domain for all Live Photo Editing errors
--extern NSString * const PHLivePhotoEditingErrorDomain NS_AVAILABLE(10_12, 10_0);
+-extern NSString * const PHLivePhotoEditingErrorDomain API_AVAILABLE(mac(10.12), ios(mac(10.12)));
 +/// The error domain for all Live Photo Editing errors (Deprecated).
 +extern NSString * const PHLivePhotoEditingErrorDomain API_DEPRECATED_WITH_REPLACEMENT("PHPhotosErrorDomain", macos(10.12, 10.15)) API_UNAVAILABLE(ios, tvos, uikitformac);
  
@@ -1329,7 +1329,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -{
 -    PHLivePhotoEditingErrorCodeUnknown,
 -    PHLivePhotoEditingErrorCodeAborted,
--} NS_AVAILABLE(10_12, 10_0);
+-} API_AVAILABLE(mac(10.12), ios(mac(10.12)));
 +/// Error code for Live Photo Editing errors (Deprecated)
 +typedef NS_ENUM(NSInteger, PHLivePhotoEditingErrorCode) {
 +    PHLivePhotoEditingErrorCodeUnknown API_DEPRECATED_WITH_REPLACEMENT("PHPhotosErrorInvalid", macos(10.12, 10.15)),
@@ -1338,9 +1338,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h	2019-05-30 00:25:27.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHObject.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHObject.h	2019-05-29 21:25:27.000000000 -0700
 @@ -2,21 +2,29 @@
  //  PHObject.h
  //  Photos
@@ -1373,9 +1373,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHPhotoLibrary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHPhotoLibrary.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHPhotoLibrary.h	2019-05-29 21:25:26.000000000 -0700
 @@ -2,41 +2,62 @@
  //  PHPhotoLibrary.h
  //  Photos
@@ -1402,7 +1402,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +                                            //   such as parental controls being in place.
      PHAuthorizationStatusDenied,            // User has explicitly denied this application access to photos data.
      PHAuthorizationStatusAuthorized         // User has authorized this application to access photos data.
--} NS_AVAILABLE(10_13, 8_0);
+-} API_AVAILABLE(mac(10.13), ios(mac(10.13)));
 +};
  
 -
@@ -1460,9 +1460,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHProject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHProject.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProject.h	2019-06-01 13:49:35.000000000 -0700
 @@ -2,14 +2,19 @@
  //  PHProject.h
  //  Photos
@@ -1499,9 +1499,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h	2019-06-01 16:49:35.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PHProjectChangeRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h
+--- /tmp/59329-18111/Photos.framework/Headers/PHProjectChangeRequest.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PHProjectChangeRequest.h	2019-06-01 13:49:35.000000000 -0700
 @@ -2,18 +2,24 @@
  //  PHProjectChangeRequest.h
  //  Photos
@@ -1565,9 +1565,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +
 +API_AVAILABLE_END
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.apinotes
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.apinotes	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.apinotes	2019-05-30 00:22:19.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/Photos.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.apinotes
+--- /tmp/59329-18111/Photos.framework/Headers/Photos.apinotes	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.apinotes	2019-05-29 21:22:19.000000000 -0700
 @@ -0,0 +1,12 @@
 +---
 +Name: Photos
@@ -1582,9 +1582,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +    SwiftPrivate: true
 +    MethodKind: Instance
 \ No newline at end of file
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h	2019-05-30 00:25:26.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/Photos.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h
+--- /tmp/59329-18111/Photos.framework/Headers/Photos.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/Photos.h	2019-05-29 21:25:26.000000000 -0700
 @@ -2,28 +2,43 @@
  //  Photos.h
  //  Photos
@@ -1633,9 +1633,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 +#import <Photos/PHCloudIdentifier.h>
 +
 +#endif
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h	2018-09-24 20:48:03.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h	2019-06-01 16:40:36.000000000 -0400
+diff -ruN /tmp/59329-18111/Photos.framework/Headers/PhotosTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h
+--- /tmp/59329-18111/Photos.framework/Headers/PhotosTypes.h	2019-06-05 16:02:46.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h	2019-06-01 13:40:36.000000000 -0700
 @@ -2,7 +2,7 @@
  //  PhotosTypes.h
  //  Photos
@@ -1696,7 +1696,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
      PHCollectionEditOperationRearrangeContent = 5, // Change the order of things
      PHCollectionEditOperationDelete           = 6, // Deleting of the container, not the content
      PHCollectionEditOperationRename           = 7, // Renaming of the container, not the content
--} NS_AVAILABLE(10_11, 8_0);
+-} API_AVAILABLE(mac(10.11), ios(mac(10.11)));
 +};
  
  #pragma mark - PHAssetCollection types
@@ -1717,10 +1717,10 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
      PHAssetCollectionSubtypeSmartAlbumBursts     = 207,
      PHAssetCollectionSubtypeSmartAlbumSlomoVideos = 208,
      PHAssetCollectionSubtypeSmartAlbumUserLibrary = 209,
--    PHAssetCollectionSubtypeSmartAlbumSelfPortraits NS_AVAILABLE(10_11, 9_0) = 210,
--    PHAssetCollectionSubtypeSmartAlbumScreenshots NS_AVAILABLE(10_11, 9_0) = 211,
--    PHAssetCollectionSubtypeSmartAlbumDepthEffect NS_AVAILABLE(10_13, 10_2) = 212,
--    PHAssetCollectionSubtypeSmartAlbumLivePhotos NS_AVAILABLE(10_13, 10_3) = 213,
+-    PHAssetCollectionSubtypeSmartAlbumSelfPortraits API_AVAILABLE(mac(10.11), ios(mac(10.11))) = 210,
+-    PHAssetCollectionSubtypeSmartAlbumScreenshots API_AVAILABLE(mac(10.11), ios(mac(10.11))) = 211,
+-    PHAssetCollectionSubtypeSmartAlbumDepthEffect API_AVAILABLE(mac(10.13), ios(mac(10.13))) = 212,
+-    PHAssetCollectionSubtypeSmartAlbumLivePhotos API_AVAILABLE(mac(10.13), ios(mac(10.13))) = 213,
 -    
 +    PHAssetCollectionSubtypeSmartAlbumSelfPortraits API_AVAILABLE(ios(9)) = 210,
 +    PHAssetCollectionSubtypeSmartAlbumScreenshots API_AVAILABLE(ios(9)) = 211,
@@ -1741,7 +1741,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
      PHAssetEditOperationDelete     = 1,
      PHAssetEditOperationContent    = 2,
      PHAssetEditOperationProperties = 3,
--} NS_AVAILABLE(10_11, 8_0);
+-} API_AVAILABLE(mac(10.11), ios(mac(10.11)));
 +};
  
  typedef NS_ENUM(NSInteger, PHAssetPlaybackStyle) {
@@ -1767,9 +1767,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
      // Photo subtypes
      PHAssetMediaSubtypePhotoPanorama      = (1UL << 0),
      PHAssetMediaSubtypePhotoHDR           = (1UL << 1),
--    PHAssetMediaSubtypePhotoScreenshot NS_AVAILABLE(10_11, 9_0) = (1UL << 2),
--    PHAssetMediaSubtypePhotoLive NS_AVAILABLE(10_11, 9_1) = (1UL << 3),
--    PHAssetMediaSubtypePhotoDepthEffect NS_AVAILABLE(10_12_2, 10_2) = (1UL << 4),
+-    PHAssetMediaSubtypePhotoScreenshot API_AVAILABLE(mac(10.11), ios(mac(10.11))) = (1UL << 2),
+-    PHAssetMediaSubtypePhotoLive API_AVAILABLE(mac(10.11), ios(mac(10.11))) = (1UL << 3),
+-    PHAssetMediaSubtypePhotoDepthEffect API_AVAILABLE(mac(10.12_2), ios(mac(10.12_2))) = (1UL << 4),
 -    
 +    PHAssetMediaSubtypePhotoScreenshot API_AVAILABLE(ios(9)) = (1UL << 2),
 +    PHAssetMediaSubtypePhotoLive API_AVAILABLE(ios(9.1)) = (1UL << 3),
@@ -1779,14 +1779,14 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
      PHAssetMediaSubtypeVideoStreamed      = (1UL << 16),
      PHAssetMediaSubtypeVideoHighFrameRate = (1UL << 17),
      PHAssetMediaSubtypeVideoTimelapse     = (1UL << 18),
--} NS_AVAILABLE(10_11, 8_0);
+-} API_AVAILABLE(mac(10.11), ios(mac(10.11)));
 +};
  
  typedef NS_OPTIONS(NSUInteger, PHAssetBurstSelectionType) {
      PHAssetBurstSelectionTypeNone     = 0,
      PHAssetBurstSelectionTypeAutoPick = (1UL << 0),
      PHAssetBurstSelectionTypeUserPick = (1UL << 1),
--} NS_AVAILABLE(10_11, 8_0);
+-} API_AVAILABLE(mac(10.11), ios(mac(10.11)));
 +};
  
  typedef NS_OPTIONS(NSUInteger, PHAssetSourceType) {
@@ -1794,7 +1794,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
      PHAssetSourceTypeUserLibrary     = (1UL << 0),
      PHAssetSourceTypeCloudShared     = (1UL << 1),
      PHAssetSourceTypeiTunesSynced    = (1UL << 2),
--} NS_AVAILABLE(10_11, 9_0);
+-} API_AVAILABLE(mac(10.11), ios(mac(10.11)));
 +} API_AVAILABLE(ios(9));
  
  typedef NS_ENUM(NSInteger, PHAssetResourceType) {
@@ -1806,7 +1806,7 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
 -    PHAssetResourceTypeFullSizeVideo                        = 6,
 -    PHAssetResourceTypeAdjustmentData                       = 7,
 -    PHAssetResourceTypeAdjustmentBasePhoto                  = 8,
--    PHAssetResourceTypePairedVideo NS_AVAILABLE(10_11,9_1)  = 9,
+-    PHAssetResourceTypePairedVideo API_AVAILABLE(mac(10.11), ios(mac(10.11)))  = 9,
 -} NS_ENUM_AVAILABLE(10_11, 9_0);
 +    PHAssetResourceTypePhoto                             = 1,
 +    PHAssetResourceTypeVideo                             = 2,

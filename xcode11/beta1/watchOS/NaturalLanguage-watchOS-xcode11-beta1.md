@@ -1,9 +1,9 @@
 #NaturalLanguage.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h	2019-06-02 01:37:48.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NLEmbedding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NLEmbedding.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h	2019-06-01 22:37:48.000000000 -0700
 @@ -0,0 +1,55 @@
 +/*    NLEmbedding.h
 +      Copyright (c) 2018-2019, Apple Inc. All rights reserved.
@@ -60,9 +60,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h	2019-05-31 03:59:26.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NLGazetteer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NLGazetteer.h	1969-12-31 16:00:00.000000000 -0800
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLGazetteer.h	2019-05-31 00:59:26.000000000 -0700
 @@ -0,0 +1,32 @@
 +/*    NLGazetteer.h
 +      Copyright (c) 2018-2019, Apple Inc. All rights reserved.
@@ -96,9 +96,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h	2019-05-23 17:59:23.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NLLanguage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NLLanguage.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguage.h	2019-05-23 14:59:23.000000000 -0700
 @@ -1,5 +1,5 @@
  /*    NLLanguage.h
 -      Copyright (c) 2017-2018, Apple Inc. All rights reserved.
@@ -106,9 +106,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  */
  
  #import <Foundation/Foundation.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h	2019-05-31 03:59:26.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLLanguageRecognizer.h	2019-05-31 00:59:26.000000000 -0700
 @@ -1,5 +1,5 @@
  /*    NLLanguageRecognizer.h
 -      Copyright (c) 2017-2018, Apple Inc. All rights reserved.
@@ -116,9 +116,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  */
  
  #import <Foundation/Foundation.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h	2019-05-31 03:59:26.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NLModel.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NLModel.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLModel.h	2019-05-31 00:59:26.000000000 -0700
 @@ -1,12 +1,11 @@
  /*    NLModel.h
 -      Copyright (c) 2017-2018, Apple Inc. All rights reserved.
@@ -134,9 +134,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  NS_ASSUME_NONNULL_BEGIN
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h	2018-10-16 01:39:16.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h	2019-05-23 17:59:23.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NLTagScheme.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NLTagScheme.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagScheme.h	2019-05-23 14:59:23.000000000 -0700
 @@ -1,5 +1,5 @@
  /*    NLTagScheme.h
 -      Copyright (c) 2017-2018, Apple Inc. All rights reserved.
@@ -152,9 +152,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  /* An NLTag is a tag associated with a given tag scheme that can be returned by NLTagger. Each tag scheme has its own set of tags. For NLTagSchemeTokenType, NLTagSchemeLexicalClass, NLTagSchemeNameType, and NLTagSchemeNameTypeOrLexicalClass, tags will be taken from the lists below (clients may use == comparison). Tags for NLTagSchemeLemma are lemmas from the language. Tags for NLTagSchemeLanguage are standard language abbreviations. Tags for NLTagSchemeScript are standard script abbreviations
  */
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h	2018-10-19 17:06:04.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h	2019-05-23 17:59:23.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NLTagger.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NLTagger.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTagger.h	2019-05-23 14:59:23.000000000 -0700
 @@ -1,9 +1,10 @@
  /*    NLTagger.h
 -      Copyright (c) 2017-2018, Apple Inc. All rights reserved.
@@ -194,9 +194,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  
  @end
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h	2019-05-31 03:59:26.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NLTokenizer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NLTokenizer.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLTokenizer.h	2019-05-31 00:59:26.000000000 -0700
 @@ -1,5 +1,5 @@
  /*    NLTokenizer.h
 -      Copyright (c) 2017-2018, Apple Inc. All rights reserved.
@@ -204,9 +204,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/
  */
  
  #import <Foundation/Foundation.h>
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h	2018-10-19 17:07:14.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h	2019-05-31 03:59:26.000000000 -0400
+diff -ruN /tmp/66002-6304/NaturalLanguage.framework/Headers/NaturalLanguage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h
+--- /tmp/66002-6304/NaturalLanguage.framework/Headers/NaturalLanguage.h	2019-06-05 16:03:16.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NaturalLanguage.h	2019-05-31 00:59:26.000000000 -0700
 @@ -1,8 +1,10 @@
  /*    NaturalLanguage.h
 -      Copyright (c) 2017-2018, Apple Inc. All rights reserved.

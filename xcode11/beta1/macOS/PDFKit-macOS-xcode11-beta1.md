@@ -1,9 +1,9 @@
 #PDFKit.framework
 
 ``` diff
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAction.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAction.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAction.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAction.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAction.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAction.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAction.h
@@ -12,9 +12,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFAction is an abstract class, representing an event a user can trigger through
  //  interaction with the owning annotation. These events are PDFActionGoTo, PDFActionNamed,
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionGoTo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionGoTo.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionGoTo.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionGoTo.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionGoTo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionGoTo.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionGoTo.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionGoTo.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFActionGoto.h
@@ -23,9 +23,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFActionGoTo is an interaction event tied with an annotation. This action
  //  allows the user to jump to a PDFDestination, which is typically a position
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionNamed.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionNamed.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionNamed.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionNamed.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionNamed.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionNamed.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionNamed.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionNamed.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFActionNamed.h
@@ -34,9 +34,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFActionNamed is an interaction event tied with an annotation. This action
  //  allows the user to change their navigation stack or their current view. This
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionRemoteGoTo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionRemoteGoTo.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionRemoteGoTo.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionRemoteGoTo.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionRemoteGoTo.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionRemoteGoTo.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionRemoteGoTo.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionRemoteGoTo.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFActionRemoteGoTo.h
@@ -45,9 +45,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFActionRemoteGoTo is an interaction event tied with an annotation. This action
  //  is the same action type as PDFActionGoTo, but references another document, allowing
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionResetForm.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionResetForm.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionResetForm.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionResetForm.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionResetForm.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionResetForm.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionResetForm.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionResetForm.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFActionResetForm.h
@@ -56,9 +56,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFActionResetForm is an interaction event tied with an annotation. This action
  //  allows a user to reset all form fields (associated by their fieldNames) annotations.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionURL.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionURL.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionURL.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionURL.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionURL.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionURL.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFActionURL.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFActionURL.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFActionURL.h
@@ -67,9 +67,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFActionURL is an interaction event tied with an annotation. This action allows
  //  the user to open a URL, either being a local file or web URL.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotation.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotation.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotation.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotation.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotation.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotation.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotation.h
@@ -78,9 +78,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFAnnotation is a wrapper class of all annotation types for a PDF document.
  //  It is a container of key-value pairs that map directly to the PDF file format, defined
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationButtonWidget.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationButtonWidget.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationButtonWidget.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationButtonWidget.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationButtonWidget.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationButtonWidget.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationButtonWidget.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationButtonWidget.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationButtonWidget.h
@@ -89,9 +89,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation by setting the subtype to "/Widget" and assign the key-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationChoiceWidget.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationChoiceWidget.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationChoiceWidget.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationChoiceWidget.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationChoiceWidget.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationChoiceWidget.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationChoiceWidget.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationChoiceWidget.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,12 +1,13 @@
  //
  //  PDFAnnotationChoiceWidget.h
@@ -107,9 +107,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  #import <PDFKit/PDFKitPlatform.h>
  #import <PDFKit/PDFAnnotation.h>
  
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationCircle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationCircle.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationCircle.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationCircle.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationCircle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationCircle.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationCircle.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationCircle.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationCircle.h
@@ -118,9 +118,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationFreeText.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationFreeText.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationFreeText.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationFreeText.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationFreeText.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationFreeText.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationFreeText.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationFreeText.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationFreeText.h
@@ -129,9 +129,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationInk.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationInk.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationInk.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationInk.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationInk.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationInk.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationInk.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationInk.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationInk.h
@@ -140,9 +140,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationLine.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationLine.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationLine.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationLine.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationLine.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationLine.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationLine.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationLine.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationLine.h
@@ -151,9 +151,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationLink.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationLink.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationLink.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationLink.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationLink.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationLink.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationLink.h
@@ -162,9 +162,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationMarkup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationMarkup.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationMarkup.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationMarkup.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationMarkup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationMarkup.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationMarkup.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationMarkup.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationMarkup.h
@@ -173,9 +173,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationPopup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationPopup.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationPopup.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationPopup.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationPopup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationPopup.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationPopup.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationPopup.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationPopup.h
@@ -184,9 +184,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationSquare.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationSquare.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationSquare.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationSquare.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationSquare.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationSquare.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationSquare.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationSquare.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationSquare.h
@@ -195,9 +195,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationStamp.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationStamp.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationStamp.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationStamp.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationStamp.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationStamp.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationStamp.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationStamp.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationStamp.h
@@ -206,9 +206,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationText.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationText.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationText.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationText.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationText.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationText.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationText.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationText.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationText.h
@@ -217,9 +217,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation. Use the helper methods in PDFAnnotationUtilities.h
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationTextWidget.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationTextWidget.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationTextWidget.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationTextWidget.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationTextWidget.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationTextWidget.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationTextWidget.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationTextWidget.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationTextWidget.h
@@ -228,9 +228,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  Deprecated annotation class. Use PDFAnnotation directly to create this
  //  kind of annotation by setting the subtype to "/Widget" and assign the key-
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationUtilities.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationUtilities.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationUtilities.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationUtilities.h	2019-06-01 16:43:33.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationUtilities.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationUtilities.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAnnotationUtilities.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAnnotationUtilities.h	2019-06-01 13:43:33.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAnnotationUtilities.h
@@ -248,9 +248,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  @property (nonatomic, getter=isReadOnly) BOOL readOnly;
  
  // There are two flavors of Choice widget annotations, lists and pop-up menus. This method allow you to differentiate.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAppearanceCharacteristics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAppearanceCharacteristics.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAppearanceCharacteristics.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAppearanceCharacteristics.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAppearanceCharacteristics.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAppearanceCharacteristics.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFAppearanceCharacteristics.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFAppearanceCharacteristics.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFAppearanceCharacteristics.h
@@ -259,9 +259,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFAppearanceCharacteristics represents a dictionary that is specific to widget annotation types,
  //  containing additional information for constructing the annotation’s appearance.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFBorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFBorder.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFBorder.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFBorder.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFBorder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFBorder.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFBorder.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFBorder.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFBorder.h
@@ -270,9 +270,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFBorder represents an array structure that is common for graphical annotations,
  //  defining properties like line-stroke width, color, and dashed patterns.
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFDestination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFDestination.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFDestination.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFDestination.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFDestination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFDestination.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFDestination.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFDestination.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFDestination.h
@@ -281,9 +281,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFDestination represents a dictionary used in annotations, typically as
  //  a property for an action. Destinations are a coordinate and zoom factor
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFDocument.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFDocument.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFDocument.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFDocument.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFDocument.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFDocument.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFDocument.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFDocument.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFDocument.h
@@ -292,9 +292,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFDocument is the logical representation of a PDF file. It is a container of PDFPages,
  //  giving you the ability to load, modify, and save a set of PDF pages. It also gives you the
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFKit.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFKit.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFKit.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFKit.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFKit.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFKit.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFKit.h
@@ -303,9 +303,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  
  // Cross-platform support
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFKitPlatform.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFKitPlatform.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFKitPlatform.h	2019-02-22 23:30:26.000000000 -0500
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFKitPlatform.h	2019-05-18 22:06:45.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFKitPlatform.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFKitPlatform.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFKitPlatform.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFKitPlatform.h	2019-05-18 19:06:45.000000000 -0700
 @@ -1,16 +1,12 @@
  //
  //  PDFKitPlatform.h
@@ -324,9 +324,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  #ifndef PDFKIT_EXTERN
      #ifdef __cplusplus
          #define PDFKIT_EXTERN extern "C" __attribute__((visibility ("default")))
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFOutline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFOutline.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFOutline.h	2018-10-19 17:06:42.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFOutline.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFOutline.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFOutline.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFOutline.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFOutline.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFOutline.h
@@ -335,9 +335,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFOutline represents a node in an outline hierarchy, which is always constructed
  //  of these node types. A root PDFOutline node can have any number of children,
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFPage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFPage.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFPage.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFPage.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFPage.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFPage.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFPage.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFPage.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFPage.h
@@ -376,9 +376,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  - (nullable PDFSelection *)selectionForRange:(NSRange)range;
  
  // -------- misc
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFSelection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFSelection.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFSelection.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFSelection.h	2019-06-01 16:43:33.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFSelection.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFSelection.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFSelection.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFSelection.h	2019-06-01 13:43:33.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFSelection.h
@@ -387,9 +387,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  //
  //  PDFSelection tracks a range of text on one or many pages, from a starting
  //  to end position. From a selection over a range of text, you have the ability
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFThumbnailView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFThumbnailView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFThumbnailView.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFThumbnailView.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFThumbnailView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFThumbnailView.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFThumbnailView.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFThumbnailView.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFThumbnailView.h
@@ -423,9 +423,9 @@ diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/D
  
  // Background color of view.
  @property (nonatomic, copy, nullable) PDFKitPlatformColor *backgroundColor;
-diff -ruN /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFView.h
---- /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFView.h	2018-08-17 20:13:07.000000000 -0400
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFView.h	2019-05-18 22:06:46.000000000 -0400
+diff -ruN /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFView.h
+--- /tmp/59329-18111/Quartz.framework/Frameworks/PDFKit.framework/Headers/PDFView.h	2019-06-05 16:02:01.000000000 -0700
++++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PDFKit.framework/Headers/PDFView.h	2019-05-18 19:06:46.000000000 -0700
 @@ -1,6 +1,6 @@
  //
  //  PDFView.h
