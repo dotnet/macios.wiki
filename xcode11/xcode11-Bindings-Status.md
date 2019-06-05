@@ -6,7 +6,7 @@
 | **AddressBook** | [b1](AddressBook-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode11-beta1) **???** <br>  |
 | **ApplicationServices** | - | - | - | [b1](ApplicationServices-macOS-xcode11-beta1) **???** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| **ARKit** | [b1](ARKit-iOS-xcode11-beta1) **Vincent** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode11-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode11-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode11-beta1) **???** <br>  |
 | **AudioUnit** | [b1](AudioUnit-iOS-xcode11-beta1) **???** <br>  | [b1](AudioUnit-tvOS-xcode11-beta1) **???** <br>  | - | [b1](AudioUnit-macOS-xcode11-beta1) **???** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode11-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode11-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode11-beta1) **???** <br>  | [b1](AuthenticationServices-macOS-xcode11-beta1) **???** <br>  |
