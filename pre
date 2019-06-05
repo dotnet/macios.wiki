@@ -1,0 +1,8 @@
+#!/bin/sh
+x=/tmp/$$-$RANDOM
+rsync -a $3 $x
+for i in `find $x -name '*.h'`; do
+    echo cleaning $i
+    	 perl -i clean.pl $i;
+done
+csharp xcode-diff.csharp $x $4 $5
