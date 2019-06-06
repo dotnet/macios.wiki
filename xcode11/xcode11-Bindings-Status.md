@@ -117,7 +117,7 @@
 | **QuickLook** | [b1](QuickLook-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode11-beta1) **???** <br>  |
 | **QuickLookThumbnailing** | [b1](QuickLookThumbnailing-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](QuickLookThumbnailing-macOS-xcode11-beta1) **???** <br>  |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode11-beta1) **???** <br>  |
-| **ReplayKit** | [b1](ReplayKit-iOS-xcode11-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode11-beta1) **???** <br>  | - | - |
+| **ReplayKit** | [b1](ReplayKit-iOS-xcode11-beta1) **Sebastien** <br>  | [b1](ReplayKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **SafariServices** | [b1](SafariServices-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode11-beta1) **???** <br>  |
 | **SceneKit** | [b1](SceneKit-iOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode11-beta1) **???** <br>  |
 | ~~ScreenTime~~ | [~~b1~~](ScreenTime-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](ScreenTime-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](ScreenTime-macOS-xcode11-beta1) *nothing* <br>  |
