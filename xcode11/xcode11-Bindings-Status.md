@@ -120,7 +120,7 @@
 | **ReplayKit** | [b1](ReplayKit-iOS-xcode11-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode11-beta1) **???** <br>  | - | - |
 | **SafariServices** | [b1](SafariServices-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode11-beta1) **???** <br>  |
 | **SceneKit** | [b1](SceneKit-iOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode11-beta1) **???** <br>  |
-| **ScreenTime** | [b1](ScreenTime-iOS-xcode11-beta1) **???** <br>  | [b1](ScreenTime-tvOS-xcode11-beta1) **???** <br>  | - | [b1](ScreenTime-macOS-xcode11-beta1) **???** <br>  |
+| ~~ScreenTime~~ | [~~b1~~](ScreenTime-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](ScreenTime-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](ScreenTime-macOS-xcode11-beta1) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode11-beta1) **???** <br>  | [b1](Security-tvOS-xcode11-beta1) **???** <br>  | [b1](Security-watchOS-xcode11-beta1) **???** <br>  | [b1](Security-macOS-xcode11-beta1) **???** <br>  |
 | **SoundAnalysis** | [b1](SoundAnalysis-iOS-xcode11-beta1) **???** <br>  | [b1](SoundAnalysis-tvOS-xcode11-beta1) **???** <br>  | [b1](SoundAnalysis-watchOS-xcode11-beta1) **???** <br>  | [b1](SoundAnalysis-macOS-xcode11-beta1) **???** <br>  |
 | **Speech** | [b1](Speech-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](Speech-macOS-xcode11-beta1) **???** <br>  |
