@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **Accounts** | [b1](Accounts-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode11-beta1) **???** <br>  |
-| **AddressBook** | [b1](AddressBook-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| ~~AddressBook~~ | [~~b1~~](AddressBook-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode11-beta1) **???** <br>  |
 | **ApplicationServices** | - | - | - | [b1](ApplicationServices-macOS-xcode11-beta1) **???** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode11-beta1) **Vincent** <br>  | - | - | - |
@@ -14,12 +14,12 @@
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](AVFoundation-tvOS-xcode11-beta1) *nothing* <br>  | [b1](AVFoundation-watchOS-xcode11-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode11-beta1) **???** <br>  |
 | **AVKit** | [b1](AVKit-iOS-xcode11-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode11-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode11-beta1) **???** <br>  |
 | **BackgroundTasks** | [b1](BackgroundTasks-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](BackgroundTasks-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](BackgroundTasks-macOS-xcode11-beta1) **???** <br>  |
-| **BusinessChat** | [b1](BusinessChat-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| ~~BusinessChat~~ | [~~b1~~](BusinessChat-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | **CallKit** | [b1](CallKit-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode11-beta1) **???** <br>  |
 | **Carbon** | - | - | - | [b1](Carbon-macOS-xcode11-beta1) **???** <br>  |
 | **CarPlay** | [b1](CarPlay-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CFNetwork-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](CFNetwork-macOS-xcode11-beta1) **???** <br>  |
-| **ClassKit** | [b1](ClassKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| **ClassKit** | [b1](ClassKit-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | - |
 | **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode11-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode11-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode11-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode11-beta1) **???** <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode11-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode11-beta1) **???** <br>  | [b1](Contacts-macOS-xcode11-beta1) **???** <br>  |
