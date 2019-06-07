@@ -133,13 +133,13 @@
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  | - |
-| **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UserNotifications-watchOS-xcode11-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode11-beta1) **???** <br>  |
+| **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UserNotifications-watchOS-xcode11-beta1) **Sebastien** <br>  | [b1](UserNotifications-macOS-xcode11-beta1) **Sebastien** <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](VideoSubscriberAccount-macOS-xcode11-beta1) **???** <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoToolbox-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](VideoToolbox-macOS-xcode11-beta1) **???** <br>  |
 | **vImage** | [b1](vImage-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](vImage-tvOS-xcode11-beta1) *nothing* <br>  | [b1](vImage-watchOS-xcode11-beta1) **???** <br>  | [b1](vImage-macOS-xcode11-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode11-beta1) **???** <br>  | [b1](Vision-tvOS-xcode11-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode11-beta1) **???** <br>  |
 | **VisionKit** | [b1](VisionKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
-| **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode11-beta1) **???** <br>  | - | [b1](WatchConnectivity-watchOS-xcode11-beta1) **???** <br>  | - |
+| **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode11-beta1) **Sebastien** <br>  | - | [b1](WatchConnectivity-watchOS-xcode11-beta1) **Sebastien** <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | [b1](WebKit-macOS-xcode11-beta1) **Sebastien** <br>  |
 | **WiFi** | [b1](WiFi-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](WiFi-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](WiFi-macOS-xcode11-beta1) **???** <br>  |
