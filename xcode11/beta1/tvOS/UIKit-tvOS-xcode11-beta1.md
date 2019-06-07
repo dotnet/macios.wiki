@@ -4,59 +4,6 @@
 diff -ruN /tmp/75715-31464/UIKit.framework/Headers/NSAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSAttributedString.h
 --- /tmp/75715-31464/UIKit.framework/Headers/NSAttributedString.h	2019-06-05 16:46:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSAttributedString.h	2019-05-29 22:09:39.000000000 -0700
-@@ -1,4 +1,4 @@
--#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSAttributedString.h>)
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/NSAttributedString.h>)
- //
- //  NSAttributedString.h
- //  UIKit
-@@ -50,23 +50,23 @@
- typedef NS_OPTIONS(NSInteger, NSUnderlineStyle) {
-     NSUnderlineStyleNone                                    = 0x00,
-     NSUnderlineStyleSingle                                  = 0x01,
--    NSUnderlineStyleThick NS_ENUM_AVAILABLE(10_0, 7_0)      = 0x02,
--    NSUnderlineStyleDouble NS_ENUM_AVAILABLE(10_0, 7_0)     = 0x09,
-+    NSUnderlineStyleThick API_AVAILABLE(macos(10.0), ios(7.0))      = 0x02,
-+    NSUnderlineStyleDouble API_AVAILABLE(macos(10.0), ios(7.0))     = 0x09,
- 
--    NSUnderlineStylePatternSolid NS_ENUM_AVAILABLE(10_0, 7_0)      = 0x0000,
--    NSUnderlineStylePatternDot NS_ENUM_AVAILABLE(10_0, 7_0)        = 0x0100,
--    NSUnderlineStylePatternDash NS_ENUM_AVAILABLE(10_0, 7_0)       = 0x0200,
--    NSUnderlineStylePatternDashDot NS_ENUM_AVAILABLE(10_0, 7_0)    = 0x0300,
--    NSUnderlineStylePatternDashDotDot NS_ENUM_AVAILABLE(10_0, 7_0) = 0x0400,
-+    NSUnderlineStylePatternSolid API_AVAILABLE(macos(10.0), ios(7.0))      = 0x0000,
-+    NSUnderlineStylePatternDot API_AVAILABLE(macos(10.0), ios(7.0))        = 0x0100,
-+    NSUnderlineStylePatternDash API_AVAILABLE(macos(10.0), ios(7.0))       = 0x0200,
-+    NSUnderlineStylePatternDashDot API_AVAILABLE(macos(10.0), ios(7.0))    = 0x0300,
-+    NSUnderlineStylePatternDashDotDot API_AVAILABLE(macos(10.0), ios(7.0)) = 0x0400,
- 
--    NSUnderlineStyleByWord NS_ENUM_AVAILABLE(10_0, 7_0)            = 0x8000
--} NS_ENUM_AVAILABLE(10_0, 6_0);
-+    NSUnderlineStyleByWord API_AVAILABLE(macos(10.0), ios(7.0))            = 0x8000
-+} API_AVAILABLE(macos(10.0), ios(6.0));
- 
- // NSWritingDirectionFormatType values used by NSWritingDirectionAttributeName. It is or'ed with either NSWritingDirectionLeftToRight or NSWritingDirectionRightToLeft. Can specify the formatting controls defined by Unicode Bidirectional Algorithm.
- typedef NS_ENUM(NSInteger, NSWritingDirectionFormatType) {
-     NSWritingDirectionEmbedding     = (0 << 1),
-     NSWritingDirectionOverride      = (1 << 1)
--} NS_ENUM_AVAILABLE(10_11, 9_0);
-+} API_AVAILABLE(macos(10.11), ios(9.0));
- 
- // NSTextEffectAttributeName values
- typedef NSString * NSTextEffectStyle NS_TYPED_ENUM;
-@@ -98,6 +98,12 @@
- UIKIT_EXTERN NSTextLayoutSectionKey const NSTextLayoutSectionOrientation API_AVAILABLE(macos(10.7), ios(7.0)); // NSNumber containing NSTextLayoutOrientation value. default: NSTextLayoutOrientationHorizontal
- UIKIT_EXTERN NSTextLayoutSectionKey const NSTextLayoutSectionRange API_AVAILABLE(macos(10.7), ios(7.0)); // NSValue containing NSRange representing a character range. default: a range covering the whole document
- 
-+// Supported values for NSTextScalingDocumentAttribute, NSSourceTextScalingDocumentAttribute, NSTargetTextScalingDocumentOption, NSSourceTextScalingDocumentOption
-+typedef NS_ENUM(NSInteger, NSTextScalingType) {
-+    NSTextScalingStandard = 0,  // Font sizes throughout the document should appear visually similar to how they would render on macOS and non-Apple platforms
-+    NSTextScalingiOS  // Font sizes throughout the document should appear visually similar to how they would render on iOS
-+} API_AVAILABLE(macos(10.15), ios(13.0));
-+
- typedef NSString * NSAttributedStringDocumentAttributeKey NS_TYPED_EXTENSIBLE_ENUM;
- 
- // Keys for options and document attributes dictionaries.  They are in and out document properties used by both read/write methods.
 @@ -114,7 +120,7 @@
  // Document dimension
  // They are document attributes used by read/write methods.
@@ -108,66 +55,7 @@ diff -ruN /tmp/75715-31464/UIKit.framework/Headers/NSAttributedString.h /Applica
  @end
  NS_ASSUME_NONNULL_END
  
-diff -ruN /tmp/75715-31464/UIKit.framework/Headers/NSDataAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSDataAsset.h
---- /tmp/75715-31464/UIKit.framework/Headers/NSDataAsset.h	2019-06-05 16:46:06.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSDataAsset.h	2019-06-01 22:38:44.000000000 -0700
-@@ -1,4 +1,4 @@
--#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSDataAsset.h>)
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/NSDataAsset.h>)
- //
- //  NSDataAsset.h
- //  UIKit
-@@ -7,12 +7,13 @@
- //
- 
- #import <Foundation/Foundation.h>
-+#import <UIKit/UIKitDefines.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- /// NSDataAsset represents the contents of data entries in your asset catalog.
- /// Data assets are not in the same class of stored content as images, so you cannot use a data asset to get image data for an image.
--NS_CLASS_AVAILABLE_IOS(9_0) @interface NSDataAsset : NSObject<NSCopying>
-+UIKIT_EXTERN API_AVAILABLE(ios(9.0)) @interface NSDataAsset : NSObject<NSCopying>
- 
- - (instancetype)init NS_UNAVAILABLE;
- 
-diff -ruN /tmp/75715-31464/UIKit.framework/Headers/NSFileProviderExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSFileProviderExtension.h
---- /tmp/75715-31464/UIKit.framework/Headers/NSFileProviderExtension.h	2019-06-05 16:46:06.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSFileProviderExtension.h	2019-06-01 22:38:39.000000000 -0700
-@@ -1,4 +1,4 @@
--#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSFileProviderExtension.h>)
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/NSFileProviderExtension.h>)
- //
- //  NSFileProviderExtension.h
- //  UIKit
-diff -ruN /tmp/75715-31464/UIKit.framework/Headers/NSIndexPath+UIKitAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSIndexPath+UIKitAdditions.h
---- /tmp/75715-31464/UIKit.framework/Headers/NSIndexPath+UIKitAdditions.h	2019-06-05 16:46:05.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSIndexPath+UIKitAdditions.h	2019-06-01 22:38:44.000000000 -0700
-@@ -1,4 +1,4 @@
--#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/NSIndexPath+UIKitAdditions.h>)
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/NSIndexPath+UIKitAdditions.h>)
- //
- //  NSIndexPath+UIKitAdditions.h
- //  UIKit
-@@ -14,7 +14,7 @@
- @interface NSIndexPath (UIKitAdditions)
- 
- + (instancetype)indexPathForRow:(NSInteger)row inSection:(NSInteger)section;
--+ (instancetype)indexPathForItem:(NSInteger)item inSection:(NSInteger)section NS_AVAILABLE_IOS(6_0);
-++ (instancetype)indexPathForItem:(NSInteger)item inSection:(NSInteger)section API_AVAILABLE(ios(6.0));
- 
- // Returns the index at position 0.
- @property (nonatomic, readonly) NSInteger section;
-@@ -22,7 +22,7 @@
- // Returns the index at position 1.
- @property (nonatomic, readonly) NSInteger row;
- // Returns the index at position 1 if it exists, otherwise returns NSNotFound.
--@property (nonatomic, readonly) NSInteger item NS_AVAILABLE_IOS(6_0);
-+@property (nonatomic, readonly) NSInteger item API_AVAILABLE(ios(6.0));
- 
- @end
- 
+
 diff -ruN /tmp/75715-31464/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h
 --- /tmp/75715-31464/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	2019-06-05 16:46:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSItemProvider+UIKitAdditions.h	2019-06-01 22:38:47.000000000 -0700
@@ -9108,55 +8996,7 @@ diff -ruN /tmp/75715-31464/UIKit.framework/Headers/UIImageAsset.h /Applications/
  
  - (UIImage *)imageWithTraitCollection:(UITraitCollection *)traitCollection; // Images returned hold a strong reference to the asset that created them
  - (void)registerImage:(UIImage *)image withTraitCollection:(UITraitCollection *)traitCollection; // Adds a new variation to this image asset that is appropriate for the provided traits. Any traits not exposed by asset catalogs (such as forceTouchCapability) are ignored.
-diff -ruN /tmp/75715-31464/UIKit.framework/Headers/UIImageConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImageConfiguration.h
---- /tmp/75715-31464/UIKit.framework/Headers/UIImageConfiguration.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImageConfiguration.h	2019-06-01 22:38:38.000000000 -0700
-@@ -0,0 +1,45 @@
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UIImageConfiguration.h>)
-+//
-+//  UIImageConfiguration.h
-+//  UIKit
-+//
-+//  Copyright © 2019 Apple Inc. All rights reserved.
-+//
-+
-+#import <Foundation/Foundation.h>
-+#import <UIKit/UIKitDefines.h>
-+
-+#if __has_include(<UIKit/UITraitCollection.h>)
-+@class UITraitCollection;
-+#endif
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+UIKIT_EXTERN API_AVAILABLE(ios(13.0), tvos(13.0), watchos(6.0))
-+@interface UIImageConfiguration : NSObject <NSCopying, NSSecureCoding>
-+
-++ (instancetype)new NS_UNAVAILABLE;
-+- (instancetype)init NS_UNAVAILABLE;
-+
-+#if __has_include(<UIKit/UITraitCollection.h>)
-+@property (nonatomic, nullable, readonly) UITraitCollection *traitCollection;
-+
-+// inserts/applies the traitCollection to this configuration
-+- (instancetype)configurationWithTraitCollection:(nullable UITraitCollection *)traitCollection;
-+#endif
-+
-+// Applies the other configuration over this configuration
-+// Any specified values in the other configuration will overwrite the values in this one.
-+// Values that are unspecified in the other configuration will leave the current configuration
-+// as is.
-+- (instancetype)configurationByApplyingConfiguration:(nullable UIImageConfiguration *)otherConfiguration;
-+
-+@end
-+
-+
-+
-+NS_ASSUME_NONNULL_END
-+
-+#else
-+#import <UIKitCore/UIImageConfiguration.h>
-+#endif
+
 diff -ruN /tmp/75715-31464/UIKit.framework/Headers/UIImagePickerController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImagePickerController.h
 --- /tmp/75715-31464/UIKit.framework/Headers/UIImagePickerController.h	2019-06-05 16:46:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIImagePickerController.h	2019-06-01 13:40:42.000000000 -0700
@@ -18641,46 +18481,6 @@ diff -ruN /tmp/75715-31464/UIKit.framework/Headers/UIViewAnimating.h /Applicatio
 diff -ruN /tmp/75715-31464/UIKit.framework/Headers/UIViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewController.h
 --- /tmp/75715-31464/UIKit.framework/Headers/UIViewController.h	2019-06-05 16:46:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIViewController.h	2019-06-01 22:38:48.000000000 -0700
-@@ -1,4 +1,4 @@
--#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIViewController.h>)
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UIViewController.h>)
- //
- //  UIViewController.h
- //  UIKit
-@@ -35,28 +35,29 @@
- 
- typedef NS_ENUM(NSInteger, UIModalTransitionStyle) {
-     UIModalTransitionStyleCoverVertical = 0,
--    UIModalTransitionStyleFlipHorizontal __TVOS_PROHIBITED,
-+    UIModalTransitionStyleFlipHorizontal API_UNAVAILABLE(tvos),
-     UIModalTransitionStyleCrossDissolve,
--    UIModalTransitionStylePartialCurl NS_ENUM_AVAILABLE_IOS(3_2) __TVOS_PROHIBITED,
-+    UIModalTransitionStylePartialCurl API_AVAILABLE(ios(3.2)) API_UNAVAILABLE(tvos),
- };
- 
- typedef NS_ENUM(NSInteger, UIModalPresentationStyle) {
--        UIModalPresentationFullScreen = 0,
--        UIModalPresentationPageSheet NS_ENUM_AVAILABLE_IOS(3_2) __TVOS_PROHIBITED,
--        UIModalPresentationFormSheet NS_ENUM_AVAILABLE_IOS(3_2) __TVOS_PROHIBITED,
--        UIModalPresentationCurrentContext NS_ENUM_AVAILABLE_IOS(3_2),
--        UIModalPresentationCustom NS_ENUM_AVAILABLE_IOS(7_0),
--        UIModalPresentationOverFullScreen NS_ENUM_AVAILABLE_IOS(8_0),
--        UIModalPresentationOverCurrentContext NS_ENUM_AVAILABLE_IOS(8_0),
--        UIModalPresentationPopover NS_ENUM_AVAILABLE_IOS(8_0) __TVOS_PROHIBITED,
--        UIModalPresentationBlurOverFullScreen __TVOS_AVAILABLE(11_0) __IOS_PROHIBITED __WATCHOS_PROHIBITED,
--        UIModalPresentationNone NS_ENUM_AVAILABLE_IOS(7_0) = -1,
-+    UIModalPresentationFullScreen = 0,
-+    UIModalPresentationPageSheet API_AVAILABLE(ios(3.2)) API_UNAVAILABLE(tvos),
-+    UIModalPresentationFormSheet API_AVAILABLE(ios(3.2)) API_UNAVAILABLE(tvos),
-+    UIModalPresentationCurrentContext API_AVAILABLE(ios(3.2)),
-+    UIModalPresentationCustom API_AVAILABLE(ios(7.0)),
-+    UIModalPresentationOverFullScreen API_AVAILABLE(ios(8.0)),
-+    UIModalPresentationOverCurrentContext API_AVAILABLE(ios(8.0)),
-+    UIModalPresentationPopover API_AVAILABLE(ios(8.0)) API_UNAVAILABLE(tvos),
-+    UIModalPresentationBlurOverFullScreen API_AVAILABLE(tvos(11.0)) API_UNAVAILABLE(ios) API_UNAVAILABLE(watchos),
-+    UIModalPresentationNone API_AVAILABLE(ios(7.0)) = -1,
-+    UIModalPresentationAutomatic API_AVAILABLE(ios(13.0)) = -2,
- };
  
  @protocol UIContentContainer <NSObject>
  
