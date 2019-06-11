@@ -52,7 +52,7 @@
 | **FileProvider** | [b1](FileProvider-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode11-beta1) **???** <br>  |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](FileProviderUI-macOS-xcode11-beta1) **???** <br>  |
 | **FinderSync** | - | - | - | [b1](FinderSync-macOS-xcode11-beta1) **???** <br>  |
-| **Foundation** | [b1](Foundation-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](Foundation-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](Foundation-watchOS-xcode11-beta1) *nothing* <br>  | [b1](Foundation-macOS-xcode11-beta1) **???** <br>  |
+| **Foundation** | [b1](Foundation-iOS-xcode11-beta1) **Vincent** <br>  | [~~b1~~](Foundation-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](Foundation-watchOS-xcode11-beta1) *nothing* <br>  | [b1](Foundation-macOS-xcode11-beta1) **Vincent** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](GameController-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](GameController-macOS-xcode11-beta1) *nothing* <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode11-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode11-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode11-beta1) **???** <br>  | [b1](GameKit-macOS-xcode11-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](GameplayKit-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](GameplayKit-macOS-xcode11-beta1) *nothing* <br>  |
@@ -132,7 +132,7 @@
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **Vincent** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UIKit-watchOS-xcode11-beta1) **Vincent** <br>  | - |
+| **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoToolbox-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode11-beta1) *nothing* <br>  |

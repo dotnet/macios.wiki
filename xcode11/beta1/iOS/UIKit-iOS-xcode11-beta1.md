@@ -1,5 +1,4 @@
 #UIKit.framework
-##Vincent
 
 ``` diff
 diff -ruN /tmp/68177-12107/UIKit.framework/Headers/NSAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSAttributedString.h
