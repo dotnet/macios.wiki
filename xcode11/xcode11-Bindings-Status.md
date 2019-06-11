@@ -132,7 +132,7 @@
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  | - |
+| **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **Vincent** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UIKit-watchOS-xcode11-beta1) **Vincent** <br>  | - |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoToolbox-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode11-beta1) *nothing* <br>  |
