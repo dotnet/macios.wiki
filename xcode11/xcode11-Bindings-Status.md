@@ -81,7 +81,7 @@
 | **MapKit** | [b1](MapKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](MapKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](MapKit-watchOS-xcode11-beta1) **???** <br>  | [b1](MapKit-macOS-xcode11-beta1) **???** <br>  |
 | **MediaAccessibility** | [b1](MediaAccessibility-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](MediaAccessibility-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](MediaAccessibility-macOS-xcode11-beta1) *nothing* <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode11-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode11-beta1) **???** <br>  | [~~b1~~](MediaPlayer-watchOS-xcode11-beta1) *nothing* <br>  | [b1](MediaPlayer-macOS-xcode11-beta1) **???** <br>  |
-| **Messages** | [b1](Messages-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| ~~Messages~~ | [~~b1~~](Messages-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | **MessageUI** | [b1](MessageUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **Metal** | [b1](Metal-iOS-xcode11-beta1) **???** <br>  | [b1](Metal-tvOS-xcode11-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode11-beta1) **???** <br>  |
 | **MetalKit** | [b1](MetalKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](MetalKit-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](MetalKit-macOS-xcode11-beta1) **???** <br>  |
@@ -136,7 +136,7 @@
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoToolbox-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode11-beta1) *nothing* <br>  |
-| **vImage** | [b1](vImage-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](vImage-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-macOS-xcode11-beta1) *nothing* <br>  |
+| ~~vImage~~ | [~~b1~~](vImage-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-macOS-xcode11-beta1) *nothing* <br>  |
 | **Vision** | [b1](Vision-iOS-xcode11-beta1) **???** <br>  | [b1](Vision-tvOS-xcode11-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode11-beta1) **???** <br>  |
 | **VisionKit** | [b1](VisionKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode11-beta1) **Sebastien** <br>  | - | [~~b1~~](WatchConnectivity-watchOS-xcode11-beta1) *nothing* <br>  | - |
