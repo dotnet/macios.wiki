@@ -1,4 +1,5 @@
-#CoreGraphics.framework
+# CoreGraphics.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGBase.h

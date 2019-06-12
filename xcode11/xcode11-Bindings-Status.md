@@ -30,7 +30,7 @@
 | **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreBluetooth-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreBluetooth-watchOS-xcode11-beta1) *nothing* <br>  | [b1](CoreBluetooth-macOS-xcode11-beta1) **???** <br>  |
 | **CoreData** | [b1](CoreData-iOS-xcode11-beta1) **???** <br>  | [b1](CoreData-tvOS-xcode11-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode11-beta1) **???** <br>  | [b1](CoreData-macOS-xcode11-beta1) **???** <br>  |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreFoundation-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-watchOS-xcode11-beta1) *nothing* <br>  | [b1](CoreFoundation-macOS-xcode11-beta1) **???** <br>  |
-| **CoreGraphics** | [b1](CoreGraphics-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreGraphics-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-watchOS-xcode11-beta1) *nothing* <br>  | [b1](CoreGraphics-macOS-xcode11-beta1) **???** <br>  |
+| **CoreGraphics** | [b1](CoreGraphics-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](CoreGraphics-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-watchOS-xcode11-beta1) *nothing* <br>  | [b1](CoreGraphics-macOS-xcode11-beta1) **Sebastien** <br>  |
 | **CoreHaptics** | [b1](CoreHaptics-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](CoreHaptics-macOS-xcode11-beta1) **???** <br>  |
 | **CoreImage** | [b1](CoreImage-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreImage-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](CoreImage-macOS-xcode11-beta1) **???** <br>  |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreLocation-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreLocation-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreLocation-macOS-xcode11-beta1) *nothing* <br>  |
@@ -38,7 +38,7 @@
 | **CoreMIDI** | [b1](CoreMIDI-iOS-xcode11-beta1) **???** <br>  | - | - | [~~b1~~](CoreMIDI-macOS-xcode11-beta1) *nothing* <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreML-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreML-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreML-macOS-xcode11-beta1) *nothing* <br>  |
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode11-beta1) **???** <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode11-beta1) *nothing* <br>  | [b1](CoreMotion-macOS-xcode11-beta1) **???** <br>  |
-| **CoreNFC** | [b1](CoreNFC-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| **CoreNFC** | [b1](CoreNFC-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | - |
 | **CoreServices** | [b1](CoreServices-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreServices-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreServices-watchOS-xcode11-beta1) *nothing* <br>  | [b1](CoreServices-macOS-xcode11-beta1) **???** <br>  |
 | **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode11-beta1) *nothing* <br>  |
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode11-beta1) **???** <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode11-beta1) *nothing* <br>  |
