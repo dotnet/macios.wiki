@@ -126,7 +126,7 @@
 | **Speech** | [b1](Speech-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](Speech-macOS-xcode11-beta1) **???** <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](SpriteKit-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-macOS-xcode11-beta1) *nothing* <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](StoreKit-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](StoreKit-macOS-xcode11-beta1) **???** <br>  |
-| **SwiftUI** | [b1](SwiftUI-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](SwiftUI-tvOS-xcode11-beta1) *nothing* <br>  | [b1](SwiftUI-watchOS-xcode11-beta1) **???** <br>  | [b1](SwiftUI-macOS-xcode11-beta1) **???** <br>  |
+| ~~SwiftUI~~ | [~~b1~~](SwiftUI-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-macOS-xcode11-beta1) *nothing* <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](SystemConfiguration-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](SystemConfiguration-macOS-xcode11-beta1) **???** <br>  |
 | **SystemExtensions** | - | - | - | [b1](SystemExtensions-macOS-xcode11-beta1) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
