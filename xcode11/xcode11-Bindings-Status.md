@@ -122,7 +122,7 @@
 | **SceneKit** | [b1](SceneKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](SceneKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](SceneKit-watchOS-xcode11-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode11-beta1) **???** <br>  |
 | ~~ScreenTime~~ | [~~b1~~](ScreenTime-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](ScreenTime-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](ScreenTime-macOS-xcode11-beta1) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](Security-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode11-beta1) *nothing* <br>  | [b1](Security-macOS-xcode11-beta1) **???** <br>  |
-| **SoundAnalysis** | [b1](SoundAnalysis-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](SoundAnalysis-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-macOS-xcode11-beta1) *nothing* <br>  |
+| **SoundAnalysis** | [b1](SoundAnalysis-iOS-xcode11-beta1) **TJ** <br>  | [~~b1~~](SoundAnalysis-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-macOS-xcode11-beta1) *nothing* <br>  |
 | **Speech** | [b1](Speech-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](Speech-macOS-xcode11-beta1) **???** <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](SpriteKit-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-macOS-xcode11-beta1) *nothing* <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](StoreKit-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](StoreKit-macOS-xcode11-beta1) **???** <br>  |
@@ -132,7 +132,7 @@
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  | - |
+| **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **Alex** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoToolbox-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode11-beta1) *nothing* <br>  |
@@ -142,7 +142,7 @@
 | **WatchConnectivity** | [b1](WatchConnectivity-iOS-xcode11-beta1) **Sebastien** <br>  | - | [~~b1~~](WatchConnectivity-watchOS-xcode11-beta1) *nothing* <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | [b1](WebKit-macOS-xcode11-beta1) **Sebastien** <br>  |
-| **WiFi** | [b1](WiFi-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](WiFi-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](WiFi-macOS-xcode11-beta1) *nothing* <br>  |
+| **WiFi** | [b1](WiFi-iOS-xcode11-beta1) **TJ** <br>  | [~~b1~~](WiFi-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](WiFi-macOS-xcode11-beta1) *nothing* <br>  |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
