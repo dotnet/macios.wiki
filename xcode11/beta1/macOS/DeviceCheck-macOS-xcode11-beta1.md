@@ -1,5 +1,5 @@
 # DeviceCheck.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6286
 
 ``` diff
 diff -ruN /tmp/70810-24984DeviceCheck.framework/Headers/DCDevice.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/DeviceCheck.framework/Headers/DCDevice.h

@@ -19,7 +19,7 @@
 | **Carbon** | - | - | - | [b1](Carbon-macOS-xcode11-beta1) **???** <br>  |
 | **CarPlay** | [b1](CarPlay-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CFNetwork-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](CFNetwork-macOS-xcode11-beta1) *nothing* <br>  |
-| **ClassKit** | [b1](ClassKit-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | - |
+| ~~ClassKit~~ | [~~b1~~](ClassKit-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode11-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode11-beta1) **???** <br>  | [~~b1~~](CloudKit-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CloudKit-macOS-xcode11-beta1) *nothing* <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode11-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode11-beta1) **???** <br>  | [b1](Contacts-macOS-xcode11-beta1) **???** <br>  |
@@ -45,7 +45,7 @@
 | **CoreText** | [b1](CoreText-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreText-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CoreText-macOS-xcode11-beta1) *nothing* <br>  |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreVideo-tvOS-xcode11-beta1) *nothing* <br>  | [b1](CoreVideo-watchOS-xcode11-beta1) **???** <br>  | [b1](CoreVideo-macOS-xcode11-beta1) **???** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode11-beta1) **???** <br>  |
-| **DeviceCheck** | [b1](DeviceCheck-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](DeviceCheck-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](DeviceCheck-macOS-xcode11-beta1) **Sebastien** <br>  |
+| DeviceCheck | [~~b1~~](DeviceCheck-iOS-xcode11-beta1) [PR6286](https://github.com/xamarin/xamarin-macios/pull/6286) <br>  | [~~b1~~](DeviceCheck-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](DeviceCheck-macOS-xcode11-beta1) [PR6286](https://github.com/xamarin/xamarin-macios/pull/6286) <br>  |
 | **EventKit** | [b1](EventKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode11-beta1) **???** <br>  | [b1](EventKit-macOS-xcode11-beta1) **???** <br>  |
 | **EventKitUI** | [b1](EventKitUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **ExecutionPolicy** | - | - | - | [b1](ExecutionPolicy-macOS-xcode11-beta1) **???** <br>  |
