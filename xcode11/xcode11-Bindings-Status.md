@@ -137,8 +137,8 @@
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoToolbox-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode11-beta1) *nothing* <br>  |
 | ~~vImage~~ | [~~b1~~](vImage-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-macOS-xcode11-beta1) *nothing* <br>  |
-| **Vision** | [b1](Vision-iOS-xcode11-beta1) **???** <br>  | [b1](Vision-tvOS-xcode11-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode11-beta1) **???** <br>  |
-| **VisionKit** | [b1](VisionKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| **Vision** | [b1](Vision-iOS-xcode11-beta1) **Alex** <br>  | [b1](Vision-tvOS-xcode11-beta1) **Alex** <br>  | - | [b1](Vision-macOS-xcode11-beta1) **Alex** <br>  |
+| **VisionKit** | [b1](VisionKit-iOS-xcode11-beta1) **Alex** <br>  | - | - | - |
 | WatchConnectivity | [~~b1~~](WatchConnectivity-iOS-xcode11-beta1) [PR6283](https://github.com/xamarin/xamarin-macios/pull/6283) <br>  | - | [~~b1~~](WatchConnectivity-watchOS-xcode11-beta1) *nothing* <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode11-beta1) **???** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | [b1](WebKit-macOS-xcode11-beta1) **Sebastien** <br>  |
