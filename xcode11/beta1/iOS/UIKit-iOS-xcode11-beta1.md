@@ -1559,42 +1559,7 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIAction.h /Applications/Xcod
 +#import <UIKit/UIMenu.h>
 +
 +NS_ASSUME_NONNULL_BEGIN
-+
-+typedef NS_OPTIONS(NSUInteger, UIActionOptions) {
-+    UIActionOptionsDisabled     = 1 << 0,
-+    UIActionOptionsSelected     = 1 << 1,
-+    UIActionOptionsDestructive  = 1 << 2
-+} NS_SWIFT_NAME(UIAction.Options) API_AVAILABLE(ios(13.0));
-+
-+@class UIAction;
-+
-+typedef void (^UIActionHandler)(__kindof UIAction *action);
-+
-+UIKIT_EXTERN API_AVAILABLE(ios(13.0)) @interface UIAction : UIMenuElement<UIAction *>
-+
-+/// This action's options
-+@property (nonatomic, readonly) UIActionOptions options;
-+
-+/*!
-+ * @abstract Creates a UIAction with the given arguments.
-+ *
-+ * @param title    The action's title.
-+ * @param image    Image to be displayed alongside the action's title.
-+ * @param options  The action's options.
-+ * @param handler  Handler block. Called when the user selects the action.
-+ *
-+ * @return A new UIAction.
-+ */
-++ (instancetype)actionWithTitle:(NSString *)title
-+                          image:(nullable UIImage *)image
-+                        options:(UIActionOptions)options
-+                        handler:(UIActionHandler)handler NS_REFINED_FOR_SWIFT;
-+
-+- (instancetype)init NS_UNAVAILABLE;
-++ (instancetype)new NS_UNAVAILABLE;
-+
-+@end
-+
+
 +
 +@interface UIMenu (UIAction)
 +
@@ -3707,80 +3672,7 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UICollectionView.h /Applicati
   */
  - (BOOL)collectionView:(UICollectionView *)collectionView shouldSpringLoadItemAtIndexPath:(NSIndexPath *)indexPath withContext:(id<UISpringLoadedInteractionContext>)context API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(tvos, watchos);
  
-+// Multiple Selection
-+
-+/* Allows a two-finger pan gesture to automatically enable allowsMultipleSelection and start selecting multiple cells.
-+ *
-+ * After a multi-select gesture is recognized, this method will be called before allowsMultipleSelection is automatically
-+ * set to YES to allow the user to select multiple contiguous items using a two-finger pan gesture across the constrained
-+ * scroll direction.
-+ *
-+ * If the collection view has no constrained scroll direction (i.e., the collection view scrolls both horizontally and vertically),
-+ * then this method will not be called and the multi-select gesture will be disabled.
-+ *
-+ * If this method is not implemented, the default is NO.
-+ */
-+- (BOOL)collectionView:(UICollectionView *)collectionView shouldBeginMultipleSelectionInteractionAtIndexPath:(NSIndexPath *)indexPath API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(tvos, watchos);
-+
-+/* Called right after allowsMultipleSelection is set to YES if -collectionView:shouldBeginMultipleSelectionInteractionAtIndexPath:
-+ * returned YES.
-+ *
-+ * In your app, this would be a good opportunity to update the state of your UI to reflect the fact that the user is now selecting
-+ * multiple items at once; such as updating buttons to say "Done" instead of "Select"/"Edit", for instance.
-+ */
-+- (void)collectionView:(UICollectionView *)collectionView didBeginMultipleSelectionInteractionAtIndexPath:(NSIndexPath *)indexPath API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(tvos, watchos);
-+
-+/* Called when the multi-select interaction ends.
-+ *
-+ * At this point, the collection view will remain in multi-select mode, but this delegate method is called to indicate that the
-+ * multiple selection gesture or hardware keyboard interaction has ended.
-+ */
-+- (void)collectionViewDidEndMultipleSelectionInteraction:(UICollectionView *)collectionView API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(tvos, watchos);
-+
-+
-+/*!
-+ * @abstract Called when the interaction begins.
-+ *
-+ * @param collectionView  This UICollectionView.
-+ * @param indexPath       IndexPath of the item for which a configuration is being requested.
-+ * @param point           Location in the collection view's coordinate space
-+ *
-+ * @return A UIContextMenuConfiguration describing the menu to be presented. Return nil to prevent the interaction from beginning.
-+ *         Returning an empty configuration causes the interaction to begin then fail with a cancellation effect. You might use this
-+ *         to indicate to users that it's possible for a menu to be presented from this element, but that there are no actions to
-+ *         present at this particular time.
-+ */
-+- (nullable UIContextMenuConfiguration *)collectionView:(UICollectionView *)collectionView contextMenuConfigurationForItemAtIndexPath:(NSIndexPath *)indexPath point:(CGPoint)point API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos);
-+
-+/*!
-+ * @abstract Called when the interaction begins. Return a UITargetedPreview describing the desired highlight preview.
-+ *
-+ * @param collectionView  This UICollectionView.
-+ * @param configuration   The configuration of the menu about to be displayed by this interaction.
-+ */
-+- (nullable UITargetedPreview *)collectionView:(UICollectionView *)collectionView previewForHighlightingContextMenuWithConfiguration:(UIContextMenuConfiguration *)configuration API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos);
-+
-+/*!
-+ * @abstract Called when the interaction is about to dismiss. Return a UITargetedPreview describing the desired dismissal target.
-+ * The interaction will animate the presented menu to the target. Use this to customize the dismissal animation.
-+ *
-+ * @param collectionView  This UICollectionView.
-+ * @param configuration   The configuration of the menu displayed by this interaction.
-+ */
-+- (nullable UITargetedPreview *)collectionView:(UICollectionView *)collectionView previewForDismissingContextMenuWithConfiguration:(UIContextMenuConfiguration *)configuration API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos);
-+
-+/*!
-+ * @abstract Called when the interaction is about to "commit" in response to the user tapping the preview.
-+ *
-+ * @param collectionView  This UICollectionView.
-+ * @param animator        Commit animator. Add animations to this object to run them alongside the commit transition.
-+ */
-+- (void)collectionView:(UICollectionView *)collectionView willCommitMenuWithAnimator:(id<UIContextMenuInteractionCommitAnimating>)animator API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos);
-+
  @end
- 
--NS_CLASS_AVAILABLE_IOS(6_0) @interface UICollectionView : UIScrollView <UIDataSourceTranslating>
-+UIKIT_EXTERN API_AVAILABLE(ios(6.0)) @interface UICollectionView : UIScrollView <UIDataSourceTranslating>
  
  - (instancetype)initWithFrame:(CGRect)frame collectionViewLayout:(UICollectionViewLayout *)layout NS_DESIGNATED_INITIALIZER;
 -- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
@@ -4491,8 +4383,6 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UICollectionViewController.h 
  @class UICollectionViewLayout;
  @class UICollectionViewController;
  
--NS_CLASS_AVAILABLE_IOS(6_0) @interface UICollectionViewController : UIViewController <UICollectionViewDelegate, UICollectionViewDataSource>
-+UIKIT_EXTERN API_AVAILABLE(ios(6.0)) @interface UICollectionViewController : UIViewController <UICollectionViewDelegate, UICollectionViewDataSource>
  
  - (instancetype)initWithCollectionViewLayout:(UICollectionViewLayout *)layout NS_DESIGNATED_INITIALIZER;
  - (instancetype)initWithNibName:(nullable NSString *)nibNameOrNil bundle:(nullable NSBundle *)nibBundleOrNil NS_DESIGNATED_INITIALIZER;
@@ -5717,33 +5607,7 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UICommandGroup.h /Application
 +#else
 +#import <UIKitCore/UICommandGroup.h>
 +#endif
-diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UICommandGroupable.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICommandGroupable.h
---- /tmp/68177-12107/UIKit.framework/Headers/UICommandGroupable.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICommandGroupable.h	2019-06-01 13:43:11.000000000 -0700
-@@ -0,0 +1,23 @@
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UICommandGroupable.h>)
-+//
-+//  UICommandGroupable.h
-+//  UIKit
-+//
-+//  Copyright (c) 2019 Apple Inc. All rights reserved.
-+//
-+
-+#import <Foundation/Foundation.h>
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+/// Object that can be grouped i.e. as a child of UICommandGroup.
-+///
-+/// @note Implementations other than UICommand or UICommandGroup are not supported.
-+API_DEPRECATED_WITH_REPLACEMENT("UIMenuElement", ios(13.0, 13.0)) @protocol UICommandGroupable
-+@end
-+
-+NS_ASSUME_NONNULL_END
-+
-+#else
-+#import <UIKitCore/UICommandGroupable.h>
-+#endif
+
 diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UICommandSystem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICommandSystem.h
 --- /tmp/68177-12107/UIKit.framework/Headers/UICommandSystem.h	1969-12-31 16:00:00.000000000 -0800
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UICommandSystem.h	2019-06-01 13:43:18.000000000 -0700
@@ -5928,19 +5792,6 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIContextMenuInteraction.h /A
 +@class UITargetedPreview;
 +@protocol UIContextMenuInteractionDelegate;
 +
-+/*!
-+ * @abstract Return a UIAction-based UIMenu describing the desired action hierarchy.
-+ *
-+ * @param suggestedActions  An array of suggested actions gathered from the UIResponder chain. You may choose to include
-+ *                          some of these actions in the hierarchy returned from this block to display them in the resulting menu.
-+ */
-+typedef UIMenu<UIAction *> * _Nullable (^UIContextMenuActionProvider)(NSArray<UIMenuElement<UIAction *> *> *suggestedActions);
-+
-+/*!
-+ * @abstract Return a UIViewController to be displayed as this menu's preview component.
-+ */
-+typedef UIViewController * _Nullable (^UIContextMenuContentPreviewProvider)(void);
-+
 +
 +UIKIT_EXTERN API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos) @interface UIContextMenuConfiguration : NSObject
 +
@@ -5977,21 +5828,6 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIContextMenuInteraction.h /A
 + * @param view The view in which to locate the interaction.
 + */
 +- (CGPoint)locationInView:(nullable UIView *)view;
-+
-+@end
-+
-+typedef NS_ENUM(NSInteger, UIContextMenuInteractionCommitStyle) {
-+    UIContextMenuInteractionCommitStyleDismiss = 0,
-+    UIContextMenuInteractionCommitStylePop,
-+} API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos);
-+
-+UIKIT_EXTERN API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos) @protocol UIContextMenuInteractionCommitAnimating <NSObject>
-+
-+@property (nonatomic) UIContextMenuInteractionCommitStyle preferredCommitStyle;
-+@property (nonatomic, readonly, nullable) UIViewController *previewViewController;
-+
-+- (void)addAnimations:(void (^)(void))animations;
-+- (void)addCompletion:(void (^)(void))completion;
 +
 +@end
 +
@@ -10199,48 +10035,13 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIMenu.h /Applications/Xcode1
 +
 +typedef NSString *UIMenuIdentifier NS_TYPED_EXTENSIBLE_ENUM API_AVAILABLE(ios(13.0));
 +
-+typedef NS_OPTIONS(NSUInteger, UIMenuOptions) {
-+    /// Show children inline in parent, instead of hierarchically
-+    UIMenuOptionsDisplayInline  = 1 << 0,
-+
-+    /// Indicates whether the menu should be rendered with a destructive appearance in its parent
-+    UIMenuOptionsDestructive    = 1 << 1,
-+} API_AVAILABLE(ios(13.0));
 +
 +NS_ASSUME_NONNULL_BEGIN
-+
+
+// QUESTION: I made BaseType(typeof(UIMenuElement<NSObject>))
+
 +UIKIT_EXTERN API_AVAILABLE(ios(13.0)) @interface UIMenu<T> : UIMenuElement<T> <NSSecureCoding>
-+
-+/// Unique identifier.
-+@property (nonatomic, readonly) UIMenuIdentifier identifier;
-+
-+/// Options.
-+@property (nonatomic, readonly) UIMenuOptions options;
-+
-+/// The menu's sub-elements and sub-menus.
-+@property (nonatomic, readonly) NSArray<UIMenuElement<T> *> *children;
-+
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
-+
-+- (instancetype)init NS_UNAVAILABLE;
-++ (instancetype)new NS_UNAVAILABLE;
-+
-+/*!
-+ * @abstract Copies this menu and replaces its children.
-+ *
-+ * @param newChildren  The replacement children.
-+ *
-+ * @return A copy of this menu with updated children.
-+ */
-+- (UIMenu<T> *)menuByReplacingChildren:(NSArray<UIMenuElement<T> *> *)newChildren;
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
-+
-+#else
-+#import <UIKitCore/UIMenu.h>
-+#endif
+
 diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIMenuController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIMenuController.h
 --- /tmp/68177-12107/UIKit.framework/Headers/UIMenuController.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIMenuController.h	2019-06-01 13:43:12.000000000 -0700
@@ -10317,47 +10118,7 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIMenuController.h /Applicati
  
  - (instancetype)initWithTitle:(NSString *)title action:(SEL)action NS_DESIGNATED_INITIALIZER;
  
-diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIMenuElement.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIMenuElement.h
---- /tmp/68177-12107/UIKit.framework/Headers/UIMenuElement.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIMenuElement.h	2019-06-01 13:43:13.000000000 -0700
-@@ -0,0 +1,37 @@
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UIMenuElement.h>)
-+//
-+//  UIMenuElement.h
-+//  UIKit
-+//
-+//  Copyright © 2019 Apple Inc. All rights reserved.
-+//
-+
-+#import <Foundation/Foundation.h>
-+#import <UIKit/UIKitDefines.h>
-+#import <UIKit/UICommandGroupable.h>
-+
-+@class UIImage;
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+#pragma clang diagnostic push
-+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
-+UIKIT_EXTERN API_AVAILABLE(ios(13.0)) @interface UIMenuElement<__covariant T> : NSObject <NSCopying, UICommandGroupable>
-+#pragma clang diagnostic pop
-+
-+/// The element's title.
-+@property (nonatomic, readonly) NSString *title;
-+
-+/// Image to be displayed alongside the element's title.
-+@property (nonatomic, nullable, readonly) UIImage *image;
-+
-+- (instancetype)init NS_UNAVAILABLE;
-++ (instancetype)new NS_UNAVAILABLE;
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
-+
-+#else
-+#import <UIKitCore/UIMenuElement.h>
-+#endif
+
 diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIMotionEffect.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIMotionEffect.h
 --- /tmp/68177-12107/UIKit.framework/Headers/UIMotionEffect.h	2019-06-05 16:44:49.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIMotionEffect.h	2019-06-01 13:43:15.000000000 -0700
@@ -11645,70 +11406,6 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIPressesEvent.h /Application
  - (NSSet <UIPress *> *)pressesForGestureRecognizer:(UIGestureRecognizer *)gesture;
  
  @end
-diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIPreviewInteraction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIPreviewInteraction.h
---- /tmp/68177-12107/UIKit.framework/Headers/UIPreviewInteraction.h	2019-06-05 16:44:50.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIPreviewInteraction.h	2019-06-01 13:43:18.000000000 -0700
-@@ -1,4 +1,4 @@
--#if USE_UIKIT_PUBLIC_HEADERS || !__has_include(<UIKitCore/UIPreviewInteraction.h>)
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UIPreviewInteraction.h>)
- //
- //  UIPreviewInteraction.h
- //  UIKit
-diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIPreviewParameters.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIPreviewParameters.h
---- /tmp/68177-12107/UIKit.framework/Headers/UIPreviewParameters.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIPreviewParameters.h	2019-06-01 13:43:12.000000000 -0700
-@@ -0,0 +1,51 @@
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UIPreviewParameters.h>)
-+//
-+//  UIPreviewParameters.h
-+//  UIKit
-+//
-+//  Copyright © 2019 Apple Inc. All rights reserved.
-+//
-+
-+#import <CoreGraphics/CoreGraphics.h>
-+#import <Foundation/Foundation.h>
-+#import <UIKit/UIKitDefines.h>
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+@class UIBezierPath, UIColor;
-+
-+UIKIT_EXTERN API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos) @interface UIPreviewParameters : NSObject <NSCopying>
-+
-+/* The default parameters. Use these for most previews.
-+ */
-+- (instancetype)init NS_DESIGNATED_INITIALIZER;
-+
-+/* Parameters to show a preview of text.
-+ *
-+ * To clip the preview to only specific lines of text, specify one or more
-+ * `NSValue`s containing `CGRect`s of those lines, in the view's coordinate
-+ * system.
-+ *
-+ * The `visiblePath` property below will be set to a path based on the rects.
-+ * If `textLineRects` is empty, the whole view will be shown.
-+ */
-+- (instancetype)initWithTextLineRects:(NSArray<NSValue /* CGRect */ *> *)textLineRects;
-+
-+/* The part of the view that should be shown in the preview.
-+ * If `nil`, the whole view will be shown.
-+ * Specify a path in the coordinate space of the view.
-+ */
-+@property (nonatomic, copy, nullable) UIBezierPath *visiblePath;
-+
-+/* The background color that the preview draws behind the specified view.
-+ * Set this to `nil` to reset to the default value.
-+ */
-+@property (nonatomic, copy, null_resettable) UIColor *backgroundColor;
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
-+
-+#else
-+#import <UIKitCore/UIPreviewParameters.h>
-+#endif
 
 diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UIPrintFormatter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIPrintFormatter.h
 --- /tmp/68177-12107/UIKit.framework/Headers/UIPrintFormatter.h	2019-06-05 16:44:49.000000000 -0700
@@ -14991,106 +14688,7 @@ diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UITargetedDragPreview.h /Appl
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UITargetedPreview.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITargetedPreview.h
---- /tmp/68177-12107/UIKit.framework/Headers/UITargetedPreview.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITargetedPreview.h	2019-06-01 13:43:12.000000000 -0700
-@@ -0,0 +1,96 @@
-+#if (defined(USE_UIKIT_PUBLIC_HEADERS) && USE_UIKIT_PUBLIC_HEADERS) || !__has_include(<UIKitCore/UITargetedPreview.h>)
-+//
-+//  UITargetedPreview.h
-+//  UIKit
-+//
-+//  Copyright © 2019 Apple Inc. All rights reserved.
-+//
-+
-+#import <CoreGraphics/CoreGraphics.h>
-+#import <Foundation/Foundation.h>
-+#import <UIKit/UIKitDefines.h>
-+
-+NS_ASSUME_NONNULL_BEGIN
-+
-+@class UIPreviewParameters, UIView;
-+
-+UIKIT_EXTERN API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos) @interface UIPreviewTarget : NSObject <NSCopying>
-+
-+/* UIPreviewTarget specifies where a preview should come from, or go to.
-+ *
-+ * `container` must be a view that is currently in a window.
-+ * `center` specifies where the center of the preview should go,
-+ * in `container`'s coordinate system.
-+ * `transform` is an additional transform to apply to the preview,
-+ * for special effects like rotating or scaling the preview.
-+ * Use CGAffineTransformIdentity if you only want the preview to move.
-+ */
-+- (instancetype)initWithContainer:(UIView *)container center:(CGPoint)center transform:(CGAffineTransform)transform NS_DESIGNATED_INITIALIZER;
-+
-+/* As above, but with transform = CGAffineTransformIdentity.
-+ */
-+- (instancetype)initWithContainer:(UIView *)container center:(CGPoint)center;
-+
-+- (instancetype)init NS_UNAVAILABLE;
-++ (instancetype)new NS_UNAVAILABLE;
-+
-+@property (nonatomic, readonly) UIView *container;
-+@property (nonatomic, readonly) CGPoint center;
-+@property (nonatomic, readonly) CGAffineTransform transform;
-+
-+@end
-+
-+UIKIT_EXTERN API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos, tvos) @interface UITargetedPreview : NSObject <NSCopying>
-+
-+/* UITargetedPreview is a preview used during an interaction's animations.
-+ *
-+ * The preview will show the view, including all subviews, live. 
-+ * The UITargetedPreview will not change or move the view.
-+ */
-+
-+/* To use this initializer, the view need not be in a window.
-+ */
-+- (instancetype)initWithView:(UIView *)view parameters:(__kindof UIPreviewParameters *)parameters target:(__kindof UIPreviewTarget *)target NS_DESIGNATED_INITIALIZER;
-+
-+/* To use this initializer, the view must be in a window.
-+ * Sets the target based on the view's current superview, center, and transform.
-+ */
-+- (instancetype)initWithView:(UIView *)view parameters:(__kindof UIPreviewParameters *)parameters;
-+
-+/* To use this initializer, the view must be in a window.
-+ * Sets the parameters to defaults.
-+ * Sets the target based on the view's current superview, center, and transform.
-+ */
-+- (instancetype)initWithView:(UIView *)view;
-+
-+- (instancetype)init NS_UNAVAILABLE;
-++ (instancetype)new NS_UNAVAILABLE;
-+
-+@property (nonatomic, readonly) __kindof UIPreviewTarget *target;
-+
-+@property (nonatomic, readonly) UIView *view;
-+
-+@property (nonatomic, readonly, copy) __kindof UIPreviewParameters *parameters;
-+
-+/* Provide the size of the item.
-+ * You might use this size to create an appropriately-sized gap in your view,
-+ * where this item will land when it is dropped.
-+ */
-+@property (nonatomic, readonly) CGSize size;
-+
-+/* Returns a preview with the same view and parameters, but a new target.
-+ *
-+ * You might call this in a UIDropInteractionDelegate in
-+ * -dropInteraction:previewForDroppingItem:withDefault:, or in
-+ * a UIDropInteractionDelegate in -dropInteraction:previewForCancellingItem:withDefault:,
-+ * to direct the default UITargetedPreview to a different target.
-+ */
-+- (__kindof UITargetedPreview *)retargetedPreviewWithTarget:(__kindof UIPreviewTarget *)newTarget;
-+
-+@end
-+
-+NS_ASSUME_NONNULL_END
-+
-+#else
-+#import <UIKitCore/UITargetedPreview.h>
-+#endif
+
 diff -ruN /tmp/68177-12107/UIKit.framework/Headers/UITextChecker.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextChecker.h
 --- /tmp/68177-12107/UIKit.framework/Headers/UITextChecker.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UITextChecker.h	2019-06-01 13:43:18.000000000 -0700
