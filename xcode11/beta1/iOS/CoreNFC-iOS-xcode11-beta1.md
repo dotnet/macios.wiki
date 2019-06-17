@@ -204,29 +204,6 @@ diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/CoreNFC.apinotes /Applicati
 +    Enumerators:
 +
 +        
-diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/CoreNFC.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h
---- /tmp/68177-12107/CoreNFC.framework/Headers/CoreNFC.h	2019-06-05 16:44:50.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h	2019-06-01 13:42:33.000000000 -0700
-@@ -11,6 +11,7 @@
- #import <CoreNFC/NFCError.h>
- #import <CoreNFC/NFCReaderSession.h>
- #import <CoreNFC/NFCTag.h>
-+#import <CoreNFC/NFCTagReaderSession.h>
- #import <CoreNFC/NFCNDEFReaderSession.h>
- #import <CoreNFC/NSUserActivity+CoreNFC.h>
- #if __has_include(<CoreNFC/NFCISO15693Tag.h>)
-@@ -19,4 +20,11 @@
- #if __has_include(<CoreNFC/NFCISO15693ReaderSession.h>)
- #import <CoreNFC/NFCISO15693ReaderSession.h>
- #endif
-+#import <CoreNFC/NFCFeliCaTag.h>
-+#import <CoreNFC/NFCISO7816Tag.h>
-+#import <CoreNFC/NFCMiFareTag.h>
-+#import <CoreNFC/NFCNDEFTag.h>
-+#import <CoreNFC/NFCNDEFPayload.h>
-+#import <CoreNFC/NFCNDEFMessage.h>
-+#import <CoreNFC/NFCVASReaderSession.h>
- #endif
 diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCError.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCError.h
 --- /tmp/68177-12107/CoreNFC.framework/Headers/NFCError.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCError.h	2019-06-01 13:42:32.000000000 -0700
@@ -597,39 +574,9 @@ diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693ReaderSession.h 
  
  /*!
   * @method restartPolling
-@@ -60,8 +50,8 @@
-  */
- - (void)restartPolling;
- 
--NS_ASSUME_NONNULL_END
--
- @end
- 
-+NS_ASSUME_NONNULL_END
-+
- #endif
 diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693Tag.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO15693Tag.h
 --- /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693Tag.h	2019-06-05 16:44:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO15693Tag.h	2019-06-01 13:40:04.000000000 -0700
-@@ -8,17 +8,12 @@
- #ifndef NFCISO15693Tag_h
- #define NFCISO15693Tag_h
- 
--#ifndef CoreNFC_H
--#error Please import <CoreNFC/CoreNFC.h> from your source file
--#endif
--
--
- #import <Foundation/Foundation.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NFCTagCommandConfiguration;
--@protocol NFCTag;
-+@protocol NFCTag, NFCNDEFTag;
- 
- /*!
-  * @class       NFCISO15693CustomCommandConfiguration
 @@ -26,7 +21,7 @@
   * @discussion  Configuration options for the Manufacturer Custom command.
   */
@@ -639,33 +586,6 @@ diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693Tag.h /Applicati
  @interface NFCISO15693CustomCommandConfiguration : NFCTagCommandConfiguration
  
  /*!
-@@ -42,7 +37,7 @@
- /*!
-  * @discussion  Custom request data.
-  */
--@property (nonatomic, copy) NSData * requestParameters;
-+@property (nonatomic, copy) NSData *requestParameters;
- 
- /*!
-  * @method initWithManufacturerCode:customCommandCode:requestParameters:
-@@ -55,7 +50,7 @@
-  */
- - (instancetype)initWithManufacturerCode:(NSUInteger)manufacturerCode
-                        customCommandCode:(NSUInteger)customCommandCode
--                       requestParameters:(nullable NSData*)requestParameters;
-+                       requestParameters:(nullable NSData *)requestParameters;
- 
- /*!
-  * @method initWithManufacturerCode:customCommandCode:requestParameters:maximumRetries:retryInterval:
-@@ -68,7 +63,7 @@
-  */
- - (instancetype)initWithManufacturerCode:(NSUInteger)manufacturerCode
-                        customCommandCode:(NSUInteger)customCommandCode
--                       requestParameters:(nullable NSData*)requestParameters
-+                       requestParameters:(nullable NSData *)requestParameters
-                           maximumRetries:(NSUInteger)maximumRetries
-                            retryInterval:(NSTimeInterval)retryInterval;
- @end
 @@ -78,7 +73,7 @@
   *
   * @discussion  Configuration options for the Read Multiple Blocks command.
@@ -705,16 +625,6 @@ diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCISO15693Tag.h /Applicati
 +};
 +
  
- @required
- 
- /*!
-  * @discussion The 64 bit hardware UID of the tag. Data is in Big Endian byte order.
-  */
--@property (nonatomic, readonly, copy) NSData * identifier;
-+@property (nonatomic, readonly, copy) NSData *identifier;
- 
- /*!
-  * @discussion  The IC manufacturer code (bits 56 – 49) in UID according to ISO/IEC 7816-6:2004.
 @@ -137,37 +145,385 @@
  /*!
   * @discussion  The IC serial number (bits 48 – 1) in UID assigned by the manufacturer.  Data is in Big Endian byte order.
@@ -1873,25 +1783,6 @@ diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCNDEFTag.h /Applications/
 diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCReaderSession.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCReaderSession.h
 --- /tmp/68177-12107/CoreNFC.framework/Headers/NFCReaderSession.h	2019-06-05 16:44:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCReaderSession.h	2019-06-01 13:42:33.000000000 -0700
-@@ -8,10 +8,6 @@
- #ifndef NFCReaderSession_h
- #define NFCReaderSession_h
- 
--#ifndef CoreNFC_H
--#error Please import <CoreNFC/CoreNFC.h> from your source file
--#endif
--
- #import <Foundation/Foundation.h>
- #import <dispatch/dispatch.h>
- 
-@@ -49,6 +45,7 @@
-  */
- @property (nonatomic, copy) NSString *alertMessage;
- 
-+
- /*!
-  * @method beginSession:
-  *
 @@ -66,6 +63,14 @@
   */
  - (void)invalidateSession;
@@ -2409,35 +2300,5 @@ diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NFCVASReaderSession.h /Appl
 +NS_ASSUME_NONNULL_END
 +
 +#endif /* NFCVASReaderSession_h */
-diff -ruN /tmp/68177-12107/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h
---- /tmp/68177-12107/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h	2019-06-05 16:44:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NSUserActivity+CoreNFC.h	2019-06-01 13:42:33.000000000 -0700
-@@ -7,19 +7,22 @@
- #ifndef NSUserActivity_CoreNFC_h
- #define NSUserActivity_CoreNFC_h
- 
--#ifndef CoreNFC_H
--#error Please import <CoreNFC/CoreNFC.h> from your source file
--#endif
--
- #import <Foundation/Foundation.h>
- 
- @class NFCNDEFMessage;
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+
-+/*!
-+ * @category    NSUserActivity
-+ *
-+ * @discussion  Core NFC category for NSUserActivity.
-+ */
- @interface NSUserActivity (CoreNFC)
- /*!
-  *  @property ndefMessagePayload
-+ *
-  *  @discussion The NFC NDEF message with an Universial Link object that triggers the application launch.
-  */
- @property (readonly, nonnull, nonatomic) NFCNDEFMessage *ndefMessagePayload API_AVAILABLE(ios(12.0)) API_UNAVAILABLE(watchos, macos, tvos);
 
 ```

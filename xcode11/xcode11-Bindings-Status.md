@@ -141,7 +141,7 @@
 | **VisionKit** | [b1](VisionKit-iOS-xcode11-beta1) **Alex** <br>  | - | - | - |
 | WatchConnectivity | [~~b1~~](WatchConnectivity-iOS-xcode11-beta1) [PR6283](https://github.com/xamarin/xamarin-macios/pull/6283) <br>  | - | [~~b1~~](WatchConnectivity-watchOS-xcode11-beta1) *nothing* <br>  | - |
 | **WatchKit** | [b1](WatchKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](WatchKit-watchOS-xcode11-beta1) **???** <br>  | - |
-| **WebKit** | [b1](WebKit-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | [b1](WebKit-macOS-xcode11-beta1) **Sebastien** <br>  |
+| WebKit | [~~b1~~](WebKit-iOS-xcode11-beta1) [PR6292](https://github.com/xamarin/xamarin-macios/pull/6292) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode11-beta1) [PR6292](https://github.com/xamarin/xamarin-macios/pull/6292) <br>  |
 | **WiFi** | [b1](WiFi-iOS-xcode11-beta1) **TJ** <br>  | [~~b1~~](WiFi-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](WiFi-macOS-xcode11-beta1) *nothing* <br>  |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.

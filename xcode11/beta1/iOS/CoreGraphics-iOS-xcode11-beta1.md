@@ -2,34 +2,6 @@
 ## Sebastien
 
 ``` diff
-diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGBase.h
---- /tmp/68177-12107/CoreGraphics.framework/Headers/CGBase.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGBase.h	2019-06-01 22:38:06.000000000 -0700
-@@ -46,9 +46,9 @@
- 
- #if !defined(CG_EXTERN)
- #  if defined(__cplusplus)
--#   define CG_EXTERN extern "C"
-+#   define CG_EXTERN extern "C" __attribute__((visibility("default")))
- #  else
--#   define CG_EXTERN extern
-+#   define CG_EXTERN extern __attribute__((visibility("default")))
- #  endif
- #endif /* !defined(CG_EXTERN) */
- 
-@@ -298,12 +298,8 @@
- # define CG_PRIVATE_EXTERN CG_LOCAL
- #endif
- 
--#if !TARGET_OS_SIMULATOR
--
- typedef struct  CF_BRIDGED_TYPE(id) __IOSurface *IOSurfaceRef __attribute__((swift_name("IOSurfaceRef")));
- 
--#endif
--
- /* 'cg_nullable' will be dropped for new Swift clients. All others get currently the old behavior */
- 
- #if defined(__swift__)
 diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGColor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColor.h
 --- /tmp/68177-12107/CoreGraphics.framework/Headers/CGColor.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColor.h	2019-06-01 22:39:49.000000000 -0700
@@ -83,60 +55,6 @@ diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGColorSpace.h /Applic
  /*  The name of the extended sRGB color space.
      The extended sRGB color space allows to specify colors beyond the range of [0.0, 1.0],
      while still preserving the colorimetry and encoding of sRGB (see above for more details).
-@@ -358,6 +369,7 @@
- CG_EXTERN bool CGColorSpaceIsWideGamutRGB(CGColorSpaceRef)
- CG_AVAILABLE_STARTING(10.12, 10.0);
- 
-+
- /* Return true if `space' can be used as a destination color space; false
-  otherwise. */
- 
-diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGGeometry.h
---- /tmp/68177-12107/CoreGraphics.framework/Headers/CGGeometry.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGGeometry.h	2019-06-01 13:42:26.000000000 -0700
-@@ -157,7 +157,7 @@
- /* Standardize `rect' -- i.e., convert it to an equivalent rect which has
-    positive width and height. */
- 
--CG_EXTERN CGRect CGRectStandardize(CGRect rect)
-+CG_EXTERN CGRect CGRectStandardize(CGRect rect) __attribute__ ((warn_unused_result))
-     CG_AVAILABLE_STARTING(10.0, 2.0);
- 
- /* Return true if `rect' is empty (that is, if it has zero width or height),
-@@ -179,28 +179,28 @@
- /* Inset `rect' by `(dx, dy)' -- i.e., offset its origin by `(dx, dy)', and
-    decrease its size by `(2*dx, 2*dy)'. */
- 
--CG_EXTERN CGRect CGRectInset(CGRect rect, CGFloat dx, CGFloat dy)
-+CG_EXTERN CGRect CGRectInset(CGRect rect, CGFloat dx, CGFloat dy) __attribute__ ((warn_unused_result))
-     CG_AVAILABLE_STARTING(10.0, 2.0);
- 
- /* Expand `rect' to the smallest rect containing it with integral origin and
-    size. */
- 
--CG_EXTERN CGRect CGRectIntegral(CGRect rect)
-+CG_EXTERN CGRect CGRectIntegral(CGRect rect) __attribute__ ((warn_unused_result))
-     CG_AVAILABLE_STARTING(10.0, 2.0);
- 
- /* Return the union of `r1' and `r2'. */
- 
--CG_EXTERN CGRect CGRectUnion(CGRect r1, CGRect r2)
-+CG_EXTERN CGRect CGRectUnion(CGRect r1, CGRect r2) __attribute__ ((warn_unused_result))
-     CG_AVAILABLE_STARTING(10.0, 2.0);
- 
- /* Return the intersection of `r1' and `r2'. This may return a null rect. */
- 
--CG_EXTERN CGRect CGRectIntersection(CGRect r1, CGRect r2)
-+CG_EXTERN CGRect CGRectIntersection(CGRect r1, CGRect r2) __attribute__ ((warn_unused_result))
-     CG_AVAILABLE_STARTING(10.0, 2.0);
- 
- /* Offset `rect' by `(dx, dy)'. */
- 
--CG_EXTERN CGRect CGRectOffset(CGRect rect, CGFloat dx, CGFloat dy)
-+CG_EXTERN CGRect CGRectOffset(CGRect rect, CGFloat dx, CGFloat dy) __attribute__ ((warn_unused_result))
-     CG_AVAILABLE_STARTING(10.0, 2.0);
- 
- /* Make two new rectangles, `slice' and `remainder', by dividing `rect' with
 diff -ruN /tmp/68177-12107/CoreGraphics.framework/Headers/CGPDFContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFContext.h
 --- /tmp/68177-12107/CoreGraphics.framework/Headers/CGPDFContext.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGPDFContext.h	2019-05-31 00:59:49.000000000 -0700
