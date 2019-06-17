@@ -1,0 +1,35 @@
+#CoreGraphics.framework
+
+``` diff
+diff -ruN /tmp/69492-3935/CoreGraphics.framework/Headers/CGColorSpace.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h
+--- /tmp/69492-3935/CoreGraphics.framework/Headers/CGColorSpace.h	2019-06-17 14:08:07.000000000 -0400
++++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h	2019-06-13 23:50:43.000000000 -0400
+@@ -131,6 +131,14 @@
+ CG_EXTERN const CFStringRef kCGColorSpaceITUR_2020_PQ_EOTF
+ CG_AVAILABLE_STARTING(10.14, 12.0);
+ 
++CG_EXTERN const CFStringRef kCGColorSpaceDisplayP3_PQ_EOTF
++CG_AVAILABLE_STARTING(10.14.6, 13);
++
++CG_EXTERN const CFStringRef kCGColorSpaceDisplayP3_HLG
++CG_AVAILABLE_STARTING(10.14.6, 13);
++
++CG_EXTERN const CFStringRef kCGColorSpaceITUR_2020_HLG
++CG_AVAILABLE_STARTING(10.14.6, 13);
+ 
+ 
+ /*  The name of the extended sRGB color space.
+@@ -369,6 +377,11 @@
+ CG_EXTERN bool CGColorSpaceIsWideGamutRGB(CGColorSpaceRef)
+ CG_AVAILABLE_STARTING(10.12, 10.0);
+ 
++/* Return true if color space is HDR */
++
++CG_EXTERN bool CGColorSpaceIsHDR(CGColorSpaceRef)
++CG_AVAILABLE_STARTING(10.15, 13.0);
++
+ 
+ /* Return true if `space' can be used as a destination color space; false
+  otherwise. */
+
+```
