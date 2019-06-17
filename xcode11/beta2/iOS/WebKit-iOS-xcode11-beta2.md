@@ -52,15 +52,6 @@ diff -ruN /tmp/59035-583/WebKit.framework/Headers/WKContextMenuElementInfo.h /Ap
 +
 +#endif
 +
-diff -ruN /tmp/59035-583/WebKit.framework/Headers/WKNavigation.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigation.h
---- /tmp/59035-583/WebKit.framework/Headers/WKNavigation.h	2019-06-17 14:06:59.000000000 -0400
-+++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKNavigation.h	2019-06-14 04:57:04.000000000 -0400
-@@ -41,5 +41,4 @@
-  */
- @property (nonatomic, readonly) WKContentMode effectiveContentMode API_AVAILABLE(ios(13.0));
- 
--
- @end
 diff -ruN /tmp/59035-583/WebKit.framework/Headers/WKPreviewActionItem.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewActionItem.h
 --- /tmp/59035-583/WebKit.framework/Headers/WKPreviewActionItem.h	2019-06-17 14:06:59.000000000 -0400
 +++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPreviewActionItem.h	2019-06-14 04:57:05.000000000 -0400
@@ -130,33 +121,4 @@ diff -ruN /tmp/59035-583/WebKit.framework/Headers/WKUIDelegate.h /Applications/X
  
  #endif // TARGET_OS_IPHONE
  
-diff -ruN /tmp/59035-583/WebKit.framework/Headers/WKWebpagePreferences.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebpagePreferences.h
---- /tmp/59035-583/WebKit.framework/Headers/WKWebpagePreferences.h	2019-06-17 14:06:59.000000000 -0400
-+++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebpagePreferences.h	2019-06-14 04:57:05.000000000 -0400
-@@ -43,7 +43,6 @@
-     WKContentModeDesktop
- } API_AVAILABLE(ios(13.0));
- 
--
- /*! A WKWebpagePreferences object is a collection of properties that
-  determine the preferences to use when loading and rendering a page.
-  @discussion Contains properties used to determine webpage preferences.
-@@ -58,5 +57,4 @@
-  */
- @property (nonatomic) WKContentMode preferredContentMode API_AVAILABLE(ios(13.0));
- 
--
- @end
-diff -ruN /tmp/59035-583/WebKit.framework/Headers/WebKit.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h
---- /tmp/59035-583/WebKit.framework/Headers/WebKit.h	2019-06-17 14:06:59.000000000 -0400
-+++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h	2019-06-14 04:57:05.000000000 -0400
-@@ -27,6 +27,7 @@
- #import <WebKit/WKBackForwardListItem.h>
- #import <WebKit/WKContentRuleList.h>
- #import <WebKit/WKContentRuleListStore.h>
-+#import <WebKit/WKContextMenuElementInfo.h>
- #import <WebKit/WKError.h>
- #import <WebKit/WKFoundation.h>
- #import <WebKit/WKFrameInfo.h>
-
 ```

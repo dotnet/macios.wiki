@@ -131,7 +131,7 @@
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](SystemConfiguration-tvOS-xcode11-beta1) *nothing* <br>  [b2](SystemConfiguration-tvOS-xcode11-beta2) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode11-beta1) **???** <br>  [b2](SystemConfiguration-macOS-xcode11-beta2) **???** <br>  |
 | **SystemExtensions** | - | - | - | [b1](SystemExtensions-macOS-xcode11-beta1) **???** <br>  [b2](SystemExtensions-macOS-xcode11-beta2) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
-| **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  [b2](TVServices-tvOS-xcode11-beta2) **???** <br>  | - | - |
+| **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  [~~b2~~](TVServices-tvOS-xcode11-beta2) *nothing* <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **Alex** <br>  [b2](UIKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](UIKit-tvOS-xcode11-beta2) **???** <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  [b2](UIKit-watchOS-xcode11-beta2) **???** <br>  | - |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-macOS-xcode11-beta1) *nothing* <br>  |
