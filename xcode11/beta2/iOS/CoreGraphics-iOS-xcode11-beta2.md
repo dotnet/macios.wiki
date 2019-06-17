@@ -1,4 +1,5 @@
-#CoreGraphics.framework
+# CoreGraphics.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/59035-583/CoreGraphics.framework/Headers/CGColorSpace.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h
