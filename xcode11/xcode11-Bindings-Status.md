@@ -45,9 +45,7 @@
 | **CoreText** | [b1](CoreText-iOS-xcode11-beta1) **???** <br>  [b2](CoreText-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](CoreText-tvOS-xcode11-beta1) *nothing* <br>  [b2](CoreText-tvOS-xcode11-beta2) **???** <br>  | [~~b1~~](CoreText-watchOS-xcode11-beta1) *nothing* <br>  [b2](CoreText-watchOS-xcode11-beta2) **???** <br>  | [~~b1~~](CoreText-macOS-xcode11-beta1) *nothing* <br>  [b2](CoreText-macOS-xcode11-beta2) **???** <br>  |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CoreVideo-tvOS-xcode11-beta1) *nothing* <br>  | [b1](CoreVideo-watchOS-xcode11-beta1) **???** <br>  | [b1](CoreVideo-macOS-xcode11-beta1) **???** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode11-beta1) **???** <br>  |
-| **CryptoTokenKit** | - | - | - | [b2](CryptoTokenKit-macOS-xcode11-beta2) **???** <br>  |
 | DeviceCheck | [~~b1~~](DeviceCheck-iOS-xcode11-beta1) [PR6286](https://github.com/xamarin/xamarin-macios/pull/6286) <br>  | [~~b1~~](DeviceCheck-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](DeviceCheck-macOS-xcode11-beta1) [PR6286](https://github.com/xamarin/xamarin-macios/pull/6286) <br>  |
-| **DriverKit** | - | - | - | [b2](DriverKit-macOS-xcode11-beta2) **???** <br>  |
 | **EventKit** | [b1](EventKit-iOS-xcode11-beta1) **???** <br>  [b2](EventKit-iOS-xcode11-beta2) **???** <br>  | - | [b1](EventKit-watchOS-xcode11-beta1) **???** <br>  [b2](EventKit-watchOS-xcode11-beta2) **???** <br>  | [b1](EventKit-macOS-xcode11-beta1) **???** <br>  [b2](EventKit-macOS-xcode11-beta2) **???** <br>  |
 | **EventKitUI** | [b1](EventKitUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **ExecutionPolicy** | - | - | - | [b1](ExecutionPolicy-macOS-xcode11-beta1) **???** <br>  |
@@ -61,25 +59,21 @@
 | **GLKit** | [b1](GLKit-iOS-xcode11-beta1) **???** <br>  [b2](GLKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](GLKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](GLKit-tvOS-xcode11-beta2) **???** <br>  | - | [~~b1~~](GLKit-macOS-xcode11-beta1) *nothing* <br>  [b2](GLKit-macOS-xcode11-beta2) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode11-beta1) **???** <br>  [b2](HealthKit-iOS-xcode11-beta2) **???** <br>  | - | [b1](HealthKit-watchOS-xcode11-beta1) **???** <br>  [b2](HealthKit-watchOS-xcode11-beta2) **???** <br>  | - |
 | **HealthKitUI** | [b1](HealthKitUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
-| **HIDDriverKit** | - | - | - | [b2](HIDDriverKit-macOS-xcode11-beta2) **???** <br>  |
 | **HomeKit** | [b1](HomeKit-iOS-xcode11-beta1) **???** <br>  [b2](HomeKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](HomeKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](HomeKit-tvOS-xcode11-beta2) **???** <br>  | [~~b1~~](HomeKit-watchOS-xcode11-beta1) *nothing* <br>  [b2](HomeKit-watchOS-xcode11-beta2) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](IdentityLookup-macOS-xcode11-beta1) **???** <br>  |
 | **IdentityLookupUI** | [b1](IdentityLookupUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **ImageCapture** | - | - | - | [b1](ImageCapture-macOS-xcode11-beta1) **???** <br>  |
-| **ImageCaptureCore** | [b2](ImageCaptureCore-iOS-xcode11-beta2) **???** <br>  | [b2](ImageCaptureCore-tvOS-xcode11-beta2) **???** <br>  | - | [b2](ImageCaptureCore-macOS-xcode11-beta2) **???** <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode11-beta1) **???** <br>  [b2](ImageIO-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](ImageIO-tvOS-xcode11-beta1) *nothing* <br>  [b2](ImageIO-tvOS-xcode11-beta2) **???** <br>  | [~~b1~~](ImageIO-watchOS-xcode11-beta1) *nothing* <br>  [b2](ImageIO-watchOS-xcode11-beta2) **???** <br>  | [~~b1~~](ImageIO-macOS-xcode11-beta1) *nothing* <br>  |
 | **ImageKit** | - | - | - | [b1](ImageKit-macOS-xcode11-beta1) **???** <br>  |
 | **IncomingCallNotifications** | [b1](IncomingCallNotifications-iOS-xcode11-beta1) **TJ** <br>  | - | - | [b1](IncomingCallNotifications-macOS-xcode11-beta1) **TJ** <br>  |
 | **InputMethodKit** | - | - | - | [b1](InputMethodKit-macOS-xcode11-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11-beta1) **???** <br>  [b2](Intents-iOS-xcode11-beta2) **???** <br>  | - | [b1](Intents-watchOS-xcode11-beta1) **???** <br>  [b2](Intents-watchOS-xcode11-beta2) **???** <br>  | [b1](Intents-macOS-xcode11-beta1) **???** <br>  [b2](Intents-macOS-xcode11-beta2) **???** <br>  |
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
-| **IOKit** | - | - | - | [b2](IOKit-macOS-xcode11-beta2) **???** <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](IOSurface-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](IOSurface-macOS-xcode11-beta1) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode11-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode11-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode11-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode11-beta1) **???** <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11-beta1) *nothing* <br>  |
-| **Kernel** | - | - | - | [b2](Kernel-macOS-xcode11-beta2) **???** <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode11-beta1) **???** <br>  |
 | **LinkPresentation** | [b1](LinkPresentation-iOS-xcode11-beta1) **Alex** <br>  | - | - | [~~b1~~](LinkPresentation-macOS-xcode11-beta1) *nothing* <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode11-beta1) **???** <br>  |
@@ -106,7 +100,6 @@
 | **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](NaturalLanguage-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](NaturalLanguage-watchOS-xcode11-beta1) *nothing* <br>  | [b1](NaturalLanguage-macOS-xcode11-beta1) **???** <br>  |
 | **Network** | [b1](Network-iOS-xcode11-beta1) **???** <br>  | [b1](Network-tvOS-xcode11-beta1) **???** <br>  | [b1](Network-watchOS-xcode11-beta1) **???** <br>  | [b1](Network-macOS-xcode11-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11-beta1) **???** <br>  | - | - | [~~b1~~](NetworkExtension-macOS-xcode11-beta1) *nothing* <br>  |
-| **NetworkingDriverKit** | - | - | - | [b2](NetworkingDriverKit-macOS-xcode11-beta2) **???** <br>  |
 | **NewsstandKit** | [b1](NewsstandKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **NotificationCenter** | [b1](NotificationCenter-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](NotificationCenter-macOS-xcode11-beta1) **???** <br>  |
 | **OpenAL** | [b1](OpenAL-iOS-xcode11-beta1) **???** <br>  | [b1](OpenAL-tvOS-xcode11-beta1) **???** <br>  | - | [~~b1~~](OpenAL-macOS-xcode11-beta1) *nothing* <br>  |
@@ -119,7 +112,6 @@
 | **Print** | - | - | - | [b1](Print-macOS-xcode11-beta1) **???** <br>  |
 | **PrintCore** | - | - | - | [b1](PrintCore-macOS-xcode11-beta1) **???** <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](PushKit-watchOS-xcode11-beta1) **???** <br>  | [b1](PushKit-macOS-xcode11-beta1) **???** <br>  |
-| **Python** | - | - | - | [b2](Python-macOS-xcode11-beta2) **???** <br>  |
 | **QTKit** | - | - | - | [b1](QTKit-macOS-xcode11-beta1) **???** <br>  |
 | **QuartzComposer** | - | - | - | [b1](QuartzComposer-macOS-xcode11-beta1) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode11-beta1) **???** <br>  [b2](QuartzCore-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](QuartzCore-tvOS-xcode11-beta1) *nothing* <br>  [b2](QuartzCore-tvOS-xcode11-beta2) **???** <br>  | - | [b1](QuartzCore-macOS-xcode11-beta1) **???** <br>  [b2](QuartzCore-macOS-xcode11-beta2) **???** <br>  |
@@ -142,10 +134,7 @@
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  [b2](TVServices-tvOS-xcode11-beta2) **???** <br>  | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **Alex** <br>  [b2](UIKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](UIKit-tvOS-xcode11-beta2) **???** <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  [b2](UIKit-watchOS-xcode11-beta2) **???** <br>  | - |
-| **USBDriverKit** | - | - | - | [b2](USBDriverKit-macOS-xcode11-beta2) **???** <br>  |
-| **USBSerialDriverKit** | - | - | - | [b2](USBSerialDriverKit-macOS-xcode11-beta2) **???** <br>  |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-macOS-xcode11-beta1) *nothing* <br>  |
-| **vecLib** | [b2](vecLib-iOS-xcode11-beta2) **???** <br>  | [b2](vecLib-tvOS-xcode11-beta2) **???** <br>  | [b2](vecLib-watchOS-xcode11-beta2) **???** <br>  | [b2](vecLib-macOS-xcode11-beta2) **???** <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode11-beta1) **???** <br>  [b2](VideoToolbox-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](VideoToolbox-tvOS-xcode11-beta1) *nothing* <br>  [b2](VideoToolbox-tvOS-xcode11-beta2) **???** <br>  | - | [~~b1~~](VideoToolbox-macOS-xcode11-beta1) *nothing* <br>  [b2](VideoToolbox-macOS-xcode11-beta2) **???** <br>  |
 | ~~vImage~~ | [~~b1~~](vImage-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](vImage-macOS-xcode11-beta1) *nothing* <br>  |
