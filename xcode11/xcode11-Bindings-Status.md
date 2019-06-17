@@ -75,7 +75,7 @@
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode11-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode11-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode11-beta1) **???** <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11-beta1) *nothing* <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode11-beta1) **???** <br>  |
-| **LinkPresentation** | [b1](LinkPresentation-iOS-xcode11-beta1) **???** <br>  | - | - | [~~b1~~](LinkPresentation-macOS-xcode11-beta1) *nothing* <br>  |
+| **LinkPresentation** | [b1](LinkPresentation-iOS-xcode11-beta1) **Alex** <br>  | - | - | [~~b1~~](LinkPresentation-macOS-xcode11-beta1) *nothing* <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode11-beta1) **???** <br>  |
 | **Logging** | - | - | - | [b1](Logging-macOS-xcode11-beta1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](MapKit-tvOS-xcode11-beta1) *nothing* <br>  | [b1](MapKit-watchOS-xcode11-beta1) **???** <br>  | [b1](MapKit-macOS-xcode11-beta1) **???** <br>  |
