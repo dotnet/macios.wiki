@@ -1,5 +1,5 @@
 # CoreGraphics.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6337
 
 ``` diff
 diff -ruN /tmp/59035-583/CoreGraphics.framework/Headers/CGColorSpace.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h
