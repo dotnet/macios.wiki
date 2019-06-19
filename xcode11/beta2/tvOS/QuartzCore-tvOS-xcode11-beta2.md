@@ -1,4 +1,5 @@
-#QuartzCore.framework
+# QuartzCore.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/67513-15552/QuartzCore.framework/Headers/CAEDRMetadata.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEDRMetadata.h

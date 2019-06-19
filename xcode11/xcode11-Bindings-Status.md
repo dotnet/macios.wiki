@@ -83,7 +83,7 @@
 | **MediaLibrary** | - | - | - | [b2](MediaLibrary-macOS-xcode11-beta2) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode11-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode11-beta1) **???** <br>  | [~~b1~~](MediaPlayer-watchOS-xcode11-beta1) *nothing* <br>  | [b1](MediaPlayer-macOS-xcode11-beta1) **???** <br>  |
 | ~~Messages~~ | [~~b1~~](Messages-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
-| **MessageUI** | [b1](MessageUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| **MessageUI** | [b1](MessageUI-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | - |
 | **Metal** | [b1](Metal-iOS-xcode11-beta1) **???** <br>  | [b1](Metal-tvOS-xcode11-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode11-beta1) **???** <br>  [b2](Metal-macOS-xcode11-beta2) **???** <br>  |
 | **MetalKit** | [b1](MetalKit-iOS-xcode11-beta1) **???** <br>  [b2](MetalKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](MetalKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](MetalKit-tvOS-xcode11-beta2) **???** <br>  | - | [b1](MetalKit-macOS-xcode11-beta1) **???** <br>  [b2](MetalKit-macOS-xcode11-beta2) **???** <br>  |
 | **MetalPerformanceShaders** | [b1](MetalPerformanceShaders-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](MetalPerformanceShaders-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](MetalPerformanceShaders-macOS-xcode11-beta1) *nothing* <br>  |
@@ -114,7 +114,7 @@
 | **PushKit** | [b1](PushKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](PushKit-watchOS-xcode11-beta1) **???** <br>  | [b1](PushKit-macOS-xcode11-beta1) **???** <br>  |
 | **QTKit** | - | - | - | [b1](QTKit-macOS-xcode11-beta1) **???** <br>  |
 | **QuartzComposer** | - | - | - | [b1](QuartzComposer-macOS-xcode11-beta1) **???** <br>  |
-| **QuartzCore** | [b1](QuartzCore-iOS-xcode11-beta1) **???** <br>  [b2](QuartzCore-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](QuartzCore-tvOS-xcode11-beta1) *nothing* <br>  [b2](QuartzCore-tvOS-xcode11-beta2) **???** <br>  | - | [b1](QuartzCore-macOS-xcode11-beta1) **???** <br>  [b2](QuartzCore-macOS-xcode11-beta2) **???** <br>  |
+| **QuartzCore** | [b1](QuartzCore-iOS-xcode11-beta1) **Sebastien** <br>  [b2](QuartzCore-iOS-xcode11-beta2) **Sebastien** <br>  | [~~b1~~](QuartzCore-tvOS-xcode11-beta1) *nothing* <br>  [b2](QuartzCore-tvOS-xcode11-beta2) **Sebastien** <br>  | - | [b1](QuartzCore-macOS-xcode11-beta1) **Sebastien** <br>  [b2](QuartzCore-macOS-xcode11-beta2) **Sebastien** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode11-beta1) **???** <br>  [b2](QuickLook-macOS-xcode11-beta2) **???** <br>  |
 | **QuickLookThumbnailing** | [b1](QuickLookThumbnailing-iOS-xcode11-beta1) **???** <br>  [b2](QuickLookThumbnailing-iOS-xcode11-beta2) **???** <br>  | - | - | [~~b1~~](QuickLookThumbnailing-macOS-xcode11-beta1) *nothing* <br>  [b2](QuickLookThumbnailing-macOS-xcode11-beta2) **???** <br>  |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode11-beta1) **???** <br>  |
@@ -128,7 +128,7 @@
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11-beta1) **???** <br>  [b2](SpriteKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](SpriteKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](SpriteKit-tvOS-xcode11-beta2) **???** <br>  | [~~b1~~](SpriteKit-watchOS-xcode11-beta1) *nothing* <br>  [b2](SpriteKit-watchOS-xcode11-beta2) **???** <br>  | [~~b1~~](SpriteKit-macOS-xcode11-beta1) *nothing* <br>  [b2](SpriteKit-macOS-xcode11-beta2) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11-beta1) **???** <br>  [b2](StoreKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](StoreKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](StoreKit-tvOS-xcode11-beta2) **???** <br>  | - | [b1](StoreKit-macOS-xcode11-beta1) **???** <br>  [b2](StoreKit-macOS-xcode11-beta2) **???** <br>  |
 | ~~SwiftUI~~ | [~~b1~~](SwiftUI-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-macOS-xcode11-beta1) *nothing* <br>  |
-| **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](SystemConfiguration-tvOS-xcode11-beta1) *nothing* <br>  [b2](SystemConfiguration-tvOS-xcode11-beta2) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode11-beta1) **???** <br>  [b2](SystemConfiguration-macOS-xcode11-beta2) **???** <br>  |
+| **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode11-beta1) **Sebastien** <br>  | [~~b1~~](SystemConfiguration-tvOS-xcode11-beta1) *nothing* <br>  [b2](SystemConfiguration-tvOS-xcode11-beta2) **Sebastien** <br>  | - | [b1](SystemConfiguration-macOS-xcode11-beta1) **Sebastien** <br>  [b2](SystemConfiguration-macOS-xcode11-beta2) **Sebastien** <br>  |
 | **SystemExtensions** | - | - | - | [b1](SystemExtensions-macOS-xcode11-beta1) **???** <br>  [b2](SystemExtensions-macOS-xcode11-beta2) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  [~~b2~~](TVServices-tvOS-xcode11-beta2) *nothing* <br>  | - | - |

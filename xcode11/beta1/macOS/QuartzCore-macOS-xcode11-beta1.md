@@ -1,4 +1,5 @@
-#QuartzCore.framework
+# QuartzCore.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h
