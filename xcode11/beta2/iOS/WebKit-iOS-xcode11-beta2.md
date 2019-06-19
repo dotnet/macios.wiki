@@ -1,5 +1,5 @@
 # WebKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6354
 
 ``` diff
 diff -ruN /tmp/59035-583/WebKit.framework/Headers/WKContextMenuElementInfo.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKContextMenuElementInfo.h
