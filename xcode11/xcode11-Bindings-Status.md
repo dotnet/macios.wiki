@@ -17,7 +17,7 @@
 | ~~BusinessChat~~ | [~~b1~~](BusinessChat-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | **CallKit** | [b1](CallKit-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode11-beta1) **???** <br>  |
 | **Carbon** | - | - | - | [b1](Carbon-macOS-xcode11-beta1) **???** <br>  |
-| **CarPlay** | [b1](CarPlay-iOS-xcode11-beta1) **???** <br>  [b2](CarPlay-iOS-xcode11-beta2) **???** <br>  | - | - | - |
+| **CarPlay** | [b1](CarPlay-iOS-xcode11-beta1) **Whitney** <br>  [b2](CarPlay-iOS-xcode11-beta2) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CFNetwork-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](CFNetwork-macOS-xcode11-beta1) *nothing* <br>  |
 | ~~ClassKit~~ | [~~b1~~](ClassKit-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode11-beta1) **???** <br>  [b2](ClockKit-watchOS-xcode11-beta2) **???** <br>  | - |
