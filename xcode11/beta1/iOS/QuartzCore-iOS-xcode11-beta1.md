@@ -2,39 +2,6 @@
 ## Sebastien
 
 ``` diff
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CAAnimation.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAAnimation.h	2019-06-01 22:38:00.000000000 -0700
-@@ -11,10 +11,10 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * CAAnimationCalculationMode NS_STRING_ENUM;
--typedef NSString * CAAnimationRotationMode NS_STRING_ENUM;
--typedef NSString * CATransitionType NS_STRING_ENUM;
--typedef NSString * CATransitionSubtype NS_STRING_ENUM;
-+typedef NSString * CAAnimationCalculationMode NS_TYPED_ENUM;
-+typedef NSString * CAAnimationRotationMode NS_TYPED_ENUM;
-+typedef NSString * CATransitionType NS_TYPED_ENUM;
-+typedef NSString * CATransitionSubtype NS_TYPED_ENUM;
- 
- /** The base animation class. **/
- 
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CABase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CABase.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CABase.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CABase.h	2019-06-01 13:42:18.000000000 -0700
-@@ -86,9 +86,11 @@
- #endif
- 
- #ifdef CA_BUILD_TESTABLE
-+#  define CA_TEST 1
- #  define CA_TESTABLE CA_EXTERN
- #  define CA_TESTABLE_CLASS __attribute__((visibility("default")))
- #else
-+#  define CA_TEST 0
- #  define CA_TESTABLE CA_HIDDEN
- #  define CA_TESTABLE_CLASS CA_HIDDEN
- #endif
 diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CADisplayLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h
 --- /tmp/68177-12107/QuartzCore.framework/Headers/CADisplayLink.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h	2019-06-01 13:42:18.000000000 -0700
@@ -56,51 +23,9 @@ diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CADisplayLink.h /Applica
  
  /* When true the object is prevented from firing. Initial state is
   * false. */
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAEmitterLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterLayer.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CAEmitterLayer.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEmitterLayer.h	2019-05-24 20:27:14.000000000 -0700
-@@ -16,9 +16,9 @@
- 
- #import <QuartzCore/CALayer.h>
- 
--typedef NSString * CAEmitterLayerEmitterShape NS_STRING_ENUM;
--typedef NSString * CAEmitterLayerEmitterMode NS_STRING_ENUM;
--typedef NSString * CAEmitterLayerRenderMode NS_STRING_ENUM;
-+typedef NSString * CAEmitterLayerEmitterShape NS_TYPED_ENUM;
-+typedef NSString * CAEmitterLayerEmitterMode NS_TYPED_ENUM;
-+typedef NSString * CAEmitterLayerRenderMode NS_TYPED_ENUM;
- 
- @class CAEmitterCell;
- 
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAGradientLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAGradientLayer.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CAGradientLayer.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAGradientLayer.h	2019-06-01 13:42:18.000000000 -0700
-@@ -12,7 +12,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * CAGradientLayerType NS_STRING_ENUM;
-+typedef NSString * CAGradientLayerType NS_TYPED_ENUM;
- 
- API_AVAILABLE(macos(10.6), ios(3.0), watchos(2.0), tvos(9.0))
- @interface CAGradientLayer : CALayer
 diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CALayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CALayer.h
 --- /tmp/68177-12107/QuartzCore.framework/Headers/CALayer.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CALayer.h	2019-06-01 13:39:49.000000000 -0700
-@@ -15,9 +15,10 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * CALayerContentsGravity NS_STRING_ENUM;
--typedef NSString * CALayerContentsFormat NS_STRING_ENUM;
--typedef NSString * CALayerContentsFilter NS_STRING_ENUM;
-+typedef NSString * CALayerContentsGravity NS_TYPED_ENUM;
-+typedef NSString * CALayerContentsFormat NS_TYPED_ENUM;
-+typedef NSString * CALayerContentsFilter NS_TYPED_ENUM;
-+typedef NSString * CALayerCornerCurve NS_TYPED_ENUM;
- 
- /* Bit definitions for `edgeAntialiasingMask' property. */
- 
 @@ -484,6 +485,18 @@
  @property CACornerMask maskedCorners
    API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0));
@@ -134,42 +59,9 @@ diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CALayer.h /Applications/
  /** Layer event names. **/
  
  CA_EXTERN NSString * const kCAOnOrderIn
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAMediaTiming.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTiming.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CAMediaTiming.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTiming.h	2019-06-01 13:42:19.000000000 -0700
-@@ -27,7 +27,7 @@
- 
- @class NSString;
- 
--typedef NSString * CAMediaTimingFillMode NS_STRING_ENUM;
-+typedef NSString * CAMediaTimingFillMode NS_TYPED_ENUM;
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAMediaTimingFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTimingFunction.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CAMediaTimingFunction.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMediaTimingFunction.h	2019-06-01 13:42:18.000000000 -0700
-@@ -10,7 +10,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * CAMediaTimingFunctionName NS_STRING_ENUM;
-+typedef NSString * CAMediaTimingFunctionName NS_TYPED_ENUM;
- 
- /* Represents one segment of a function describing a timing curve. The
-  * function maps an input time normalized to the range [0,1] to an
 diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAMetalLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h
 --- /tmp/68177-12107/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-05 16:44:46.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-01 22:38:00.000000000 -0700
-@@ -29,7 +29,7 @@
- /* This is an object that conforms to the MTLTexture protocol and will
-  * typically be used to create an MTLRenderTargetDescriptor. */
- 
--@property(readonly) id <MTLTexture> texture;
-+@property(readonly) id<MTLTexture> texture;
- 
- /* This is the CAMetalLayer responsible for displaying the drawable */
- 
 @@ -49,11 +49,16 @@
  
  /* This property determines which MTLDevice the MTLTexture objects for
@@ -229,90 +121,6 @@ diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAMetalLayer.h /Applicat
 + * the context containing this layer (typically the display's colorspace). */
 +
 +@property (nullable) CGColorSpaceRef colorspace;
- 
- 
- 
--/* Controls if `-nextDrawable' is allowed to timeout after 1 second and return nil if
-- * the system does not have a free drawable available. The default value is YES.
-- * If set to NO, then `-nextDrawable' will block forever until a free drawable is available. */
-+/* Controls if `-nextDrawable' is allowed to timeout after 1 second and return
-+ * nil if * the system does not have a free drawable available. The default
-+ * value is YES. If set to NO, then `-nextDrawable' will block forever until a
-+ * free drawable is available. */
- 
--@property BOOL allowsNextDrawableTimeout API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0));
-+@property BOOL allowsNextDrawableTimeout
-+  API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0));
- 
- @end
- 
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAScrollLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAScrollLayer.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CAScrollLayer.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAScrollLayer.h	2019-06-01 13:42:19.000000000 -0700
-@@ -7,7 +7,7 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * CAScrollLayerScrollMode NS_STRING_ENUM;
-+typedef NSString * CAScrollLayerScrollMode NS_TYPED_ENUM;
- 
- API_AVAILABLE(macos(10.5), ios(2.0), watchos(2.0), tvos(9.0))
- @interface CAScrollLayer : CALayer
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAShapeLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAShapeLayer.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CAShapeLayer.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAShapeLayer.h	2019-06-01 13:39:50.000000000 -0700
-@@ -7,9 +7,9 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * CAShapeLayerFillRule NS_STRING_ENUM;
--typedef NSString * CAShapeLayerLineJoin NS_STRING_ENUM;
--typedef NSString * CAShapeLayerLineCap NS_STRING_ENUM;
-+typedef NSString * CAShapeLayerFillRule NS_TYPED_ENUM;
-+typedef NSString * CAShapeLayerLineJoin NS_TYPED_ENUM;
-+typedef NSString * CAShapeLayerLineCap NS_TYPED_ENUM;
- 
- /* The shape layer draws a cubic Bezier spline in its coordinate space.
-  *
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CATextLayer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CATextLayer.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CATextLayer.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CATextLayer.h	2019-06-01 13:42:18.000000000 -0700
-@@ -11,8 +11,8 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--typedef NSString * CATextLayerTruncationMode NS_STRING_ENUM;
--typedef NSString * CATextLayerAlignmentMode NS_STRING_ENUM;
-+typedef NSString * CATextLayerTruncationMode NS_TYPED_ENUM;
-+typedef NSString * CATextLayerAlignmentMode NS_TYPED_ENUM;
- 
- API_AVAILABLE(macos(10.5), ios(2.0), watchos(2.0), tvos(9.0))
- @interface CATextLayer : CALayer
-@@ -26,9 +26,10 @@
- 
- @property(nullable, copy) id string;
- 
--/* The font to use, currently may be either a CTFontRef, a CGFontRef,
-- * or a string naming the font. Defaults to the Helvetica font. Only
-- * used when the `string' property is not an NSAttributedString. */
-+/* The font to use, currently may be either a CTFontRef (toll-free
-+ * bridged from UIFont), a CGFontRef, or a string naming the font.
-+ * Defaults to the Helvetica font. Only used when the `string' property
-+ * is not an NSAttributedString. */
- 
- @property(nullable) CFTypeRef font;
- 
-diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CAValueFunction.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAValueFunction.h
---- /tmp/68177-12107/QuartzCore.framework/Headers/CAValueFunction.h	2019-06-05 16:44:46.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAValueFunction.h	2019-06-01 13:42:18.000000000 -0700
-@@ -6,7 +6,7 @@
- #import <QuartzCore/CABase.h>
- #import <Foundation/NSObject.h>
- 
--typedef NSString * CAValueFunctionName NS_STRING_ENUM;
-+typedef NSString * CAValueFunctionName NS_TYPED_ENUM;
- 
- NS_ASSUME_NONNULL_BEGIN
  
 diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/QuartzCore.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes
 --- /tmp/68177-12107/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-03-01 17:20:03.000000000 -0800

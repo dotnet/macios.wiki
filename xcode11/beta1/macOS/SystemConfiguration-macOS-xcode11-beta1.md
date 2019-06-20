@@ -5,13 +5,6 @@
 diff -ruN /tmp/70810-24984/SystemConfiguration.framework/Headers/CaptiveNetwork.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/CaptiveNetwork.h
 --- /tmp/70810-24984/SystemConfiguration.framework/Headers/CaptiveNetwork.h	2019-06-05 16:45:35.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/CaptiveNetwork.h	2019-05-18 18:16:36.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (c) 2009-2016, 2018 Apple Inc. All rights reserved.
-+ * Copyright (c) 2009-2019 Apple Inc. All rights reserved.
-  *
-  * @APPLE_LICENSE_HEADER_START@
-  *
 @@ -164,6 +164,7 @@
   */
  CFDictionaryRef __nullable
@@ -42,66 +35,9 @@ diff -ruN /tmp/70810-24984/SystemConfiguration.framework/Headers/SCNetworkConfig
  												API_UNAVAILABLE(ios, tvos, watchos);
  
  /*!
-@@ -592,6 +594,7 @@
- 		requested MTU setting.
- 	@param interface The desired network interface.
- 	@param mtu The desired MTU setting for the interface.
-+		If zero, the interface will use the default MTU setting.
- 	@result TRUE if the configuration was updated; FALSE if an error was encountered.
-  */
- Boolean
 diff -ruN /tmp/70810-24984/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h
 --- /tmp/70810-24984/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h	2019-06-05 16:45:35.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SCSchemaDefinitions.h	2019-06-01 22:38:53.000000000 -0700
-@@ -252,11 +252,10 @@
-  *   kSCPropNetPPPDisconnectOnLogout                    "DisconnectOnLogout"           CFNumber (0 or 1)
-  *   kSCPropNetPPPDisconnectOnSleep                     "DisconnectOnSleep"            CFNumber (0 or 1)
-  *   kSCPropNetPPPDisconnectTime                        "DisconnectTime"               CFNumber
-- *   kSCPropNetPPPIdleReminderTimer                     "IdleReminderTimer"            CFNumber
-  *   kSCPropNetPPPIdleReminder                          "IdleReminder"                 CFNumber (0 or 1)
-+ *   kSCPropNetPPPIdleReminderTimer                     "IdleReminderTimer"            CFNumber
-  *   kSCPropNetPPPLastCause                             "LastCause"                    CFNumber
-  *   kSCPropNetPPPLogfile                               "Logfile"                      CFString
-- *   kSCPropNetPPPPlugins                               "Plugins"                      CFArray[CFString]
-  *   kSCPropNetPPPRetryConnectTime                      "RetryConnectTime"             CFNumber
-  *   kSCPropNetPPPSessionTimer                          "SessionTimer"                 CFNumber
-  *   kSCPropNetPPPStatus                                "Status"                       CFNumber
-@@ -264,7 +263,6 @@
-  *   kSCPropNetPPPVerboseLogging                        "VerboseLogging"               CFNumber (0 or 1)
-  *
-  *   --- Auth: ---
-- *   kSCPropNetPPPAuthEAPPlugins                        "AuthEAPPlugins"               CFArray[CFString]
-  *   kSCPropNetPPPAuthName                              "AuthName"                     CFString
-  *   kSCPropNetPPPAuthPassword                          "AuthPassword"                 CFString
-  *   kSCPropNetPPPAuthPasswordEncryption                "AuthPasswordEncryption"       CFString
-@@ -1586,13 +1584,6 @@
- #define kSCPropNetPPPDisconnectTime kSCPropNetPPPDisconnectTime
- 
- /*!
--  @const kSCPropNetPPPIdleReminderTimer
--  @discussion Value is a CFNumber
-- */
--extern const CFStringRef kSCPropNetPPPIdleReminderTimer                     API_AVAILABLE(macos(10.1)) API_UNAVAILABLE(ios, tvos, watchos);
--#define kSCPropNetPPPIdleReminderTimer kSCPropNetPPPIdleReminderTimer
--
--/*!
-   @const kSCPropNetPPPIdleReminder
-   @discussion Value is a CFNumber (0 or 1)
-  */
-@@ -1600,6 +1591,13 @@
- #define kSCPropNetPPPIdleReminder kSCPropNetPPPIdleReminder
- 
- /*!
-+  @const kSCPropNetPPPIdleReminderTimer
-+  @discussion Value is a CFNumber
-+ */
-+extern const CFStringRef kSCPropNetPPPIdleReminderTimer                     API_AVAILABLE(macos(10.1)) API_UNAVAILABLE(ios, tvos, watchos);
-+#define kSCPropNetPPPIdleReminderTimer kSCPropNetPPPIdleReminderTimer
-+
-+/*!
-   @const kSCPropNetPPPLastCause
-   @discussion Value is a CFNumber
-  */
 @@ -1617,7 +1615,7 @@
    @const kSCPropNetPPPPlugins
    @discussion Value is a CFArray[CFString]
@@ -120,20 +56,5 @@ diff -ruN /tmp/70810-24984/SystemConfiguration.framework/Headers/SCSchemaDefinit
  #define kSCPropNetPPPAuthEAPPlugins kSCPropNetPPPAuthEAPPlugins
  
  /*!
-diff -ruN /tmp/70810-24984/SystemConfiguration.framework/Headers/SystemConfiguration.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SystemConfiguration.h
---- /tmp/70810-24984/SystemConfiguration.framework/Headers/SystemConfiguration.h	2019-06-05 16:45:34.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SystemConfiguration.framework/Headers/SystemConfiguration.h	2019-06-01 13:41:01.000000000 -0700
-@@ -169,8 +169,9 @@
- /*!
- 	@function SCErrorString
- 	@discussion Returns a pointer to the message string
--		associated with the specified status or error.
--	@param status The SCDynamicStoreStatus to be returned.
-+		associated with the specified status or error
-+		number.
-+	@param status The status or error number.
- 	@result Returns a pointer to the error message string.
-  */
- const char *	SCErrorString		(int	status)			API_AVAILABLE(macos(10.1), ios(2.0));
 
 ```

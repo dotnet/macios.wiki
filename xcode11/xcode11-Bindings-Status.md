@@ -83,7 +83,7 @@
 | **MediaLibrary** | - | - | - | [b2](MediaLibrary-macOS-xcode11-beta2) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode11-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode11-beta1) **???** <br>  | [~~b1~~](MediaPlayer-watchOS-xcode11-beta1) *nothing* <br>  | [b1](MediaPlayer-macOS-xcode11-beta1) **???** <br>  |
 | ~~Messages~~ | [~~b1~~](Messages-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
-| **MessageUI** | [b1](MessageUI-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | - |
+| MessageUI | [~~b1~~](MessageUI-iOS-xcode11-beta1) [PR6377](https://github.com/xamarin/xamarin-macios/pull/6377) <br>  | - | - | - |
 | **Metal** | [b1](Metal-iOS-xcode11-beta1) **???** <br>  | [b1](Metal-tvOS-xcode11-beta1) **???** <br>  | - | [b1](Metal-macOS-xcode11-beta1) **???** <br>  [b2](Metal-macOS-xcode11-beta2) **???** <br>  |
 | **MetalKit** | [b1](MetalKit-iOS-xcode11-beta1) **???** <br>  [b2](MetalKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](MetalKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](MetalKit-tvOS-xcode11-beta2) **???** <br>  | - | [b1](MetalKit-macOS-xcode11-beta1) **???** <br>  [b2](MetalKit-macOS-xcode11-beta2) **???** <br>  |
 | **MetalPerformanceShaders** | [b1](MetalPerformanceShaders-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](MetalPerformanceShaders-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](MetalPerformanceShaders-macOS-xcode11-beta1) *nothing* <br>  |
@@ -132,7 +132,7 @@
 | **SystemExtensions** | - | - | - | [b1](SystemExtensions-macOS-xcode11-beta1) **???** <br>  [b2](SystemExtensions-macOS-xcode11-beta2) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode11-beta1) **Sebastien** <br>  [~~b2~~](TVServices-tvOS-xcode11-beta2) *nothing* <br>  | - | - |
-| **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode11-beta1) **Sebastien** <br>  | - | - |
+| TVUIKit | - | [~~b1~~](TVUIKit-tvOS-xcode11-beta1) [PR6378](https://github.com/xamarin/xamarin-macios/pull/6378) <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11-beta1) **Alex** <br>  [b2](UIKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](UIKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](UIKit-tvOS-xcode11-beta2) **???** <br>  | [b1](UIKit-watchOS-xcode11-beta1) **???** <br>  [b2](UIKit-watchOS-xcode11-beta2) **???** <br>  | - |
 | UserNotifications | [~~b1~~](UserNotifications-iOS-xcode11-beta1) [PR6355](https://github.com/xamarin/xamarin-macios/pull/6355) <br>  | [~~b1~~](UserNotifications-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](UserNotifications-macOS-xcode11-beta1) *nothing* <br>  |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11-beta1) *nothing* <br>  |
