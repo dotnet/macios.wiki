@@ -80,7 +80,7 @@
 | **Logging** | - | - | - | [b1](Logging-macOS-xcode11-beta1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode11-beta1) **???** <br>  [b2](MapKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](MapKit-tvOS-xcode11-beta1) *nothing* <br>  [b2](MapKit-tvOS-xcode11-beta2) **???** <br>  | [b1](MapKit-watchOS-xcode11-beta1) **???** <br>  [b2](MapKit-watchOS-xcode11-beta2) **???** <br>  | [b1](MapKit-macOS-xcode11-beta1) **???** <br>  [b2](MapKit-macOS-xcode11-beta2) **???** <br>  |
 | **MediaAccessibility** | [b1](MediaAccessibility-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](MediaAccessibility-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](MediaAccessibility-macOS-xcode11-beta1) *nothing* <br>  |
-| **MediaLibrary** | - | - | - | [b2](MediaLibrary-macOS-xcode11-beta2) **???** <br>  |
+| MediaLibrary | - | - | - | [~~b2~~](MediaLibrary-macOS-xcode11-beta2) [PR6404](https://github.com/xamarin/xamarin-macios/pull/6404) <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode11-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode11-beta1) **???** <br>  | [~~b1~~](MediaPlayer-watchOS-xcode11-beta1) *nothing* <br>  | [b1](MediaPlayer-macOS-xcode11-beta1) **???** <br>  |
 | ~~Messages~~ | [~~b1~~](Messages-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | MessageUI | [~~b1~~](MessageUI-iOS-xcode11-beta1) [PR6377](https://github.com/xamarin/xamarin-macios/pull/6377) <br>  | - | - | - |
