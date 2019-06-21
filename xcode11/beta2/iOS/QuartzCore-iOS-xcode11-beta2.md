@@ -1,21 +1,7 @@
 # QuartzCore.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6397
 
 ``` diff
-diff -ruN /tmp/59035-583/QuartzCore.framework/Headers/CAEDRMetadata.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEDRMetadata.h
---- /tmp/59035-583/QuartzCore.framework/Headers/CAEDRMetadata.h	1969-12-31 19:00:00.000000000 -0500
-+++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAEDRMetadata.h	2019-06-14 04:56:50.000000000 -0400
-@@ -0,0 +1,10 @@
-+/* CoreAnimation - CAEDRMetadata.h
-+
-+ Copyright (c) 2018, Apple Inc.
-+ All rights reserved. */
-+
-+#ifndef CAEDRMetadata_h
-+#define CAEDRMetadata_h
-+
-+
-+#endif /* CAEDRMetadata_h */
 diff -ruN /tmp/59035-583/QuartzCore.framework/Headers/CAMetalLayer.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h
 --- /tmp/59035-583/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-17 14:06:47.000000000 -0400
 +++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CAMetalLayer.h	2019-06-14 04:56:50.000000000 -0400

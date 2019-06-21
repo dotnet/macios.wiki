@@ -1,5 +1,5 @@
 # QuartzCore.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6397
 
 ``` diff
 diff -ruN /tmp/68177-12107/QuartzCore.framework/Headers/CADisplayLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h

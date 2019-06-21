@@ -1,5 +1,5 @@
 # QuartzCore.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6397
 
 ``` diff
 diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CADisplayLink.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CADisplayLink.h
@@ -150,36 +150,6 @@ diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CAMetalLayer.h /Applicat
  
  /* This property controls the pixel format of the MTLTexture objects.
   * The two supported values are MTLPixelFormatBGRA8Unorm and
-@@ -77,19 +82,21 @@
- 
- @property CGSize drawableSize;
- 
--/* Get the swap queue's next available drawable. Always blocks until a drawable is available.
-- * Can return nil under the following conditions:
-+/* Get the swap queue's next available drawable. Always blocks until a drawable
-+ * is available. Can return nil under the following conditions:
-  *     1) The layer has an invalid combination of drawable properties.
-- *     2) All drawables in the swap queue are in-use and the 1 second timeout has elapsed.
-- *        (except when `allowsNextDrawableTimeout' is set to NO)
-+ *     2) All drawables in the swap queue are in-use and the 1 second timeout
-+ *        has elapsed. (except when `allowsNextDrawableTimeout' is set to NO)
-  *     3) Process is out of memory. */
- 
--- (nullable id <CAMetalDrawable>)nextDrawable;
-+- (nullable id<CAMetalDrawable>)nextDrawable;
- 
--/* Controls the number maximum number of drawables in the swap queue. The default value is 3.
-- * Values set outside of range [2, 3] are ignored and an exception will be thrown. */
-+/* Controls the number maximum number of drawables in the swap queue. The
-+ * default value is 3. Values set outside of range [2, 3] are ignored and an
-+ * exception will be thrown. */
- 
--@property NSUInteger maximumDrawableCount API_AVAILABLE(macos(10.13.2), ios(11.2), watchos(4.2), tvos(11.2));
-+@property NSUInteger maximumDrawableCount
-+  API_AVAILABLE(macos(10.13.2), ios(11.2), watchos(4.2), tvos(11.2));
- 
- /* When false (the default value) changes to the layer's render buffer
-  * appear on-screen asynchronously to normal layer updates. When true,
 diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CARenderer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h
 --- /tmp/70810-24984/QuartzCore.framework/Headers/CARenderer.h	2019-06-05 16:45:16.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/CARenderer.h	2019-05-24 20:27:13.000000000 -0700
@@ -235,18 +205,5 @@ diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/CoreAnimation.h /Applica
  #import <QuartzCore/CAMetalLayer.h>
  #import <QuartzCore/CAEmitterCell.h>
  #import <QuartzCore/CAEmitterLayer.h>
-diff -ruN /tmp/70810-24984/QuartzCore.framework/Headers/QuartzCore.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes
---- /tmp/70810-24984/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-03-01 17:20:03.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes	2019-05-24 20:20:06.000000000 -0700
-@@ -281,3 +281,9 @@
-   SwiftName: round
- - Name: kCALineCapSquare
-   SwiftName: square
-+#
-+#CALayerCornerCurve
-+- Name: kCACornerCurveCircular
-+  SwiftName: circular
-+- Name: kCACornerCurveContinuous
-+  SwiftName: continuous
 
 ```
