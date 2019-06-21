@@ -1,5 +1,5 @@
 # ClockKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6405
 
 ``` diff
 diff -ruN /tmp/77478-20930/ClockKit.framework/Headers/CLKComplicationTemplate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKComplicationTemplate.h
@@ -24,44 +24,9 @@ diff -ruN /tmp/77478-20930/ClockKit.framework/Headers/CLKComplicationTemplate.h 
  #pragma mark - Graphic Bezel
  
  CLK_AVAILABLE_WATCHOS_IOS(5_0, 12_0)
-@@ -321,20 +331,19 @@
- @interface CLKComplicationTemplateGraphicRectangularStandardBody : CLKComplicationTemplate
- @property (nonatomic, copy, nullable) CLKFullColorImageProvider *headerImageProvider;
- @property (nonatomic, copy) CLKTextProvider *headerTextProvider; // Supports multi-color text.
--@property (nonatomic, copy) CLKTextProvider *body1TextProvider;
-+@property (nonatomic, copy) CLKTextProvider *body1TextProvider; // Supports multi-color text.
- 
- // Optional. if omitted, the first line of body text will be allowed to wrap.
--@property (nonatomic, copy, nullable) CLKTextProvider *body2TextProvider;
-+@property (nonatomic, copy, nullable) CLKTextProvider *body2TextProvider; // Supports multi-color text.
- @end
- 
- CLK_AVAILABLE_WATCHOS_IOS(5_0, 12_0)
- @interface CLKComplicationTemplateGraphicRectangularTextGauge : CLKComplicationTemplate
- @property (nonatomic, copy, nullable) CLKFullColorImageProvider *headerImageProvider;
- @property (nonatomic, copy) CLKTextProvider *headerTextProvider; // Supports multi-color text.
--@property (nonatomic, copy) CLKTextProvider *body1TextProvider;
-+@property (nonatomic, copy) CLKTextProvider *body1TextProvider; // Supports multi-color text.
- @property (nonatomic, copy) CLKGaugeProvider *gaugeProvider;
- @end
- 
--
- NS_ASSUME_NONNULL_END
- 
 diff -ruN /tmp/77478-20930/ClockKit.framework/Headers/CLKFullColorImageProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKFullColorImageProvider.h
 --- /tmp/77478-20930/ClockKit.framework/Headers/CLKFullColorImageProvider.h	2019-06-05 16:46:22.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKFullColorImageProvider.h	2019-05-31 00:59:48.000000000 -0700
-@@ -4,8 +4,10 @@
- //
- //  Copyright © 2018 Apple Inc. All rights reserved.
- //
-+
- #import <UIKit/UIImage.h>
- #import <ClockKit/CLKDefines.h>
-+#import <ClockKit/CLKImageProvider.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
 @@ -13,8 +15,12 @@
  @interface CLKFullColorImageProvider : NSObject <NSCopying>
  
