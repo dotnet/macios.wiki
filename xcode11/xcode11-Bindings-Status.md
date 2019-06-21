@@ -20,7 +20,7 @@
 | **CarPlay** | [b1](CarPlay-iOS-xcode11-beta1) **Whitney** <br>  [b2](CarPlay-iOS-xcode11-beta2) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CFNetwork-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](CFNetwork-macOS-xcode11-beta1) *nothing* <br>  |
 | ~~ClassKit~~ | [~~b1~~](ClassKit-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
-| **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode11-beta1) **???** <br>  [b2](ClockKit-watchOS-xcode11-beta2) **???** <br>  | - |
+| **ClockKit** | - | - | [b1](ClockKit-watchOS-xcode11-beta1) **Sebastien** <br>  [b2](ClockKit-watchOS-xcode11-beta2) **Sebastien** <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode11-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode11-beta1) **???** <br>  | [~~b1~~](CloudKit-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CloudKit-macOS-xcode11-beta1) *nothing* <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode11-beta1) **???** <br>  [b2](Contacts-iOS-xcode11-beta2) **???** <br>  | - | [b1](Contacts-watchOS-xcode11-beta1) **???** <br>  [b2](Contacts-watchOS-xcode11-beta2) **???** <br>  | [b1](Contacts-macOS-xcode11-beta1) **???** <br>  [b2](Contacts-macOS-xcode11-beta2) **???** <br>  |
 | **ContactsUI** | [b1](ContactsUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
