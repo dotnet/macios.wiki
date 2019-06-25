@@ -1,5 +1,5 @@
 # AuthenticationServices.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6408
 
 ``` diff
 diff -ruN /tmp/69492-3935/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h
