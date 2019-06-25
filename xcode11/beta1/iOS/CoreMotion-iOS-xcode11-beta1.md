@@ -1,19 +1,7 @@
 # CoreMotion.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6419
 
 ``` diff
-diff -ruN /tmp/68177-12107/CoreMotion.framework/Headers/CMAccelerometer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAccelerometer.h
---- /tmp/68177-12107/CoreMotion.framework/Headers/CMAccelerometer.h	2019-06-05 16:45:05.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAccelerometer.h	2019-06-01 13:41:45.000000000 -0700
-@@ -40,7 +40,7 @@
-  *    Contains a single accelerometer measurement.
-  *
-  */
--NS_CLASS_AVAILABLE(NA,4_0) API_UNAVAILABLE(tvos)
-+COREMOTION_EXPORT API_AVAILABLE(ios(4.0)) API_UNAVAILABLE(tvos)
- @interface CMAccelerometerData : CMLogItem
- {
- @private
 diff -ruN /tmp/68177-12107/CoreMotion.framework/Headers/CMAltimeter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltimeter.h
 --- /tmp/68177-12107/CoreMotion.framework/Headers/CMAltimeter.h	2019-06-05 16:45:05.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMAltimeter.h	2019-06-01 13:41:45.000000000 -0700
