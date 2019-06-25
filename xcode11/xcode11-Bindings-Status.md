@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~Accounts~~ | [~~b1~~](Accounts-iOS-xcode11-beta1) *nothing* <br>  | - | - | [~~b1~~](Accounts-macOS-xcode11-beta1) *nothing* <br>  |
-| **AddressBook** | [~~b1~~](AddressBook-iOS-xcode11-beta1) *nothing* <br>  | - | - | [b2](AddressBook-macOS-xcode11-beta2) **???** <br>  |
+| **AddressBook** | [~~b1~~](AddressBook-iOS-xcode11-beta1) *nothing* <br>  | - | - | [b2](AddressBook-macOS-xcode11-beta2) **mandel** <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode11-beta1) **???** <br>  [b2](AppKit-macOS-xcode11-beta2) **???** <br>  |
 | **ApplicationServices** | - | - | - | [b1](ApplicationServices-macOS-xcode11-beta1) **???** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode11-beta1) **Vincent** <br>  [b2](ARKit-iOS-xcode11-beta2) **???** <br>  | - | - | - |
