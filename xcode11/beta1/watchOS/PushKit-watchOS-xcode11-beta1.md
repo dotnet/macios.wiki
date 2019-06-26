@@ -1,5 +1,5 @@
 # PushKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6432
 
 ``` diff
 diff -ruN /tmp/77478-20930PushKit.framework/Headers/PKDefines.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PushKit.framework/Headers/PKDefines.h
