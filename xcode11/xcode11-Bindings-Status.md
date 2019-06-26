@@ -73,7 +73,7 @@
 | **IOSurface** | [b1](IOSurface-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](IOSurface-tvOS-xcode11-beta1) *nothing* <br>  | - | [b1](IOSurface-macOS-xcode11-beta1) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode11-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode11-beta1) **???** <br>  |
-| **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode11-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode11-beta1) **???** <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11-beta1) *nothing* <br>  |
+| JavaScriptCore | [~~b1~~](JavaScriptCore-iOS-xcode11-beta1) [PR6433](https://github.com/xamarin/xamarin-macios/pull/6433) <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode11-beta1) [PR6433](https://github.com/xamarin/xamarin-macios/pull/6433) <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11-beta1) *nothing* <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode11-beta1) **???** <br>  |
 | **LinkPresentation** | [b1](LinkPresentation-iOS-xcode11-beta1) **Alex** <br>  | - | - | [~~b1~~](LinkPresentation-macOS-xcode11-beta1) *nothing* <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode11-beta1) **???** <br>  |
@@ -104,7 +104,7 @@
 | **NotificationCenter** | [b1](NotificationCenter-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](NotificationCenter-macOS-xcode11-beta1) **???** <br>  |
 | **OpenAL** | [b1](OpenAL-iOS-xcode11-beta1) **???** <br>  | [b1](OpenAL-tvOS-xcode11-beta1) **???** <br>  | - | [~~b1~~](OpenAL-macOS-xcode11-beta1) *nothing* <br>  |
 | **OpenGL** | - | - | - | [b1](OpenGL-macOS-xcode11-beta1) **???** <br>  |
-| **PassKit** | [b1](PassKit-iOS-xcode11-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode11-beta1) **???** <br>  | - |
+| **PassKit** | [b1](PassKit-iOS-xcode11-beta1) **Sebastien** <br>  | - | [b1](PassKit-watchOS-xcode11-beta1) **Sebastien** <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode11-beta1) **???** <br>  [b2](PDFKit-iOS-xcode11-beta2) **???** <br>  | - | - | [~~b1~~](PDFKit-macOS-xcode11-beta1) *nothing* <br>  [b2](PDFKit-macOS-xcode11-beta2) **???** <br>  |
 | **PencilKit** | [b1](PencilKit-iOS-xcode11-beta1) **TJ** <br>  | - | - | [b1](PencilKit-macOS-xcode11-beta1) **TJ** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode11-beta1) **???** <br>  [b2](Photos-iOS-xcode11-beta2) **???** <br>  | [b1](Photos-tvOS-xcode11-beta1) **???** <br>  [b2](Photos-tvOS-xcode11-beta2) **???** <br>  | - | [b1](Photos-macOS-xcode11-beta1) **???** <br>  [b2](Photos-macOS-xcode11-beta2) **???** <br>  |
