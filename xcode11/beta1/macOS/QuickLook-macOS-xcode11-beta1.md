@@ -1,4 +1,5 @@
 #QuickLook.framework
+## Whitney
 
 ``` diff
 diff -ruN /tmp/70810-24984/QuickLook.framework/Headers/QLThumbnail.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuickLook.framework/Headers/QLThumbnail.h

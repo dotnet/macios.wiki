@@ -1,4 +1,5 @@
 #QuickLook.framework
+## Whitney
 
 ``` diff
 diff -ruN /tmp/68177-12107/QuickLook.framework/Headers/QLPreviewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuickLook.framework/Headers/QLPreviewController.h

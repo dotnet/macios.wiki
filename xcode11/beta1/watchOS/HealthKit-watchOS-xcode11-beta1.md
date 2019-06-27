@@ -1,4 +1,5 @@
 #HealthKit.framework
+## Whitney
 
 ``` diff
 diff -ruN /tmp/77478-20930/HealthKit.framework/Headers/HKAnchoredObjectQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKAnchoredObjectQuery.h

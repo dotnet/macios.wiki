@@ -1,4 +1,5 @@
 #HealthKit.framework
+## Whitney
 
 ``` diff
 diff -ruN /tmp/59035-583/HealthKit.framework/Headers/HKActivitySummary.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKActivitySummary.h
