@@ -1,5 +1,5 @@
 # PassKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6447
 
 ``` diff
 diff -ruN /tmp/77478-20930/PassKit.framework/Headers/PKAddPaymentPassRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddPaymentPassRequest.h

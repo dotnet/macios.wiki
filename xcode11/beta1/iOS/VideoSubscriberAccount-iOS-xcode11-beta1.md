@@ -1,4 +1,5 @@
-#VideoSubscriberAccount.framework
+# VideoSubscriberAccount.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/68177-12107/VideoSubscriberAccount.framework/Headers/VSAccountManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/VideoSubscriberAccount.framework/Headers/VSAccountManager.h
