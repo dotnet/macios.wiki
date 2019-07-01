@@ -1,4 +1,5 @@
 #CoreBluetooth.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/69492-3935/CoreBluetooth.framework/Headers/CBAdvertisementData.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBAdvertisementData.h
