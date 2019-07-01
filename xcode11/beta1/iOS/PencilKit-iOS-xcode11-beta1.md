@@ -1,5 +1,5 @@
 #PencilKit.framework
-##TJ
+https://github.com/xamarin/xamarin-macios/pull/6415
 
 ``` diff
 diff -ruN /tmp/68177-12107PencilKit.framework/Headers/PKCanvasView.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKCanvasView.h

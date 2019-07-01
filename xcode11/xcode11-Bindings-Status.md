@@ -66,7 +66,7 @@
 | **ImageCapture** | - | - | - | [b1](ImageCapture-macOS-xcode11-beta1) **???** <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode11-beta1) **???** <br>  [b2](ImageIO-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](ImageIO-tvOS-xcode11-beta1) *nothing* <br>  [~~b2~~](ImageIO-tvOS-xcode11-beta2) *nothing* <br>  | [~~b1~~](ImageIO-watchOS-xcode11-beta1) *nothing* <br>  [~~b2~~](ImageIO-watchOS-xcode11-beta2) *nothing* <br>  | [~~b1~~](ImageIO-macOS-xcode11-beta1) *nothing* <br>  |
 | **ImageKit** | - | - | - | [b1](ImageKit-macOS-xcode11-beta1) **???** <br>  |
-| **IncomingCallNotifications** | [b1](IncomingCallNotifications-iOS-xcode11-beta1) **TJ** <br>  | - | - | [b1](IncomingCallNotifications-macOS-xcode11-beta1) **TJ** <br>  |
+| IncomingCallNotifications | [~~b1~~](IncomingCallNotifications-iOS-xcode11-beta1) [PR6374](https://github.com/xamarin/xamarin-macios/pull/6374) <br>  | - | - | [~~b1~~](IncomingCallNotifications-macOS-xcode11-beta1) [PR6374](https://github.com/xamarin/xamarin-macios/pull/6374) <br>  |
 | **InputMethodKit** | - | - | - | [b1](InputMethodKit-macOS-xcode11-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11-beta1) **???** <br>  [b2](Intents-iOS-xcode11-beta2) **???** <br>  | - | [b1](Intents-watchOS-xcode11-beta1) **???** <br>  [~~b2~~](Intents-watchOS-xcode11-beta2) *nothing* <br>  | [b1](Intents-macOS-xcode11-beta1) **???** <br>  [~~b2~~](Intents-macOS-xcode11-beta2) *nothing* <br>  |
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
@@ -75,7 +75,7 @@
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode11-beta1) **???** <br>  |
 | JavaScriptCore | [~~b1~~](JavaScriptCore-iOS-xcode11-beta1) [PR6433](https://github.com/xamarin/xamarin-macios/pull/6433) <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode11-beta1) [PR6433](https://github.com/xamarin/xamarin-macios/pull/6433) <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11-beta1) *nothing* <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode11-beta1) **???** <br>  |
-| **LinkPresentation** | [b1](LinkPresentation-iOS-xcode11-beta1) **Alex** <br>  | - | - | [~~b1~~](LinkPresentation-macOS-xcode11-beta1) *nothing* <br>  |
+| LinkPresentation | [~~b1~~](LinkPresentation-iOS-xcode11-beta1) [PR6437](https://github.com/xamarin/xamarin-macios/pull/6437) <br>  | - | - | [~~b1~~](LinkPresentation-macOS-xcode11-beta1) *nothing* <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode11-beta1) **???** <br>  |
 | **Logging** | - | - | - | [b1](Logging-macOS-xcode11-beta1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode11-beta1) **???** <br>  [b2](MapKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](MapKit-tvOS-xcode11-beta1) *nothing* <br>  [~~b2~~](MapKit-tvOS-xcode11-beta2) *nothing* <br>  | [b1](MapKit-watchOS-xcode11-beta1) **???** <br>  [~~b2~~](MapKit-watchOS-xcode11-beta2) *nothing* <br>  | [b1](MapKit-macOS-xcode11-beta1) **???** <br>  [~~b2~~](MapKit-macOS-xcode11-beta2) *nothing* <br>  |
@@ -106,10 +106,10 @@
 | **OpenGL** | - | - | - | [b1](OpenGL-macOS-xcode11-beta1) **???** <br>  |
 | PassKit | [~~b1~~](PassKit-iOS-xcode11-beta1) [PR6447](https://github.com/xamarin/xamarin-macios/pull/6447) <br>  | - | [~~b1~~](PassKit-watchOS-xcode11-beta1) [PR6447](https://github.com/xamarin/xamarin-macios/pull/6447) <br>  | - |
 | **PDFKit** | [b1](PDFKit-iOS-xcode11-beta1) **???** <br>  [b2](PDFKit-iOS-xcode11-beta2) **???** <br>  | - | - | [~~b1~~](PDFKit-macOS-xcode11-beta1) *nothing* <br>  [~~b2~~](PDFKit-macOS-xcode11-beta2) *nothing* <br>  |
-| **PencilKit** | [b1](PencilKit-iOS-xcode11-beta1) **TJ** <br>  | - | - | [b1](PencilKit-macOS-xcode11-beta1) **TJ** <br>  |
-| **Photos** | [b1](Photos-iOS-xcode11-beta1) **???** <br>  [b2](Photos-iOS-xcode11-beta2) **???** <br>  | [b1](Photos-tvOS-xcode11-beta1) **???** <br>  [b2](Photos-tvOS-xcode11-beta2) **???** <br>  | - | [b1](Photos-macOS-xcode11-beta1) **???** <br>  [b2](Photos-macOS-xcode11-beta2) **???** <br>  |
-| **PhotosUI** | [b1](PhotosUI-iOS-xcode11-beta1) **???** <br>  | [b1](PhotosUI-tvOS-xcode11-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode11-beta1) **???** <br>  |
-| **Print** | - | - | - | [b1](Print-macOS-xcode11-beta1) **???** <br>  |
+| PencilKit | [~~b1~~](PencilKit-iOS-xcode11-beta1) [PR6415](https://github.com/xamarin/xamarin-macios/pull/6415) <br>  | - | - | [~~b1~~](PencilKit-macOS-xcode11-beta1) [PR6415](https://github.com/xamarin/xamarin-macios/pull/6415) <br>  |
+| **Photos** | [b1](Photos-iOS-xcode11-beta1) **TJ** <br>  [b2](Photos-iOS-xcode11-beta2) **???** <br>  | [b1](Photos-tvOS-xcode11-beta1) **???** <br>  [b2](Photos-tvOS-xcode11-beta2) **???** <br>  | - | [b1](Photos-macOS-xcode11-beta1) **???** <br>  [b2](Photos-macOS-xcode11-beta2) **???** <br>  |
+| **PhotosUI** | [b1](PhotosUI-iOS-xcode11-beta1) **TJ** <br>  | [b1](PhotosUI-tvOS-xcode11-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode11-beta1) **???** <br>  |
+| ~~Print~~ | - | - | - | [~~b1~~](Print-macOS-xcode11-beta1) *nothing* <br>  |
 | **PrintCore** | - | - | - | [b1](PrintCore-macOS-xcode11-beta1) **???** <br>  |
 | PushKit | [~~b1~~](PushKit-iOS-xcode11-beta1) [PR6432](https://github.com/xamarin/xamarin-macios/pull/6432) <br>  | - | [~~b1~~](PushKit-watchOS-xcode11-beta1) [PR6432](https://github.com/xamarin/xamarin-macios/pull/6432) <br>  | [~~b1~~](PushKit-macOS-xcode11-beta1) [PR6432](https://github.com/xamarin/xamarin-macios/pull/6432) <br>  |
 | ~~QTKit~~ | - | - | - | [~~b1~~](QTKit-macOS-xcode11-beta1) *nothing* <br>  |
@@ -123,8 +123,8 @@
 | **SceneKit** | [b1](SceneKit-iOS-xcode11-beta1) **???** <br>  [b2](SceneKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](SceneKit-tvOS-xcode11-beta1) *nothing* <br>  [~~b2~~](SceneKit-tvOS-xcode11-beta2) *nothing* <br>  | [b1](SceneKit-watchOS-xcode11-beta1) **???** <br>  [~~b2~~](SceneKit-watchOS-xcode11-beta2) *nothing* <br>  | [b1](SceneKit-macOS-xcode11-beta1) **???** <br>  [~~b2~~](SceneKit-macOS-xcode11-beta2) *nothing* <br>  |
 | ~~ScreenTime~~ | [~~b1~~](ScreenTime-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](ScreenTime-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](ScreenTime-macOS-xcode11-beta1) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](Security-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode11-beta1) *nothing* <br>  | [b1](Security-macOS-xcode11-beta1) **???** <br>  |
-| **SoundAnalysis** | [b1](SoundAnalysis-iOS-xcode11-beta1) **TJ** <br>  | [~~b1~~](SoundAnalysis-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-macOS-xcode11-beta1) *nothing* <br>  |
-| **Speech** | [b1](Speech-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](Speech-macOS-xcode11-beta1) **???** <br>  |
+| SoundAnalysis | [~~b1~~](SoundAnalysis-iOS-xcode11-beta1) [PR6351](https://github.com/xamarin/xamarin-macios/pull/6351) <br>  | [~~b1~~](SoundAnalysis-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-macOS-xcode11-beta1) *nothing* <br>  |
+| Speech | [~~b1~~](Speech-iOS-xcode11-beta1) [PR6440](https://github.com/xamarin/xamarin-macios/pull/6440) <br>  | - | - | [~~b1~~](Speech-macOS-xcode11-beta1) [PR6440](https://github.com/xamarin/xamarin-macios/pull/6440) <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11-beta1) **???** <br>  [b2](SpriteKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](SpriteKit-tvOS-xcode11-beta1) *nothing* <br>  [~~b2~~](SpriteKit-tvOS-xcode11-beta2) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode11-beta1) *nothing* <br>  [b2](SpriteKit-watchOS-xcode11-beta2) **???** <br>  | [~~b1~~](SpriteKit-macOS-xcode11-beta1) *nothing* <br>  [~~b2~~](SpriteKit-macOS-xcode11-beta2) *nothing* <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11-beta1) **???** <br>  [b2](StoreKit-iOS-xcode11-beta2) **???** <br>  | [~~b1~~](StoreKit-tvOS-xcode11-beta1) *nothing* <br>  [~~b2~~](StoreKit-tvOS-xcode11-beta2) *nothing* <br>  | - | [b1](StoreKit-macOS-xcode11-beta1) **???** <br>  [~~b2~~](StoreKit-macOS-xcode11-beta2) *nothing* <br>  |
 | ~~SwiftUI~~ | [~~b1~~](SwiftUI-iOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](SwiftUI-macOS-xcode11-beta1) *nothing* <br>  |

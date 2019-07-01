@@ -1,5 +1,5 @@
 #Speech.framework
-
+https://github.com/xamarin/xamarin-macios/pull/6440
 ``` diff
 diff -ruN /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Speech.framework/Headers/SFSpeechRecognitionRequest.h
 --- /tmp/68177-12107/Speech.framework/Headers/SFSpeechRecognitionRequest.h	2019-06-05 16:44:45.000000000 -0700
