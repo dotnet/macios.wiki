@@ -15,7 +15,7 @@
 | **AVKit** | [b1](AVKit-iOS-xcode11-beta1) **???** <br>  [b2](AVKit-iOS-xcode11-beta2) **???** <br>  | [b1](AVKit-tvOS-xcode11-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode11-beta1) **???** <br>  [~~b2~~](AVKit-macOS-xcode11-beta2) *nothing* <br>  |
 | BackgroundTasks | [~~b1~~](BackgroundTasks-iOS-xcode11-beta1) [PR6434](https://github.com/xamarin/xamarin-macios/pull/6434) <br>  | [~~b1~~](BackgroundTasks-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](BackgroundTasks-macOS-xcode11-beta1) *nothing* <br>  |
 | ~~BusinessChat~~ | [~~b1~~](BusinessChat-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
-| **CallKit** | [b1](CallKit-iOS-xcode11-beta1) **mandel** <br>  | - | - | [b1](CallKit-macOS-xcode11-beta1) **mandel** <br>  |
+| **CallKit** | [b1](CallKit-iOS-xcode11-beta1) **https://github.com/xamarin/xamarin-macios/pull/6470** <br>  | - | - | [b1](CallKit-macOS-xcode11-beta1) **https://github.com/xamarin/xamarin-macios/pull/6470** <br>  |
 | ~~Carbon~~ | - | - | - | [~~b1~~](Carbon-macOS-xcode11-beta1) *nothing* <br>  |
 | CarPlay | [~~b1~~](CarPlay-iOS-xcode11-beta1) [PR6442](https://github.com/xamarin/xamarin-macios/pull/6442) <br>  [~~b2~~](CarPlay-iOS-xcode11-beta2) *nothing* <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CFNetwork-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](CFNetwork-macOS-xcode11-beta1) *nothing* <br>  |
