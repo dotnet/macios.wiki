@@ -21,7 +21,7 @@
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CFNetwork-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](CFNetwork-macOS-xcode11-beta1) *nothing* <br>  |
 | ~~ClassKit~~ | [~~b1~~](ClassKit-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | ClockKit | - | - | [~~b1~~](ClockKit-watchOS-xcode11-beta1) [PR6405](https://github.com/xamarin/xamarin-macios/pull/6405) <br>  [~~b2~~](ClockKit-watchOS-xcode11-beta2) [PR6405](https://github.com/xamarin/xamarin-macios/pull/6405) <br>  | - |
-| **CloudKit** | [b1](CloudKit-iOS-xcode11-beta1) **mandel** <br>  | [b1](CloudKit-tvOS-xcode11-beta1) **mandel** <br>  | [~~b1~~](CloudKit-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CloudKit-macOS-xcode11-beta1) *nothing* <br>  |
+| CloudKit | [~~b1~~](CloudKit-iOS-xcode11-beta1) [PR6472](https://github.com/xamarin/xamarin-macios/pull/6472) <br>  | [~~b1~~](CloudKit-tvOS-xcode11-beta1) [PR6472](https://github.com/xamarin/xamarin-macios/pull/6472) <br>  | [~~b1~~](CloudKit-watchOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](CloudKit-macOS-xcode11-beta1) *nothing* <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode11-beta1) **Whitney** <br>  [b2](Contacts-iOS-xcode11-beta2) **Whitney** <br>  | - | [b1](Contacts-watchOS-xcode11-beta1) **Whitney** <br>  [b2](Contacts-watchOS-xcode11-beta2) **Whitney** <br>  | [b1](Contacts-macOS-xcode11-beta1) **Whitney** <br>  [~~b2~~](Contacts-macOS-xcode11-beta2) *nothing* <br>  |
 | **ContactsUI** | [b1](ContactsUI-iOS-xcode11-beta1) **???** <br>  | - | - | - |
 | **CoreAudio** | [b1](CoreAudio-iOS-xcode11-beta1) **???** <br>  | [b1](CoreAudio-tvOS-xcode11-beta1) **???** <br>  | [b1](CoreAudio-watchOS-xcode11-beta1) **???** <br>  | [b1](CoreAudio-macOS-xcode11-beta1) **???** <br>  |

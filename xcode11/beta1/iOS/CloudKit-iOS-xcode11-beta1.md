@@ -1,5 +1,5 @@
 #CloudKit.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/6472
 
 ``` diff
 diff -ruN /tmp/68177-12107/CloudKit.framework/Headers/CKContainer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CloudKit.framework/Headers/CKContainer.h
