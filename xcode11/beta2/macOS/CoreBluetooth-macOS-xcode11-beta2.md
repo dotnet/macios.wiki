@@ -1,5 +1,5 @@
 #CoreBluetooth.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/6475
 
 ``` diff
 diff -ruN /tmp/62023-8627/CoreBluetooth.framework/Headers/CBAdvertisementData.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBAdvertisementData.h
