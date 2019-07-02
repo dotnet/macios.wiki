@@ -1,4 +1,5 @@
-#UserNotifications.framework
+# UserNotifications.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/92554-22398/UserNotifications.framework/Headers/UNNotificationContent.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/UserNotifications.framework/Headers/UNNotificationContent.h

@@ -1,4 +1,5 @@
-#AuthenticationServices.framework
+# AuthenticationServices.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/92554-22398/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
