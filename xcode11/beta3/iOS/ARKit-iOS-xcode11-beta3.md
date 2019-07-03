@@ -1,4 +1,5 @@
 #ARKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6460
 
 ``` diff
 diff -ruN /tmp/92554-22398/ARKit.framework/Headers/ARCoachingOverlayView.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARCoachingOverlayView.h
