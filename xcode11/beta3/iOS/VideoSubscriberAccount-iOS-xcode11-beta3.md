@@ -1,5 +1,5 @@
 # VideoSubscriberAccount.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6481
 
 ``` diff
 diff -ruN /tmp/92554-22398/VideoSubscriberAccount.framework/Headers/VSAccountMetadataRequest.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/VideoSubscriberAccount.framework/Headers/VSAccountMetadataRequest.h

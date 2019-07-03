@@ -1,5 +1,5 @@
 # AuthenticationServices.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6482
 
 ``` diff
 diff -ruN /tmp/1499-6498/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationProviderExtensionAuthorizationRequest.h
