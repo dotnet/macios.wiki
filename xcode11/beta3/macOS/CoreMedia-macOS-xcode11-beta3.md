@@ -1,4 +1,5 @@
 #CoreMedia.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/95550-21666/CoreMedia.framework/Headers/CMBlockBuffer.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBlockBuffer.h
