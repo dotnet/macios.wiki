@@ -1,5 +1,5 @@
 # WebKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6496
 
 ``` diff
 diff -ruN /tmp/92554-22398/WebKit.framework/Headers/NSAttributedString.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/WebKit.framework/Headers/NSAttributedString.h
