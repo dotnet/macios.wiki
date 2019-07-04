@@ -100,7 +100,7 @@
 | **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](NaturalLanguage-tvOS-xcode11-beta1) *nothing* <br>  | [~~b1~~](NaturalLanguage-watchOS-xcode11-beta1) *nothing* <br>  | [b1](NaturalLanguage-macOS-xcode11-beta1) **???** <br>  |
 | **Network** | [b1](Network-iOS-xcode11-beta1) **???** <br>  | [b1](Network-tvOS-xcode11-beta1) **???** <br>  | [b1](Network-watchOS-xcode11-beta1) **???** <br>  | [b1](Network-macOS-xcode11-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11-beta1) **???** <br>  [b3](NetworkExtension-iOS-xcode11-beta3) **???** <br>  | - | - | [~~b1~~](NetworkExtension-macOS-xcode11-beta1) *nothing* <br>  [b3](NetworkExtension-macOS-xcode11-beta3) **???** <br>  |
-| **NewsstandKit** | [b1](NewsstandKit-iOS-xcode11-beta1) **???** <br>  | - | - | - |
+| **NewsstandKit** | [b1](NewsstandKit-iOS-xcode11-beta1) **mandel** <br>  | - | - | - |
 | **NotificationCenter** | [b1](NotificationCenter-iOS-xcode11-beta1) **???** <br>  | - | - | [b1](NotificationCenter-macOS-xcode11-beta1) **???** <br>  |
 | **OpenAL** | [b1](OpenAL-iOS-xcode11-beta1) **???** <br>  | [b1](OpenAL-tvOS-xcode11-beta1) **???** <br>  | - | [~~b1~~](OpenAL-macOS-xcode11-beta1) *nothing* <br>  [b3](OpenAL-macOS-xcode11-beta3) **???** <br>  |
 | **OpenGL** | - | - | - | [b1](OpenGL-macOS-xcode11-beta1) **???** <br>  |
