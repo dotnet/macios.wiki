@@ -1,4 +1,5 @@
 #AVFoundation.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/62023-8627/AVFoundation.framework/Headers/AVCaptureDevice.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h

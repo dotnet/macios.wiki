@@ -1,4 +1,5 @@
 #AVFoundation.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/70810-24984/AVFoundation.framework/Headers/AVAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAnimation.h
