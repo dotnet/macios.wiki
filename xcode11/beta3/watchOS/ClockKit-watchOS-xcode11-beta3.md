@@ -1,4 +1,5 @@
-#ClockKit.framework
+# ClockKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6508
 
 ``` diff
 diff -ruN /tmp/3537-13420/ClockKit.framework/Headers/CLKTextProvider.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ClockKit.framework/Headers/CLKTextProvider.h

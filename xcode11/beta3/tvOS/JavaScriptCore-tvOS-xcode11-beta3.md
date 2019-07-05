@@ -1,17 +1,10 @@
 # JavaScriptCore.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6499
 
 ``` diff
 diff -ruN /tmp/1499-6498/JavaScriptCore.framework/Headers/JSObjectRef.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSObjectRef.h
 --- /tmp/1499-6498/JavaScriptCore.framework/Headers/JSObjectRef.h	2019-07-02 15:24:17.000000000 -0400
 +++ /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSObjectRef.h	2019-06-28 06:34:51.000000000 -0400
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (C) 2006, 2007 Apple Inc. All rights reserved.
-+ * Copyright (C) 2006-2019 Apple Inc. All rights reserved.
-  * Copyright (C) 2008 Kelvin W Sherlock (ksherlock@gmail.com)
-  *
-  * Redistribution and use in source and binary forms, with or without
 @@ -477,6 +477,17 @@
  JS_EXPORT JSObjectRef JSObjectMakeRegExp(JSContextRef ctx, size_t argumentCount, const JSValueRef arguments[], JSValueRef* exception) ;
  
@@ -88,13 +81,6 @@ diff -ruN /tmp/1499-6498/JavaScriptCore.framework/Headers/JSObjectRef.h /Applica
 diff -ruN /tmp/1499-6498/JavaScriptCore.framework/Headers/JSValue.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValue.h
 --- /tmp/1499-6498/JavaScriptCore.framework/Headers/JSValue.h	2019-07-02 15:24:16.000000000 -0400
 +++ /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/JavaScriptCore.framework/Headers/JSValue.h	2019-06-28 06:34:51.000000000 -0400
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (C) 2013 Apple Inc. All rights reserved.
-+ * Copyright (C) 2013-2019 Apple Inc. All rights reserved.
-  *
-  * Redistribution and use in source and binary forms, with or without
-  * modification, are permitted provided that the following conditions
 @@ -134,6 +134,45 @@
  
  /*!
