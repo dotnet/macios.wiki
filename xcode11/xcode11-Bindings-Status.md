@@ -17,7 +17,7 @@
 | ~~BusinessChat~~ | [~~b1~~](BusinessChat-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | CallKit | [~~b1~~](CallKit-iOS-xcode11-beta1) [PR6470](https://github.com/xamarin/xamarin-macios/pull/6470) <br>  | - | - | [~~b1~~](CallKit-macOS-xcode11-beta1) [PR6470](https://github.com/xamarin/xamarin-macios/pull/6470) <br>  |
 | ~~Carbon~~ | - | - | - | [~~b1~~](Carbon-macOS-xcode11-beta1) *nothing* <br>  |
-| **CarPlay** | [~~b1~~](CarPlay-iOS-xcode11-beta1) [PR6442](https://github.com/xamarin/xamarin-macios/pull/6442) <br>  [~~b2~~](CarPlay-iOS-xcode11-beta2) *nothing* <br>  [b3](CarPlay-iOS-xcode11-beta3) **Whitney** <br>  | - | - | - |
+| **CarPlay** | [~~b1~~](CarPlay-iOS-xcode11-beta1) [PR6442](https://github.com/xamarin/xamarin-macios/pull/6442) <br>  [~~b2~~](CarPlay-iOS-xcode11-beta2) *nothing* <br>  [b3](CarPlay-iOS-xcode11-beta3) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode11-beta1) **???** <br>  | [~~b1~~](CFNetwork-tvOS-xcode11-beta1) *nothing* <br>  | - | [~~b1~~](CFNetwork-macOS-xcode11-beta1) *nothing* <br>  |
 | ~~ClassKit~~ | [~~b1~~](ClassKit-iOS-xcode11-beta1) *nothing* <br>  | - | - | - |
 | ClockKit | - | - | [~~b1~~](ClockKit-watchOS-xcode11-beta1) [PR6405](https://github.com/xamarin/xamarin-macios/pull/6405) <br>  [~~b2~~](ClockKit-watchOS-xcode11-beta2) [PR6405](https://github.com/xamarin/xamarin-macios/pull/6405) <br>  [~~b3~~](ClockKit-watchOS-xcode11-beta3) [PR6508](https://github.com/xamarin/xamarin-macios/pull/6508) <br>  | - |
@@ -62,7 +62,7 @@
 | **HomeKit** | [b1](HomeKit-iOS-xcode11-beta1) **???** <br>  [b2](HomeKit-iOS-xcode11-beta2) **???** <br>  [b3](HomeKit-iOS-xcode11-beta3) **???** <br>  | [~~b1~~](HomeKit-tvOS-xcode11-beta1) *nothing* <br>  [~~b2~~](HomeKit-tvOS-xcode11-beta2) *nothing* <br>  [b3](HomeKit-tvOS-xcode11-beta3) **???** <br>  | [~~b1~~](HomeKit-watchOS-xcode11-beta1) *nothing* <br>  [~~b2~~](HomeKit-watchOS-xcode11-beta2) *nothing* <br>  [b3](HomeKit-watchOS-xcode11-beta3) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode11-beta1) **???** <br>  [~~b3~~](iAd-iOS-xcode11-beta3) *nothing* <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | [b1](IdentityLookup-macOS-xcode11-beta1) **Sebastien** <br>  |
-| **IdentityLookupUI** | [b1](IdentityLookupUI-iOS-xcode11-beta1) **Sebastien** <br>  | - | - | - |
+| IdentityLookupUI | [~~b1~~](IdentityLookupUI-iOS-xcode11-beta1) [PR6510](https://github.com/xamarin/xamarin-macios/pull/6510) <br>  | - | - | - |
 | **ImageCapture** | - | - | - | [b1](ImageCapture-macOS-xcode11-beta1) **???** <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode11-beta1) **???** <br>  [b2](ImageIO-iOS-xcode11-beta2) **???** <br>  [b3](ImageIO-iOS-xcode11-beta3) **???** <br>  | [~~b1~~](ImageIO-tvOS-xcode11-beta1) *nothing* <br>  [~~b2~~](ImageIO-tvOS-xcode11-beta2) *nothing* <br>  [b3](ImageIO-tvOS-xcode11-beta3) **???** <br>  | [~~b1~~](ImageIO-watchOS-xcode11-beta1) *nothing* <br>  [~~b2~~](ImageIO-watchOS-xcode11-beta2) *nothing* <br>  [b3](ImageIO-watchOS-xcode11-beta3) **???** <br>  | [~~b1~~](ImageIO-macOS-xcode11-beta1) *nothing* <br>  [b3](ImageIO-macOS-xcode11-beta3) **???** <br>  |
 | **ImageKit** | - | - | - | [b1](ImageKit-macOS-xcode11-beta1) **???** <br>  |
