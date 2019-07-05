@@ -1,5 +1,5 @@
 #CoreMedia.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/6513
 
 ``` diff
 diff -ruN /tmp/1499-6498/CoreMedia.framework/Headers/CMBlockBuffer.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMBlockBuffer.h
