@@ -1,211 +1,10 @@
 # Foundation.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6538
 
 ``` diff
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/Foundation.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.apinotes
---- /tmp/70810-24984/Foundation.framework/Headers/Foundation.apinotes	2019-03-13 16:21:18.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.apinotes	2019-05-19 18:35:37.000000000 -0700
-@@ -70,6 +70,12 @@
-   - Selector: 'dataWithContentsOfMappedFile:'
-     SwiftName: dataWithContentsOfMappedFile(_:)
-     MethodKind: Class
-+  - Selector: 'decompressedDataUsingAlgorithm:error:'
-+    SwiftName: decompressed(using:)
-+    MethodKind: Instance
-+  - Selector: 'compressedDataUsingAlgorithm:error:'
-+    SwiftName: compressed(using:)
-+    MethodKind: Instance
- - Name: NSDate
-   SwiftBridge: Date
-   Properties:
-@@ -218,6 +224,11 @@
-     MethodKind: Instance
- - Name: NSNotification
-   SwiftBridge: Notification
-+- Name: NSOrderedCollectionChange
-+  SwiftImportAsNonGeneric: true
-+- Name: NSOrderedCollectionDifference
-+  SwiftBridge: Swift.CollectionDifference
-+  SwiftImportAsNonGeneric: true
- - Name: NSPersonNameComponents
-   SwiftBridge: PersonNameComponents
- - Name: NSProcessInfo
-@@ -276,8 +287,28 @@
-   SwiftName: URLSessionTaskMetrics
- - Name: NSURLSessionTaskTransactionMetrics
-   SwiftName: URLSessionTaskTransactionMetrics
-+  Properties:
-+  - Name: localPort
-+    SwiftPrivate: true
-+  - Name: remotePort
-+    SwiftPrivate: true
-+  - Name: negotiatedTLSProtocolVersion
-+    SwiftPrivate: true
-+  - Name: negotiatedTLSCipherSuite
-+    SwiftPrivate: true
- - Name: NSURLSessionUploadTask
-   SwiftName: URLSessionUploadTask
-+- Name: NSURLSessionWebSocketMessage
-+  SwiftPrivate: true
-+- Name: NSURLSessionWebSocketTask
-+  SwiftName: URLSessionWebSocketTask
-+  Methods:
-+  - Selector: 'sendMessage:completionHandler:'
-+    SwiftPrivate: true
-+    MethodKind: Instance
-+  - Selector: 'receiveMessageWithCompletionHandler:'
-+    SwiftPrivate: true
-+    MethodKind: Instance
- - Name: NSURLRequest
-   SwiftBridge: URLRequest
- - Name: NSURLQueryItem
-@@ -712,6 +743,12 @@
-   SwiftName: JSONSerialization
- - Name: NSLengthFormatter
-   SwiftName: LengthFormatter
-+- Name: NSListFormatter
-+  SwiftName: ListFormatter
-+  Methods:
-+  - Selector: 'stringFromItems:'
-+    SwiftName: string(from:)
-+    MethodKind: Instance
- - Name: NSMassFormatter
-   SwiftName: MassFormatter
- - Name: NSMeasurementFormatter
-@@ -769,6 +806,8 @@
-   - Selector: 'propertyListFromData:mutabilityOption:format:errorDescription:'
-     SwiftName: propertyListFromData(_:mutabilityOption:format:errorDescription:)
-     MethodKind: Class
-+- Name: NSRelativeDateTimeFormatter
-+  SwiftName: RelativeDateTimeFormatter
- - Name: NSRunLoop
-   SwiftName: RunLoop
-   Methods:
-@@ -869,6 +908,10 @@
-   SwiftName: URLAuthenticationChallenge
- - Name: NSURLCache
-   SwiftName: URLCache
-+  Methods:
-+  - Selector: 'initWithMemoryCapacity:diskCapacity:directoryURL:'
-+    SwiftPrivate: true
-+    MethodKind: Instance
- - Name: NSURLCredential
-   SwiftName: URLCredential
-   Methods:
-@@ -1058,6 +1101,8 @@
-   SwiftName: URLSessionStreamDelegate
- - Name: NSURLSessionTaskDelegate
-   SwiftName: URLSessionTaskDelegate
-+- Name: NSURLSessionWebSocketDelegate
-+  SwiftName: URLSessionWebSocketDelegate
- Tags:
- - Name: NSActivityOptions
-   SwiftName: ProcessInfo.ActivityOptions
-@@ -1089,6 +1134,8 @@
-   SwiftName: NSCalendar.Unit
- - Name: NSCalendarOptions
-   SwiftName: NSCalendar.Options
-+- Name: NSDataCompressionAlgorithm
-+  SwiftName: NSData.CompressionAlgorithm
- - Name: NSDecodingFailurePolicy
-   SwiftName: NSCoder.DecodingFailurePolicy
- - Name: NSComparisonPredicateOptions
-@@ -1220,6 +1267,10 @@
-   SwiftName: URLSession.ResponseDisposition
- - Name: NSURLSessionTaskMetricsResourceFetchType
-   SwiftName: URLSessionTaskMetrics.ResourceFetchType
-+- Name: NSURLSessionWebSocketMessageType
-+  SwiftPrivate: true
-+- Name: NSURLSessionWebSocketCloseCode
-+  SwiftName: URLSessionWebSocketTask.CloseCode
- - Name: NSUserNotificationActivationType
-   SwiftName: NSUserNotification.ActivationType
- - Name: NSXMLDocumentContentKind
-@@ -1260,6 +1311,10 @@
-   SwiftName: NSNetService.Options
- - Name: NSPointerFunctionsOptions
-   SwiftName: NSPointerFunctions.Options
-+- Name: NSRelativeDateTimeFormatterStyle
-+  SwiftName: RelativeDateTimeFormatter.DateTimeStyle
-+- Name: NSRelativeDateTimeFormatterUnitsStyle
-+  SwiftName: RelativeDateTimeFormatter.UnitsStyle
- - Name: NSSearchPathDirectory
-   SwiftName: FileManager.SearchPathDirectory
- - Name: NSSearchPathDomainMask
-@@ -1301,6 +1356,8 @@
-   SwiftName: FileProtectionType
- - Name: NSHTTPCookiePropertyKey
-   SwiftName: HTTPCookiePropertyKey
-+- Name: NSHTTPCookieStringPolicy
-+  SwiftName: HTTPCookieStringPolicy
- - Name: NSItemProviderCompletionHandler
-   SwiftName: NSItemProvider.CompletionHandler
- - Name: NSItemProviderLoadHandler
-@@ -1463,6 +1520,14 @@
- Enumerators:
- - Name: NSConstantValueExpressionType
-   SwiftName: constantValue
-+- Name: NSDataCompressionAlgorithmLZFSE
-+  SwiftName: lzfse
-+- Name: NSDataCompressionAlgorithmLZ4
-+  SwiftName: lz4
-+- Name: NSDataCompressionAlgorithmLZMA
-+  SwiftName: lzma
-+- Name: NSDataCompressionAlgorithmZlib
-+  SwiftName: zlib
- - Name: NSEvaluatedObjectExpressionType
-   SwiftName: evaluatedObject
- - Name: NSVariableExpressionType
-@@ -1717,6 +1782,10 @@
-   SwiftName: callSignaling
- - Name: NSURLNetworkServiceTypeResponsiveData
-   SwiftName: responsiveData
-+- Name: NSURLNetworkServiceTypeAVStreaming
-+  SwiftName: avStreaming
-+- Name: NSURLNetworkServiceTypeResponsiveAV
-+  SwiftName: responsiveAV
- - Name: NSXMLEntityGeneralKind
-   SwiftName: general
- - Name: NSXMLEntityParsedKind
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/Foundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.h
 --- /tmp/70810-24984/Foundation.framework/Headers/Foundation.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.h	2019-06-01 22:39:42.000000000 -0700
-@@ -27,6 +27,8 @@
- #import <Foundation/NSMeasurementFormatter.h>
- #import <Foundation/NSPersonNameComponents.h>
- #import <Foundation/NSPersonNameComponentsFormatter.h>
-+#import <Foundation/NSRelativeDateTimeFormatter.h>
-+#import <Foundation/NSListFormatter.h>
- #import <Foundation/NSDecimal.h>
- #import <Foundation/NSDecimalNumber.h>
- #import <Foundation/NSDictionary.h>
-@@ -98,7 +100,7 @@
- 
- #import <Foundation/FoundationErrors.h>
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)) || (TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)
-+#if TARGET_OS_OSX || TARGET_OS_IPHONE
- 
- #import <Foundation/NSAttributedString.h>
- #import <Foundation/NSByteCountFormatter.h>
-@@ -128,7 +130,7 @@
- #import <Foundation/NSUUID.h>
- #endif
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)) || 0
-+#if TARGET_OS_OSX
- 
- #import <Foundation/NSArchiver.h>
- #import <Foundation/NSBackgroundActivityScheduler.h>
-@@ -153,7 +155,7 @@
- 
- #endif
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- 
- #import <Foundation/NSAffineTransform.h>
- #import <Foundation/NSAppleEventDescriptor.h>
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/FoundationErrors.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/FoundationErrors.h
 --- /tmp/70810-24984/Foundation.framework/Headers/FoundationErrors.h	2019-06-05 16:45:52.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/FoundationErrors.h	2019-06-01 22:39:45.000000000 -0700
@@ -249,16 +48,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/FoundationErrors.h /Appl
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSAppleEventDescriptor.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSAppleEventDescriptor.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSAppleEventDescriptor.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSAppleEventDescriptor.h	2019-06-01 13:49:34.000000000 -0700
-@@ -5,7 +5,9 @@
- 
- #import <Foundation/NSObject.h>
- #import <Foundation/NSDate.h>
-+#if !TARGET_OS_UIKITFORMAC
- #import <ApplicationServices/ApplicationServices.h>
-+#endif
- 
- @class NSData;
- 
 @@ -24,7 +26,7 @@
      NSAppleEventSendDontAnnotate   = kAEDoNotAutomaticallyAddAnnotationsToEvent, /* don't automatically add any sandbox or other annotations to the event */
  
@@ -268,19 +57,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSAppleEventDescriptor.h
  
  @interface NSAppleEventDescriptor : NSObject<NSCopying, NSSecureCoding> {
      @private
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSAppleEventManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSAppleEventManager.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSAppleEventManager.h	2019-06-05 16:45:52.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSAppleEventManager.h	2019-06-01 13:49:34.000000000 -0700
-@@ -4,7 +4,9 @@
- */
- 
- #import <Foundation/NSObject.h>
-+#if !TARGET_OS_UIKITFORMAC
- #import <ApplicationServices/ApplicationServices.h>
-+#endif
- #import <Foundation/NSNotification.h>
- 
- @class NSAppleEventDescriptor;
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSArchiver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSArchiver.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSArchiver.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSArchiver.h	2019-05-23 22:13:02.000000000 -0700
@@ -298,29 +74,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSArchiver.h /Applicatio
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSArray.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSArray.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSArray.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSArray.h	2019-06-01 22:39:47.000000000 -0700
-@@ -1,11 +1,12 @@
- /*	NSArray.h
--	Copyright (c) 1994-2018, Apple Inc. All rights reserved.
-+	Copyright (c) 1994-2019, Apple Inc. All rights reserved.
- */
- 
- #import <Foundation/NSObject.h>
- #import <Foundation/NSEnumerator.h>
- #import <Foundation/NSRange.h>
- #import <Foundation/NSObjCRuntime.h>
-+#import <Foundation/NSOrderedCollectionDifference.h>
- 
- @class NSData, NSIndexSet, NSString, NSURL;
- 
-@@ -19,7 +20,7 @@
- - (ObjectType)objectAtIndex:(NSUInteger)index;
- - (instancetype)init NS_DESIGNATED_INITIALIZER;
- - (instancetype)initWithObjects:(const ObjectType _Nonnull [_Nullable])objects count:(NSUInteger)cnt NS_DESIGNATED_INITIALIZER;
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- @end
- 
 @@ -103,20 +104,35 @@
  
  @end
@@ -364,16 +117,7 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSArray.h /Applications/
  
  @end
  
-@@ -131,7 +147,7 @@
- - (void)replaceObjectAtIndex:(NSUInteger)index withObject:(ObjectType)anObject;
- - (instancetype)init NS_DESIGNATED_INITIALIZER;
- - (instancetype)initWithCapacity:(NSUInteger)numItems NS_DESIGNATED_INITIALIZER;
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- @end
- 
-@@ -175,4 +191,12 @@
+@@@ -175,4 +191,12 @@
  
  @end
  
@@ -410,16 +154,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSAttributedString.h /Ap
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSBundle.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSBundle.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSBundle.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSBundle.h	2019-06-01 13:42:23.000000000 -0700
-@@ -24,8 +24,7 @@
-     Class		_principalClass;
-     id                  _initialPath;
-     id                  _resolvedPath;
--    Class               _firstClass;
--    id                  _lock;
-+    NSString           *_firstClassName;
- }
- 
- /* Methods for creating or retrieving bundle instances. */
 @@ -158,10 +157,11 @@
   
   The request object itself is lightweight. You may create as many as you need, for example to request the same set of tags in different components of your application.
@@ -667,30 +401,9 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSCalendarDate.h /Applic
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSCharacterSet.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSCharacterSet.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSCharacterSet.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSCharacterSet.h	2019-05-23 22:13:01.000000000 -0700
-@@ -38,7 +38,7 @@
- + (NSCharacterSet *)characterSetWithBitmapRepresentation:(NSData *)data;
- + (nullable NSCharacterSet *)characterSetWithContentsOfFile:(NSString *)fName;
- 
--- (instancetype) initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (instancetype) initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- - (BOOL)characterIsMember:(unichar)aCharacter;
- @property (readonly, copy) NSData *bitmapRepresentation;
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSCoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSCoder.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSCoder.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSCoder.h	2019-06-01 22:38:04.000000000 -0700
-@@ -46,7 +46,7 @@
- - (void)decodeArrayOfObjCType:(const char *)itemType count:(NSUInteger)count at:(void *)array;
- - (nullable void *)decodeBytesWithReturnedLength:(NSUInteger *)lengthp NS_RETURNS_INNER_POINTER;
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- - (void)encodePropertyList:(id)aPropertyList;
- - (nullable id)decodePropertyList;
- #endif
 @@ -87,7 +87,7 @@
  
  // Specify what the expected class of the allocated object is. If the coder responds YES to -requiresSecureCoding, then an exception will be thrown if the class to be decoded does not implement NSSecureCoding or is not isKindOfClass: of the argument. If the coder responds NO to -requiresSecureCoding, then the class argument is ignored and no check of the class of the decoded object is performed, exactly as if decodeObjectForKey: had been called.
@@ -700,15 +413,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSCoder.h /Applications/
  
  // The class of the object may be any class in the provided NSSet, or a subclass of any class in the set. Otherwise, the behavior is the same as -decodeObjectOfClass:forKey:.
  - (nullable id)decodeObjectOfClasses:(nullable NSSet<Class> *)classes forKey:(NSString *)key API_AVAILABLE(macos(10.8), ios(6.0), watchos(2.0), tvos(9.0)) NS_REFINED_FOR_SWIFT;
-@@ -154,7 +154,7 @@
- 
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- FOUNDATION_EXPORT NSObject * _Nullable NXReadNSObjectFromCoder(NSCoder *decoder) API_DEPRECATED("Not supported", macos(10.0,10.5), ios(2.0,2.0), watchos(2.0,2.0), tvos(9.0,9.0));
- /* Given an NSCoder, returns an object previously written with
-    NXWriteNSObject(). The returned object is autoreleased. */
 @@ -184,7 +184,7 @@
  @interface NSCoder(NSDeprecated)
  /* This method is unsafe because it could potentially cause buffer overruns. You should use -decodeValueOfObjCType:at:size: instead.
@@ -890,15 +594,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSDate.h /Applications/X
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSDateComponentsFormatter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSDateComponentsFormatter.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSDateComponentsFormatter.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSDateComponentsFormatter.h	2019-06-01 13:39:54.000000000 -0700
-@@ -12,7 +12,7 @@
- typedef NS_ENUM(NSInteger, NSDateComponentsFormatterUnitsStyle) {
-     NSDateComponentsFormatterUnitsStylePositional = 0, // "1:10; may fall back to abbreviated units in some cases, e.g. 3d"
-     NSDateComponentsFormatterUnitsStyleAbbreviated, // "1h 10m"
--    NSDateComponentsFormatterUnitsStyleShort, // "1hr, 10min"
-+    NSDateComponentsFormatterUnitsStyleShort, // "1 hr, 10 min"
-     NSDateComponentsFormatterUnitsStyleFull, // "1 hour, 10 minutes"
-     NSDateComponentsFormatterUnitsStyleSpellOut, // "One hour, ten minutes"
-     NSDateComponentsFormatterUnitsStyleBrief API_AVAILABLE(macosx(10.12), ios(10.0), watchos(3.0), tvos(10.0)) // "1hr 10min" - Brief is shorter than Short (e.g. in English, it removes the comma)
 @@ -33,7 +33,7 @@
  
  /* NSDateComponentsFormatter provides locale-correct and flexible string formatting of quantities of time, such as "1 day" or "1h 10m", as specified by NSDateComponents. For formatting intervals of time (such as "2PM to 5PM"), see NSDateIntervalFormatter. NSDateComponentsFormatter is thread-safe, in that calling methods on it from multiple threads will not cause crashes or incorrect results, but it makes no attempt to prevent confusion when one thread sets something and another thread isn't expecting it to change.
@@ -966,18 +661,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSDecimalNumber.h /Appli
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSDictionary.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSDictionary.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSDictionary.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSDictionary.h	2019-06-01 13:42:22.000000000 -0700
-@@ -17,10 +17,8 @@
- - (nullable ObjectType)objectForKey:(KeyType)aKey;
- - (NSEnumerator<KeyType> *)keyEnumerator;
- - (instancetype)init NS_DESIGNATED_INITIALIZER;
--
- - (instancetype)initWithObjects:(const ObjectType _Nonnull [_Nullable])objects forKeys:(const KeyType <NSCopying> _Nonnull [_Nullable])keys count:(NSUInteger)cnt NS_DESIGNATED_INITIALIZER;
--
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- @end
- 
 @@ -63,23 +61,21 @@
  - (void)getObjects:(ObjectType _Nonnull __unsafe_unretained [_Nullable])objects andKeys:(KeyType _Nonnull __unsafe_unretained [_Nullable])keys  NS_SWIFT_UNAVAILABLE("Use 'allKeys' and/or 'allValues' instead")  API_DEPRECATED("Use -getObjects:andKeys:count: instead", macos(10.0, 10.13), ios(2.0, 11.0), watchos(2.0, 4.0), tvos(9.0, 11.0));
  
@@ -1072,18 +755,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSExpression.h /Applicat
  @interface NSExpression : NSObject <NSSecureCoding, NSCopying> {
      @package
      struct _expressionFlags {
-@@ -78,8 +78,9 @@
-     // abs:              one NSExpression instance representing a number	NSNumber
-     // trunc:            one NSExpression instance representing a number	NSNumber
-     // uppercase:	 one NSExpression instance representing a string	NSString
--    // lowercase:	 one NSExpression instance representing a string	NSString
--    // random            none							NSNumber (integer) 
-+    // lowercase:        one NSExpression instance representing a string    NSString
-+    // canonical:        one NSExpression instance representing a string    NSString
-+    // random            none							NSNumber (integer)
-     // randomn:          one NSExpression instance representing a number	NSNumber (integer) such that 0 <= rand < param
-     // now               none							[NSDate now]
-     // bitwiseAnd:with:	 two NSExpression instances representing numbers	NSNumber    (numbers will be treated as NSInteger)
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSExtensionContext.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSExtensionContext.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSExtensionContext.h	2019-05-23 22:13:03.000000000 -0700
@@ -1325,15 +996,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSFileWrapper.h /Applica
  @interface NSFileWrapper : NSObject<NSSecureCoding> {
      @private
      NSDictionary *_fileAttributes;
-@@ -157,7 +157,7 @@
- 
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- 
- @interface NSFileWrapper(NSDeprecated)
- 
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSGarbageCollector.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSGarbageCollector.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSGarbageCollector.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSGarbageCollector.h	2019-05-23 22:13:04.000000000 -0700
@@ -1355,25 +1017,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSGarbageCollector.h /Ap
  
  - (void)disable;
  - (void)enable;
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSGeometry.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSGeometry.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSGeometry.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSGeometry.h	2019-05-23 22:13:02.000000000 -0700
-@@ -6,14 +6,12 @@
- #import <Foundation/NSValue.h>
- #import <Foundation/NSCoder.h>
- 
--
- #import <CoreGraphics/CGBase.h>
- #import <CoreGraphics/CGGeometry.h>
- 
--
- NS_ASSUME_NONNULL_BEGIN
- 
--#if __LP64__ || TARGET_OS_EMBEDDED || TARGET_OS_IPHONE || 0 || NS_BUILD_32_LIKE_64
-+#if __LP64__ || TARGET_OS_IPHONE || NS_BUILD_32_LIKE_64
- 
- typedef CGPoint NSPoint;
- 
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSHTTPCookie.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSHTTPCookie.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSHTTPCookie.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSHTTPCookie.h	2019-06-01 13:39:51.000000000 -0700
@@ -1509,65 +1152,9 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSJSONSerialization.h /A
  @interface NSJSONSerialization : NSObject {
  @private
      void *reserved[6];
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSKeyValueCoding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyValueCoding.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSKeyValueCoding.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyValueCoding.h	2019-05-23 22:13:03.000000000 -0700
-@@ -200,7 +200,7 @@
- 
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- 
- @interface NSObject(NSDeprecatedKeyValueCoding)
- 
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSKeyValueObserving.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyValueObserving.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSKeyValueObserving.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyValueObserving.h	2019-06-01 22:39:45.000000000 -0700
-@@ -187,7 +187,7 @@
- 
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- 
- @interface NSObject(NSDeprecatedKeyValueObservingCustomization)
- 
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSKeyedArchiver.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyedArchiver.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSKeyedArchiver.h	2019-06-05 16:45:52.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSKeyedArchiver.h	2019-05-23 22:13:01.000000000 -0700
-@@ -1,11 +1,11 @@
- /*	NSKeyedArchiver.h
--	Copyright (c) 2001-2018, Apple Inc. All rights reserved.
-+	Copyright (c) 2001-2019, Apple Inc. All rights reserved.
- */
- 
- #import <Foundation/NSCoder.h>
- #import <Foundation/NSPropertyList.h>
- #import <Foundation/NSException.h>
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- #import <Foundation/NSGeometry.h>
- #endif
- 
-@@ -17,7 +17,7 @@
- 
- FOUNDATION_EXPORT NSExceptionName const NSInvalidArchiveOperationException;
- FOUNDATION_EXPORT NSExceptionName const NSInvalidUnarchiveOperationException;
--// Archives created using the class method archivedRootDataWithObject used this key for the root object in the hierarchy of encoded objects. The NSKeyedUnarchiver class method unarchiveObjectWithData: will look for this root key as well. You can also use it as the key for the root object in your own archives.
-+// Archives created using the class method archivedDataWithRootObject used this key for the root object in the hierarchy of encoded objects. The NSKeyedUnarchiver class method unarchiveObjectWithData: will look for this root key as well. You can also use it as the key for the root object in your own archives.
- FOUNDATION_EXPORT NSString * const NSKeyedArchiveRootObjectKey API_AVAILABLE(macos(10.9), ios(7.0), watchos(2.0), tvos(9.0));
- 
- @interface NSKeyedArchiver : NSCoder {
-@@ -46,7 +46,7 @@
- 
-  If \c NSSecureCoding cannot be used, \c requiresSecureCoding may be turned off here; for improved security, however, \c requiresSecureCoding should be left enabled whenever possible. \c requiresSecureCoding ensures that all encoded objects conform to \c NSSecureCoding, preventing the possibility of encoding objects which cannot be decoded later.
- 
-- To produce archives whose structure matches those previously encoded using \c +archivedRootDataWithObject, encode the top-level object in your archive for the \c NSKeyedArchiveRootObjectKey.
-+ To produce archives whose structure matches those previously encoded using \c +archivedDataWithRootObject, encode the top-level object in your archive for the \c NSKeyedArchiveRootObjectKey.
-  */
- - (instancetype)initRequiringSecureCoding:(BOOL)requiresSecureCoding API_AVAILABLE(macos(10.13), ios(11.0), watchos(4.0), tvos(11.0));
- 
 @@ -63,7 +63,7 @@
  - (instancetype)init API_DEPRECATED("Use -initRequiringSecureCoding: instead", macosx(10.12,10.14), ios(10.0,12.0), watchos(3.0,5.0), tvos(10.0,12.0));
  - (instancetype)initForWritingWithMutableData:(NSMutableData *)data API_DEPRECATED("Use -initRequiringSecureCoding: instead", macosx(10.2,10.14), ios(2.0,12.0), watchos(2.0,5.0), tvos(9.0,12.0));
@@ -1841,26 +1428,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSMetadataAttributes.h /
  
  
  // The following NSMetadataItem attributes are available on Mac OS for non-ubiquitious items only. The constants are equal to the corresponding ones in <Metadata/MDItem.h>.
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSMethodSignature.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSMethodSignature.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSMethodSignature.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSMethodSignature.h	2019-05-23 22:13:02.000000000 -0700
-@@ -7,12 +7,15 @@
- NS_ASSUME_NONNULL_BEGIN
- 
- NS_SWIFT_UNAVAILABLE("NSInvocation and related APIs not available")
--@interface NSMethodSignature : NSObject {
-+@interface NSMethodSignature : NSObject
-+#if !__OBJC2__
-+{
- @private
-     void *_private;
-     void *_reserved[5];
-     unsigned long _flags;
- }
-+#endif
- 
- + (nullable NSMethodSignature *)signatureWithObjCTypes:(const char *)types;
- 
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSNetServices.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSNetServices.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSNetServices.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSNetServices.h	2019-06-01 22:39:45.000000000 -0700
@@ -1900,194 +1467,9 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSNetServices.h /Applica
  @protocol NSNetServiceBrowserDelegate <NSObject>
  @optional
  
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSNotification.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSNotification.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSNotification.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSNotification.h	2019-05-23 22:13:01.000000000 -0700
-@@ -19,7 +19,7 @@
- @property (nullable, readonly, copy) NSDictionary *userInfo;
- 
- - (instancetype)initWithName:(NSNotificationName)name object:(nullable id)object userInfo:(nullable NSDictionary *)userInfo API_AVAILABLE(macos(10.6), ios(4.0), watchos(2.0), tvos(9.0)) NS_DESIGNATED_INITIALIZER;
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- @end
- 
-@@ -28,7 +28,7 @@
- + (instancetype)notificationWithName:(NSNotificationName)aName object:(nullable id)anObject;
- + (instancetype)notificationWithName:(NSNotificationName)aName object:(nullable id)anObject userInfo:(nullable NSDictionary *)aUserInfo;
- 
--- (instancetype)init /*NS_UNAVAILABLE*/;	/* do not invoke; not a valid initializer for this class */
-+- (instancetype)init /*API_UNAVAILABLE(macos, ios, watchos, tvos)*/;	/* do not invoke; not a valid initializer for this class */
- 
- @end
- 
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSNumberFormatter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSNumberFormatter.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSNumberFormatter.h	2019-06-05 16:45:52.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSNumberFormatter.h	2019-05-23 22:13:01.000000000 -0700
-@@ -11,7 +11,7 @@
- 
- typedef NS_ENUM(NSUInteger, NSNumberFormatterBehavior) {
-     NSNumberFormatterBehaviorDefault = 0,
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
-     NSNumberFormatterBehavior10_0 = 1000,
- #endif
-     NSNumberFormatterBehavior10_4 = 1040,
-@@ -147,7 +147,7 @@
- 
- @class NSDecimalNumberHandler;
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- @interface NSNumberFormatter (NSNumberFormatterCompatibility)
- 
- @property BOOL hasThousandSeparators;
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSObjCRuntime.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSObjCRuntime.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSObjCRuntime.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSObjCRuntime.h	2019-05-31 01:00:45.000000000 -0700
-@@ -5,7 +5,7 @@
- #include <TargetConditionals.h>
- #include <Availability.h>
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)) || (TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)
-+#if TARGET_OS_OSX || TARGET_OS_IPHONE
- #include <objc/NSObjCRuntime.h>
- #include <stdarg.h>
- #include <stdint.h>
-@@ -19,10 +19,8 @@
- #define FOUNDATION_EXTERN extern
- #endif
- 
--
--    #define FOUNDATION_EXPORT  FOUNDATION_EXTERN
--    #define FOUNDATION_IMPORT FOUNDATION_EXTERN
--
-+#define FOUNDATION_EXPORT FOUNDATION_EXTERN
-+#define FOUNDATION_IMPORT FOUNDATION_EXTERN
- 
- #if !defined(NS_INLINE)
-     #if defined(__GNUC__)
-@@ -43,13 +41,11 @@
- #endif
- 
- #if !defined(NS_REQUIRES_NIL_TERMINATION)
--
--        #if defined(__APPLE_CC__) && (__APPLE_CC__ >= 5549)
--            #define NS_REQUIRES_NIL_TERMINATION __attribute__((sentinel(0,1)))
--        #else
--            #define NS_REQUIRES_NIL_TERMINATION __attribute__((sentinel))
--        #endif
--
-+    #if defined(__APPLE_CC__) && (__APPLE_CC__ >= 5549)
-+        #define NS_REQUIRES_NIL_TERMINATION __attribute__((sentinel(0,1)))
-+    #else
-+        #define NS_REQUIRES_NIL_TERMINATION __attribute__((sentinel))
-+    #endif
- #endif
- 
- #if !defined(NS_BLOCKS_AVAILABLE)
-@@ -61,14 +57,28 @@
- #endif
- 
- // Marks APIs whose iOS versions are nonatomic, that is cannot be set/get from multiple threads safely without additional synchronization
--#if !defined(NS_NONATOMIC_IOSONLY)
--    #if TARGET_OS_IPHONE
--	#define NS_NONATOMIC_IOSONLY nonatomic
--    #else
--        #if __has_feature(objc_property_explicit_atomic)
--            #define NS_NONATOMIC_IOSONLY atomic
-+#if __clang_tapi__
-+    #if !defined(NS_NONATOMIC_IOSONLY)
-+        #if TARGET_OS_OSX || TARGET_OS_UIKITFORMAC
-+            #if __has_feature(objc_property_explicit_atomic)
-+                #define NS_NONATOMIC_IOSONLY atomic
-+            #else
-+                #define NS_NONATOMIC_IOSONLY
-+            #endif
-         #else
--            #define NS_NONATOMIC_IOSONLY
-+            #define NS_NONATOMIC_IOSONLY nonatomic
-+        #endif
-+    #endif
-+#else
-+    #if !defined(NS_NONATOMIC_IOSONLY)
-+        #if TARGET_OS_IPHONE
-+            #define NS_NONATOMIC_IOSONLY nonatomic
-+        #else
-+            #if __has_feature(objc_property_explicit_atomic)
-+                #define NS_NONATOMIC_IOSONLY atomic
-+            #else
-+                #define NS_NONATOMIC_IOSONLY
-+            #endif
-         #endif
-     #endif
- #endif
-@@ -80,7 +90,7 @@
- 
- // Marks APIs which format strings by taking a format string and optional varargs as arguments
- #if !defined(NS_FORMAT_FUNCTION)
--    #if (__GNUC__*10+__GNUC_MINOR__ >= 42) && (TARGET_OS_MAC || TARGET_OS_EMBEDDED)
-+    #if (__GNUC__*10+__GNUC_MINOR__ >= 42)
- 	#define NS_FORMAT_FUNCTION(F,A) __attribute__((format(__NSString__, F, A)))
-     #else
- 	#define NS_FORMAT_FUNCTION(F,A)
-@@ -229,8 +239,6 @@
- #define __unsafe_unretained
- #endif
- 
--
--
- #include <CoreFoundation/CFAvailability.h>
- 
- #define NS_AVAILABLE(_mac, _ios) CF_AVAILABLE(_mac, _ios)
-@@ -355,6 +363,8 @@
- #define NS_SWIFT_NOTHROW
- #endif
- 
-+#define NS_WARN_UNUSED_RESULT CF_WARN_UNUSED_RESULT
-+
- // There is no need to use this macro any longer, the last Foundation epoch 
- // was 8 and that is now assumed to be the final version. 
- #define FOUNDATION_SWIFT_SDK_EPOCH_AT_LEAST(__epoch__) (!defined(SWIFT_CLASS_EXTRA))
-@@ -479,8 +489,6 @@
- #define NSFoundationVersionNumber_iOS_9_x_Max 1299
- #endif
- 
--
--
- @class NSString, Protocol;
- 
- typedef NSString * NSExceptionName NS_EXTENSIBLE_STRING_ENUM;
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSObject.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSObject.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSObject.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSObject.h	2019-06-01 22:39:44.000000000 -0700
-@@ -28,8 +28,8 @@
- 
- @protocol NSCoding
- 
--- (void)encodeWithCoder:(NSCoder *)aCoder;
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder; // NS_DESIGNATED_INITIALIZER
-+- (void)encodeWithCoder:(NSCoder *)coder;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder; // NS_DESIGNATED_INITIALIZER
- 
- @end
- 
-@@ -50,12 +50,12 @@
- + (NSInteger)version;
- + (void)setVersion:(NSInteger)aVersion;
- @property (readonly) Class classForCoder;
--- (nullable id)replacementObjectForCoder:(NSCoder *)aCoder;
--- (nullable id)awakeAfterUsingCoder:(NSCoder *)aDecoder NS_REPLACES_RECEIVER;
-+- (nullable id)replacementObjectForCoder:(NSCoder *)coder;
-+- (nullable id)awakeAfterUsingCoder:(NSCoder *)coder NS_REPLACES_RECEIVER;
- 
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- @interface NSObject (NSDeprecatedMethods)
- 
- + (void)poseAsClass:(Class)aClass API_DEPRECATED("Posing no longer supported", macos(10.0,10.5), ios(2.0,2.0), watchos(2.0,2.0), tvos(9.0,9.0))
 @@ -117,8 +117,8 @@
      return X ? CFRetain((CFTypeRef)X) : NULL;
  }
@@ -2102,14 +1484,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSObject.h /Applications
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSOperation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSOperation.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSOperation.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSOperation.h	2019-05-31 00:59:45.000000000 -0700
-@@ -4,6 +4,7 @@
- 
- #import <Foundation/NSObject.h>
- #import <Foundation/NSException.h>
-+#import <Foundation/NSProgress.h>
- #import <sys/qos.h>
- #import <dispatch/dispatch.h>
- 
 @@ -18,8 +19,10 @@
  #define NSOperationQualityOfServiceBackground NSQualityOfServiceBackground
  
@@ -2389,20 +1763,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSOrderedCollectionDiffe
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSOrderedSet.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSOrderedSet.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSOrderedSet.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSOrderedSet.h	2019-06-01 13:42:23.000000000 -0700
-@@ -1,11 +1,12 @@
- /*	NSOrderedSet.h
--	Copyright (c) 2007-2018, Apple Inc. All rights reserved.
-+	Copyright (c) 2007-2019, Apple Inc. All rights reserved.
- */
- 
- #import <Foundation/NSObject.h>
- #import <Foundation/NSRange.h>
- #import <Foundation/NSEnumerator.h>
- #import <Foundation/NSArray.h>
-+#import <Foundation/NSOrderedCollectionDifference.h>
- 
- @class NSArray, NSIndexSet, NSSet<ObjectType>, NSString;
- 
 @@ -13,7 +14,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -2535,15 +1895,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPointerArray.h /Applic
  @interface NSPointerArray : NSObject <NSFastEnumeration, NSCopying, NSSecureCoding>
  // construction
  - (instancetype)initWithOptions:(NSPointerFunctionsOptions)options NS_DESIGNATED_INITIALIZER;
-@@ -56,7 +56,7 @@
- @interface NSPointerArray (NSPointerArrayConveniences)  
- 
- // construction
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- + (id) pointerArrayWithStrongObjects API_DEPRECATED("GC no longer supported", macos(10.5,10.8)) API_UNAVAILABLE(ios, watchos, tvos); // strong objects
- + (id) pointerArrayWithWeakObjects API_DEPRECATED("GC no longer supported", macos(10.5,10.8)) API_UNAVAILABLE(ios, watchos, tvos); // weak objects
- #endif
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPointerFunctions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPointerFunctions.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSPointerFunctions.h	2019-06-05 16:45:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPointerFunctions.h	2019-05-31 00:58:05.000000000 -0700
@@ -2556,35 +1907,9 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPointerFunctions.h /Ap
  @interface NSPointerFunctions : NSObject <NSCopying>
  // construction
  - (instancetype)initWithOptions:(NSPointerFunctionsOptions)options NS_DESIGNATED_INITIALIZER;
-@@ -123,6 +123,5 @@
-         }
-         return result;
- */
--
--#endif
-+#endif // defined __FOUNDATION_NSPOINTERFUNCTIONS__
- 
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPort.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPort.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSPort.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPort.h	2019-06-01 22:41:26.000000000 -0700
-@@ -56,7 +56,7 @@
- 	// receives this message.  If multiple DO transports are
- 	// being used in the same program, this requires some care.
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)) || (0)
-+#if TARGET_OS_OSX || TARGET_OS_UIKITFORMAC
- - (void)addConnection:(NSConnection *)conn toRunLoop:(NSRunLoop *)runLoop forMode:(NSRunLoopMode)mode NS_SWIFT_UNAVAILABLE("Use NSXPCConnection instead") API_DEPRECATED("Use NSXPCConnection instead", macosx(10.0, 10.13), ios(2.0,11.0), watchos(2.0,4.0), tvos(9.0,11.0));
- - (void)removeConnection:(NSConnection *)conn fromRunLoop:(NSRunLoop *)runLoop forMode:(NSRunLoopMode)mode NS_SWIFT_UNAVAILABLE("Use NSXPCConnection instead") API_DEPRECATED("Use NSXPCConnection instead", macosx(10.0, 10.13), ios(2.0,11.0), watchos(2.0,4.0), tvos(9.0,11.0));
- 	// The default implementation of these two methods is to
-@@ -76,7 +76,7 @@
- 	// more specific that it wants to try to send first
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)) || (TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)
-+#if TARGET_OS_OSX || TARGET_OS_IPHONE
- 
- NS_AUTOMATED_REFCOUNT_WEAK_UNAVAILABLE 
- @interface NSMachPort : NSPort {
 @@ -99,8 +99,8 @@
      NSMachPortDeallocateReceiveRight = (1UL << 1)
  } API_AVAILABLE(macos(10.5), ios(2.0), watchos(2.0), tvos(9.0));
@@ -2596,15 +1921,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPort.h /Applications/X
  
  @property (readonly) uint32_t machPort;
  
-@@ -134,7 +134,7 @@
- 
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)) || 0 || TARGET_IPHONE_SIMULATOR
-+#if TARGET_OS_OSX || TARGET_IPHONE_SIMULATOR
- 
- // A subclass of NSPort which can be used for remote
- // message sending on all platforms.
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPortCoder.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPortCoder.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSPortCoder.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPortCoder.h	2019-05-23 22:13:01.000000000 -0700
@@ -2626,15 +1942,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPortCoder.h /Applicati
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPortNameServer.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPortNameServer.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSPortNameServer.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPortNameServer.h	2019-05-23 22:13:03.000000000 -0700
-@@ -23,7 +23,7 @@
- 
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)) || (TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)
-+#if TARGET_OS_OSX || TARGET_OS_IPHONE
- 
- API_DEPRECATED("Use NSXPCConnection instead", macosx(10.0, 10.13), ios(2.0,11.0), watchos(2.0,4.0), tvos(9.0,11.0))
- NS_SWIFT_UNAVAILABLE("Use NSXPCConnection instead")
 @@ -45,7 +45,7 @@
  // you have to destroy the port (invalidate the NSMachPort
  // given to registerPort:name:).
@@ -2644,15 +1951,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPortNameServer.h /Appl
  
  @end
  
-@@ -71,7 +71,7 @@
- 
- @end
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)) || (0)
-+#if TARGET_OS_OSX
- 
- API_DEPRECATED("Use NSXPCConnection instead", macosx(10.0, 10.13), ios(2.0,11.0), watchos(2.0,4.0), tvos(9.0,11.0))
- NS_SWIFT_UNAVAILABLE("Use NSXPCConnection instead")
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSPredicate.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPredicate.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSPredicate.h	2019-06-05 16:45:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSPredicate.h	2019-05-23 22:13:01.000000000 -0700
@@ -2886,18 +2184,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSRelativeDateTimeFormat
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSRunLoop.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSRunLoop.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSRunLoop.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSRunLoop.h	2019-05-23 22:13:00.000000000 -0700
-@@ -46,7 +46,7 @@
- - (void)runUntilDate:(NSDate *)limitDate;
- - (BOOL)runMode:(NSRunLoopMode)mode beforeDate:(NSDate *)limitDate;
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- - (void)configureAsServer API_DEPRECATED("Not supported", macos(10.0,10.5), ios(2.0,2.0), watchos(2.0,2.0), tvos(9.0,9.0));
- #endif
- 
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSScanner.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSScanner.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSScanner.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSScanner.h	2019-06-01 22:39:45.000000000 -0700
@@ -3007,27 +2293,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSScriptWhoseTests.h /Ap
  - (nullable instancetype)initWithCoder:(NSCoder *)inCoder NS_DESIGNATED_INITIALIZER;
  - (instancetype)initWithObjectSpecifier:(nullable NSScriptObjectSpecifier *)obj1 comparisonOperator:(NSTestComparisonOperation)compOp testObject:(nullable id)obj2 NS_DESIGNATED_INITIALIZER;
  
-diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSSet.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSSet.h
---- /tmp/70810-24984/Foundation.framework/Headers/NSSet.h	2019-06-05 16:45:51.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSSet.h	2019-05-31 00:58:07.000000000 -0700
-@@ -18,7 +18,7 @@
- - (NSEnumerator<ObjectType> *)objectEnumerator;
- - (instancetype)init NS_DESIGNATED_INITIALIZER;
- - (instancetype)initWithObjects:(const ObjectType _Nonnull [_Nullable])objects count:(NSUInteger)cnt NS_DESIGNATED_INITIALIZER;
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- @end
- 
-@@ -70,7 +70,7 @@
- 
- - (void)addObject:(ObjectType)object;
- - (void)removeObject:(ObjectType)object;
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- - (instancetype)init NS_DESIGNATED_INITIALIZER;
- - (instancetype)initWithCapacity:(NSUInteger)numItems NS_DESIGNATED_INITIALIZER;
- 
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSStream.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSStream.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSStream.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSStream.h	2019-05-23 22:13:02.000000000 -0700
@@ -3046,15 +2311,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSStream.h /Applications
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSString.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSString.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSString.h	2019-06-01 13:39:50.000000000 -0700
-@@ -108,7 +108,7 @@
- /* The initializers available to subclasses. See further below for additional init methods.
- */
- - (instancetype)init NS_DESIGNATED_INITIALIZER;
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- @end
- 
 @@ -551,7 +551,7 @@
  @interface NSConstantString : NSSimpleCString
  @end
@@ -3108,15 +2364,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSTextCheckingResult.h /
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSURL.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSURL.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSURL.h	2019-06-05 16:45:50.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSURL.h	2019-06-01 13:44:14.000000000 -0700
-@@ -6,7 +6,7 @@
- #import <Foundation/NSString.h>
- #import <Foundation/NSCharacterSet.h>
- #import <Foundation/NSItemProvider.h>
--#if !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE)
-+#if TARGET_OS_OSX || TARGET_OS_UIKITFORMAC
- #import <Foundation/NSURLHandle.h>
- #endif
- 
 @@ -16,11 +16,7 @@
  
  NS_ASSUME_NONNULL_BEGIN
@@ -3252,15 +2499,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSURL.h /Applications/Xc
 +- (nullable instancetype) initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
  @end
  #endif
- 
-@@ -631,7 +627,7 @@
- /* deprecated interfaces
-  */
- 
--#if (TARGET_OS_MAC && !(TARGET_OS_EMBEDDED || TARGET_OS_IPHONE))
-+#if TARGET_OS_OSX
- /* NSURLClient and NSURLLoading are deprecated; use NSURLConnection instead.
-  */
  
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSURLCache.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSURLCache.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSURLCache.h	2019-06-05 16:45:51.000000000 -0700
@@ -3479,39 +2717,6 @@ diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSURLHandle.h /Applicati
 diff -ruN /tmp/70810-24984/Foundation.framework/Headers/NSURLRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSURLRequest.h
 --- /tmp/70810-24984/Foundation.framework/Headers/NSURLRequest.h	2019-06-05 16:45:51.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSURLRequest.h	2019-05-31 00:59:45.000000000 -0700
-@@ -70,7 +70,7 @@
-     @constant NSURLRequestReloadIgnoringLocalAndRemoteCacheData Specifies that
-     not only should the local cache data be ignored, but that proxies and
-     other intermediates should be instructed to disregard their caches
--    so far as the protocol allows.  Unimplemented.
-+    so far as the protocol allows.
- 
-     @constant NSURLRequestReloadIgnoringCacheData Older name for
-     NSURLRequestReloadIgnoringLocalCacheData.
-@@ -92,20 +92,20 @@
-     @constant NSURLRequestReloadRevalidatingCacheData Specifies that
-     the existing cache data may be used provided the origin source
-     confirms its validity, otherwise the URL is loaded from the
--    origin source.  Unimplemented.
-+    origin source.
- */
- typedef NS_ENUM(NSUInteger, NSURLRequestCachePolicy)
- {
-     NSURLRequestUseProtocolCachePolicy = 0,
- 
-     NSURLRequestReloadIgnoringLocalCacheData = 1,
--    NSURLRequestReloadIgnoringLocalAndRemoteCacheData = 4, // Unimplemented
-+    NSURLRequestReloadIgnoringLocalAndRemoteCacheData = 4,
-     NSURLRequestReloadIgnoringCacheData = NSURLRequestReloadIgnoringLocalCacheData,
- 
-     NSURLRequestReturnCacheDataElseLoad = 2,
-     NSURLRequestReturnCacheDataDontLoad = 3,
- 
--    NSURLRequestReloadRevalidatingCacheData = 5, // Unimplemented
-+    NSURLRequestReloadRevalidatingCacheData = 5,
- };
- 
- /*!
 @@ -132,16 +132,22 @@
  
   @constant NSURLNetworkServiceTypeResponsiveData Specifies that the request is for responsive (time sensitive) data.

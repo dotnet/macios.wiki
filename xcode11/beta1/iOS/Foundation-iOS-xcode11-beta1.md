@@ -1,5 +1,5 @@
 # Foundation.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6538
 
 ``` diff
 diff -ruN /tmp/68177-12107/Foundation.framework/Headers/Foundation.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.apinotes
