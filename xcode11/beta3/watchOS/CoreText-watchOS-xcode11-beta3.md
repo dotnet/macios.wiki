@@ -1,5 +1,5 @@
 # CoreText.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6562
 
 ``` diff
 diff -ruN /tmp/3537-13420/CoreText.framework/Headers/CTFont.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFont.h
