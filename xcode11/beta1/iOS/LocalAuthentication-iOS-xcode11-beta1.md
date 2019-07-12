@@ -1,5 +1,5 @@
 # LocalAuthentication.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6574
 
 ``` diff
 diff -ruN /tmp/68177-12107/LocalAuthentication.framework/Headers/LAContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LocalAuthentication.framework/Headers/LAContext.h
