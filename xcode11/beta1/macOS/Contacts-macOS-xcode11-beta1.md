@@ -1,5 +1,5 @@
 #Contacts.framework
-## Whitney
+https://github.com/xamarin/xamarin-macios/pull/6563/files
 
 ``` diff
 diff -ruN /tmp/70810-24984/Contacts.framework/Headers/CNChangeHistoryEvent.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNChangeHistoryEvent.h

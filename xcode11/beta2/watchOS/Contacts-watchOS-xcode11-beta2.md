@@ -1,5 +1,5 @@
 #Contacts.framework
-## Whitney
+https://github.com/xamarin/xamarin-macios/pull/6563/files
 
 ``` diff
 diff -ruN /tmp/69492-3935/Contacts.framework/Headers/CNContact.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNContact.h
