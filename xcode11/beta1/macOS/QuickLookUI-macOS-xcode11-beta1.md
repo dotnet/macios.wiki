@@ -1,5 +1,5 @@
 #QuickLookUI.framework
-## Whitney
+https://github.com/xamarin/xamarin-macios/pull/6588
 
 ``` diff
 diff -ruN /tmp/70810-24984/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Quartz.framework/Frameworks/QuickLookUI.framework/Headers/QLPreviewingController.h
