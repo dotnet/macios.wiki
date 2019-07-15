@@ -1,5 +1,5 @@
 #Contacts.framework
-https://github.com/xamarin/xamarin-macios/pull/6563/files
+https://github.com/xamarin/xamarin-macios/pull/6563/
 
 ``` diff
 diff -ruN /tmp/59035-583/Contacts.framework/Headers/CNContact.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNContact.h
