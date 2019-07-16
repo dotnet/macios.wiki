@@ -1,4 +1,5 @@
 #NotificationCenter.framework
+https://github.com/xamarin/xamarin-macios/pull/6579
 
 ``` diff
 diff -ruN /tmp/70810-24984/NotificationCenter.framework/Headers/NCWidgetListViewController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NotificationCenter.framework/Headers/NCWidgetListViewController.h
