@@ -1,4 +1,5 @@
-#CoreLocation.framework
+# CoreLocation.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/1499-6498/CoreLocation.framework/Headers/CLError.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h

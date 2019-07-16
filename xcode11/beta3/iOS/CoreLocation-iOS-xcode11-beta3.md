@@ -1,4 +1,5 @@
-#CoreLocation.framework
+# CoreLocation.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/92554-22398/CoreLocation.framework/Headers/CLError.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h
