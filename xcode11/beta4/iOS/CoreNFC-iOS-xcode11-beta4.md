@@ -1,19 +1,7 @@
-#CoreNFC.framework
+# CoreNFC.framework
+## Sebastien
 
 ``` diff
-diff -ruN /tmp/17156-27388/CoreNFC.framework/Headers/CoreNFC.apinotes /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes
---- /tmp/17156-27388/CoreNFC.framework/Headers/CoreNFC.apinotes	2019-06-24 23:13:11.000000000 -0400
-+++ /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes	2019-07-10 04:55:30.000000000 -0400
-@@ -152,6 +152,9 @@
-       - Selector: "wellKnowTypeTextPayloadWithString:locale:"
-         MethodKind: Class
-         SwiftName: "wellKnowTypeTextPayload(string:locale:)"
-+      - Selector: "wellKnownTypeTextPayloadWithString:locale:"
-+        MethodKind: Class
-+        SwiftName: "wellKnownTypeTextPayload(string:locale:)"
-   - Name: NFCTagReaderSession
-     Methods:
-       - Selector: "connectToTag:completionHandler:"
 diff -ruN /tmp/17156-27388/CoreNFC.framework/Headers/NFCISO7816Tag.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO7816Tag.h
 --- /tmp/17156-27388/CoreNFC.framework/Headers/NFCISO7816Tag.h	2019-07-17 15:20:30.000000000 -0400
 +++ /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCISO7816Tag.h	2019-07-12 11:19:39.000000000 -0400
