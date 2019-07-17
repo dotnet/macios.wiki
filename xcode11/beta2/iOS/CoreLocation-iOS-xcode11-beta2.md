@@ -1,18 +1,7 @@
 # CoreLocation.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6600
 
 ``` diff
-diff -ruN /tmp/59035-583/CoreLocation.framework/Headers/CLError.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h
---- /tmp/59035-583/CoreLocation.framework/Headers/CLError.h	2019-06-17 14:07:04.000000000 -0400
-+++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h	2019-06-14 04:57:38.000000000 -0400
-@@ -45,6 +45,6 @@
-  *    When an error with code kCLErrorRegionMonitoringResponseDelayed is received, this key may be populated
-  *    in the userInfo dictionary.  The value is a CLRegion that the location service can more effectively monitor.
-  */
--CL_EXTERN NSString *const kCLErrorUserInfoAlternateRegionKey API_AVAILABLE(macos(10.7), ios(5.0)) API_UNAVAILABLE(watchos, tvos);
-+CL_EXTERN NSString *const kCLErrorUserInfoAlternateRegionKey NS_AVAILABLE(10_7, 5_0) API_UNAVAILABLE(watchos, tvos);
- 
- NS_ASSUME_NONNULL_END
 diff -ruN /tmp/59035-583/CoreLocation.framework/Headers/CLLocationManager+CLVisitExtensions.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManager+CLVisitExtensions.h
 --- /tmp/59035-583/CoreLocation.framework/Headers/CLLocationManager+CLVisitExtensions.h	2019-06-17 14:07:04.000000000 -0400
 +++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocationManager+CLVisitExtensions.h	2019-06-14 04:57:38.000000000 -0400

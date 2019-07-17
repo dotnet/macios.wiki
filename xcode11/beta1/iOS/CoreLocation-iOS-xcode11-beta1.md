@@ -1,5 +1,5 @@
 # CoreLocation.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6600
 
 ``` diff
 diff -ruN /tmp/68177-12107/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLBeaconIdentityConstraint.h
@@ -953,55 +953,5 @@ diff -ruN /tmp/68177-12107/CoreLocation.framework/Headers/CLVisit.h /Application
  @interface CLVisit : NSObject <NSSecureCoding, NSCopying>
  
  /*
-diff -ruN /tmp/68177-12107/CoreLocation.framework/Headers/CoreLocation.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.apinotes
---- /tmp/68177-12107/CoreLocation.framework/Headers/CoreLocation.apinotes	2019-03-06 21:25:49.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.apinotes	2019-05-29 21:18:52.000000000 -0700
-@@ -5,6 +5,22 @@
-   Properties:
-   - Name: ISOcountryCode
-     SwiftName: isoCountryCode
-+- Name: CLBeaconIdentityConstraint
-+  Properties:
-+  - Name: major
-+    PropertyKind: Instance
-+    SwiftPrivate: true
-+  - Name: minor
-+    PropertyKind: Instance
-+    SwiftPrivate: true
-+- Name: CLLocationManager
-+  Methods:
-+  - Selector: "startRangingBeaconsSatisfyingConstraint:"
-+    MethodKind: Instance
-+    SwiftName: "startRangingBeacons(satisfying:)"
-+  - Selector: "stopRangingBeaconsSatisfyingConstraint:"
-+    MethodKind: Instance
-+    SwiftName: "stopRangingBeacons(satisfying:)"
- Protocols:
- - Name: CLLocationManagerDelegate
-   Methods:
-@@ -20,6 +36,12 @@
-   - Selector: 'locationManager:didChangeAuthorizationStatus:'
-     SwiftName: 'locationManager(_:didChangeAuthorization:)'
-     MethodKind: Instance
-+  - Selector: 'locationManager:didRangeBeacons:satisfyingConstraint:'
-+    SwiftName: 'locationManager(_:didRange:satisfying:)'
-+    MethodKind: Instance
-+  - Selector: 'locationManager:didFailRangingBeaconsForConstraint:error:'
-+    SwiftName: 'locationManager(_:didFailRangingFor:error:)'
-+    MethodKind: Instance
- Tags:
- - Name: CLError
-   NSErrorDomain: kCLErrorDomain
-diff -ruN /tmp/68177-12107/CoreLocation.framework/Headers/CoreLocation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.h
---- /tmp/68177-12107/CoreLocation.framework/Headers/CoreLocation.h	2019-06-05 16:45:05.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CoreLocation.h	2019-06-01 13:43:35.000000000 -0700
-@@ -20,6 +20,7 @@
- #import <CoreLocation/CLRegion.h>
- #import <CoreLocation/CLCircularRegion.h>
- #import <CoreLocation/CLBeaconRegion.h>
-+#import <CoreLocation/CLBeaconIdentityConstraint.h>
- #import <CoreLocation/CLHeading.h>
- #import <CoreLocation/CLLocation.h>
- #import <CoreLocation/CLLocationManager.h>
 
 ```
