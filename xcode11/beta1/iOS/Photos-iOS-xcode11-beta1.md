@@ -1,5 +1,6 @@
 #Photos.framework
-## TJ
+https://github.com/xamarin/xamarin-macios/pull/6521
+
 ``` diff
 diff -ruN /tmp/68177-12107/Photos.framework/Headers/PHAdjustmentData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHAdjustmentData.h
 --- /tmp/68177-12107/Photos.framework/Headers/PHAdjustmentData.h	2019-06-05 16:45:06.000000000 -0700

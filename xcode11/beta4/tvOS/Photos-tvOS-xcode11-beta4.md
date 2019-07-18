@@ -1,4 +1,5 @@
 #Photos.framework
+https://github.com/xamarin/xamarin-macios/pull/6521
 
 ``` diff
 diff -ruN /tmp/25765-3964/Photos.framework/Headers/PhotosTypes.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PhotosTypes.h

@@ -1,4 +1,5 @@
 #Photos.framework
+https://github.com/xamarin/xamarin-macios/pull/6521
 
 ``` diff
 diff -ruN /tmp/92554-22398/Photos.framework/Headers/PHImageManager.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Photos.framework/Headers/PHImageManager.h
