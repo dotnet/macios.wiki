@@ -3,31 +3,6 @@
 ## Chris
 
 ``` diff
-diff -ruN /tmp/95550-21666/AppKit.framework/Headers/AppKit.apinotes /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes
---- /tmp/95550-21666/AppKit.framework/Headers/AppKit.apinotes	2019-06-10 21:45:55.000000000 -0400
-+++ /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes	2019-06-27 22:41:35.000000000 -0400
-@@ -6706,6 +6706,10 @@
-   SwiftName: NSPasteboard.WritingOptions
- - Name: NSPathStyle
-   SwiftName: NSPathControl.Style
-+- Name: NSPickerTouchBarItemSelectionMode
-+  SwiftName: NSPickerTouchBarItem.SelectionMode
-+- Name: NSPickerTouchBarItemControlRepresentation
-+  SwiftName: NSPickerTouchBarItem.ControlRepresentation
- - Name: NSPointingDeviceType
-   SwiftName: NSEvent.PointingDeviceType
- - Name: NSPopUpArrowPosition
-@@ -6864,6 +6868,10 @@
-   SwiftName: NSTokenField.TokenStyle
- - Name: NSToolbarDisplayMode
-   SwiftName: NSToolbar.DisplayMode
-+- Name: NSToolbarItemGroupControlRepresentation
-+  SwiftName: NSToolbarItemGroup.ControlRepresentation
-+- Name: NSToolbarItemGroupSelectionMode
-+  SwiftName: NSToolbarItemGroup.SelectionMode
- - Name: NSToolbarSizeMode
-   SwiftName: NSToolbar.SizeMode
- - Name: NSTouchPhase
 diff -ruN /tmp/95550-21666/AppKit.framework/Headers/AppKit.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h
 --- /tmp/95550-21666/AppKit.framework/Headers/AppKit.h	2019-07-02 15:21:07.000000000 -0400
 +++ /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h	2019-06-27 23:16:31.000000000 -0400
