@@ -1,5 +1,5 @@
 # CoreNFC.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6609
 
 ``` diff
 diff -ruN /tmp/17156-27388/CoreNFC.framework/Headers/NFCNDEFPayload.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/NFCNDEFPayload.h
