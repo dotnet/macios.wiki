@@ -1726,28 +1726,6 @@ diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSToolbarItem.h /Application
 diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSToolbarItemGroup.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItemGroup.h
 --- /tmp/70810-24984/AppKit.framework/Headers/NSToolbarItemGroup.h	2019-06-05 16:45:37.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbarItemGroup.h	2019-05-29 21:44:43.000000000 -0700
-@@ -8,26 +8,69 @@
- #import <AppKit/NSToolbarItem.h>
- #import <Foundation/Foundation.h>
- 
-+#if TARGET_OS_IPHONE
-+@class UIImage;
-+#endif
- 
- /* NSToolbarItemGroup is a subclass of NSToolbarItem which can be used to create sets of NSToolbarItems that are always attached to one another and that are added, removed, or reordered as a single unit.  Properties that get set on the parent toolbar item, such as label or view, apply to the entire item.  Otherwise, the individual properties are displayed adjacent to one another.  */
- 
- NS_ASSUME_NONNULL_BEGIN
- 
--NS_CLASS_AVAILABLE(10_5, NA)
--@interface NSToolbarItemGroup : NSToolbarItem {
--    @private
--    id _groupItems APPKIT_IVAR;
--    struct {
--      unsigned dirtiedLayout:1;
--      unsigned reserved:31;
--    } _giFlags APPKIT_IVAR;
--    id _giReserved __unused APPKIT_IVAR;
--}
 +typedef NS_ENUM(NSInteger, NSToolbarItemGroupSelectionMode) {
 +    NSToolbarItemGroupSelectionModeSelectOne = 0, // Only one option in the control can be selected at a time.
 +    NSToolbarItemGroupSelectionModeSelectAny = 1, // One or more options in the control can be selected at a time.
@@ -1806,157 +1784,26 @@ diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSToolbarItemGroup.h /Applic
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTouch.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouch.h
---- /tmp/70810-24984/AppKit.framework/Headers/NSTouch.h	2019-06-05 16:45:37.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouch.h	2019-05-29 21:44:39.000000000 -0700
-@@ -12,6 +12,7 @@
- #import <AppKit/AppKitDefines.h>
- 
- NS_ASSUME_NONNULL_BEGIN
-+API_UNAVAILABLE_BEGIN(ios)
- 
- @class NSView;
- 
-@@ -24,43 +25,24 @@
- 
-     NSTouchPhaseTouching        = NSTouchPhaseBegan | NSTouchPhaseMoved | NSTouchPhaseStationary,
-     NSTouchPhaseAny             = NSUIntegerMax
--} NS_ENUM_AVAILABLE_MAC(10_7);
-+} API_AVAILABLE(macos(10.7));
- 
- typedef NS_ENUM(NSInteger, NSTouchType) {
-     NSTouchTypeDirect,      // A direct touch from a finger (on a screen)
-     NSTouchTypeIndirect,      // An indirect touch (not a screen)
--} NS_ENUM_AVAILABLE_MAC(10_12_2);
-+} API_AVAILABLE(macos(10.12.2));
- 
- typedef NS_OPTIONS(NSUInteger, NSTouchTypeMask) {
-     NSTouchTypeMaskDirect      = (1 <<  NSTouchTypeDirect),      // A direct touch from a finger (on a screen)
-     NSTouchTypeMaskIndirect    = (1 <<  NSTouchTypeIndirect),      // An indirect touch (not a screen)
--} NS_ENUM_AVAILABLE_MAC(10_12_2);
-+} API_AVAILABLE(macos(10.12.2));
- 
- NS_INLINE NSTouchTypeMask NSTouchTypeMaskFromType(NSTouchType type) { return (1 << type); }
- 
- /* Unlike the iPhone, NSTouch objects do not persist for the life of the touch.
- */
--NS_CLASS_AVAILABLE(10_6, NA)
--@interface NSTouch : NSObject <NSCopying> {
--@private
--    NSInteger _index APPKIT_IVAR;
--    id _identity APPKIT_IVAR;
--    NSTouchPhase _phase APPKIT_IVAR;
--    NSPoint _pos1 APPKIT_IVAR;
--    NSInteger _privateFlags APPKIT_IVAR;
--    NSView *_view APPKIT_IVAR;
--    id _reserved1 APPKIT_IVAR;
--    NSPoint _pos0 APPKIT_IVAR;
--    NSInteger _reserved4 APPKIT_IVAR;
--    id _device APPKIT_IVAR;
--    NSSize  _deviceSize APPKIT_IVAR;
--    NSInteger _contextId APPKIT_IVAR;
--    NSTimeInterval _timestamp APPKIT_IVAR;
--#if ! __LP64__
--    id _reserved8 APPKIT_IVAR;
--#endif
--}
--
-+API_AVAILABLE(macos(10.6))
-+@interface NSTouch : NSObject <NSCopying>
- /* Properties of this touch */
- /* Use the identity property to track changes to a particular touch during the touch's life. While touch identities may be re-used, they are unique during the life of the touch, even when multiple devices are present. Note: identity objects implement the NSCopying protocol so that they may be used as keys in an NSDictionary. Use isEqual: to compare two touch identities.
- */
-@@ -80,12 +62,13 @@
- 
- @interface NSTouch (NSTouchBar)
- /* A touch can only be one type at a time */
--@property(readonly) NSTouchType type NS_AVAILABLE_MAC(10_12_2);
-+@property(readonly) NSTouchType type API_AVAILABLE(macos(10.12.2));
- 
- /* These two methods are only valid for Direct touches. A nil view means the touch location in the root container of touch. */
--- (NSPoint)locationInView:(nullable NSView *)view NS_AVAILABLE_MAC(10_12_2);
--- (NSPoint)previousLocationInView:(nullable NSView *)view NS_AVAILABLE_MAC(10_12_2);
-+- (NSPoint)locationInView:(nullable NSView *)view API_AVAILABLE(macos(10.12.2));
-+- (NSPoint)previousLocationInView:(nullable NSView *)view API_AVAILABLE(macos(10.12.2));
- @end
- 
-+API_UNAVAILABLE_END
- NS_ASSUME_NONNULL_END
- 
+
+
 diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTouchBar.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBar.h
 --- /tmp/70810-24984/AppKit.framework/Headers/NSTouchBar.h	2019-06-05 16:45:35.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBar.h	2019-05-29 21:44:42.000000000 -0700
-@@ -5,43 +5,20 @@
-  All rights reserved.
- */
- 
--#import <AppKit/NSResponder.h>
--#import <AppKit/NSApplication.h>
- #import <AppKit/NSTouchBarItem.h>
-+#if !TARGET_OS_IPHONE
-+#import <AppKit/NSApplication.h>
-+#import <AppKit/NSResponder.h>
-+#endif
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_ASSUME_NONNULL_BEGIN;
- 
+
 -typedef NSString * NSTouchBarCustomizationIdentifier NS_SWIFT_BRIDGED_TYPEDEF;
 +typedef NSString * NSTouchBarCustomizationIdentifier NS_SWIFT_BRIDGED_TYPEDEF API_AVAILABLE(ios(13.0));
  
  @protocol NSTouchBarDelegate, NSTouchBarProvider;
  
 -NS_CLASS_AVAILABLE_MAC(10_12_2)
--@interface NSTouchBar : NSObject <NSCoding> {
--@private
--    id _configuration APPKIT_IVAR;
--
--    NSTouchBarItemIdentifier _principalItemIdentifier APPKIT_IVAR;
--    
--    NSSet<NSTouchBarItem *> *_templateItems APPKIT_IVAR;
--    
--    __weak id <NSTouchBarDelegate> _delegate APPKIT_IVAR;
--    
--    NSMutableDictionary *_itemCache APPKIT_IVAR;
--    
--    NSInteger _visibilityCount APPKIT_IVAR;
--    
--    unsigned _isBuildingItems:1 APPKIT_IVAR;
--    
--    unsigned _suppressesLessFocusedTouchBars:1 APPKIT_IVAR;
--    unsigned _suppressesMoreFocusedTouchBars:1 APPKIT_IVAR;
--    unsigned _suppressedByLessFocusedTouchBars:1 APPKIT_IVAR;
--    unsigned _suppressedByMoreFocusedTouchBars:1 APPKIT_IVAR;
--    
--    id _fbReserved APPKIT_IVAR;
--#if !__OBJC2__
--    void *_touchBarReserved[4] __unused APPKIT_IVAR;
--#endif /* !__OBJC2__ */
--}
 +API_AVAILABLE(macos(10.12.2)) API_AVAILABLE(ios(13.0))
 +@interface NSTouchBar : NSObject <NSCoding>
- 
- /* 
-     -init is a designated initializer.
-@@ -51,7 +28,7 @@
- /* 
-     -initWithCoder: is also a designated initializer.
- */
--- (nullable instancetype)initWithCoder:(NSCoder *)aDecoder NS_DESIGNATED_INITIALIZER;
-+- (nullable instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
- /* 
-     A string uniquely identifying this bar for customization purposes. All bars with this identifier will have their items coordinated automatically during customization or instantiation.
-@@ -139,8 +116,14 @@
- */
- @property (readonly, getter=isVisible) BOOL visible;
- 
+
 +/*
 + Convenience method for the NSApp's automaticCustomizeTouchBarMenuItemEnabled property.
 + */
 +@property (class, getter=isAutomaticCustomizeTouchBarMenuItemEnabled) BOOL automaticCustomizeTouchBarMenuItemEnabled API_AVAILABLE(macos(10.15)) API_AVAILABLE(ios(13.0));
 +
- @end
  
 +API_AVAILABLE(ios(13.0))
  @protocol NSTouchBarDelegate <NSObject>
@@ -1967,44 +1814,9 @@ diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTouchBar.h /Applications/X
      NSTouchBars can be nested by including the special NSTouchBarItemIdentifierOtherItemsProxy item identifier. This allows more broadly scoped NSTouchBars (closer to the app delegate) to also display the contents of more narrowly scoped NSTouchBars (closer to the first responder.) If an NSTouchBar omits the special NSTouchBarItemIdentifierOtherItemsProxy item identifier, it will be hidden if a more narrowly scoped NSTouchBar is provided.
  */
 +API_AVAILABLE(ios(13.0))
- @protocol NSTouchBarProvider <NSObject>
- @required
- /*
-     The basic method for providing an NSTouchBar. AppKit will key value observe this property, if for some reason you wish to replace a live NSTouchBar wholesale.
-     Note that many subclasses of NSResponder already implement this method and conform to this protocol.
- */
--@property (strong, readonly, nullable) NSTouchBar *touchBar NS_AVAILABLE_MAC(10_12_2);
-+@property (strong, readonly, nullable) NSTouchBar *touchBar API_AVAILABLE(macos(10.12.2));
- @end
- 
-+#if !TARGET_OS_IPHONE
- @interface NSResponder (NSTouchBarProvider) <NSTouchBarProvider>
- /*
-     The NSTouchBar object associated with this responder. If no NSTouchBar is explicitly set, NSResponder will send -makeTouchBar to itself to create the default NSTouchBar for this responder. This property is archived.
- */
--@property (strong, readwrite, nullable) NSTouchBar *touchBar NS_AVAILABLE_MAC(10_12_2);
-+@property (strong, readwrite, nullable) NSTouchBar *touchBar API_AVAILABLE(macos(10.12.2));
- 
- /*
-     Subclasses should over-ride this method to create and configure the default NSTouchBar for this responder.
- */
--- (nullable NSTouchBar *)makeTouchBar NS_AVAILABLE_MAC(10_12_2);
-+- (nullable NSTouchBar *)makeTouchBar API_AVAILABLE(macos(10.12.2));
- @end
- 
--
- @interface NSApplication (NSTouchBarCustomization)
- /// Whether or not a menu item to customize the NSTouchBar can be automatically added to the main menu. It will only actually be added when Touch Bar hardware or simulator is present. Defaults to NO. Setting this property to YES is the recommended way to add the customization menu item. But if non-standard placement of the menu item is needed, creating a menu item with an action of `toggleTouchBarCustomizationPalette:` can be used instead.
--@property (getter=isAutomaticCustomizeTouchBarMenuItemEnabled) BOOL automaticCustomizeTouchBarMenuItemEnabled NS_AVAILABLE_MAC(10_12_2);
-+@property (getter=isAutomaticCustomizeTouchBarMenuItemEnabled) BOOL automaticCustomizeTouchBarMenuItemEnabled API_AVAILABLE(macos(10.12.2));
- 
- /// Show or dismiss the customization palette for the currently displayed NSTouchBars. NSApplication validates this selector against whether the current NSTouchBars are customizable and, if configured on a menu item, will standardize and localize the title. If the current system does not have Touch Bar support, the menu item will be automatically hidden.
--- (IBAction)toggleTouchBarCustomizationPalette:(nullable id)sender NS_AVAILABLE_MAC(10_12_2);
-+- (IBAction)toggleTouchBarCustomizationPalette:(nullable id)sender API_AVAILABLE(macos(10.12.2));
- @end
-+#endif
- 
- NS_ASSUME_NONNULL_END
+
+
+
 diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTouchBarItem.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBarItem.h
 --- /tmp/70810-24984/AppKit.framework/Headers/NSTouchBarItem.h	2019-06-05 16:45:35.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTouchBarItem.h	2019-05-29 21:44:39.000000000 -0700
@@ -2015,36 +1827,10 @@ diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTouchBarItem.h /Applicatio
 -typedef NSString * NSTouchBarItemIdentifier NS_TYPED_EXTENSIBLE_ENUM;
 +typedef NSString * NSTouchBarItemIdentifier NS_TYPED_EXTENSIBLE_ENUM API_AVAILABLE(ios(13.0));
  
- @class NSTouchBar, NSViewController, NSView, NSImage, NSGestureRecognizer;
- @class NSString;
- 
- NS_ASSUME_NONNULL_BEGIN
-+API_UNAVAILABLE_BEGIN(ios)
- 
 -typedef float NSTouchBarItemPriority NS_TYPED_EXTENSIBLE_ENUM NS_AVAILABLE_MAC(10_12_2);
 +typedef float NSTouchBarItemPriority NS_TYPED_EXTENSIBLE_ENUM API_AVAILABLE(macos(10.12.2)) API_AVAILABLE(ios(13.0));
  
--static const NSTouchBarItemPriority NSTouchBarItemPriorityHigh NS_AVAILABLE_MAC(10_12_2) = 1000;
--static const NSTouchBarItemPriority NSTouchBarItemPriorityNormal NS_AVAILABLE_MAC(10_12_2) = 0;
--static const NSTouchBarItemPriority NSTouchBarItemPriorityLow NS_AVAILABLE_MAC(10_12_2) = -1000;
--
--
 -NS_CLASS_AVAILABLE_MAC(10_12_2)
--@interface NSTouchBarItem : NSObject <NSCoding> {
--@private
--    NSTouchBarItemIdentifier _identifier APPKIT_IVAR;
--    NSTouchBarItemPriority _visibilityPriority APPKIT_IVAR;
--    NSInteger _visibilityCount APPKIT_IVAR;
--
--#if !__OBJC2__
--    void *_touchBarItemReserved[5] __unused APPKIT_IVAR;
--#endif /* !__OBJC2__ */
--}
-+static const NSTouchBarItemPriority NSTouchBarItemPriorityHigh API_AVAILABLE(macos(10.12.2)) API_AVAILABLE(ios(13.0)) = 1000;
-+static const NSTouchBarItemPriority NSTouchBarItemPriorityNormal API_AVAILABLE(macos(10.12.2)) API_AVAILABLE(ios(13.0)) = 0;
-+static const NSTouchBarItemPriority NSTouchBarItemPriorityLow API_AVAILABLE(macos(10.12.2)) API_AVAILABLE(ios(13.0)) = -1000;
- 
-+
 +API_AVAILABLE(macos(10.12.2)) API_AVAILABLE(ios(13.0))
 +@interface NSTouchBarItem : NSObject <NSCoding>
  /*
@@ -2115,263 +1901,10 @@ diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTouchBarItem.h /Applicatio
  */
 -APPKIT_EXTERN NSTouchBarItemIdentifier const NSTouchBarItemIdentifierOtherItemsProxy NS_AVAILABLE_MAC(10_12_2);
 +APPKIT_EXTERN NSTouchBarItemIdentifier const NSTouchBarItemIdentifierOtherItemsProxy API_AVAILABLE(macos(10.12.2)) API_AVAILABLE(ios(13.0));
- 
-+API_UNAVAILABLE_END
- NS_ASSUME_NONNULL_END
-diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTrackingArea.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTrackingArea.h
---- /tmp/70810-24984/AppKit.framework/Headers/NSTrackingArea.h	2019-06-05 16:45:35.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTrackingArea.h	2019-05-29 21:44:43.000000000 -0700
-@@ -13,6 +13,7 @@
- 
- 
- NS_ASSUME_NONNULL_BEGIN
-+API_UNAVAILABLE_BEGIN(ios)
- 
- typedef NS_OPTIONS(NSUInteger, NSTrackingAreaOptions) {
-     /* Type of tracking area.  You must specify one or more type from this list in the NSTrackingAreaOptions argument of -initWithRect:options:owner:userInfo: */
-@@ -37,17 +38,8 @@
- }; 
- 
- 
--NS_CLASS_AVAILABLE(10_5, NA)
-+API_AVAILABLE(macos(10.5))
- @interface NSTrackingArea : NSObject <NSCopying, NSCoding>
--{
--@private
--    NSRect _rect APPKIT_IVAR;
--    __weak id _owner APPKIT_IVAR;
--    NSDictionary * _userInfo APPKIT_IVAR;
--    NSTrackingAreaOptions _options APPKIT_IVAR;
--    NSInteger _privateFlags APPKIT_IVAR;
--    id _reserved APPKIT_IVAR;
--}
- - (instancetype)initWithRect:(NSRect)rect options:(NSTrackingAreaOptions)options owner:(nullable id)owner userInfo:(nullable NSDictionary<id, id> *)userInfo;
- @property (readonly) NSRect rect;
- @property (readonly) NSTrackingAreaOptions options;
-@@ -55,4 +47,5 @@
- @property (nullable, readonly, copy) NSDictionary<id, id> *userInfo;
- @end
- 
-+API_UNAVAILABLE_END
- NS_ASSUME_NONNULL_END
-diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTreeController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeController.h
---- /tmp/70810-24984/AppKit.framework/Headers/NSTreeController.h	2019-06-05 16:45:37.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeController.h	2019-05-29 21:44:40.000000000 -0700
-@@ -10,38 +10,12 @@
- #import <Foundation/NSIndexPath.h>
- 
- NS_ASSUME_NONNULL_BEGIN
-+API_UNAVAILABLE_BEGIN(ios)
- 
- @class NSSortDescriptor, NSTreeNode;
- 
- 
--@interface NSTreeController : NSObjectController {
--    id _treeControllerReserved1 APPKIT_IVAR;
--    NSArray *_modelObservingKeyPaths APPKIT_IVAR;
--    id _treeStructureObservers APPKIT_IVAR;
--    id _arrangedObjects APPKIT_IVAR;
--    id _rootNode APPKIT_IVAR;
--    id _selectionIndexPaths APPKIT_IVAR;
--    struct __treeControllerFlags {
--        unsigned int _avoidsEmptySelection:1;
--        unsigned int _preservesSelection:1;
--        unsigned int _selectsInsertedObjects:1;
--        unsigned int _explicitlyCannotInsert:1;
--        unsigned int _explicitlyCannotInsertChild:1;
--        unsigned int _explicitlyCannotAddChild:1;
--        unsigned int _alwaysUsesMultipleValuesMarker:1;
--        unsigned int _observingThroughArrangedObjects:1;
--        unsigned int _mutatingNodes:1;
--        unsigned int _performingFetch:1;
--        unsigned int _skipSortingAfterFetch:1;
--	unsigned int _usesIdenticalComparisonOfModelObjects:1;
--        unsigned int _reservedTreeController:20;
--    } _treeControllerFlags APPKIT_IVAR;
--    NSArray *_selectedObjects APPKIT_IVAR;
--    NSString *_childrenKeyPath APPKIT_IVAR;
--    NSString *_countKeyPath APPKIT_IVAR;
--    NSString *_leafKeyPath APPKIT_IVAR;
--    NSArray *_sortDescriptors APPKIT_IVAR;
--}
-+@interface NSTreeController : NSObjectController
- 
- - (void)rearrangeObjects; // triggers rearranging the content objects for the user interface, including sorting (and filtering if provided by subclasses); subclasses can invoke this method if any parameter that affects the arranged objects changes
- 
-@@ -86,17 +60,18 @@
- - (BOOL)addSelectionIndexPaths:(NSArray<NSIndexPath *> *)indexPaths;
- - (BOOL)removeSelectionIndexPaths:(NSArray<NSIndexPath *> *)indexPaths;
- 
--@property (readonly, copy) NSArray<NSTreeNode *> *selectedNodes NS_AVAILABLE_MAC(10_5);
-+@property (readonly, copy) NSArray<NSTreeNode *> *selectedNodes API_AVAILABLE(macos(10.5));
- 
--- (void)moveNode:(NSTreeNode *)node toIndexPath:(NSIndexPath *)indexPath NS_AVAILABLE_MAC(10_5);
--- (void)moveNodes:(NSArray<NSTreeNode *> *)nodes toIndexPath:(NSIndexPath *)startingIndexPath NS_AVAILABLE_MAC(10_5);
-+- (void)moveNode:(NSTreeNode *)node toIndexPath:(NSIndexPath *)indexPath API_AVAILABLE(macos(10.5));
-+- (void)moveNodes:(NSArray<NSTreeNode *> *)nodes toIndexPath:(NSIndexPath *)startingIndexPath API_AVAILABLE(macos(10.5));
- 
--- (nullable NSString *)childrenKeyPathForNode:(NSTreeNode *)node NS_AVAILABLE_MAC(10_5);
--- (nullable NSString *)countKeyPathForNode:(NSTreeNode *)node NS_AVAILABLE_MAC(10_5);
--- (nullable NSString *)leafKeyPathForNode:(NSTreeNode *)node NS_AVAILABLE_MAC(10_5);
-+- (nullable NSString *)childrenKeyPathForNode:(NSTreeNode *)node API_AVAILABLE(macos(10.5));
-+- (nullable NSString *)countKeyPathForNode:(NSTreeNode *)node API_AVAILABLE(macos(10.5));
-+- (nullable NSString *)leafKeyPathForNode:(NSTreeNode *)node API_AVAILABLE(macos(10.5));
- 
- 
- @end
- 
-+API_UNAVAILABLE_END
- NS_ASSUME_NONNULL_END
- 
-diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTreeNode.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeNode.h
---- /tmp/70810-24984/AppKit.framework/Headers/NSTreeNode.h	2019-06-05 16:45:35.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTreeNode.h	2019-05-29 21:44:40.000000000 -0700
-@@ -10,22 +10,12 @@
- #import <AppKit/AppKitDefines.h>
- 
- NS_ASSUME_NONNULL_BEGIN
-+API_UNAVAILABLE_BEGIN(ios)
- 
- @class NSIndexPath, NSSortDescriptor, NSTreeController;
- 
--NS_CLASS_AVAILABLE(10_5, NA)
--@interface NSTreeNode : NSObject {
--    id _childNodesProxy APPKIT_IVAR;
--    id _representedObject APPKIT_IVAR;
--    void *_observationInfo APPKIT_IVAR;
--    id _reserved2 APPKIT_IVAR;
--    NSMutableArray *_childNodes APPKIT_IVAR;
--    __weak NSTreeNode *_parentNode APPKIT_IVAR;
--    struct __NSTreeNodeFlags {
--	unsigned int ignoreObserving:1;
--	unsigned int reserved:31;
--    } _NSTreeNodeFlags APPKIT_IVAR;
--}
-+API_AVAILABLE(macos(10.5))
-+@interface NSTreeNode : NSObject
- 
- + (instancetype)treeNodeWithRepresentedObject:(nullable id)modelObject;
- - (instancetype)initWithRepresentedObject:(nullable id)modelObject;
-@@ -46,5 +36,6 @@
- 
- @end
- 
-+API_UNAVAILABLE_END
- NS_ASSUME_NONNULL_END
- 
-diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSTypesetter.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTypesetter.h
---- /tmp/70810-24984/AppKit.framework/Headers/NSTypesetter.h	2019-06-05 16:45:35.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTypesetter.h	2019-05-29 21:44:40.000000000 -0700
-@@ -13,14 +13,9 @@
- #import <AppKit/NSParagraphStyle.h>
- 
- NS_ASSUME_NONNULL_BEGIN
-+#if !TARGET_OS_IPHONE
- 
--@interface NSTypesetter : NSObject {
--#if __LP64__
--    void *_reserved APPKIT_IVAR;
--#else /* __LP64__ */
--    unsigned _reserved[2] APPKIT_IVAR;
--#endif /* __LP64__ */
--}
-+@interface NSTypesetter : NSObject
- 
- /* Primitive typesetting methods */
- /* NSLayoutManager attributes */
-@@ -106,7 +101,7 @@
- 
- /* Layouts characters in characterRange for layoutManager. The method returns the actual character range that the receiving NSTypesetter processed. The layout process can be interrupted when the number of line fragments exceeds maxNumLines. Specify NSUIntegerMax for unlimited number of line fragments.
- */
--- (NSRange)layoutCharactersInRange:(NSRange)characterRange forLayoutManager:(NSLayoutManager *)layoutManager maximumNumberOfLineFragments:(NSUInteger)maxNumLines NS_AVAILABLE_MAC(10_5);
-+- (NSRange)layoutCharactersInRange:(NSRange)characterRange forLayoutManager:(NSLayoutManager *)layoutManager maximumNumberOfLineFragments:(NSUInteger)maxNumLines API_AVAILABLE(macos(10.5));
- 
- /* Returns the offset to be applied to the glyph in question when printing.
- */
-@@ -169,15 +164,15 @@
- 
- @interface NSTypesetter (NSTypesetter_Deprecated)
- - (NSTypesetterControlCharacterAction)actionForControlCharacterAtIndex:(NSUInteger)charIndex; // Deprecated. Use -layoutManager:shouldUseAction:forControlCharacterAtIndex: instead
--- (NSUInteger)getGlyphsInRange:(NSRange)glyphsRange glyphs:(null_unspecified NSGlyph *)glyphBuffer characterIndexes:(null_unspecified NSUInteger *)charIndexBuffer glyphInscriptions:(null_unspecified NSGlyphInscription *)inscribeBuffer elasticBits:(null_unspecified BOOL *)elasticBuffer bidiLevels:(null_unspecified unsigned char *)bidiLevelBuffer NS_DEPRECATED_MAC(10_3, 10_13);
-+- (NSUInteger)getGlyphsInRange:(NSRange)glyphsRange glyphs:(null_unspecified NSGlyph *)glyphBuffer characterIndexes:(null_unspecified NSUInteger *)charIndexBuffer glyphInscriptions:(null_unspecified NSGlyphInscription *)inscribeBuffer elasticBits:(null_unspecified BOOL *)elasticBuffer bidiLevels:(null_unspecified unsigned char *)bidiLevelBuffer API_DEPRECATED("", macos(10.3,10.13));
- 
--- (void)substituteGlyphsInRange:(NSRange)glyphRange withGlyphs:(null_unspecified NSGlyph *)glyphs  NS_DEPRECATED_MAC(10_3, 10_13);
--- (void)insertGlyph:(NSGlyph)glyph atGlyphIndex:(NSUInteger)glyphIndex characterIndex:(NSUInteger)characterIndex NS_DEPRECATED_MAC(10_3, 10_13);
--- (void)deleteGlyphsInRange:(NSRange)glyphRange NS_DEPRECATED_MAC(10_3, 10_13);
-+- (void)substituteGlyphsInRange:(NSRange)glyphRange withGlyphs:(null_unspecified NSGlyph *)glyphs  API_DEPRECATED("", macos(10.3,10.13));
-+- (void)insertGlyph:(NSGlyph)glyph atGlyphIndex:(NSUInteger)glyphIndex characterIndex:(NSUInteger)characterIndex API_DEPRECATED("", macos(10.3,10.13));
-+- (void)deleteGlyphsInRange:(NSRange)glyphRange API_DEPRECATED("", macos(10.3,10.13));
- @end
- 
-+
-+
-+#endif // !TARGET_OS_IPHONE
- NS_ASSUME_NONNULL_END
- 
--#if !__LP64__ && MAC_OS_X_VERSION_MIN_REQUIRED <= MAC_OS_X_VERSION_10_4
--#import <AppKit/NSSimpleHorizontalTypesetter.h>
--#endif /* MAC_OS_X_VERSION_MIN_REQUIRED <= MAC_OS_X_VERSION_10_4 */
-diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSUserActivity.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserActivity.h
---- /tmp/70810-24984/AppKit.framework/Headers/NSUserActivity.h	2019-06-05 16:45:37.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserActivity.h	2019-05-29 21:44:43.000000000 -0700
-@@ -10,20 +10,18 @@
- #import <AppKit/NSResponder.h>
- #import <AppKit/NSDocument.h>
- 
--
- #if __OBJC2__
- #define NS_USER_ACTIVITY_SUPPORTED 1
--#else
--#define NS_USER_ACTIVITY_SUPPORTED 0
- #endif
- 
- #if NS_USER_ACTIVITY_SUPPORTED
- 
- NS_ASSUME_NONNULL_BEGIN
-+API_UNAVAILABLE_BEGIN(ios)
- 
- @protocol NSUserActivityRestoring <NSObject>
- /* This method exists to be overridden and will be called from the main thread. It will be called on any objects passed to the restorationHandler given to application:continueUserActivity:restorationHandler: below. You should use the state in the userInfo to restore the object. On OS X, activities managed by NSDocument can be restored automatically, if NO is returned from application:continueActivity:restorationHandler: (or it is unimplemented). In this situation, the document will be opened via -[NSDocumentController openDocumentWithContentsOfURL:display:completionHandler:], and will have restoreUserActivityState: called on it. */
--- (void)restoreUserActivityState:(NSUserActivity *)userActivity NS_AVAILABLE_MAC(10_10);
-+- (void)restoreUserActivityState:(NSUserActivity *)userActivity API_AVAILABLE(macos(10.10));
- @end
- 
- @interface NSResponder (NSUserActivity) <NSUserActivityRestoring>
-@@ -39,10 +37,10 @@
-  
-  This property is KVO observable.
-  */
--@property (nullable, strong) NSUserActivity *userActivity NS_AVAILABLE_MAC(10_10);
-+@property (nullable, strong) NSUserActivity *userActivity API_AVAILABLE(macos(10.10));
- 
- /* This method exists to be overridden and will be called from the main thread. You should save any state representing the user's activity into the NSUserActivity's userInfo via its -addUserInfoEntriesFromDictionary method. When the state is out of date, you should mark the userActivity as needing to save via the needsSave property, and your override will be invoked again at an appropriate time. */
--- (void)updateUserActivityState:(NSUserActivity *)userActivity NS_AVAILABLE_MAC(10_10);
-+- (void)updateUserActivityState:(NSUserActivity *)userActivity API_AVAILABLE(macos(10.10));
- 
- @end
- 
-@@ -55,17 +53,18 @@
- 
-  If there is a CFBundleDocumentTypes entry for the document's type with a NSUbiquitousDocumentUserActivityType key, AppKit/UIKIt will automatically create an NSUserActivity with the given activityType when the document is ubiquitous. When it is non-ubiquitous, the userActivity will be nil. Note that userActivity is KVO observable, in case the userActivity is being shared with other objects that need to be kept in sync as the document moves into and out of iCloud.
-  */
--@property (nullable, strong) NSUserActivity *userActivity NS_AVAILABLE_MAC(10_10);
-+@property (nullable, strong) NSUserActivity *userActivity API_AVAILABLE(macos(10.10));
- 
- /* On OS X, The default implementation of this will put the fileURL into the userInfo with the NSUserActivityDocumentURLKey. NSDocument will automatically call needsSave on the userActivity when the fileURL changes. */
--- (void)updateUserActivityState:(NSUserActivity *)activity NS_AVAILABLE_MAC(10_10);
-+- (void)updateUserActivityState:(NSUserActivity *)activity API_AVAILABLE(macos(10.10));
- 
- @end
- 
- 
- /* When NSUbiquitousDocumentUserActivityType is present in a CFBundleDocumentTypes entry, AppKit will automatically create an NSUserActivity for documents in iCloud, using the given activityType. */
--APPKIT_EXTERN NSString * const NSUserActivityDocumentURLKey NS_AVAILABLE_MAC(10_10);
-+APPKIT_EXTERN NSString * const NSUserActivityDocumentURLKey API_AVAILABLE(macos(10.10));
- 
-+API_UNAVAILABLE_END
- NS_ASSUME_NONNULL_END
- 
- #endif
+
+
+
+
 diff -ruN /tmp/70810-24984/AppKit.framework/Headers/NSUserDefaultsController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserDefaultsController.h
 --- /tmp/70810-24984/AppKit.framework/Headers/NSUserDefaultsController.h	2019-06-05 16:45:36.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserDefaultsController.h	2019-05-29 21:44:39.000000000 -0700
