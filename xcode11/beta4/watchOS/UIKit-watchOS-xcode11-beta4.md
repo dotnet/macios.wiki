@@ -1,4 +1,5 @@
 #UIKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6618
 
 ``` diff
 diff -ruN /tmp/27796-23240/UIKit.framework/Headers/NSDataAsset.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSDataAsset.h
