@@ -23,7 +23,7 @@
 | **LocalAuthentication** | [final](LocalAuthentication-iOS-xcode103-final) **???** <br>  | - | - | [final](LocalAuthentication-macOS-xcode103-final) **???** <br>  |
 | **MapKit** | [final](MapKit-iOS-xcode103-final) **???** <br>  | [final](MapKit-tvOS-xcode103-final) **???** <br>  | [final](MapKit-watchOS-xcode103-final) **???** <br>  | [final](MapKit-macOS-xcode103-final) **???** <br>  |
 | **Metal** | - | - | - | [final](Metal-macOS-xcode103-final) **???** <br>  |
-| **MetalKit** | [final](MetalKit-iOS-xcode103-final) **???** <br>  | [final](MetalKit-tvOS-xcode103-final) **???** <br>  | - | [final](MetalKit-macOS-xcode103-final) **???** <br>  |
+| ~~MetalKit~~ | [~~final~~](MetalKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MetalKit-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MetalKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~MPSCore~~ | [~~final~~](MPSCore-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MPSCore-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MPSCore-macOS-xcode103-final) *nothing* <br>  |
 | ~~MPSNeuralNetwork~~ | [~~final~~](MPSNeuralNetwork-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MPSNeuralNetwork-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MPSNeuralNetwork-macOS-xcode103-final) *nothing* <br>  |
 | ~~MultipeerConnectivity~~ | [~~final~~](MultipeerConnectivity-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MultipeerConnectivity-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MultipeerConnectivity-macOS-xcode103-final) *nothing* <br>  |
