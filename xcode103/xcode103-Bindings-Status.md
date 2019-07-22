@@ -21,7 +21,7 @@
 | **GameplayKit** | [final](GameplayKit-iOS-xcode103-final) **???** <br>  | [final](GameplayKit-tvOS-xcode103-final) **???** <br>  | - | [final](GameplayKit-macOS-xcode103-final) **???** <br>  |
 | **GLKit** | [final](GLKit-iOS-xcode103-final) **???** <br>  | [final](GLKit-tvOS-xcode103-final) **???** <br>  | - | [final](GLKit-macOS-xcode103-final) **???** <br>  |
 | **LocalAuthentication** | [final](LocalAuthentication-iOS-xcode103-final) **???** <br>  | - | - | [final](LocalAuthentication-macOS-xcode103-final) **???** <br>  |
-| **MapKit** | [final](MapKit-iOS-xcode103-final) **???** <br>  | [final](MapKit-tvOS-xcode103-final) **???** <br>  | [final](MapKit-watchOS-xcode103-final) **???** <br>  | [final](MapKit-macOS-xcode103-final) **???** <br>  |
+| ~~MapKit~~ | [~~final~~](MapKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MapKit-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](MapKit-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](MapKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~Metal~~ | - | - | - | [~~final~~](Metal-macOS-xcode103-final) *nothing* <br>  |
 | ~~MetalKit~~ | [~~final~~](MetalKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MetalKit-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MetalKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~MPSCore~~ | [~~final~~](MPSCore-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MPSCore-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MPSCore-macOS-xcode103-final) *nothing* <br>  |
