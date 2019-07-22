@@ -35,9 +35,9 @@
 | **SpriteKit** | [final](SpriteKit-iOS-xcode103-final) **???** <br>  | [final](SpriteKit-tvOS-xcode103-final) **???** <br>  | [final](SpriteKit-watchOS-xcode103-final) **???** <br>  | [final](SpriteKit-macOS-xcode103-final) **???** <br>  |
 | **StoreKit** | [final](StoreKit-iOS-xcode103-final) **???** <br>  | [final](StoreKit-tvOS-xcode103-final) **???** <br>  | - | [final](StoreKit-macOS-xcode103-final) **???** <br>  |
 | **TVUIKit** | - | [final](TVUIKit-tvOS-xcode103-final) **???** <br>  | - | - |
-| **UIKit** | [final](UIKit-iOS-xcode103-final) **???** <br>  | [final](UIKit-tvOS-xcode103-final) **???** <br>  | [final](UIKit-watchOS-xcode103-final) **???** <br>  | - |
+| **UIKit** | [~~final~~](UIKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](UIKit-tvOS-xcode103-final) *nothing* <br>  | [final](UIKit-watchOS-xcode103-final) **???** <br>  | - |
 | **VideoToolbox** | [final](VideoToolbox-iOS-xcode103-final) **???** <br>  | [final](VideoToolbox-tvOS-xcode103-final) **???** <br>  | - | [final](VideoToolbox-macOS-xcode103-final) **???** <br>  |
-| **WatchKit** | [final](WatchKit-iOS-xcode103-final) **???** <br>  | - | [final](WatchKit-watchOS-xcode103-final) **???** <br>  | - |
+| ~~WatchKit~~ | [~~final~~](WatchKit-iOS-xcode103-final) *nothing* <br>  | - | [~~final~~](WatchKit-watchOS-xcode103-final) *nothing* <br>  | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
