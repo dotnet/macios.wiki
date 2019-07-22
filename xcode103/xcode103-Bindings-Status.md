@@ -34,7 +34,7 @@
 | **ReplayKit** | [final](ReplayKit-iOS-xcode103-final) **???** <br>  | [final](ReplayKit-tvOS-xcode103-final) **???** <br>  | - | - |
 | **SpriteKit** | [final](SpriteKit-iOS-xcode103-final) **???** <br>  | [final](SpriteKit-tvOS-xcode103-final) **???** <br>  | [final](SpriteKit-watchOS-xcode103-final) **???** <br>  | [final](SpriteKit-macOS-xcode103-final) **???** <br>  |
 | **StoreKit** | [final](StoreKit-iOS-xcode103-final) **???** <br>  | [final](StoreKit-tvOS-xcode103-final) **???** <br>  | - | [final](StoreKit-macOS-xcode103-final) **???** <br>  |
-| **TVUIKit** | - | [final](TVUIKit-tvOS-xcode103-final) **???** <br>  | - | - |
+| ~~TVUIKit~~ | - | [~~final~~](TVUIKit-tvOS-xcode103-final) *nothing* <br>  | - | - |
 | ~~UIKit~~ | [~~final~~](UIKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](UIKit-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](UIKit-watchOS-xcode103-final) *nothing* <br>  | - |
 | **VideoToolbox** | [final](VideoToolbox-iOS-xcode103-final) **???** <br>  | [final](VideoToolbox-tvOS-xcode103-final) **???** <br>  | - | [final](VideoToolbox-macOS-xcode103-final) **???** <br>  |
 | ~~WatchKit~~ | [~~final~~](WatchKit-iOS-xcode103-final) *nothing* <br>  | - | [~~final~~](WatchKit-watchOS-xcode103-final) *nothing* <br>  | - |
