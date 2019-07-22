@@ -1,0 +1,114 @@
+#GLKit.framework
+
+``` diff
+diff -ruN /tmp/28951-8561/GLKit.framework/Headers/GLKEffectPropertyFog.h /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyFog.h
+--- /tmp/28951-8561/GLKit.framework/Headers/GLKEffectPropertyFog.h	2019-07-22 14:17:04.000000000 -0500
++++ /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyFog.h	2019-06-24 00:01:29.000000000 -0500
+@@ -13,7 +13,7 @@
+     GLKFogModeExp=0,
+     GLKFogModeExp2,
+     GLKFogModeLinear
+-} API_AVAILABLE(macos(10.8), ios(5.0));
++} NS_ENUM_AVAILABLE(10_8, 5_0);
+ 
+ 
+ /*
+diff -ruN /tmp/28951-8561/GLKit.framework/Headers/GLKEffectPropertyLight.h /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyLight.h
+--- /tmp/28951-8561/GLKit.framework/Headers/GLKEffectPropertyLight.h	2019-07-22 14:17:04.000000000 -0500
++++ /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyLight.h	2019-06-24 00:01:29.000000000 -0500
+@@ -12,7 +12,7 @@
+ {
+     GLKLightingTypePerVertex,
+     GLKLightingTypePerPixel
+-} API_AVAILABLE(macos(10.8), ios(5.0));
++} NS_ENUM_AVAILABLE(10_8, 5_0);
+ 
+ /*
+  GLKEffectPropertyLight
+diff -ruN /tmp/28951-8561/GLKit.framework/Headers/GLKEffectPropertyTexture.h /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTexture.h
+--- /tmp/28951-8561/GLKit.framework/Headers/GLKEffectPropertyTexture.h	2019-07-22 14:17:04.000000000 -0500
++++ /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffectPropertyTexture.h	2019-06-24 00:01:29.000000000 -0500
+@@ -20,7 +20,7 @@
+     GLKTextureTarget2D = GL_TEXTURE_2D,
+     GLKTextureTargetCubeMap = GL_TEXTURE_CUBE_MAP,
+     GLKTextureTargetCt = 2
+-} API_AVAILABLE(macos(10.8), ios(5.0));
++} NS_ENUM_AVAILABLE(10_8, 5_0);
+ 
+ // Texture env mode
+ typedef NS_ENUM(GLint, GLKTextureEnvMode)
+@@ -28,7 +28,7 @@
+     GLKTextureEnvModeReplace,
+     GLKTextureEnvModeModulate,
+     GLKTextureEnvModeDecal
+-} API_AVAILABLE(macos(10.8), ios(5.0));
++} NS_ENUM_AVAILABLE(10_8, 5_0);
+ 
+ 
+ // GLKEffectPropertyTexture
+diff -ruN /tmp/28951-8561/GLKit.framework/Headers/GLKEffects.h /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffects.h
+--- /tmp/28951-8561/GLKit.framework/Headers/GLKEffects.h	2019-07-22 14:17:04.000000000 -0500
++++ /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKEffects.h	2019-06-24 00:01:29.000000000 -0500
+@@ -18,4 +18,4 @@
+     GLKVertexAttribColor,
+     GLKVertexAttribTexCoord0,
+     GLKVertexAttribTexCoord1
+-} API_AVAILABLE(macos(10.8), ios(5.0));
++} NS_ENUM_AVAILABLE(10_8, 5_0);
+diff -ruN /tmp/28951-8561/GLKit.framework/Headers/GLKTextureLoader.h /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKTextureLoader.h
+--- /tmp/28951-8561/GLKit.framework/Headers/GLKTextureLoader.h	2019-07-22 14:17:04.000000000 -0500
++++ /Applications/Xcode103.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GLKit.framework/Headers/GLKTextureLoader.h	2019-07-11 10:28:18.000000000 -0500
+@@ -47,7 +47,7 @@
+  For compressed formats, this option must be omitted, or false.
+  False by default.
+  */
+-GLK_EXTERN NSString *const GLKTextureLoaderApplyPremultiplication API_AVAILABLE(macos(10.8), ios(5.0)) OPENGL_DEPRECATED(10.8,10.14) OPENGLES_DEPRECATED(ios(5.0,12.0), tvos(9.0,12.0));
++GLK_EXTERN NSString *const GLKTextureLoaderApplyPremultiplication NS_AVAILABLE(10_8, 5_0) OPENGL_DEPRECATED(10.8,10.14) OPENGLES_DEPRECATED(ios(5.0,12.0), tvos(9.0,12.0));
+ 
+ /*
+  GLKTextureLoaderGenerateMipmaps - A boolean NSNumber
+@@ -55,13 +55,13 @@
+  Generates mipmap levels for all faces when used with cube maps.
+  Sets GL_TEXTURE_MIN_FILTER parameter to GL_LINEAR_MIPMAP_LINEAR when true.
+  False by default. */
+-GLK_EXTERN NSString *const GLKTextureLoaderGenerateMipmaps API_AVAILABLE(macos(10.8), ios(5.0)) OPENGL_DEPRECATED(10.8,10.14) OPENGLES_DEPRECATED(ios(5.0,12.0), tvos(9.0,12.0));
++GLK_EXTERN NSString *const GLKTextureLoaderGenerateMipmaps NS_AVAILABLE(10_8, 5_0) OPENGL_DEPRECATED(10.8,10.14) OPENGLES_DEPRECATED(ios(5.0,12.0), tvos(9.0,12.0));
+ 
+ /*
+  GLKTextureLoaderOriginBottomLeft - A boolean NSNumber.
+  Transform image data to match OpenGL's bottom left orientation specification.
+  False by default. */
+-GLK_EXTERN NSString *const GLKTextureLoaderOriginBottomLeft API_AVAILABLE(macos(10.8), ios(5.0)) OPENGL_DEPRECATED(10.8,10.14) OPENGLES_DEPRECATED(ios(5.0,12.0), tvos(9.0,12.0));
++GLK_EXTERN NSString *const GLKTextureLoaderOriginBottomLeft NS_AVAILABLE(10_8, 5_0) OPENGL_DEPRECATED(10.8,10.14) OPENGLES_DEPRECATED(ios(5.0,12.0), tvos(9.0,12.0));
+ 
+ /*
+  GLKTextureLoaderGrayscaleAsAlpha - A boolean NSNumber.
+@@ -121,7 +121,7 @@
+     GLKTextureLoaderErrorInvalidEAGLContext = 17,
+     GLKTextureLoaderErrorIncompatibleFormatSRGB = 18,
+     GLKTextureLoaderErrorUnsupportedTextureTarget = 19,
+-} API_AVAILABLE(macos(10.8), ios(5.0));
++} NS_ENUM_AVAILABLE(10_8, 5_0);
+ 
+ #pragma mark -
+ #pragma mark GLKTextureInfo
+@@ -135,7 +135,7 @@
+     GLKTextureInfoAlphaStateNone = 0,
+     GLKTextureInfoAlphaStateNonPremultiplied,
+     GLKTextureInfoAlphaStatePremultiplied
+-} API_AVAILABLE(macos(10.8), ios(5.0));
++} NS_ENUM_AVAILABLE(10_8, 5_0);
+ 
+ /*
+  Image origin of loaded texture
+@@ -145,7 +145,7 @@
+     GLKTextureInfoOriginUnknown = 0,
+     GLKTextureInfoOriginTopLeft,
+     GLKTextureInfoOriginBottomLeft
+-} API_AVAILABLE(macos(10.8), ios(5.0));
++} NS_ENUM_AVAILABLE(10_8, 5_0);
+ 
+ /*
+  Immutable Texture Object Data
+
+```
