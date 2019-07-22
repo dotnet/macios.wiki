@@ -1,4 +1,5 @@
 #Contacts.framework
+https://github.com/xamarin/xamarin-macios/pull/6563
 
 ``` diff
 diff -ruN /tmp/17156-27388/Contacts.framework/Headers/CNChangeHistoryFetchRequest.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNChangeHistoryFetchRequest.h
