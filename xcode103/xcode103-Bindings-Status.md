@@ -30,7 +30,7 @@
 | **OpenGL** | - | - | - | [final](OpenGL-macOS-xcode103-final) **???** <br>  |
 | **PassKit** | [final](PassKit-iOS-xcode103-final) **???** <br>  | - | - | - |
 | **Photos** | [final](Photos-iOS-xcode103-final) **???** <br>  | [final](Photos-tvOS-xcode103-final) **???** <br>  | - | [final](Photos-macOS-xcode103-final) **???** <br>  |
-| **QuartzCore** | - | - | - | [final](QuartzCore-macOS-xcode103-final) **???** <br>  |
+| ~~QuartzCore~~ | - | - | - | [~~final~~](QuartzCore-macOS-xcode103-final) *nothing* <br>  |
 | **ReplayKit** | [final](ReplayKit-iOS-xcode103-final) **???** <br>  | [final](ReplayKit-tvOS-xcode103-final) **???** <br>  | - | - |
 | ~~SpriteKit~~ | [~~final~~](SpriteKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](SpriteKit-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](SpriteKit-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](SpriteKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~StoreKit~~ | [~~final~~](StoreKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](StoreKit-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](StoreKit-macOS-xcode103-final) *nothing* <br>  |
