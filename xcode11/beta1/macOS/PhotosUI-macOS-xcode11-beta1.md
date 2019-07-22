@@ -1,4 +1,5 @@
 #PhotosUI.framework
+https://github.com/xamarin/xamarin-macios/pull/6624
 
 ``` diff
 diff -ruN /tmp/70810-24984/PhotosUI.framework/Headers/PHContentEditingController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/PhotosUI.framework/Headers/PHContentEditingController.h

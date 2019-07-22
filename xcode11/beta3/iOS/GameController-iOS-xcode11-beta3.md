@@ -1,5 +1,5 @@
 # GameController.framework
-## TJ
+https://github.com/xamarin/xamarin-macios/pull/6589
 
 ``` diff
 diff -ruN /tmp/92554-22398/GameController.framework/Headers/GCRay.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/GameController.framework/Headers/GCRay.h
