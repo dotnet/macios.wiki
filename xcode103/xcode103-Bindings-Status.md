@@ -15,8 +15,8 @@
 | **CoreVideo** | [final](CoreVideo-iOS-xcode103-final) **???** <br>  | [final](CoreVideo-tvOS-xcode103-final) **???** <br>  | - | [final](CoreVideo-macOS-xcode103-final) **???** <br>  |
 | **CoreWLAN** | - | - | - | [final](CoreWLAN-macOS-xcode103-final) **???** <br>  |
 | **EventKit** | [final](EventKit-iOS-xcode103-final) **???** <br>  | - | [final](EventKit-watchOS-xcode103-final) **???** <br>  | [final](EventKit-macOS-xcode103-final) **???** <br>  |
-| **Foundation** | [final](Foundation-iOS-xcode103-final) **???** <br>  | [final](Foundation-tvOS-xcode103-final) **???** <br>  | [final](Foundation-watchOS-xcode103-final) **???** <br>  | [final](Foundation-macOS-xcode103-final) **???** <br>  |
-| **GameController** | [final](GameController-iOS-xcode103-final) **???** <br>  | [final](GameController-tvOS-xcode103-final) **???** <br>  | - | [final](GameController-macOS-xcode103-final) **???** <br>  |
+| ~~Foundation~~ | [~~final~~](Foundation-iOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-macOS-xcode103-final) *nothing* <br>  |
+| ~~GameController~~ | [~~final~~](GameController-iOS-xcode103-final) *nothing* <br>  | [~~final~~](GameController-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](GameController-macOS-xcode103-final) *nothing* <br>  |
 | **GameKit** | [final](GameKit-iOS-xcode103-final) **???** <br>  | [final](GameKit-tvOS-xcode103-final) **???** <br>  | [final](GameKit-watchOS-xcode103-final) **???** <br>  | [final](GameKit-macOS-xcode103-final) **???** <br>  |
 | **GameplayKit** | [final](GameplayKit-iOS-xcode103-final) **???** <br>  | [final](GameplayKit-tvOS-xcode103-final) **???** <br>  | - | [final](GameplayKit-macOS-xcode103-final) **???** <br>  |
 | **GLKit** | [final](GLKit-iOS-xcode103-final) **???** <br>  | [final](GLKit-tvOS-xcode103-final) **???** <br>  | - | [final](GLKit-macOS-xcode103-final) **???** <br>  |
