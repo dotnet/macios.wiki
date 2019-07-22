@@ -25,7 +25,7 @@
 | **Metal** | - | - | - | [final](Metal-macOS-xcode103-final) **???** <br>  |
 | **MetalKit** | [final](MetalKit-iOS-xcode103-final) **???** <br>  | [final](MetalKit-tvOS-xcode103-final) **???** <br>  | - | [final](MetalKit-macOS-xcode103-final) **???** <br>  |
 | **MPSCore** | [final](MPSCore-iOS-xcode103-final) **???** <br>  | [final](MPSCore-tvOS-xcode103-final) **???** <br>  | - | [final](MPSCore-macOS-xcode103-final) **???** <br>  |
-| **MPSNeuralNetwork** | [final](MPSNeuralNetwork-iOS-xcode103-final) **???** <br>  | [final](MPSNeuralNetwork-tvOS-xcode103-final) **???** <br>  | - | [final](MPSNeuralNetwork-macOS-xcode103-final) **???** <br>  |
+| ~~MPSNeuralNetwork~~ | [~~final~~](MPSNeuralNetwork-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MPSNeuralNetwork-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MPSNeuralNetwork-macOS-xcode103-final) *nothing* <br>  |
 | ~~MultipeerConnectivity~~ | [~~final~~](MultipeerConnectivity-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MultipeerConnectivity-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MultipeerConnectivity-macOS-xcode103-final) *nothing* <br>  |
 | ~~OpenGL~~ | - | - | - | [~~final~~](OpenGL-macOS-xcode103-final) *nothing* <br>  |
 | **PassKit** | [final](PassKit-iOS-xcode103-final) **???** <br>  | - | - | - |
