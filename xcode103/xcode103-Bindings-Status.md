@@ -7,11 +7,11 @@
 | ~~AVFoundation~~ | [~~final~~](AVFoundation-iOS-xcode103-final) *nothing* <br>  | [~~final~~](AVFoundation-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](AVFoundation-macOS-xcode103-final) *nothing* <br>  |
 | ~~ClockKit~~ | - | - | [~~final~~](ClockKit-watchOS-xcode103-final) *nothing* <br>  | - |
 | ~~Contacts~~ | [~~final~~](Contacts-iOS-xcode103-final) *nothing* <br>  | - | [~~final~~](Contacts-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](Contacts-macOS-xcode103-final) *nothing* <br>  |
-| **CoreBluetooth** | [final](CoreBluetooth-iOS-xcode103-final) **???** <br>  | [final](CoreBluetooth-tvOS-xcode103-final) **???** <br>  | [final](CoreBluetooth-watchOS-xcode103-final) **???** <br>  | [final](CoreBluetooth-macOS-xcode103-final) **???** <br>  |
+| ~~CoreBluetooth~~ | [~~final~~](CoreBluetooth-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreBluetooth-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreBluetooth-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreBluetooth-macOS-xcode103-final) *nothing* <br>  |
 | **CoreGraphics** | [final](CoreGraphics-iOS-xcode103-final) **???** <br>  | [final](CoreGraphics-tvOS-xcode103-final) **???** <br>  | - | [final](CoreGraphics-macOS-xcode103-final) **???** <br>  |
-| **CoreImage** | [final](CoreImage-iOS-xcode103-final) **???** <br>  | [final](CoreImage-tvOS-xcode103-final) **???** <br>  | - | [final](CoreImage-macOS-xcode103-final) **???** <br>  |
-| **CoreLocation** | [final](CoreLocation-iOS-xcode103-final) **???** <br>  | [final](CoreLocation-tvOS-xcode103-final) **???** <br>  | [final](CoreLocation-watchOS-xcode103-final) **???** <br>  | [final](CoreLocation-macOS-xcode103-final) **???** <br>  |
-| **CoreSpotlight** | [final](CoreSpotlight-iOS-xcode103-final) **???** <br>  | [final](CoreSpotlight-tvOS-xcode103-final) **???** <br>  | - | [final](CoreSpotlight-macOS-xcode103-final) **???** <br>  |
+| ~~CoreImage~~ | [~~final~~](CoreImage-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreImage-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](CoreImage-macOS-xcode103-final) *nothing* <br>  |
+| ~~CoreLocation~~ | [~~final~~](CoreLocation-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-macOS-xcode103-final) *nothing* <br>  |
+| ~~CoreSpotlight~~ | [~~final~~](CoreSpotlight-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreSpotlight-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](CoreSpotlight-macOS-xcode103-final) *nothing* <br>  |
 | **CoreVideo** | [final](CoreVideo-iOS-xcode103-final) **???** <br>  | [final](CoreVideo-tvOS-xcode103-final) **???** <br>  | - | [final](CoreVideo-macOS-xcode103-final) **???** <br>  |
 | **CoreWLAN** | - | - | - | [final](CoreWLAN-macOS-xcode103-final) **???** <br>  |
 | **EventKit** | [final](EventKit-iOS-xcode103-final) **???** <br>  | - | [final](EventKit-watchOS-xcode103-final) **???** <br>  | [final](EventKit-macOS-xcode103-final) **???** <br>  |
