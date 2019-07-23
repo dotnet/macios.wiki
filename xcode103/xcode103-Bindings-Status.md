@@ -18,8 +18,8 @@
 | ~~Foundation~~ | [~~final~~](Foundation-iOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-macOS-xcode103-final) *nothing* <br>  |
 | ~~GameController~~ | [~~final~~](GameController-iOS-xcode103-final) *nothing* <br>  | [~~final~~](GameController-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](GameController-macOS-xcode103-final) *nothing* <br>  |
 | **GameKit** | [final](GameKit-iOS-xcode103-final) **???** <br>  | [final](GameKit-tvOS-xcode103-final) **???** <br>  | [final](GameKit-watchOS-xcode103-final) **???** <br>  | [final](GameKit-macOS-xcode103-final) **???** <br>  |
-| **GameplayKit** | [final](GameplayKit-iOS-xcode103-final) **???** <br>  | [final](GameplayKit-tvOS-xcode103-final) **???** <br>  | - | [final](GameplayKit-macOS-xcode103-final) **???** <br>  |
-| **GLKit** | [final](GLKit-iOS-xcode103-final) **???** <br>  | [final](GLKit-tvOS-xcode103-final) **???** <br>  | - | [final](GLKit-macOS-xcode103-final) **???** <br>  |
+| ~~GameplayKit~~ | [~~final~~](GameplayKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](GameplayKit-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](GameplayKit-macOS-xcode103-final) *nothing* <br>  |
+| ~~GLKit~~ | [~~final~~](GLKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](GLKit-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](GLKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~LocalAuthentication~~ | [~~final~~](LocalAuthentication-iOS-xcode103-final) *nothing* <br>  | - | - | [~~final~~](LocalAuthentication-macOS-xcode103-final) *nothing* <br>  |
 | ~~MapKit~~ | [~~final~~](MapKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MapKit-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](MapKit-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](MapKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~Metal~~ | - | - | - | [~~final~~](Metal-macOS-xcode103-final) *nothing* <br>  |
