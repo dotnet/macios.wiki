@@ -12,9 +12,9 @@
 | ~~CoreImage~~ | [~~final~~](CoreImage-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreImage-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](CoreImage-macOS-xcode103-final) *nothing* <br>  |
 | ~~CoreLocation~~ | [~~final~~](CoreLocation-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-macOS-xcode103-final) *nothing* <br>  |
 | ~~CoreSpotlight~~ | [~~final~~](CoreSpotlight-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreSpotlight-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](CoreSpotlight-macOS-xcode103-final) *nothing* <br>  |
-| **CoreVideo** | [final](CoreVideo-iOS-xcode103-final) **???** <br>  | [final](CoreVideo-tvOS-xcode103-final) **???** <br>  | - | [final](CoreVideo-macOS-xcode103-final) **???** <br>  |
+| ~~CoreVideo~~ | [~~final~~](CoreVideo-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreVideo-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](CoreVideo-macOS-xcode103-final) *nothing* <br>  |
 | **CoreWLAN** | - | - | - | [final](CoreWLAN-macOS-xcode103-final) **???** <br>  |
-| **EventKit** | [final](EventKit-iOS-xcode103-final) **???** <br>  | - | [final](EventKit-watchOS-xcode103-final) **???** <br>  | [final](EventKit-macOS-xcode103-final) **???** <br>  |
+| ~~EventKit~~ | [~~final~~](EventKit-iOS-xcode103-final) *nothing* <br>  | - | [~~final~~](EventKit-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](EventKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~Foundation~~ | [~~final~~](Foundation-iOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-macOS-xcode103-final) *nothing* <br>  |
 | ~~GameController~~ | [~~final~~](GameController-iOS-xcode103-final) *nothing* <br>  | [~~final~~](GameController-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](GameController-macOS-xcode103-final) *nothing* <br>  |
 | **GameKit** | [final](GameKit-iOS-xcode103-final) **???** <br>  | [final](GameKit-tvOS-xcode103-final) **???** <br>  | [final](GameKit-watchOS-xcode103-final) **???** <br>  | [final](GameKit-macOS-xcode103-final) **???** <br>  |
