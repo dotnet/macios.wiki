@@ -1,4 +1,5 @@
 #HealthKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6647
 
 ``` diff
 diff -ruN /tmp/3537-13420/HealthKit.framework/Headers/HKDefines.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKDefines.h

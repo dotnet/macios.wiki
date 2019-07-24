@@ -1,5 +1,5 @@
 #HealthKit.framework
-## Whitney
+https://github.com/xamarin/xamarin-macios/pull/6647
 
 ``` diff
 diff -ruN /tmp/68177-12107/HealthKit.framework/Headers/HKAnchoredObjectQuery.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKAnchoredObjectQuery.h
