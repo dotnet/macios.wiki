@@ -1,4 +1,5 @@
 #VideoToolbox.framework
+https://github.com/xamarin/xamarin-macios/pull/6645
 
 ``` diff
 diff -ruN /tmp/59035-583/VideoToolbox.framework/Headers/VTCompressionProperties.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTCompressionProperties.h
