@@ -1,4 +1,5 @@
 #IntentsUI.framework
+https://github.com/xamarin/xamarin-macios/pull/6625
 
 ``` diff
 diff -ruN /tmp/68177-12107/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/IntentsUI.framework/Headers/INUIAddVoiceShortcutButton.h
