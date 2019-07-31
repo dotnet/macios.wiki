@@ -3887,52 +3887,6 @@ diff -ruN /tmp/68177-12107/Network.framework/Headers/ws_options.h /Applications/
 @@ -0,0 +1,738 @@
 +
 +/*!
-+ * @typedef nw_ws_version_t
-+ * @abstract
-+ *		The WebSocket Protocol version.
-+ */
-+typedef enum {
-+	/*! @const nw_ws_version_invalid An invalid WebSocket version */
-+	nw_ws_version_invalid = 0,
-+	/*! @const nw_ws_version_13 WebSocket v13 as defined in RFC 6455 */
-+	nw_ws_version_13 = 1,
-+} nw_ws_version_t;
-+
-+# pragma mark - WebSocket Definition
-+
-+/*!
-+ * @function nw_protocol_copy_ws_definition
-+ *
-+ * @abstract
-+ *		Access the definition of the default system implementation of the
-+ *		WebSocket protocol. This protocol can be appended to a connection's
-+ *		protocol stack.
-+ *
-+ * @result
-+ *		Returns a retained protocol definition object.
-+ */
-+API_AVAILABLE(macos(10.15), ios(13.0), watchos(6.0), tvos(13.0))
-+NW_RETURNS_RETAINED nw_protocol_definition_t
-+nw_protocol_copy_ws_definition(void);
-+
-+# pragma mark - WebSocket Options
-+
-+/*!
-+ * @function nw_ws_create_options
-+ *
-+ * @abstract
-+ *		Create an instance of WebSocket protocol options. This object can be
-+ *		added to an nw_protocol_stack_t to be used in an nw_connection_t or
-+ *		an nw_listener_t.
-+ *
-+ * @result
-+ *		Returns a retained protocol options object.
-+ */
-+API_AVAILABLE(macos(10.15), ios(13.0), watchos(6.0), tvos(13.0))
-+NW_RETURNS_RETAINED nw_protocol_options_t
-+nw_ws_create_options(nw_ws_version_t version);
-+
-+/*!
 + * @function nw_ws_options_add_additional_header
 + *
 + * @abstract
