@@ -1,5 +1,5 @@
 #HealthKit.framework
-https://github.com/xamarin/xamarin-macios/pull/6647
+https://github.com/xamarin/xamarin-macios/pull/6692
 
 ``` diff
 diff -ruN /tmp/92554-22398/HealthKit.framework/Headers/HKDefines.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKDefines.h
