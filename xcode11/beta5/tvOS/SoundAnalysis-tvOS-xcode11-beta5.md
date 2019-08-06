@@ -1,4 +1,5 @@
 #SoundAnalysis.framework
+https://github.com/xamarin/xamarin-macios/pull/6705
 
 ``` diff
 diff -ruN /tmp/22092-5719/SoundAnalysis.framework/Headers/SNAnalyzer.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SoundAnalysis.framework/Headers/SNAnalyzer.h
