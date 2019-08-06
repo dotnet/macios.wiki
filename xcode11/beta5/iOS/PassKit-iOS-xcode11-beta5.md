@@ -1,4 +1,5 @@
 #PassKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6719
 
 ``` diff
 diff -ruN /tmp/13627-3954/PassKit.framework/Headers/PKPayment.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPayment.h
