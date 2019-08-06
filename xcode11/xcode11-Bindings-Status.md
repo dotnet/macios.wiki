@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~Accounts~~ | [~~b1~~](Accounts-iOS-xcode11-beta1) *nothing* <br>  | - | - | [~~b1~~](Accounts-macOS-xcode11-beta1) *nothing* <br>  |
-| **AddressBook** | [~~b1~~](AddressBook-iOS-xcode11-beta1) *nothing* <br>  | - | - | [b2](AddressBook-macOS-xcode11-beta2) **mandel** <br>  [b5](AddressBook-macOS-xcode11-beta5) **???** <br>  |
+| **AddressBook** | [~~b1~~](AddressBook-iOS-xcode11-beta1) *nothing* <br>  | - | - | [b2](AddressBook-macOS-xcode11-beta2) **mandel** <br>  [~~b5~~](AddressBook-macOS-xcode11-beta5) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode11-beta1) **Chris** <br>  [b2](AppKit-macOS-xcode11-beta2) **Chris** <br>  [b3](AppKit-macOS-xcode11-beta3) **Chris** <br>  [b4](AppKit-macOS-xcode11-beta4) **Chris** <br>  [b5](AppKit-macOS-xcode11-beta5) **???** <br>  |
 | ~~ApplicationServices~~ | - | - | - | [~~b1~~](ApplicationServices-macOS-xcode11-beta1) *nothing* <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode11-beta1) [PR6460](https://github.com/xamarin/xamarin-macios/pull/6460) <br>  [~~b2~~](ARKit-iOS-xcode11-beta2) *nothing* <br>  [~~b3~~](ARKit-iOS-xcode11-beta3) [PR6460](https://github.com/xamarin/xamarin-macios/pull/6460) <br>  [~~b4~~](ARKit-iOS-xcode11-beta4) [PR6608](https://github.com/xamarin/xamarin-macios/pull/6608) <br>  [~~b5~~](ARKit-iOS-xcode11-beta5) *nothing* <br>  | - | - | - |
