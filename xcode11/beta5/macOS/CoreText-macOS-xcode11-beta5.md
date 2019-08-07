@@ -1,5 +1,5 @@
 # CoreText.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6731
 
 ``` diff
 diff -ruN /tmp/16603-10181/CoreText.framework/Headers/CTFontManager.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h

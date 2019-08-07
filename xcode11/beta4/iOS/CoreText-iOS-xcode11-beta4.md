@@ -1,5 +1,5 @@
 # CoreText.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6731
 
 ``` diff
 diff -ruN /tmp/17156-27388/CoreText.framework/Headers/CTFont.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFont.h
