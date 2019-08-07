@@ -1,4 +1,5 @@
 #HomeKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6710
 
 ``` diff
 diff -ruN /tmp/24068-27779/HomeKit.framework/Headers/HMActionSet.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMActionSet.h

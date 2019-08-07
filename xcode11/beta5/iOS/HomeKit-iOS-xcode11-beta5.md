@@ -1,4 +1,5 @@
 #HomeKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6710
 
 ``` diff
 diff -ruN /tmp/13627-3954/HomeKit.framework/Headers/HMActionSet.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMActionSet.h
