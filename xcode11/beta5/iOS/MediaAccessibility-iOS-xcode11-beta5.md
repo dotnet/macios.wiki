@@ -1,4 +1,5 @@
-#MediaAccessibility.framework
+# MediaAccessibility.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/13627-3954/MediaAccessibility.framework/Headers/MACaptionAppearance.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/MediaAccessibility.framework/Headers/MACaptionAppearance.h
