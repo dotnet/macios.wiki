@@ -1,5 +1,5 @@
 # NaturalLanguage.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6741
 
 ``` diff
 diff -ruN /tmp/70810-24984/NaturalLanguage.framework/Headers/NLEmbedding.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NaturalLanguage.framework/Headers/NLEmbedding.h
