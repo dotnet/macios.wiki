@@ -1,8 +1,5 @@
 #AppKit.framework
 
-## Chris
-
-
 ``` diff
 +// Supported values for NSTextScalingDocumentAttribute, NSSourceTextScalingDocumentAttribute, NSTargetTextScalingDocumentOption, NSSourceTextScalingDocumentOption
 +typedef NS_ENUM(NSInteger, NSTextScalingType) {

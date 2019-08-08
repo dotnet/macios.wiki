@@ -1,7 +1,5 @@
 #AppKit.framework
 
-## Chris
-
 diff -ruN /tmp/95550-21666/AppKit.framework/Headers/NSItemProvider.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSItemProvider.h
 --- /tmp/95550-21666/AppKit.framework/Headers/NSItemProvider.h	2019-07-02 15:21:09.000000000 -0400
 +++ /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSItemProvider.h	2019-06-27 23:16:34.000000000 -0400

@@ -1,7 +1,5 @@
 #AppKit.framework
 
-## Chris
-
 ``` diff
 diff -ruN /tmp/20144-16294/AppKit.framework/Headers/NSButtonTouchBarItem.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSButtonTouchBarItem.h
 --- /tmp/20144-16294/AppKit.framework/Headers/NSButtonTouchBarItem.h	2019-07-17 15:21:54.000000000 -0400

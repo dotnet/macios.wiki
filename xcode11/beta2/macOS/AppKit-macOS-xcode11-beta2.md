@@ -1,7 +1,5 @@
 #AppKit.framework
 
-## Chris
-
 ``` diff
 +#pragma mark - Deprecated declarations
 +
