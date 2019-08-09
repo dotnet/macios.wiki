@@ -8,6 +8,7 @@ You already reached our wiki! So you might already know that Xamarin's SDK are o
 
 Those resources are exclusively available to help you contributing to the Xamarin.iOS/Mac SDKs.
 
+To start contributing, please follow our [How to Contribute](https://github.com/xamarin/xamarin-macios/wiki/How-to-Contribute) documentation.
 
 ### Release Notes
 
