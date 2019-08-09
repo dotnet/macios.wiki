@@ -1,4 +1,5 @@
-#ExternalAccessory.framework
+# ExternalAccessory.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/22092-5719/ExternalAccessory.framework/Headers/EAAccessory.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ExternalAccessory.framework/Headers/EAAccessory.h
