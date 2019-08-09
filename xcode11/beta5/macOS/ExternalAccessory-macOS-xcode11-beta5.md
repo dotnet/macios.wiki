@@ -1,4 +1,5 @@
-#ExternalAccessory.framework
+# ExternalAccessory.framework
+https://github.com/xamarin/xamarin-macios/pull/6746
 
 ``` diff
 diff -ruN /tmp/16603-10181/ExternalAccessory.framework/Headers/EAAccessory.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ExternalAccessory.framework/Headers/EAAccessory.h

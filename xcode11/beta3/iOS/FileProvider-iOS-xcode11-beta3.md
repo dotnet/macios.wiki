@@ -1,4 +1,5 @@
-#FileProvider.framework
+# FileProvider.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderDomain.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderDomain.h
@@ -123,33 +124,6 @@ diff -ruN /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderItem.h /
  
  typedef NS_OPTIONS(NSUInteger, NSFileProviderItemCapabilities) {
      /**
-@@ -361,15 +361,20 @@
-   - `NSFileProviderUserInteractions` *array*
-     - `ActivationRule ` *string*, the predicate.
-         @parameters predicates
--            - `destinationItem`: FPActionOperation destinationItem (only present for move/copy)
-+            - `destinationItem`: the destination item for an action (only present for Move/Import)
-             - `destinationItemHierarchy` : represents destinationItem and all its parent chain to allow for search
--                on first item in hierarchy that has a given value.
--            - `action` : FPActionOperation action (Reparent/Trash/Download...)
--            - `sourceItem` : current item that the predicate is evaluating (not present if no source items)
-+                on first item in hierarchy that has a given value. (only present for Move/ImportHere)
-+            - `action` : the action that is being performed
-+                 'Move'       : moving items within the same provider
-+                 'Export'     : moving items out of the provider
-+                 'ImportHere' : importing item(s) into a folder/root of the provider
-+                 'Trash'      : trashing item(s)
-+                 'Delete'     : deleting item(s)
-+            - `sourceItem` : current item that the predicate is evaluating (only present for Move/Export)
-             - `sourceItemHierarchy` : represents sourceItem and all its parent chain to allow for search
--                on first item in hierarchy that has a given value.
-+                on first item in hierarchy that has a given value. (only present for Move/Export)
-             - `sourceItemsCount` :
--                - In userInteraction, represents the count of sourceItems of FPOperation
-+                - In userInteraction, represents the count of sourceItems of an action operation
-                 - In subUserInteraction: represents the count of items that matched the previous predicate
-     - `Alert` *dictionary*
-         - `LocalizedTitle` *string*, title of the alert
 diff -ruN /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderManager.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderManager.h
 --- /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderManager.h	2019-07-02 15:15:54.000000000 -0400
 +++ /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderManager.h	2019-06-28 00:33:35.000000000 -0400

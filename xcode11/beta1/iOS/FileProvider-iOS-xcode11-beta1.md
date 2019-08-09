@@ -1,53 +1,10 @@
-#FileProvider.framework
+# FileProvider.framework
+## Sebastien
 
 ``` diff
-diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/FileProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/FileProvider.h
---- /tmp/68177-12107/FileProvider.framework/Headers/FileProvider.h	2019-06-05 16:45:00.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/FileProvider.h	2019-06-01 13:43:03.000000000 -0700
-@@ -5,6 +5,13 @@
- //  Copyright (c) 2014-2017 Apple Inc. All rights reserved.
- //
- 
-+/**
-+  @framework FileProvider
-+  @abstract A framework for providing files on demand.
-+  @discussion The FileProvider framework allows content providers
-+   and storage services to provide files to file browsers and applications.
-+ */
-+
- #import <FileProvider/NSFileProviderDomain.h>
- #import <FileProvider/NSFileProviderExtension.h>
- #import <FileProvider/NSFileProviderEnumerating.h>
-@@ -14,3 +21,6 @@
- #import <FileProvider/NSFileProviderActions.h>
- #import <FileProvider/NSFileProviderService.h>
- #import <FileProvider/NSFileProviderThumbnailing.h>
-+#import <FileProvider/NSFileProviderMaterializedSet.h>
-+#import <FileProvider/NSFileProviderRequest.h>
-+#import <FileProvider/NSFileProviderItemDecoration.h>
 diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderActions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderActions.h
 --- /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderActions.h	2019-06-05 16:45:00.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderActions.h	2019-06-01 13:40:33.000000000 -0700
-@@ -6,6 +6,7 @@
- //
- 
- #import <FileProvider/NSFileProviderDefines.h>
-+#import <FileProvider/NSFileProviderExtension.h>
- #import <Foundation/Foundation.h>
- 
- NS_ASSUME_NONNULL_BEGIN
-@@ -43,6 +44,11 @@
-  server then the file provider should send a delete for the temporary, local
-  identifier immediately followed by an add with the final identifier.
- 
-+ A reasonable way of organizing files in the file provider storage is:
-+     <file provider storage path>/<itemIdentifier>/<filename>.<extension>
-+ If the item identifier was to change, you should move the file on disk to
-+ update its path, under coordination with NSFileCoordinatorWritingForMoving.
-+
-  This is expected to work offline even if there might be a collision (another
-  item with the same filename and parentItemIdentifier) only detected when later
-  syncing up this change to the server.  In that case, it is suggested that a
 @@ -73,7 +79,7 @@
   */
  - (void)importDocumentAtURL:(NSURL *)fileURL

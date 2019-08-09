@@ -1,4 +1,5 @@
-#FileProviderUI.framework
+# FileProvider.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/70810-24984FileProviderUI.framework/Headers/FPUIActionExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h
@@ -127,38 +128,5 @@ diff -ruN /tmp/70810-24984FileProviderUI.framework/Headers/FPUIActionExtensionVi
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/70810-24984FileProviderUI.framework/Headers/FPUIBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIBase.h
---- /tmp/70810-24984FileProviderUI.framework/Headers/FPUIBase.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIBase.h	2019-05-18 19:20:47.000000000 -0700
-@@ -0,0 +1,12 @@
-+//
-+//  FPUIBase.h
-+//  FileProviderUI
-+//
-+//  Copyright © 2016 Apple Inc. All rights reserved.
-+//
-+
-+#import <os/availability.h>
-+#import <TargetConditionals.h>
-+
-+#define FPUI_EXPORT __attribute__((visibility("default")))
-+#define FPUI_AVAILABLE(...) FPUI_EXPORT API_AVAILABLE(__VA_ARGS__)
-diff -ruN /tmp/70810-24984FileProviderUI.framework/Headers/FileProviderUI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FileProviderUI.h
---- /tmp/70810-24984FileProviderUI.framework/Headers/FileProviderUI.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FileProviderUI.h	2019-05-18 19:20:47.000000000 -0700
-@@ -0,0 +1,13 @@
-+//
-+//  FileProviderUI.h
-+//  FileProviderUI
-+//
-+//  Copyright © 2016 Apple Inc. All rights reserved.
-+//
-+
-+#import <Foundation/Foundation.h>
-+
-+#import <FileProviderUI/FPUIBase.h>
-+#import <FileProviderUI/FPUIActionExtensionController.h>
-+#import <FileProviderUI/FPUIActionExtensionViewController.h>
-+#import <FileProviderUI/FPUIActionExtensionContext.h>
 
 ```

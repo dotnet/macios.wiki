@@ -1,4 +1,5 @@
-#FileProviderUI.framework
+# FileProvider.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionContext.h
@@ -91,33 +92,4 @@ diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIActionExtensionV
  
  @property (nonatomic, readonly, strong) FPUIActionExtensionContext *extensionContext;
  
-diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIBase.h
---- /tmp/68177-12107/FileProviderUI.framework/Headers/FPUIBase.h	2019-06-05 16:45:01.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIBase.h	2019-06-01 13:43:02.000000000 -0700
-@@ -1,11 +1,12 @@
- //
--//  DOCBase.h
-+//  FPUIBase.h
- //  FileProviderUI
- //
- //  Copyright © 2016 Apple Inc. All rights reserved.
- //
- 
- #import <os/availability.h>
-+#import <TargetConditionals.h>
- 
- #define FPUI_EXPORT __attribute__((visibility("default")))
--#define FPUI_AVAILABLE FPUI_EXPORT API_AVAILABLE(ios(11.0))
-+#define FPUI_AVAILABLE(...) FPUI_EXPORT API_AVAILABLE(__VA_ARGS__)
-diff -ruN /tmp/68177-12107/FileProviderUI.framework/Headers/FileProviderUI.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FileProviderUI.h
---- /tmp/68177-12107/FileProviderUI.framework/Headers/FileProviderUI.h	2019-06-05 16:45:01.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FileProviderUI.h	2019-06-01 13:43:02.000000000 -0700
-@@ -8,5 +8,6 @@
- #import <Foundation/Foundation.h>
- 
- #import <FileProviderUI/FPUIBase.h>
-+#import <FileProviderUI/FPUIActionExtensionController.h>
- #import <FileProviderUI/FPUIActionExtensionViewController.h>
- #import <FileProviderUI/FPUIActionExtensionContext.h>
-
 ```
