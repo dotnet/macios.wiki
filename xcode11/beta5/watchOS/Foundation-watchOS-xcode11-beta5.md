@@ -1,5 +1,5 @@
 # Foundation.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6754
 
 ``` diff
 diff -ruN /tmp/24068-27779/Foundation.framework/Headers/NSProcessInfo.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSProcessInfo.h

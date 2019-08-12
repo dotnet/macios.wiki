@@ -1,5 +1,5 @@
 # Foundation.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6754
 
 ``` diff
 diff -ruN /tmp/22092-5719/Foundation.framework/Headers/NSProcessInfo.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSProcessInfo.h
