@@ -1,26 +1,7 @@
-#SafariServices.framework
+# SafariServices.framework
+## Sebastien
 
 ``` diff
-diff -ruN /tmp/70810-24984/SafariServices.framework/Headers/SFFoundation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFFoundation.h
---- /tmp/70810-24984/SafariServices.framework/Headers/SFFoundation.h	2019-06-05 16:45:15.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFFoundation.h	2019-05-23 22:28:15.000000000 -0700
-@@ -18,6 +18,16 @@
- #define SF_ENUM_AVAILABLE_MAC_SAFARI(_safari) SF_ENUM_AVAILABLE_MAC_SAFARI_##_safari
- #define SF_DEPRECATED_MAC_SAFARI(_safariIntroduced, _safariDeprecated, ...) SF_DEPRECATED_MAC_SAFARI_##_safariIntroduced##_##_safariDeprecated(__VA_ARGS__)
- 
-+#if __MAC_OS_X_VERSION_MIN_REQUIRED >= 101500
-+#define SF_AVAILABLE_MAC_SAFARI_13_0 NS_AVAILABLE_MAC(10_15)
-+#define SF_CLASS_AVAILABLE_MAC_SAFARI_13_0 NS_CLASS_AVAILABLE_MAC(10_15)
-+#define SF_ENUM_AVAILABLE_MAC_SAFARI_13_0 NS_ENUM_AVAILABLE_MAC(10_15)
-+#else
-+#define SF_AVAILABLE_MAC_SAFARI_13_0 __attribute__((weak_import))
-+#define SF_CLASS_AVAILABLE_MAC_SAFARI_13_0 __attribute__((visibility("default"))) __attribute__((weak_import))
-+#define SF_ENUM_AVAILABLE_MAC_SAFARI_13_0
-+#endif
-+
- #if __MAC_OS_X_VERSION_MIN_REQUIRED >= 101404
- #define SF_AVAILABLE_MAC_SAFARI_12_1 NS_AVAILABLE_MAC(10_14_4)
- #define SF_CLASS_AVAILABLE_MAC_SAFARI_12_1 NS_CLASS_AVAILABLE_MAC(10_14_4)
 diff -ruN /tmp/70810-24984/SafariServices.framework/Headers/SFSafariExtensionHandling.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFSafariExtensionHandling.h
 --- /tmp/70810-24984/SafariServices.framework/Headers/SFSafariExtensionHandling.h	2019-06-05 16:45:15.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFSafariExtensionHandling.h	2019-05-23 22:28:16.000000000 -0700
@@ -85,16 +66,5 @@ diff -ruN /tmp/70810-24984/SafariServices.framework/Headers/SFSafariWindow.h /Ap
  
  + (instancetype)new NS_UNAVAILABLE;
  - (instancetype)init NS_UNAVAILABLE;
-diff -ruN /tmp/70810-24984/SafariServices.framework/Headers/SFSwiftOverlaySupport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFSwiftOverlaySupport.h
---- /tmp/70810-24984/SafariServices.framework/Headers/SFSwiftOverlaySupport.h	2019-06-05 16:45:15.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFSwiftOverlaySupport.h	2019-05-23 22:28:15.000000000 -0700
-@@ -22,6 +22,7 @@
-     SFSafariServicesVersion11_0,
-     SFSafariServicesVersion12_0,
-     SFSafariServicesVersion12_1,
-+    SFSafariServicesVersion13_0,
- };
- 
- extern void* _SFSafariServicesAvailable __attribute__((visibility("default"))) __attribute__((weak_import)) __attribute__((availability(swift, unavailable)));
 
 ```

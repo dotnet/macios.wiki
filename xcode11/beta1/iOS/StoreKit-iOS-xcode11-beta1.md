@@ -1,5 +1,5 @@
 # StoreKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6760
 
 ``` diff
 diff -ruN /tmp/68177-12107/StoreKit.framework/Headers/SKAdNetwork.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKAdNetwork.h

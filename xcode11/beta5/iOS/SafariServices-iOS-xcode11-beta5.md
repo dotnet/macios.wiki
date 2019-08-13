@@ -1,4 +1,5 @@
-#SafariServices.framework
+# SafariServices.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/13627-3954/SafariServices.framework/Headers/SFContentBlockerManager.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFContentBlockerManager.h
