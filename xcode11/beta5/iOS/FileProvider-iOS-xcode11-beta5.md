@@ -1,5 +1,5 @@
 # FileProvider.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6759
 
 ``` diff
 diff -ruN /tmp/13627-3954/FileProvider.framework/Headers/NSFileProviderDomain.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderDomain.h
