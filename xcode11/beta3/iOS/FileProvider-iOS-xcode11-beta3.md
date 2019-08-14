@@ -149,20 +149,6 @@ diff -ruN /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderManager.
      API_AVAILABLE(ios(13.0), macos(10.15)) API_UNAVAILABLE(watchos, tvos);
  
  /**
-diff -ruN /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderSearchQuery.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderSearchQuery.h
---- /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderSearchQuery.h	2019-07-02 15:15:54.000000000 -0400
-+++ /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderSearchQuery.h	2019-06-28 09:41:18.000000000 -0400
-@@ -17,8 +17,8 @@
- + (instancetype)new NS_UNAVAILABLE;
- 
- /**
-- Specify that all result items must have in their filename the provided string
-- or some variant thereof.
-+ Specify that all result items must contain the provided string or some variant
-+ thereof (diacritics- and casing-insensitive) in their filename.
-  */
- @property (nonatomic, copy, readonly, nullable) NSString *filename;
- 
 diff -ruN /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderService.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderService.h
 --- /tmp/92554-22398/FileProvider.framework/Headers/NSFileProviderService.h	2019-07-02 15:15:54.000000000 -0400
 +++ /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderService.h	2019-06-28 09:41:19.000000000 -0400

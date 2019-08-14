@@ -1,5 +1,5 @@
 # FileProvider.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6759
 
 ``` diff
 diff -ruN /tmp/92554-22398/FileProviderUI.framework/Headers/FPUIActionExtensionController.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProviderUI.framework/Headers/FPUIActionExtensionController.h

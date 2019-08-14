@@ -294,7 +294,7 @@ diff -ruN /tmp/62023-8627SafariServices.framework/Headers/SFSafariExtensionHandl
 +NS_ASSUME_NONNULL_END
 +
 +#endif // __OBJC2__
-diff -ruN /tmp/62023-8627SafariServices.framework/Headers/SFSafariExtensionHandling.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFSafariExtensionHandling.h
+diff -ruN /tmp/62023-8627SafariServices.framework/Headers/SFSafariExtensionHandling.h /Applications/Xcode11-belongseta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFSafariExtensionHandling.h
 --- /tmp/62023-8627SafariServices.framework/Headers/SFSafariExtensionHandling.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFSafariExtensionHandling.h	2019-06-10 21:40:00.000000000 -0400
 @@ -0,0 +1,62 @@

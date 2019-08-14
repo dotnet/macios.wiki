@@ -1,5 +1,5 @@
 # FileProvider.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6759
 
 ``` diff
 diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderActions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderActions.h
@@ -184,40 +184,6 @@ diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderEnumerat
  NSFileProviderPage const NSFileProviderInitialPageSortedByName;
  
  @protocol NSFileProviderEnumerationObserver <NSObject>
-@@ -87,7 +93,6 @@
-  nil.
-  */
- - (void)finishEnumeratingWithError:(NSError *)error;
--
- @end
- 
- 
-@@ -121,9 +126,9 @@
-  changes (not restricted to a specific page) since the given sync anchor.
- 
-  Until the enumeration update is invalidated, a call to -[NSFileProviderManager
-- signalEnumeratorForContainerItemIdentifier:completionHandler:] will trigger a call
-- to enumerateFromSyncAnchor with the latest known sync anchor, giving the file
-- provider (app or extension) a chance to notify about changes.
-+ signalEnumeratorForContainerItemIdentifier:completionHandler:] will trigger a
-+ call to enumerateFromSyncAnchor with the latest known sync anchor, giving the
-+ file provider (app or extension) a chance to notify about changes.
- 
-  The anchor data should contain whatever information is needed to resume
-  enumerating changes from the previous synchronization point.  A naive sync
-@@ -133,9 +138,9 @@
-  would only return the changes that happened after that date, which are
-  therefore changes that the client doesn't yet know about.
- 
-- If anchor is nil, then the system is enumerating from scratch: the system wants
-- to receives changes to reconstruct the list of items in this enumeration as if
-- starting from an empty list.
-+ NOTE that the change-based observation methods are marked optional for historical
-+ reasons, but are really required. System performance will be severely degraded if
-+ they are not implemented.
-  */
- - (void)enumerateChangesForObserver:(id<NSFileProviderChangeObserver>)observer
-                      fromSyncAnchor:(NSFileProviderSyncAnchor)syncAnchor NS_SWIFT_NAME(enumerateChanges(for:from:));
 @@ -155,12 +160,30 @@
     with moreComing:NO
  
@@ -882,35 +848,6 @@ diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderItem.h /
  /*
   The three properties below (lastUsedDate, tagData and favoriteRank) are
   indications that the item is part of the working set.
-@@ -171,6 +281,12 @@
- 
- /**
-  Set on a directory or a document if it should appear in the trash.
-+
-+ This flag should only be set on the top-level item: trashing a directory sets
-+ this flag on the directory itself, but not on its children.
-+
-+ Trashed items should remain in the working set; however, children of trashed
-+ directories should be removed from the working set.
-  */
- @property (nonatomic, readonly, getter=isTrashed) BOOL trashed;
- 
-@@ -182,9 +298,14 @@
- @property (nonatomic, readonly, getter=isUploading) BOOL uploading;
- 
- /**
-- Typical uploading errors include
-+ An error that occurred while uploading to your remote server.
-+
-+ \note Typical uploading errors include:
-  - NSFileProviderErrorInsufficientQuota
-  - NSFileProviderErrorServerUnreachable
-+
-+ \seealso NSFileProviderErrorInsufficientQuota
-+ \seealso NSFileProviderErrorServerUnreachable
-  */
- @property (nonatomic, readonly, copy, nullable) NSError *uploadingError;
- 
 @@ -192,13 +313,24 @@
  @property (nonatomic, readonly, getter=isDownloading) BOOL downloading;
  @property (nonatomic, readonly, copy, nullable) NSError *downloadingError;
@@ -1230,20 +1167,6 @@ diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderManager.
   and the UI will be refreshed, giving the user live updates on the presented
   enumeration.
  
-@@ -47,10 +59,11 @@
-  even if there is no live enumeration for this item.  The working set is cached
-  on the device and it's important to keep the cache in sync.
- 
-- In addition to using this method, your application/extension can register for pushes
-- using the PKPushTypeFileProvider push type. Pushes of the form
-+ In addition to using this method, your application/extension can register for
-+ pushes using the PKPushTypeFileProvider push type. Pushes of the form
-  {
-      container-identifier = "<identifier>"
-+     domain = "<domain identifier>"
-  }
-  with a topic of "<your application identifier>.pushkit.fileprovider" will be
-  translated into a call to signalEnumeratorForContainerItemIdentifier:completionHandler:.
 @@ -59,13 +72,34 @@
  
  /**
@@ -1281,16 +1204,6 @@ diff -ruN /tmp/68177-12107/FileProvider.framework/Headers/NSFileProviderManager.
   The purpose identifier of your file provider extension. A coordination using a
   file coordinator with this purpose identifier set will not trigger your file
   provider extension. You can use this to e.g. perform speculative work on behalf
-@@ -78,6 +112,9 @@
-  NSExtensionFileProviderDocumentGroup property on your extension. The document
-  storage URL is the folder "File Provider Storage" in the corresponding
-  container.
-+
-+ If the NSExtensionFileProviderDocumentGroup property is not set, calling this
-+ method will result in an error.
-  */
- @property(nonatomic, readonly) NSURL *documentStorageURL;
- 
 @@ -114,12 +151,12 @@
  /**
   Register a domain in which items can be stored.
