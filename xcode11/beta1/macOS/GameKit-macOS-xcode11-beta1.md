@@ -1,5 +1,5 @@
 # GameKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6773
 
 ``` diff
 diff -ruN /tmp/70810-24984/GameKit.framework/Headers/GKDialogController.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/GameKit.framework/Headers/GKDialogController.h

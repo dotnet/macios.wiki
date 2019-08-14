@@ -1,5 +1,5 @@
 # GameKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6773
 
 ``` diff
 diff -ruN /tmp/13627-3954/GameKit.framework/Headers/GKAchievement.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/GameKit.framework/Headers/GKAchievement.h
