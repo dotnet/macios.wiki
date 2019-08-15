@@ -1,4 +1,5 @@
-#iAd.framework
+# iAd.framework
+https://github.com/xamarin/xamarin-macios/pull/6780
 
 ``` diff
 diff -ruN /tmp/17156-27388/iAd.framework/Headers/ADActionViewControllerInterface.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/iAd.framework/Headers/ADActionViewControllerInterface.h
