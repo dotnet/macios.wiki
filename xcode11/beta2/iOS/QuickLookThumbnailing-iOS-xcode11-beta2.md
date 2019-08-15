@@ -1,4 +1,5 @@
-#QuickLookThumbnailing.framework
+# QuickLookThumbnailing.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/59035-583/QuickLookThumbnailing.framework/Headers/QLThumbnailErrors.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuickLookThumbnailing.framework/Headers/QLThumbnailErrors.h

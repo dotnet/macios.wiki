@@ -1,5 +1,5 @@
 # CoreWLAN.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6779
 
 ``` diff
 diff -ruN /tmp/70810-24984/CoreWLAN.framework/Headers/CoreWLANTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreWLAN.framework/Headers/CoreWLANTypes.h
