@@ -5,15 +5,6 @@
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEAppProxyProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEAppProxyProvider.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NEAppProxyProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEAppProxyProvider.h	2019-06-01 13:42:35.000000000 -0700
-@@ -12,6 +12,8 @@
- NS_ASSUME_NONNULL_BEGIN
- 
- @class NEAppProxyFlow;
-+@class NEAppProxyUDPFlow;
-+@class NWEndpoint;
- 
- /*!
-  * @file NEAppProxyProvider
 @@ -58,6 +60,19 @@
   */
  - (BOOL)handleNewFlow:(NEAppProxyFlow *)flow API_AVAILABLE(macos(10.11), ios(9.0)) API_UNAVAILABLE(watchos, tvos);
@@ -211,21 +202,6 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterControlPro
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterDataProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterDataProvider.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterDataProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterDataProvider.h	2019-06-01 13:42:33.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (c) 2015-2018 Apple Inc.
-+ * Copyright (c) 2015-2019 Apple Inc.
-  * All rights reserved.
-  */
- 
-@@ -16,6 +16,7 @@
- @class NEFilterFlow;
- @class NEFilterBrowserFlow;
- @class NEFilterSocketFlow;
-+@class NEFilterSettings;
- 
- NS_ASSUME_NONNULL_BEGIN
- 
 @@ -30,7 +31,7 @@
   * @interface NEFilterDataProvider
   * @discussion The NEFilterDataProvider class declares the programmatic interface for an object that evaluates network data flows based on a set of locally-available rules and makes decisions about whether to block or allow the flows.
@@ -368,15 +344,6 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterDataProvid
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterFlow.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterFlow.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterFlow.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterFlow.h	2019-06-01 13:42:34.000000000 -0700
-@@ -7,6 +7,8 @@
- #error "Please import the NetworkExtension module instead of this file directly."
- #endif
- 
-+#import <NetworkExtension/NENetworkRule.h>
-+
- NS_ASSUME_NONNULL_BEGIN
- 
- /*!
 @@ -29,13 +31,13 @@
   *
   * NEFilterFlow is part of NetworkExtension.framework
@@ -483,22 +450,6 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterFlow.h /Ap
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterManager.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterManager.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterManager.h	2019-05-18 18:35:16.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (c) 2013-2015, 2018 Apple Inc.
-+ * Copyright (c) 2013-2015, 2018, 2019 Apple Inc.
-  * All rights reserved.
-  */
- 
-@@ -27,7 +27,7 @@
- @class NEFilterProviderConfiguration;
- 
- /*!
-- * @typedef NEFilterError
-+ * @typedef NEFilterManagerError
-  * @abstract Filter error codes
-  */
- typedef NS_ENUM(NSInteger, NEFilterManagerError) {
 @@ -48,6 +48,17 @@
  NEFILTER_EXPORT NSString * const NEFilterConfigurationDidChangeNotification API_AVAILABLE(macos(10.11), ios(8.0)) API_UNAVAILABLE(watchos, tvos);
  
