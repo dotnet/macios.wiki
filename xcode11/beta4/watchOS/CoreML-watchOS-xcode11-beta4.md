@@ -1,4 +1,5 @@
 #CoreML.framework
+https://github.com/xamarin/xamarin-macios/pull/6784
 
 ``` diff
 diff -ruN /tmp/27796-23240/CoreML.framework/Headers/MLParameterKey.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLParameterKey.h

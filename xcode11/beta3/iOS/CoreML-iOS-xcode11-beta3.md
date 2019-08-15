@@ -1,4 +1,5 @@
 #CoreML.framework
+https://github.com/xamarin/xamarin-macios/pull/6784
 
 ``` diff
 diff -ruN /tmp/92554-22398/CoreML.framework/Headers/MLKey.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreML.framework/Headers/MLKey.h
