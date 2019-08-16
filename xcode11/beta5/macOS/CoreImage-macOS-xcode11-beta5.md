@@ -1,4 +1,5 @@
-#CoreImage.framework
+# CoreImage.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/16603-10181/CoreImage.framework/Headers/CIColor.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIColor.h

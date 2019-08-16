@@ -1,4 +1,5 @@
-#CoreImage.framework
+# CoreImage.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/25765-3964/CoreImage.framework/Headers/CIColor.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIColor.h
