@@ -1,5 +1,5 @@
 # QuickLookThumbnailing.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6789
 
 ``` diff
 diff -ruN /tmp/62023-8627/QuickLookThumbnailing.framework/Headers/QLThumbnailErrors.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/QuickLookThumbnailing.framework/Headers/QLThumbnailErrors.h

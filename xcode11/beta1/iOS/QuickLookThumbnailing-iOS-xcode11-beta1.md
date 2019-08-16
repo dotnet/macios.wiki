@@ -1,5 +1,5 @@
 # QuickLookThumbnailing.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6789
 
 ``` diff
 diff -ruN /tmp/68177-12107QuickLookThumbnailing.framework/Headers/QLThumbnailGenerationRequest.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuickLookThumbnailing.framework/Headers/QLThumbnailGenerationRequest.h
@@ -353,61 +353,5 @@ diff -ruN /tmp/68177-12107QuickLookThumbnailing.framework/Headers/QLThumbnailReq
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/68177-12107QuickLookThumbnailing.framework/Headers/QLThumbnailingBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuickLookThumbnailing.framework/Headers/QLThumbnailingBase.h
---- /tmp/68177-12107QuickLookThumbnailing.framework/Headers/QLThumbnailingBase.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuickLookThumbnailing.framework/Headers/QLThumbnailingBase.h	2019-06-01 13:42:35.000000000 -0700
-@@ -0,0 +1,32 @@
-+/*
-+ *  QLBase.h
-+ *  Quick Look
-+ *
-+ *  Copyright 2007 Apple Inc.
-+ *  All rights reserved.
-+ *
-+ */
-+
-+#if !defined(__QUICKLOOK_QLTHUMBNAILINGBASE__)
-+#define __QUICKLOOK_QLTHUMBNAILINGBASE__
-+
-+#ifdef __cplusplus
-+    #define QLT_EXTERN_C_BEGIN extern "C" {
-+    #define QLT_EXTERN_C_END }
-+#else
-+    #define QLT_EXTERN_C_BEGIN
-+    #define QLT_EXTERN_C_END
-+#endif
-+
-+#define QLT_EXPORT __attribute__((visibility("default")))
-+#define QLT_WEAK_EXPORT __attribute__((weak_import, visibility("default")))
-+#define QLT_PRIVATE_EXPORT __attribute__((visibility("hidden")))
-+#define QLT_INLINE static __inline__ __attribute__((always_inline))
-+#define QLT_NOINLINE __attribute__((noinline))
-+#define QLT_DEPRECATED __attribute__((deprecated))
-+#define QLT_FORMAT_ARG(F, A) __attribute__((format(CFString, F, A)))
-+
-+#define QLT_LIKELY(T) __builtin_expect(T, 1);
-+#define QLT_UNLIKELY(T) __builtin_expect(T, 0)
-+
-+#endif
-diff -ruN /tmp/68177-12107QuickLookThumbnailing.framework/Headers/QuickLookThumbnailing.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuickLookThumbnailing.framework/Headers/QuickLookThumbnailing.h
---- /tmp/68177-12107QuickLookThumbnailing.framework/Headers/QuickLookThumbnailing.h	1969-12-31 16:00:00.000000000 -0800
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuickLookThumbnailing.framework/Headers/QuickLookThumbnailing.h	2019-06-01 13:42:35.000000000 -0700
-@@ -0,0 +1,16 @@
-+//
-+//  QuickLookThumbnailing.h
-+//  Quick Look Thumbnailing
-+//
-+//  Copyright (c) 2018 Apple. All rights reserved.
-+//
-+
-+#import <TargetConditionals.h>
-+
-+#import <QuickLookThumbnailing/QLThumbnailRepresentation.h>
-+#import <QuickLookThumbnailing/QLThumbnailProvider.h>
-+#import <QuickLookThumbnailing/QLThumbnailReply.h>
-+#import <QuickLookThumbnailing/QLThumbnailRequest.h>
-+#import <QuickLookThumbnailing/QLThumbnailGenerationRequest.h>
-+#import <QuickLookThumbnailing/QLThumbnailGeneratorErrors.h>
-+#import <QuickLookThumbnailing/QLThumbnailGenerator.h>
 
 ```
