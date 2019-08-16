@@ -1,5 +1,5 @@
 # NetworkExtension.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6788
 
 ``` diff
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEAppProxyProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEAppProxyProvider.h
@@ -593,21 +593,6 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterPacketProv
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterProvider.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NEFilterProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEFilterProvider.h	2019-06-01 13:40:04.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (c) 2015-2018 Apple Inc.
-+ * Copyright (c) 2015-2019 Apple Inc.
-  * All rights reserved.
-  */
- 
-@@ -11,6 +11,7 @@
- #import <NetworkExtension/NEFilterFlow.h>
- 
- @class NEFilterProviderConfiguration;
-+@class NEFilterReport;
- 
- NS_ASSUME_NONNULL_BEGIN
- 
 @@ -49,7 +50,7 @@
   *
   * NEFilterProvider is part of NetworkExtension.framework
@@ -978,26 +963,6 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEFlowMetaData.h /
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h	2019-06-05 16:45:04.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEHotspotConfigurationManager.h	2019-06-01 13:40:04.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright © 2017-2018 Apple Inc.
-+ * Copyright © 2017-2019 Apple Inc.
-  * All rights reserved.
-  */
- 
-@@ -24,6 +24,12 @@
- 
- NS_ASSUME_NONNULL_BEGIN
- 
-+#if defined(__cplusplus)
-+#define NEHSCFG_EXPORT extern "C"
-+#else
-+#define NEHSCFG_EXPORT extern
-+#endif
-+
- /*!
-  * @typedef NEHotspotConfigurationEAPType
-  * @abstract EAP Type.
 @@ -260,6 +266,12 @@
  @property (copy) NSNumber * lifeTimeInDays API_AVAILABLE(ios(11.0)) API_UNAVAILABLE(macos, watchos, tvos);
  
@@ -1360,28 +1325,9 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETransparentProxy
 +@end
 +
 +NS_ASSUME_NONNULL_END
-diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h
---- /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h	2019-06-05 16:45:03.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelNetworkSettings.h	2019-06-01 13:42:34.000000000 -0700
-@@ -19,7 +19,7 @@
-  * @interface NETunnelNetworkSettings
-  * @discussion The NETunnelNetworkSettings class declares the programmatic interface for an object that contains network settings.
-  *
-- * NETunnelNetworkSettings is used by NETunnelProviders to communicate the desired network settings for tunnel to the framework. The framework takes care of applying the contained settings to the system.
-+ * NETunnelNetworkSettings is used by NETunnelProviders to communicate the desired network settings for the tunnel to the framework. The framework takes care of applying the contained settings to the system.
-  *
-  * Instances of this class are thread safe.
-  */
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProvider.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProvider.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProvider.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProvider.h	2019-06-01 13:42:34.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (c) 2015, 2018 Apple Inc.
-+ * Copyright (c) 2015, 2018, 2019 Apple Inc.
-  * All rights reserved.
-  */
- 
 @@ -50,6 +50,8 @@
  	NETunnelProviderRoutingMethodDestinationIP = 1,
  	/*! @const NETunnelProviderRoutingMethodSourceApplication Route network traffic to the tunnel based on source application */
@@ -1391,14 +1337,6 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProvider.h
  } API_AVAILABLE(macos(10.11), ios(9.0)) API_UNAVAILABLE(watchos, tvos);
  
  
-diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h
---- /tmp/68177-12107/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h	2019-06-05 16:45:03.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NETunnelProviderProtocol.h	2019-06-01 13:42:34.000000000 -0700
-@@ -42,4 +42,3 @@
- @end
- 
- NS_ASSUME_NONNULL_END
--
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocol.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocol.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocol.h	2019-06-01 13:42:34.000000000 -0700
@@ -1424,13 +1362,6 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocol.h /A
 diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h
 --- /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h	2019-06-05 16:45:03.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2.h	2019-05-18 18:35:16.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (c) 2014-2015, 2018 Apple Inc.
-+ * Copyright (c) 2014-2015, 2018-2019 Apple Inc.
-  * All rights reserved.
-  */
- 
 @@ -28,6 +28,8 @@
  	NEVPNIKEv2EncryptionAlgorithmAES128GCM API_AVAILABLE(macos(10.11), ios(8.3)) API_UNAVAILABLE(watchos, tvos) = 5,
  	/*! @const NEVPNIKEv2EncryptionAlgorithmAES256GCM Advanced Encryption Standard 256 bit (AES256GCM) */
@@ -1474,42 +1405,5 @@ diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NEVPNProtocolIKEv2
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /tmp/68177-12107/NetworkExtension.framework/Headers/NetworkExtension.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h
---- /tmp/68177-12107/NetworkExtension.framework/Headers/NetworkExtension.h	2019-06-05 16:45:03.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h	2019-06-01 13:42:34.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (c) 2014-2015, 2017-2018 Apple Inc.
-+ * Copyright (c) 2014-2015, 2017-2019 Apple Inc.
-  * All rights reserved.
-  */
- 
-@@ -23,13 +23,17 @@
- #import <NetworkExtension/NEFilterDataProvider.h>
- #import <NetworkExtension/NEFilterFlow.h>
- #import <NetworkExtension/NEFilterManager.h>
-+#import <NetworkExtension/NEFilterPacketProvider.h>
- #import <NetworkExtension/NEFilterProvider.h>
- #import <NetworkExtension/NEFilterProviderConfiguration.h>
-+#import <NetworkExtension/NEFilterRule.h>
-+#import <NetworkExtension/NEFilterSettings.h>
- #import <NetworkExtension/NEFlowMetaData.h>
- #import <NetworkExtension/NEHotspotHelper.h>
- #import <NetworkExtension/NEHotspotConfigurationManager.h>
- #import <NetworkExtension/NEIPv4Settings.h>
- #import <NetworkExtension/NEIPv6Settings.h>
-+#import <NetworkExtension/NENetworkRule.h>
- #import <NetworkExtension/NEOnDemandRule.h>
- #import <NetworkExtension/NEPacket.h>
- #import <NetworkExtension/NEPacketTunnelFlow.h>
-@@ -37,6 +41,8 @@
- #import <NetworkExtension/NEPacketTunnelProvider.h>
- #import <NetworkExtension/NEProvider.h>
- #import <NetworkExtension/NEProxySettings.h>
-+#import <NetworkExtension/NETransparentProxyManager.h>
-+#import <NetworkExtension/NETransparentProxyNetworkSettings.h>
- #import <NetworkExtension/NETunnelProvider.h>
- #import <NetworkExtension/NETunnelProviderManager.h>
- #import <NetworkExtension/NETunnelProviderSession.h>
 
 ```
