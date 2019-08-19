@@ -1,4 +1,5 @@
-#AuthenticationServices.framework
+# AuthenticationServices.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/2602-1793/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASAuthorizationAppleIDButton.h
