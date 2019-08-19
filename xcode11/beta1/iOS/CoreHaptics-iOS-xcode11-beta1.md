@@ -1,5 +1,5 @@
 #CoreHaptics.framework
-## Alex
+## Manuel
 
 ``` diff
 diff -ruN /tmp/68177-12107CoreHaptics.framework/Headers/CHHapticDeviceCapability.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticDeviceCapability.h
