@@ -1,5 +1,5 @@
 # ReplayKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6803
 
 ``` diff
 diff -ruN /tmp/343-10916/ReplayKit.framework/Headers/RPError.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPError.h
