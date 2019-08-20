@@ -1,5 +1,5 @@
 #VideoSubscriberAccount.framework
-##Vincent
+https://github.com/xamarin/xamarin-macios/pull/6800
 
 ``` diff
 diff -ruN /tmp/343-10916/VideoSubscriberAccount.framework/Headers/VSAccountManager.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoSubscriberAccount.framework/Headers/VSAccountManager.h
