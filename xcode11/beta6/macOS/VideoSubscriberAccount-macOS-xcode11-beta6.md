@@ -1,4 +1,5 @@
 #VideoSubscriberAccount.framework
+##Vincent
 
 ``` diff
 diff -ruN /tmp/94691-22895/VideoSubscriberAccount.framework/Headers/VSAccountManager.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/VideoSubscriberAccount.framework/Headers/VSAccountManager.h
