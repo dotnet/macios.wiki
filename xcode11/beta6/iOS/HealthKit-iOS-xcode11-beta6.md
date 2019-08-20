@@ -1,5 +1,5 @@
 # HealthKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6798
 
 ``` diff
 diff -ruN /tmp/91619-30413/HealthKit.framework/Headers/HKTypeIdentifiers.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/HealthKit.framework/Headers/HKTypeIdentifiers.h
