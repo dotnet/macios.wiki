@@ -1,4 +1,5 @@
 #CoreVideo.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/70810-24984/CoreVideo.framework/Headers/CVBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework/Headers/CVBase.h
