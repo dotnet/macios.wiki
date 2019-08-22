@@ -1,4 +1,5 @@
 #UIKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6807
 
 ``` diff
 diff -ruN /tmp/343-10916/UIKit.framework/Headers/NSToolbar+UIKitAdditions.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/NSToolbar+UIKitAdditions.h

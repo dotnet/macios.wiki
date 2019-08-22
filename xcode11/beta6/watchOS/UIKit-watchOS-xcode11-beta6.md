@@ -1,4 +1,5 @@
 #UIKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6807
 
 ``` diff
 diff -ruN /tmp/2602-1793/UIKit.framework/Headers/UIKitCore.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitCore.h
