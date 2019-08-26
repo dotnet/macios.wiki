@@ -1,4 +1,5 @@
 #AVFAudio.framework
+https://github.com/xamarin/xamarin-macios/pull/6852
 
 ``` diff
 diff -ruN /tmp/13627-3954/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Frameworks/AVFAudio.framework/Headers/AVAudioConverter.h

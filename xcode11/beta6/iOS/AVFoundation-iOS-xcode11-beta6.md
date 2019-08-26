@@ -1,4 +1,5 @@
 #AVFoundation.framework
+https://github.com/xamarin/xamarin-macios/pull/6852
 
 ``` diff
 diff -ruN /tmp/91619-30413/AVFoundation.framework/Headers/AVCaptureDevice.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h
