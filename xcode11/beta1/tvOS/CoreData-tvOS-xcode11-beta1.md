@@ -1,4 +1,5 @@
 #CoreData.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/75715-31464/CoreData.framework/Headers/CoreData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreData.h

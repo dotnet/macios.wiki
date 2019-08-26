@@ -1,4 +1,5 @@
 #CoreData.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/69492-3935/CoreData.framework/Headers/NSPersistentStoreCoordinator.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSPersistentStoreCoordinator.h

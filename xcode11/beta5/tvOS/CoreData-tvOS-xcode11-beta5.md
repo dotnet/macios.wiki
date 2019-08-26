@@ -1,4 +1,5 @@
 #CoreData.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/22092-5719/CoreData.framework/Headers/NSFetchedResultsController.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedResultsController.h

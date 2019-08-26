@@ -1,4 +1,5 @@
 #CoreData.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/77478-20930/CoreData.framework/Headers/CoreData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreData.h

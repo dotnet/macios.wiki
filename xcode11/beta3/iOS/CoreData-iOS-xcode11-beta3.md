@@ -1,4 +1,5 @@
 #CoreData.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/92554-22398/CoreData.framework/Headers/CoreData.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreData.h
