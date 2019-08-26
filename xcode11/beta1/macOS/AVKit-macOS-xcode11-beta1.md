@@ -1,4 +1,5 @@
 #AVKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6748
 
 ``` diff
 diff -ruN /tmp/70810-24984/AVKit.framework/Headers/AVKit.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVKit.h

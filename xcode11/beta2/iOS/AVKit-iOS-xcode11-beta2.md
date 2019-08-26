@@ -1,4 +1,5 @@
 #AVKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6748
 
 ``` diff
 diff -ruN /tmp/59035-583/AVKit.framework/Headers/AVPictureInPictureController.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVKit.framework/Headers/AVPictureInPictureController.h
