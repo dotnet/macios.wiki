@@ -1,4 +1,5 @@
 #GameKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6851
 
 ``` diff
 diff -ruN /tmp/35547-10499/GameKit.framework/Headers/GKPlayer.h /Applications/Xcode103.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/GameKit.framework/Headers/GKPlayer.h

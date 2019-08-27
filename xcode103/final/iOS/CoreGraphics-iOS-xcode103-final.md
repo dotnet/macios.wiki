@@ -1,4 +1,5 @@
 #CoreGraphics.framework
+https://github.com/xamarin/xamarin-macios/pull/6851
 
 ``` diff
 diff -ruN /tmp/26336-25243/CoreGraphics.framework/Headers/CGColorConversionInfo.h /Applications/Xcode103.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorConversionInfo.h

@@ -1,4 +1,5 @@
 #ReplayKit.framework
+https://github.com/xamarin/xamarin-macios/pull/6851
 
 ``` diff
 diff -ruN /tmp/26336-25243/ReplayKit.framework/Headers/RPError.h /Applications/Xcode103.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ReplayKit.framework/Headers/RPError.h

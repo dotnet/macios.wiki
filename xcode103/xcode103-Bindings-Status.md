@@ -8,16 +8,16 @@
 | ~~ClockKit~~ | - | - | [~~final~~](ClockKit-watchOS-xcode103-final) *nothing* <br>  | - |
 | ~~Contacts~~ | [~~final~~](Contacts-iOS-xcode103-final) *nothing* <br>  | - | [~~final~~](Contacts-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](Contacts-macOS-xcode103-final) *nothing* <br>  |
 | ~~CoreBluetooth~~ | [~~final~~](CoreBluetooth-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreBluetooth-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreBluetooth-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreBluetooth-macOS-xcode103-final) *nothing* <br>  |
-| **CoreGraphics** | [final](CoreGraphics-iOS-xcode103-final) **???** <br>  | [final](CoreGraphics-tvOS-xcode103-final) **???** <br>  | - | [final](CoreGraphics-macOS-xcode103-final) **???** <br>  |
+| CoreGraphics | [~~final~~](CoreGraphics-iOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  | [~~final~~](CoreGraphics-tvOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  | - | [~~final~~](CoreGraphics-macOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  |
 | ~~CoreImage~~ | [~~final~~](CoreImage-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreImage-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](CoreImage-macOS-xcode103-final) *nothing* <br>  |
 | ~~CoreLocation~~ | [~~final~~](CoreLocation-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreLocation-macOS-xcode103-final) *nothing* <br>  |
 | ~~CoreSpotlight~~ | [~~final~~](CoreSpotlight-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreSpotlight-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](CoreSpotlight-macOS-xcode103-final) *nothing* <br>  |
 | ~~CoreVideo~~ | [~~final~~](CoreVideo-iOS-xcode103-final) *nothing* <br>  | [~~final~~](CoreVideo-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](CoreVideo-macOS-xcode103-final) *nothing* <br>  |
-| **CoreWLAN** | - | - | - | [final](CoreWLAN-macOS-xcode103-final) **???** <br>  |
+| ~~CoreWLAN~~ | - | - | - | [~~final~~](CoreWLAN-macOS-xcode103-final) *nothing* <br>  |
 | ~~EventKit~~ | [~~final~~](EventKit-iOS-xcode103-final) *nothing* <br>  | - | [~~final~~](EventKit-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](EventKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~Foundation~~ | [~~final~~](Foundation-iOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](Foundation-macOS-xcode103-final) *nothing* <br>  |
 | ~~GameController~~ | [~~final~~](GameController-iOS-xcode103-final) *nothing* <br>  | [~~final~~](GameController-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](GameController-macOS-xcode103-final) *nothing* <br>  |
-| **GameKit** | [final](GameKit-iOS-xcode103-final) **???** <br>  | [final](GameKit-tvOS-xcode103-final) **???** <br>  | [final](GameKit-watchOS-xcode103-final) **???** <br>  | [final](GameKit-macOS-xcode103-final) **???** <br>  |
+| GameKit | [~~final~~](GameKit-iOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  | [~~final~~](GameKit-tvOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  | [~~final~~](GameKit-watchOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  | [~~final~~](GameKit-macOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  |
 | ~~GameplayKit~~ | [~~final~~](GameplayKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](GameplayKit-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](GameplayKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~GLKit~~ | [~~final~~](GLKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](GLKit-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](GLKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~LocalAuthentication~~ | [~~final~~](LocalAuthentication-iOS-xcode103-final) *nothing* <br>  | - | - | [~~final~~](LocalAuthentication-macOS-xcode103-final) *nothing* <br>  |
@@ -28,10 +28,10 @@
 | ~~MPSNeuralNetwork~~ | [~~final~~](MPSNeuralNetwork-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MPSNeuralNetwork-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MPSNeuralNetwork-macOS-xcode103-final) *nothing* <br>  |
 | ~~MultipeerConnectivity~~ | [~~final~~](MultipeerConnectivity-iOS-xcode103-final) *nothing* <br>  | [~~final~~](MultipeerConnectivity-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](MultipeerConnectivity-macOS-xcode103-final) *nothing* <br>  |
 | ~~OpenGL~~ | - | - | - | [~~final~~](OpenGL-macOS-xcode103-final) *nothing* <br>  |
-| **PassKit** | [final](PassKit-iOS-xcode103-final) **???** <br>  | - | - | - |
+| PassKit | [~~final~~](PassKit-iOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  | - | - | - |
 | ~~Photos~~ | [~~final~~](Photos-iOS-xcode103-final) *nothing* <br>  | [~~final~~](Photos-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](Photos-macOS-xcode103-final) *nothing* <br>  |
 | ~~QuartzCore~~ | - | - | - | [~~final~~](QuartzCore-macOS-xcode103-final) *nothing* <br>  |
-| **ReplayKit** | [final](ReplayKit-iOS-xcode103-final) **???** <br>  | [final](ReplayKit-tvOS-xcode103-final) **???** <br>  | - | - |
+| ReplayKit | [~~final~~](ReplayKit-iOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  | [~~final~~](ReplayKit-tvOS-xcode103-final) [PR6851](https://github.com/xamarin/xamarin-macios/pull/6851) <br>  | - | - |
 | ~~SpriteKit~~ | [~~final~~](SpriteKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](SpriteKit-tvOS-xcode103-final) *nothing* <br>  | [~~final~~](SpriteKit-watchOS-xcode103-final) *nothing* <br>  | [~~final~~](SpriteKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~StoreKit~~ | [~~final~~](StoreKit-iOS-xcode103-final) *nothing* <br>  | [~~final~~](StoreKit-tvOS-xcode103-final) *nothing* <br>  | - | [~~final~~](StoreKit-macOS-xcode103-final) *nothing* <br>  |
 | ~~TVUIKit~~ | - | [~~final~~](TVUIKit-tvOS-xcode103-final) *nothing* <br>  | - | - |
