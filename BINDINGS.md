@@ -241,16 +241,12 @@ Mostly `[Model]` attribute is applied to **Protocols** that are `Delegates` or `
 ### Private to Public APIs
 
 It sometimes happens that Apple turn private APIs into public ones.  
-You can detect such a change if, when adding **new APIs** for a given **existing type**, you do not see an **availability attribute** in the header file. In other words, in the header file, Apple did not bother precising the availability of the given API because it was actually already there, simply **hidden** and it is gonna use the general availability attribute of the type.
+You can detect such a change if, when adding **new APIs** for a given **existing type**, you either see an older availability attribute than the Xcode you're currently binding for or do not see an **availability attribute** in the header file.
+In other words, in the header file, Apple did not bother precising the availability of the given API because it was actually already there, simply **hidden** and it is gonna use the general availability attribute of the type.
 
 Now, it is important to understand that Apple headers are *not always right* about that. Sometimes Apple engineers *think* the API was inluded in all the OS versions covered by the type's availability attribute and it was not... So do not trust the headers but trust our tests instead (;
 
-Here is what you need to do when you are dealing with **private-to-public** changes:
-
-1. Detect it is a private API that has been made public.
-2. Add an availability **comment** (not attribute because we do not yet know the exact earliest working OS version). e.g. `// Added in iOS 10 SDK but it is supposed to be present in iOS 9.`
-3. Quickly assert that the **introspection** tests are fine with the OS directly prior to the one you are adding bindings for. If anything is broken already, then you can safely assume the header was wrong, the API is **not** available for the OS version it said it was, please add the **availability attribute** of the OS version you are currently binding.
-4. Let the QA bots figure out if it is broken for earliest OS versions. It will be easy to adjust the bindings based on the exact OS version it failed on and because we will have the **availability comment** mentioned in *step 2*.
+While you could test on the older platform the API says it exists in, it's recommended to just use the latest availability attribute. This is safer, customers can still use the API on older OS if they want, and it's not a breaking change to update that in the future based on feedback.
 
 ### Different Objective-C selectors who lead to identical C# signatures
 
