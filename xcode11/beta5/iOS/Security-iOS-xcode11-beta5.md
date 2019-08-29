@@ -1,5 +1,5 @@
 # Security.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6867
 
 ``` diff
 diff -ruN /tmp/13627-3954/Security.framework/Headers/CipherSuite.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h

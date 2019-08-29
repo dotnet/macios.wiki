@@ -1,5 +1,5 @@
 # Security.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6867
 
 ``` diff
 diff -ruN /tmp/68177-12107/Security.framework/Headers/CipherSuite.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/CipherSuite.h
@@ -797,55 +797,9 @@ diff -ruN /tmp/68177-12107/Security.framework/Headers/SecPolicy.h /Applications/
  #include <Security/cssmtype.h>
  
  CF_ASSUME_NONNULL_BEGIN
-diff -ruN /tmp/68177-12107/Security.framework/Headers/SecProtocol.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocol.h
---- /tmp/68177-12107/Security.framework/Headers/SecProtocol.h	2019-06-05 16:44:54.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocol.h	1969-12-31 16:00:00.000000000 -0800
-@@ -1,32 +0,0 @@
--/*
-- * Copyright (c) 2018 Apple Inc. All Rights Reserved.
-- *
-- * @APPLE_LICENSE_HEADER_START@
-- *
-- * This file contains Original Code and/or Modifications of Original Code
-- * as defined in and that are subject to the Apple Public Source License
-- * Version 2.0 (the 'License'). You may not use this file except in
-- * compliance with the License. Please obtain a copy of the License at
-- * http://www.opensource.apple.com/apsl/ and read it before using this
-- * file.
-- *
-- * The Original Code and all software distributed under the License are
-- * distributed on an 'AS IS' basis, WITHOUT WARRANTY OF ANY KIND, EITHER
-- * EXPRESS OR IMPLIED, AND APPLE HEREBY DISCLAIMS ALL SUCH WARRANTIES,
-- * INCLUDING WITHOUT LIMITATION, ANY WARRANTIES OF MERCHANTABILITY,
-- * FITNESS FOR A PARTICULAR PURPOSE, QUIET ENJOYMENT OR NON-INFRINGEMENT.
-- * Please see the License for the specific language governing rights and
-- * limitations under the License.
-- *
-- * @APPLE_LICENSE_HEADER_END@
-- */
--
--#ifndef SecProtocol_h
--#define SecProtocol_h
--
--#include <Security/SecProtocolObject.h>
--#include <Security/SecProtocolTypes.h>
--#include <Security/SecProtocolOptions.h>
--#include <Security/SecProtocolMetadata.h>
--
--#endif // SecProtocol_h
 diff -ruN /tmp/68177-12107/Security.framework/Headers/SecProtocolMetadata.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolMetadata.h
 --- /tmp/68177-12107/Security.framework/Headers/SecProtocolMetadata.h	2019-06-05 16:44:55.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolMetadata.h	2019-06-01 13:49:35.000000000 -0700
-@@ -26,8 +26,7 @@
- 
- #include <Security/SecProtocolObject.h>
- #include <Security/SecProtocolTypes.h>
--#include <Security/SecBase.h>
--#include <Security/SecureTransport.h>
-+#include <Security/SecProtocolOptions.h>
- 
- #include <dispatch/dispatch.h>
- #include <os/object.h>
 @@ -95,6 +94,21 @@
  sec_protocol_metadata_copy_peer_public_key(sec_protocol_metadata_t metadata);
  
@@ -936,21 +890,6 @@ diff -ruN /tmp/68177-12107/Security.framework/Headers/SecProtocolMetadata.h /App
 diff -ruN /tmp/68177-12107/Security.framework/Headers/SecProtocolOptions.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolOptions.h
 --- /tmp/68177-12107/Security.framework/Headers/SecProtocolOptions.h	2019-06-05 16:44:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolOptions.h	2019-06-01 22:41:25.000000000 -0700
-@@ -25,12 +25,11 @@
- #define SecProtocolOptions_h
- 
- #include <Security/SecProtocolObject.h>
--#include <Security/SecBase.h>
--#include <Security/SecureTransport.h>
-+#include <Security/SecProtocolTypes.h>
-+#include <Security/SecProtocolMetadata.h>
- #include <Security/SecTrust.h>
- #include <Security/SecCertificate.h>
- #include <Security/SecIdentity.h>
--#include <Security/SecProtocolMetadata.h>
- 
- #include <dispatch/dispatch.h>
- #include <os/object.h>
 @@ -69,6 +68,24 @@
  SEC_ASSUME_NONNULL_BEGIN
  
@@ -1176,15 +1115,6 @@ diff -ruN /tmp/68177-12107/Security.framework/Headers/SecProtocolOptions.h /Appl
 diff -ruN /tmp/68177-12107/Security.framework/Headers/SecProtocolTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolTypes.h
 --- /tmp/68177-12107/Security.framework/Headers/SecProtocolTypes.h	2019-06-05 16:44:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecProtocolTypes.h	2019-06-01 13:40:28.000000000 -0700
-@@ -28,6 +28,8 @@
- #include <Security/SecTrust.h>
- #include <Security/SecCertificate.h>
- #include <Security/SecIdentity.h>
-+#include <Security/CipherSuite.h>
-+#include <Security/SecBase.h>
- 
- #ifndef SEC_OBJECT_IMPL
- /*!
 @@ -41,6 +43,132 @@
  SEC_OBJECT_DECL(sec_certificate);
  #endif // !SEC_OBJECT_IMPL
@@ -1546,36 +1476,9 @@ diff -ruN /tmp/68177-12107/Security.framework/Headers/SecTrust.h /Applications/X
  /*!
      @function SecTrustGetTrustResult
      @param trust A reference to a trust object.
-@@ -565,7 +605,7 @@
- /*
-  *  Legacy functions (OS X only)
-  */
--#if TARGET_OS_MAC && !TARGET_OS_IPHONE
-+#if TARGET_OS_OSX
- #include <Security/cssmtype.h>
- #include <Security/cssmapple.h>
- 
 diff -ruN /tmp/68177-12107/Security.framework/Headers/SecureTransport.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h
 --- /tmp/68177-12107/Security.framework/Headers/SecureTransport.h	2019-06-05 16:44:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Security.framework/Headers/SecureTransport.h	2019-06-01 22:38:30.000000000 -0700
-@@ -1,5 +1,5 @@
- /*
-- * Copyright (c) 1999-2002,2005-2016 Apple Inc. All Rights Reserved.
-+ * Copyright (c) 1999-2002,2005-2019 Apple Inc. All Rights Reserved.
-  *
-  * @APPLE_LICENSE_HEADER_START@
-  * 
-@@ -59,8 +59,10 @@
-  */
- 
- #include <CoreFoundation/CFArray.h>
-+#include <Security/SecProtocolOptions.h>
- #include <Security/CipherSuite.h>
- #include <Security/SecTrust.h>
-+#include <Security/SecBase.h>
- #include <sys/types.h>
- #include <Availability.h>
- 
 @@ -71,34 +73,19 @@
  CF_ASSUME_NONNULL_BEGIN
  CF_IMPLICIT_BRIDGING_ENABLED
