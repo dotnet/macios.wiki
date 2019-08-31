@@ -22,8 +22,8 @@ Found a typo ? an undocumented new feature ? or a missing bug fix reference ? ju
 
 Release notes for published versions (alpha / beta or stable channels) can be found on our web site:
 
-* [Xamarin.iOS Release Notes](https://developer.xamarin.com/releases/ios/)
-* [Xamarin.Mac Release Notes](https://developer.xamarin.com/releases/mac/)
+* [Xamarin.iOS Release Notes](https://docs.microsoft.com/xamarin/ios/release-notes/)
+* [Xamarin.Mac Release Notes](https://docs.microsoft.com/xamarin/mac/release-notes/)
 
 #### Downloading a build
 
