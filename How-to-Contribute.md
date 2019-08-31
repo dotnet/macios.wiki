@@ -10,11 +10,11 @@ When a new version of Xcode comes out, we run a [diff tool](https://github.com/x
 
 ## Work Branches
 
-Even if you have push rights on the Xamarin/xamarin-macios repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your personal workflow cruft out of sight.
+Even if you have push rights on the `xamarin/xamarin-macios` repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your personal workflow cruft out of sight.
 
 ## Pull Requests
 
-To enable us to quickly review and accept your pull requests, always create one pull request per issue and link the issue in the pull request. Never merge multiple requests in one unless they have the same root cause. Be sure to follow our [Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/) and keep code changes as small as possible. Avoid pure formatting changes to code that has not been modified otherwise. Pull requests should contain tests whenever possible.
+To enable us to quickly review and accept your pull requests, always create one pull request per issue and link the issue in the pull request. Never merge multiple requests in one unless they have the same root cause. Be sure to follow our [Coding Guidelines](https://www.mono-project.com/community/contributing/coding-guidelines/) and keep code changes as small as possible. Avoid pure formatting changes to code that has not been modified otherwise. Pull requests should contain tests whenever possible.
 
 **Where to Contribute**
 Check out the [full issues list](https://github.com/xamarin/xamarin-macios/issues) for a list of all potential areas for contributions. Note that just because an issue exists in the repository does not mean we will accept a contribution to it. There are several reasons we may not accept a pull request like:
@@ -25,7 +25,7 @@ Check out the [full issues list](https://github.com/xamarin/xamarin-macios/issue
 
 To improve the chances to get a pull request merged you should select an issue that is labeled with the <a href="https://github.com/xamarin/xamarin-macios/labels/help%20wanted"><code>help wanted</code><a> or <a href="https://github.com/xamarin/xamarin-macios/labels/bug"><code>bug</code></a> labels. If the issue you want to work on is not labeled with `help-wanted` or `bug`, you can start a conversation with the issue owner asking whether an external contribution will be considered. 
 
-To discuss this project, and participate in the design or development, we use the [macios-devel@lists.xamarin.com](http://lists.xamarin.com/mailman/listinfo/macios-devel) mailing list and [Gitter](https://gitter.im/xamarin/xamarin-macios).
+To discuss this project, and participate in the design or development, we use the [Gitter](https://gitter.im/xamarin/xamarin-macios) chat.
 
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/xamarin/xamarin-macios?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
@@ -39,7 +39,7 @@ Take a look at [our guide to filing issues](https://github.com/xamarin/xamarin-m
 
 ## Coding Guidelines
 
-We use [Mono's Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/).
+We use [Mono's Coding Guidelines](https://www.mono-project.com/community/contributing/coding-guidelines/).
 
 ## Discussion Etiquette
 
