@@ -4,7 +4,7 @@ The **xamarin-macios** wiki is where we keep our documents (release notes, Xcode
 
 You already reached our wiki! So you might already know that Xamarin's SDK are open sourced and that you can contribute to them. Some useful resources to help you are:
 
-* our [gitter channel](https://gitter.im/xamarin/xamarin-macios)
+* our [Gitter chat channel](https://gitter.im/xamarin/xamarin-macios)
 
 Those resources are exclusively available to help you contributing to the Xamarin.iOS/Mac SDKs.
 
