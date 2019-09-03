@@ -1,4 +1,5 @@
-#ImageIO.framework
+# ImageIO.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/25765-3964/ImageIO.framework/Headers/CGImageProperties.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageProperties.h

@@ -1,5 +1,5 @@
 # WatchKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6882
 
 ``` diff
 diff -ruN /tmp/77478-20930/WatchKit.framework/Headers/WKAudioFileAsset.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKAudioFileAsset.h

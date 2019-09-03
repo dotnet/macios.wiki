@@ -1,5 +1,5 @@
 # WatchKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6882
 
 ``` diff
 diff -ruN /tmp/3537-13420/WatchKit.framework/Headers/WKExtendedRuntimeSession.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKExtendedRuntimeSession.h
