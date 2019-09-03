@@ -1,43 +1,7 @@
 # ImageIO.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6897
 
 ``` diff
-diff -ruN /tmp/68177-12107/ImageIO.framework/Headers/CGImageDestination.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h
---- /tmp/68177-12107/ImageIO.framework/Headers/CGImageDestination.h	2019-06-05 16:44:54.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageDestination.h	2019-05-18 18:42:21.000000000 -0700
-@@ -71,15 +71,17 @@
- 
- /* Create an image destination writing to the data consumer `consumer'.
-  * The parameter `type' specifies the type identifier of the resulting
-- * image file.  The parameter `count' specifies number of images (not
-- * including thumbnails) that the image file will contain. The `options'
-- * dictionary is reserved for future use; currently, you should pass NULL
-- * for this parameter. */
-+ * image file.  Constants for `type' are found in the LaunchServices framework
-+ * header UTCoreTypes.h.  The parameter `count' specifies number of images
-+ * (not including thumbnails) that the image file will contain. The `options'
-+ * dictionary is reserved for future use; currently, you should pass NULL for
-+ * this parameter. */
- 
- IMAGEIO_EXTERN CGImageDestinationRef _iio_Nullable CGImageDestinationCreateWithDataConsumer(CGDataConsumerRef _iio_Nonnull consumer, CFStringRef _iio_Nonnull type, size_t count, CFDictionaryRef _iio_Nullable options)  IMAGEIO_AVAILABLE_STARTING(10.4, 4.0);
- 
- /* Create an image destination writing to `data'. The parameter `type'
-- * specifies the type identifier of the resulting image file.  The
-+ * specifies the type identifier of the resulting image file.  Constants for
-+ * `type' are found in the LaunchServices framework header UTCoreTypes.h.  The
-  * parameter `count' specifies number of images (not including thumbnails)
-  * that the image file will contain. The `options' dictionary is reserved
-  * for future use; currently, you should pass NULL for this parameter. */
-@@ -87,7 +89,8 @@
- IMAGEIO_EXTERN CGImageDestinationRef _iio_Nullable CGImageDestinationCreateWithData(CFMutableDataRef _iio_Nonnull data, CFStringRef _iio_Nonnull type, size_t count, CFDictionaryRef _iio_Nullable options)  IMAGEIO_AVAILABLE_STARTING(10.4, 4.0);
- 
- /* Create an image destination writing to `url'. The parameter `type'
-- * specifies the type identifier of the resulting image file.  The
-+ * specifies the type identifier of the resulting image file.  Constants for
-+ * `type' are found in the LaunchServices framework header UTCoreTypes.h.  The
-  * parameter `count' specifies number of images (not including thumbnails)
-  * that the image file will contain. The `options' dictionary is reserved
-  * for future use; currently, you should pass NULL for this parameter.
 diff -ruN /tmp/68177-12107/ImageIO.framework/Headers/CGImageProperties.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageProperties.h
 --- /tmp/68177-12107/ImageIO.framework/Headers/CGImageProperties.h	2019-06-05 16:44:54.000000000 -0700
 +++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageProperties.h	2019-06-01 22:40:18.000000000 -0700
@@ -113,48 +77,5 @@ diff -ruN /tmp/68177-12107/ImageIO.framework/Headers/CGImageProperties.h /Applic
  
  /* Depth/Disparity data support for JPEG, HEIF, and DNG images:
   * CGImageSourceCopyAuxiliaryDataInfoAtIndex and CGImageDestinationAddAuxiliaryDataInfo will use these keys in the dictionary:
-diff -ruN /tmp/68177-12107/ImageIO.framework/Headers/ImageIO.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIO.h
---- /tmp/68177-12107/ImageIO.framework/Headers/ImageIO.h	2019-06-05 16:44:54.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIO.h	2019-06-01 13:42:57.000000000 -0700
-@@ -17,5 +17,4 @@
- 
- #include <ImageIO/CGImageMetadata.h>
- 
--
- #endif  /* __IMAGEIO__ */
-diff -ruN /tmp/68177-12107/ImageIO.framework/Headers/ImageIOBase.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIOBase.h
---- /tmp/68177-12107/ImageIO.framework/Headers/ImageIOBase.h	2019-06-05 16:44:54.000000000 -0700
-+++ /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/ImageIOBase.h	2019-06-01 13:42:57.000000000 -0700
-@@ -20,7 +20,9 @@
- 
- #ifdef IMAGEIO_BUILDING_IMAGEIO
- 
-+# undef __OSX_AVAILABLE_STARTING
- # define __OSX_AVAILABLE_STARTING(m0,i)
-+# undef __OSX_AVAILABLE_BUT_DEPRECATED
- # define __OSX_AVAILABLE_BUT_DEPRECATED(m0,m1,i0,i1)
- # define IMAGEIO_AVAILABLE_STARTING(...)
- # define IMAGEIO_AVAILABLE_BUT_DEPRECATED(...)
-@@ -72,9 +74,9 @@
- #       endif /* !defined(IMAGEIO_BUILDING_IMAGEIO) */
- #   else /* !defined(__WIN32__) */
- #       if defined(__cplusplus)
--#           define IMAGEIO_EXTERN extern "C"
-+#           define IMAGEIO_EXTERN extern "C" __attribute__((visibility("default")))
- #       else /* !defined(__cplusplus) */
--#           define IMAGEIO_EXTERN extern
-+#           define IMAGEIO_EXTERN extern __attribute__((visibility("default")))
- #       endif /* !defined(__cplusplus) */
- #   endif /* !defined(__WIN32__) */
- #endif /* !defined(IMAGEIO_EXTERN) */
-@@ -90,7 +92,7 @@
- #   endif
- #endif
- 
--#if ((TARGET_OS_MAC || TARGET_OS_IPHONE) && !TARGET_OS_SIMULATOR)
-+#if (TARGET_OS_MAC || TARGET_OS_IPHONE) 
- #    define IIO_HAS_IOSURFACE 1
- #else
- #    define IIO_HAS_IOSURFACE 0
 
 ```

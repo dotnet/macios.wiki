@@ -1,5 +1,5 @@
 # ImageIO.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6897
 
 ``` diff
 diff -ruN /tmp/27796-23240/ImageIO.framework/Headers/CGImageProperties.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageProperties.h

@@ -1,5 +1,5 @@
 # ImageIO.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6897
 
 ``` diff
 diff -ruN /tmp/95550-21666/ImageIO.framework/Headers/CGImageAnimation.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageAnimation.h
