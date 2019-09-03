@@ -1,4 +1,5 @@
-#ImageIO.framework
+# ImageIO.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/3537-13420/ImageIO.framework/Headers/CGImageAnimation.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/ImageIO.framework/Headers/CGImageAnimation.h
