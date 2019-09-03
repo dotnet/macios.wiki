@@ -1,5 +1,5 @@
 #CoreData.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/6896
 
 ``` diff
 diff -ruN /tmp/24068-27779/CoreData.framework/Headers/NSFetchedResultsController.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedResultsController.h

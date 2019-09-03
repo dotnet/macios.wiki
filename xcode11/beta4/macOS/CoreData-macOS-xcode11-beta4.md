@@ -1,5 +1,5 @@
 #CoreData.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/6896
 
 ``` diff
 diff -ruN /tmp/20144-16294/CoreData.framework/Headers/NSBatchInsertRequest.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSBatchInsertRequest.h

@@ -1,5 +1,5 @@
 #CoreData.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/6896
 
 ``` diff
 diff -ruN /tmp/13627-3954/CoreData.framework/Headers/NSFetchedResultsController.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreData.framework/Headers/NSFetchedResultsController.h

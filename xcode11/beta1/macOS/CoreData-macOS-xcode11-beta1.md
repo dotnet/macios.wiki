@@ -1,5 +1,5 @@
 #CoreData.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/6896
 
 ``` diff
 diff -ruN /tmp/70810-24984/CoreData.framework/Headers/CoreData.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreData.framework/Headers/CoreData.h
