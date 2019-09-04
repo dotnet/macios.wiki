@@ -1,4 +1,5 @@
-#CoreAudioTypes.framework
+# CoreAudioTypes.framework
+## Sebastien
 
 ``` diff
 diff -ruN /tmp/1499-6498/CoreAudioTypes.framework/Headers/AudioSessionTypes.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/AudioSessionTypes.h
