@@ -1,5 +1,5 @@
 #Vision.framework
-
+https://github.com/xamarin/xamarin-macios/pull/6837
 ``` diff
 diff -ruN /tmp/16603-10181/Vision.framework/Headers/VNCoreMLRequest.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Vision.framework/Headers/VNCoreMLRequest.h
 --- /tmp/16603-10181/Vision.framework/Headers/VNCoreMLRequest.h	2019-07-29 14:47:24.000000000 -0400

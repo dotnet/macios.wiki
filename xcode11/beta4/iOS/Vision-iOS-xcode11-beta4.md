@@ -1,5 +1,5 @@
 #Vision.framework
-
+https://github.com/xamarin/xamarin-macios/pull/6837
 ``` diff
 diff -ruN /tmp/17156-27388/Vision.framework/Headers/VNFaceLandmarks.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Vision.framework/Headers/VNFaceLandmarks.h
 --- /tmp/17156-27388/Vision.framework/Headers/VNFaceLandmarks.h	2019-07-17 15:20:51.000000000 -0400
