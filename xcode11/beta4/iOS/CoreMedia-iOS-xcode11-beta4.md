@@ -1,4 +1,5 @@
 #CoreMedia.framework
+https://github.com/xamarin/xamarin-macios/pull/6858
 
 ``` diff
 diff -ruN /tmp/17156-27388/CoreMedia.framework/Headers/CMSync.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreMedia.framework/Headers/CMSync.h
