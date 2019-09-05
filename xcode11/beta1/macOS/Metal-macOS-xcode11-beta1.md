@@ -1,4 +1,5 @@
 #Metal.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/70810-24984/Metal.framework/Headers/MTLArgument.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgument.h
