@@ -1,4 +1,7 @@
 #CoreAudio.framework
+https://github.com/xamarin/xamarin-macios/pull/6919
+
+see CoreAudioTypes (header move)
 
 ``` diff
 diff -ruN /tmp/77478-20930/CoreAudio.framework/Headers/CoreAudioTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h
