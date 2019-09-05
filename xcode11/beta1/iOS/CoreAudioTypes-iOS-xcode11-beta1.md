@@ -1,5 +1,5 @@
 # CoreAudioTypes.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6919
 
 .../System/Library/Frameworks/CoreAudio.framework/Headers/CoreAudioTypes.h moved to
 .../System/Library/Frameworks/CoreAudioTypes.framework/Headers/CoreAudioBaseTypes.h

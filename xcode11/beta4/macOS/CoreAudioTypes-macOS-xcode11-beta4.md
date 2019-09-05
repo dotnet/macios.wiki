@@ -1,5 +1,5 @@
 # CoreAudioTypes.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6919
 
 ``` diff
 diff -ruN /tmp/20144-16294/CoreAudioTypes.framework/Headers/AudioSessionTypes.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreAudioTypes.framework/Headers/AudioSessionTypes.h
