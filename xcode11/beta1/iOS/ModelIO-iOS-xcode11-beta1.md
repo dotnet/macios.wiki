@@ -1,4 +1,5 @@
 #ModelIO.framework
+## Rolf PR6930
 
 ``` diff
 diff -ruN /tmp/68177-12107/ModelIO.framework/Headers/MDLAnimatedValueTypes.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ModelIO.framework/Headers/MDLAnimatedValueTypes.h
