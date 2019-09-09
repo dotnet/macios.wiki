@@ -1,4 +1,5 @@
 #CoreHaptics.framework
+https://github.com/xamarin/xamarin-macios/pull/6943
 
 ``` diff
 diff -ruN /tmp/17156-27388/CoreHaptics.framework/Headers/CHHapticParameter.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CHHapticParameter.h

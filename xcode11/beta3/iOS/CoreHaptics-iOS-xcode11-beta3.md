@@ -1,4 +1,5 @@
 #CoreHaptics.framework
+https://github.com/xamarin/xamarin-macios/pull/6943
 
 ``` diff
 diff -ruN /tmp/92554-22398/CoreHaptics.framework/Headers/CoreHaptics.apinotes /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreHaptics.framework/Headers/CoreHaptics.apinotes
