@@ -1,4 +1,5 @@
 #CoreBluetooth.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/930-3028/CoreBluetooth.framework/Headers/CBAdvertisementData.h /Applications/Xcode11-GM.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBAdvertisementData.h
