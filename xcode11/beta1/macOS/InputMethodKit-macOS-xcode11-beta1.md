@@ -1,4 +1,5 @@
 #InputMethodKit.framework
+##wachaudh
 
 ``` diff
 diff -ruN /tmp/70810-24984/InputMethodKit.framework/Headers/IMKCandidates.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/InputMethodKit.framework/Headers/IMKCandidates.h
