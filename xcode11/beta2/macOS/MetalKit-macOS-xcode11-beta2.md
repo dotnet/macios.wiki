@@ -1,5 +1,5 @@
 # MetalKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6956
 
 ``` diff
 diff -ruN /tmp/62023-8627/MetalKit.framework/Headers/MTKView.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MetalKit.framework/Headers/MTKView.h
