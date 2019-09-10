@@ -1,4 +1,5 @@
 #AVFoundation.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/11687-13727/AVFoundation.framework/Headers/AVCaptureDevice.h /Applications/Xcode11-GM.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDevice.h
