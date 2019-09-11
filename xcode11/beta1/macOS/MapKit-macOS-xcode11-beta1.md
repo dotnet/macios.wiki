@@ -1,5 +1,5 @@
 #MapKit.framework
-## Whitney
+https://github.com/xamarin/xamarin-macios/pull/6934
 
 ``` diff
 diff -ruN /tmp/70810-24984/MapKit.framework/Headers/MKAnnotation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/MapKit.framework/Headers/MKAnnotation.h
