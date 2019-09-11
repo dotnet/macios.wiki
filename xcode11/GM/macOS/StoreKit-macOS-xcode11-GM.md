@@ -1,5 +1,5 @@
 # StoreKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/6978
 
 ``` diff
 diff -ruN /tmp/4000-14591/StoreKit.framework/Headers/StoreKit.h /Applications/Xcode11-GM.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/StoreKit.framework/Headers/StoreKit.h
