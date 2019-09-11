@@ -1,4 +1,5 @@
 #Foundation.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/4000-14591/Foundation.framework/Headers/NSUserActivity.h /Applications/Xcode11-GM.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework/Headers/NSUserActivity.h
