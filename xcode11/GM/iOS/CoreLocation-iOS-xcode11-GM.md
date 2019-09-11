@@ -1,5 +1,5 @@
 #CoreLocation.framework
-##Vincent
+https://github.com/xamarin/xamarin-macios/pull/6973
 
 ``` diff
 diff -ruN /tmp/930-3028/CoreLocation.framework/Headers/CLError.h /Applications/Xcode11-GM.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLError.h
