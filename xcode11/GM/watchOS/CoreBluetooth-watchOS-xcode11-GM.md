@@ -1,5 +1,5 @@
 #CoreBluetooth.framework
-https://github.com/xamarin/xamarin-macios/pull/6981
+https://github.com/xamarin/xamarin-macios/pull/6990
 
 ``` diff
 diff -ruN /tmp/11687-13727/CoreBluetooth.framework/Headers/CBAdvertisementData.h /Applications/Xcode11-GM.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBAdvertisementData.h
