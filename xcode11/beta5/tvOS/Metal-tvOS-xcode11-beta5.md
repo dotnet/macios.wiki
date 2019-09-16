@@ -1,5 +1,5 @@
 #Metal.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/7007
 
 ``` diff
 diff -ruN /tmp/22092-5719/Metal.framework/Headers/MTLArgumentEncoder.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgumentEncoder.h

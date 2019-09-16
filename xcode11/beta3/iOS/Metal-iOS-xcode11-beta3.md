@@ -1,5 +1,5 @@
 #Metal.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/7007
 
 ``` diff
 diff -ruN /tmp/92554-22398/Metal.framework/Headers/MTLArgument.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgument.h

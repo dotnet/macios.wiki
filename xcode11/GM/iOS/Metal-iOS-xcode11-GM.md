@@ -1,4 +1,5 @@
 #Metal.framework
+https://github.com/xamarin/xamarin-macios/pull/7007
 
 ``` diff
 diff -ruN /tmp/930-3028/Metal.framework/Headers/MTLBlitCommandEncoder.h /Applications/Xcode11-GM.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLBlitCommandEncoder.h

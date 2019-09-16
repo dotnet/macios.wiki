@@ -1,5 +1,5 @@
 #Metal.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/7007
 
 ``` diff
 diff -ruN /tmp/94691-22895/Metal.framework/Headers/MTLBuffer.h /Applications/Xcode11-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLBuffer.h
