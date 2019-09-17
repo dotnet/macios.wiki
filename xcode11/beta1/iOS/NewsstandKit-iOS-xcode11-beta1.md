@@ -1,5 +1,5 @@
 #NewsstandKit.framework
-##wachaudh
+https://github.com/xamarin/xamarin-macios/pull/6992
 
 ``` diff
 diff -ruN /tmp/68177-12107/NewsstandKit.framework/Headers/NKAssetDownload.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/NewsstandKit.framework/Headers/NKAssetDownload.h
