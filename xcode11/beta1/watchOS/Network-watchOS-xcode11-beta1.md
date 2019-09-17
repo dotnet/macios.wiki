@@ -1,4 +1,5 @@
 #Network.framework
+##mandel
 
 ``` diff
 diff -ruN /tmp/77478-20930Network.framework/Headers/Network.apinotes /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Network.framework/Headers/Network.apinotes
