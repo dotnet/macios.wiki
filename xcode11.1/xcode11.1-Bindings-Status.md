@@ -23,7 +23,7 @@
 | ~~PDFKit~~ | [~~GM~~](PDFKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~PencilKit~~ | [~~GM~~](PencilKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~Photos~~ | [~~GM~~](Photos-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
-| **QuartzCore** | [GM](QuartzCore-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~QuartzCore~~ | [~~GM~~](QuartzCore-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **ReplayKit** | [GM](ReplayKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **UIKit** | [GM](UIKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **VideoSubscriberAccount** | [GM](VideoSubscriberAccount-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
