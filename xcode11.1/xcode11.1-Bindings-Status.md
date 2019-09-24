@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **ARDisplayDevice** | [GM](ARDisplayDevice-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~ARDisplayDevice~~ | [~~GM~~](ARDisplayDevice-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~ARKit~~ | [~~GM~~](ARKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [GM](AudioToolbox-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **AVFoundation** | [GM](AVFoundation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
