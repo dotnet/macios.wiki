@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **ARDisplayDevice** | [GM](ARDisplayDevice-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
-| **ARKit** | [GM](ARKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~ARKit~~ | [~~GM~~](ARKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [GM](AudioToolbox-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **AVFoundation** | [GM](AVFoundation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **AVKit** | [GM](AVKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
@@ -14,7 +14,6 @@
 | **Foundation** | [GM](Foundation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **HealthKit** | [GM](HealthKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **HomeKit** | [GM](HomeKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
-| **ImageCaptureCore** | [GM](ImageCaptureCore-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **Intents** | [GM](Intents-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **LinkPresentation** | [GM](LinkPresentation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **Metal** | [GM](Metal-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
