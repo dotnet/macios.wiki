@@ -27,7 +27,7 @@
 | **ReplayKit** | [GM](ReplayKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **UIKit** | [GM](UIKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **VideoSubscriberAccount** | [GM](VideoSubscriberAccount-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
-| **WebKit** | [GM](WebKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~WebKit~~ | [~~GM~~](WebKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
