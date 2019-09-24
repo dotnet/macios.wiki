@@ -15,7 +15,7 @@
 | ~~HealthKit~~ | [~~GM~~](HealthKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **HomeKit** | [GM](HomeKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **Intents** | [GM](Intents-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
-| **LinkPresentation** | [GM](LinkPresentation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~LinkPresentation~~ | [~~GM~~](LinkPresentation-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **Metal** | [GM](Metal-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **MPSCore** | [GM](MPSCore-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **MPSMatrix** | [GM](MPSMatrix-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
