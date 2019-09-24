@@ -21,7 +21,7 @@
 | ~~MPSMatrix~~ | [~~GM~~](MPSMatrix-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~NetworkExtension~~ | [~~GM~~](NetworkExtension-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~PDFKit~~ | [~~GM~~](PDFKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
-| **PencilKit** | [GM](PencilKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~PencilKit~~ | [~~GM~~](PencilKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **Photos** | [GM](Photos-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **QuartzCore** | [GM](QuartzCore-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **ReplayKit** | [GM](ReplayKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
