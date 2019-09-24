@@ -121,3 +121,11 @@ If you already have Xamarin.iOS installed, `mlaunch` can be copied from the inst
 If you would like to debug source code on a device instead of a simulator, add `-debug:all` to your **Project > Options > iOS Build > Additional mtouch arguments** textbox for a device build configuration. 
 
 You can now step into the framework code using your local build while running Xamarin.iOS or Xamarin.Mac applications in Visual Studio for Mac!
+
+## Using a custom Mono built from source
+
+If you want to compile a custom Mono instead of using the prebuilt Mono binaries you need to do the following:
+
+1. Run `./configure --disable-packaged-mono`
+2. Run `make world` to download+compile Mono from a custom submodule
+3. Edit the local Mono in external/mono with your changes and build normally
