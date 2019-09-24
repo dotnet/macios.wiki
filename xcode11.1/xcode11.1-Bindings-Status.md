@@ -13,7 +13,7 @@
 | **FileProvider** | [GM](FileProvider-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **Foundation** | [GM](Foundation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | ~~HealthKit~~ | [~~GM~~](HealthKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
-| **HomeKit** | [GM](HomeKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| HomeKit | [~~GM~~](HomeKit-iOS-xcode11.1-GM) [PR6979](https://github.com/xamarin/xamarin-macios/pull/6979) <br>  | - | - | - |
 | **Intents** | [GM](Intents-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | ~~LinkPresentation~~ | [~~GM~~](LinkPresentation-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **Metal** | [GM](Metal-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
