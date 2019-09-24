@@ -9,7 +9,7 @@
 | ~~AVKit~~ | [~~GM~~](AVKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **CoreAudioTypes** | [GM](CoreAudioTypes-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **CoreBluetooth** | [GM](CoreBluetooth-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
-| **CoreText** | [GM](CoreText-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~CoreText~~ | [~~GM~~](CoreText-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **FileProvider** | [GM](FileProvider-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **Foundation** | [GM](Foundation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **HealthKit** | [GM](HealthKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
