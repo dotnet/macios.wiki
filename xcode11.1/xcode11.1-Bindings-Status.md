@@ -12,7 +12,7 @@
 | ~~CoreText~~ | [~~GM~~](CoreText-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **FileProvider** | [GM](FileProvider-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **Foundation** | [GM](Foundation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
-| **HealthKit** | [GM](HealthKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~HealthKit~~ | [~~GM~~](HealthKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **HomeKit** | [GM](HomeKit-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **Intents** | [GM](Intents-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | **LinkPresentation** | [GM](LinkPresentation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
