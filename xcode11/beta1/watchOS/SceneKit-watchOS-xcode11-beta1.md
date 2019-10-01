@@ -1,5 +1,5 @@
 #SceneKit.framework
-##Vincent
+https://github.com/xamarin/xamarin-macios/pull/7140
 
 ``` diff
 diff -ruN /tmp/77478-20930/SceneKit.framework/Headers/SCNAnimation.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNAnimation.h

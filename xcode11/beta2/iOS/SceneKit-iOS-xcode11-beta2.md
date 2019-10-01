@@ -1,5 +1,5 @@
 #SceneKit.framework
-##Vincent
+https://github.com/xamarin/xamarin-macios/pull/7140
 
 ``` diff
 diff -ruN /tmp/59035-583/SceneKit.framework/Headers/SCNMaterial.h /Applications/Xcode11-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNMaterial.h

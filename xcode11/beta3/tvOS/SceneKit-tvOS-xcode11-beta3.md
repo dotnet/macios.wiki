@@ -1,5 +1,5 @@
 #SceneKit.framework
-##Vincent
+https://github.com/xamarin/xamarin-macios/pull/7140
 
 ``` diff
 diff -ruN /tmp/1499-6498/SceneKit.framework/Headers/SCNShadable.h /Applications/Xcode11-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/SceneKit.framework/Headers/SCNShadable.h
