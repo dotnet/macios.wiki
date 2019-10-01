@@ -10,9 +10,6 @@ Bindings
 ========
 
 - [README](https://github.com/xamarin/xamarin-macios/wiki/BINDINGS)
-- [xcode10.1 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode10.1-Bindings-Status)
-- [xcode10.2 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode10.2-Bindings-Status)
-- [xcode10.3 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode103-Bindings-Status)
 - [xcode11 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode11-Bindings-Status)
 - [xcode11.1 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode11.1-Bindings-Status)
 
