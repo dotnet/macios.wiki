@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~Accounts~~ | [~~b1~~](Accounts-iOS-xcode11-beta1) *nothing* <br>  | - | - | [~~b1~~](Accounts-macOS-xcode11-beta1) *nothing* <br>  |
-| **AddressBook** | [~~b1~~](AddressBook-iOS-xcode11-beta1) *nothing* <br>  | - | - | [b2](AddressBook-macOS-xcode11-beta2) **pramit** <br>  [~~b5~~](AddressBook-macOS-xcode11-beta5) *nothing* <br>  |
+| ~~AddressBook~~ | [~~b1~~](AddressBook-iOS-xcode11-beta1) *nothing* <br>  | - | - | [~~b2~~](AddressBook-macOS-xcode11-beta2) *nothing* <br>  [~~b5~~](AddressBook-macOS-xcode11-beta5) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode11-beta1) **pramit** <br>  [b2](AppKit-macOS-xcode11-beta2) **???** <br>  [b3](AppKit-macOS-xcode11-beta3) **???** <br>  [b4](AppKit-macOS-xcode11-beta4) **???** <br>  [b5](AppKit-macOS-xcode11-beta5) **???** <br>  [b6](AppKit-macOS-xcode11-beta6) **???** <br>  [b7](AppKit-macOS-xcode11-beta7) **???** <br>  [GM](AppKit-macOS-xcode11-GM) **???** <br>  |
 | ~~ApplicationServices~~ | - | - | - | [~~b1~~](ApplicationServices-macOS-xcode11-beta1) *nothing* <br>  |
 | ~~ARDisplayDevice~~ | [~~GM~~](ARDisplayDevice-iOS-xcode11-GM) *nothing* <br>  | - | - | - |
