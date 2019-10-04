@@ -7,7 +7,7 @@
 | **AudioToolbox** | [GM](AudioToolbox-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | ~~AVFoundation~~ | [~~GM~~](AVFoundation-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~AVKit~~ | [~~GM~~](AVKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
-| **CoreAudioTypes** | [GM](CoreAudioTypes-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| **CoreAudioTypes** | [GM](CoreAudioTypes-iOS-xcode11.1-GM) **pramit** <br>  | - | - | - |
 | ~~CoreBluetooth~~ | [~~GM~~](CoreBluetooth-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~CoreText~~ | [~~GM~~](CoreText-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **FileProvider** | [GM](FileProvider-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
