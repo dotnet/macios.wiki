@@ -10,7 +10,7 @@
 | **CoreAudioTypes** | [GM](CoreAudioTypes-iOS-xcode11.1-GM) **pramit** <br>  | - | - | - |
 | ~~CoreBluetooth~~ | [~~GM~~](CoreBluetooth-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~CoreText~~ | [~~GM~~](CoreText-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
-| **FileProvider** | [GM](FileProvider-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| **FileProvider** | [GM](FileProvider-iOS-xcode11.1-GM) **waleed** <br>  | - | - | - |
 | **Foundation** | [GM](Foundation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
 | ~~HealthKit~~ | [~~GM~~](HealthKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | HomeKit | [~~GM~~](HomeKit-iOS-xcode11.1-GM) [PR6979](https://github.com/xamarin/xamarin-macios/pull/6979) <br>  | - | - | - |
