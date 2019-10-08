@@ -15,11 +15,11 @@
 | **FileProvider** | [b1](FileProvider-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
 | **Foundation** | [b1](Foundation-iOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **HealthKit** | - | - | [b1](HealthKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
-| **HomeKit** | [b1](HomeKit-iOS-xcode11.2-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
+| **HomeKit** | [b1](HomeKit-iOS-xcode11.2-beta1) **pramit** <br>  | [b1](HomeKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode11.2-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode11.2-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **Intents** | [b1](Intents-iOS-xcode11.2-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **Metal** | [b1](Metal-iOS-xcode11.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
-| **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
+| **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.2-beta1) **pramit** <br>  | - | - | - |
 | **Photos** | [b1](Photos-iOS-xcode11.2-beta1) **???** <br>  | [b1](Photos-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
 | **QuartzCore** | - | [b1](QuartzCore-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
