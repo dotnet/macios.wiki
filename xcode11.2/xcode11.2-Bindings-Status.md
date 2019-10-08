@@ -6,7 +6,7 @@
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode11.2-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode11.2-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **AVFoundation** | - | [b1](AVFoundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **CoreAudioTypes** | - | - | [b1](CoreAudioTypes-watchOS-xcode11.2-beta1) **???** <br>  | - |
-| **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode11.2-beta1) **pramit** <br>  | [b1](CoreBluetooth-tvOS-xcode11.2-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode11.2-beta1) **???** <br>  | - |
+| **CoreBluetooth** | [~~b1~~](CoreBluetooth-iOS-xcode11.2-beta1) *nothing* <br>  | [b1](CoreBluetooth-tvOS-xcode11.2-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode11.2-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode11.2-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **CoreNFC** | [b1](CoreNFC-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
