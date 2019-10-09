@@ -27,7 +27,7 @@
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11.2-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11.2-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11.2-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
+| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode11.2-beta1) **waleed** <br>  | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
