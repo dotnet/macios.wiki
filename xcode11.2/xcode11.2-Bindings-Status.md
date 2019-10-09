@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **ARKit** | [b1](ARKit-iOS-xcode11.2-beta1) **pramit** <br>  | - | - | - |
+| **ARKit** | [b1](ARKit-iOS-xcode11.2-beta1) **waleed** <br>  | - | - | - |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode11.2-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode11.2-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **AVFoundation** | - | [b1](AVFoundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **CoreAudioTypes** | - | - | [b1](CoreAudioTypes-watchOS-xcode11.2-beta1) **???** <br>  | - |
