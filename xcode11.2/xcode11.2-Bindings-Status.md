@@ -13,7 +13,7 @@
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
 | **CoreText** | [b1](CoreText-iOS-xcode11.2-beta1) **waleed** <br>  | [b1](CoreText-tvOS-xcode11.2-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **FileProvider** | [b1](FileProvider-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
-| **Foundation** | [b1](Foundation-iOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode11.2-beta1) **???** <br>  | - |
+| **Foundation** | [b1](Foundation-iOS-xcode11.2-beta1) **waleed** <br>  | [b1](Foundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **HealthKit** | - | - | [b1](HealthKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode11.2-beta1) **pramit** <br>  | [b1](HomeKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode11.2-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode11.2-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode11.2-beta1) **???** <br>  | - |
