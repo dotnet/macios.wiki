@@ -1,5 +1,5 @@
 # CoreImage.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/7216
 
 ``` diff
 diff -ruN /tmp/22092-5719/CoreImage.framework/Headers/CIColor.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIColor.h

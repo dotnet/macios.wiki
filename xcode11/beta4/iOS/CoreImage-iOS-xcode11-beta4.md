@@ -1,5 +1,5 @@
 # CoreImage.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/7216
 
 ``` diff
 diff -ruN /tmp/17156-27388/CoreImage.framework/Headers/CIColor.h /Applications/Xcode11-beta4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIColor.h
