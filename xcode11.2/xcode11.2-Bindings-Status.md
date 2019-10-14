@@ -7,7 +7,7 @@
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode11.2-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode11.2-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode11.2-beta1) **???** <br>  | [b2](AuthenticationServices-macOS-xcode11.2-beta2) **???** <br>  |
 | **AVFoundation** | - | [b1](AVFoundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **BusinessChat** | - | - | - | [b2](BusinessChat-macOS-xcode11.2-beta2) **???** <br>  |
-| **CallKit** | [b2](CallKit-iOS-xcode11.2-beta2) **???** <br>  | - | - | [b2](CallKit-macOS-xcode11.2-beta2) **???** <br>  |
+| **CallKit** | [b2](CallKit-iOS-xcode11.2-beta2) **Whitney** <br>  | - | - | [b2](CallKit-macOS-xcode11.2-beta2) **Whitney** <br>  |
 | **CoreAudioTypes** | - | - | [b1](CoreAudioTypes-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **CoreBluetooth** | [~~b1~~](CoreBluetooth-iOS-xcode11.2-beta1) *nothing* <br>  | [b1](CoreBluetooth-tvOS-xcode11.2-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | **CoreData** | [b2](CoreData-iOS-xcode11.2-beta2) **???** <br>  | - | - | [b2](CoreData-macOS-xcode11.2-beta2) **???** <br>  |
@@ -26,7 +26,7 @@
 | **ImageIO** | [b1](ImageIO-iOS-xcode11.2-beta1) **???** <br>  [b2](ImageIO-iOS-xcode11.2-beta2) **???** <br>  | [b1](ImageIO-tvOS-xcode11.2-beta1) **???** <br>  [b2](ImageIO-tvOS-xcode11.2-beta2) **???** <br>  | [b1](ImageIO-watchOS-xcode11.2-beta1) **???** <br>  [b2](ImageIO-watchOS-xcode11.2-beta2) **???** <br>  | [b2](ImageIO-macOS-xcode11.2-beta2) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11.2-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode11.2-beta1) **???** <br>  | [b2](Intents-macOS-xcode11.2-beta2) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b2](IOUSBHost-macOS-xcode11.2-beta2) **???** <br>  |
-| **MapKit** | [b2](MapKit-iOS-xcode11.2-beta2) **???** <br>  | [b2](MapKit-tvOS-xcode11.2-beta2) **???** <br>  | [b2](MapKit-watchOS-xcode11.2-beta2) **???** <br>  | [b2](MapKit-macOS-xcode11.2-beta2) **???** <br>  |
+| **MapKit** | [b2](MapKit-iOS-xcode11.2-beta2) **Whitney** <br>  | [b2](MapKit-tvOS-xcode11.2-beta2) **Whitney** <br>  | [b2](MapKit-watchOS-xcode11.2-beta2) **Whitney** <br>  | [b2](MapKit-macOS-xcode11.2-beta2) **???** <br>  |
 | **Metal** | [b1](Metal-iOS-xcode11.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.2-beta1) **pramit** <br>  | - | - | [b2](NetworkExtension-macOS-xcode11.2-beta2) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode11.2-beta1) **???** <br>  | [b1](Photos-tvOS-xcode11.2-beta1) **???** <br>  | - | [b2](Photos-macOS-xcode11.2-beta2) **???** <br>  |
@@ -37,7 +37,7 @@
 | **StoreKit** | [b1](StoreKit-iOS-xcode11.2-beta1) **???** <br>  [b2](StoreKit-iOS-xcode11.2-beta2) **???** <br>  | [b1](StoreKit-tvOS-xcode11.2-beta1) **???** <br>  [b2](StoreKit-tvOS-xcode11.2-beta2) **???** <br>  | - | [b2](StoreKit-macOS-xcode11.2-beta2) **???** <br>  |
 | **TVMLKit** | - | [b2](TVMLKit-tvOS-xcode11.2-beta2) **???** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11.2-beta1) **???** <br>  [b2](UIKit-iOS-xcode11.2-beta2) **???** <br>  | [b1](UIKit-tvOS-xcode11.2-beta1) **???** <br>  [b2](UIKit-tvOS-xcode11.2-beta2) **???** <br>  | [b1](UIKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
+| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode11.2-beta1) **Whitney** <br>  | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
