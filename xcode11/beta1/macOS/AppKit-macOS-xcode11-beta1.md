@@ -1,6 +1,6 @@
 #AppKit.framework
 
-## pramit
+## pramit PR7178 PR7215 PR7261
 
 ``` diff
 +// Supported values for NSTextScalingDocumentAttribute, NSSourceTextScalingDocumentAttribute, NSTargetTextScalingDocumentOption, NSSourceTextScalingDocumentOption
