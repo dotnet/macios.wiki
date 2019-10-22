@@ -22,7 +22,7 @@
 | **FileProvider** | [b1](FileProvider-iOS-xcode11.2-beta1) **???** <br>  [b2](FileProvider-iOS-xcode11.2-beta2) **???** <br>  | - | - | [b2](FileProvider-macOS-xcode11.2-beta2) **???** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode11.2-beta1) **???** <br>  | [b2](Foundation-macOS-xcode11.2-beta2) **???** <br>  |
 | **HealthKit** | - | - | [b1](HealthKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
-| **HomeKit** | [b1](HomeKit-iOS-xcode11.2-beta1) **pramit** <br>  | [b1](HomeKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
+| HomeKit | [~~b1~~](HomeKit-iOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | [~~b1~~](HomeKit-tvOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | [~~b1~~](HomeKit-watchOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode11.2-beta1) **???** <br>  [b2](ImageIO-iOS-xcode11.2-beta2) **???** <br>  | [b1](ImageIO-tvOS-xcode11.2-beta1) **???** <br>  [b2](ImageIO-tvOS-xcode11.2-beta2) **???** <br>  | [b1](ImageIO-watchOS-xcode11.2-beta1) **???** <br>  [b2](ImageIO-watchOS-xcode11.2-beta2) **???** <br>  | [b2](ImageIO-macOS-xcode11.2-beta2) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11.2-beta1) **pramit** <br>  | - | [b1](Intents-watchOS-xcode11.2-beta1) **pramit** <br>  | [b2](Intents-macOS-xcode11.2-beta2) **pramit** <br>  |
 | **IOUSBHost** | - | - | - | [b2](IOUSBHost-macOS-xcode11.2-beta2) **???** <br>  |
