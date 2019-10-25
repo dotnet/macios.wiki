@@ -36,7 +36,7 @@
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11.2-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode11.2-beta1) **???** <br>  | [b2](SpriteKit-macOS-xcode11.2-beta2) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11.2-beta1) **???** <br>  [b2](StoreKit-iOS-xcode11.2-beta2) **???** <br>  | [b1](StoreKit-tvOS-xcode11.2-beta1) **???** <br>  [b2](StoreKit-tvOS-xcode11.2-beta2) **???** <br>  | - | [b2](StoreKit-macOS-xcode11.2-beta2) **???** <br>  |
 | **TVMLKit** | - | [b2](TVMLKit-tvOS-xcode11.2-beta2) **???** <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode11.2-beta1) **???** <br>  [b2](UIKit-iOS-xcode11.2-beta2) **???** <br>  | [b1](UIKit-tvOS-xcode11.2-beta1) **???** <br>  [b2](UIKit-tvOS-xcode11.2-beta2) **???** <br>  | [b1](UIKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
+| **UIKit** | [b1](UIKit-iOS-xcode11.2-beta1) **???** <br>  [~~b2~~](UIKit-iOS-xcode11.2-beta2) [PR7290](https://github.com/xamarin/xamarin-macios/pull/7290) <br>  | [b1](UIKit-tvOS-xcode11.2-beta1) **???** <br>  [~~b2~~](UIKit-tvOS-xcode11.2-beta2) [PR7290](https://github.com/xamarin/xamarin-macios/pull/7290) <br>  | [b1](UIKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
 | WatchKit | - | - | [~~b1~~](WatchKit-watchOS-xcode11.2-beta1) [PR7202](https://github.com/xamarin/xamarin-macios/pull/7202) <br>  | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
