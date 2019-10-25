@@ -17,7 +17,7 @@
 | **CoreMedia** | [b2](CoreMedia-iOS-xcode11.2-beta2) **???** <br>  | [b2](CoreMedia-tvOS-xcode11.2-beta2) **???** <br>  | [b2](CoreMedia-watchOS-xcode11.2-beta2) **???** <br>  | [b2](CoreMedia-macOS-xcode11.2-beta2) **???** <br>  |
 | **CoreNFC** | [b1](CoreNFC-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode11.2-beta1) **???** <br>  | - | - | [b2](CoreTelephony-macOS-xcode11.2-beta2) **???** <br>  |
-| **CoreText** | [~~b1~~](CoreText-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
+| ~~CoreText~~ | [~~b1~~](CoreText-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | **ExternalAccessory** | [b2](ExternalAccessory-iOS-xcode11.2-beta2) **???** <br>  | [b2](ExternalAccessory-tvOS-xcode11.2-beta2) **???** <br>  | - | [b2](ExternalAccessory-macOS-xcode11.2-beta2) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode11.2-beta1) **???** <br>  [b2](FileProvider-iOS-xcode11.2-beta2) **???** <br>  | - | - | [b2](FileProvider-macOS-xcode11.2-beta2) **???** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode11.2-beta1) **???** <br>  | [b2](Foundation-macOS-xcode11.2-beta2) **???** <br>  |
@@ -35,9 +35,9 @@
 | **Security** | [b1](Security-iOS-xcode11.2-beta1) **???** <br>  | [b1](Security-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Security-watchOS-xcode11.2-beta1) **???** <br>  | [b2](Security-macOS-xcode11.2-beta2) **???** <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11.2-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode11.2-beta1) **???** <br>  | [b2](SpriteKit-macOS-xcode11.2-beta2) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11.2-beta1) **???** <br>  [b2](StoreKit-iOS-xcode11.2-beta2) **???** <br>  | [b1](StoreKit-tvOS-xcode11.2-beta1) **???** <br>  [b2](StoreKit-tvOS-xcode11.2-beta2) **???** <br>  | - | [b2](StoreKit-macOS-xcode11.2-beta2) **???** <br>  |
-| **TVMLKit** | - | [b2](TVMLKit-tvOS-xcode11.2-beta2) **Waleed**<br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode11.2-beta1) **???** <br>  [b2](UIKit-iOS-xcode11.2-beta2) **waleed** <br>  | [b1](UIKit-tvOS-xcode11.2-beta1) **???** <br>  [b2](UIKit-tvOS-xcode11.2-beta2) **waleed** <br>  | [b1](UIKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode11.2-beta1) **Whitney** <br>  | - |
+| **TVMLKit** | - | [b2](TVMLKit-tvOS-xcode11.2-beta2) **???** <br>  | - | - |
+| **UIKit** | [b1](UIKit-iOS-xcode11.2-beta1) **???** <br>  [b2](UIKit-iOS-xcode11.2-beta2) **???** <br>  | [b1](UIKit-tvOS-xcode11.2-beta1) **???** <br>  [b2](UIKit-tvOS-xcode11.2-beta2) **???** <br>  | [b1](UIKit-watchOS-xcode11.2-beta1) **???** <br>  | - |
+| WatchKit | - | - | [~~b1~~](WatchKit-watchOS-xcode11.2-beta1) [PR7202](https://github.com/xamarin/xamarin-macios/pull/7202) <br>  | - |
 ### HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
