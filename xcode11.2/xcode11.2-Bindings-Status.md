@@ -30,7 +30,7 @@
 | **Metal** | [b1](Metal-iOS-xcode11.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.2-beta1) **pramit** <br>  | - | - | [b2](NetworkExtension-macOS-xcode11.2-beta2) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode11.2-beta1) **Rolf PR7274** <br>  | [b1](Photos-tvOS-xcode11.2-beta1) **Rolf PR7274** <br>  | - | [b2](Photos-macOS-xcode11.2-beta2) **Rolf PR7274** <br>  |
-| **PhotosUI** | [b1](PhotosUI-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
+| ~~PhotosUI~~ | [~~b1~~](PhotosUI-iOS-xcode11.2-beta1) *nothing* <br>  | - | - | - |
 | ~~QuartzCore~~ | - | [~~b1~~](QuartzCore-tvOS-xcode11.2-beta1) *nothing* <br>  | - | - |
 | **Security** | [b1](Security-iOS-xcode11.2-beta1) **???** <br>  | [b1](Security-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Security-watchOS-xcode11.2-beta1) **???** <br>  | [b2](Security-macOS-xcode11.2-beta2) **???** <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11.2-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode11.2-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode11.2-beta1) **???** <br>  | [b2](SpriteKit-macOS-xcode11.2-beta2) **???** <br>  |
