@@ -28,7 +28,7 @@
 | **IOUSBHost** | - | - | - | [b2](IOUSBHost-macOS-xcode11.2-beta2) **???** <br>  |
 | **MapKit** | [b2](MapKit-iOS-xcode11.2-beta2) **Whitney** <br>  | [b2](MapKit-tvOS-xcode11.2-beta2) **Whitney** <br>  | [b2](MapKit-watchOS-xcode11.2-beta2) **Whitney** <br>  | [b2](MapKit-macOS-xcode11.2-beta2) **???** <br>  |
 | **Metal** | [b1](Metal-iOS-xcode11.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
-| **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.2-beta1) **pramit** <br>  | - | - | [b2](NetworkExtension-macOS-xcode11.2-beta2) **???** <br>  |
+| NetworkExtension | [~~b1~~](NetworkExtension-iOS-xcode11.2-beta1) [PR7285](https://github.com/xamarin/xamarin-macios/pull/7285) <br>  | - | - | [~~b2~~](NetworkExtension-macOS-xcode11.2-beta2) [PR7285](https://github.com/xamarin/xamarin-macios/pull/7285) <br>  |
 | **Photos** | [b1](Photos-iOS-xcode11.2-beta1) **Rolf PR7274** <br>  | [b1](Photos-tvOS-xcode11.2-beta1) **Rolf PR7274** <br>  | - | [b2](Photos-macOS-xcode11.2-beta2) **Rolf PR7274** <br>  |
 | ~~PhotosUI~~ | [~~b1~~](PhotosUI-iOS-xcode11.2-beta1) *nothing* <br>  | - | - | - |
 | ~~QuartzCore~~ | - | [~~b1~~](QuartzCore-tvOS-xcode11.2-beta1) *nothing* <br>  | - | - |
