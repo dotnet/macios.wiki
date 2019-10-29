@@ -19,7 +19,7 @@
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode11.2-beta1) **???** <br>  | - | - | [b2](CoreTelephony-macOS-xcode11.2-beta2) **???** <br>  |
 | ~~CoreText~~ | [~~b1~~](CoreText-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | **ExternalAccessory** | [b2](ExternalAccessory-iOS-xcode11.2-beta2) **???** <br>  | [b2](ExternalAccessory-tvOS-xcode11.2-beta2) **???** <br>  | - | [b2](ExternalAccessory-macOS-xcode11.2-beta2) **???** <br>  |
-| **FileProvider** | [b1](FileProvider-iOS-xcode11.2-beta1) **???** <br>  [b2](FileProvider-iOS-xcode11.2-beta2) **???** <br>  | - | - | [b2](FileProvider-macOS-xcode11.2-beta2) **???** <br>  |
+| **FileProvider** | [b1](FileProvider-iOS-xcode11.2-beta1) **???** <br>  [~~b2~~](FileProvider-iOS-xcode11.2-beta2) *nothing* <br>  | - | - | [b2](FileProvider-macOS-xcode11.2-beta2) **???** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode11.2-beta1) **???** <br>  | [b2](Foundation-macOS-xcode11.2-beta2) **???** <br>  |
 | ~~HealthKit~~ | - | - | [~~b1~~](HealthKit-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | HomeKit | [~~b1~~](HomeKit-iOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | [~~b1~~](HomeKit-tvOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | [~~b1~~](HomeKit-watchOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | - |
