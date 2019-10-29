@@ -13,7 +13,7 @@
 | **CoreData** | [b2](CoreData-iOS-xcode11.2-beta2) **???** <br>  | - | - | [b2](CoreData-macOS-xcode11.2-beta2) **???** <br>  |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode11.2-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode11.2-beta1) **???** <br>  | [b2](CoreFoundation-macOS-xcode11.2-beta2) **???** <br>  |
 | **CoreGraphics** | - | - | - | [b2](CoreGraphics-macOS-xcode11.2-beta2) **???** <br>  |
-| **CoreLocation** | [b1](CoreLocation-iOS-xcode11.2-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode11.2-beta1) **???** <br>  | [b2](CoreLocation-macOS-xcode11.2-beta2) **???** <br>  |
+| **CoreLocation** | [b1](CoreLocation-iOS-xcode11.2-beta1) **Whitney** <br>  | [b1](CoreLocation-tvOS-xcode11.2-beta1) **Whitney** <br>  | [~~b1~~](CoreLocation-watchOS-xcode11.2-beta1) *nothing* <br>  | [b2](CoreLocation-macOS-xcode11.2-beta2) **Whitney** <br>  |
 | **CoreMedia** | [b2](CoreMedia-iOS-xcode11.2-beta2) **???** <br>  | [b2](CoreMedia-tvOS-xcode11.2-beta2) **???** <br>  | [b2](CoreMedia-watchOS-xcode11.2-beta2) **???** <br>  | [b2](CoreMedia-macOS-xcode11.2-beta2) **???** <br>  |
 | **CoreNFC** | [b1](CoreNFC-iOS-xcode11.2-beta1) **???** <br>  | - | - | - |
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode11.2-beta1) **???** <br>  | - | - | [b2](CoreTelephony-macOS-xcode11.2-beta2) **???** <br>  |
