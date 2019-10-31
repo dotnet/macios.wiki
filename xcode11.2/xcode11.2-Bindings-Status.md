@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **AppKit** | - | - | - | [b2](AppKit-macOS-xcode11.2-beta2) **???** <br>  |
+| **AppKit** | - | - | - | [b2](AppKit-macOS-xcode11.2-beta2) **???** <br>  [final](AppKit-macOS-xcode11.2-final) **???** <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode11.2-beta1) [PR7324](https://github.com/xamarin/xamarin-macios/pull/7324) <br>  | - | - | - |
 | AuthenticationServices | [~~b1~~](AuthenticationServices-iOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b1~~](AuthenticationServices-tvOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b1~~](AuthenticationServices-watchOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b2~~](AuthenticationServices-macOS-xcode11.2-beta2) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  |
 | **AVFoundation** | - | [~~b1~~](AVFoundation-tvOS-xcode11.2-beta1) *nothing* <br>  | [b1](AVFoundation-watchOS-xcode11.2-beta1) **Whitney** <br>  | - |
@@ -35,7 +35,7 @@
 | **Security** | [~~b1~~](Security-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](Security-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode11.2-beta1) *nothing* <br>  | [b2](Security-macOS-xcode11.2-beta2) **???** <br>  |
 | ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode11.2-beta1) *nothing* <br>  | [~~b2~~](SpriteKit-macOS-xcode11.2-beta2) *nothing* <br>  |
 | StoreKit | [~~b1~~](StoreKit-iOS-xcode11.2-beta1) *nothing* <br>  [~~b2~~](StoreKit-iOS-xcode11.2-beta2) [PR7294](https://github.com/xamarin/xamarin-macios/pull/7294) <br>  | [~~b1~~](StoreKit-tvOS-xcode11.2-beta1) *nothing* <br>  [~~b2~~](StoreKit-tvOS-xcode11.2-beta2) [PR7294](https://github.com/xamarin/xamarin-macios/pull/7294) <br>  | - | [~~b2~~](StoreKit-macOS-xcode11.2-beta2) *nothing* <br>  |
-| **TVMLKit** | - | [b2](TVMLKit-tvOS-xcode11.2-beta2) **waleed PR7292** <br>  | - | - |
+| **TVMLKit** | - | [b2](TVMLKit-tvOS-xcode11.2-beta2) **waleed PR7292** <br>  [final](TVMLKit-tvOS-xcode11.2-final) **???** <br>  | - | - |
 | UIKit | [~~b1~~](UIKit-iOS-xcode11.2-beta1) *nothing* <br>  [~~b2~~](UIKit-iOS-xcode11.2-beta2) [PR7290](https://github.com/xamarin/xamarin-macios/pull/7290) <br>  | [~~b1~~](UIKit-tvOS-xcode11.2-beta1) *nothing* <br>  [~~b2~~](UIKit-tvOS-xcode11.2-beta2) [PR7290](https://github.com/xamarin/xamarin-macios/pull/7290) <br>  | [~~b1~~](UIKit-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | WatchKit | - | - | [~~b1~~](WatchKit-watchOS-xcode11.2-beta1) [PR7202](https://github.com/xamarin/xamarin-macios/pull/7202) <br>  | - |
 ### HOWTO
