@@ -131,16 +131,20 @@ foreach (var framework in frameworks) {
 	table.AppendLine (sb.ToString ());
 }
 
-table.AppendLine ("### HOWTO");
+table.AppendLine ("❓ **HOWTO**");
 table.AppendLine ("* When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.");
-table.AppendLine ("* When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.");
-table.AppendLine ("* When the PR has been merged: empty the entire API diff file and keep the framework line and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.");
-table.AppendLine ("* Finally run `make` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` along with your changes (substitute `xcode9` with the current binding season).");
+table.AppendLine ("* When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.");
+table.AppendLine ("* Finally run `make` to regenerate the table, `git add xcode11/` and `git commit` (substitute `xcode11` with the current binding season).");
 
-table.AppendLine ("### Legend");
-table.AppendLine ("* There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);");
-table.AppendLine ("* The bindings are not complete for frameworks in **bold**;");
-table.AppendLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations;")
+table.AppendLine ("⚠️ **Warnings**");
+table.AppendLine ("* Please **never** remove content, except for noise, from the diffs files (needed by reviewers).");
+table.AppendLine ("* Never update the `Bindings-Status.md` file directly, always update the diffs files and do `make`.");
+table.AppendLine ("* A PR URL in the bindings file shows the work done/being-done and not what the current packages ship.");
+
+table.AppendLine ("ℹ️ **Legend**");
+table.AppendLine ("* `*nothing*` **means there is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers).");
+table.AppendLine ("* The bindings are not complete for frameworks in **bold**.");
+table.AppendLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations.")
 
 File.WriteAllText (Path.Combine (xcode, $"{xcode}-Bindings-Status.md"), table.ToString ());
 Environment.Exit (0);

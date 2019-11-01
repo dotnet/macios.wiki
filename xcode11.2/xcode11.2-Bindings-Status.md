@@ -38,12 +38,15 @@
 | TVMLKit | - | [~~b2~~](TVMLKit-tvOS-xcode11.2-beta2) [PR7292](https://github.com/xamarin/xamarin-macios/pull/7292) <br>  [~~final~~](TVMLKit-tvOS-xcode11.2-final) *nothing* <br>  | - | - |
 | UIKit | [~~b1~~](UIKit-iOS-xcode11.2-beta1) *nothing* <br>  [~~b2~~](UIKit-iOS-xcode11.2-beta2) [PR7290](https://github.com/xamarin/xamarin-macios/pull/7290) <br>  | [~~b1~~](UIKit-tvOS-xcode11.2-beta1) *nothing* <br>  [~~b2~~](UIKit-tvOS-xcode11.2-beta2) [PR7290](https://github.com/xamarin/xamarin-macios/pull/7290) <br>  | [~~b1~~](UIKit-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | WatchKit | - | - | [~~b1~~](WatchKit-watchOS-xcode11.2-beta1) [PR7202](https://github.com/xamarin/xamarin-macios/pull/7202) <br>  | - |
-### HOWTO
+❓ **HOWTO**
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
-* When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
-* When the PR has been merged: empty the entire API diff file and keep the framework line and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.
-* Finally run `make` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` along with your changes (substitute `xcode9` with the current binding season).
-### Legend
-* There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
-* The bindings are not complete for frameworks in **bold**;
-* Bindings are done (does not mean tested or final) for frameworks without text decorations;
+* When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
+* Finally run `make` to regenerate the table, `git add xcode11/` and `git commit` (substitute `xcode11` with the current binding season).
+⚠️ **Warnings**
+* Please **never** remove content, except for noise, from the diffs files (needed by reviewers).
+* Never update the `Bindings-Status.md` file directly, always update the diffs files and do `make`.
+* A PR URL in the bindings file shows the work done/being-done and not what the current packages ship.
+ℹ️ **Legend**
+* `*nothing*` **means there is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers).
+* The bindings are not complete for frameworks in **bold**.
+* Bindings are done (does not mean tested or final) for frameworks without text decorations.
