@@ -5,7 +5,7 @@
 | **AppKit** | - | - | - | [b2](AppKit-macOS-xcode11.2-beta2) **???** <br>  [final](AppKit-macOS-xcode11.2-final) **???** <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode11.2-beta1) [PR7324](https://github.com/xamarin/xamarin-macios/pull/7324) <br>  | - | - | - |
 | AuthenticationServices | [~~b1~~](AuthenticationServices-iOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b1~~](AuthenticationServices-tvOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b1~~](AuthenticationServices-watchOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b2~~](AuthenticationServices-macOS-xcode11.2-beta2) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  |
-| **AVFoundation** | - | [~~b1~~](AVFoundation-tvOS-xcode11.2-beta1) *nothing* <br>  | [b1](AVFoundation-watchOS-xcode11.2-beta1) **Whitney** <br>  | - |
+| ~~AVFoundation~~ | - | [~~b1~~](AVFoundation-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](AVFoundation-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | ~~BusinessChat~~ | - | - | - | [~~b2~~](BusinessChat-macOS-xcode11.2-beta2) *nothing* <br>  |
 | CallKit | [~~b2~~](CallKit-iOS-xcode11.2-beta2) [PR7322](https://github.com/xamarin/xamarin-macios/pull/7322) <br>  | - | - | [~~b2~~](CallKit-macOS-xcode11.2-beta2) [PR7322](https://github.com/xamarin/xamarin-macios/pull/7322) <br>  |
 | CoreAudioTypes | - | - | [~~b1~~](CoreAudioTypes-watchOS-xcode11.2-beta1) [PR7185](https://github.com/xamarin/xamarin-macios/pull/7185) <br>  | - |
