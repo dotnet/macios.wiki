@@ -16,7 +16,7 @@
 | ~~CoreLocation~~ | [~~b1~~](CoreLocation-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreLocation-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreLocation-watchOS-xcode11.2-beta1) *nothing* <br>  | [~~b2~~](CoreLocation-macOS-xcode11.2-beta2) *nothing* <br>  |
 | CoreMedia | [~~b2~~](CoreMedia-iOS-xcode11.2-beta2) [PR7329](https://github.com/xamarin/xamarin-macios/pull/7329) <br>  | [~~b2~~](CoreMedia-tvOS-xcode11.2-beta2) [PR7329](https://github.com/xamarin/xamarin-macios/pull/7329) <br>  | [~~b2~~](CoreMedia-watchOS-xcode11.2-beta2) [PR7329](https://github.com/xamarin/xamarin-macios/pull/7329) <br>  | [~~b2~~](CoreMedia-macOS-xcode11.2-beta2) [PR7329](https://github.com/xamarin/xamarin-macios/pull/7329) <br>  |
 | ~~CoreNFC~~ | [~~b1~~](CoreNFC-iOS-xcode11.2-beta1) *nothing* <br>  | - | - | - |
-| **CoreTelephony** | [b1](CoreTelephony-iOS-xcode11.2-beta1) **???** <br>  | - | - | [b2](CoreTelephony-macOS-xcode11.2-beta2) **???** <br>  |
+| ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode11.2-beta1) *nothing* <br>  | - | - | [~~b2~~](CoreTelephony-macOS-xcode11.2-beta2) *nothing* <br>  |
 | ~~CoreText~~ | [~~b1~~](CoreText-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | ~~ExternalAccessory~~ | [~~b2~~](ExternalAccessory-iOS-xcode11.2-beta2) *nothing* <br>  | [~~b2~~](ExternalAccessory-tvOS-xcode11.2-beta2) *nothing* <br>  | - | [~~b2~~](ExternalAccessory-macOS-xcode11.2-beta2) *nothing* <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode11.2-beta1) **waleed** <br>  [~~b2~~](FileProvider-iOS-xcode11.2-beta2) *nothing* <br>  | - | - | [b2](FileProvider-macOS-xcode11.2-beta2) **???** <br>  |
