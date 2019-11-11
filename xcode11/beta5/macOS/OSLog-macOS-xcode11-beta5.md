@@ -1,5 +1,7 @@
 #OSLog.framework
 
+##waleed
+
 ``` diff
 diff -ruN /tmp/16603-10181OSLog.framework/Headers/Entry.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OSLog.framework/Headers/Entry.h
 --- /tmp/16603-10181OSLog.framework/Headers/Entry.h	1969-12-31 19:00:00.000000000 -0500

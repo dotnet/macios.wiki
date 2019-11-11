@@ -4,7 +4,7 @@ include $(TOP)/Make.config
 XCODE_OLD=/Applications/Xcode112-beta2.app
 XCODE_NEW=/Applications/Xcode112.app
 
-BRANCH?=xcode11.2
+BRANCH?=xcode11
 WIKI=.
 SUFFIX=final
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
