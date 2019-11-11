@@ -27,7 +27,7 @@
 | **Intents** | [b1](Intents-iOS-xcode11.2-beta1) **pramit** <br>  | - | [b1](Intents-watchOS-xcode11.2-beta1) **pramit** <br>  | [b2](Intents-macOS-xcode11.2-beta2) **pramit** <br>  |
 | **IOUSBHost** | - | - | - | [b2](IOUSBHost-macOS-xcode11.2-beta2) **???** <br>  |
 | MapKit | [~~b2~~](MapKit-iOS-xcode11.2-beta2) [PR7331](https://github.com/xamarin/xamarin-macios/pull/7331) <br>  | [~~b2~~](MapKit-tvOS-xcode11.2-beta2) [PR7331](https://github.com/xamarin/xamarin-macios/pull/7331) <br>  | [~~b2~~](MapKit-watchOS-xcode11.2-beta2) [PR7331](https://github.com/xamarin/xamarin-macios/pull/7331) <br>  | [~~b2~~](MapKit-macOS-xcode11.2-beta2) [PR7331](https://github.com/xamarin/xamarin-macios/pull/7331) <br>  |
-| **Metal** | [b1](Metal-iOS-xcode11.2-beta1) **???** <br>  | [b1](Metal-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
+| **Metal** | [b1](Metal-iOS-xcode11.2-beta1) **Alex** <br>  | [b1](Metal-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
 | NetworkExtension | [~~b1~~](NetworkExtension-iOS-xcode11.2-beta1) [PR7285](https://github.com/xamarin/xamarin-macios/pull/7285) <br>  | - | - | [~~b2~~](NetworkExtension-macOS-xcode11.2-beta2) [PR7285](https://github.com/xamarin/xamarin-macios/pull/7285) <br>  |
 | Photos | [~~b1~~](Photos-iOS-xcode11.2-beta1) [PR7274](https://github.com/xamarin/xamarin-macios/pull/7274) <br>  | [~~b1~~](Photos-tvOS-xcode11.2-beta1) [PR7274](https://github.com/xamarin/xamarin-macios/pull/7274) <br>  | - | [~~b2~~](Photos-macOS-xcode11.2-beta2) [PR7274](https://github.com/xamarin/xamarin-macios/pull/7274) <br>  |
 | ~~PhotosUI~~ | [~~b1~~](PhotosUI-iOS-xcode11.2-beta1) *nothing* <br>  | - | - | - |
