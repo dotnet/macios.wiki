@@ -147,12 +147,15 @@
 | WatchKit | [~~b1~~](WatchKit-iOS-xcode11-beta1) [PR6503](https://github.com/xamarin/xamarin-macios/pull/6503) <br>  | - | [~~b1~~](WatchKit-watchOS-xcode11-beta1) [PR6882](https://github.com/xamarin/xamarin-macios/pull/6882) <br>  [~~b2~~](WatchKit-watchOS-xcode11-beta2) *nothing* <br>  [~~b3~~](WatchKit-watchOS-xcode11-beta3) [PR6882](https://github.com/xamarin/xamarin-macios/pull/6882) <br>  [~~b4~~](WatchKit-watchOS-xcode11-beta4) [PR6882](https://github.com/xamarin/xamarin-macios/pull/6882) <br>  [~~b5~~](WatchKit-watchOS-xcode11-beta5) *nothing* <br>  [~~b6~~](WatchKit-watchOS-xcode11-beta6) *nothing* <br>  [~~b7~~](WatchKit-watchOS-xcode11-beta7) *nothing* <br>  [~~GM~~](WatchKit-watchOS-xcode11-GM) *nothing* <br>  | - |
 | WebKit | [~~b1~~](WebKit-iOS-xcode11-beta1) [PR6292](https://github.com/xamarin/xamarin-macios/pull/6292) <br>  [~~b2~~](WebKit-iOS-xcode11-beta2) [PR6354](https://github.com/xamarin/xamarin-macios/pull/6354) <br>  [~~b3~~](WebKit-iOS-xcode11-beta3) [PR6496](https://github.com/xamarin/xamarin-macios/pull/6496) <br>  [~~b5~~](WebKit-iOS-xcode11-beta5) *nothing* <br>  [~~GM~~](WebKit-iOS-xcode11-GM) *nothing* <br>  | - | - | [~~b1~~](WebKit-macOS-xcode11-beta1) [PR6292](https://github.com/xamarin/xamarin-macios/pull/6292) <br>  [~~b2~~](WebKit-macOS-xcode11-beta2) [PR6354](https://github.com/xamarin/xamarin-macios/pull/6354) <br>  [~~b3~~](WebKit-macOS-xcode11-beta3) [PR6496](https://github.com/xamarin/xamarin-macios/pull/6496) <br>  [~~b5~~](WebKit-macOS-xcode11-beta5) *nothing* <br>  [~~b6~~](WebKit-macOS-xcode11-beta6) *nothing* <br>  |
 | ~~WiFi~~ | [~~b1~~](WiFi-iOS-xcode11-beta1) *nothing* <br>  [~~b2~~](WiFi-iOS-xcode11-beta2) *nothing* <br>  | [~~b1~~](WiFi-tvOS-xcode11-beta1) *nothing* <br>  [~~b2~~](WiFi-tvOS-xcode11-beta2) *nothing* <br>  | - | [~~b1~~](WiFi-macOS-xcode11-beta1) *nothing* <br>  [~~b2~~](WiFi-macOS-xcode11-beta2) *nothing* <br>  |
-### HOWTO
+### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
-* When you create a PR for a given framework please add its number after your name (e.g. `PR3000`). This makes it easier to review the PR (the diff will still be available and we can see progress more accurately.
-* When the PR has been merged: empty the entire API diff file and keep the framework line and add the PR URL instead (just the link, no `##`), below the framework name. E.g: `https://github.com/link/to/PR`.
-* Finally run `make` to renegerate the table and commit `xcode9/xcode9-Bindings-Status.md` along with your changes (substitute `xcode9` with the current binding season).
-### Legend
-* There is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers);
-* The bindings are not complete for frameworks in **bold**;
-* Bindings are done (does not mean tested or final) for frameworks without text decorations;
+* When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
+* Finally run `make` to regenerate the table, `git add xcode11/` and `git commit` (substitute `xcode11` with the current binding season).
+### ⚠️ Warnings
+* Please **never** remove content, except for noise, from the diffs files (needed by reviewers).
+* Never update the `Bindings-Status.md` file directly, always update the diffs files and do `make`.
+* A PR URL in the bindings file shows the work done/being-done and not what the current packages ship.
+### ℹ️ Legend
+* `*nothing*` **means there is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers).
+* The bindings are not complete for frameworks in **bold**.
+* Bindings are done (does not mean tested or final) for frameworks without text decorations.
