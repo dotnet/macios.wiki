@@ -9,7 +9,7 @@
 | ~~BusinessChat~~ | - | - | - | [~~b2~~](BusinessChat-macOS-xcode11.2-beta2) *nothing* <br>  |
 | CallKit | [~~b2~~](CallKit-iOS-xcode11.2-beta2) [PR7322](https://github.com/xamarin/xamarin-macios/pull/7322) <br>  | - | - | [~~b2~~](CallKit-macOS-xcode11.2-beta2) [PR7322](https://github.com/xamarin/xamarin-macios/pull/7322) <br>  |
 | CoreAudioTypes | - | - | [~~b1~~](CoreAudioTypes-watchOS-xcode11.2-beta1) [PR7185](https://github.com/xamarin/xamarin-macios/pull/7185) <br>  | - |
-| **CoreBluetooth** | [~~b1~~](CoreBluetooth-iOS-xcode11.2-beta1) *nothing* <br>  | [b1](CoreBluetooth-tvOS-xcode11.2-beta1) **waleed** <br>  | [b1](CoreBluetooth-watchOS-xcode11.2-beta1) **waleed** <br>  | - |
+| ~~CoreBluetooth~~ | [~~b1~~](CoreBluetooth-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreBluetooth-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreBluetooth-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | ~~CoreData~~ | [~~b2~~](CoreData-iOS-xcode11.2-beta2) *nothing* <br>  | - | - | [~~b2~~](CoreData-macOS-xcode11.2-beta2) *nothing* <br>  |
 | ~~CoreFoundation~~ | [~~b1~~](CoreFoundation-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-watchOS-xcode11.2-beta1) *nothing* <br>  | [~~b2~~](CoreFoundation-macOS-xcode11.2-beta2) *nothing* <br>  |
 | CoreGraphics | - | - | - | [~~b2~~](CoreGraphics-macOS-xcode11.2-beta2) [PR7327](https://github.com/xamarin/xamarin-macios/pull/7327) <br>  |
