@@ -1,6 +1,6 @@
 #AppKit.framework
 
-## pramit PR7178 PR7215 PR7261 PR7295
+https://github.com/xamarin/xamarin-macios/pull/7187
 
 ``` diff
 +// Supported values for NSTextScalingDocumentAttribute, NSSourceTextScalingDocumentAttribute, NSTargetTextScalingDocumentOption, NSSourceTextScalingDocumentOption

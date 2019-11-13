@@ -1,5 +1,7 @@
 #AppKit.framework
 
+https://github.com/xamarin/xamarin-macios/pull/7295
+
 ``` diff
 diff -ruN /tmp/77432-23849/AppKit.framework/Headers/NSItemProvider.h /Applications/Xcode11-beta7.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSItemProvider.h
 --- /tmp/77432-23849/AppKit.framework/Headers/NSItemProvider.h	2019-08-27 14:45:21.000000000 -0400
