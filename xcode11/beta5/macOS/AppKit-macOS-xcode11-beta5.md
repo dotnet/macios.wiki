@@ -1,5 +1,7 @@
 #AppKit.framework
 
+https://github.com/xamarin/xamarin-macios/pull/7295
+
 ``` diff
 diff -ruN /tmp/16603-10181/AppKit.framework/Headers/AppKit.h /Applications/Xcode11-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h
 --- /tmp/16603-10181/AppKit.framework/Headers/AppKit.h	2019-07-29 14:47:05.000000000 -0400

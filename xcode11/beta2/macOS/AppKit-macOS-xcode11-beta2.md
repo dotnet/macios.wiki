@@ -1,5 +1,7 @@
 #AppKit.framework
 
+https://github.com/xamarin/xamarin-macios/pull/7215
+
 ``` diff
 +#pragma mark - Deprecated declarations
 +

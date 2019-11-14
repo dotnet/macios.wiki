@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **AppKit** | - | - | - | [b2](AppKit-macOS-xcode11.2-beta2) **???** <br>  [final](AppKit-macOS-xcode11.2-final) **???** <br>  |
+| ~~AppKit~~ | - | - | - | [~~b2~~](AppKit-macOS-xcode11.2-beta2) *nothing* <br>  [~~final~~](AppKit-macOS-xcode11.2-final) *nothing* <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode11.2-beta1) [PR7324](https://github.com/xamarin/xamarin-macios/pull/7324) <br>  | - | - | - |
 | AuthenticationServices | [~~b1~~](AuthenticationServices-iOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b1~~](AuthenticationServices-tvOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b1~~](AuthenticationServices-watchOS-xcode11.2-beta1) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  | [~~b2~~](AuthenticationServices-macOS-xcode11.2-beta2) [PR7315](https://github.com/xamarin/xamarin-macios/pull/7315) <br>  |
 | ~~AVFoundation~~ | - | [~~b1~~](AVFoundation-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](AVFoundation-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
@@ -20,12 +20,12 @@
 | ~~CoreText~~ | [~~b1~~](CoreText-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | ~~ExternalAccessory~~ | [~~b2~~](ExternalAccessory-iOS-xcode11.2-beta2) *nothing* <br>  | [~~b2~~](ExternalAccessory-tvOS-xcode11.2-beta2) *nothing* <br>  | - | [~~b2~~](ExternalAccessory-macOS-xcode11.2-beta2) *nothing* <br>  |
 | FileProvider | [~~b1~~](FileProvider-iOS-xcode11.2-beta1) [PR7384](https://github.com/xamarin/xamarin-macios/pull/7384) <br>  [~~b2~~](FileProvider-iOS-xcode11.2-beta2) *nothing* <br>  | - | - | [~~b2~~](FileProvider-macOS-xcode11.2-beta2) *nothing* <br>  |
-| **Foundation** | [b1](Foundation-iOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode11.2-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode11.2-beta1) **???** <br>  | [b2](Foundation-macOS-xcode11.2-beta2) **???** <br>  |
+| ~~Foundation~~ | [~~b1~~](Foundation-iOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](Foundation-tvOS-xcode11.2-beta1) *nothing* <br>  | [~~b1~~](Foundation-watchOS-xcode11.2-beta1) *nothing* <br>  | [~~b2~~](Foundation-macOS-xcode11.2-beta2) *nothing* <br>  |
 | ~~HealthKit~~ | - | - | [~~b1~~](HealthKit-watchOS-xcode11.2-beta1) *nothing* <br>  | - |
 | HomeKit | [~~b1~~](HomeKit-iOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | [~~b1~~](HomeKit-tvOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | [~~b1~~](HomeKit-watchOS-xcode11.2-beta1) [PR7268](https://github.com/xamarin/xamarin-macios/pull/7268) <br>  | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode11.2-beta1) **waleed** <br>  [b2](ImageIO-iOS-xcode11.2-beta2) **???** <br>  | [b1](ImageIO-tvOS-xcode11.2-beta1) **???** <br>  [b2](ImageIO-tvOS-xcode11.2-beta2) **???** <br>  | [b1](ImageIO-watchOS-xcode11.2-beta1) **???** <br>  [b2](ImageIO-watchOS-xcode11.2-beta2) **???** <br>  | [b2](ImageIO-macOS-xcode11.2-beta2) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11.2-beta1) **pramit** <br>  | - | [b1](Intents-watchOS-xcode11.2-beta1) **pramit** <br>  | [b2](Intents-macOS-xcode11.2-beta2) **pramit** <br>  |
-| **IOUSBHost** | - | - | - | [b2](IOUSBHost-macOS-xcode11.2-beta2) **???** <br>  |
+| ~~IOUSBHost~~ | - | - | - | [~~b2~~](IOUSBHost-macOS-xcode11.2-beta2) *nothing* <br>  |
 | MapKit | [~~b2~~](MapKit-iOS-xcode11.2-beta2) [PR7331](https://github.com/xamarin/xamarin-macios/pull/7331) <br>  | [~~b2~~](MapKit-tvOS-xcode11.2-beta2) [PR7331](https://github.com/xamarin/xamarin-macios/pull/7331) <br>  | [~~b2~~](MapKit-watchOS-xcode11.2-beta2) [PR7331](https://github.com/xamarin/xamarin-macios/pull/7331) <br>  | [~~b2~~](MapKit-macOS-xcode11.2-beta2) [PR7331](https://github.com/xamarin/xamarin-macios/pull/7331) <br>  |
 | **Metal** | [b1](Metal-iOS-xcode11.2-beta1) **Alex** <br>  | [b1](Metal-tvOS-xcode11.2-beta1) **???** <br>  | - | - |
 | NetworkExtension | [~~b1~~](NetworkExtension-iOS-xcode11.2-beta1) [PR7285](https://github.com/xamarin/xamarin-macios/pull/7285) <br>  | - | - | [~~b2~~](NetworkExtension-macOS-xcode11.2-beta2) [PR7285](https://github.com/xamarin/xamarin-macios/pull/7285) <br>  |

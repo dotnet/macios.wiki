@@ -11,13 +11,13 @@
 | ~~CoreBluetooth~~ | [~~GM~~](CoreBluetooth-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~CoreText~~ | [~~GM~~](CoreText-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~FileProvider~~ | [~~GM~~](FileProvider-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
-| **Foundation** | [GM](Foundation-iOS-xcode11.1-GM) **???** <br>  | - | - | - |
+| ~~Foundation~~ | [~~GM~~](Foundation-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~HealthKit~~ | [~~GM~~](HealthKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | HomeKit | [~~GM~~](HomeKit-iOS-xcode11.1-GM) [PR6979](https://github.com/xamarin/xamarin-macios/pull/6979) <br>  | - | - | - |
 | **Intents** | [GM](Intents-iOS-xcode11.1-GM) **alex** <br>  | - | - | - |
 | ~~LinkPresentation~~ | [~~GM~~](LinkPresentation-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | **Metal** | [GM](Metal-iOS-xcode11.1-GM) **alex** <br>  | - | - | - |
-| **MPSCore** | [GM](MPSCore-iOS-xcode11.1-GM) **pramit PR7330** <br>  | - | - | - |
+| MPSCore | [~~GM~~](MPSCore-iOS-xcode11.1-GM) [PR7330](https://github.com/xamarin/xamarin-macios/pull/7330) <br>  | - | - | - |
 | ~~MPSMatrix~~ | [~~GM~~](MPSMatrix-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~NetworkExtension~~ | [~~GM~~](NetworkExtension-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~PDFKit~~ | [~~GM~~](PDFKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
