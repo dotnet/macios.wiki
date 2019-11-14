@@ -1,5 +1,7 @@
 #CoreFoundation.framework
 
+https://github.com/xamarin/xamarin-macios/pull/7448
+
 ``` diff
 diff -ruN /tmp/68177-12107/CoreFoundation.framework/Headers/CFAttributedString.h /Applications/Xcode11-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAttributedString.h
 --- /tmp/68177-12107/CoreFoundation.framework/Headers/CFAttributedString.h	2019-06-05 16:45:05.000000000 -0700
