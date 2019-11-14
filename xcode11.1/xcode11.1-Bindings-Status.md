@@ -25,7 +25,7 @@
 | ~~Photos~~ | [~~GM~~](Photos-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~QuartzCore~~ | [~~GM~~](QuartzCore-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ReplayKit | [~~GM~~](ReplayKit-iOS-xcode11.1-GM) [PR6803](https://github.com/xamarin/xamarin-macios/pull/6803) <br>  | - | - | - |
-| **UIKit** | [GM](UIKit-iOS-xcode11.1-GM) **waleed** <br>  | - | - | - |
+| ~~UIKit~~ | [~~GM~~](UIKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~VideoSubscriberAccount~~ | [~~GM~~](VideoSubscriberAccount-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 | ~~WebKit~~ | [~~GM~~](WebKit-iOS-xcode11.1-GM) *nothing* <br>  | - | - | - |
 ### ❓ HOWTO
