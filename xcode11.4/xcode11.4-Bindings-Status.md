@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode11.4-beta1) **???** <br>  |
+| ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode11.4-beta1) **???** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode11.4-beta1) **???** <br>  | - | - | - |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode11.4-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode11.4-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode11.4-beta1) **???** <br>  | [b1](AuthenticationServices-macOS-xcode11.4-beta1) **???** <br>  |
