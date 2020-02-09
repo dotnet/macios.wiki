@@ -23,7 +23,7 @@
 | **FileProvider** | [b1](FileProvider-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode11.4-beta1) **???** <br>  |
 | ~~FinderSync~~ | - | - | - | [~~b1~~](FinderSync-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode11.4-beta1) **Alex [D]** <br>  | [~~b1~~](GameKit-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](GameKit-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](GameKit-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **HealthKit** | [b1](HealthKit-iOS-xcode11.4-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode11.4-beta1) **???** <br>  | - |
+| ~~HealthKit~~ | [~~b1~~](HealthKit-iOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](HealthKit-watchOS-xcode11.4-beta1) *nothing* <br>  | - |
 | ~~Help~~ | - | - | - | [~~b1~~](Help-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11.4-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Intents-macOS-xcode11.4-beta1) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode11.4-beta1) **???** <br>  |
