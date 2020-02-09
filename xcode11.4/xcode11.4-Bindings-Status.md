@@ -6,7 +6,7 @@
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode11.4-beta1) **Alex [D]** <br>  |
 | ~~ARKit~~ | [~~b1~~](ARKit-iOS-xcode11.4-beta1) *nothing* <br>  | - | - | - |
-| **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode11.4-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode11.4-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode11.4-beta1) **???** <br>  | [b1](AuthenticationServices-macOS-xcode11.4-beta1) **???** <br>  |
+| **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode11.4-beta1) **Alex [D]** <br>  | [b1](AuthenticationServices-tvOS-xcode11.4-beta1) **???** <br>  | [~~b1~~](AuthenticationServices-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](AuthenticationServices-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **AutomaticAssessmentConfiguration** | [b1](AutomaticAssessmentConfiguration-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](AutomaticAssessmentConfiguration-macOS-xcode11.4-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode11.4-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode11.4-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode11.4-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode11.4-beta1) **???** <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode11.4-beta1) **???** <br>  |
