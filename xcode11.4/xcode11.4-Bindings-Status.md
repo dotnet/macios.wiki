@@ -10,7 +10,7 @@
 | **AutomaticAssessmentConfiguration** | [b1](AutomaticAssessmentConfiguration-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](AutomaticAssessmentConfiguration-macOS-xcode11.4-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode11.4-beta1) **Alex [D]** <br>  | [~~b1~~](AVFoundation-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](AVFoundation-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](AVFoundation-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | - | [~~b1~~](CallKit-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **CarPlay** | [b1](CarPlay-iOS-xcode11.4-beta1) **???** <br>  | - | - | - |
+| **CarPlay** | [b1](CarPlay-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | - | - |
 | **ClassKit** | [b1](ClassKit-iOS-xcode11.4-beta1) **???** <br>  | - | - | - |
 | **Contacts** | [b1](Contacts-iOS-xcode11.4-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Contacts-macOS-xcode11.4-beta1) **???** <br>  |
 | **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode11.4-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode11.4-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode11.4-beta1) **???** <br>  | [b1](CoreBluetooth-macOS-xcode11.4-beta1) **???** <br>  |
