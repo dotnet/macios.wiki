@@ -27,7 +27,7 @@
 | ~~Help~~ | - | - | - | [~~b1~~](Help-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11.4-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Intents-macOS-xcode11.4-beta1) **???** <br>  |
 | ~~IOUSBHost~~ | - | - | - | [~~b1~~](IOUSBHost-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode11.4-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode11.4-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode11.4-beta1) **???** <br>  |
+| ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode11.4-beta1) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode11.4-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode11.4-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode11.4-beta1) **???** <br>  | - |
 | **Metal** | [b1](Metal-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](Metal-macOS-xcode11.4-beta1) **???** <br>  |
