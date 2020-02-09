@@ -19,7 +19,7 @@
 | ~~CoreMedia~~ | [~~b1~~](CoreMedia-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreMedia-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreMedia-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreMedia-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~CoreMIDI~~ | [~~b1~~](CoreMIDI-iOS-xcode11.4-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreMIDI-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **CoreText** | [b1](CoreText-iOS-xcode11.4-beta1) **Alex [D]** <br>  | [~~b1~~](CoreText-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreText-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **EventKitUI** | [b1](EventKitUI-iOS-xcode11.4-beta1) **???** <br>  | - | - | - |
+| ~~EventKitUI~~ | [~~b1~~](EventKitUI-iOS-xcode11.4-beta1) *nothing* <br>  | - | - | - |
 | **FileProvider** | [b1](FileProvider-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode11.4-beta1) **???** <br>  |
 | **FinderSync** | - | - | - | [b1](FinderSync-macOS-xcode11.4-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode11.4-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode11.4-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode11.4-beta1) **???** <br>  | [b1](GameKit-macOS-xcode11.4-beta1) **???** <br>  |
