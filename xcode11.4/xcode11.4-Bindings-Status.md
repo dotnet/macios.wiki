@@ -13,7 +13,7 @@
 | **CarPlay** | [b1](CarPlay-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | - | - |
 | **ClassKit** | [b1](ClassKit-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | - | - |
 | **Contacts** | [b1](Contacts-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | [~~b1~~](Contacts-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Contacts-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode11.4-beta1) **???** <br>  | [b1](CoreBluetooth-tvOS-xcode11.4-beta1) **???** <br>  | [b1](CoreBluetooth-watchOS-xcode11.4-beta1) **???** <br>  | [b1](CoreBluetooth-macOS-xcode11.4-beta1) **???** <br>  |
+| **CoreBluetooth** | [b1](CoreBluetooth-iOS-xcode11.4-beta1) **Alex [D]** <br>  | [~~b1~~](CoreBluetooth-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreBluetooth-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreBluetooth-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode11.4-beta1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode11.4-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode11.4-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode11.4-beta1) **???** <br>  |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode11.4-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode11.4-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode11.4-beta1) **???** <br>  | [b1](CoreLocation-macOS-xcode11.4-beta1) **???** <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode11.4-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode11.4-beta1) **???** <br>  | [b1](CoreMedia-watchOS-xcode11.4-beta1) **???** <br>  | [b1](CoreMedia-macOS-xcode11.4-beta1) **???** <br>  |
