@@ -36,7 +36,7 @@
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode11.4-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode11.4-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode11.4-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode11.4-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | [~~b1~~](PassKit-watchOS-xcode11.4-beta1) *nothing* <br>  | - |
-| **PCIDriverKit** | - | - | - | [b1](PCIDriverKit-macOS-xcode11.4-beta1) **???** <br>  |
+| ~~PCIDriverKit~~ | - | - | - | [~~b1~~](PCIDriverKit-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **Photos** | [b1](Photos-iOS-xcode11.4-beta1) **???** <br>  | [b1](Photos-tvOS-xcode11.4-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode11.4-beta1) **???** <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode11.4-beta1) **???** <br>  | - | - | - |
 | **Security** | [b1](Security-iOS-xcode11.4-beta1) **???** <br>  | [b1](Security-tvOS-xcode11.4-beta1) **???** <br>  | [b1](Security-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Security-macOS-xcode11.4-beta1) **???** <br>  |
