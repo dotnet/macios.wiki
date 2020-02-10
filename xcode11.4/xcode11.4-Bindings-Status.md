@@ -39,7 +39,7 @@
 | ~~PCIDriverKit~~ | - | - | - | [~~b1~~](PCIDriverKit-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~Photos~~ | [~~b1~~](Photos-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Photos-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](Photos-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | - | - |
-| **Security** | [b1](Security-iOS-xcode11.4-beta1) **???** <br>  | [b1](Security-tvOS-xcode11.4-beta1) **???** <br>  | [b1](Security-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Security-macOS-xcode11.4-beta1) **???** <br>  |
+| ~~Security~~ | [~~b1~~](Security-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode11.4-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode11.4-beta1) **???** <br>  | - | - |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11.4-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode11.4-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode11.4-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode11.4-beta1) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode11.4-beta1) **???** <br>  | - | - |
