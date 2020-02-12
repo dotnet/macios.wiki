@@ -1,8 +1,5 @@
 #CoreGraphics.framework
-##Alex [D]
-
-To be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/07dcab5e00bb014b812602a377060b0c36d1e777
+https://github.com/xamarin/xamarin-macios/pull/7865
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h
