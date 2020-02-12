@@ -1,8 +1,5 @@
 #AVFoundation.framework
-## Alex [D]
-
-To be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/f63dca7f0244e04ca78472a147713505a72b84b1
+https://github.com/xamarin/xamarin-macios/pull/7859
 
 ```diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDepthDataOutput.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVCaptureDepthDataOutput.h
