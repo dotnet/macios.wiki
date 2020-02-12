@@ -45,7 +45,7 @@
 | ~~TVMLKit~~ | - | [~~b1~~](TVMLKit-tvOS-xcode11.4-beta1) *nothing* <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode11.4-beta1) **Alex [D]** <br>  | [~~b1~~](UIKit-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](UIKit-watchOS-xcode11.4-beta1) *nothing* <br>  | - |
 | ~~VideoSubscriberAccount~~ | [~~b1~~](VideoSubscriberAccount-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **WebKit** | [b1](WebKit-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode11.4-beta1) **???** <br>  |
+| **WebKit** | [b1](WebKit-iOS-xcode11.4-beta1) **Whitney** <br>  | - | - | [b1](WebKit-macOS-xcode11.4-beta1) **Whitney** <br>  |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
