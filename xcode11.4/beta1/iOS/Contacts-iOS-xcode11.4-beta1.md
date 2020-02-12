@@ -1,8 +1,5 @@
 #Contacts.framework
-##Alex [D]
-
-To be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/b253cc8d4050ca7922a2a4baeca155e15dbac8a4
+https://github.com/xamarin/xamarin-macios/pull/7863
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNContactStore.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Contacts.framework/Headers/CNContactStore.h
