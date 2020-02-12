@@ -1,8 +1,5 @@
 #CoreBluetooth.framework
-##Alex [D]
-
-To be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/62578c8e508fa14de6419f053914875e374ce97d
+https://github.com/xamarin/xamarin-macios/pull/7864
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBError.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreBluetooth.framework/Headers/CBError.h
