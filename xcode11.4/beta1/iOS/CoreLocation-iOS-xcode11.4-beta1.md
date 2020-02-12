@@ -1,8 +1,5 @@
 #CoreLocation.framework
-## Alex [D]
-
-To be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/108ef5e807a1f925082e2131e515d8875bc77055
+https://github.com/xamarin/xamarin-macios/pull/7867
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocation.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreLocation.framework/Headers/CLLocation.h
