@@ -1,8 +1,5 @@
 #AuthenticationServices.framework
-##Alex [D]
-
-Pending PR:
-https://github.com/dalexsoto/xamarin-macios/commit/2661beb99b6924cc818e10d15a608e64bfe76c70
+https://github.com/xamarin/xamarin-macios/pull/7858
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AuthenticationServices.framework/Headers/ASCredentialProviderExtensionContext.h
