@@ -1,7 +1,5 @@
 #AppKit.framework
-##Alex [D]
-
-Pending PR https://github.com/dalexsoto/xamarin-macios/commit/d352e28cbccdc843741037612fa229d5eeab8ffe
+https://github.com/xamarin/xamarin-macios/pull/7857
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSDatePicker.h
