@@ -1,8 +1,5 @@
 #CoreText.framework
-##Alex [D]
-
-to be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/e04077812e0f1f508dd54c3434d192bcb2b9e676
+https://github.com/xamarin/xamarin-macios/pull/7868
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreText.framework/Headers/CTFontManager.h
