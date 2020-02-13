@@ -1,8 +1,5 @@
 #SafariServices.framework
-##Alex [D]
-
-To be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/f3a34c3d729c84a3eb87bd80f6cdf05f0f43b7ab
+https://github.com/xamarin/xamarin-macios/pull/7886
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFContentBlockerManager.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SafariServices.framework/Headers/SFContentBlockerManager.h
