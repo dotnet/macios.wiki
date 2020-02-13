@@ -1,8 +1,5 @@
 #PassKit.framework
-##Alex [D]
-
-To be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/f1832e9af6915315bcb8d4c6cab03ff948192776
+https://github.com/xamarin/xamarin-macios/pull/7885
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPassLibrary.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPassLibrary.h

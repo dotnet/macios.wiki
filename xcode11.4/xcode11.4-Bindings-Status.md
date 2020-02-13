@@ -35,7 +35,7 @@
 | ~~MPSNeuralNetwork~~ | [~~b1~~](MPSNeuralNetwork-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](MPSNeuralNetwork-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](MPSNeuralNetwork-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode11.4-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode11.4-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode11.4-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode11.4-beta1) **???** <br>  |
-| **PassKit** | [b1](PassKit-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | [~~b1~~](PassKit-watchOS-xcode11.4-beta1) *nothing* <br>  | - |
+| PassKit | [~~b1~~](PassKit-iOS-xcode11.4-beta1) [PR7885](https://github.com/xamarin/xamarin-macios/pull/7885) <br>  | - | [~~b1~~](PassKit-watchOS-xcode11.4-beta1) [PR7885](https://github.com/xamarin/xamarin-macios/pull/7885) <br>  | - |
 | ~~PCIDriverKit~~ | - | - | - | [~~b1~~](PCIDriverKit-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~Photos~~ | [~~b1~~](Photos-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Photos-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](Photos-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | - | - |
