@@ -28,7 +28,7 @@
 | **Intents** | [b1](Intents-iOS-xcode11.4-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Intents-macOS-xcode11.4-beta1) **???** <br>  |
 | ~~IOUSBHost~~ | - | - | - | [~~b1~~](IOUSBHost-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode11.4-beta1) **Alex [D]** <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode11.4-beta1) *nothing* <br>  |
+| LocalAuthentication | [~~b1~~](LocalAuthentication-iOS-xcode11.4-beta1) [PR7884](https://github.com/xamarin/xamarin-macios/pull/7884) <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode11.4-beta1) [PR7884](https://github.com/xamarin/xamarin-macios/pull/7884) <br>  |
 | ~~MediaPlayer~~ | [~~b1~~](MediaPlayer-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-watchOS-xcode11.4-beta1) *nothing* <br>  | - |
 | **Metal** | [b1](Metal-iOS-xcode11.4-beta1) **Alex [WIP]** <br>  | - | - | [b1](Metal-macOS-xcode11.4-beta1) **Alex [WIP]** <br>  |
 | **MPSImage** | [b1](MPSImage-iOS-xcode11.4-beta1) **???** <br>  | [b1](MPSImage-tvOS-xcode11.4-beta1) **???** <br>  | - | [b1](MPSImage-macOS-xcode11.4-beta1) **???** <br>  |
