@@ -41,7 +41,7 @@
 | SafariServices | [~~b1~~](SafariServices-iOS-xcode11.4-beta1) [PR7886](https://github.com/xamarin/xamarin-macios/pull/7886) <br>  | - | - | - |
 | ~~Security~~ | [~~b1~~](Security-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode11.4-beta1) *nothing* <br>  | - | - |
-| **StoreKit** | [b1](StoreKit-iOS-xcode11.4-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode11.4-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode11.4-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode11.4-beta1) **???** <br>  |
+| **StoreKit** | [b1](StoreKit-iOS-xcode11.4-beta1) **Whitney** <br>  | [b1](StoreKit-tvOS-xcode11.4-beta1) **Whitney** <br>  | [b1](StoreKit-watchOS-xcode11.4-beta1) **Whitney** <br>  | [b1](StoreKit-macOS-xcode11.4-beta1) **Whitney** <br>  |
 | ~~TVMLKit~~ | - | [~~b1~~](TVMLKit-tvOS-xcode11.4-beta1) *nothing* <br>  | - | - |
 | UIKit | [~~b1~~](UIKit-iOS-xcode11.4-beta1) [PR7887](https://github.com/xamarin/xamarin-macios/pull/7887) <br>  | [~~b1~~](UIKit-tvOS-xcode11.4-beta1) [PR7887](https://github.com/xamarin/xamarin-macios/pull/7887) <br>  | [~~b1~~](UIKit-watchOS-xcode11.4-beta1) [PR7887](https://github.com/xamarin/xamarin-macios/pull/7887) <br>  | - |
 | ~~VideoSubscriberAccount~~ | [~~b1~~](VideoSubscriberAccount-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11.4-beta1) *nothing* <br>  |
