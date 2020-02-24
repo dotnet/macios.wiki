@@ -26,7 +26,7 @@
 | ~~HealthKit~~ | [~~b1~~](HealthKit-iOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](HealthKit-watchOS-xcode11.4-beta1) *nothing* <br>  | - |
 | ~~Help~~ | - | - | - | [~~b1~~](Help-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11.4-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Intents-macOS-xcode11.4-beta1) **???** <br>  |
-| **IntentsUI** | [b2](IntentsUI-iOS-xcode11.4-beta2) **???** <br>  | - | - | - |
+| ~~IntentsUI~~ | [~~b2~~](IntentsUI-iOS-xcode11.4-beta2) *nothing* <br>  | - | - | - |
 | ~~IOUSBHost~~ | - | - | - | [~~b1~~](IOUSBHost-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11.4-beta1) *nothing* <br>  |
 | LocalAuthentication | [~~b1~~](LocalAuthentication-iOS-xcode11.4-beta1) [PR7884](https://github.com/xamarin/xamarin-macios/pull/7884) <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode11.4-beta1) [PR7884](https://github.com/xamarin/xamarin-macios/pull/7884) <br>  |
