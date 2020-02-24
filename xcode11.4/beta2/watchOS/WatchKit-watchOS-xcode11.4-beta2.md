@@ -1,4 +1,5 @@
 #WatchKit.framework
+https://github.com/xamarin/xamarin-macios/pull/7965
 
 ``` diff
 diff -ruN /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/WatchKit.framework/Headers/WKInterfaceDevice.h
