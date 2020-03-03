@@ -19,7 +19,6 @@
 | ~~CoreMedia~~ | [~~b1~~](CoreMedia-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreMedia-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreMedia-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](CoreMedia-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~CoreMIDI~~ | [~~b1~~](CoreMIDI-iOS-xcode11.4-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreMIDI-macOS-xcode11.4-beta1) *nothing* <br>  |
 | CoreText | [~~b1~~](CoreText-iOS-xcode11.4-beta1) [PR7868](https://github.com/xamarin/xamarin-macios/pull/7868) <br>  | [~~b1~~](CoreText-tvOS-xcode11.4-beta1) [PR7868](https://github.com/xamarin/xamarin-macios/pull/7868) <br>  | [~~b1~~](CoreText-watchOS-xcode11.4-beta1) [PR7868](https://github.com/xamarin/xamarin-macios/pull/7868) <br>  | [~~b1~~](CoreText-macOS-xcode11.4-beta1) [PR7868](https://github.com/xamarin/xamarin-macios/pull/7868) <br>  |
-| **DriverKit** | - | - | - | [b3](DriverKit-macOS-xcode11.4-beta3) **???** <br>  |
 | ~~EventKitUI~~ | [~~b1~~](EventKitUI-iOS-xcode11.4-beta1) *nothing* <br>  | - | - | - |
 | **FileProvider** | [b1](FileProvider-iOS-xcode11.4-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode11.4-beta1) **???** <br>  |
 | ~~FinderSync~~ | - | - | - | [~~b1~~](FinderSync-macOS-xcode11.4-beta1) *nothing* <br>  |
@@ -28,10 +27,8 @@
 | ~~Help~~ | - | - | - | [~~b1~~](Help-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode11.4-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Intents-macOS-xcode11.4-beta1) **???** <br>  |
 | ~~IntentsUI~~ | [~~b2~~](IntentsUI-iOS-xcode11.4-beta2) *nothing* <br>  | - | - | - |
-| **IOKit** | - | - | - | [b3](IOKit-macOS-xcode11.4-beta3) **???** <br>  |
 | ~~IOUSBHost~~ | - | - | - | [~~b1~~](IOUSBHost-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **Kernel** | - | - | - | [b3](Kernel-macOS-xcode11.4-beta3) **???** <br>  |
 | LocalAuthentication | [~~b1~~](LocalAuthentication-iOS-xcode11.4-beta1) [PR7884](https://github.com/xamarin/xamarin-macios/pull/7884) <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode11.4-beta1) [PR7884](https://github.com/xamarin/xamarin-macios/pull/7884) <br>  |
 | ~~MediaPlayer~~ | [~~b1~~](MediaPlayer-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-watchOS-xcode11.4-beta1) *nothing* <br>  | - |
 | **Metal** | [b1](Metal-iOS-xcode11.4-beta1) **Alex [WIP]** <br>  | - | - | [b1](Metal-macOS-xcode11.4-beta1) **Alex [WIP]** <br>  |
@@ -39,7 +36,6 @@
 | ~~MPSNeuralNetwork~~ | [~~b1~~](MPSNeuralNetwork-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](MPSNeuralNetwork-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](MPSNeuralNetwork-macOS-xcode11.4-beta1) *nothing* <br>  |
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode11.4-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode11.4-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode11.4-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.4-beta1) **???** <br>  [b3](NetworkExtension-iOS-xcode11.4-beta3) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode11.4-beta1) **???** <br>  [b3](NetworkExtension-macOS-xcode11.4-beta3) **???** <br>  |
-| **NetworkingDriverKit** | - | - | - | [b3](NetworkingDriverKit-macOS-xcode11.4-beta3) **???** <br>  |
 | **PassKit** | [~~b1~~](PassKit-iOS-xcode11.4-beta1) [PR7885](https://github.com/xamarin/xamarin-macios/pull/7885) <br>  [b3](PassKit-iOS-xcode11.4-beta3) **???** <br>  | - | [~~b1~~](PassKit-watchOS-xcode11.4-beta1) [PR7885](https://github.com/xamarin/xamarin-macios/pull/7885) <br>  [b3](PassKit-watchOS-xcode11.4-beta3) **???** <br>  | - |
 | **PCIDriverKit** | - | - | - | [~~b1~~](PCIDriverKit-macOS-xcode11.4-beta1) *nothing* <br>  [~~b2~~](PCIDriverKit-macOS-xcode11.4-beta2) *nothing* <br>  [b3](PCIDriverKit-macOS-xcode11.4-beta3) **???** <br>  |
 | ~~Photos~~ | [~~b1~~](Photos-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Photos-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](Photos-macOS-xcode11.4-beta1) *nothing* <br>  |
@@ -50,7 +46,6 @@
 | ~~SystemConfiguration~~ | [~~b2~~](SystemConfiguration-iOS-xcode11.4-beta2) *nothing* <br>  | [~~b2~~](SystemConfiguration-tvOS-xcode11.4-beta2) *nothing* <br>  | - | [~~b2~~](SystemConfiguration-macOS-xcode11.4-beta2) *nothing* <br>  |
 | ~~TVMLKit~~ | - | [~~b1~~](TVMLKit-tvOS-xcode11.4-beta1) *nothing* <br>  | - | - |
 | **UIKit** | [~~b1~~](UIKit-iOS-xcode11.4-beta1) [PR7887](https://github.com/xamarin/xamarin-macios/pull/7887) <br>  [~~b2~~](UIKit-iOS-xcode11.4-beta2) [PR7963](https://github.com/xamarin/xamarin-macios/pull/7963) <br>  [b3](UIKit-iOS-xcode11.4-beta3) **???** <br>  | [~~b1~~](UIKit-tvOS-xcode11.4-beta1) [PR7887](https://github.com/xamarin/xamarin-macios/pull/7887) <br>  [~~b2~~](UIKit-tvOS-xcode11.4-beta2) [PR7963](https://github.com/xamarin/xamarin-macios/pull/7963) <br>  [b3](UIKit-tvOS-xcode11.4-beta3) **???** <br>  | [~~b1~~](UIKit-watchOS-xcode11.4-beta1) [PR7887](https://github.com/xamarin/xamarin-macios/pull/7887) <br>  [~~b2~~](UIKit-watchOS-xcode11.4-beta2) [PR7963](https://github.com/xamarin/xamarin-macios/pull/7963) <br>  | - |
-| **USBDriverKit** | - | - | - | [b3](USBDriverKit-macOS-xcode11.4-beta3) **???** <br>  |
 | VideoSubscriberAccount | [~~b1~~](VideoSubscriberAccount-iOS-xcode11.4-beta1) *nothing* <br>  [~~b2~~](VideoSubscriberAccount-iOS-xcode11.4-beta2) [PR7964](https://github.com/xamarin/xamarin-macios/pull/7964) <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode11.4-beta1) *nothing* <br>  [~~b2~~](VideoSubscriberAccount-tvOS-xcode11.4-beta2) *nothing* <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode11.4-beta1) *nothing* <br>  [~~b2~~](VideoSubscriberAccount-macOS-xcode11.4-beta2) *nothing* <br>  |
 | **VideoToolbox** | [b3](VideoToolbox-iOS-xcode11.4-beta3) **???** <br>  | [b3](VideoToolbox-tvOS-xcode11.4-beta3) **???** <br>  | - | [b3](VideoToolbox-macOS-xcode11.4-beta3) **???** <br>  |
 | WatchKit | - | - | [~~b2~~](WatchKit-watchOS-xcode11.4-beta2) [PR7965](https://github.com/xamarin/xamarin-macios/pull/7965) <br>  | - |
