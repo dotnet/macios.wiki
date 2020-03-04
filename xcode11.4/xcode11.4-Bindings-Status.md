@@ -41,7 +41,7 @@
 | ~~Photos~~ | [~~b1~~](Photos-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Photos-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](Photos-macOS-xcode11.4-beta1) *nothing* <br>  |
 | SafariServices | [~~b1~~](SafariServices-iOS-xcode11.4-beta1) [PR7886](https://github.com/xamarin/xamarin-macios/pull/7886) <br>  | - | - | - |
 | ~~Security~~ | [~~b1~~](Security-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-tvOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-watchOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](Security-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **SpriteKit** | [~~b1~~](SpriteKit-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [b3](SpriteKit-macOS-xcode11.4-beta3) **???** <br>  |
+| ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b3~~](SpriteKit-macOS-xcode11.4-beta3) *nothing* <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode11.4-beta1) **Whitney** <br>  | [b1](StoreKit-tvOS-xcode11.4-beta1) **Whitney** <br>  | [b1](StoreKit-watchOS-xcode11.4-beta1) **Whitney** <br>  | [b1](StoreKit-macOS-xcode11.4-beta1) **Whitney** <br>  |
 | ~~SystemConfiguration~~ | [~~b2~~](SystemConfiguration-iOS-xcode11.4-beta2) *nothing* <br>  | [~~b2~~](SystemConfiguration-tvOS-xcode11.4-beta2) *nothing* <br>  | - | [~~b2~~](SystemConfiguration-macOS-xcode11.4-beta2) *nothing* <br>  |
 | ~~TVMLKit~~ | - | [~~b1~~](TVMLKit-tvOS-xcode11.4-beta1) *nothing* <br>  | - | - |
