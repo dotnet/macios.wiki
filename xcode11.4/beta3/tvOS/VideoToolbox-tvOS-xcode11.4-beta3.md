@@ -1,4 +1,5 @@
 #VideoToolbox.framework
+https://github.com/xamarin/xamarin-macios/pull/8043
 
 ``` diff
 diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTErrors.h /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTErrors.h
