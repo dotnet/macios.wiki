@@ -25,7 +25,7 @@
 | GameKit | [~~b1~~](GameKit-iOS-xcode11.4-beta1) [PR7869](https://github.com/xamarin/xamarin-macios/pull/7869) <br>  | [~~b1~~](GameKit-tvOS-xcode11.4-beta1) [PR7869](https://github.com/xamarin/xamarin-macios/pull/7869) <br>  | [~~b1~~](GameKit-watchOS-xcode11.4-beta1) [PR7869](https://github.com/xamarin/xamarin-macios/pull/7869) <br>  | [~~b1~~](GameKit-macOS-xcode11.4-beta1) [PR7869](https://github.com/xamarin/xamarin-macios/pull/7869) <br>  |
 | ~~HealthKit~~ | [~~b1~~](HealthKit-iOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](HealthKit-watchOS-xcode11.4-beta1) *nothing* <br>  | - |
 | ~~Help~~ | - | - | - | [~~b1~~](Help-macOS-xcode11.4-beta1) *nothing* <br>  |
-| **Intents** | [b1](Intents-iOS-xcode11.4-beta1) **???** <br>  | - | [b1](Intents-watchOS-xcode11.4-beta1) **???** <br>  | [b1](Intents-macOS-xcode11.4-beta1) **???** <br>  |
+| Intents | [~~b1~~](Intents-iOS-xcode11.4-beta1) [PR8025](https://github.com/xamarin/xamarin-macios/pull/8025) <br>  | - | [~~b1~~](Intents-watchOS-xcode11.4-beta1) [PR8025](https://github.com/xamarin/xamarin-macios/pull/8025) <br>  | [~~b1~~](Intents-macOS-xcode11.4-beta1) [PR8025](https://github.com/xamarin/xamarin-macios/pull/8025) <br>  |
 | ~~IntentsUI~~ | [~~b2~~](IntentsUI-iOS-xcode11.4-beta2) *nothing* <br>  | - | - | - |
 | ~~IOUSBHost~~ | - | - | - | [~~b1~~](IOUSBHost-macOS-xcode11.4-beta1) *nothing* <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode11.4-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode11.4-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode11.4-beta1) *nothing* <br>  |
