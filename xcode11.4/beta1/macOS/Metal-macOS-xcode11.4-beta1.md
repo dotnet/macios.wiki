@@ -1,8 +1,5 @@
 #Metal.framework
-## Alex [WIP]
-
-To be commited:
-https://github.com/dalexsoto/xamarin-macios/commit/4419c737ffdb97130d5233c40e125035cfbff7f5
+https://github.com/xamarin/xamarin-macios/pull/8055
 
 
 ``` diff
