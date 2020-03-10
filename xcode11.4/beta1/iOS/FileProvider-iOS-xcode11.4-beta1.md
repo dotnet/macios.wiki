@@ -1,7 +1,5 @@
 #FileProvider.framework
-
-
-No changes really for iOS but we must review NSFileProviderItem::isTrashed in macOS/iOS because it seems it got removed on the former.
+https://github.com/xamarin/xamarin-macios/pull/8075
 
 ``` diff
 diff -ruN /Applications/Xcode1131.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderActions.h /Applications/Xcode114-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/FileProvider.framework/Headers/NSFileProviderActions.h
