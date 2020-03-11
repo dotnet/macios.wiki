@@ -3,8 +3,8 @@ https://github.com/xamarin/xamarin-macios/pull/8054
 
 ``` diff
 diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindConfiguration.h /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindConfiguration.h
---- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindConfiguration.h	2020-02-12 01:10:10.000000000 -0500
-+++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindConfiguration.h	1969-12-31 19:00:00.000000000 -0500
+--- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindConfiguration.h    2020-02-12 01:10:10.000000000 -0500
++++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindConfiguration.h    1969-12-31 19:00:00.000000000 -0500
 @@ -1,51 +0,0 @@
 -/*
 -* Copyright (C) 2019 Apple Inc. All rights reserved.
@@ -58,8 +58,8 @@ diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.p
 -
 -NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindResult.h /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindResult.h
---- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindResult.h	2020-02-12 01:10:09.000000000 -0500
-+++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindResult.h	1969-12-31 19:00:00.000000000 -0500
+--- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindResult.h    2020-02-12 01:10:09.000000000 -0500
++++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKFindResult.h    1969-12-31 19:00:00.000000000 -0500
 @@ -1,40 +0,0 @@
 -/*
 -* Copyright (C) 2019 Apple Inc. All rights reserved.
@@ -102,8 +102,8 @@ diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.p
 -
 -NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPDFConfiguration.h /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPDFConfiguration.h
---- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPDFConfiguration.h	2020-02-12 01:10:09.000000000 -0500
-+++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPDFConfiguration.h	1969-12-31 19:00:00.000000000 -0500
+--- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPDFConfiguration.h    2020-02-12 01:10:09.000000000 -0500
++++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKPDFConfiguration.h    1969-12-31 19:00:00.000000000 -0500
 @@ -1,44 +0,0 @@
 -/*
 - * Copyright (C) 2019 Apple Inc. All rights reserved.
@@ -150,8 +150,8 @@ diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.p
 -
 -NS_ASSUME_NONNULL_END
 diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h
---- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h	2020-02-12 03:37:46.000000000 -0500
-+++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h	2020-02-28 10:43:32.000000000 -0500
+--- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h    2020-02-12 03:37:46.000000000 -0500
++++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WKWebView.h    2020-02-28 10:43:32.000000000 -0500
 @@ -35,10 +35,7 @@
  
  @class WKBackForwardList;
@@ -232,8 +232,8 @@ diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.p
  
  #if !TARGET_OS_IPHONE
 diff -ruN /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h
---- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h	2020-02-18 12:05:53.000000000 -0500
-+++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h	2020-02-28 07:37:56.000000000 -0500
+--- /Applications/Xcode114-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h    2020-02-18 12:05:53.000000000 -0500
++++ /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/WebKit.framework/Headers/WebKit.h    2020-02-28 07:37:56.000000000 -0500
 @@ -30,8 +30,6 @@
  #import <WebKit/WKContentRuleListStore.h>
  #import <WebKit/WKContextMenuElementInfo.h>
