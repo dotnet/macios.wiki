@@ -1,5 +1,5 @@
 #ARKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/8190
 
 ``` diff
 diff -ruN /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARConfiguration.h /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ARKit.framework/Headers/ARConfiguration.h
@@ -65,7 +65,7 @@ diff -ruN /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/iPhoneOS
 +//  ARMeshAnchor.h
 +//  ARKit
 +//
-+//  Copyright © 2019 Apple Inc. All rights reserved.
++//  Copyright &copy; 2019 Apple Inc. All rights reserved.
 +//
 +
 +#import <ARKit/ARAnchor.h>
@@ -100,7 +100,7 @@ diff -ruN /Applications/Xcode114-beta3.app/Contents/Developer/Platforms/iPhoneOS
 +//  ARMeshGeometry.h
 +//  ARKit
 +//
-+//  Copyright © 2019 Apple Inc. All rights reserved.
++//  Copyright &copy; 2019 Apple Inc. All rights reserved.
 +//
 +
 +#import <Foundation/Foundation.h>
