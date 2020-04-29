@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~CoreGraphics~~ | [~~b1~~](CoreGraphics-iOS-xcode11.5-beta1) *nothing* <br>  | - | - | - |
 | **ExposureNotification** | [b1](ExposureNotification-iOS-xcode11.5-beta1) **Alex** <br>  | - | - | - |
-| **Intents** | [b1](Intents-iOS-xcode11.5-beta1) **???** <br>  | - | - | - |
+| **Intents** | [b1](Intents-iOS-xcode11.5-beta1) **Alex** <br>  | - | - | - |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.5-beta1) **Alex** <br>  | - | - | - |
 | ~~PassKit~~ | [~~b1~~](PassKit-iOS-xcode11.5-beta1) *nothing* <br>  | - | - | - |
 | ~~UIKit~~ | [~~b1~~](UIKit-iOS-xcode11.5-beta1) *nothing* <br>  | - | - | - |
