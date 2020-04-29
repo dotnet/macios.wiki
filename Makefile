@@ -1,8 +1,8 @@
 TOP?=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode115-beta1.app
-XCODE_NEW=/Applications/Xcode1141.app
+XCODE_OLD=/Applications/Xcode1141.app
+XCODE_NEW=/Applications/Xcode115-beta1.app
 
 BRANCH?=xcode11.5
 WIKI=.
