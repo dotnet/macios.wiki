@@ -2,12 +2,12 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **CoreGraphics** | [b1](CoreGraphics-iOS-xcode11.5-beta1) **???** <br>  | - | - | - |
-| **ExposureNotification** | [b1](ExposureNotification-iOS-xcode11.5-beta1) **???** <br>  | - | - | - |
+| ~~CoreGraphics~~ | [~~b1~~](CoreGraphics-iOS-xcode11.5-beta1) *nothing* <br>  | - | - | - |
+| **ExposureNotification** | [b1](ExposureNotification-iOS-xcode11.5-beta1) **Alex** <br>  | - | - | - |
 | **Intents** | [b1](Intents-iOS-xcode11.5-beta1) **???** <br>  | - | - | - |
-| **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.5-beta1) **???** <br>  | - | - | - |
-| **PassKit** | [b1](PassKit-iOS-xcode11.5-beta1) **???** <br>  | - | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode11.5-beta1) **???** <br>  | - | - | - |
+| **NetworkExtension** | [b1](NetworkExtension-iOS-xcode11.5-beta1) **Alex** <br>  | - | - | - |
+| ~~PassKit~~ | [~~b1~~](PassKit-iOS-xcode11.5-beta1) *nothing* <br>  | - | - | - |
+| ~~UIKit~~ | [~~b1~~](UIKit-iOS-xcode11.5-beta1) *nothing* <br>  | - | - | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
