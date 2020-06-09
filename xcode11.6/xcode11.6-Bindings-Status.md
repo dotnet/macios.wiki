@@ -2,9 +2,9 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **ExposureNotification** | [b1](ExposureNotification-iOS-xcode11.6-beta1) **???** <br>  | - | - | - |
-| **HealthKit** | [b1](HealthKit-iOS-xcode11.6-beta1) **???** <br>  | - | - | - |
-| **PassKit** | [b1](PassKit-iOS-xcode11.6-beta1) **???** <br>  | - | - | - |
+| **ExposureNotification** | [b1](ExposureNotification-iOS-xcode11.6-beta1) **Alex** <br>  | - | - | - |
+| **HealthKit** | [b1](HealthKit-iOS-xcode11.6-beta1) **Alex** <br>  | - | - | - |
+| **PassKit** | [b1](PassKit-iOS-xcode11.6-beta1) **Alex** <br>  | - | - | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
