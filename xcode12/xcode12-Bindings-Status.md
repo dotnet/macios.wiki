@@ -8,7 +8,7 @@
 | **AdSupport** | [b1](AdSupport-iOS-xcode12-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AdSupport-macOS-xcode12-beta1) **???** <br>  |
 | **AppClip** | [b1](AppClip-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12-beta1) **???** <br>  |
-| **ApplicationServices** | - | - | - | [b1](ApplicationServices-macOS-xcode12-beta1) **???** <br>  |
+| ~~ApplicationServices~~ | - | - | - | [~~b1~~](ApplicationServices-macOS-xcode12-beta1) *nothing* <br>  |
 | **AppTrackingTransparency** | [b1](AppTrackingTransparency-iOS-xcode12-beta1) **???** <br>  | [b1](AppTrackingTransparency-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AppTrackingTransparency-macOS-xcode12-beta1) **???** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **AssetsLibrary** | [b1](AssetsLibrary-iOS-xcode12-beta1) **???** <br>  | - | - | - |
