@@ -127,7 +127,7 @@
 | **ScreenTime** | [b1](ScreenTime-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](ScreenTime-macOS-xcode12-beta1) **???** <br>  |
 | **Security** | [b1](Security-iOS-xcode12-beta1) **Sebastien** <br>  | [b1](Security-tvOS-xcode12-beta1) **Sebastien** <br>  | [b1](Security-watchOS-xcode12-beta1) **Sebastien** <br>  | [b1](Security-macOS-xcode12-beta1) **Sebastien** <br>  |
 | **SensorKit** | [b1](SensorKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](SensorKit-macOS-xcode12-beta1) **???** <br>  |
-| **SoundAnalysis** | [b1](SoundAnalysis-iOS-xcode12-beta1) **???** <br>  | [b1](SoundAnalysis-tvOS-xcode12-beta1) **???** <br>  | [b1](SoundAnalysis-watchOS-xcode12-beta1) **???** <br>  | - |
+| ~~SoundAnalysis~~ | [~~b1~~](SoundAnalysis-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-tvOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-watchOS-xcode12-beta1) *nothing* <br>  | - |
 | **Speech** | [b1](Speech-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](Speech-macOS-xcode12-beta1) **???** <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode12-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode12-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode12-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode12-beta1) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode12-beta1) **???** <br>  |
