@@ -2,13 +2,6 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **_AVKit_SwiftUI** | [b1](_AVKit_SwiftUI-iOS-xcode12-beta1) **???** <br>  | [b1](_AVKit_SwiftUI-tvOS-xcode12-beta1) **???** <br>  | - | [b1](_AVKit_SwiftUI-macOS-xcode12-beta1) **???** <br>  |
-| **_ClockKit_SwiftUI** | - | - | [b1](_ClockKit_SwiftUI-watchOS-xcode12-beta1) **???** <br>  | - |
-| **_HomeKit_SwiftUI** | [b1](_HomeKit_SwiftUI-iOS-xcode12-beta1) **???** <br>  | [b1](_HomeKit_SwiftUI-tvOS-xcode12-beta1) **???** <br>  | [b1](_HomeKit_SwiftUI-watchOS-xcode12-beta1) **???** <br>  | - |
-| **_QuickLook_SwiftUI** | [b1](_QuickLook_SwiftUI-iOS-xcode12-beta1) **???** <br>  | - | - | - |
-| **_SceneKit_SwiftUI** | [b1](_SceneKit_SwiftUI-iOS-xcode12-beta1) **???** <br>  | [b1](_SceneKit_SwiftUI-tvOS-xcode12-beta1) **???** <br>  | [b1](_SceneKit_SwiftUI-watchOS-xcode12-beta1) **???** <br>  | [b1](_SceneKit_SwiftUI-macOS-xcode12-beta1) **???** <br>  |
-| **_SpriteKit_SwiftUI** | [b1](_SpriteKit_SwiftUI-iOS-xcode12-beta1) **???** <br>  | [b1](_SpriteKit_SwiftUI-tvOS-xcode12-beta1) **???** <br>  | [b1](_SpriteKit_SwiftUI-watchOS-xcode12-beta1) **???** <br>  | - |
-| **_WatchKit_SwiftUI** | - | - | [b1](_WatchKit_SwiftUI-watchOS-xcode12-beta1) **???** <br>  | - |
 | **Accessibility** | [b1](Accessibility-iOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-tvOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-watchOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-macOS-xcode12-beta1) **???** <br>  |
 | **Accounts** | [b1](Accounts-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode12-beta1) **???** <br>  |
 | **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode12-beta1) **???** <br>  |
@@ -79,9 +72,7 @@
 | **IOSurface** | [b1](IOSurface-iOS-xcode12-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode12-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode12-beta1) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode12-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode12-beta1) **???** <br>  |
-| **JavaFrameEmbedding** | - | - | - | [b1](JavaFrameEmbedding-macOS-xcode12-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode12-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode12-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode12-beta1) **???** <br>  |
-| **JavaVM** | - | - | - | [b1](JavaVM-macOS-xcode12-beta1) **???** <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode12-beta1) **???** <br>  |
 | **LinkPresentation** | [b1](LinkPresentation-iOS-xcode12-beta1) **???** <br>  | [b1](LinkPresentation-tvOS-xcode12-beta1) **???** <br>  | - | [b1](LinkPresentation-macOS-xcode12-beta1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode12-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode12-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode12-beta1) **???** <br>  | [b1](MapKit-macOS-xcode12-beta1) **???** <br>  |
@@ -110,7 +101,6 @@
 | **OSLog** | [b1](OSLog-iOS-xcode12-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode12-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode12-beta1) **???** <br>  |
 | **ParavirtualizedGraphics** | - | - | - | [b1](ParavirtualizedGraphics-macOS-xcode12-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode12-beta1) **???** <br>  | [b1](PassKit-macOS-xcode12-beta1) **???** <br>  |
-| **PCIDriverKit** | - | - | - | [b1](PCIDriverKit-macOS-xcode12-beta1) **???** <br>  |
 | **PDFKit** | [b1](PDFKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode12-beta1) **???** <br>  |
 | **PencilKit** | [b1](PencilKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](PencilKit-macOS-xcode12-beta1) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode12-beta1) **???** <br>  | [b1](Photos-tvOS-xcode12-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode12-beta1) **???** <br>  |
