@@ -43,7 +43,7 @@
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode12-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode12-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode12-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode12-beta1) **???** <br>  |
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode12-beta1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode12-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode12-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode12-beta1) **???** <br>  |
 | **CoreHaptics** | [b1](CoreHaptics-iOS-xcode12-beta1) **???** <br>  | [b1](CoreHaptics-tvOS-xcode12-beta1) **???** <br>  | - | [b1](CoreHaptics-macOS-xcode12-beta1) **???** <br>  |
-| **CoreImage** | [b1](CoreImage-iOS-xcode12-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode12-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode12-beta1) **???** <br>  |
+| **CoreImage** | [b1](CoreImage-iOS-xcode12-beta1) **Sebastien** <br>  | [b1](CoreImage-tvOS-xcode12-beta1) **Sebastien** <br>  | - | [b1](CoreImage-macOS-xcode12-beta1) **Sebastien** <br>  |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode12-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode12-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode12-beta1) **???** <br>  | [b1](CoreLocation-macOS-xcode12-beta1) **???** <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode12-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode12-beta1) **???** <br>  | [b1](CoreMedia-watchOS-xcode12-beta1) **???** <br>  | [b1](CoreMedia-macOS-xcode12-beta1) **???** <br>  |
 | **CoreMIDI** | [b1](CoreMIDI-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](CoreMIDI-macOS-xcode12-beta1) **???** <br>  |
