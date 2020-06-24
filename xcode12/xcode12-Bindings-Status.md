@@ -129,8 +129,8 @@
 | **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | [b1](UserNotificationsUI-macOS-xcode12-beta1) **Sebastien** <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode12-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode12-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode12-beta1) **???** <br>  |
 | **vImage** | [b1](vImage-iOS-xcode12-beta1) **???** <br>  | [b1](vImage-tvOS-xcode12-beta1) **???** <br>  | [b1](vImage-watchOS-xcode12-beta1) **???** <br>  | [b1](vImage-macOS-xcode12-beta1) **???** <br>  |
-| **Vision** | [b1](Vision-iOS-xcode12-beta1) **???** <br>  | [b1](Vision-tvOS-xcode12-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode12-beta1) **???** <br>  |
-| **VisionKit** | [b1](VisionKit-iOS-xcode12-beta1) **???** <br>  | - | - | - |
+| **Vision** | [b1](Vision-iOS-xcode12-beta1) **Alex** <br>  | [b1](Vision-tvOS-xcode12-beta1) **Alex** <br>  | - | [b1](Vision-macOS-xcode12-beta1) **Alex** <br>  |
+| **VisionKit** | [b1](VisionKit-iOS-xcode12-beta1) **Alex** <br>  | - | - | - |
 | **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode12-beta1) **Sebastien** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode12-beta1) **???** <br>  |
 | **WidgetKit** | [b1](WidgetKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](WidgetKit-macOS-xcode12-beta1) **???** <br>  |
