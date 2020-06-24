@@ -54,7 +54,7 @@
 | **EventKit** | [b1](EventKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode12-beta1) **???** <br>  | [b1](EventKit-macOS-xcode12-beta1) **???** <br>  |
 | **ExposureNotification** | [b1](ExposureNotification-iOS-xcode12-beta1) **???** <br>  | [b1](ExposureNotification-tvOS-xcode12-beta1) **???** <br>  | - | - |
 | **FileProvider** | [b1](FileProvider-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode12-beta1) **???** <br>  |
-| **FinderSync** | - | - | - | [b1](FinderSync-macOS-xcode12-beta1) **???** <br>  |
+| ~~FinderSync~~ | - | - | - | [~~b1~~](FinderSync-macOS-xcode12-beta1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode12-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode12-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode12-beta1) **???** <br>  | [b1](Foundation-macOS-xcode12-beta1) **???** <br>  |
 | **FSEvents** | - | - | - | [b1](FSEvents-macOS-xcode12-beta1) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode12-beta1) **???** <br>  | [b1](GameController-tvOS-xcode12-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode12-beta1) **???** <br>  |
