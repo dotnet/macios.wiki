@@ -72,7 +72,7 @@
 | **IOSurface** | [b1](IOSurface-iOS-xcode12-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode12-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode12-beta1) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode12-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode12-beta1) **???** <br>  |
-| **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode12-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode12-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode12-beta1) **???** <br>  |
+| ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode12-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode12-beta1) *nothing* <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode12-beta1) **???** <br>  |
 | **LinkPresentation** | [b1](LinkPresentation-iOS-xcode12-beta1) **Sebastien** <br>  | [b1](LinkPresentation-tvOS-xcode12-beta1) **Sebastien** <br>  | - | [b1](LinkPresentation-macOS-xcode12-beta1) **Sebastien** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode12-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode12-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode12-beta1) **???** <br>  | [b1](MapKit-macOS-xcode12-beta1) **???** <br>  |
