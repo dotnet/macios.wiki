@@ -14,7 +14,7 @@
 | **AssetsLibrary** | [b1](AssetsLibrary-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode12-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode12-beta1) **???** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode12-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode12-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode12-beta1) **???** <br>  | [b1](AuthenticationServices-macOS-xcode12-beta1) **???** <br>  |
-| **AutomaticAssessmentConfiguration** | [b1](AutomaticAssessmentConfiguration-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](AutomaticAssessmentConfiguration-macOS-xcode12-beta1) **???** <br>  |
+| **AutomaticAssessmentConfiguration** | [b1](AutomaticAssessmentConfiguration-iOS-xcode12-beta1) **Alex** <br>  | - | - | [b1](AutomaticAssessmentConfiguration-macOS-xcode12-beta1) **Alex** <br>  |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode12-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode12-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode12-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode12-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode12-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode12-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode12-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode12-beta1) **???** <br>  |
 | **AVKit** | [b1](AVKit-iOS-xcode12-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode12-beta1) **???** <br>  |
