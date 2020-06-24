@@ -126,7 +126,7 @@
 | **UIKit** | [b1](UIKit-iOS-xcode12-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode12-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode12-beta1) **???** <br>  | - |
 | **UniformTypeIdentifiers** | [b1](UniformTypeIdentifiers-iOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-tvOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-watchOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-macOS-xcode12-beta1) **???** <br>  |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode12-beta1) **???** <br>  |
-| **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](UserNotificationsUI-macOS-xcode12-beta1) **???** <br>  |
+| **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | [b1](UserNotificationsUI-macOS-xcode12-beta1) **Sebastien** <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode12-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode12-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode12-beta1) **???** <br>  |
 | **vImage** | [b1](vImage-iOS-xcode12-beta1) **???** <br>  | [b1](vImage-tvOS-xcode12-beta1) **???** <br>  | [b1](vImage-watchOS-xcode12-beta1) **???** <br>  | [b1](vImage-macOS-xcode12-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode12-beta1) **???** <br>  | [b1](Vision-tvOS-xcode12-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode12-beta1) **???** <br>  |
