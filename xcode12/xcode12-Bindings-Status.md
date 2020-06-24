@@ -67,8 +67,8 @@
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](IdentityLookup-macOS-xcode12-beta1) **???** <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode12-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode12-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode12-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode12-beta1) **???** <br>  |
 | ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode12-beta1) *nothing* <br>  |
-| **Intents** | [b1](Intents-iOS-xcode12-beta1) **???** <br>  | [b1](Intents-tvOS-xcode12-beta1) **Alex** <br>  | [b1](Intents-watchOS-xcode12-beta1) **Alex** <br>  | [b1](Intents-macOS-xcode12-beta1) **???** <br>  |
-| **IntentsUI** | [b1](IntentsUI-iOS-xcode12-beta1) **???** <br>  | [b1](IntentsUI-tvOS-xcode12-beta1) **Alex** <br>  | - | - |
+| **Intents** | [b1](Intents-iOS-xcode12-beta1) **Alex** <br>  | [b1](Intents-tvOS-xcode12-beta1) **Alex** <br>  | [b1](Intents-watchOS-xcode12-beta1) **Alex** <br>  | [b1](Intents-macOS-xcode12-beta1) **Alex** <br>  |
+| **IntentsUI** | [b1](IntentsUI-iOS-xcode12-beta1) **Alex** <br>  | [b1](IntentsUI-tvOS-xcode12-beta1) **Alex** <br>  | - | - |
 | **IOSurface** | [b1](IOSurface-iOS-xcode12-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode12-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode12-beta1) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode12-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode12-beta1) **???** <br>  |
