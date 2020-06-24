@@ -74,7 +74,7 @@
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode12-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode12-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode12-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode12-beta1) **???** <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode12-beta1) **???** <br>  |
-| **LinkPresentation** | [b1](LinkPresentation-iOS-xcode12-beta1) **???** <br>  | [b1](LinkPresentation-tvOS-xcode12-beta1) **???** <br>  | - | [b1](LinkPresentation-macOS-xcode12-beta1) **???** <br>  |
+| **LinkPresentation** | [b1](LinkPresentation-iOS-xcode12-beta1) **Sebastien** <br>  | [b1](LinkPresentation-tvOS-xcode12-beta1) **Sebastien** <br>  | - | [b1](LinkPresentation-macOS-xcode12-beta1) **Sebastien** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode12-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode12-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode12-beta1) **???** <br>  | [b1](MapKit-macOS-xcode12-beta1) **???** <br>  |
 | **MediaLibrary** | - | - | - | [b1](MediaLibrary-macOS-xcode12-beta1) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode12-beta1) **???** <br>  |
