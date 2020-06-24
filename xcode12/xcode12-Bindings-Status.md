@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **Accessibility** | [b1](Accessibility-iOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-tvOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-watchOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-macOS-xcode12-beta1) **???** <br>  |
 | **Accounts** | [b1](Accounts-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode12-beta1) **???** <br>  |
-| **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode12-beta1) **???** <br>  |
+| ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode12-beta1) *nothing* <br>  |
 | **AdSupport** | [b1](AdSupport-iOS-xcode12-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AdSupport-macOS-xcode12-beta1) **???** <br>  |
 | **AppClip** | [b1](AppClip-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12-beta1) **???** <br>  |
