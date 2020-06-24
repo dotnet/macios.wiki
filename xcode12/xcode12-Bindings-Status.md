@@ -76,7 +76,7 @@
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode12-beta1) **???** <br>  |
 | **LinkPresentation** | [b1](LinkPresentation-iOS-xcode12-beta1) **Sebastien** <br>  | [b1](LinkPresentation-tvOS-xcode12-beta1) **Sebastien** <br>  | - | [b1](LinkPresentation-macOS-xcode12-beta1) **Sebastien** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode12-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode12-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode12-beta1) **???** <br>  | [b1](MapKit-macOS-xcode12-beta1) **???** <br>  |
-| **MediaLibrary** | - | - | - | [b1](MediaLibrary-macOS-xcode12-beta1) **???** <br>  |
+| ~~MediaLibrary~~ | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode12-beta1) *nothing* <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode12-beta1) **???** <br>  |
 | **MediaSetup** | [b1](MediaSetup-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **MediaToolbox** | [b1](MediaToolbox-iOS-xcode12-beta1) **???** <br>  | [b1](MediaToolbox-tvOS-xcode12-beta1) **???** <br>  | - | [b1](MediaToolbox-macOS-xcode12-beta1) **???** <br>  |
