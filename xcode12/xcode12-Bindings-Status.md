@@ -67,8 +67,8 @@
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](IdentityLookup-macOS-xcode12-beta1) **???** <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode12-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode12-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode12-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode12-beta1) **???** <br>  |
 | ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode12-beta1) *nothing* <br>  |
-| **Intents** | [b1](Intents-iOS-xcode12-beta1) **???** <br>  | [b1](Intents-tvOS-xcode12-beta1) **???** <br>  | [b1](Intents-watchOS-xcode12-beta1) **???** <br>  | [b1](Intents-macOS-xcode12-beta1) **???** <br>  |
-| **IntentsUI** | [b1](IntentsUI-iOS-xcode12-beta1) **???** <br>  | [b1](IntentsUI-tvOS-xcode12-beta1) **???** <br>  | - | - |
+| **Intents** | [b1](Intents-iOS-xcode12-beta1) **???** <br>  | [b1](Intents-tvOS-xcode12-beta1) **Alex** <br>  | [b1](Intents-watchOS-xcode12-beta1) **Alex** <br>  | [b1](Intents-macOS-xcode12-beta1) **???** <br>  |
+| **IntentsUI** | [b1](IntentsUI-iOS-xcode12-beta1) **???** <br>  | [b1](IntentsUI-tvOS-xcode12-beta1) **Alex** <br>  | - | - |
 | **IOSurface** | [b1](IOSurface-iOS-xcode12-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode12-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode12-beta1) **???** <br>  |
 | **IOUSBHost** | - | - | - | [b1](IOUSBHost-macOS-xcode12-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode12-beta1) **???** <br>  |
@@ -123,7 +123,7 @@
 | **StoreKit** | [b1](StoreKit-iOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode12-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode12-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode12-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode12-beta1) **???** <br>  |
 | **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode12-beta1) **Sebastien** <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode12-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode12-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode12-beta1) **???** <br>  | - |
+| **UIKit** | [b1](UIKit-iOS-xcode12-beta1) **Alex** <br>  | [b1](UIKit-tvOS-xcode12-beta1) **Alex** <br>  | [b1](UIKit-watchOS-xcode12-beta1) **Alex** <br>  | - |
 | **UniformTypeIdentifiers** | [b1](UniformTypeIdentifiers-iOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-tvOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-watchOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-macOS-xcode12-beta1) **???** <br>  |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode12-beta1) **???** <br>  |
 | **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | [b1](UserNotificationsUI-macOS-xcode12-beta1) **Sebastien** <br>  |
