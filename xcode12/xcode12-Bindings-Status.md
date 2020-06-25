@@ -6,7 +6,7 @@
 | **Accounts** | [b1](Accounts-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode12-beta1) **???** <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode12-beta1) *nothing* <br>  |
 | **AdSupport** | [b1](AdSupport-iOS-xcode12-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AdSupport-macOS-xcode12-beta1) **???** <br>  |
-| **AppClip** | [b1](AppClip-iOS-xcode12-beta1) **???** <br>  | - | - | - |
+| **AppClip** | [b1](AppClip-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12-beta1) **???** <br>  |
 | ~~ApplicationServices~~ | - | - | - | [~~b1~~](ApplicationServices-macOS-xcode12-beta1) *nothing* <br>  |
 | **AppTrackingTransparency** | [b1](AppTrackingTransparency-iOS-xcode12-beta1) **Alex** <br>  | [b1](AppTrackingTransparency-tvOS-xcode12-beta1) **Alex** <br>  | - | [b1](AppTrackingTransparency-macOS-xcode12-beta1) **Alex** <br>  |
