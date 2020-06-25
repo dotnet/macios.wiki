@@ -95,7 +95,7 @@
 | **NearbyInteraction** | [b1](NearbyInteraction-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](NearbyInteraction-macOS-xcode12-beta1) **???** <br>  |
 | **Network** | [b1](Network-iOS-xcode12-beta1) **???** <br>  | [b1](Network-tvOS-xcode12-beta1) **???** <br>  | [b1](Network-watchOS-xcode12-beta1) **???** <br>  | [b1](Network-macOS-xcode12-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode12-beta1) **???** <br>  |
-| **NotificationCenter** | [b1](NotificationCenter-iOS-xcode12-beta1) **???** <br>  | - | - | - |
+| **NotificationCenter** | [b1](NotificationCenter-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | - |
 | **OpenGLES** | [b1](OpenGLES-iOS-xcode12-beta1) **???** <br>  | [b1](OpenGLES-tvOS-xcode12-beta1) **???** <br>  | - | - |
 | **OSAKit** | - | - | - | [b1](OSAKit-macOS-xcode12-beta1) **???** <br>  |
 | **OSLog** | [b1](OSLog-iOS-xcode12-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode12-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode12-beta1) **???** <br>  |
