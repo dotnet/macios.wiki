@@ -20,7 +20,7 @@
 | **AVKit** | [b1](AVKit-iOS-xcode12-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode12-beta1) **???** <br>  |
 | **BusinessChat** | [b1](BusinessChat-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](BusinessChat-macOS-xcode12-beta1) **???** <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode12-beta1) **???** <br>  |
-| **CarPlay** | [b1](CarPlay-iOS-xcode12-beta1) **???** <br>  | - | - | - |
+| **CarPlay** | [b1](CarPlay-iOS-xcode12-beta1) **Whitney** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode12-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode12-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode12-beta1) **???** <br>  |
 | **ClassKit** | [b1](ClassKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](ClassKit-macOS-xcode12-beta1) **???** <br>  |
 | **ClockKit** | [b1](ClockKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](ClockKit-watchOS-xcode12-beta1) **???** <br>  | - |
@@ -61,7 +61,7 @@
 | **GameKit** | [b1](GameKit-iOS-xcode12-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode12-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode12-beta1) **???** <br>  | [b1](GameKit-macOS-xcode12-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode12-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode12-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode12-beta1) **???** <br>  |
 | **GLKit** | [b1](GLKit-iOS-xcode12-beta1) **???** <br>  | [b1](GLKit-tvOS-xcode12-beta1) **???** <br>  | - | [b1](GLKit-macOS-xcode12-beta1) **???** <br>  |
-| **HealthKit** | [b1](HealthKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode12-beta1) **???** <br>  | - |
+| **HealthKit** | [b1](HealthKit-iOS-xcode12-beta1) **Whitney** <br>  | - | [b1](HealthKit-watchOS-xcode12-beta1) **Whitney** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode12-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode12-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode12-beta1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](IdentityLookup-macOS-xcode12-beta1) **???** <br>  |
@@ -92,7 +92,7 @@
 | **MPSNeuralNetwork** | [b1](MPSNeuralNetwork-iOS-xcode12-beta1) **???** <br>  | [b1](MPSNeuralNetwork-tvOS-xcode12-beta1) **???** <br>  | - | [b1](MPSNeuralNetwork-macOS-xcode12-beta1) **???** <br>  |
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode12-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode12-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode12-beta1) **???** <br>  |
 | **NaturalLanguage** | [b1](NaturalLanguage-iOS-xcode12-beta1) **???** <br>  | [b1](NaturalLanguage-tvOS-xcode12-beta1) **???** <br>  | [b1](NaturalLanguage-watchOS-xcode12-beta1) **???** <br>  | [b1](NaturalLanguage-macOS-xcode12-beta1) **???** <br>  |
-| **NearbyInteraction** | [b1](NearbyInteraction-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](NearbyInteraction-macOS-xcode12-beta1) **???** <br>  |
+| **NearbyInteraction** | [b1](NearbyInteraction-iOS-xcode12-beta1) **Whitney** <br>  | - | - | [b1](NearbyInteraction-macOS-xcode12-beta1) **Whitney** <br>  |
 | **Network** | [b1](Network-iOS-xcode12-beta1) **???** <br>  | [b1](Network-tvOS-xcode12-beta1) **???** <br>  | [b1](Network-watchOS-xcode12-beta1) **???** <br>  | [b1](Network-macOS-xcode12-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode12-beta1) **???** <br>  |
 | **NotificationCenter** | [b1](NotificationCenter-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | - |
@@ -102,7 +102,7 @@
 | **ParavirtualizedGraphics** | - | - | - | [b1](ParavirtualizedGraphics-macOS-xcode12-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode12-beta1) **???** <br>  | [b1](PassKit-macOS-xcode12-beta1) **???** <br>  |
 | **PDFKit** | [b1](PDFKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode12-beta1) **???** <br>  |
-| **PencilKit** | [b1](PencilKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](PencilKit-macOS-xcode12-beta1) **???** <br>  |
+| **PencilKit** | [b1](PencilKit-iOS-xcode12-beta1) **Whitney** <br>  | - | - | [b1](PencilKit-macOS-xcode12-beta1) **Whitney** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode12-beta1) **???** <br>  | [b1](Photos-tvOS-xcode12-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode12-beta1) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode12-beta1) **???** <br>  | [b1](PhotosUI-tvOS-xcode12-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode12-beta1) **???** <br>  |
 | **PreferencePanes** | - | - | - | [b1](PreferencePanes-macOS-xcode12-beta1) **???** <br>  |
