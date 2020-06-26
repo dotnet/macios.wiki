@@ -6,7 +6,7 @@
 | **Accounts** | [b1](Accounts-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode12-beta1) **???** <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode12-beta1) *nothing* <br>  |
 | **AdSupport** | [b1](AdSupport-iOS-xcode12-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AdSupport-macOS-xcode12-beta1) **???** <br>  |
-| **AppClip** | [b1](AppClip-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | - |
+| AppClip | [~~b1~~](AppClip-iOS-xcode12-beta1) [PR8964](https://github.com/xamarin/xamarin-macios/pull/8964) <br>  | - | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12-beta1) **???** <br>  |
 | ~~ApplicationServices~~ | - | - | - | [~~b1~~](ApplicationServices-macOS-xcode12-beta1) *nothing* <br>  |
 | **AppTrackingTransparency** | [b1](AppTrackingTransparency-iOS-xcode12-beta1) **Alex** <br>  | [b1](AppTrackingTransparency-tvOS-xcode12-beta1) **Alex** <br>  | - | [b1](AppTrackingTransparency-macOS-xcode12-beta1) **Alex** <br>  |
@@ -74,7 +74,7 @@
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode12-beta1) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode12-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode12-beta1) *nothing* <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode12-beta1) **???** <br>  |
-| **LinkPresentation** | [b1](LinkPresentation-iOS-xcode12-beta1) **Sebastien** <br>  | [b1](LinkPresentation-tvOS-xcode12-beta1) **Sebastien** <br>  | - | [b1](LinkPresentation-macOS-xcode12-beta1) **Sebastien** <br>  |
+| LinkPresentation | [~~b1~~](LinkPresentation-iOS-xcode12-beta1) [PR8965](https://github.com/xamarin/xamarin-macios/pull/8965) <br>  | [~~b1~~](LinkPresentation-tvOS-xcode12-beta1) [PR8965](https://github.com/xamarin/xamarin-macios/pull/8965) <br>  | - | [~~b1~~](LinkPresentation-macOS-xcode12-beta1) [PR8965](https://github.com/xamarin/xamarin-macios/pull/8965) <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode12-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode12-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode12-beta1) **???** <br>  | [b1](MapKit-macOS-xcode12-beta1) **???** <br>  |
 | ~~MediaLibrary~~ | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode12-beta1) *nothing* <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode12-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode12-beta1) **???** <br>  |
@@ -95,7 +95,7 @@
 | **NearbyInteraction** | [b1](NearbyInteraction-iOS-xcode12-beta1) **Whitney** <br>  | - | - | [b1](NearbyInteraction-macOS-xcode12-beta1) **Whitney** <br>  |
 | **Network** | [b1](Network-iOS-xcode12-beta1) **???** <br>  | [b1](Network-tvOS-xcode12-beta1) **???** <br>  | [b1](Network-watchOS-xcode12-beta1) **???** <br>  | [b1](Network-macOS-xcode12-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode12-beta1) **???** <br>  |
-| **NotificationCenter** | [b1](NotificationCenter-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | - |
+| NotificationCenter | [~~b1~~](NotificationCenter-iOS-xcode12-beta1) [PR8967](https://github.com/xamarin/xamarin-macios/pull/8967) <br>  | - | - | - |
 | **OpenGLES** | [b1](OpenGLES-iOS-xcode12-beta1) **???** <br>  | [b1](OpenGLES-tvOS-xcode12-beta1) **???** <br>  | - | - |
 | **OSAKit** | - | - | - | [b1](OSAKit-macOS-xcode12-beta1) **???** <br>  |
 | **OSLog** | [b1](OSLog-iOS-xcode12-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode12-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode12-beta1) **???** <br>  |
@@ -122,7 +122,7 @@
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode12-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode12-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode12-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode12-beta1) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode12-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode12-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode12-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode12-beta1) **???** <br>  |
-| **TVMLKit** | - | [b1](TVMLKit-tvOS-xcode12-beta1) **Sebastien** <br>  | - | - |
+| TVMLKit | - | [~~b1~~](TVMLKit-tvOS-xcode12-beta1) [PR8966](https://github.com/xamarin/xamarin-macios/pull/8966) <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode12-beta1) **Alex** <br>  | [b1](UIKit-tvOS-xcode12-beta1) **Alex** <br>  | [b1](UIKit-watchOS-xcode12-beta1) **Alex** <br>  | - |
 | **UniformTypeIdentifiers** | [b1](UniformTypeIdentifiers-iOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-tvOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-watchOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-macOS-xcode12-beta1) **???** <br>  |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode12-beta1) **???** <br>  |
@@ -131,7 +131,7 @@
 | **vImage** | [b1](vImage-iOS-xcode12-beta1) **???** <br>  | [b1](vImage-tvOS-xcode12-beta1) **???** <br>  | [b1](vImage-watchOS-xcode12-beta1) **???** <br>  | [b1](vImage-macOS-xcode12-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode12-beta1) **Alex** <br>  | [b1](Vision-tvOS-xcode12-beta1) **Alex** <br>  | - | [b1](Vision-macOS-xcode12-beta1) **Alex** <br>  |
 | **VisionKit** | [b1](VisionKit-iOS-xcode12-beta1) **Alex** <br>  | - | - | - |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode12-beta1) **Sebastien** <br>  | - |
+| WatchKit | - | - | [~~b1~~](WatchKit-watchOS-xcode12-beta1) [PR8967](https://github.com/xamarin/xamarin-macios/pull/8967) <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode12-beta1) **???** <br>  |
 | **WidgetKit** | [b1](WidgetKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](WidgetKit-macOS-xcode12-beta1) **???** <br>  |
 | **XGBoostFramework** | [b1](XGBoostFramework-iOS-xcode12-beta1) **???** <br>  | [b1](XGBoostFramework-tvOS-xcode12-beta1) **???** <br>  | [b1](XGBoostFramework-watchOS-xcode12-beta1) **???** <br>  | [b1](XGBoostFramework-macOS-xcode12-beta1) **???** <br>  |
