@@ -34,3 +34,8 @@ If you go to our [commits page](https://github.com/xamarin/xamarin-macios/commit
 On the [commits page](https://github.com/xamarin/xamarin-macios/commits/master) you can also select different branches, which can include release branches (d16-0) and Xcode support branches (xcode10.2), to download the latest build from.
 
 You can learn more about our milestones (15.x, 16.x) and how we ship our releases in the [Visual Studio Release Rhythm](https://docs.microsoft.com/en-us/visualstudio/productinfo/release-rhythm) document.
+
+#### Expectations
+
+[What to expect during Xcode Summer beta](https://github.com/xamarin/xamarin-macios/wiki/Xcode-Summer-Expectations)
+
