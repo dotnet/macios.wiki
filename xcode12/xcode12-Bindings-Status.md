@@ -5,12 +5,12 @@
 | **Accessibility** | [b1](Accessibility-iOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-tvOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-watchOS-xcode12-beta1) **???** <br>  | [b1](Accessibility-macOS-xcode12-beta1) **???** <br>  |
 | Accounts | [~~b1~~](Accounts-iOS-xcode12-beta1) [PR8996](https://github.com/xamarin/xamarin-macios/pull/8996) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode12-beta1) [PR8996](https://github.com/xamarin/xamarin-macios/pull/8996) <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode12-beta1) *nothing* <br>  |
-| **AdSupport** | [b1](AdSupport-iOS-xcode12-beta1) **mandel** <br>  | [b1](AdSupport-tvOS-xcode12-beta1) **mandel** <br>  | - | [b1](AdSupport-macOS-xcode12-beta1) **mandel** <br>  |
+| AdSupport | [~~b1~~](AdSupport-iOS-xcode12-beta1) [PR8999](https://github.com/xamarin/xamarin-macios/pull/8999) <br>  | [~~b1~~](AdSupport-tvOS-xcode12-beta1) [PR8999](https://github.com/xamarin/xamarin-macios/pull/8999) <br>  | - | [~~b1~~](AdSupport-macOS-xcode12-beta1) [PR8999](https://github.com/xamarin/xamarin-macios/pull/8999) <br>  |
 | AppClip | [~~b1~~](AppClip-iOS-xcode12-beta1) [PR8964](https://github.com/xamarin/xamarin-macios/pull/8964) <br>  | - | - | - |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12-beta1) **???** <br>  |
 | ~~ApplicationServices~~ | - | - | - | [~~b1~~](ApplicationServices-macOS-xcode12-beta1) *nothing* <br>  |
 | **AppTrackingTransparency** | [b1](AppTrackingTransparency-iOS-xcode12-beta1) **Alex** <br>  | [b1](AppTrackingTransparency-tvOS-xcode12-beta1) **Alex** <br>  | - | [b1](AppTrackingTransparency-macOS-xcode12-beta1) **Alex** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode12-beta1) **???** <br>  | - | - | - |
+| **ARKit** | [b1](ARKit-iOS-xcode12-beta1) **mandel** <br>  | - | - | - |
 | **AssetsLibrary** | [b1](AssetsLibrary-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode12-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode12-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode12-beta1) **???** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode12-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode12-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode12-beta1) **???** <br>  | [b1](AuthenticationServices-macOS-xcode12-beta1) **???** <br>  |
