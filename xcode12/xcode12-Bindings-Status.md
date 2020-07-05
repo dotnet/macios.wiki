@@ -21,7 +21,7 @@
 | ~~BusinessChat~~ | [~~b1~~](BusinessChat-iOS-xcode12-beta1) *nothing* <br>  | - | - | [~~b1~~](BusinessChat-macOS-xcode12-beta1) *nothing* <br>  |
 | CallKit | [~~b1~~](CallKit-iOS-xcode12-beta1) [PR9004](https://github.com/xamarin/xamarin-macios/pull/9004) <br>  | - | - | [~~b1~~](CallKit-macOS-xcode12-beta1) [PR9004](https://github.com/xamarin/xamarin-macios/pull/9004) <br>  |
 | **CarPlay** | [b1](CarPlay-iOS-xcode12-beta1) **Whitney** <br>  | - | - | - |
-| **CFNetwork** | [b1](CFNetwork-iOS-xcode12-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode12-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode12-beta1) **???** <br>  |
+| CFNetwork | [~~b1~~](CFNetwork-iOS-xcode12-beta1) [PR9006](https://github.com/xamarin/xamarin-macios/pull/9006) <br>  | [~~b1~~](CFNetwork-tvOS-xcode12-beta1) [PR9006](https://github.com/xamarin/xamarin-macios/pull/9006) <br>  | - | [~~b1~~](CFNetwork-macOS-xcode12-beta1) [PR9006](https://github.com/xamarin/xamarin-macios/pull/9006) <br>  |
 | **ClassKit** | [b1](ClassKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](ClassKit-macOS-xcode12-beta1) **???** <br>  |
 | **ClockKit** | [b1](ClockKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](ClockKit-watchOS-xcode12-beta1) **???** <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode12-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode12-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode12-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode12-beta1) **???** <br>  |
