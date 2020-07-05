@@ -25,7 +25,7 @@
 | **ClassKit** | [b1](ClassKit-iOS-xcode12-beta1) **mandel** <br>  | - | - | [b1](ClassKit-macOS-xcode12-beta1) **mandel** <br>  |
 | **ClockKit** | [b1](ClockKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](ClockKit-watchOS-xcode12-beta1) **???** <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode12-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode12-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode12-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode12-beta1) **???** <br>  |
-| **Collaboration** | - | - | - | [b1](Collaboration-macOS-xcode12-beta1) **???** <br>  |
+| ~~Collaboration~~ | - | - | - | [~~b1~~](Collaboration-macOS-xcode12-beta1) *nothing* <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode12-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode12-beta1) **???** <br>  | [b1](Contacts-macOS-xcode12-beta1) **???** <br>  |
 | **ContactsUI** | [b1](ContactsUI-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **CoreAudio** | - | - | - | [b1](CoreAudio-macOS-xcode12-beta1) **???** <br>  |
