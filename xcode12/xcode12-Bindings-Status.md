@@ -115,7 +115,7 @@
 | **SafariServices** | [b1](SafariServices-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode12-beta1) **???** <br>  |
 | **SceneKit** | [b1](SceneKit-iOS-xcode12-beta1) **???** <br>  | [b1](SceneKit-tvOS-xcode12-beta1) **???** <br>  | [b1](SceneKit-watchOS-xcode12-beta1) **???** <br>  | [b1](SceneKit-macOS-xcode12-beta1) **???** <br>  |
 | **ScreenTime** | [b1](ScreenTime-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](ScreenTime-macOS-xcode12-beta1) **???** <br>  |
-| **Security** | [b1](Security-iOS-xcode12-beta1) **Sebastien** <br>  | [b1](Security-tvOS-xcode12-beta1) **Sebastien** <br>  | [b1](Security-watchOS-xcode12-beta1) **Sebastien** <br>  | [b1](Security-macOS-xcode12-beta1) **Sebastien** <br>  |
+| **Security** | | | | |
 | **SensorKit** | [b1](SensorKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](SensorKit-macOS-xcode12-beta1) **???** <br>  |
 | ~~SoundAnalysis~~ | [~~b1~~](SoundAnalysis-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-tvOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](SoundAnalysis-watchOS-xcode12-beta1) *nothing* <br>  | - |
 | ~~Speech~~ | [~~b1~~](Speech-iOS-xcode12-beta1) *nothing* <br>  | - | - | [~~b1~~](Speech-macOS-xcode12-beta1) *nothing* <br>  |
@@ -123,10 +123,10 @@
 | **StoreKit** | [b1](StoreKit-iOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode12-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode12-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode12-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode12-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode12-beta1) **???** <br>  |
 | TVMLKit | - | [~~b1~~](TVMLKit-tvOS-xcode12-beta1) [PR8966](https://github.com/xamarin/xamarin-macios/pull/8966) <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode12-beta1) **Alex** <br>  | [b1](UIKit-tvOS-xcode12-beta1) **Alex** <br>  | [b1](UIKit-watchOS-xcode12-beta1) **Alex** <br>  | - |
+| UIKit | [~~b1~~](UIKit-iOS-xcode12-beta1) [PR8992](https://github.com/xamarin/xamarin-macios/pull/8992) <br>  | [~~b1~~](UIKit-tvOS-xcode12-beta1) [PR8992](https://github.com/xamarin/xamarin-macios/pull/8992) <br>  | [~~b1~~](UIKit-watchOS-xcode12-beta1) [PR8992](https://github.com/xamarin/xamarin-macios/pull/8992) <br>  | - |
 | **UniformTypeIdentifiers** | [b1](UniformTypeIdentifiers-iOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-tvOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-watchOS-xcode12-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-macOS-xcode12-beta1) **???** <br>  |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode12-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode12-beta1) **???** <br>  |
-| **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode12-beta1) **Sebastien** <br>  | - | - | [b1](UserNotificationsUI-macOS-xcode12-beta1) **Sebastien** <br>  |
+| **UserNotificationsUI** | | - | - | |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode12-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode12-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode12-beta1) **???** <br>  |
 | **vImage** | [b1](vImage-iOS-xcode12-beta1) **???** <br>  | [b1](vImage-tvOS-xcode12-beta1) **???** <br>  | [b1](vImage-watchOS-xcode12-beta1) **???** <br>  | [b1](vImage-macOS-xcode12-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode12-beta1) **Alex** <br>  | [b1](Vision-tvOS-xcode12-beta1) **Alex** <br>  | - | [b1](Vision-macOS-xcode12-beta1) **Alex** <br>  |
