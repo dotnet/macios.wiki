@@ -1,5 +1,5 @@
 # UserNotificationsUI.framework
-https://github.com/xamarin/xamarin-macios/commit/c21caece192034fc418eebdbe21e2b2ab45d2e67
+https://github.com/xamarin/xamarin-macios/pull/8968
 
 ``` diff
 diff -ruN /Applications/Xcode_11.5.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/UserNotificationsUI.framework/Headers/UNNotificationContentExtension.h /Applications/Xcode_12.0.0-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/UserNotificationsUI.framework/Headers/UNNotificationContentExtension.h
