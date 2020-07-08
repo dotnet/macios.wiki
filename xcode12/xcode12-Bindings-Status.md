@@ -61,11 +61,11 @@
 | **GameKit** | [b1](GameKit-iOS-xcode12-beta1) **???** <br>  [b2](GameKit-iOS-xcode12-beta2) **???** <br>  | [b1](GameKit-tvOS-xcode12-beta1) **???** <br>  [b2](GameKit-tvOS-xcode12-beta2) **???** <br>  | [b1](GameKit-watchOS-xcode12-beta1) **???** <br>  [b2](GameKit-watchOS-xcode12-beta2) **???** <br>  | [b1](GameKit-macOS-xcode12-beta1) **???** <br>  |
 | **GameplayKit** | [b1](GameplayKit-iOS-xcode12-beta1) **???** <br>  | [b1](GameplayKit-tvOS-xcode12-beta1) **???** <br>  | - | [b1](GameplayKit-macOS-xcode12-beta1) **???** <br>  |
 | **GLKit** | [b1](GLKit-iOS-xcode12-beta1) **???** <br>  | [b1](GLKit-tvOS-xcode12-beta1) **???** <br>  | - | [b1](GLKit-macOS-xcode12-beta1) **???** <br>  |
-| **HealthKit** | [b1](HealthKit-iOS-xcode12-beta1) **Whitney** <br>  [b2](HealthKit-iOS-xcode12-beta2) **???** <br>  | - | [b1](HealthKit-watchOS-xcode12-beta1) **Whitney** <br>  [b2](HealthKit-watchOS-xcode12-beta2) **???** <br>  | - |
+| **HealthKit** | [b1](HealthKit-iOS-xcode12-beta1) **Whitney** <br>  [~~b2~~](HealthKit-iOS-xcode12-beta2) *nothing* <br>  | - | [b1](HealthKit-watchOS-xcode12-beta1) **Whitney** <br>  [~~b2~~](HealthKit-watchOS-xcode12-beta2) *nothing* <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode12-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode12-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode12-beta1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode12-beta1) **???** <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](IdentityLookup-macOS-xcode12-beta1) **???** <br>  |
-| **ImageIO** | [b1](ImageIO-iOS-xcode12-beta1) **???** <br>  [b2](ImageIO-iOS-xcode12-beta2) **???** <br>  | [b1](ImageIO-tvOS-xcode12-beta1) **???** <br>  [b2](ImageIO-tvOS-xcode12-beta2) **???** <br>  | [b1](ImageIO-watchOS-xcode12-beta1) **???** <br>  [b2](ImageIO-watchOS-xcode12-beta2) **???** <br>  | [b1](ImageIO-macOS-xcode12-beta1) **???** <br>  |
+| **ImageIO** | [b1](ImageIO-iOS-xcode12-beta1) **???** <br>  [~~b2~~](ImageIO-iOS-xcode12-beta2) *nothing* <br>  | [b1](ImageIO-tvOS-xcode12-beta1) **???** <br>  [~~b2~~](ImageIO-tvOS-xcode12-beta2) *nothing* <br>  | [b1](ImageIO-watchOS-xcode12-beta1) **???** <br>  [~~b2~~](ImageIO-watchOS-xcode12-beta2) *nothing* <br>  | [b1](ImageIO-macOS-xcode12-beta1) **???** <br>  |
 | ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode12-beta1) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode12-beta1) **Alex** <br>  [b2](Intents-iOS-xcode12-beta2) **???** <br>  | [b1](Intents-tvOS-xcode12-beta1) **Alex** <br>  [b2](Intents-tvOS-xcode12-beta2) **???** <br>  | [b1](Intents-watchOS-xcode12-beta1) **Alex** <br>  [b2](Intents-watchOS-xcode12-beta2) **???** <br>  | [b1](Intents-macOS-xcode12-beta1) **Alex** <br>  |
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode12-beta1) **Alex** <br>  | [b1](IntentsUI-tvOS-xcode12-beta1) **Alex** <br>  | - | - |
@@ -130,7 +130,7 @@
 | ~~VideoSubscriberAccount~~ | [~~b2~~](VideoSubscriberAccount-iOS-xcode12-beta2) *nothing* <br>  | [~~b2~~](VideoSubscriberAccount-tvOS-xcode12-beta2) *nothing* <br>  | - | - |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode12-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode12-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode12-beta1) **???** <br>  |
 | **vImage** | [b1](vImage-iOS-xcode12-beta1) **???** <br>  | [b1](vImage-tvOS-xcode12-beta1) **???** <br>  | [b1](vImage-watchOS-xcode12-beta1) **???** <br>  | [b1](vImage-macOS-xcode12-beta1) **???** <br>  |
-| **Vision** | [b1](Vision-iOS-xcode12-beta1) **Alex** <br>  [b2](Vision-iOS-xcode12-beta2) **???** <br>  | [b1](Vision-tvOS-xcode12-beta1) **Alex** <br>  [b2](Vision-tvOS-xcode12-beta2) **???** <br>  | - | [b1](Vision-macOS-xcode12-beta1) **Alex** <br>  |
+| **Vision** | [b1](Vision-iOS-xcode12-beta1) **Alex** <br>  [~~b2~~](Vision-iOS-xcode12-beta2) *nothing* <br>  | [b1](Vision-tvOS-xcode12-beta1) **Alex** <br>  [~~b2~~](Vision-tvOS-xcode12-beta2) *nothing* <br>  | - | [b1](Vision-macOS-xcode12-beta1) **Alex** <br>  |
 | **VisionKit** | [b1](VisionKit-iOS-xcode12-beta1) **Alex** <br>  | - | - | - |
 | WatchKit | - | - | [~~b1~~](WatchKit-watchOS-xcode12-beta1) [PR8967](https://github.com/xamarin/xamarin-macios/pull/8967) <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode12-beta1) **???** <br>  [b2](WebKit-iOS-xcode12-beta2) **???** <br>  | - | - | [b1](WebKit-macOS-xcode12-beta1) **???** <br>  |
