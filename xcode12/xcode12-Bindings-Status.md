@@ -96,7 +96,7 @@
 | **Network** | [b1](Network-iOS-xcode12-beta1) **???** <br>  | [b1](Network-tvOS-xcode12-beta1) **???** <br>  | [b1](Network-watchOS-xcode12-beta1) **???** <br>  | [b1](Network-macOS-xcode12-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode12-beta1) **???** <br>  [b2](NetworkExtension-iOS-xcode12-beta2) **???** <br>  | - | - | [b1](NetworkExtension-macOS-xcode12-beta1) **???** <br>  |
 | NotificationCenter | [~~b1~~](NotificationCenter-iOS-xcode12-beta1) [PR8967](https://github.com/xamarin/xamarin-macios/pull/8967) <br>  | - | - | - |
-| **OpenGLES** | [b1](OpenGLES-iOS-xcode12-beta1) **???** <br>  | [b1](OpenGLES-tvOS-xcode12-beta1) **???** <br>  | - | - |
+| ~~OpenGLES~~ | [~~b1~~](OpenGLES-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](OpenGLES-tvOS-xcode12-beta1) *nothing* <br>  | - | - |
 | **OSAKit** | - | - | - | [b1](OSAKit-macOS-xcode12-beta1) **???** <br>  |
 | **OSLog** | [b1](OSLog-iOS-xcode12-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode12-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode12-beta1) **???** <br>  |
 | **ParavirtualizedGraphics** | - | - | - | [b1](ParavirtualizedGraphics-macOS-xcode12-beta1) **???** <br>  |
