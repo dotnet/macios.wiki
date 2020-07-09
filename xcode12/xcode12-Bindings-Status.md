@@ -103,8 +103,8 @@
 | **PassKit** | [b1](PassKit-iOS-xcode12-beta1) **???** <br>  [b2](PassKit-iOS-xcode12-beta2) **???** <br>  | - | [b1](PassKit-watchOS-xcode12-beta1) **???** <br>  [b2](PassKit-watchOS-xcode12-beta2) **???** <br>  | [b1](PassKit-macOS-xcode12-beta1) **???** <br>  |
 | PDFKit | [~~b1~~](PDFKit-iOS-xcode12-beta1) [PR9046](https://github.com/xamarin/xamarin-macios/pull/9046) <br>  | - | - | [~~b1~~](PDFKit-macOS-xcode12-beta1) [PR9046](https://github.com/xamarin/xamarin-macios/pull/9046) <br>  |
 | PencilKit | [~~b1~~](PencilKit-iOS-xcode12-beta1) [PR8982](https://github.com/xamarin/xamarin-macios/pull/8982) <br>  | - | - | [~~b1~~](PencilKit-macOS-xcode12-beta1) [PR8982](https://github.com/xamarin/xamarin-macios/pull/8982) <br>  |
-| **Photos** | [b1](Photos-iOS-xcode12-beta1) **Whitney** <br>  | [b1](Photos-tvOS-xcode12-beta1) **Whitney** <br>  | - | [b1](Photos-macOS-xcode12-beta1) **Whitney** <br>  |
-| **PhotosUI** | [b1](PhotosUI-iOS-xcode12-beta1) **???** <br>  | [b1](PhotosUI-tvOS-xcode12-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode12-beta1) **???** <br>  |
+| Photos | [~~b1~~](Photos-iOS-xcode12-beta1) [PR9045](https://github.com/xamarin/xamarin-macios/pull/9045) <br>  | [~~b1~~](Photos-tvOS-xcode12-beta1) [PR9045](https://github.com/xamarin/xamarin-macios/pull/9045) <br>  | - | [~~b1~~](Photos-macOS-xcode12-beta1) [PR9045](https://github.com/xamarin/xamarin-macios/pull/9045) <br>  |
+| **PhotosUI** | [b1](PhotosUI-iOS-xcode12-beta1) **Whitney** <br>  | [b1](PhotosUI-tvOS-xcode12-beta1) **Whitney** <br>  | - | [b1](PhotosUI-macOS-xcode12-beta1) **Whitney** <br>  |
 | **PreferencePanes** | - | - | - | [b1](PreferencePanes-macOS-xcode12-beta1) **???** <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](PushKit-watchOS-xcode12-beta1) **???** <br>  | [b1](PushKit-macOS-xcode12-beta1) **???** <br>  |
 | ~~QuartzCore~~ | [~~b1~~](QuartzCore-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](QuartzCore-tvOS-xcode12-beta1) *nothing* <br>  | - | [~~b1~~](QuartzCore-macOS-xcode12-beta1) *nothing* <br>  |
