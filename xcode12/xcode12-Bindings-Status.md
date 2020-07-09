@@ -10,7 +10,7 @@
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12-beta1) **???** <br>  |
 | ~~ApplicationServices~~ | - | - | - | [~~b1~~](ApplicationServices-macOS-xcode12-beta1) *nothing* <br>  |
 | **AppTrackingTransparency** | [b1](AppTrackingTransparency-iOS-xcode12-beta1) **Alex** <br>  | [b1](AppTrackingTransparency-tvOS-xcode12-beta1) **Alex** <br>  | - | [b1](AppTrackingTransparency-macOS-xcode12-beta1) **Alex** <br>  |
-| **ARKit** | [~~b1~~](ARKit-iOS-xcode12-beta1) [PR9002](https://github.com/xamarin/xamarin-macios/pull/9002) <br>  [b2](ARKit-iOS-xcode12-beta2) **???** <br>  | - | - | - |
+| ARKit | [~~b1~~](ARKit-iOS-xcode12-beta1) [PR9002](https://github.com/xamarin/xamarin-macios/pull/9002) <br>  [~~b2~~](ARKit-iOS-xcode12-beta2) [PR9050](https://github.com/xamarin/xamarin-macios/pull/9050) <br>  | - | - | - |
 | ~~AssetsLibrary~~ | [~~b1~~](AssetsLibrary-iOS-xcode12-beta1) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode12-beta1) **???** <br>  [b2](AudioToolbox-iOS-xcode12-beta2) **???** <br>  | [b1](AudioToolbox-tvOS-xcode12-beta1) **???** <br>  [b2](AudioToolbox-tvOS-xcode12-beta2) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode12-beta1) **???** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode12-beta1) **???** <br>  [b2](AuthenticationServices-iOS-xcode12-beta2) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode12-beta1) **???** <br>  [b2](AuthenticationServices-tvOS-xcode12-beta2) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode12-beta1) **???** <br>  | [b1](AuthenticationServices-macOS-xcode12-beta1) **???** <br>  |
@@ -63,7 +63,7 @@
 | **GLKit** | [b1](GLKit-iOS-xcode12-beta1) **???** <br>  | [b1](GLKit-tvOS-xcode12-beta1) **???** <br>  | - | [b1](GLKit-macOS-xcode12-beta1) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode12-beta1) **Whitney** <br>  [~~b2~~](HealthKit-iOS-xcode12-beta2) *nothing* <br>  | - | [b1](HealthKit-watchOS-xcode12-beta1) **Whitney** <br>  [~~b2~~](HealthKit-watchOS-xcode12-beta2) *nothing* <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode12-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode12-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode12-beta1) **???** <br>  | - |
-| **iAd** | [b1](iAd-iOS-xcode12-beta1) **???** <br>  | - | - | - |
+| iAd | [~~b1~~](iAd-iOS-xcode12-beta1) [PR9049](https://github.com/xamarin/xamarin-macios/pull/9049) <br>  | - | - | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](IdentityLookup-macOS-xcode12-beta1) **???** <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode12-beta1) **???** <br>  [~~b2~~](ImageIO-iOS-xcode12-beta2) *nothing* <br>  | [b1](ImageIO-tvOS-xcode12-beta1) **???** <br>  [~~b2~~](ImageIO-tvOS-xcode12-beta2) *nothing* <br>  | [b1](ImageIO-watchOS-xcode12-beta1) **???** <br>  [~~b2~~](ImageIO-watchOS-xcode12-beta2) *nothing* <br>  | [b1](ImageIO-macOS-xcode12-beta1) **???** <br>  |
 | ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode12-beta1) *nothing* <br>  |
