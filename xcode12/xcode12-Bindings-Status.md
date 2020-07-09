@@ -107,7 +107,7 @@
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode12-beta1) **???** <br>  | [b1](PhotosUI-tvOS-xcode12-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode12-beta1) **???** <br>  |
 | **PreferencePanes** | - | - | - | [b1](PreferencePanes-macOS-xcode12-beta1) **???** <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode12-beta1) **???** <br>  | - | [b1](PushKit-watchOS-xcode12-beta1) **???** <br>  | [b1](PushKit-macOS-xcode12-beta1) **???** <br>  |
-| **QuartzCore** | [b1](QuartzCore-iOS-xcode12-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode12-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode12-beta1) **???** <br>  |
+| ~~QuartzCore~~ | [~~b1~~](QuartzCore-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](QuartzCore-tvOS-xcode12-beta1) *nothing* <br>  | - | [~~b1~~](QuartzCore-macOS-xcode12-beta1) *nothing* <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode12-beta1) **???** <br>  |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode12-beta1) **???** <br>  |
 | **RealityKit** | [b1](RealityKit-iOS-xcode12-beta1) **???** <br>  [b2](RealityKit-iOS-xcode12-beta2) **???** <br>  | - | - | [b1](RealityKit-macOS-xcode12-beta1) **???** <br>  |
