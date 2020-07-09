@@ -101,7 +101,7 @@
 | **OSLog** | [b1](OSLog-iOS-xcode12-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode12-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode12-beta1) **???** <br>  |
 | **ParavirtualizedGraphics** | - | - | - | [b1](ParavirtualizedGraphics-macOS-xcode12-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode12-beta1) **???** <br>  [b2](PassKit-iOS-xcode12-beta2) **???** <br>  | - | [b1](PassKit-watchOS-xcode12-beta1) **???** <br>  [b2](PassKit-watchOS-xcode12-beta2) **???** <br>  | [b1](PassKit-macOS-xcode12-beta1) **???** <br>  |
-| **PDFKit** | [b1](PDFKit-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode12-beta1) **???** <br>  |
+| PDFKit | [~~b1~~](PDFKit-iOS-xcode12-beta1) [PR9046](https://github.com/xamarin/xamarin-macios/pull/9046) <br>  | - | - | [~~b1~~](PDFKit-macOS-xcode12-beta1) [PR9046](https://github.com/xamarin/xamarin-macios/pull/9046) <br>  |
 | PencilKit | [~~b1~~](PencilKit-iOS-xcode12-beta1) [PR8982](https://github.com/xamarin/xamarin-macios/pull/8982) <br>  | - | - | [~~b1~~](PencilKit-macOS-xcode12-beta1) [PR8982](https://github.com/xamarin/xamarin-macios/pull/8982) <br>  |
 | **Photos** | [b1](Photos-iOS-xcode12-beta1) **Whitney** <br>  | [b1](Photos-tvOS-xcode12-beta1) **Whitney** <br>  | - | [b1](Photos-macOS-xcode12-beta1) **Whitney** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode12-beta1) **???** <br>  | [b1](PhotosUI-tvOS-xcode12-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode12-beta1) **???** <br>  |
