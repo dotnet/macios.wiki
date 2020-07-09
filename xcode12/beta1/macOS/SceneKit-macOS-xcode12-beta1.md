@@ -1,5 +1,5 @@
 # SceneKit.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/9051
 
 ``` diff
 diff -ruN /Applications/Xcode_11.5.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SceneKit.framework/Headers/ModelIO.h /Applications/Xcode_12.0.0-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SceneKit.framework/Headers/ModelIO.h
