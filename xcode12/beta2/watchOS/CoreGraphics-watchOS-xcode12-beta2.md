@@ -1,5 +1,5 @@
 # CoreGraphics.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/9070
 
 ``` diff
 diff -ruN /Applications/Xcode_12.0.0-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGBase.h /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGBase.h
