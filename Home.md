@@ -12,14 +12,6 @@ To start contributing, please follow our [How to Contribute](https://github.com/
 
 ### Release Notes
 
-Here we keep notes of items to mentioned in future release notes for upcoming releases. 
-
-* [d16-0](https://github.com/xamarin/xamarin-macios/wiki/d16-0-notes)
-* [xcode10.2](https://github.com/xamarin/xamarin-macios/wiki/xcode102-notes)
-* [template](https://github.com/xamarin/xamarin-macios/wiki/release-notes-template)
-
-Found a typo ? an undocumented new feature ? or a missing bug fix reference ? just create a PR and we'll merge it after review.
-
 Release notes for published versions (alpha / beta or stable channels) can be found on our web site:
 
 * [Xamarin.iOS Release Notes](https://docs.microsoft.com/xamarin/ios/release-notes/)
