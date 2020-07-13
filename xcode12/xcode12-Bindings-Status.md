@@ -7,7 +7,7 @@
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode12-beta1) *nothing* <br>  |
 | AdSupport | [~~b1~~](AdSupport-iOS-xcode12-beta1) [PR8999](https://github.com/xamarin/xamarin-macios/pull/8999) <br>  | [~~b1~~](AdSupport-tvOS-xcode12-beta1) [PR8999](https://github.com/xamarin/xamarin-macios/pull/8999) <br>  | - | [~~b1~~](AdSupport-macOS-xcode12-beta1) [PR8999](https://github.com/xamarin/xamarin-macios/pull/8999) <br>  |
 | AppClip | [~~b1~~](AppClip-iOS-xcode12-beta1) [PR8964](https://github.com/xamarin/xamarin-macios/pull/8964) <br>  | - | - | - |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12-beta1) **???** <br>  |
+| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12-beta1) **Chris H** <br>  |
 | ~~ApplicationServices~~ | - | - | - | [~~b1~~](ApplicationServices-macOS-xcode12-beta1) *nothing* <br>  |
 | **AppTrackingTransparency** | [b1](AppTrackingTransparency-iOS-xcode12-beta1) **Alex** <br>  | [b1](AppTrackingTransparency-tvOS-xcode12-beta1) **Alex** <br>  | - | [b1](AppTrackingTransparency-macOS-xcode12-beta1) **Alex** <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode12-beta1) [PR9002](https://github.com/xamarin/xamarin-macios/pull/9002) <br>  [~~b2~~](ARKit-iOS-xcode12-beta2) [PR9050](https://github.com/xamarin/xamarin-macios/pull/9050) <br>  | - | - | - |
