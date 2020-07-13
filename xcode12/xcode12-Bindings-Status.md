@@ -78,7 +78,7 @@
 | **MapKit** | [b1](MapKit-iOS-xcode12-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode12-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode12-beta1) **???** <br>  | [b1](MapKit-macOS-xcode12-beta1) **???** <br>  |
 | ~~MediaLibrary~~ | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode12-beta1) *nothing* <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode12-beta1) **???** <br>  [b2](MediaPlayer-iOS-xcode12-beta2) **???** <br>  | [b1](MediaPlayer-tvOS-xcode12-beta1) **???** <br>  [b2](MediaPlayer-tvOS-xcode12-beta2) **???** <br>  | [b1](MediaPlayer-watchOS-xcode12-beta1) **???** <br>  [b2](MediaPlayer-watchOS-xcode12-beta2) **???** <br>  | [b1](MediaPlayer-macOS-xcode12-beta1) **???** <br>  |
-| **MediaSetup** | [b1](MediaSetup-iOS-xcode12-beta1) **???** <br>  [b2](MediaSetup-iOS-xcode12-beta2) **???** <br>  | - | - | - |
+| **MediaSetup** | [b1](MediaSetup-iOS-xcode12-beta1) **Sebastien** <br>  [b2](MediaSetup-iOS-xcode12-beta2) **Sebastien** <br>  | - | - | - |
 | **MediaToolbox** | [b1](MediaToolbox-iOS-xcode12-beta1) **???** <br>  | [b1](MediaToolbox-tvOS-xcode12-beta1) **???** <br>  | - | [b1](MediaToolbox-macOS-xcode12-beta1) **???** <br>  |
 | **Metal** | [b1](Metal-iOS-xcode12-beta1) **???** <br>  [b2](Metal-iOS-xcode12-beta2) **???** <br>  | [b1](Metal-tvOS-xcode12-beta1) **???** <br>  [b2](Metal-tvOS-xcode12-beta2) **???** <br>  | - | [b1](Metal-macOS-xcode12-beta1) **???** <br>  |
 | **MetalKit** | [b1](MetalKit-iOS-xcode12-beta1) **???** <br>  | [b1](MetalKit-tvOS-xcode12-beta1) **???** <br>  | - | [b1](MetalKit-macOS-xcode12-beta1) **???** <br>  |
@@ -106,10 +106,10 @@
 | Photos | [~~b1~~](Photos-iOS-xcode12-beta1) [PR9045](https://github.com/xamarin/xamarin-macios/pull/9045) <br>  | [~~b1~~](Photos-tvOS-xcode12-beta1) [PR9045](https://github.com/xamarin/xamarin-macios/pull/9045) <br>  | - | [~~b1~~](Photos-macOS-xcode12-beta1) [PR9045](https://github.com/xamarin/xamarin-macios/pull/9045) <br>  |
 | **PhotosUI** | [~~b1~~](PhotosUI-iOS-xcode12-beta1) [PR9059](https://github.com/xamarin/xamarin-macios/pull/9059) <br>  | [~~b1~~](PhotosUI-tvOS-xcode12-beta1) *nothing* <br>  | - | [b1](PhotosUI-macOS-xcode12-beta1) **Whitney** <br>  |
 | **PreferencePanes** | - | - | - | [b1](PreferencePanes-macOS-xcode12-beta1) **???** <br>  |
-| **PushKit** | [b1](PushKit-iOS-xcode12-beta1) **Sebastien** <br>  | - | [b1](PushKit-watchOS-xcode12-beta1) **Sebastien** <br>  | [b1](PushKit-macOS-xcode12-beta1) **Sebastien** <br>  |
+| PushKit | [~~b1~~](PushKit-iOS-xcode12-beta1) [PR9072](https://github.com/xamarin/xamarin-macios/pull/9072) <br>  | - | [~~b1~~](PushKit-watchOS-xcode12-beta1) [PR9072](https://github.com/xamarin/xamarin-macios/pull/9072) <br>  | [~~b1~~](PushKit-macOS-xcode12-beta1) [PR9072](https://github.com/xamarin/xamarin-macios/pull/9072) <br>  |
 | ~~QuartzCore~~ | [~~b1~~](QuartzCore-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](QuartzCore-tvOS-xcode12-beta1) *nothing* <br>  | - | [~~b1~~](QuartzCore-macOS-xcode12-beta1) *nothing* <br>  |
-| **QuickLook** | [b1](QuickLook-iOS-xcode12-beta1) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode12-beta1) **???** <br>  |
-| **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode12-beta1) **???** <br>  |
+| ~~QuickLook~~ | [~~b1~~](QuickLook-iOS-xcode12-beta1) *nothing* <br>  | - | - | [~~b1~~](QuickLook-macOS-xcode12-beta1) *nothing* <br>  |
+| ~~QuickLookUI~~ | - | - | - | [~~b1~~](QuickLookUI-macOS-xcode12-beta1) *nothing* <br>  |
 | **RealityKit** | [b1](RealityKit-iOS-xcode12-beta1) **???** <br>  [b2](RealityKit-iOS-xcode12-beta2) **???** <br>  | - | - | [b1](RealityKit-macOS-xcode12-beta1) **???** <br>  |
 | ReplayKit | [~~b1~~](ReplayKit-iOS-xcode12-beta1) [PR9025](https://github.com/xamarin/xamarin-macios/pull/9025) <br>  [~~b2~~](ReplayKit-iOS-xcode12-beta2) *nothing* <br>  | [~~b1~~](ReplayKit-tvOS-xcode12-beta1) [PR9025](https://github.com/xamarin/xamarin-macios/pull/9025) <br>  [~~b2~~](ReplayKit-tvOS-xcode12-beta2) *nothing* <br>  | - | [~~b1~~](ReplayKit-macOS-xcode12-beta1) [PR9025](https://github.com/xamarin/xamarin-macios/pull/9025) <br>  |
 | SafariServices | [~~b1~~](SafariServices-iOS-xcode12-beta1) [PR9053](https://github.com/xamarin/xamarin-macios/pull/9053) <br>  [~~b2~~](SafariServices-iOS-xcode12-beta2) [PR9053](https://github.com/xamarin/xamarin-macios/pull/9053) <br>  | - | - | [~~b1~~](SafariServices-macOS-xcode12-beta1) [PR9053](https://github.com/xamarin/xamarin-macios/pull/9053) <br>  |
