@@ -1,5 +1,5 @@
 # CoreFoundation.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/commit/3fed5d74d50e28759ff702bbe3801d33a4ab13b4
 
 ``` diff
 diff -ruN /Applications/Xcode_11.5.0.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAvailability.h /Applications/Xcode_12.0.0-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreFoundation.framework/Headers/CFAvailability.h
