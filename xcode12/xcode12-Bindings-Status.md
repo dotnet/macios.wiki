@@ -75,7 +75,7 @@
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode12-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode12-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode12-beta1) *nothing* <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode12-beta1) **???** <br>  |
 | LinkPresentation | [~~b1~~](LinkPresentation-iOS-xcode12-beta1) [PR8965](https://github.com/xamarin/xamarin-macios/pull/8965) <br>  | [~~b1~~](LinkPresentation-tvOS-xcode12-beta1) [PR8965](https://github.com/xamarin/xamarin-macios/pull/8965) <br>  | - | [~~b1~~](LinkPresentation-macOS-xcode12-beta1) [PR8965](https://github.com/xamarin/xamarin-macios/pull/8965) <br>  |
-| **MapKit** | [b1](MapKit-iOS-xcode12-beta1) **???** <br>  | [b1](MapKit-tvOS-xcode12-beta1) **???** <br>  | [b1](MapKit-watchOS-xcode12-beta1) **???** <br>  | [b1](MapKit-macOS-xcode12-beta1) **???** <br>  |
+| **MapKit** | [b1](MapKit-iOS-xcode12-beta1) **mandel** <br>  | [b1](MapKit-tvOS-xcode12-beta1) **mandel** <br>  | [b1](MapKit-watchOS-xcode12-beta1) **mandel** <br>  | [b1](MapKit-macOS-xcode12-beta1) **mandel** <br>  |
 | ~~MediaLibrary~~ | - | - | - | [~~b1~~](MediaLibrary-macOS-xcode12-beta1) *nothing* <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode12-beta1) **???** <br>  [b2](MediaPlayer-iOS-xcode12-beta2) **???** <br>  | [b1](MediaPlayer-tvOS-xcode12-beta1) **???** <br>  [b2](MediaPlayer-tvOS-xcode12-beta2) **???** <br>  | [b1](MediaPlayer-watchOS-xcode12-beta1) **???** <br>  [b2](MediaPlayer-watchOS-xcode12-beta2) **???** <br>  | [b1](MediaPlayer-macOS-xcode12-beta1) **???** <br>  |
 | **MediaSetup** | [b1](MediaSetup-iOS-xcode12-beta1) **Sebastien** <br>  [b2](MediaSetup-iOS-xcode12-beta2) **Sebastien** <br>  | - | - | - |
