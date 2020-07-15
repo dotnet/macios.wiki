@@ -2,8 +2,14 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **ExposureNotification** | [b1](ExposureNotification-iOS-xcode11.6-beta1) **Alex** <br>  | - | - | - |
+| **CoreGraphics** | - | - | - | [final](CoreGraphics-macOS-xcode11.6-final) **???** <br>  |
+| **ExposureNotification** | [b1](ExposureNotification-iOS-xcode11.6-beta1) **Alex** <br>  [final](ExposureNotification-iOS-xcode11.6-final) **???** <br>  | - | - | - |
+| **FileProvider** | - | - | - | [final](FileProvider-macOS-xcode11.6-final) **???** <br>  |
+| **GLKit** | - | - | - | [final](GLKit-macOS-xcode11.6-final) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode11.6-beta1) **Alex** <br>  | - | - | - |
+| **Intents** | - | - | - | [final](Intents-macOS-xcode11.6-final) **???** <br>  |
+| **MorphunAssetsUpdater** | - | - | - | [final](MorphunAssetsUpdater-macOS-xcode11.6-final) **???** <br>  |
+| **NetworkExtension** | - | - | - | [final](NetworkExtension-macOS-xcode11.6-final) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode11.6-beta1) **Alex** <br>  | - | - | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
