@@ -29,6 +29,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	ColorSync				\
 	CoreMediaIO				\
 	CryptoTokenKit			\
+	DeveloperToolsSupport	\
 	DictionaryServices		\
 	DiskArbitration			\
 	DiscRecording			\
