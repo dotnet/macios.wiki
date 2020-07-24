@@ -44,6 +44,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	ICADevices				\
 	IOBluetooth				\
 	IOKit					\
+	IOUSBHost				\
 	ImageCaptureCore		\
 	Ink						\
 	JavaFrameEmbedding		\
@@ -61,6 +62,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	OSServices				\
 	PCIDriverKit			\
 	PCSC					\
+	PreferencePanes			\
 	Python					\
 	QD						\
 	Ruby					\
@@ -72,6 +74,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	SharedFileList			\
 	ScreenSaver				\
 	SyncServices			\
+	SystemExtensions		\
 	Tk						\
 	TWAIN					\
 	USBDriverKit			\
