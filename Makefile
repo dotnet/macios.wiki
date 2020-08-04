@@ -1,12 +1,12 @@
 TOP?=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode_12.0.0-beta2.app
-XCODE_NEW=/Applications/Xcode_12.0.0-beta3.app
+XCODE_OLD=/Applications/Xcode_12.0.0-beta3.app
+XCODE_NEW=/Applications/Xcode_12.0.0-beta4.app
 
 BRANCH?=xcode12
 WIKI=.
-SUFFIX=beta3
+SUFFIX=beta4
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
@@ -17,6 +17,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	_QuickLook_SwiftUI		\
 	_SceneKit_SwiftUI		\
 	_SpriteKit_SwiftUI		\
+	_StoreKit_SwiftUI		\
 	_WatchKit_SwiftUI		\
 	AE						\
 	AppKitScripting			\
