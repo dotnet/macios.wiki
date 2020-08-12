@@ -1,4 +1,5 @@
-#PassKit.framework
+# PassKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddSecureElementPassViewController.h /Applications/Xcode_12.0.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKAddSecureElementPassViewController.h
@@ -545,89 +546,4 @@ diff -ruN /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/Watc
  // or cart identifier.  It will be signed and included in the resulting PKPaymentToken.
 diff -ruN /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequestStatus.h /Applications/Xcode_12.0.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequestStatus.h
 --- /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequestStatus.h	2020-07-06 00:32:27.000000000 -0400
-+++ /Applications/Xcode_12.0.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentRequestStatus.h	2020-07-17 15:48:45.000000000 -0400
-@@ -13,7 +13,7 @@
- @class PKPaymentSummaryItem;
- @class PKPaymentMerchantSession;
- 
--API_AVAILABLE(macos(10.16), ios(11.0), watchos(4.0))
-+API_AVAILABLE(macos(11.0), ios(11.0), watchos(4.0))
- @interface PKPaymentAuthorizationResult : NSObject
- 
- - (instancetype)initWithStatus:(PKPaymentAuthorizationStatus)status
-@@ -29,7 +29,7 @@
- 
- @end
- 
--API_AVAILABLE(macos(10.16), ios(11.0), watchos(4.0))
-+API_AVAILABLE(macos(11.0), ios(11.0), watchos(4.0))
- @interface PKPaymentRequestUpdate : NSObject
- 
- - (instancetype)initWithPaymentSummaryItems:(NSArray<PKPaymentSummaryItem *> *)paymentSummaryItems NS_DESIGNATED_INITIALIZER;
-@@ -44,7 +44,7 @@
- 
- @end
- 
--API_AVAILABLE(macos(10.16), ios(11.0), watchos(4.0))
-+API_AVAILABLE(macos(11.0), ios(11.0), watchos(4.0))
- @interface PKPaymentRequestShippingContactUpdate : PKPaymentRequestUpdate
- 
- // You may optionally supply errors here. 
-@@ -58,12 +58,12 @@
- 
- @end
- 
--API_AVAILABLE(macos(10.16), ios(11.0), watchos(4.0))
-+API_AVAILABLE(macos(11.0), ios(11.0), watchos(4.0))
- @interface PKPaymentRequestShippingMethodUpdate : PKPaymentRequestUpdate
- 
- @end
- 
--API_AVAILABLE(macos(10.16), ios(11.0), watchos(4.0))
-+API_AVAILABLE(macos(11.0), ios(11.0), watchos(4.0))
- @interface PKPaymentRequestPaymentMethodUpdate : PKPaymentRequestUpdate
- 
- // You may optionally supply errors here.
-@@ -74,7 +74,7 @@
- @property (null_resettable, nonatomic, copy) NSArray<NSError *> *errors;
- @end
- 
--API_AVAILABLE(macos(10.16), ios(14.0), watchos(7.0))
-+API_AVAILABLE(macos(11.0), ios(14.0), watchos(7.0))
- @interface PKPaymentRequestMerchantSessionUpdate : NSObject
- 
- - (instancetype)initWithStatus:(PKPaymentAuthorizationStatus)status
-diff -ruN /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentToken.h /Applications/Xcode_12.0.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentToken.h
---- /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentToken.h	2020-07-06 00:32:27.000000000 -0400
-+++ /Applications/Xcode_12.0.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKPaymentToken.h	2020-07-17 15:48:45.000000000 -0400
-@@ -11,11 +11,11 @@
- NS_ASSUME_NONNULL_BEGIN
- 
- // Contains the user's payment credentials, encrypted to the merchant.
--API_AVAILABLE(macos(10.16), ios(8.0), watchos(3.0))
-+API_AVAILABLE(macos(11.0), ios(8.0), watchos(3.0))
- @interface PKPaymentToken : NSObject
- 
- // Describes the properties of the underlying payment instrument selected to fund the payment
--@property (nonatomic, strong, readonly) PKPaymentMethod *paymentMethod API_AVAILABLE(macos(10.16), ios(9.0), watchos(3.0));
-+@property (nonatomic, strong, readonly) PKPaymentMethod *paymentMethod API_AVAILABLE(macos(11.0), ios(9.0), watchos(3.0));
- 
- // A string that describes the payment instrument the user has selected to fund the payment.
- // Suitable for display, e.g. "Amex 1234".
-diff -ruN /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKSecureElementPass.h /Applications/Xcode_12.0.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKSecureElementPass.h
---- /Applications/Xcode_12.0.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKSecureElementPass.h	2020-07-06 00:32:27.000000000 -0400
-+++ /Applications/Xcode_12.0.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/PassKit.framework/Headers/PKSecureElementPass.h	2020-07-17 15:48:45.000000000 -0400
-@@ -18,9 +18,9 @@
-     PKSecureElementPassActivationStateActivating,
-     PKSecureElementPassActivationStateSuspended,
-     PKSecureElementPassActivationStateDeactivated,
--} NS_SWIFT_NAME(PKSecureElementPass.PassActivationState) API_AVAILABLE(macos(10.16), ios(13.4), watchos(6.2));
-+} NS_SWIFT_NAME(PKSecureElementPass.PassActivationState) API_AVAILABLE(macos(11.0), ios(13.4), watchos(6.2));
- 
--API_AVAILABLE(macos(10.16), ios(13.4), watchos(6.2))
-+API_AVAILABLE(macos(11.0), ios(13.4), watchos(6.2))
- @interface PKSecureElementPass : PKPass
- 
- @property (nonatomic, copy, readonly) NSString *primaryAccountIdentifier;
-
-```
++++ /Applications/Xcode_12.0.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer\x2F\x53\x44\x4B\x73\x2F\x57\x61\x74\x63\x68\x4F\x53\x2E\x73\x64\x6B\x2F\x53\x79\x73\x74\x65\x6D\x2F\x4C\x69\x62\x72\x61\x72\x79\x2F\x46\x72\x61\x6D\x65\x77\x6F\x72\x6B\x73\x2F\x50\x61\x73\x73\x4B\x69\x74\x2E\x66\x72\x61\x6D\x65\x77\x6F\x72\x6B\x2F\x48\x65\x61\x64\x65\x72\x73\x2F\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x52\x65\x71\x75\x65\x73\x74\x53\x74\x61\x74\x75\x73\x2E\x68\x09\x32\x30\x32\x30\x2D\x30\x37\x2D\x31\x37\x20\x31\x35\x3A\x34\x38\x3A\x34\x35\x2E\x30\x30\x30\x30\x30\x30\x30\x30\x30\x20\x2D\x30\x34\x30\x30\x0A\x40\x40\x20\x2D\x31\x33\x2C\x37\x20\x2B\x31\x33\x2C\x37\x20\x40\x40\x0A\x20\x40\x63\x6C\x61\x73\x73\x20\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x53\x75\x6D\x6D\x61\x72\x79\x49\x74\x65\x6D\x3B\x0A\x20\x40\x63\x6C\x61\x73\x73\x20\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x4D\x65\x72\x63\x68\x61\x6E\x74\x53\x65\x73\x73\x69\x6F\x6E\x3B\x0A\x20\x0A\x2D\x41\x50\x49\x5F\x41\x56\x41\x49\x4C\x41\x42\x4C\x45\x28\x6D\x61\x63\x6F\x73\x28\x31\x30\x2E\x31\x36\x29\x2C\x20\x69\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x77\x61\x74\x63\x68\x6F\x73\x28\x34\x2E\x30\x29\x29\x0A\x2B\x41\x50\x49\x5F\x41\x56\x41\x49\x4C\x41\x42\x4C\x45\x28\x6D\x61\x63\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x69\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x77\x61\x74\x63\x68\x6F\x73\x28\x34\x2E\x30\x29\x29\x0A\x20\x40\x69\x6E\x74\x65\x72\x66\x61\x63\x65\x20\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x41\x75\x74\x68\x6F\x72\x69\x7A\x61\x74\x69\x6F\x6E\x52\x65\x73\x75\x6C\x74\x20\x3A\x20\x4E\x53\x4F\x62\x6A\x65\x63\x74\x0A\x20\x0A\x20\x2D\x20\x28\x69\x6E\x73\x74\x61\x6E\x63\x65\x74\x79\x70\x65\x29\x69\x6E\x69\x74\x57\x69\x74\x68\x53\x74\x61\x74\x75\x73\x3A\x28\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x41\x75\x74\x68\x6F\x72\x69\x7A\x61\x74\x69\x6F\x6E\x53\x74\x61\x74\x75\x73\x29\x73\x74\x61\x74\x75\x73\x0A\x40\x40\x20\x2D\x32\x39\x2C\x37\x20\x2B\x32\x39\x2C\x37\x20\x40\x40\x0A\x20\x0A\x20\x40\x65\x6E\x64\x0A\x20\x0A\x2D\x41\x50\x49\x5F\x41\x56\x41\x49\x4C\x41\x42\x4C\x45\x28\x6D\x61\x63\x6F\x73\x28\x31\x30\x2E\x31\x36\x29\x2C\x20\x69\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x77\x61\x74\x63\x68\x6F\x73\x28\x34\x2E\x30\x29\x29\x0A\x2B\x41\x50\x49\x5F\x41\x56\x41\x49\x4C\x41\x42\x4C\x45\x28\x6D\x61\x63\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x69\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x77\x61\x74\x63\x68\x6F\x73\x28\x34\x2E\x30\x29\x29\x0A\x20\x40\x69\x6E\x74\x65\x72\x66\x61\x63\x65\x20\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x52\x65\x71\x75\x65\x73\x74\x55\x70\x64\x61\x74\x65\x20\x3A\x20\x4E\x53\x4F\x62\x6A\x65\x63\x74\x0A\x20\x0A\x20\x2D\x20\x28\x69\x6E\x73\x74\x61\x6E\x63\x65\x74\x79\x70\x65\x29\x69\x6E\x69\x74\x57\x69\x74\x68\x50\x61\x79\x6D\x65\x6E\x74\x53\x75\x6D\x6D\x61\x72\x79\x49\x74\x65\x6D\x73\x3A\x28\x4E\x53\x41\x72\x72\x61\x79\x3C\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x53\x75\x6D\x6D\x61\x72\x79\x49\x74\x65\x6D\x20\x2A\x3E\x20\x2A\x29\x70\x61\x79\x6D\x65\x6E\x74\x53\x75\x6D\x6D\x61\x72\x79\x49\x74\x65\x6D\x73\x20\x4E\x53\x5F\x44\x45\x53\x49\x47\x4E\x41\x54\x45\x44\x5F\x49\x4E\x49\x54\x49\x41\x4C\x49\x5A\x45\x52\x3B\x0A\x40\x40\x20\x2D\x34\x34\x2C\x37\x20\x2B\x34\x34\x2C\x37\x20\x40\x40\x0A\x20\x0A\x20\x40\x65\x6E\x64\x0A\x20\x0A\x2D\x41\x50\x49\x5F\x41\x56\x41\x49\x4C\x41\x42\x4C\x45\x28\x6D\x61\x63\x6F\x73\x28\x31\x30\x2E\x31\x36\x29\x2C\x20\x69\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x77\x61\x74\x63\x68\x6F\x73\x28\x34\x2E\x30\x29\x29\x0A\x2B\x41\x50\x49\x5F\x41\x56\x41\x49\x4C\x41\x42\x4C\x45\x28\x6D\x61\x63\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x69\x6F\x73\x28\x31\x31\x2E\x30\x29\x2C\x20\x77\x61\x74\x63\x68\x6F\x73\x28\x34\x2E\x30\x29\x29\x0A\x20\x40\x69\x6E\x74\x65\x72\x66\x61\x63\x65\x20\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x52\x65\x71\x75\x65\x73\x74\x53\x68\x69\x70\x70\x69\x6E\x67\x43\x6F\x6E\x74\x61\x63\x74\x55\x70\x64\x61\x74\x65\x20\x3A\x20\x50\x4B\x50\x61\x79\x6D\x65\x6E\x74\x52\x65\x71\x75\x65\x73\x74\x55\x70\x64\x61\x74\x65\x0A\x20\x0A\x20\x2F\x2F\x20\x59\x6F\x75\x20\x6D\x61\x79\x20\x6F\x70\x74\x69\x6F\x6E\x61\x6C\x6C\x79\x20\x73\x75\x70\x70\x6C\x79\x20\x65\x72\x72\x6F\x72\x73\x20\x68\x65\x72\x65\x2E\x20\x0A\x40\x40\x20\x2D\x35\x38\x2C\x31\x32\x20\x2B\x35\x3 

@@ -66,6 +66,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	PreferencePanes			\
 	Python					\
 	QD						\
+	QuartzFilters			\
 	Ruby					\
 	Scripting				\
 	SearchKit				\
