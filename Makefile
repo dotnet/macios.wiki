@@ -60,7 +60,9 @@ UNSUPPORTED_FRAMEWORKS =	\
 	NavigationServices		\
 	NetFS					\
 	NetworkingDriverKit		\
+	OSAKit					\
 	OSServices				\
+	ParavirtualizedGraphics	\
 	PCIDriverKit			\
 	PCSC					\
 	PreferencePanes			\
@@ -83,6 +85,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	USBSerialDriverKit		\
 	vecLib					\
 	VideoDecodeAcceleration	\
+	Virtualization			\
 	vmnet					\
 
 # unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
