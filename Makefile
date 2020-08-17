@@ -87,6 +87,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	VideoDecodeAcceleration	\
 	Virtualization			\
 	vmnet					\
+	XGBoostFramework		\
 
 # unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
 
