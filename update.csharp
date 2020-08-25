@@ -78,20 +78,9 @@ foreach (var framework in frameworks) {
 					}
 					complete = false;
 					// check for an issue
-					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/issues/", StringComparison.Ordinal)) {
+					if (line.StartsWith ("https://github.com/", StringComparison.Ordinal) && line.Contains ("/issues/")) {
 						var issue = line.Substring (line.LastIndexOf ('/') + 1);
 						sb.Append ($" [{beta_name}]({name}) [Issue #{issue}]({line}) <br> ");
-						warning = true;
-					}
-					// check for a bug report
-					if (line.StartsWith ("https://bugzilla.xamarin.com/show_bug.cgi?id=", StringComparison.Ordinal)) {
-						var bug = line.Substring (line.LastIndexOf ('=') + 1);
-						sb.Append ($" [{beta_name}]({name}) [#{bug}]({line}) <br> ");
-						warning = true;
-					}
-					// check for a trello card
-					if (line.StartsWith ("https://trello.com", StringComparison.Ordinal)) {
-						sb.Append ($" [{beta_name}]({name}) [trello]({line}) <br> ");
 						warning = true;
 					}
 					break;
