@@ -1,5 +1,5 @@
 #Intents.framework
-## Alex
+https://github.com/xamarin/xamarin-macios/pull/9521
 
 ``` diff
 diff -ruN /Applications/Xcode_12.0.0-beta5.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentErrors.h /Applications/Xcode_12.0.0-beta6.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/Intents.framework/Headers/INIntentErrors.h
