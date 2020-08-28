@@ -1,5 +1,5 @@
 #CarPlay.framework
-## Whitney
+https://github.com/xamarin/xamarin-macios/pull/9479
 
 ``` diff
 diff -ruN /Applications/Xcode_12.0.0-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPBaseListItem.h /Applications/Xcode_12.0.0-beta6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPBaseListItem.h
