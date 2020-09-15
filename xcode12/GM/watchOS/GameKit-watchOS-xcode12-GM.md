@@ -1,4 +1,5 @@
 #GameKit.framework
+## Whitney
 
 ``` diff
 diff -ruN /Applications/Xcode_12.0.0-beta6.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/GameKit.framework/Headers/GKPlayer.h /Applications/Xcode_12.0.0-GM.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/GameKit.framework/Headers/GKPlayer.h
@@ -6,12 +7,12 @@ diff -ruN /Applications/Xcode_12.0.0-beta6.app/Contents/Developer/Platforms/Watc
 +++ /Applications/Xcode_12.0.0-GM.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/GameKit.framework/Headers/GKPlayer.h	2020-09-02 06:17:25.000000000 -0400
 @@ -48,7 +48,7 @@
  @property(readonly, nullable, NS_NONATOMIC_IOSONLY) NSString *guestIdentifier NS_AVAILABLE(10_11, 9_0) __WATCHOS_PROHIBITED;
- 
+
  // This convenience method checks if you can invite the player to multiplayer game.
 -@property(readonly, NS_NONATOMIC_IOSONLY) BOOL isInvitable;
 +@property(readonly, NS_NONATOMIC_IOSONLY) BOOL isInvitable API_AVAILABLE(ios(14.0), macos(11.0), tvos(14.0)) __WATCHOS_PROHIBITED;
  @end
- 
- 
+
+
 
 ```
