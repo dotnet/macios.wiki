@@ -30,15 +30,15 @@
 | **NotificationCenter** | - | - | - | [b1](NotificationCenter-macOS-xcode12.2-beta1) **???** <br>  |
 | **OSLog** | [b1](OSLog-iOS-xcode12.2-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode12.2-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode12.2-beta1) **???** <br>  |
 | **PencilKit** | [b1](PencilKit-iOS-xcode12.2-beta1) **???** <br>  | - | - | [b1](PencilKit-macOS-xcode12.2-beta1) **???** <br>  |
-| **RealityKit** | [b1](RealityKit-iOS-xcode12.2-beta1) **???** <br>  | - | - | [b1](RealityKit-macOS-xcode12.2-beta1) **???** <br>  |
+| ~~RealityKit~~ | [~~b1~~](RealityKit-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](RealityKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **Security** | - | - | - | [b1](Security-macOS-xcode12.2-beta1) **???** <br>  |
-| **StoreKit** | - | - | - | [b1](StoreKit-macOS-xcode12.2-beta1) **???** <br>  |
+| ~~StoreKit~~ | - | - | - | [~~b1~~](StoreKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **UIKit** | [b1](UIKit-iOS-xcode12.2-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode12.2-beta1) **???** <br>  | - | - |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode12.2-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode12.2-beta1) **???** <br>  | - | - |
 | **Vision** | [b1](Vision-iOS-xcode12.2-beta1) **???** <br>  | [b1](Vision-tvOS-xcode12.2-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode12.2-beta1) **???** <br>  |
 | **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode12.2-beta1) **???** <br>  | - |
 | **WebKit** | - | - | - | [b1](WebKit-macOS-xcode12.2-beta1) **???** <br>  |
-| **WidgetKit** | [b1](WidgetKit-iOS-xcode12.2-beta1) **???** <br>  | - | - | [b1](WidgetKit-macOS-xcode12.2-beta1) **???** <br>  |
+| ~~WidgetKit~~ | [~~b1~~](WidgetKit-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](WidgetKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
