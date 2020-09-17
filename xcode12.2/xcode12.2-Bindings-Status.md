@@ -29,7 +29,7 @@
 | **MPSCore** | [b1](MPSCore-iOS-xcode12.2-beta1) **???** <br>  | [b1](MPSCore-tvOS-xcode12.2-beta1) **???** <br>  | - | [b1](MPSCore-macOS-xcode12.2-beta1) **???** <br>  |
 | **NotificationCenter** | - | - | - | [b1](NotificationCenter-macOS-xcode12.2-beta1) **???** <br>  |
 | **OSLog** | [b1](OSLog-iOS-xcode12.2-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode12.2-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode12.2-beta1) **???** <br>  |
-| **PencilKit** | [b1](PencilKit-iOS-xcode12.2-beta1) **???** <br>  | - | - | [b1](PencilKit-macOS-xcode12.2-beta1) **???** <br>  |
+| ~~PencilKit~~ | [~~b1~~](PencilKit-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](PencilKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 | ~~RealityKit~~ | [~~b1~~](RealityKit-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](RealityKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **Security** | - | - | - | [b1](Security-macOS-xcode12.2-beta1) **???** <br>  |
 | ~~StoreKit~~ | - | - | - | [~~b1~~](StoreKit-macOS-xcode12.2-beta1) *nothing* <br>  |
