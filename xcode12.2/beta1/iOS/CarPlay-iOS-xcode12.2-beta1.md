@@ -1,5 +1,5 @@
 #CarPlay.framework
-https://github.com/xamarin/xamarin-macios/pull/9719/files
+https://github.com/xamarin/xamarin-macios/pull/9719
 
 ``` diff
 diff -ruN /Applications/Xcode_12.0.0-beta6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPEntity.h /Applications/Xcode_12.2.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CarPlay.framework/Headers/CPEntity.h
