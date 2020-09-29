@@ -1,0 +1,29 @@
+#CoreMIDI.framework
+
+``` diff
+diff -ruN /Applications/Xcode_12.2.0-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/CoreMIDI.h /Applications/Xcode_12.2.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/CoreMIDI.h
+--- /Applications/Xcode_12.2.0-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/CoreMIDI.h	2020-09-13 01:05:57.000000000 -0400
++++ /Applications/Xcode_12.2.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/CoreMIDI.h	2020-09-24 03:38:02.000000000 -0400
+@@ -21,7 +21,7 @@
+ #include <CoreMIDI/MIDIDriver.h>
+ #include <CoreMIDI/MIDIMessages.h>
+ 
+-#if TARGET_OS_IPHONE && __OBJC__
++#if __OBJC__
+ #import <CoreMIDI/MIDINetworkSession.h>
+ #endif
+ 
+diff -ruN /Applications/Xcode_12.2.0-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDICapabilityInquiry.h /Applications/Xcode_12.2.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDICapabilityInquiry.h
+--- /Applications/Xcode_12.2.0-beta1.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDICapabilityInquiry.h	2020-09-13 14:51:22.000000000 -0400
++++ /Applications/Xcode_12.2.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMIDI.framework/Headers/MIDICapabilityInquiry.h	2020-09-24 04:12:24.000000000 -0400
+@@ -208,7 +208,7 @@
+                  associated MIDI source that responds to capability inquiries.
+ */
+ MIDICI1_1_AVAILABILITY
+-@interface MIDICIDiscoveredNode : NSObject
++@interface MIDICIDiscoveredNode : NSObject <NSSecureCoding>
+ @property (nonatomic, readonly) MIDIEntityRef 		destination;
+ @property (nonatomic, readonly) MIDICIDeviceInfo *	deviceInfo;
+ @property (nonatomic, readonly) BOOL 				supportsProfiles;
+
+```
