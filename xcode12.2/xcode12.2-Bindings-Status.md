@@ -26,7 +26,7 @@
 | **ImageIO** | [b1](ImageIO-iOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode12.2-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode12.2-beta1) **???** <br>  | [b1](Intents-tvOS-xcode12.2-beta1) **???** <br>  | [b1](Intents-watchOS-xcode12.2-beta1) **???** <br>  | [b1](Intents-macOS-xcode12.2-beta1) **???** <br>  [b2](Intents-macOS-xcode12.2-beta2) **???** <br>  |
 | **JavaScriptCore** | - | - | - | [b1](JavaScriptCore-macOS-xcode12.2-beta1) **???** <br>  |
-| **Metal** | [b1](Metal-iOS-xcode12.2-beta1) **mandel** <br>  | - | - | [b1](Metal-macOS-xcode12.2-beta1) **mandel** <br>  |
+| ~~Metal~~ | [~~b1~~](Metal-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](Metal-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **MetalPerformanceShadersGraph** | [b2](MetalPerformanceShadersGraph-iOS-xcode12.2-beta2) **???** <br>  | [b2](MetalPerformanceShadersGraph-tvOS-xcode12.2-beta2) **???** <br>  | - | [b1](MetalPerformanceShadersGraph-macOS-xcode12.2-beta1) **???** <br>  |
 | **MLCompute** | [b1](MLCompute-iOS-xcode12.2-beta1) **???** <br>  [b2](MLCompute-iOS-xcode12.2-beta2) **???** <br>  | [b1](MLCompute-tvOS-xcode12.2-beta1) **???** <br>  [b2](MLCompute-tvOS-xcode12.2-beta2) **???** <br>  | - | [b1](MLCompute-macOS-xcode12.2-beta1) **???** <br>  [b2](MLCompute-macOS-xcode12.2-beta2) **???** <br>  |
 | **MPSCore** | [b1](MPSCore-iOS-xcode12.2-beta1) **???** <br>  | [b1](MPSCore-tvOS-xcode12.2-beta1) **???** <br>  | - | [b1](MPSCore-macOS-xcode12.2-beta1) **???** <br>  |
