@@ -41,7 +41,7 @@
 | **UIKit** | [b1](UIKit-iOS-xcode12.2-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode12.2-beta1) **???** <br>  | - | - |
 | **VideoSubscriberAccount** | [b2](VideoSubscriberAccount-iOS-xcode12.2-beta2) **???** <br>  | [b2](VideoSubscriberAccount-tvOS-xcode12.2-beta2) **???** <br>  | - | [b2](VideoSubscriberAccount-macOS-xcode12.2-beta2) **???** <br>  |
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode12.2-beta1) **mandel** <br>  | [b1](VideoToolbox-tvOS-xcode12.2-beta1) **mandel** <br>  | - | - |
-| **Vision** | [~~b1~~](Vision-iOS-xcode12.2-beta1) *nothing* <br>  | [b1](Vision-tvOS-xcode12.2-beta1) **???** <br>  | - | [~~b1~~](Vision-macOS-xcode12.2-beta1) *nothing* <br>  |
+| ~~Vision~~ | [~~b1~~](Vision-iOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](Vision-tvOS-xcode12.2-beta1) *nothing* <br>  | - | [~~b1~~](Vision-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode12.2-beta1) **???** <br>  | - |
 | **WebKit** | - | - | - | [b1](WebKit-macOS-xcode12.2-beta1) **???** <br>  |
 | ~~WidgetKit~~ | [~~b1~~](WidgetKit-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](WidgetKit-macOS-xcode12.2-beta1) *nothing* <br>  |
