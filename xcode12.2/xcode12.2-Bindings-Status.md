@@ -20,7 +20,7 @@
 | **FileProvider** | - | - | - | [b1](FileProvider-macOS-xcode12.2-beta1) **???** <br>  [b2](FileProvider-macOS-xcode12.2-beta2) **???** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode12.2-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode12.2-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode12.2-beta1) **???** <br>  | [b1](Foundation-macOS-xcode12.2-beta1) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode12.2-beta1) **???** <br>  | [b1](GameController-tvOS-xcode12.2-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode12.2-beta1) **???** <br>  |
-| **GameKit** | [b1](GameKit-iOS-xcode12.2-beta1) **mandel** <br>  | [b1](GameKit-tvOS-xcode12.2-beta1) **mandel** <br>  | [b1](GameKit-watchOS-xcode12.2-beta1) **mandel** <br>  | [b1](GameKit-macOS-xcode12.2-beta1) **mandel** <br>  |
+| ~~GameKit~~ | [~~b1~~](GameKit-iOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-tvOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-watchOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 | ~~GameplayKit~~ | [~~b1~~](GameplayKit-iOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](GameplayKit-tvOS-xcode12.2-beta1) *nothing* <br>  | - | [~~b1~~](GameplayKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode12.2-beta1) **Whitney** <br>  [b2](HealthKit-iOS-xcode12.2-beta2) **Whitney** <br>  | - | [b1](HealthKit-watchOS-xcode12.2-beta1) **Whitney** <br>  [b2](HealthKit-watchOS-xcode12.2-beta2) **Whitney** <br>  | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode12.2-beta1) **???** <br>  |
