@@ -23,7 +23,7 @@
 | ~~GameKit~~ | [~~b1~~](GameKit-iOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-tvOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-watchOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](GameKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 | ~~GameplayKit~~ | [~~b1~~](GameplayKit-iOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](GameplayKit-tvOS-xcode12.2-beta1) *nothing* <br>  | - | [~~b1~~](GameplayKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode12.2-beta1) **Whitney** <br>  [b2](HealthKit-iOS-xcode12.2-beta2) **Whitney** <br>  | - | [b1](HealthKit-watchOS-xcode12.2-beta1) **Whitney** <br>  [b2](HealthKit-watchOS-xcode12.2-beta2) **Whitney** <br>  | - |
-| **ImageIO** | [b1](ImageIO-iOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode12.2-beta1) **???** <br>  |
+| **ImageIO** | [b1](ImageIO-iOS-xcode12.2-beta1) **Alex** <br>  | [b1](ImageIO-tvOS-xcode12.2-beta1) **Alex** <br>  | [b1](ImageIO-watchOS-xcode12.2-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode12.2-beta1) **Alex** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode12.2-beta1) **???** <br>  | [b1](Intents-tvOS-xcode12.2-beta1) **???** <br>  | [b1](Intents-watchOS-xcode12.2-beta1) **???** <br>  | [b1](Intents-macOS-xcode12.2-beta1) **???** <br>  [b2](Intents-macOS-xcode12.2-beta2) **???** <br>  |
 | **JavaScriptCore** | - | - | - | [b1](JavaScriptCore-macOS-xcode12.2-beta1) **???** <br>  |
 | ~~Metal~~ | [~~b1~~](Metal-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](Metal-macOS-xcode12.2-beta1) *nothing* <br>  |
