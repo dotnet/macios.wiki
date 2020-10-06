@@ -28,13 +28,13 @@
 | **JavaScriptCore** | - | - | - | [b1](JavaScriptCore-macOS-xcode12.2-beta1) **???** <br>  |
 | ~~Metal~~ | [~~b1~~](Metal-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](Metal-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **MetalPerformanceShadersGraph** | [b2](MetalPerformanceShadersGraph-iOS-xcode12.2-beta2) **???** <br>  | [b2](MetalPerformanceShadersGraph-tvOS-xcode12.2-beta2) **???** <br>  | - | [b1](MetalPerformanceShadersGraph-macOS-xcode12.2-beta1) **???** <br>  |
-| **MLCompute** | [b1](MLCompute-iOS-xcode12.2-beta1) **???** <br>  [b2](MLCompute-iOS-xcode12.2-beta2) **???** <br>  | [b1](MLCompute-tvOS-xcode12.2-beta1) **???** <br>  [b2](MLCompute-tvOS-xcode12.2-beta2) **???** <br>  | - | [b1](MLCompute-macOS-xcode12.2-beta1) **???** <br>  [b2](MLCompute-macOS-xcode12.2-beta2) **???** <br>  |
+| **MLCompute** | [b1](MLCompute-iOS-xcode12.2-beta1) **Sebastien** <br>  [b2](MLCompute-iOS-xcode12.2-beta2) **Sebastien** <br>  | [b1](MLCompute-tvOS-xcode12.2-beta1) **Sebastien** <br>  [b2](MLCompute-tvOS-xcode12.2-beta2) **Sebastien** <br>  | - | [b1](MLCompute-macOS-xcode12.2-beta1) **Sebastien** <br>  [b2](MLCompute-macOS-xcode12.2-beta2) **Sebastien** <br>  |
 | **MPSCore** | [b1](MPSCore-iOS-xcode12.2-beta1) **???** <br>  | [b1](MPSCore-tvOS-xcode12.2-beta1) **???** <br>  | - | [b1](MPSCore-macOS-xcode12.2-beta1) **???** <br>  |
 | **Network** | [b2](Network-iOS-xcode12.2-beta2) **???** <br>  | [b2](Network-tvOS-xcode12.2-beta2) **???** <br>  | [b2](Network-watchOS-xcode12.2-beta2) **???** <br>  | [b2](Network-macOS-xcode12.2-beta2) **???** <br>  |
 | **NotificationCenter** | - | - | - | [b1](NotificationCenter-macOS-xcode12.2-beta1) **???** <br>  |
 | **OSLog** | [b1](OSLog-iOS-xcode12.2-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode12.2-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode12.2-beta1) **???** <br>  |
 | ~~PencilKit~~ | [~~b1~~](PencilKit-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](PencilKit-macOS-xcode12.2-beta1) *nothing* <br>  |
-| **Photos** | [b2](Photos-iOS-xcode12.2-beta2) **???** <br>  | [b2](Photos-tvOS-xcode12.2-beta2) **???** <br>  | - | [b2](Photos-macOS-xcode12.2-beta2) **???** <br>  |
+| **Photos** | [b2](Photos-iOS-xcode12.2-beta2) **Sebastien** <br>  | [b2](Photos-tvOS-xcode12.2-beta2) **Sebastien** <br>  | - | [b2](Photos-macOS-xcode12.2-beta2) **Sebastien** <br>  |
 | ~~RealityKit~~ | [~~b1~~](RealityKit-iOS-xcode12.2-beta1) *nothing* <br>  [~~b2~~](RealityKit-iOS-xcode12.2-beta2) *nothing* <br>  | - | - | [~~b1~~](RealityKit-macOS-xcode12.2-beta1) *nothing* <br>  [~~b2~~](RealityKit-macOS-xcode12.2-beta2) *nothing* <br>  |
 | **Security** | [b2](Security-iOS-xcode12.2-beta2) **???** <br>  | [b2](Security-tvOS-xcode12.2-beta2) **???** <br>  | [b2](Security-watchOS-xcode12.2-beta2) **???** <br>  | [b1](Security-macOS-xcode12.2-beta1) **???** <br>  [b2](Security-macOS-xcode12.2-beta2) **???** <br>  |
 | **StoreKit** | [b2](StoreKit-iOS-xcode12.2-beta2) **???** <br>  | [b2](StoreKit-tvOS-xcode12.2-beta2) **???** <br>  | [b2](StoreKit-watchOS-xcode12.2-beta2) **???** <br>  | [~~b1~~](StoreKit-macOS-xcode12.2-beta1) *nothing* <br>  |
