@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12.2-beta1) **Alex** <br>  |
+| AppKit | - | - | - | [~~b1~~](AppKit-macOS-xcode12.2-beta1) [PR9789](https://github.com/xamarin/xamarin-macios/pull/9789) <br>  |
 | ~~ARKit~~ | [~~b1~~](ARKit-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | - |
 | ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode12.2-beta1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode12.2-beta1) *nothing* <br>  |
 | **AVFAudio** | [~~b1~~](AVFAudio-iOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](AVFAudio-tvOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](AVFAudio-watchOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](AVFAudio-macOS-xcode12.2-beta1) *nothing* <br>  [b2](AVFAudio-macOS-xcode12.2-beta2) **???** <br>  |
