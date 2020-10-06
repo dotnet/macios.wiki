@@ -1,5 +1,5 @@
 #StoreKit.framework
-
+#Alex
 ``` diff
 diff -ruN /Applications/Xcode_12.2.0-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKDownload.h /Applications/Xcode_12.2.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKDownload.h
 --- /Applications/Xcode_12.2.0-beta1.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKDownload.h	2020-09-13 18:17:28.000000000 -0400
