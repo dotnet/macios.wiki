@@ -43,7 +43,7 @@
 | VideoToolbox | [~~b1~~](VideoToolbox-iOS-xcode12.2-beta1) [PR9748](https://github.com/xamarin/xamarin-macios/pull/9748) <br>  | [~~b1~~](VideoToolbox-tvOS-xcode12.2-beta1) [PR9748](https://github.com/xamarin/xamarin-macios/pull/9748) <br>  | - | - |
 | ~~Vision~~ | [~~b1~~](Vision-iOS-xcode12.2-beta1) *nothing* <br>  | [~~b1~~](Vision-tvOS-xcode12.2-beta1) *nothing* <br>  | - | [~~b1~~](Vision-macOS-xcode12.2-beta1) *nothing* <br>  |
 | ~~WatchKit~~ | - | - | [~~b1~~](WatchKit-watchOS-xcode12.2-beta1) *nothing* <br>  | - |
-| **WebKit** | - | - | - | [b1](WebKit-macOS-xcode12.2-beta1) **???** <br>  |
+| WebKit | - | - | - | [~~b1~~](WebKit-macOS-xcode12.2-beta1) [PR9178](https://github.com/xamarin/xamarin-macios/pull/9178) <br>  |
 | ~~WidgetKit~~ | [~~b1~~](WidgetKit-iOS-xcode12.2-beta1) *nothing* <br>  | - | - | [~~b1~~](WidgetKit-macOS-xcode12.2-beta1) *nothing* <br>  |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
