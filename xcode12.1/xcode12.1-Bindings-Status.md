@@ -5,7 +5,7 @@
 | **AVFoundation** | [GM](AVFoundation-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **CoreGraphics** | [GM](CoreGraphics-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **CoreImage** | [GM](CoreImage-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
-| **CoreTelephony** | [GM](CoreTelephony-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
+| **CoreTelephony** | [GM](CoreTelephony-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
 | **ImageIO** | [GM](ImageIO-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **Metal** | [GM](Metal-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **MetalPerformanceShadersGraph** | [GM](MetalPerformanceShadersGraph-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
