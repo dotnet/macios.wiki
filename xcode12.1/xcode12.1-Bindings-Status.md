@@ -3,14 +3,14 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **AVFoundation** | [GM](AVFoundation-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
-| **CoreGraphics** | [GM](CoreGraphics-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
+| CoreGraphics | [~~GM~~](CoreGraphics-iOS-xcode12.1-GM) [PR9880](https://github.com/xamarin/xamarin-macios/pull/9880) <br>  | - | - | - |
 | **CoreImage** | [GM](CoreImage-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
-| **CoreTelephony** | [GM](CoreTelephony-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
+| CoreTelephony | [~~GM~~](CoreTelephony-iOS-xcode12.1-GM) [PR9878](https://github.com/xamarin/xamarin-macios/pull/9878) <br>  | - | - | - |
 | **ImageIO** | [GM](ImageIO-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **Metal** | [GM](Metal-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **MetalPerformanceShadersGraph** | [GM](MetalPerformanceShadersGraph-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **MPSCore** | [GM](MPSCore-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
-| **VideoToolbox** | [GM](VideoToolbox-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
+| **VideoToolbox** | [GM](VideoToolbox-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.

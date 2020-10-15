@@ -1,5 +1,5 @@
 # CoreGraphics.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/9880
 
 same (platform subset) as Xcode 12.2 b2 - 1efee685f9c6b237e713f05f32cd0e9f0bd9d1ff
 
