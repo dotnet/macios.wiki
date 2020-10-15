@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **AVFoundation** | [GM](AVFoundation-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
-| **CoreGraphics** | [GM](CoreGraphics-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
+| **CoreGraphics** | [GM](CoreGraphics-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
 | **CoreImage** | [GM](CoreImage-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **CoreTelephony** | [GM](CoreTelephony-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
 | **ImageIO** | [GM](ImageIO-iOS-xcode12.1-GM) **???** <br>  | - | - | - |

@@ -1,4 +1,7 @@
-#CoreGraphics.framework
+# CoreGraphics.framework
+## Sebastien
+
+same (platform subset) as Xcode 12.2 b2 - 1efee685f9c6b237e713f05f32cd0e9f0bd9d1ff
 
 ``` diff
 diff -ruN /Applications/Xcode_12.0.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h /Applications/Xcode_12.1.0-GM.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreGraphics.framework/Headers/CGColorSpace.h
