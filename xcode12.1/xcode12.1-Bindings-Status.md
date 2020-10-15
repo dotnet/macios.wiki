@@ -2,11 +2,11 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **AVFoundation** | [GM](AVFoundation-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
+| AVFoundation | [~~GM~~](AVFoundation-iOS-xcode12.1-GM) [PR9887](https://github.com/xamarin/xamarin-macios/pull/9887) <br>  | - | - | - |
 | CoreGraphics | [~~GM~~](CoreGraphics-iOS-xcode12.1-GM) [PR9880](https://github.com/xamarin/xamarin-macios/pull/9880) <br>  | - | - | - |
 | CoreImage | [~~GM~~](CoreImage-iOS-xcode12.1-GM) [PR9886](https://github.com/xamarin/xamarin-macios/pull/9886) <br>  | - | - | - |
 | CoreTelephony | [~~GM~~](CoreTelephony-iOS-xcode12.1-GM) [PR9878](https://github.com/xamarin/xamarin-macios/pull/9878) <br>  | - | - | - |
-| **ImageIO** | [GM](ImageIO-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
+| **ImageIO** | [GM](ImageIO-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
 | **Metal** | [GM](Metal-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **MetalPerformanceShadersGraph** | [GM](MetalPerformanceShadersGraph-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **MPSCore** | [GM](MPSCore-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
