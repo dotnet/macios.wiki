@@ -9,7 +9,7 @@
 | **ImageIO** | [GM](ImageIO-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
 | **Metal** | [GM](Metal-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
 | **MetalPerformanceShadersGraph** | [GM](MetalPerformanceShadersGraph-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
-| **MPSCore** | [GM](MPSCore-iOS-xcode12.1-GM) **Sebastien** <br>  | - | - | - |
+| MPSCore | [~~GM~~](MPSCore-iOS-xcode12.1-GM) [PR9890](https://github.com/xamarin/xamarin-macios/pull/9890) <br>  | - | - | - |
 | VideoToolbox | [~~GM~~](VideoToolbox-iOS-xcode12.1-GM) [PR9884](https://github.com/xamarin/xamarin-macios/pull/9884) <br>  | - | - | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
