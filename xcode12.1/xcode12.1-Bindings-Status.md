@@ -8,7 +8,7 @@
 | CoreTelephony | [~~GM~~](CoreTelephony-iOS-xcode12.1-GM) [PR9878](https://github.com/xamarin/xamarin-macios/pull/9878) <br>  | - | - | - |
 | ImageIO | [~~GM~~](ImageIO-iOS-xcode12.1-GM) [PR9891](https://github.com/xamarin/xamarin-macios/pull/9891) <br>  | - | - | - |
 | ~~Metal~~ | [~~GM~~](Metal-iOS-xcode12.1-GM) *nothing* <br>  | - | - | - |
-| **MetalPerformanceShadersGraph** | [GM](MetalPerformanceShadersGraph-iOS-xcode12.1-GM) **???** <br>  | - | - | - |
+| :warning: **MetalPerformanceShadersGraph** | [GM](MetalPerformanceShadersGraph-iOS-xcode12.1-GM) [Issue #8931](https://github.com/xamarin/xamarin-macios/issues/8931) <br>  | - | - | - |
 | MPSCore | [~~GM~~](MPSCore-iOS-xcode12.1-GM) [PR9890](https://github.com/xamarin/xamarin-macios/pull/9890) <br>  | - | - | - |
 | VideoToolbox | [~~GM~~](VideoToolbox-iOS-xcode12.1-GM) [PR9884](https://github.com/xamarin/xamarin-macios/pull/9884) <br>  | - | - | - |
 ### ❓ HOWTO
