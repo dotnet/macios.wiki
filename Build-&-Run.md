@@ -94,6 +94,20 @@ Don't use `make world` again to rebuild, because it resets dependencies and caus
 
         $ make all -j8 && make install -j8
 
+### Faster builds
+
+* Install ccache to make rebuilding native code faster
+
+        brew install ccache
+
+* Enable automatic caching of downloaded files by setting the `MACIOS_CACHE_DOWNLOADS` variable:
+
+        $ export MACIOS_CACHE_DOWNLOADS=1
+        $ make all -j8 && make install -j8 
+
+    This will save downloaded files to `~/Library/Caches/xamarin-macios`, and use those copies instead of downloading them the next time they're needed. There is no automatic cache management, so you'll have to clean this directory out once in a while to avoid running out of disk space.
+
+    The best way to ensure that files are always cached is to set the `MACIOS_CACHE_DOWNLOADS` variable in `~/.zshrc` (if using zsh) or `~/.bashrc` (if using bash):
 
 ## Running Tests
 
