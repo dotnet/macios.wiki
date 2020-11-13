@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **AdServices** | [b1](AdServices-iOS-xcode12.3-beta1) **???** <br>  | - | - | [b1](AdServices-macOS-xcode12.3-beta1) **???** <br>  |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12.3-beta1) **???** <br>  |
+| ~~AppKit~~ | - | - | - | [~~b1~~](AppKit-macOS-xcode12.3-beta1) *nothing* <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode12.3-beta1) **???** <br>  | - | - | - |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode12.3-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode12.3-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode12.3-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode12.3-beta1) **???** <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode12.3-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode12.3-beta1) **???** <br>  | [b1](Contacts-macOS-xcode12.3-beta1) **???** <br>  |
@@ -14,10 +14,10 @@
 | **GameController** | [b1](GameController-iOS-xcode12.3-beta1) **???** <br>  | [b1](GameController-tvOS-xcode12.3-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode12.3-beta1) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode12.3-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode12.3-beta1) **???** <br>  | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode12.3-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode12.3-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode12.3-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode12.3-beta1) **???** <br>  |
-| **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode12.3-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode12.3-beta1) **???** <br>  |
-| **MediaPlayer** | [b1](MediaPlayer-iOS-xcode12.3-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode12.3-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode12.3-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode12.3-beta1) **???** <br>  |
-| **NetworkExtension** | [b1](NetworkExtension-iOS-xcode12.3-beta1) **???** <br>  | - | [b1](NetworkExtension-watchOS-xcode12.3-beta1) **???** <br>  | [b1](NetworkExtension-macOS-xcode12.3-beta1) **???** <br>  |
-| **RealityKit** | [b1](RealityKit-iOS-xcode12.3-beta1) **???** <br>  | - | - | [b1](RealityKit-macOS-xcode12.3-beta1) **???** <br>  |
+| ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode12.3-beta1) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode12.3-beta1) *nothing* <br>  |
+| ~~MediaPlayer~~ | [~~b1~~](MediaPlayer-iOS-xcode12.3-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-tvOS-xcode12.3-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-watchOS-xcode12.3-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-macOS-xcode12.3-beta1) *nothing* <br>  |
+| **NetworkExtension** | [~~b1~~](NetworkExtension-iOS-xcode12.3-beta1) *nothing* <br>  | - | [~~b1~~](NetworkExtension-watchOS-xcode12.3-beta1) *nothing* <br>  | [b1](NetworkExtension-macOS-xcode12.3-beta1) **???** <br>  |
+| ~~RealityKit~~ | [~~b1~~](RealityKit-iOS-xcode12.3-beta1) *nothing* <br>  | - | - | [~~b1~~](RealityKit-macOS-xcode12.3-beta1) *nothing* <br>  |
 | **TVServices** | - | [b1](TVServices-tvOS-xcode12.3-beta1) **???** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode12.3-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode12.3-beta1) **???** <br>  | - | - |
 ### ❓ HOWTO
