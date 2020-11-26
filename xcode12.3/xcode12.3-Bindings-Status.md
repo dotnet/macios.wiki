@@ -5,7 +5,7 @@
 | **AdServices** | [b1](AdServices-iOS-xcode12.3-beta1) **???** <br>  | - | - | [b1](AdServices-macOS-xcode12.3-beta1) **???** <br>  |
 | ~~AppKit~~ | - | - | - | [~~b1~~](AppKit-macOS-xcode12.3-beta1) *nothing* <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode12.3-beta1) [PR10158](https://github.com/xamarin/xamarin-macios/pull/10158) <br>  | - | - | - |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode12.3-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode12.3-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode12.3-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode12.3-beta1) **???** <br>  |
+| AVFoundation | [~~b1~~](AVFoundation-iOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-tvOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-watchOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-macOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  |
 | **Contacts** | [b1](Contacts-iOS-xcode12.3-beta1) **???** <br>  | - | [b1](Contacts-watchOS-xcode12.3-beta1) **???** <br>  | [b1](Contacts-macOS-xcode12.3-beta1) **???** <br>  |
 | **ContextualActionsClient** | - | - | - | [b1](ContextualActionsClient-macOS-xcode12.3-beta1) **???** <br>  |
 | **CoreImage** | [b1](CoreImage-iOS-xcode12.3-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode12.3-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode12.3-beta1) **???** <br>  |
