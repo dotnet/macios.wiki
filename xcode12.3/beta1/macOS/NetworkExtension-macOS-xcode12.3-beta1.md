@@ -1,4 +1,5 @@
 #NetworkExtension.framework
+https://github.com/xamarin/xamarin-macios/pull/10166
 
 ``` diff
 diff -ruN /Applications/Xcode_12.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEAppProxyFlow.h /Applications/Xcode_12.3.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NEAppProxyFlow.h
