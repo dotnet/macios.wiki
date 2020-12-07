@@ -2,15 +2,15 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **AdServices** | [b1](AdServices-iOS-xcode12.3-beta1) **???** <br>  | - | - | [b1](AdServices-macOS-xcode12.3-beta1) **???** <br>  |
+| **AdServices** | [b1](AdServices-iOS-xcode12.3-beta1) **Sebastien** <br>  | - | - | [b1](AdServices-macOS-xcode12.3-beta1) **Sebastien** <br>  |
 | ~~AppKit~~ | - | - | - | [~~b1~~](AppKit-macOS-xcode12.3-beta1) *nothing* <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode12.3-beta1) [PR10158](https://github.com/xamarin/xamarin-macios/pull/10158) <br>  | - | - | - |
 | AVFoundation | [~~b1~~](AVFoundation-iOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-tvOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-watchOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-macOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  |
 | Contacts | [~~b1~~](Contacts-iOS-xcode12.3-beta1) [PR10163](https://github.com/xamarin/xamarin-macios/pull/10163) <br>  | - | [~~b1~~](Contacts-watchOS-xcode12.3-beta1) [PR10163](https://github.com/xamarin/xamarin-macios/pull/10163) <br>  | [~~b1~~](Contacts-macOS-xcode12.3-beta1) [PR10163](https://github.com/xamarin/xamarin-macios/pull/10163) <br>  |
-| **ContextualActionsClient** | - | - | - | [b1](ContextualActionsClient-macOS-xcode12.3-beta1) **???** <br>  |
+| ~~ContextualActionsClient~~ | - | - | - | [~~b1~~](ContextualActionsClient-macOS-xcode12.3-beta1) *nothing* <br>  |
 | CoreImage | [~~b1~~](CoreImage-iOS-xcode12.3-beta1) [PR10164](https://github.com/xamarin/xamarin-macios/pull/10164) <br>  | [~~b1~~](CoreImage-tvOS-xcode12.3-beta1) [PR10164](https://github.com/xamarin/xamarin-macios/pull/10164) <br>  | - | [~~b1~~](CoreImage-macOS-xcode12.3-beta1) [PR10164](https://github.com/xamarin/xamarin-macios/pull/10164) <br>  |
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode12.3-beta1) **Sebastien** <br>  | - | [b1](CoreMotion-watchOS-xcode12.3-beta1) **Sebastien** <br>  | [b1](CoreMotion-macOS-xcode12.3-beta1) **Sebastien** <br>  |
-| **ExposureNotification** | [b1](ExposureNotification-iOS-xcode12.3-beta1) **???** <br>  | [b1](ExposureNotification-tvOS-xcode12.3-beta1) **???** <br>  | - | - |
+| ~~ExposureNotification~~ | [~~b1~~](ExposureNotification-iOS-xcode12.3-beta1) *nothing* <br>  | [~~b1~~](ExposureNotification-tvOS-xcode12.3-beta1) *nothing* <br>  | - | - |
 | GameController | [~~b1~~](GameController-iOS-xcode12.3-beta1) [PR10228](https://github.com/xamarin/xamarin-macios/pull/10228) <br>  | [~~b1~~](GameController-tvOS-xcode12.3-beta1) [PR10228](https://github.com/xamarin/xamarin-macios/pull/10228) <br>  | - | [~~b1~~](GameController-macOS-xcode12.3-beta1) [PR10228](https://github.com/xamarin/xamarin-macios/pull/10228) <br>  |
 | HealthKit | [~~b1~~](HealthKit-iOS-xcode12.3-beta1) [PR10225](https://github.com/xamarin/xamarin-macios/pull/10225) <br>  | - | [~~b1~~](HealthKit-watchOS-xcode12.3-beta1) [PR10225](https://github.com/xamarin/xamarin-macios/pull/10225) <br>  | - |
 | ImageIO | [~~b1~~](ImageIO-iOS-xcode12.3-beta1) [PR10224](https://github.com/xamarin/xamarin-macios/pull/10224) <br>  | [~~b1~~](ImageIO-tvOS-xcode12.3-beta1) [PR10224](https://github.com/xamarin/xamarin-macios/pull/10224) <br>  | [~~b1~~](ImageIO-watchOS-xcode12.3-beta1) [PR10224](https://github.com/xamarin/xamarin-macios/pull/10224) <br>  | [~~b1~~](ImageIO-macOS-xcode12.3-beta1) [PR10224](https://github.com/xamarin/xamarin-macios/pull/10224) <br>  |
