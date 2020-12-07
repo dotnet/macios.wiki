@@ -12,7 +12,7 @@
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode12.3-beta1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode12.3-beta1) **???** <br>  | [b1](CoreMotion-macOS-xcode12.3-beta1) **???** <br>  |
 | **ExposureNotification** | [b1](ExposureNotification-iOS-xcode12.3-beta1) **???** <br>  | [b1](ExposureNotification-tvOS-xcode12.3-beta1) **???** <br>  | - | - |
 | **GameController** | [b1](GameController-iOS-xcode12.3-beta1) **???** <br>  | [b1](GameController-tvOS-xcode12.3-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode12.3-beta1) **???** <br>  |
-| **HealthKit** | [b1](HealthKit-iOS-xcode12.3-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode12.3-beta1) **???** <br>  | - |
+| **HealthKit** | [b1](HealthKit-iOS-xcode12.3-beta1) **Sebastien** <br>  | - | [b1](HealthKit-watchOS-xcode12.3-beta1) **Sebastien** <br>  | - |
 | ImageIO | [~~b1~~](ImageIO-iOS-xcode12.3-beta1) [PR10224](https://github.com/xamarin/xamarin-macios/pull/10224) <br>  | [~~b1~~](ImageIO-tvOS-xcode12.3-beta1) [PR10224](https://github.com/xamarin/xamarin-macios/pull/10224) <br>  | [~~b1~~](ImageIO-watchOS-xcode12.3-beta1) [PR10224](https://github.com/xamarin/xamarin-macios/pull/10224) <br>  | [~~b1~~](ImageIO-macOS-xcode12.3-beta1) [PR10224](https://github.com/xamarin/xamarin-macios/pull/10224) <br>  |
 | ~~LocalAuthentication~~ | [~~b1~~](LocalAuthentication-iOS-xcode12.3-beta1) *nothing* <br>  | - | - | [~~b1~~](LocalAuthentication-macOS-xcode12.3-beta1) *nothing* <br>  |
 | ~~MediaPlayer~~ | [~~b1~~](MediaPlayer-iOS-xcode12.3-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-tvOS-xcode12.3-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-watchOS-xcode12.3-beta1) *nothing* <br>  | [~~b1~~](MediaPlayer-macOS-xcode12.3-beta1) *nothing* <br>  |
