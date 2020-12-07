@@ -1,4 +1,5 @@
 #CoreMotion.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode_12.2.0.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMFallDetectionEvent.h /Applications/Xcode_12.3.0-beta.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMFallDetectionEvent.h

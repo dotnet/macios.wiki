@@ -1,4 +1,5 @@
 #CoreMotion.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode_12.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMFallDetectionEvent.h /Applications/Xcode_12.3.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreMotion.framework/Headers/CMFallDetectionEvent.h
