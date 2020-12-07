@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **AdServices** | [b1](AdServices-iOS-xcode12.3-beta1) **Sebastien** <br>  | - | - | [b1](AdServices-macOS-xcode12.3-beta1) **Sebastien** <br>  |
+| AdServices | [~~b1~~](AdServices-iOS-xcode12.3-beta1) [PR10229](https://github.com/xamarin/xamarin-macios/pull/10229) <br>  | - | - | [~~b1~~](AdServices-macOS-xcode12.3-beta1) [PR10229](https://github.com/xamarin/xamarin-macios/pull/10229) <br>  |
 | ~~AppKit~~ | - | - | - | [~~b1~~](AppKit-macOS-xcode12.3-beta1) *nothing* <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode12.3-beta1) [PR10158](https://github.com/xamarin/xamarin-macios/pull/10158) <br>  | - | - | - |
 | AVFoundation | [~~b1~~](AVFoundation-iOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-tvOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-watchOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  | [~~b1~~](AVFoundation-macOS-xcode12.3-beta1) [PR10162](https://github.com/xamarin/xamarin-macios/pull/10162) <br>  |

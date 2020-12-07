@@ -1,5 +1,5 @@
 #AdServices.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/10229
 
 ``` diff
 diff -ruN /Applications/Xcode_12.2.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AdServices.framework/Headers/AAAttribution.h /Applications/Xcode_12.3.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AdServices.framework/Headers/AAAttribution.h
