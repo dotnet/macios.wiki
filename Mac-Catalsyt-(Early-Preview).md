@@ -5,7 +5,10 @@ For release plans, refer to the [.NET roadmap](https://github.com/dotnet/core/bl
 
 ### Pre-requisites
 
-Install this package: [xamarin.ios-14.9.0.153.pkg](https://bosstoragemirror.blob.core.windows.net/wrench/jenkins/main/7d385cf705b61a466fcf9bb6ebf00697fb9a5ba8/591/package/notarized/xamarin.ios-14.9.0.153.pkg)
+* Install this package: [xamarin.ios-14.9.0.153.pkg](https://bosstoragemirror.blob.core.windows.net/wrench/jenkins/main/7d385cf705b61a466fcf9bb6ebf00697fb9a5ba8/591/package/notarized/xamarin.ios-14.9.0.153.pkg)
+* Visual Studio Code - there is no IDE or debugging support
+* Terminal
+
 
 ## Getting Started
 
@@ -42,6 +45,11 @@ The reference to Xamarin.iOS can stay (it will be necessary if using NuGets buil
 - Remove the iPhone configuration [optional]
 - Search & Replace “iPhoneSimulator” → “MacCatalyst” [optional]
 
+## NuGet Restore
+
+```cli
+    msbuild /t:restore
+```
 
 ## Build
 
