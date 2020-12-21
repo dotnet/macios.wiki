@@ -6,7 +6,7 @@ For release plans, refer to the [.NET roadmap](https://github.com/dotnet/core/bl
 ### Pre-requisites
 
 * Install this package: [xamarin.ios-14.9.0.153.pkg](https://bosstoragemirror.blob.core.windows.net/wrench/jenkins/main/7d385cf705b61a466fcf9bb6ebf00697fb9a5ba8/591/package/notarized/xamarin.ios-14.9.0.153.pkg)
-* OR an alternative package with fixes for Xamarin.Forms: xamarin.ios-14.9.1.10.pkg (not signed nor notarized)
+* OR an alternative package with fixes for Xamarin.Forms: [xamarin.ios-14.9.1.10.pkg](https://www.dropbox.com/s/pqeg3xjrvjsy503/xamarin.ios-14.9.1.10.pkg?dl=1) (not signed nor notarized)
 * Visual Studio Code - there is no IDE or debugging support
 * Terminal
 
