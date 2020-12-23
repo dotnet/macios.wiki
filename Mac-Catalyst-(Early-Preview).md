@@ -48,7 +48,32 @@ The reference to Xamarin.iOS can stay (it will be necessary if using NuGets buil
 - Remove the iPhone configuration [optional]
 - Search & Replace “iPhoneSimulator” → “MacCatalyst” [optional]
 
-If you use Xamarin.Forms, you’ll have to add any references manually, like this (for example): https://github.com/rolfbjarne/xamarin-macios/blob/b4d80b73294b5d50fbce24801450627a6a2368d2/tests/common/TestProjects/MyCatalystFormsApp/MyCatalystFormsApp.csproj#L98-L109
+If you use Xamarin.Forms, you’ll have to add any references manually, like this (for example): 
+
+```xml
+<ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="Xamarin.iOS" />
+    <Reference Include="Xamarin.MacCatalyst" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors" />
+    <Reference Include="Xamarin.Forms.Core">
+      <HintPath>$(PkgXamarin_Forms)/lib/Xamarin.iOS10/Xamarin.Forms.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Xamarin.Forms.Xaml">
+      <HintPath>$(PkgXamarin_Forms)/lib/Xamarin.iOS10/Xamarin.Forms.Xaml.dll</HintPath>
+    </Reference>
+    <Reference Include="Xamarin.Forms.Platform.iOS">
+      <HintPath>$(PkgXamarin_Forms)/lib/Xamarin.iOS10/Xamarin.Forms.Platform.iOS.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Xamarin.Forms" Version="5.0.0.1558-pre3" GeneratePathProperty="true" />
+    <PackageReference Include="Xamarin.Essentials" Version="1.5.3.2" />
+  </ItemGroup>
+```
 
 In most cases, you will also need to add:
 
