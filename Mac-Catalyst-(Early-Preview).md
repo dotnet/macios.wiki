@@ -5,8 +5,7 @@ For release plans, refer to the [.NET roadmap](https://github.com/dotnet/core/bl
 
 ### Pre-requisites
 
-* Install this package: [xamarin.ios-14.9.0.153.pkg](https://bosstoragemirror.blob.core.windows.net/wrench/jenkins/main/7d385cf705b61a466fcf9bb6ebf00697fb9a5ba8/591/package/notarized/xamarin.ios-14.9.0.153.pkg)
-* OR an alternative package with fixes for Xamarin.Forms: [xamarin.ios-14.9.1.10.pkg](https://www.dropbox.com/s/pqeg3xjrvjsy503/xamarin.ios-14.9.1.10.pkg?dl=1) (not signed nor notarized)
+* Install this package: [xamarin.ios-14.9.1.69.pkg](https://bosstoragemirror.blob.core.windows.net/wrench/main/bc7af2ebb7e647f8121781b69688f313a0b3ef01/4382789/package/xamarin.ios-14.9.1.69.pkg)
 * Visual Studio Code - there is no IDE or debugging support
 * Terminal
 
@@ -17,9 +16,9 @@ You can either start with an existing project (and add to it), or start with a n
 
 ### Existing project
 
-Existing test project: https://github.com/xamarin/xamarin-macios/tree/catalyst6/tests/common/TestProjects/MyCatalystApp
+Existing test project: https://github.com/xamarin/xamarin-macios/tree/main/tests/common/TestProjects/MyCatalystApp
 
-Existing Xamarin.Forms test project: https://github.com/rolfbjarne/xamarin-macios/tree/b4d80b73294b5d50fbce24801450627a6a2368d2/tests/common/TestProjects/MyCatalystFormsApp (requires the pkg with Xamarin.Forms support from above)
+Existing Xamarin.Forms test project: https://github.com/xamarin/xamarin-macios/tree/main/tests/common/TestProjects/MyCatalystFormsApp
 
 ### New project
 
