@@ -1,10 +1,10 @@
 TOP?=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD=/Applications/Xcode_12.3.0-beta1.app
-XCODE_NEW=/Applications/Xcode_12.3.0-rc.app
+XCODE_OLD=/Applications/Xcode_12.3.0.app
+XCODE_NEW=/Applications/Xcode_12.4.0-rc.app
 
-BRANCH?=xcode12.3
+BRANCH?=xcode12.4
 WIKI=.
 SUFFIX=RC
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
