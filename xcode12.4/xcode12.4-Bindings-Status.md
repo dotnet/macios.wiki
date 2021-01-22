@@ -2,13 +2,13 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Accessibility** | [RC](Accessibility-iOS-xcode12.4-RC) **???** <br>  | - | - | - |
-| **CoreGraphics** | [RC](CoreGraphics-iOS-xcode12.4-RC) **???** <br>  | - | - | - |
+| ~~Accessibility~~ | [~~RC~~](Accessibility-iOS-xcode12.4-RC) *nothing* <br>  | - | - | - |
+| ~~CoreGraphics~~ | [~~RC~~](CoreGraphics-iOS-xcode12.4-RC) *nothing* <br>  | - | - | - |
 | **ExposureNotification** | [RC](ExposureNotification-iOS-xcode12.4-RC) **???** <br>  | - | - | - |
-| **GameKit** | [RC](GameKit-iOS-xcode12.4-RC) **???** <br>  | - | - | - |
-| **LocalAuthentication** | [RC](LocalAuthentication-iOS-xcode12.4-RC) **???** <br>  | - | - | - |
-| **MLCompute** | [RC](MLCompute-iOS-xcode12.4-RC) **???** <br>  | - | - | - |
-| **RealityKit** | [RC](RealityKit-iOS-xcode12.4-RC) **???** <br>  | - | - | - |
+| ~~GameKit~~ | [~~RC~~](GameKit-iOS-xcode12.4-RC) *nothing* <br>  | - | - | - |
+| ~~LocalAuthentication~~ | [~~RC~~](LocalAuthentication-iOS-xcode12.4-RC) *nothing* <br>  | - | - | - |
+| ~~MLCompute~~ | [~~RC~~](MLCompute-iOS-xcode12.4-RC) *nothing* <br>  | - | - | - |
+| ~~RealityKit~~ | [~~RC~~](RealityKit-iOS-xcode12.4-RC) *nothing* <br>  | - | - | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
