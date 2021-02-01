@@ -2,21 +2,21 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Accelerate** | [b1](Accelerate-iOS-xcode12.5-beta1) **???** <br>  | [b1](Accelerate-tvOS-xcode12.5-beta1) **???** <br>  | [b1](Accelerate-watchOS-xcode12.5-beta1) **???** <br>  | [b1](Accelerate-macOS-xcode12.5-beta1) **???** <br>  |
-| **Accessibility** | - | [b1](Accessibility-tvOS-xcode12.5-beta1) **???** <br>  | [b1](Accessibility-watchOS-xcode12.5-beta1) **???** <br>  | [b1](Accessibility-macOS-xcode12.5-beta1) **???** <br>  |
-| **AppKit** | - | - | - | [b1](AppKit-macOS-xcode12.5-beta1) **???** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | - |
+| ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode12.5-beta1) *nothing* <br>  |
+| ~~Accessibility~~ | - | [~~b1~~](Accessibility-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](Accessibility-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](Accessibility-macOS-xcode12.5-beta1) *nothing* <br>  |
+| ~~AppKit~~ | - | - | - | [~~b1~~](AppKit-macOS-xcode12.5-beta1) *nothing* <br>  |
+| ~~ARKit~~ | [~~b1~~](ARKit-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode12.5-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode12.5-beta1) **???** <br>  |
-| **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode12.5-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode12.5-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode12.5-beta1) **???** <br>  | [b1](AuthenticationServices-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~AuthenticationServices~~ | [~~b1~~](AuthenticationServices-iOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](AuthenticationServices-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](AuthenticationServices-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](AuthenticationServices-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **AutomaticAssessmentConfiguration** | - | - | - | [b1](AutomaticAssessmentConfiguration-macOS-xcode12.5-beta1) **???** <br>  |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode12.5-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode12.5-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode12.5-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode12.5-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode12.5-beta1) **???** <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode12.5-beta1) **???** <br>  |
 | **ClassKit** | [b1](ClassKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](ClassKit-macOS-xcode12.5-beta1) **???** <br>  |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode12.5-beta1) **???** <br>  |
-| **CoreGraphics** | - | [b1](CoreGraphics-tvOS-xcode12.5-beta1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode12.5-beta1) **???** <br>  | [b1](CoreGraphics-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~CoreGraphics~~ | - | [~~b1~~](CoreGraphics-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-watchOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-macOS-xcode12.5-beta1) **???** <br>  |
-| **CoreNFC** | [b1](CoreNFC-iOS-xcode12.5-beta1) **???** <br>  | - | - | - |
+| ~~CoreNFC~~ | [~~b1~~](CoreNFC-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | - |
 | **CoreTelephony** | [b1](CoreTelephony-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](CoreTelephony-macOS-xcode12.5-beta1) **???** <br>  |
 | **CoreVideo** | - | - | - | [b1](CoreVideo-macOS-xcode12.5-beta1) **???** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode12.5-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](DeviceCheck-macOS-xcode12.5-beta1) **???** <br>  |
@@ -26,21 +26,21 @@
 | **GameController** | [b1](GameController-iOS-xcode12.5-beta1) **???** <br>  | [b1](GameController-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode12.5-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode12.5-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode12.5-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode12.5-beta1) **???** <br>  | [b1](GameKit-macOS-xcode12.5-beta1) **???** <br>  |
 | **HomeKit** | [b1](HomeKit-iOS-xcode12.5-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode12.5-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode12.5-beta1) **???** <br>  | - |
-| **InstantMessage** | - | - | - | [b1](InstantMessage-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~InstantMessage~~ | - | - | - | [~~b1~~](InstantMessage-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode12.5-beta1) **???** <br>  | [b1](Intents-tvOS-xcode12.5-beta1) **???** <br>  | [b1](Intents-watchOS-xcode12.5-beta1) **???** <br>  | [b1](Intents-macOS-xcode12.5-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode12.5-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode12.5-beta1) **???** <br>  |
-| **LocalAuthentication** | - | - | - | [b1](LocalAuthentication-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~LocalAuthentication~~ | - | - | - | [~~b1~~](LocalAuthentication-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode12.5-beta1) **???** <br>  | [b1](MediaPlayer-tvOS-xcode12.5-beta1) **???** <br>  | [b1](MediaPlayer-watchOS-xcode12.5-beta1) **???** <br>  | [b1](MediaPlayer-macOS-xcode12.5-beta1) **???** <br>  |
 | **MetalPerformanceShadersGraph** | - | - | - | [b1](MetalPerformanceShadersGraph-macOS-xcode12.5-beta1) **???** <br>  |
 | **MLCompute** | [b1](MLCompute-iOS-xcode12.5-beta1) **???** <br>  | [b1](MLCompute-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](MLCompute-macOS-xcode12.5-beta1) **???** <br>  |
-| **MPSImage** | - | - | - | [b1](MPSImage-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~MPSImage~~ | - | - | - | [~~b1~~](MPSImage-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **NearbyInteraction** | [b1](NearbyInteraction-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](NearbyInteraction-macOS-xcode12.5-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode12.5-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode12.5-beta1) **???** <br>  | [b1](PassKit-macOS-xcode12.5-beta1) **???** <br>  |
 | **PDFKit** | [b1](PDFKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode12.5-beta1) **???** <br>  |
-| **RealityKit** | [b1](RealityKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](RealityKit-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~RealityKit~~ | [~~b1~~](RealityKit-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | [~~b1~~](RealityKit-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode12.5-beta1) **???** <br>  | [b1](Security-tvOS-xcode12.5-beta1) **???** <br>  | [b1](Security-watchOS-xcode12.5-beta1) **???** <br>  | [b1](Security-macOS-xcode12.5-beta1) **???** <br>  |
 | **Speech** | [b1](Speech-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](Speech-macOS-xcode12.5-beta1) **???** <br>  |
-| **SpriteKit** | [b1](SpriteKit-iOS-xcode12.5-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode12.5-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode12.5-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode12.5-beta1) **???** <br>  |
 | **UIKit** | [b1](UIKit-iOS-xcode12.5-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode12.5-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode12.5-beta1) **???** <br>  | - |
 | **VideoSubscriberAccount** | [b1](VideoSubscriberAccount-iOS-xcode12.5-beta1) **???** <br>  | [b1](VideoSubscriberAccount-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](VideoSubscriberAccount-macOS-xcode12.5-beta1) **???** <br>  |
