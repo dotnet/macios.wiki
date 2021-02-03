@@ -35,7 +35,7 @@
 | **MLCompute** | [b1](MLCompute-iOS-xcode12.5-beta1) **???** <br>  | [b1](MLCompute-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](MLCompute-macOS-xcode12.5-beta1) **???** <br>  |
 | ~~MPSImage~~ | - | - | - | [~~b1~~](MPSImage-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **NearbyInteraction** | [b1](NearbyInteraction-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](NearbyInteraction-macOS-xcode12.5-beta1) **???** <br>  |
-| **PassKit** | [b1](PassKit-iOS-xcode12.5-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode12.5-beta1) **???** <br>  | [b1](PassKit-macOS-xcode12.5-beta1) **???** <br>  |
+| **PassKit** | [b1](PassKit-iOS-xcode12.5-beta1) **Sebastien** <br>  | - | [b1](PassKit-watchOS-xcode12.5-beta1) **Sebastien** <br>  | [b1](PassKit-macOS-xcode12.5-beta1) **Sebastien** <br>  |
 | **PDFKit** | [b1](PDFKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode12.5-beta1) **???** <br>  |
 | ~~RealityKit~~ | [~~b1~~](RealityKit-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | [~~b1~~](RealityKit-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode12.5-beta1) **???** <br>  | [b1](Security-tvOS-xcode12.5-beta1) **???** <br>  | [b1](Security-watchOS-xcode12.5-beta1) **???** <br>  | [b1](Security-macOS-xcode12.5-beta1) **???** <br>  |
