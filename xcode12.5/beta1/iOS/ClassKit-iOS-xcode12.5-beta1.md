@@ -1,4 +1,5 @@
-#ClassKit.framework
+# ClassKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivity.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivity.h
@@ -29,38 +30,6 @@ diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.p
  @end
  
  API_AVAILABLE(ios(11.3), macos(11.0), macCatalyst(14.0)) API_UNAVAILABLE(watchos, tvos)
-diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivityItem.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivityItem.h
---- /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivityItem.h	2021-01-08 12:25:51.000000000 -0500
-+++ /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSActivityItem.h	2021-01-28 15:14:22.000000000 -0500
-@@ -2,9 +2,10 @@
- //  CLSActivityItem.h
- //  ClassKit
- //
--//  Copyright © 2018 - 2019 Apple Inc. All rights reserved.
-+//  Copyright © 2018-2020 Apple Inc. All rights reserved.
- //
- 
-+#import <Foundation/Foundation.h>
- #import <ClassKit/CLSObject.h>
- 
- NS_ASSUME_NONNULL_BEGIN
-diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSBinaryItem.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSBinaryItem.h
---- /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSBinaryItem.h	2021-01-08 12:25:50.000000000 -0500
-+++ /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSBinaryItem.h	2021-01-28 15:14:22.000000000 -0500
-@@ -2,11 +2,11 @@
- //  CLSBinaryItem.h
- //  ClassKit
- //
--//  Copyright © 2018 - 2019 Apple Inc. All rights reserved.
-+//  Copyright © 2018-2020 Apple Inc. All rights reserved.
- //
- 
-+#import <Foundation/Foundation.h>
- #import <ClassKit/CLSActivityItem.h>
--#import <ClassKit/CLSDefines.h>
- 
- NS_ASSUME_NONNULL_BEGIN
- 
 diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSContext.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSContext.h
 --- /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSContext.h	2021-01-08 12:25:51.000000000 -0500
 +++ /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSContext.h	2021-01-28 15:14:22.000000000 -0500
@@ -136,62 +105,5 @@ diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.p
  @end
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSProgressReportingCapability.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSProgressReportingCapability.h
---- /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSProgressReportingCapability.h	2021-01-08 12:25:51.000000000 -0500
-+++ /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSProgressReportingCapability.h	2021-01-28 15:14:22.000000000 -0500
-@@ -5,6 +5,7 @@
- //  Copyright © 2020 Apple Inc. All rights reserved.
- //
- 
-+#import <Foundation/Foundation.h>
- #import <ClassKit/CLSObject.h>
- 
- /*!
-diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSQuantityItem.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSQuantityItem.h
---- /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSQuantityItem.h	2021-01-08 12:25:51.000000000 -0500
-+++ /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSQuantityItem.h	2021-01-28 15:14:22.000000000 -0500
-@@ -2,9 +2,10 @@
- //  CLSQuantityItem.h
- //  ClassKit
- //
--//  Copyright © 2018 - 2020 Apple Inc. All rights reserved.
-+//  Copyright © 2018-2020 Apple Inc. All rights reserved.
- //
- 
-+#import <Foundation/Foundation.h>
- #import <ClassKit/CLSActivityItem.h>
- 
- NS_ASSUME_NONNULL_BEGIN
-diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSScoreItem.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSScoreItem.h
---- /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSScoreItem.h	2021-01-08 12:25:51.000000000 -0500
-+++ /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/CLSScoreItem.h	2021-01-28 15:14:22.000000000 -0500
-@@ -2,9 +2,10 @@
- //  CLSScoreItem.h
- //  ClassKit
- //
--//  Copyright © 2018 - 2020 Apple Inc. All rights reserved.
-+//  Copyright © 2018-2020 Apple Inc. All rights reserved.
- //
- 
-+#import <Foundation/Foundation.h>
- #import <ClassKit/CLSActivityItem.h>
- 
- NS_ASSUME_NONNULL_BEGIN
-diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/NSUserActivity+CLSDeepLinks.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/NSUserActivity+CLSDeepLinks.h
---- /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/NSUserActivity+CLSDeepLinks.h	2021-01-08 12:25:51.000000000 -0500
-+++ /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/ClassKit.framework/Headers/NSUserActivity+CLSDeepLinks.h	2021-01-28 15:14:22.000000000 -0500
-@@ -2,10 +2,10 @@
- //  NSUserActivity+CLSDeepLinks.h
- //  ClassKit
- //
--//  Copyright © 2018 - 2019 Apple Inc. All rights reserved.
-+//  Copyright © 2018-2020 Apple Inc. All rights reserved.
- //
- 
--#import <ClassKit/CLSDefines.h>
-+#import <Foundation/Foundation.h>
- #import <Foundation/NSUserActivity.h>
- 
- NS_ASSUME_NONNULL_BEGIN
 
 ```
