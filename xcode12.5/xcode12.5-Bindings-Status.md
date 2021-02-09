@@ -12,7 +12,7 @@
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode12.5-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode12.5-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode12.5-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode12.5-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode12.5-beta1) **???** <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode12.5-beta1) **???** <br>  |
-| **ClassKit** | [b1](ClassKit-iOS-xcode12.5-beta1) **Sebastien** <br>  | - | - | [b1](ClassKit-macOS-xcode12.5-beta1) **Sebastien** <br>  |
+| ClassKit | [~~b1~~](ClassKit-iOS-xcode12.5-beta1) [PR10595](https://github.com/xamarin/xamarin-macios/pull/10595) <br>  | - | - | [~~b1~~](ClassKit-macOS-xcode12.5-beta1) [PR10595](https://github.com/xamarin/xamarin-macios/pull/10595) <br>  |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode12.5-beta1) **???** <br>  |
 | ~~CoreGraphics~~ | - | [~~b1~~](CoreGraphics-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](CoreGraphics-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-watchOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-macOS-xcode12.5-beta1) **???** <br>  |
