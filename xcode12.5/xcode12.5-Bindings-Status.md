@@ -44,7 +44,7 @@
 | **PDFKit** | [b1](PDFKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode12.5-beta1) **???** <br>  |
 | ~~RealityKit~~ | [~~b1~~](RealityKit-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | [~~b1~~](RealityKit-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode12.5-beta1) **???** <br>  | [b1](Security-tvOS-xcode12.5-beta1) **???** <br>  | [b1](Security-watchOS-xcode12.5-beta1) **???** <br>  | [b1](Security-macOS-xcode12.5-beta1) **???** <br>  |
-| **Speech** | [b1](Speech-iOS-xcode12.5-beta1) **Rachel** <br>  | - | - | [b1](Speech-macOS-xcode12.5-beta1) **???** <br>  |
+| Speech | [~~b1~~](Speech-iOS-xcode12.5-beta1) [PR10729](https://github.com/xamarin/xamarin-macios/pull/10729) <br>  | - | - | [~~b1~~](Speech-macOS-xcode12.5-beta1) [PR10729](https://github.com/xamarin/xamarin-macios/pull/10729) <br>  |
 | ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode12.5-beta1) **???** <br>  |
 | **UIKit** | [b1](UIKit-iOS-xcode12.5-beta1) **???** <br>  [b2](UIKit-iOS-xcode12.5-beta2) **???** <br>  | [b1](UIKit-tvOS-xcode12.5-beta1) **???** <br>  [b2](UIKit-tvOS-xcode12.5-beta2) **???** <br>  | [b1](UIKit-watchOS-xcode12.5-beta1) **???** <br>  [b2](UIKit-watchOS-xcode12.5-beta2) **???** <br>  | - |
