@@ -11,7 +11,7 @@
 | **AutomaticAssessmentConfiguration** | - | - | - | [b1](AutomaticAssessmentConfiguration-macOS-xcode12.5-beta1) **???** <br>  |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode12.5-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode12.5-beta1) **???** <br>  [b2](AVFoundation-iOS-xcode12.5-beta2) **???** <br>  | [b1](AVFoundation-tvOS-xcode12.5-beta1) **???** <br>  [b2](AVFoundation-tvOS-xcode12.5-beta2) **???** <br>  | [b1](AVFoundation-watchOS-xcode12.5-beta1) **???** <br>  [b2](AVFoundation-watchOS-xcode12.5-beta2) **???** <br>  | [b1](AVFoundation-macOS-xcode12.5-beta1) **???** <br>  [b2](AVFoundation-macOS-xcode12.5-beta2) **???** <br>  |
-| **CallKit** | [b1](CallKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode12.5-beta1) **???** <br>  |
+| **CallKit** | [b1](CallKit-iOS-xcode12.5-beta1) **Rachel** <br>  | - | - | [b1](CallKit-macOS-xcode12.5-beta1) **Rachel** <br>  |
 | CarPlay | [~~b2~~](CarPlay-iOS-xcode12.5-beta2) [PR10688](https://github.com/xamarin/xamarin-macios/pull/10688) <br>  | - | - | - |
 | ClassKit | [~~b1~~](ClassKit-iOS-xcode12.5-beta1) [PR10595](https://github.com/xamarin/xamarin-macios/pull/10595) <br>  [~~b2~~](ClassKit-iOS-xcode12.5-beta2) *nothing* <br>  | - | - | [~~b1~~](ClassKit-macOS-xcode12.5-beta1) [PR10595](https://github.com/xamarin/xamarin-macios/pull/10595) <br>  [~~b2~~](ClassKit-macOS-xcode12.5-beta2) *nothing* <br>  |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode12.5-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode12.5-beta1) **???** <br>  |
@@ -43,7 +43,7 @@
 | **PassKit** | [b1](PassKit-iOS-xcode12.5-beta1) **Sebastien** <br>  | - | [b1](PassKit-watchOS-xcode12.5-beta1) **Sebastien** <br>  | [b1](PassKit-macOS-xcode12.5-beta1) **Sebastien** <br>  |
 | **PDFKit** | [b1](PDFKit-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode12.5-beta1) **???** <br>  |
 | ~~RealityKit~~ | [~~b1~~](RealityKit-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | [~~b1~~](RealityKit-macOS-xcode12.5-beta1) *nothing* <br>  |
-| **Security** | [b1](Security-iOS-xcode12.5-beta1) **Rachel** <br>  | [b1](Security-tvOS-xcode12.5-beta1) **Rachel** <br>  | [b1](Security-watchOS-xcode12.5-beta1) **Rachel** <br>  | [b1](Security-macOS-xcode12.5-beta1) **Rachel** <br>  |
+| **Security** | [b1](Security-iOS-xcode12.5-beta1) **???** <br>  | [b1](Security-tvOS-xcode12.5-beta1) **???** <br>  | [b1](Security-watchOS-xcode12.5-beta1) **???** <br>  | [b1](Security-macOS-xcode12.5-beta1) **???** <br>  |
 | Speech | [~~b1~~](Speech-iOS-xcode12.5-beta1) [PR10729](https://github.com/xamarin/xamarin-macios/pull/10729) <br>  | - | - | [~~b1~~](Speech-macOS-xcode12.5-beta1) [PR10729](https://github.com/xamarin/xamarin-macios/pull/10729) <br>  |
 | ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode12.5-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode12.5-beta1) **???** <br>  |
