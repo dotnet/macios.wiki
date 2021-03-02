@@ -5,7 +5,7 @@ For release plans, refer to the [.NET roadmap](https://github.com/dotnet/core/bl
 
 ### Pre-requisites
 
-* Install this package: [xamarin.ios-14.9.1.69.pkg](https://bosstoragemirror.blob.core.windows.net/wrench/main/bc7af2ebb7e647f8121781b69688f313a0b3ef01/4382789/package/xamarin.ios-14.9.1.69.pkg)
+* Install this package: [Microsoft.MacCatalyst.Bundle.14.3.100-ci.main.289.pkg](https://bosstoragemirror.blob.core.windows.net/wrench/main/3a69beae5337a1dba3dd2b56c442a6b5ec089429/4505964/package/Microsoft.MacCatalyst.Bundle.14.3.100-ci.main.289.pkg)
 * Visual Studio Code - there is no IDE or debugging support
 * Terminal
 
