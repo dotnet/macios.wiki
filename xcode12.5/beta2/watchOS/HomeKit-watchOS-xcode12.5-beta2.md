@@ -1,4 +1,5 @@
-#HomeKit.framework
+# HomeKit.framework
+## Sebastien
 
 ``` diff
 diff -ruN /Applications/Xcode_12.5.0-beta.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraStream.h /Applications/Xcode_12.5.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMCameraStream.h
