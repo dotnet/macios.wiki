@@ -1,5 +1,5 @@
 # StoreKit.framework
-https://github.com/xamarin/xamarin-macios/issues/10548
+https://github.com/xamarin/xamarin-macios/pull/10821
 
 ``` diff
 diff -ruN /Applications/Xcode_12.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKAdImpression.h /Applications/Xcode_12.5.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKAdImpression.h
