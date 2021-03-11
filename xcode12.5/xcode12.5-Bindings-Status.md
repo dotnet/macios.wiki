@@ -18,7 +18,7 @@
 | ~~CoreGraphics~~ | [~~b2~~](CoreGraphics-iOS-xcode12.5-beta2) *nothing* <br>  | [~~b1~~](CoreGraphics-tvOS-xcode12.5-beta1) *nothing* <br>  [~~b2~~](CoreGraphics-tvOS-xcode12.5-beta2) *nothing* <br>  | [~~b1~~](CoreGraphics-watchOS-xcode12.5-beta1) *nothing* <br>  [~~b2~~](CoreGraphics-watchOS-xcode12.5-beta2) *nothing* <br>  | [~~b1~~](CoreGraphics-macOS-xcode12.5-beta1) *nothing* <br>  [~~b2~~](CoreGraphics-macOS-xcode12.5-beta2) *nothing* <br>  |
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-watchOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-macOS-xcode12.5-beta1) **???** <br>  |
 | ~~CoreNFC~~ | [~~b1~~](CoreNFC-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | - |
-| **CoreTelephony** | [b1](CoreTelephony-iOS-xcode12.5-beta1) **???** <br>  | - | - | [b1](CoreTelephony-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **CoreVideo** | - | - | - | [b1](CoreVideo-macOS-xcode12.5-beta1) **???** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode12.5-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](DeviceCheck-macOS-xcode12.5-beta1) **???** <br>  |
 | **ExposureNotification** | - | [b1](ExposureNotification-tvOS-xcode12.5-beta1) **???** <br>  | - | - |
