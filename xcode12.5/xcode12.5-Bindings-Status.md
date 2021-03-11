@@ -19,7 +19,7 @@
 | **CoreMedia** | [b1](CoreMedia-iOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-tvOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-watchOS-xcode12.5-beta1) **???** <br>  | [b1](CoreMedia-macOS-xcode12.5-beta1) **???** <br>  |
 | ~~CoreNFC~~ | [~~b1~~](CoreNFC-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | - |
 | ~~CoreTelephony~~ | [~~b1~~](CoreTelephony-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode12.5-beta1) *nothing* <br>  |
-| **CoreVideo** | - | - | - | [b1](CoreVideo-macOS-xcode12.5-beta1) **???** <br>  |
+| ~~CoreVideo~~ | - | - | - | [~~b1~~](CoreVideo-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode12.5-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](DeviceCheck-macOS-xcode12.5-beta1) **???** <br>  |
 | **ExposureNotification** | - | [b1](ExposureNotification-tvOS-xcode12.5-beta1) **???** <br>  | - | - |
 | **FileProvider** | - | - | - | [b1](FileProvider-macOS-xcode12.5-beta1) **???** <br>  [b2](FileProvider-macOS-xcode12.5-beta2) **???** <br>  [b3](FileProvider-macOS-xcode12.5-beta3) **???** <br>  |
