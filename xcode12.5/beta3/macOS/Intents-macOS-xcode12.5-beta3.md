@@ -1,5 +1,5 @@
-#Intents.framework
-## Alex
+#Foundation.framework
+https://github.com/xamarin/xamarin-macios/pull/10862
 ``` diff
 diff -ruN /Applications/Xcode_12.5.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountType.h /Applications/Xcode_12.5.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountType.h
 --- /Applications/Xcode_12.5.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Intents.framework/Headers/INAccountType.h	2021-02-12 12:27:49.000000000 -0500
