@@ -6,7 +6,7 @@
 | ~~Accessibility~~ | - | [~~b1~~](Accessibility-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](Accessibility-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](Accessibility-macOS-xcode12.5-beta1) *nothing* <br>  |
 | ~~AppKit~~ | - | - | - | [~~b1~~](AppKit-macOS-xcode12.5-beta1) *nothing* <br>  |
 | ~~ARKit~~ | [~~b1~~](ARKit-iOS-xcode12.5-beta1) *nothing* <br>  | - | - | - |
-| **AudioToolbox** | [b1](AudioToolbox-iOS-xcode12.5-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode12.5-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode12.5-beta1) **???** <br>  |
+| AudioToolbox | [~~b1~~](AudioToolbox-iOS-xcode12.5-beta1) [PR10894](https://github.com/xamarin/xamarin-macios/pull/10894) <br>  | [~~b1~~](AudioToolbox-tvOS-xcode12.5-beta1) [PR10894](https://github.com/xamarin/xamarin-macios/pull/10894) <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode12.5-beta1) [PR10894](https://github.com/xamarin/xamarin-macios/pull/10894) <br>  |
 | ~~AuthenticationServices~~ | [~~b1~~](AuthenticationServices-iOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](AuthenticationServices-tvOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](AuthenticationServices-watchOS-xcode12.5-beta1) *nothing* <br>  | [~~b1~~](AuthenticationServices-macOS-xcode12.5-beta1) *nothing* <br>  |
 | ~~AutomaticAssessmentConfiguration~~ | - | - | - | [~~b1~~](AutomaticAssessmentConfiguration-macOS-xcode12.5-beta1) *nothing* <br>  |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode12.5-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode12.5-beta1) **???** <br>  |
