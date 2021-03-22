@@ -1,5 +1,5 @@
 # Metal.framework
-## Sebastien
+https://github.com/xamarin/xamarin-macios/pull/10934
 
 ``` diff
 diff -ruN /Applications/Xcode_12.5.0-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgument.h /Applications/Xcode_12.5.0-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLArgument.h
@@ -526,61 +526,5 @@ diff -ruN /Applications/Xcode_12.5.0-beta2.app/Contents/Developer/Platforms/Appl
 +
  
  NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode_12.5.0-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes /Applications/Xcode_12.5.0-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes
---- /Applications/Xcode_12.5.0-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes	2021-02-15 01:58:21.000000000 -0500
-+++ /Applications/Xcode_12.5.0-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes	2021-02-25 01:01:46.000000000 -0500
-@@ -589,6 +589,12 @@
-   - Selector: 'newRenderPipelineStateWithDescriptor:options:reflection:error:'
-     SwiftName: makeRenderPipelineState(descriptor:options:reflection:)
-     MethodKind: Instance
-+  - Selector: 'newRenderPipelineStateWithTileDescriptor:options:reflection:error:'
-+    SwiftName: makeRenderPipelineState(tileDescriptor:options:reflection:)
-+    MethodKind: Instance
-+  - Selector: 'newRenderPipelineStateWithTileDescriptor:options:completionHandler:'
-+    SwiftName: makeRenderPipelineState(tileDescriptor:options:completionHandler:)
-+    MethodKind: Instance
-   - Selector: 'newComputePipelineStateWithFunction:completionHandler:'
-     SwiftName: makeComputePipelineState(function:completionHandler:)
-     MethodKind: Instance
-@@ -873,6 +879,39 @@
-   - Selector: 'setColorStoreActionOptions:atIndex:'
-     SwiftName: setColorStoreActionOptions(_:index:)
-     MethodKind: Instance
-+  - Selector: 'setTileBytes:length:atIndex:'
-+    SwiftName: setTileBytes(_:length:index:)
-+    MethodKind: Instance
-+  - Selector: 'setTileBuffer:offset:atIndex:'
-+    SwiftName: setTileBuffer(_:offset:index:)
-+    MethodKind: Instance
-+  - Selector: 'setTileBufferOffset:atIndex:'
-+    SwiftName: setTileBufferOffset(_:index:)
-+    MethodKind: Instance
-+  - Selector: 'setTileTexture:atIndex:'
-+    SwiftName: setTileTexture(_:index:)
-+    MethodKind: Instance
-+  - Selector: 'setTileSamplerState:atIndex:'
-+    SwiftName: setTileSamplerState(_:index:)
-+    MethodKind: Instance
-+  - Selector: 'setTileSamplerState:lodMinClamp:lodMaxClamp:atIndex:'
-+    SwiftName: setTileSamplerState(_:lodMinClamp:lodMaxClamp:index:)
-+    MethodKind: Instance
-+  - Selector: 'setThreadgroupMemoryLength:offset:atIndex:'
-+    SwiftName: setThreadgroupMemoryLength(_:offset:index:)
-+    MethodKind: Instance
-+  - Selector: 'setTileBuffers:offsets:withRange:'
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'setTileTextures:withRange:'
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'setTileSamplerStates:withRange:'
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'setTileSamplerStates:lodMinClamps:lodMaxClamps:withRange:'
-+    MethodKind: Instance
-+    SwiftPrivate: true
-   - Selector: 'setBlendColorRed:green:blue:alpha:'
-     SwiftName: setBlendColor(red:green:blue:alpha:)
-     MethodKind: Instance
 
 ```
