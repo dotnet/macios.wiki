@@ -2,8 +2,6 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **_CoreData_CloudKit** | [b1](_CoreData_CloudKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](_CoreData_CloudKit-tvOS-xcode13.0-beta1) **???** <br>  | [b1](_CoreData_CloudKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](_CoreData_CloudKit-macOS-xcode13.0-beta1) **???** <br>  |
-| **_CoreLocationUI_SwiftUI** | [b1](_CoreLocationUI_SwiftUI-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](_CoreLocationUI_SwiftUI-watchOS-xcode13.0-beta1) **???** <br>  | - |
 | **Accessibility** | [b1](Accessibility-iOS-xcode13.0-beta1) **???** <br>  | [b1](Accessibility-tvOS-xcode13.0-beta1) **???** <br>  | [b1](Accessibility-watchOS-xcode13.0-beta1) **???** <br>  | [b1](Accessibility-macOS-xcode13.0-beta1) **???** <br>  |
 | **Accounts** | [b1](Accounts-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode13.0-beta1) **???** <br>  |
 | **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode13.0-beta1) **???** <br>  |
@@ -17,7 +15,7 @@
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode13.0-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode13.0-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode13.0-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode13.0-beta1) **???** <br>  |
 | **AVKit** | [b1](AVKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode13.0-beta1) **???** <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode13.0-beta1) **???** <br>  |
-| **Carbon** | - | - | - | [b1](Carbon-macOS-xcode13.0-beta1) **???** <br>  |
+| ~~Carbon~~ | - | - | - | [~~b1~~](Carbon-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **CarPlay** | [b1](CarPlay-iOS-xcode13.0-beta1) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode13.0-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode13.0-beta1) **???** <br>  |
 | **CHIP** | [b1](CHIP-iOS-xcode13.0-beta1) **???** <br>  | [b1](CHIP-tvOS-xcode13.0-beta1) **???** <br>  | [b1](CHIP-watchOS-xcode13.0-beta1) **???** <br>  | [b1](CHIP-macOS-xcode13.0-beta1) **???** <br>  |
@@ -49,7 +47,7 @@
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode13.0-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](DeviceCheck-macOS-xcode13.0-beta1) **???** <br>  |
 | **DirectoryService** | - | - | - | [b1](DirectoryService-macOS-xcode13.0-beta1) **???** <br>  |
 | **EventKit** | [b1](EventKit-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](EventKit-macOS-xcode13.0-beta1) **???** <br>  |
-| **EventKitUI** | [b1](EventKitUI-iOS-xcode13.0-beta1) **???** <br>  | - | - | - |
+| ~~EventKitUI~~ | [~~b1~~](EventKitUI-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | - |
 | **ExposureNotification** | - | - | - | [b1](ExposureNotification-macOS-xcode13.0-beta1) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode13.0-beta1) **???** <br>  |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](FileProviderUI-macOS-xcode13.0-beta1) **???** <br>  |

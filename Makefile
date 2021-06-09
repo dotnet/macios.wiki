@@ -14,6 +14,8 @@ UNSUPPORTED_FRAMEWORKS =	\
 	_AuthenticationServices_SwiftUI \
 	_AVKit_SwiftUI			\
 	_ClockKit_SwiftUI		\
+	_CoreData_CloudKit		\
+	_CoreLocationUI_SwiftUI	\
 	_HomeKit_SwiftUI		\
 	_QuickLook_SwiftUI		\
 	_SceneKit_SwiftUI		\
