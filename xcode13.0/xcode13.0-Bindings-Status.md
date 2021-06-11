@@ -51,7 +51,7 @@
 | **ExposureNotification** | - | - | - | [b1](ExposureNotification-macOS-xcode13.0-beta1) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode13.0-beta1) **???** <br>  |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](FileProviderUI-macOS-xcode13.0-beta1) **???** <br>  |
-| **FinderSync** | - | - | - | [b1](FinderSync-macOS-xcode13.0-beta1) **???** <br>  |
+| ~~FinderSync~~ | - | - | - | [~~b1~~](FinderSync-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode13.0-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode13.0-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode13.0-beta1) **???** <br>  | [b1](Foundation-macOS-xcode13.0-beta1) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode13.0-beta1) **???** <br>  | [b1](GameController-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode13.0-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode13.0-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](GameKit-macOS-xcode13.0-beta1) **???** <br>  |
@@ -90,7 +90,7 @@
 | **OSLog** | [b1](OSLog-iOS-xcode13.0-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode13.0-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](PassKit-macOS-xcode13.0-beta1) **???** <br>  |
 | **PDFKit** | [b1](PDFKit-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](PDFKit-macOS-xcode13.0-beta1) **???** <br>  |
-| **PencilKit** | [b1](PencilKit-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](PencilKit-macOS-xcode13.0-beta1) **???** <br>  |
+| ~~PencilKit~~ | [~~b1~~](PencilKit-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | [~~b1~~](PencilKit-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **PHASE** | [b1](PHASE-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](PHASE-macOS-xcode13.0-beta1) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode13.0-beta1) **???** <br>  | [b1](Photos-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode13.0-beta1) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode13.0-beta1) **???** <br>  | [b1](PhotosUI-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](PhotosUI-macOS-xcode13.0-beta1) **???** <br>  |
@@ -109,7 +109,7 @@
 | **ShazamKit** | [b1](ShazamKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](ShazamKit-tvOS-xcode13.0-beta1) **???** <br>  | [b1](ShazamKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](ShazamKit-macOS-xcode13.0-beta1) **???** <br>  |
 | **SoundAnalysis** | [b1](SoundAnalysis-iOS-xcode13.0-beta1) **???** <br>  | [b1](SoundAnalysis-tvOS-xcode13.0-beta1) **???** <br>  | [b1](SoundAnalysis-watchOS-xcode13.0-beta1) **???** <br>  | [b1](SoundAnalysis-macOS-xcode13.0-beta1) **???** <br>  |
 | **Speech** | [b1](Speech-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](Speech-macOS-xcode13.0-beta1) **???** <br>  |
-| **SpriteKit** | [b1](SpriteKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode13.0-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode13.0-beta1) **???** <br>  |
+| ~~SpriteKit~~ | [~~b1~~](SpriteKit-iOS-xcode13.0-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-tvOS-xcode13.0-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-watchOS-xcode13.0-beta1) *nothing* <br>  | [~~b1~~](SpriteKit-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode13.0-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode13.0-beta1) **???** <br>  |
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode13.0-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode13.0-beta1) **???** <br>  |
 | **ThreadNetwork** | [b1](ThreadNetwork-iOS-xcode13.0-beta1) **???** <br>  | - | - | - |
