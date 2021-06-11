@@ -122,7 +122,7 @@
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode13.0-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode13.0-beta1) **???** <br>  |
 | **vImage** | [b1](vImage-iOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-tvOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-watchOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-macOS-xcode13.0-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode13.0-beta1) **???** <br>  | [b1](Vision-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode13.0-beta1) **???** <br>  |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode13.0-beta1) **???** <br>  | - |
+| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode13.0-beta1) **mandel** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode13.0-beta1) **mandel** <br>  | - | - | [b1](WebKit-macOS-xcode13.0-beta1) **mandel** <br>  |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
