@@ -14,7 +14,7 @@
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode13.0-beta1) **???** <br>  | [b1](AVFAudio-tvOS-xcode13.0-beta1) **???** <br>  | [b1](AVFAudio-watchOS-xcode13.0-beta1) **???** <br>  | [b1](AVFAudio-macOS-xcode13.0-beta1) **???** <br>  |
 | **AVFoundation** | [b1](AVFoundation-iOS-xcode13.0-beta1) **???** <br>  | [b1](AVFoundation-tvOS-xcode13.0-beta1) **???** <br>  | [b1](AVFoundation-watchOS-xcode13.0-beta1) **???** <br>  | [b1](AVFoundation-macOS-xcode13.0-beta1) **???** <br>  |
 | **AVKit** | [b1](AVKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](AVKit-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](AVKit-macOS-xcode13.0-beta1) **???** <br>  |
-| **CallKit** | [b1](CallKit-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode13.0-beta1) **???** <br>  |
+| ~~CallKit~~ | [~~b1~~](CallKit-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | [~~b1~~](CallKit-macOS-xcode13.0-beta1) *nothing* <br>  |
 | ~~Carbon~~ | - | - | - | [~~b1~~](Carbon-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **CarPlay** | [b1](CarPlay-iOS-xcode13.0-beta1) **???** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode13.0-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode13.0-beta1) **???** <br>  |
