@@ -7,7 +7,7 @@
 | **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode13.0-beta1) **???** <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode13.0-beta1) **???** <br>  |
 | **ApplicationServices** | - | - | - | [b1](ApplicationServices-macOS-xcode13.0-beta1) **???** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode13.0-beta1) **https://github.com/xamarin/xamarin-macios/pull/11908** <br>  | - | - | - |
+| ARKit | [~~b1~~](ARKit-iOS-xcode13.0-beta1) [PR11908](https://github.com/xamarin/xamarin-macios/pull/11908) <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode13.0-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode13.0-beta1) **???** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode13.0-beta1) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode13.0-beta1) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode13.0-beta1) **???** <br>  | [b1](AuthenticationServices-macOS-xcode13.0-beta1) **???** <br>  |
 | **AutomaticAssessmentConfiguration** | [b1](AutomaticAssessmentConfiguration-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](AutomaticAssessmentConfiguration-macOS-xcode13.0-beta1) **???** <br>  |
@@ -122,7 +122,7 @@
 | **VideoToolbox** | [b1](VideoToolbox-iOS-xcode13.0-beta1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](VideoToolbox-macOS-xcode13.0-beta1) **???** <br>  |
 | **vImage** | [b1](vImage-iOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-tvOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-watchOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-macOS-xcode13.0-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode13.0-beta1) **???** <br>  | [b1](Vision-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode13.0-beta1) **???** <br>  |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode13.0-beta1) **https://github.com/xamarin/xamarin-macios/pull/11911** <br>  | - |
+| WatchKit | - | - | [~~b1~~](WatchKit-watchOS-xcode13.0-beta1) [PR11911](https://github.com/xamarin/xamarin-macios/pull/11911) <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode13.0-beta1) **mandel** <br>  | - | - | [b1](WebKit-macOS-xcode13.0-beta1) **mandel** <br>  |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
