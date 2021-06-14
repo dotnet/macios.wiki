@@ -58,7 +58,7 @@
 | **GSS** | [b1](GSS-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](GSS-macOS-xcode13.0-beta1) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode13.0-beta1) **???** <br>  | - |
 | **HomeKit** | [b1](HomeKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode13.0-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode13.0-beta1) **???** <br>  | - |
-| **iAd** | [b1](iAd-iOS-xcode13.0-beta1) **Sebastien** <br>  | - | - | - |
+| iAd | [~~b1~~](iAd-iOS-xcode13.0-beta1) [PR11906](https://github.com/xamarin/xamarin-macios/pull/11906) <br>  | - | - | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode13.0-beta1) **???** <br>  | [b1](ImageIO-tvOS-xcode13.0-beta1) **???** <br>  | [b1](ImageIO-watchOS-xcode13.0-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode13.0-beta1) **???** <br>  |
 | **IMServicePlugInSupport** | - | - | - | [b1](IMServicePlugInSupport-macOS-xcode13.0-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode13.0-beta1) **???** <br>  | [b1](Intents-tvOS-xcode13.0-beta1) **???** <br>  | [b1](Intents-watchOS-xcode13.0-beta1) **???** <br>  | [b1](Intents-macOS-xcode13.0-beta1) **???** <br>  |
