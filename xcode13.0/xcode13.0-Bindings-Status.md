@@ -67,7 +67,7 @@
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode13.0-beta1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](JavaScriptCore-tvOS-xcode13.0-beta1) **TJ** <br>  | - | [b1](JavaScriptCore-macOS-xcode13.0-beta1) **TJ** <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode13.0-beta1) **???** <br>  |
-| **LinkPresentation** | [b1](LinkPresentation-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](LinkPresentation-tvOS-xcode13.0-beta1) **TJ** <br>  | - | [b1](LinkPresentation-macOS-xcode13.0-beta1) **TJ** <br>  |
+| LinkPresentation | [~~b1~~](LinkPresentation-iOS-xcode13.0-beta1) [PR11943](https://github.com/xamarin/xamarin-macios/pull/11943) <br>  | [~~b1~~](LinkPresentation-tvOS-xcode13.0-beta1) [PR11943](https://github.com/xamarin/xamarin-macios/pull/11943) <br>  | - | [~~b1~~](LinkPresentation-macOS-xcode13.0-beta1) [PR11943](https://github.com/xamarin/xamarin-macios/pull/11943) <br>  |
 | **LocalAuthentication** | [b1](LocalAuthentication-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](LocalAuthentication-macOS-xcode13.0-beta1) **???** <br>  |
 | **LocalAuthenticationUIView** | - | - | - | [b1](LocalAuthenticationUIView-macOS-xcode13.0-beta1) **???** <br>  |
 | **MailKit** | - | - | - | [b1](MailKit-macOS-xcode13.0-beta1) **???** <br>  |
