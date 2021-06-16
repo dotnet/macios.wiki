@@ -123,7 +123,7 @@
 | **vImage** | [b1](vImage-iOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-tvOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-watchOS-xcode13.0-beta1) **???** <br>  | [b1](vImage-macOS-xcode13.0-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode13.0-beta1) **???** <br>  | [b1](Vision-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](Vision-macOS-xcode13.0-beta1) **???** <br>  |
 | WatchKit | - | - | [~~b1~~](WatchKit-watchOS-xcode13.0-beta1) [PR11911](https://github.com/xamarin/xamarin-macios/pull/11911) <br>  | - |
-| **WebKit** | [b1](WebKit-iOS-xcode13.0-beta1) **mandel** <br>  | - | - | [b1](WebKit-macOS-xcode13.0-beta1) **mandel** <br>  |
+| WebKit | [~~b1~~](WebKit-iOS-xcode13.0-beta1) [PR11957](https://github.com/xamarin/xamarin-macios/pull/11957) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode13.0-beta1) [PR11957](https://github.com/xamarin/xamarin-macios/pull/11957) <br>  |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
