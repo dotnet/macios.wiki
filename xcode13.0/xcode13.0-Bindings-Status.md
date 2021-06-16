@@ -114,7 +114,7 @@
 | **SystemConfiguration** | [b1](SystemConfiguration-iOS-xcode13.0-beta1) **???** <br>  | [b1](SystemConfiguration-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](SystemConfiguration-macOS-xcode13.0-beta1) **???** <br>  |
 | **ThreadNetwork** | [b1](ThreadNetwork-iOS-xcode13.0-beta1) **???** <br>  | - | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode13.0-beta1) **???** <br>  | - | - |
-| **UIKit** | [b1](UIKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](UIKit-tvOS-xcode13.0-beta1) **???** <br>  | [b1](UIKit-watchOS-xcode13.0-beta1) **???** <br>  | - |
+| **UIKit** | [b1](UIKit-iOS-xcode13.0-beta1) **Alex** <br>  | [b1](UIKit-tvOS-xcode13.0-beta1) **Alex** <br>  | [b1](UIKit-watchOS-xcode13.0-beta1) **Alex** <br>  | - |
 | **UniformTypeIdentifiers** | [b1](UniformTypeIdentifiers-iOS-xcode13.0-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-tvOS-xcode13.0-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-watchOS-xcode13.0-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-macOS-xcode13.0-beta1) **???** <br>  |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode13.0-beta1) **???** <br>  |
 | **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotificationsUI-tvOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotificationsUI-watchOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotificationsUI-macOS-xcode13.0-beta1) **???** <br>  |
