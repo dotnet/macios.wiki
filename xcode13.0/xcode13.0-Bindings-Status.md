@@ -94,7 +94,7 @@
 | **PHASE** | [b1](PHASE-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](PHASE-macOS-xcode13.0-beta1) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode13.0-beta1) **???** <br>  | [b1](Photos-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode13.0-beta1) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](PhotosUI-tvOS-xcode13.0-beta1) **TJ** <br>  | - | [b1](PhotosUI-macOS-xcode13.0-beta1) **TJ** <br>  |
-| **PrintCore** | - | - | - | [b1](PrintCore-macOS-xcode13.0-beta1) **???** <br>  |
+| ~~PrintCore~~ | - | - | - | [~~b1~~](PrintCore-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **Quartz** | - | - | - | [b1](Quartz-macOS-xcode13.0-beta1) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode13.0-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode13.0-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](QuickLook-macOS-xcode13.0-beta1) **???** <br>  |
