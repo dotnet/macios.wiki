@@ -37,7 +37,7 @@
 | **CoreMIDI** | [b1](CoreMIDI-iOS-xcode13.0-beta1) **???** <br>  | [b1](CoreMIDI-tvOS-xcode13.0-beta1) **???** <br>  | [b1](CoreMIDI-watchOS-xcode13.0-beta1) **???** <br>  | [b1](CoreMIDI-macOS-xcode13.0-beta1) **???** <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode13.0-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode13.0-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode13.0-beta1) **???** <br>  | [b1](CoreML-macOS-xcode13.0-beta1) **???** <br>  |
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode13.0-beta1) **???** <br>  | [b1](CoreMotion-macOS-xcode13.0-beta1) **???** <br>  |
-| **CoreNFC** | [b1](CoreNFC-iOS-xcode13.0-beta1) **???** <br>  | - | - | - |
+| ~~CoreNFC~~ | [~~b1~~](CoreNFC-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | - |
 | **CoreServices** | [b1](CoreServices-iOS-xcode13.0-beta1) **???** <br>  | [b1](CoreServices-tvOS-xcode13.0-beta1) **???** <br>  | [b1](CoreServices-watchOS-xcode13.0-beta1) **???** <br>  | - |
 | **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode13.0-beta1) **???** <br>  | [b1](CoreSpotlight-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](CoreSpotlight-macOS-xcode13.0-beta1) **???** <br>  |
 | **CoreText** | [b1](CoreText-iOS-xcode13.0-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode13.0-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode13.0-beta1) **???** <br>  | [b1](CoreText-macOS-xcode13.0-beta1) **???** <br>  |
