@@ -17,7 +17,7 @@
 | ~~CallKit~~ | [~~b1~~](CallKit-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | [~~b1~~](CallKit-macOS-xcode13.0-beta1) *nothing* <br>  |
 | ~~Carbon~~ | - | - | - | [~~b1~~](Carbon-macOS-xcode13.0-beta1) *nothing* <br>  |
 | CarPlay | [~~b1~~](CarPlay-iOS-xcode13.0-beta1) [PR11928](https://github.com/xamarin/xamarin-macios/pull/11928) <br>  | - | - | - |
-| **CFNetwork** | [b1](CFNetwork-iOS-xcode13.0-beta1) **???** <br>  | [b1](CFNetwork-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode13.0-beta1) **???** <br>  |
+| CFNetwork | [~~b1~~](CFNetwork-iOS-xcode13.0-beta1) [PR11966](https://github.com/xamarin/xamarin-macios/pull/11966) <br>  | [~~b1~~](CFNetwork-tvOS-xcode13.0-beta1) [PR11966](https://github.com/xamarin/xamarin-macios/pull/11966) <br>  | - | [~~b1~~](CFNetwork-macOS-xcode13.0-beta1) [PR11966](https://github.com/xamarin/xamarin-macios/pull/11966) <br>  |
 | **CHIP** | [b1](CHIP-iOS-xcode13.0-beta1) **???** <br>  | [b1](CHIP-tvOS-xcode13.0-beta1) **???** <br>  | [b1](CHIP-watchOS-xcode13.0-beta1) **???** <br>  | [b1](CHIP-macOS-xcode13.0-beta1) **???** <br>  |
 | ClassKit | [~~b1~~](ClassKit-iOS-xcode13.0-beta1) [PR11942](https://github.com/xamarin/xamarin-macios/pull/11942) <br>  | - | - | [~~b1~~](ClassKit-macOS-xcode13.0-beta1) [PR11942](https://github.com/xamarin/xamarin-macios/pull/11942) <br>  |
 | ~~ClockKit~~ | [~~b1~~](ClockKit-iOS-xcode13.0-beta1) *nothing* <br>  | - | [~~b1~~](ClockKit-watchOS-xcode13.0-beta1) *nothing* <br>  | - |
