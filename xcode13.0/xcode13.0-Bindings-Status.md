@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **Accessibility** | [b1](Accessibility-iOS-xcode13.0-beta1) **Rachel** <br>  | [b1](Accessibility-tvOS-xcode13.0-beta1) **Rachel** <br>  | [b1](Accessibility-watchOS-xcode13.0-beta1) **Rachel** <br>  | [b1](Accessibility-macOS-xcode13.0-beta1) **Rachel** <br>  |
 | **Accounts** | [b1](Accounts-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode13.0-beta1) **???** <br>  |
-| **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode13.0-beta1) **???** <br>  |
+| ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode13.0-beta1) **???** <br>  |
 | **ApplicationServices** | - | - | - | [b1](ApplicationServices-macOS-xcode13.0-beta1) **???** <br>  |
 | ARKit | [~~b1~~](ARKit-iOS-xcode13.0-beta1) [PR11908](https://github.com/xamarin/xamarin-macios/pull/11908) <br>  | - | - | - |
