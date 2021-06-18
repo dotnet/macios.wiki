@@ -40,7 +40,7 @@
 | ~~CoreNFC~~ | [~~b1~~](CoreNFC-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | - |
 | ~~CoreServices~~ | [~~b1~~](CoreServices-iOS-xcode13.0-beta1) *nothing* <br>  | [~~b1~~](CoreServices-tvOS-xcode13.0-beta1) *nothing* <br>  | [~~b1~~](CoreServices-watchOS-xcode13.0-beta1) *nothing* <br>  | - |
 | **CoreSpotlight** | [b1](CoreSpotlight-iOS-xcode13.0-beta1) **mandel** <br>  | [b1](CoreSpotlight-tvOS-xcode13.0-beta1) **mandel** <br>  | - | [b1](CoreSpotlight-macOS-xcode13.0-beta1) **mandel** <br>  |
-| **CoreText** | [b1](CoreText-iOS-xcode13.0-beta1) **???** <br>  | [b1](CoreText-tvOS-xcode13.0-beta1) **???** <br>  | [b1](CoreText-watchOS-xcode13.0-beta1) **???** <br>  | [b1](CoreText-macOS-xcode13.0-beta1) **???** <br>  |
+| **CoreText** | [b1](CoreText-iOS-xcode13.0-beta1) **mandel** <br>  | [b1](CoreText-tvOS-xcode13.0-beta1) **mandel** <br>  | [b1](CoreText-watchOS-xcode13.0-beta1) **mandel** <br>  | [b1](CoreText-macOS-xcode13.0-beta1) **mandel** <br>  |
 | **CoreThreadCommissionerService** | [b1](CoreThreadCommissionerService-iOS-xcode13.0-beta1) **???** <br>  | - | - | - |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode13.0-beta1) **???** <br>  | [b1](CoreVideo-tvOS-xcode13.0-beta1) **???** <br>  | [b1](CoreVideo-watchOS-xcode13.0-beta1) **???** <br>  | [b1](CoreVideo-macOS-xcode13.0-beta1) **???** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode13.0-beta1) **???** <br>  |
