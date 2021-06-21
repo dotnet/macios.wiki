@@ -89,11 +89,11 @@
 | **OpenGL** | - | - | - | [b1](OpenGL-macOS-xcode13.0-beta1) **???** <br>  |
 | **OSLog** | [b1](OSLog-iOS-xcode13.0-beta1) **???** <br>  | [b1](OSLog-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](OSLog-macOS-xcode13.0-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](PassKit-macOS-xcode13.0-beta1) **???** <br>  |
-| **PDFKit** | [b1](PDFKit-iOS-xcode13.0-beta1) **TJ** <br>  | - | - | [b1](PDFKit-macOS-xcode13.0-beta1) **TJ** <br>  |
+| PDFKit | [~~b1~~](PDFKit-iOS-xcode13.0-beta1) [PR11987](https://github.com/xamarin/xamarin-macios/pull/11987) <br>  | - | - | [~~b1~~](PDFKit-macOS-xcode13.0-beta1) [PR11987](https://github.com/xamarin/xamarin-macios/pull/11987) <br>  |
 | ~~PencilKit~~ | [~~b1~~](PencilKit-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | [~~b1~~](PencilKit-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **PHASE** | [b1](PHASE-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](PHASE-macOS-xcode13.0-beta1) **???** <br>  |
 | **Photos** | [b1](Photos-iOS-xcode13.0-beta1) **???** <br>  | [b1](Photos-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode13.0-beta1) **???** <br>  |
-| **PhotosUI** | [b1](PhotosUI-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](PhotosUI-tvOS-xcode13.0-beta1) **TJ** <br>  | - | [b1](PhotosUI-macOS-xcode13.0-beta1) **TJ** <br>  |
+| PhotosUI | [~~b1~~](PhotosUI-iOS-xcode13.0-beta1) [PR11945](https://github.com/xamarin/xamarin-macios/pull/11945) <br>  | [~~b1~~](PhotosUI-tvOS-xcode13.0-beta1) [PR11945](https://github.com/xamarin/xamarin-macios/pull/11945) <br>  | - | [~~b1~~](PhotosUI-macOS-xcode13.0-beta1) [PR11945](https://github.com/xamarin/xamarin-macios/pull/11945) <br>  |
 | ~~PrintCore~~ | - | - | - | [~~b1~~](PrintCore-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **Quartz** | - | - | - | [b1](Quartz-macOS-xcode13.0-beta1) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode13.0-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode13.0-beta1) **???** <br>  |
