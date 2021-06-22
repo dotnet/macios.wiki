@@ -2,6 +2,14 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
+| ~~.!72348!UserNotifications~~ | - | - | - | [~~b1~~](.!72348!UserNotifications-macOS-xcode13.0-beta1) *nothing* <br>  |
+| ~~.!72352!UserNotificationsUI~~ | - | - | - | [~~b1~~](.!72352!UserNotificationsUI-macOS-xcode13.0-beta1) *nothing* <br>  |
+| ~~.!72356!UserNotifications~~ | - | - | [~~b1~~](.!72356!UserNotifications-watchOS-xcode13.0-beta1) *nothing* <br>  | - |
+| ~~.!72360!UserNotificationsUI~~ | - | - | [~~b1~~](.!72360!UserNotificationsUI-watchOS-xcode13.0-beta1) *nothing* <br>  | - |
+| ~~.!72364!UserNotificationsUI~~ | [~~b1~~](.!72364!UserNotificationsUI-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | - |
+| ~~.!72368!UserNotifications~~ | [~~b1~~](.!72368!UserNotifications-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | - |
+| ~~.!72372!UserNotifications~~ | - | [~~b1~~](.!72372!UserNotifications-tvOS-xcode13.0-beta1) *nothing* <br>  | - | - |
+| ~~.!72376!UserNotificationsUI~~ | - | [~~b1~~](.!72376!UserNotificationsUI-tvOS-xcode13.0-beta1) *nothing* <br>  | - | - |
 | Accessibility | [~~b1~~](Accessibility-iOS-xcode13.0-beta1) [PR11998](https://github.com/xamarin/xamarin-macios/pull/11998) <br>  | [~~b1~~](Accessibility-tvOS-xcode13.0-beta1) [PR11998](https://github.com/xamarin/xamarin-macios/pull/11998) <br>  | [~~b1~~](Accessibility-watchOS-xcode13.0-beta1) [PR11998](https://github.com/xamarin/xamarin-macios/pull/11998) <br>  | [~~b1~~](Accessibility-macOS-xcode13.0-beta1) [PR11998](https://github.com/xamarin/xamarin-macios/pull/11998) <br>  |
 | **Accounts** | [b1](Accounts-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode13.0-beta1) **???** <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode13.0-beta1) *nothing* <br>  |
@@ -115,7 +123,7 @@
 | **ThreadNetwork** | [b1](ThreadNetwork-iOS-xcode13.0-beta1) **???** <br>  | - | - | - |
 | **TVUIKit** | - | [b1](TVUIKit-tvOS-xcode13.0-beta1) **???** <br>  | - | - |
 | **UIKit** | [b1](UIKit-iOS-xcode13.0-beta1) **Alex** <br>  | [b1](UIKit-tvOS-xcode13.0-beta1) **Alex** <br>  | [b1](UIKit-watchOS-xcode13.0-beta1) **Alex** <br>  | - |
-| **UniformTypeIdentifiers** | [b1](UniformTypeIdentifiers-iOS-xcode13.0-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-tvOS-xcode13.0-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-watchOS-xcode13.0-beta1) **???** <br>  | [b1](UniformTypeIdentifiers-macOS-xcode13.0-beta1) **???** <br>  |
+| **UniformTypeIdentifiers** | [b1](UniformTypeIdentifiers-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](UniformTypeIdentifiers-tvOS-xcode13.0-beta1) **TJ** <br>  | [b1](UniformTypeIdentifiers-watchOS-xcode13.0-beta1) **TJ** <br>  | [b1](UniformTypeIdentifiers-macOS-xcode13.0-beta1) **TJ** <br>  |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotifications-tvOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotifications-watchOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotifications-macOS-xcode13.0-beta1) **???** <br>  |
 | **UserNotificationsUI** | [b1](UserNotificationsUI-iOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotificationsUI-tvOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotificationsUI-watchOS-xcode13.0-beta1) **???** <br>  | [b1](UserNotificationsUI-macOS-xcode13.0-beta1) **???** <br>  |
 | VideoSubscriberAccount | [~~b1~~](VideoSubscriberAccount-iOS-xcode13.0-beta1) [PR11977](https://github.com/xamarin/xamarin-macios/pull/11977) <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode13.0-beta1) [PR11977](https://github.com/xamarin/xamarin-macios/pull/11977) <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode13.0-beta1) [PR11977](https://github.com/xamarin/xamarin-macios/pull/11977) <br>  |
