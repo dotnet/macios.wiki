@@ -53,7 +53,7 @@
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](FileProviderUI-macOS-xcode13.0-beta1) **???** <br>  |
 | ~~FinderSync~~ | - | - | - | [~~b1~~](FinderSync-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode13.0-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode13.0-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode13.0-beta1) **???** <br>  | [b1](Foundation-macOS-xcode13.0-beta1) **???** <br>  |
-| **GameController** | [b1](GameController-iOS-xcode13.0-beta1) **???** <br>  | [b1](GameController-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode13.0-beta1) **???** <br>  |
+| **GameController** | [b1](GameController-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](GameController-tvOS-xcode13.0-beta1) **TJ** <br>  | - | [b1](GameController-macOS-xcode13.0-beta1) **TJ** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](GameKit-tvOS-xcode13.0-beta1) **???** <br>  | [b1](GameKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](GameKit-macOS-xcode13.0-beta1) **???** <br>  |
 | **GSS** | [b1](GSS-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](GSS-macOS-xcode13.0-beta1) **???** <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode13.0-beta1) **???** <br>  | - |
