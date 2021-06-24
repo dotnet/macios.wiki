@@ -46,7 +46,7 @@
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode13.0-beta1) **mandel** <br>  |
 | **DeviceCheck** | [b1](DeviceCheck-iOS-xcode13.0-beta1) **???** <br>  | [b1](DeviceCheck-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](DeviceCheck-macOS-xcode13.0-beta1) **???** <br>  |
 | **DirectoryService** | - | - | - | [b1](DirectoryService-macOS-xcode13.0-beta1) **???** <br>  |
-| **EventKit** | [b1](EventKit-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](EventKit-watchOS-xcode13.0-beta1) **???** <br>  | [b1](EventKit-macOS-xcode13.0-beta1) **???** <br>  |
+| **EventKit** | [b1](EventKit-iOS-xcode13.0-beta1) **TJ** <br>  | - | [b1](EventKit-watchOS-xcode13.0-beta1) **TJ** <br>  | [b1](EventKit-macOS-xcode13.0-beta1) **TJ** <br>  |
 | ~~EventKitUI~~ | [~~b1~~](EventKitUI-iOS-xcode13.0-beta1) *nothing* <br>  | - | - | - |
 | **ExposureNotification** | - | - | - | [b1](ExposureNotification-macOS-xcode13.0-beta1) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode13.0-beta1) **???** <br>  |
