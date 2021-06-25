@@ -104,7 +104,7 @@
 | **QuickLookThumbnailing** | [b1](QuickLookThumbnailing-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](QuickLookThumbnailing-macOS-xcode13.0-beta1) **???** <br>  |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode13.0-beta1) **???** <br>  |
 | **RealityKit** | [b1](RealityKit-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](RealityKit-macOS-xcode13.0-beta1) **???** <br>  |
-| **ReplayKit** | [b1](ReplayKit-iOS-xcode13.0-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](ReplayKit-macOS-xcode13.0-beta1) **???** <br>  |
+| **ReplayKit** | [b1](ReplayKit-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](ReplayKit-tvOS-xcode13.0-beta1) **TJ** <br>  | - | [b1](ReplayKit-macOS-xcode13.0-beta1) **TJ** <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](SafariServices-macOS-xcode13.0-beta1) **???** <br>  |
 | **SceneKit** | [b1](SceneKit-iOS-xcode13.0-beta1) **???** <br>  [b2](SceneKit-iOS-xcode13.0-beta2) **???** <br>  | [b1](SceneKit-tvOS-xcode13.0-beta1) **???** <br>  [b2](SceneKit-tvOS-xcode13.0-beta2) **???** <br>  | [b1](SceneKit-watchOS-xcode13.0-beta1) **???** <br>  [b2](SceneKit-watchOS-xcode13.0-beta2) **???** <br>  | [b1](SceneKit-macOS-xcode13.0-beta1) **???** <br>  [b2](SceneKit-macOS-xcode13.0-beta2) **???** <br>  |
 | **Security** | [b1](Security-iOS-xcode13.0-beta1) **???** <br>  [b2](Security-iOS-xcode13.0-beta2) **???** <br>  | [b1](Security-tvOS-xcode13.0-beta1) **???** <br>  [b2](Security-tvOS-xcode13.0-beta2) **???** <br>  | [b1](Security-watchOS-xcode13.0-beta1) **???** <br>  [b2](Security-watchOS-xcode13.0-beta2) **???** <br>  | [b1](Security-macOS-xcode13.0-beta1) **???** <br>  [b2](Security-macOS-xcode13.0-beta2) **???** <br>  |
