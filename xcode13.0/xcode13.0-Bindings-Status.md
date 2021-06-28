@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Accessibility | [~~b1~~](Accessibility-iOS-xcode13.0-beta1) [PR11998](https://github.com/xamarin/xamarin-macios/pull/11998) <br>  | [~~b1~~](Accessibility-tvOS-xcode13.0-beta1) [PR11998](https://github.com/xamarin/xamarin-macios/pull/11998) <br>  | [~~b1~~](Accessibility-watchOS-xcode13.0-beta1) [PR11998](https://github.com/xamarin/xamarin-macios/pull/11998) <br>  | [~~b1~~](Accessibility-macOS-xcode13.0-beta1) [PR11998](https://github.com/xamarin/xamarin-macios/pull/11998) <br>  |
-| **Accounts** | [b1](Accounts-iOS-xcode13.0-beta1) **Rachel** <br>  | - | - | [b1](Accounts-macOS-xcode13.0-beta1) **Rachel** <br>  |
+| Accounts | [~~b1~~](Accounts-iOS-xcode13.0-beta1) [PR12024](https://github.com/xamarin/xamarin-macios/pull/12024) <br>  | - | - | [~~b1~~](Accounts-macOS-xcode13.0-beta1) [PR12024](https://github.com/xamarin/xamarin-macios/pull/12024) <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode13.0-beta1) **???** <br>  [b2](AppKit-macOS-xcode13.0-beta2) **???** <br>  |
 | **ApplicationServices** | - | - | - | [b1](ApplicationServices-macOS-xcode13.0-beta1) **???** <br>  |
