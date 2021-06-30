@@ -7,7 +7,7 @@
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode13.0-beta1) **???** <br>  [b2](AppKit-macOS-xcode13.0-beta2) **???** <br>  |
 | **ApplicationServices** | - | - | - | [b1](ApplicationServices-macOS-xcode13.0-beta1) **???** <br>  |
-| **ARKit** | [~~b1~~](ARKit-iOS-xcode13.0-beta1) [PR11908](https://github.com/xamarin/xamarin-macios/pull/11908) <br>  [b2](ARKit-iOS-xcode13.0-beta2) **mandel** <br>  | - | - | - |
+| ARKit | [~~b1~~](ARKit-iOS-xcode13.0-beta1) [PR11908](https://github.com/xamarin/xamarin-macios/pull/11908) <br>  [~~b2~~](ARKit-iOS-xcode13.0-beta2) *nothing* <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode13.0-beta1) **???** <br>  [b2](AudioToolbox-iOS-xcode13.0-beta2) **???** <br>  | [b1](AudioToolbox-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode13.0-beta1) **???** <br>  [b2](AudioToolbox-macOS-xcode13.0-beta2) **???** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](AuthenticationServices-tvOS-xcode13.0-beta1) **TJ** <br>  | [b1](AuthenticationServices-watchOS-xcode13.0-beta1) **TJ** <br>  | [b1](AuthenticationServices-macOS-xcode13.0-beta1) **TJ** <br>  |
 | **AutomaticAssessmentConfiguration** | [b1](AutomaticAssessmentConfiguration-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](AutomaticAssessmentConfiguration-macOS-xcode13.0-beta1) **???** <br>  |
