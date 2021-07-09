@@ -65,7 +65,7 @@
 | **IMServicePlugInSupport** | - | - | - | [b1](IMServicePlugInSupport-macOS-xcode13.0-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode13.0-beta1) **???** <br>  [b2](Intents-iOS-xcode13.0-beta2) **???** <br>  | [b1](Intents-tvOS-xcode13.0-beta1) **???** <br>  [b2](Intents-tvOS-xcode13.0-beta2) **???** <br>  | [b1](Intents-watchOS-xcode13.0-beta1) **???** <br>  [b2](Intents-watchOS-xcode13.0-beta2) **???** <br>  | [b1](Intents-macOS-xcode13.0-beta1) **???** <br>  [b2](Intents-macOS-xcode13.0-beta2) **???** <br>  |
 | **IntentsUI** | [b1](IntentsUI-iOS-xcode13.0-beta1) **???** <br>  | [b1](IntentsUI-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](IntentsUI-macOS-xcode13.0-beta1) **???** <br>  |
-| **IOSurface** | [b1](IOSurface-iOS-xcode13.0-beta1) **TJ** <br>  | [b1](IOSurface-tvOS-xcode13.0-beta1) **TJ** <br>  | - | [b1](IOSurface-macOS-xcode13.0-beta1) **TJ** <br>  |
+| IOSurface | [~~b1~~](IOSurface-iOS-xcode13.0-beta1) [PR12096](https://github.com/xamarin/xamarin-macios/pull/12096) <br>  | [~~b1~~](IOSurface-tvOS-xcode13.0-beta1) [PR12096](https://github.com/xamarin/xamarin-macios/pull/12096) <br>  | - | [~~b1~~](IOSurface-macOS-xcode13.0-beta1) [PR12096](https://github.com/xamarin/xamarin-macios/pull/12096) <br>  |
 | iTunesLibrary | - | - | - | [~~b1~~](iTunesLibrary-macOS-xcode13.0-beta1) [PR12038](https://github.com/xamarin/xamarin-macios/pull/12038) <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode13.0-beta1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode13.0-beta1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode13.0-beta1) **???** <br>  |
