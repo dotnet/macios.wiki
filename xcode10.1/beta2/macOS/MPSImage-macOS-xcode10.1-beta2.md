@@ -1,1 +1,0 @@
-#MPSImage.framework

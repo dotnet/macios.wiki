@@ -1,1 +1,0 @@
-# QuartzCore.framework

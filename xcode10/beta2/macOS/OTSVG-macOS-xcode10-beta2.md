@@ -1,1 +1,0 @@
-#OTSVG.framework
