@@ -48,7 +48,7 @@
 | DeviceCheck | [~~b1~~](DeviceCheck-iOS-xcode13.0-beta1) [PR12074](https://github.com/xamarin/xamarin-macios/pull/12074) <br>  | [~~b1~~](DeviceCheck-tvOS-xcode13.0-beta1) [PR12074](https://github.com/xamarin/xamarin-macios/pull/12074) <br>  | - | [~~b1~~](DeviceCheck-macOS-xcode13.0-beta1) [PR12074](https://github.com/xamarin/xamarin-macios/pull/12074) <br>  |
 | **DirectoryService** | - | - | - | [b1](DirectoryService-macOS-xcode13.0-beta1) **???** <br>  |
 | EventKit | [~~b1~~](EventKit-iOS-xcode13.0-beta1) [PR12022](https://github.com/xamarin/xamarin-macios/pull/12022) <br>  | - | [~~b1~~](EventKit-watchOS-xcode13.0-beta1) [PR12022](https://github.com/xamarin/xamarin-macios/pull/12022) <br>  | [~~b1~~](EventKit-macOS-xcode13.0-beta1) [PR12022](https://github.com/xamarin/xamarin-macios/pull/12022) <br>  |
-| **EventKitUI** | [~~b1~~](EventKitUI-iOS-xcode13.0-beta1) *nothing* <br>  [b3](EventKitUI-iOS-xcode13.0-beta3) **???** <br>  | - | - | - |
+| ~~EventKitUI~~ | [~~b1~~](EventKitUI-iOS-xcode13.0-beta1) *nothing* <br>  [~~b3~~](EventKitUI-iOS-xcode13.0-beta3) *nothing* <br>  | - | - | - |
 | **ExposureNotification** | - | - | - | [b1](ExposureNotification-macOS-xcode13.0-beta1) **???** <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode13.0-beta1) **???** <br>  [b2](FileProvider-iOS-xcode13.0-beta2) **???** <br>  [b3](FileProvider-iOS-xcode13.0-beta3) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode13.0-beta1) **???** <br>  [b2](FileProvider-macOS-xcode13.0-beta2) **???** <br>  [b3](FileProvider-macOS-xcode13.0-beta3) **???** <br>  |
 | **FileProviderUI** | [b1](FileProviderUI-iOS-xcode13.0-beta1) **???** <br>  | - | - | [b1](FileProviderUI-macOS-xcode13.0-beta1) **???** <br>  |
