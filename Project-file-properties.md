@@ -42,6 +42,17 @@ Different platforms have different valid values:
 
 .NET: N/A, use `UseNativeHttpHandler` to select which HttpClientHandler implementation to use.
 
+### EnableSGenConc and MtouchEnableSGenConc
+
+Enables the concurrent mode for the SGen garbage collector.
+
+* iOS, tvOS, watchOS: historically used MtouchEnableSGenConc, but it's recommended to use EnableSGenConc.
+* macOS: uses EnableSGenConc.
+
+Applicable to all platforms.
+
+.NET: the same.
+
 ### ArchiveOnBuild
 
 If an Xcode archive should be created at the end of the build.
