@@ -124,7 +124,7 @@ Applicable only to macOS and Mac Catalyst apps.
 
 .NET: the same.
 
-### ProductDefinition | The path to the product definition file to use when packaging
+### ProductDefinition
 
 Applicable only to macOS and Mac Catalyst apps.
 
