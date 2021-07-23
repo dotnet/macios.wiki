@@ -30,15 +30,15 @@ Applicable to macOS projects.
 
 Selects which HttpClientHandler will be the default.
 
-MtouchHttpClientHandler: applicable to iOS, tvOS and watchOS projects.
-HttpClientHandler: applicable to macOS projects.
+* MtouchHttpClientHandler: applicable to iOS, tvOS and watchOS projects.
+* HttpClientHandler: applicable to macOS projects.
 
 Different platforms have different valid values:
 
-iOS: "HttpClientHandler", "NSUrlSessionHandler" or "CFNetworkHandler"
-tvOS: "HttpClientHandler" or "NSUrlSessionHandler"
-watchOS: only "NSUrlSessionHandler"
-macOS: "HttpClientHandler" or "NSUrlSessionHandler"
+* iOS: "HttpClientHandler", "NSUrlSessionHandler" or "CFNetworkHandler"
+* tvOS: "HttpClientHandler" or "NSUrlSessionHandler"
+* watchOS: only "NSUrlSessionHandler"
+* macOS: "HttpClientHandler" or "NSUrlSessionHandler"
 
 .NET: N/A, use `UseNativeHttpHandler` to select which HttpClientHandler implementation to use.
 
@@ -124,7 +124,7 @@ Applicable only to macOS and Mac Catalyst apps.
 
 .NET: the same.
 
-### ProductDefinition | The path to the product definition file to use when packaging | - | Copy as-is |
+### ProductDefinition | The path to the product definition file to use when packaging
 
 Applicable only to macOS and Mac Catalyst apps.
 
