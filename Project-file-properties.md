@@ -42,6 +42,14 @@ Different platforms have different valid values:
 
 .NET: N/A, use `UseNativeHttpHandler` to select which HttpClientHandler implementation to use.
 
+### ArchiveOnBuild
+
+If an Xcode archive should be created at the end of the build.
+
+Applicable to all platforms.
+
+.NET: the same.
+
 ### EnableCodeSigning
 
 If code signing is enabled.
