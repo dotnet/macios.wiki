@@ -1,5 +1,7 @@
 # Properties and item groups in project files
 
+See also: [Project-file-properties-dotnet-migration](https://github.com/xamarin/xamarin-macios/wiki/Project-file-properties-dotnet-migration)
+
 ## Properties
 
 ### MtouchExtraArgs
@@ -51,7 +53,9 @@ Enables the concurrent mode for the SGen garbage collector.
 
 Applicable to all platforms.
 
-.NET: the same.
+Only applicable when using MonoVM (not when using CoreCLR).
+
+.NET: the same
 
 ### ArchiveOnBuild
 
