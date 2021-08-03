@@ -153,12 +153,19 @@ Applicable only to macOS and Mac Catalyst apps.
 
 .NET: the same.
 
-
 ## Item Groups
 
 ### LinkDescription
 
 Additional xml files to the managed linker.
+
+Applicable to all platforms.
+
+.NET: the same
+
+### PartialAppManifest
+
+Additional partial app manifests that will be merged with the main app manifest (Info.plist).
 
 Applicable to all platforms.
 
