@@ -100,7 +100,7 @@
 | ~~PrintCore~~ | - | - | - | [~~b1~~](PrintCore-macOS-xcode13.0-beta1) *nothing* <br>  |
 | ~~Quartz~~ | - | - | - | [~~b1~~](Quartz-macOS-xcode13.0-beta1) *nothing* <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode13.0-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode13.0-beta1) **???** <br>  |
-| **QuickLook** | [b1](QuickLook-iOS-xcode13.0-beta1) **Rachel** <br>  [b2](QuickLook-iOS-xcode13.0-beta2) **Rachel** <br>  [b3](QuickLook-iOS-xcode13.0-beta3) **Rachel** <br>  [b4](QuickLook-iOS-xcode13.0-beta4) **Rachel** <br>  | - | - | [b1](QuickLook-macOS-xcode13.0-beta1) **Rachel** <br>  |
+| QuickLook | [~~b1~~](QuickLook-iOS-xcode13.0-beta1) [PR12337](https://github.com/xamarin/xamarin-macios/pull/12337) <br>  [~~b2~~](QuickLook-iOS-xcode13.0-beta2) [PR12337](https://github.com/xamarin/xamarin-macios/pull/12337) <br>  [~~b3~~](QuickLook-iOS-xcode13.0-beta3) [PR12337](https://github.com/xamarin/xamarin-macios/pull/12337) <br>  [~~b4~~](QuickLook-iOS-xcode13.0-beta4) [PR12337](https://github.com/xamarin/xamarin-macios/pull/12337) <br>  | - | - | [~~b1~~](QuickLook-macOS-xcode13.0-beta1) [PR12337](https://github.com/xamarin/xamarin-macios/pull/12337) <br>  |
 | **QuickLookThumbnailing** | [b1](QuickLookThumbnailing-iOS-xcode13.0-beta1) **Rachel** <br>  | - | - | [b1](QuickLookThumbnailing-macOS-xcode13.0-beta1) **Rachel** <br>  |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode13.0-beta1) **Rachel** <br>  [~~b3~~](QuickLookUI-macOS-xcode13.0-beta3) *nothing* <br>  |
 | **RealityKit** | [b1](RealityKit-iOS-xcode13.0-beta1) **mandel** <br>  | - | - | [b1](RealityKit-macOS-xcode13.0-beta1) **mandel** <br>  |
