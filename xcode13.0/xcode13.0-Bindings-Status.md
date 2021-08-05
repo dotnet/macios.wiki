@@ -86,7 +86,7 @@
 | **MPSImage** | [b1](MPSImage-iOS-xcode13.0-beta1) **???** <br>  | [b1](MPSImage-tvOS-xcode13.0-beta1) **???** <br>  | - | - |
 | **MPSNeuralNetwork** | [b1](MPSNeuralNetwork-iOS-xcode13.0-beta1) **???** <br>  | [b1](MPSNeuralNetwork-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](MPSNeuralNetwork-macOS-xcode13.0-beta1) **???** <br>  |
 | **MPSRayIntersector** | [b1](MPSRayIntersector-iOS-xcode13.0-beta1) **???** <br>  | [b1](MPSRayIntersector-tvOS-xcode13.0-beta1) **???** <br>  | - | [b1](MPSRayIntersector-macOS-xcode13.0-beta1) **???** <br>  |
-| **NearbyInteraction** | [b1](NearbyInteraction-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](NearbyInteraction-watchOS-xcode13.0-beta1) **???** <br>  | [b1](NearbyInteraction-macOS-xcode13.0-beta1) **???** <br>  |
+| **NearbyInteraction** | [b1](NearbyInteraction-iOS-xcode13.0-beta1) **mandel** <br>  | - | [b1](NearbyInteraction-watchOS-xcode13.0-beta1) **mandel** <br>  | [b1](NearbyInteraction-macOS-xcode13.0-beta1) **mandel** <br>  |
 | **Network** | [b1](Network-iOS-xcode13.0-beta1) **???** <br>  | [b1](Network-tvOS-xcode13.0-beta1) **???** <br>  | [b1](Network-watchOS-xcode13.0-beta1) **???** <br>  | [b1](Network-macOS-xcode13.0-beta1) **???** <br>  |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode13.0-beta1) **???** <br>  | - | [b1](NetworkExtension-watchOS-xcode13.0-beta1) **???** <br>  | [b1](NetworkExtension-macOS-xcode13.0-beta1) **???** <br>  |
 | **OpenGL** | - | - | - | [b1](OpenGL-macOS-xcode13.0-beta1) **???** <br>  |
