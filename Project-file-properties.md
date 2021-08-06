@@ -153,7 +153,42 @@ Applicable only to macOS and Mac Catalyst apps.
 
 .NET: the same.
 
+### MtouchInterpreter
+
+Enables the interpreter, and optionally takes a comma-separated list of
+assemblies to interpret (if prefixed with a minus sign, the assembly will be
+AOT-compiled instead). 'all' can be used to specify all assemblies. This
+argument can be specified multiple times.
+
+Example:
+
+* `all`: interpret all the assemblies.
+* `System`: AOT-compile all assemblies, except System.dll, which will be interpreted.
+* `all,-System.Core`: interpret all assemblies, except System.Core.dll, which will be AOT-compiled.
+
+Applicable to iOS, tvOS, watchOS and Mac Catalyst apps.
+
+.NET: the same.
+
+### UseInterpreter
+
+Enables the interpreter (for all assemblies).
+
+This is equivalent to setting `MtouchInterpreter=all`.
+
+Applicable to iOS, tvOS, watchOS and Mac Catalyst apps.
+
+.NET: the same.
+
 ## Item Groups
+
+### BundleResource
+
+Files to be copied to the app bundle.
+
+Applicable to all platforms.
+
+.NET: the same
 
 ### LinkDescription
 
@@ -165,7 +200,14 @@ Applicable to all platforms.
 
 ### PartialAppManifest
 
-Additional partial app manifests that will be merged with the main app manifest (Info.plist).
+Additional partial app manifests that will be merged with the main app
+manifest (Info.plist).
+
+Any values in the partial app manifests will override values in the main app
+manifest.
+
+If the same value is specified in multiple partial app manifests, it's
+undetermined which one will be the one used.
 
 Applicable to all platforms.
 
