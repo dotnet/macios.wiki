@@ -81,6 +81,14 @@ Applicable only to macOS and Mac Catalyst projects.
 
 .NET: the same
 
+### BuildIpa
+
+If a package (.ipa) should be created for the app bundle at the end of the build.
+
+Applicable only to iOS and tvOS projects.
+
+.NET: the same
+
 ### CreatePackage
 
 If a package (.pkg) should be created for the app bundle at the end of the build.
@@ -148,6 +156,42 @@ Applicable only to macOS and Mac Catalyst apps.
 .NET: the same.
 
 ### ProductDefinition
+
+Applicable only to macOS and Mac Catalyst apps.
+
+.NET: the same.
+
+### IpaPackagePath
+
+Specifies the path to the resulting .ipa file when creating an IPA package (see [BuildIpa](#BuildIpa)).
+
+Applicable only to iOS and tvOS projects.
+
+.NET: the same
+
+### IpaPackageName
+
+Specifies the name of the resulting .ipa file (without the path) when creating
+an IPA package (see [BuildIpa](#BuildIpa)). [IpaPackagePath](#IpaPackagePath)
+will override this value.
+
+Applicable only to iOS and tvOS projects.
+
+.NET: the same
+
+### IpaPackageDir
+
+Specifies the directory of the resulting .ipa file  when creating an IPA
+package (see [BuildIpa](#BuildIpa)). [IpaPackagePath](#IpaPackagePath) will
+override this value.
+
+Applicable only to iOS and tvOS projects.
+
+.NET: the same
+
+### PkgPackagePath
+
+Specifies the path to the resulting .pkg file when creating a package (see [CreatePackage](#CreatePackage)).
 
 Applicable only to macOS and Mac Catalyst apps.
 
