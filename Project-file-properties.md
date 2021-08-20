@@ -234,6 +234,35 @@ Applicable to all platforms.
 
 .NET: the same
 
+### Content
+
+Resources (files) to be copied to the app bundle.
+
+They will be placed in the the following directory inside the app bundle:
+
+* /Resources: iOS, tvOS, watchOS
+* /Contents/Resources: macOS, Mac Catalyst
+
+It's possible to set the `Link` metadata to a path relative to the target
+directory to change the location in the app bundle.
+
+Example:
+
+```xml
+<ItemGroup>
+	<Content Include="Readme.txt" Link="Documentation/Readme.txt" />
+</ItemGroup>
+```
+
+would place the file in the following location:
+
+* /Resources/Documentation/Readme.txt: iOS, tvOS, watchOS
+* /Contents/Resources/Documentation/Readme.txt: macOS, Mac Catalyst
+
+Applicable to all platforms.
+
+.NET: the same
+
 ### LinkDescription
 
 Additional xml files to the managed linker.
