@@ -4,8 +4,8 @@ If you want to understand how Xamarin.iOS or Xamarin.Mac works, or want to debug
 
 ## Get the Source
 
-> **Note:** Building on Windows is not supported. 
-> **Note:** Due to special permissions required in macOS, we don't recommend using ~/Documents (or any subdirectory thereof) for source code.
+* **Note:** Building on Windows is not supported. 
+* **Note:** Due to special permissions required in macOS, we don't recommend using ~/Documents (or any subdirectory thereof) for source code.
 
 Clone the repository and its submodules:
 
