@@ -214,6 +214,46 @@ Applicable to iOS, tvOS, watchOS and Mac Catalyst apps.
 
 .NET: the same.
 
+### SupportedOSPlatformVersion
+
+Specifies the minimum OS version the app can run on.
+
+Applicable to iOS, tvOS, watchOS and Mac Catalyst apps.
+
+This is only applicable to .NET projects.
+
+### iOSMinimumVersion
+
+Specifies the minimum iOS version the app can run on.
+
+Applicable to iOS; setting this value will set [SupportedOSPlatformVersion](#SupportedOSPlatformVersion) for iOS projects (only).
+
+This is only applicable to .NET projects.
+
+### tvOSMinimumVersion
+
+Specifies the minimum tvOS version the app can run on.
+
+Applicable to tvOS; setting this value will set [SupportedOSPlatformVersion](#SupportedOSPlatformVersion) for tvOS projects (only).
+
+This is only applicable to .NET projects.
+
+### macOSMinimumVersion
+
+Specifies the minimum macOS version the app can run on.
+
+Applicable to macOS; setting this value will set [SupportedOSPlatformVersion](#SupportedOSPlatformVersion) for macOS projects (only).
+
+This is only applicable to .NET projects.
+
+### MacCatalystMinimumVersion
+
+Specifies the minimum Mac Catalyst (macOS) version the app can run on.
+
+Applicable to Mac Catalyst; setting this value will set [SupportedOSPlatformVersion](#SupportedOSPlatformVersion) for Mac Catalyst projects (only).
+
+This is only applicable to .NET projects.
+
 ### UseInterpreter
 
 Enables the interpreter (for all assemblies).
