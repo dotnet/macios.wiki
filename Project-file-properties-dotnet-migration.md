@@ -73,3 +73,19 @@ Convert to the `UseNativeHttpHandler` property.
 | HttpClientHandler |  false |
 | NSUrlSessionHandler | [don't set] |
 | CFNetworkHandler | [don't set] |
+
+## Info.plist
+
+Some values have moved from the Info.plist to the project file.
+
+### MinimumOSVersion
+
+Equivalent project file property: `iOSMinimumVersion` or `tvOSMinimumVersion`.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/12336.
+
+### LSMinimumSystemVersion
+
+Equivalent project file property: `macOSMinimumVersion`.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/12336.

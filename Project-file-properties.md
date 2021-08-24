@@ -197,6 +197,18 @@ Applicable only to macOS and Mac Catalyst apps.
 
 .NET: the same.
 
+### MtouchFloat32
+
+Determines whether 32-bit float operations should be done using 64-bit floating point math.
+
+Disabling this option can have a hefty performance cost, especially on mobile platforms, where double precision math is considerably slower than single precision math.
+
+Note that .NET uses double precision internally, even for float, so enabling this option affects precision and, possibly, compatibility.
+
+Applicable to all platforms (when doing AOT compilation).
+
+.NET: the same.
+
 ### MtouchInterpreter
 
 Enables the interpreter, and optionally takes a comma-separated list of
@@ -248,7 +260,7 @@ This is only applicable to .NET projects.
 
 ### MacCatalystMinimumVersion
 
-Specifies the minimum Mac Catalyst (macOS) version the app can run on.
+Specifies the minimum Mac Catalyst (iOS) version the app can run on.
 
 Applicable to Mac Catalyst; setting this value will set [SupportedOSPlatformVersion](#SupportedOSPlatformVersion) for Mac Catalyst projects (only).
 
