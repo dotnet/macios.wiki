@@ -80,12 +80,12 @@ Some values have moved from the Info.plist to the project file.
 
 ### MinimumOSVersion
 
-Equivalent project file property: `iOSMinimumVersion` or `tvOSMinimumVersion`.
+Equivalent project file property: `SupportedOSPlatformVersion`.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/12336.
+Ref: [#12336](https://github.com/xamarin/xamarin-macios/issues/12336).
 
 ### LSMinimumSystemVersion
 
-Equivalent project file property: `macOSMinimumVersion`.
+Equivalent project file property: `SupportedOSPlatformVersion`.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/12336.
+Ref: [#12336](https://github.com/xamarin/xamarin-macios/issues/12336).
