@@ -4,6 +4,8 @@ See also: [Project-file-properties-dotnet-migration](https://github.com/xamarin/
 
 ## Build Properties
 
+Android's build properties are documented [here](https://docs.microsoft.com/en-us/xamarin/android/deploy-test/building-apps/build-properties).
+
 ### AOTMode
 
 The AOT mode when AOT-compiling for macOS (this maps to the `--aot=VALUE` command-line option for mmp).
@@ -894,9 +896,9 @@ Applicable to iOS, tvOS, watchOS and Mac Catalyst apps.
 
 .NET: the same.
 
-----------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 ## Build Items
+
+Android's build items are documented [here](https://docs.microsoft.com/en-us/xamarin/android/deploy-test/building-apps/build-items).
 
 ### AdditionalAppExtensions
 
