@@ -3,27 +3,27 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **AppKit** | - | - | - | [rc](AppKit-macOS-xcode13.1-rc) **???** <br>  |
-| ~~AudioToolbox~~ | - | - | - | [~~rc~~](AudioToolbox-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~AVFoundation~~ | [~~rc~~](AVFoundation-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-macOS-xcode13.1-rc) *nothing* <br>  |
+| **AudioToolbox** | - | - | - | [rc](AudioToolbox-macOS-xcode13.1-rc) **???** <br>  |
+| **AVFoundation** | [rc](AVFoundation-iOS-xcode13.1-rc) **???** <br>  | [rc](AVFoundation-tvOS-xcode13.1-rc) **???** <br>  | [rc](AVFoundation-watchOS-xcode13.1-rc) **???** <br>  | [rc](AVFoundation-macOS-xcode13.1-rc) **???** <br>  |
 | **CoreLocation** | - | - | - | [rc](CoreLocation-macOS-xcode13.1-rc) **???** <br>  |
-| ~~CoreMedia~~ | [~~rc~~](CoreMedia-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~CoreMIDI~~ | - | - | - | [~~rc~~](CoreMIDI-macOS-xcode13.1-rc) *nothing* <br>  |
+| **CoreMedia** | [rc](CoreMedia-iOS-xcode13.1-rc) **???** <br>  | [rc](CoreMedia-tvOS-xcode13.1-rc) **???** <br>  | [rc](CoreMedia-watchOS-xcode13.1-rc) **???** <br>  | [rc](CoreMedia-macOS-xcode13.1-rc) **???** <br>  |
+| **CoreMIDI** | - | - | - | [rc](CoreMIDI-macOS-xcode13.1-rc) **???** <br>  |
 | **CoreML** | - | - | - | [rc](CoreML-macOS-xcode13.1-rc) **???** <br>  |
-| ~~CoreVideo~~ | [~~rc~~](CoreVideo-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreVideo-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreVideo-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreVideo-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~FileProvider~~ | - | - | - | [~~rc~~](FileProvider-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~Foundation~~ | [~~rc~~](Foundation-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Foundation-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Foundation-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Foundation-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~GameController~~ | [~~rc~~](GameController-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](GameController-tvOS-xcode13.1-rc) *nothing* <br>  | - | [~~rc~~](GameController-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~ImageIO~~ | [~~rc~~](ImageIO-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~Intents~~ | [~~rc~~](Intents-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Intents-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Intents-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Intents-macOS-xcode13.1-rc) *nothing* <br>  |
+| **CoreVideo** | [rc](CoreVideo-iOS-xcode13.1-rc) **???** <br>  | [rc](CoreVideo-tvOS-xcode13.1-rc) **???** <br>  | [rc](CoreVideo-watchOS-xcode13.1-rc) **???** <br>  | [rc](CoreVideo-macOS-xcode13.1-rc) **???** <br>  |
+| **FileProvider** | - | - | - | [rc](FileProvider-macOS-xcode13.1-rc) **???** <br>  |
+| **Foundation** | [rc](Foundation-iOS-xcode13.1-rc) **???** <br>  | [rc](Foundation-tvOS-xcode13.1-rc) **???** <br>  | [rc](Foundation-watchOS-xcode13.1-rc) **???** <br>  | [rc](Foundation-macOS-xcode13.1-rc) **???** <br>  |
+| **GameController** | [rc](GameController-iOS-xcode13.1-rc) **???** <br>  | [rc](GameController-tvOS-xcode13.1-rc) **???** <br>  | - | [rc](GameController-macOS-xcode13.1-rc) **???** <br>  |
+| **ImageIO** | [rc](ImageIO-iOS-xcode13.1-rc) **???** <br>  | [rc](ImageIO-tvOS-xcode13.1-rc) **???** <br>  | [rc](ImageIO-watchOS-xcode13.1-rc) **???** <br>  | [rc](ImageIO-macOS-xcode13.1-rc) **???** <br>  |
+| **Intents** | [rc](Intents-iOS-xcode13.1-rc) **???** <br>  | [rc](Intents-tvOS-xcode13.1-rc) **???** <br>  | [rc](Intents-watchOS-xcode13.1-rc) **???** <br>  | [rc](Intents-macOS-xcode13.1-rc) **???** <br>  |
 | **MailKit** | - | - | - | [rc](MailKit-macOS-xcode13.1-rc) **???** <br>  |
-| ~~Metal~~ | [~~rc~~](Metal-iOS-xcode13.1-rc) *nothing* <br>  | - | - | - |
+| **Metal** | [rc](Metal-iOS-xcode13.1-rc) **???** <br>  | - | - | - |
 | **MetalPerformanceShadersGraph** | - | - | - | [rc](MetalPerformanceShadersGraph-macOS-xcode13.1-rc) **???** <br>  |
 | **MPSCore** | - | - | - | [rc](MPSCore-macOS-xcode13.1-rc) **???** <br>  |
-| ~~NetworkExtension~~ | [~~rc~~](NetworkExtension-iOS-xcode13.1-rc) *nothing* <br>  | - | [~~rc~~](NetworkExtension-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](NetworkExtension-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~OpenScripting~~ | - | - | - | [~~rc~~](OpenScripting-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~PassKit~~ | - | - | [~~rc~~](PassKit-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](PassKit-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~QuartzCore~~ | [~~rc~~](QuartzCore-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](QuartzCore-tvOS-xcode13.1-rc) *nothing* <br>  | - | [~~rc~~](QuartzCore-macOS-xcode13.1-rc) *nothing* <br>  |
-| ~~UIKit~~ | [~~rc~~](UIKit-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](UIKit-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](UIKit-watchOS-xcode13.1-rc) *nothing* <br>  | - |
+| **NetworkExtension** | [rc](NetworkExtension-iOS-xcode13.1-rc) **???** <br>  | - | [rc](NetworkExtension-watchOS-xcode13.1-rc) **???** <br>  | [rc](NetworkExtension-macOS-xcode13.1-rc) **???** <br>  |
+| **OpenScripting** | - | - | - | [rc](OpenScripting-macOS-xcode13.1-rc) **???** <br>  |
+| **PassKit** | - | - | [rc](PassKit-watchOS-xcode13.1-rc) **???** <br>  | [rc](PassKit-macOS-xcode13.1-rc) **???** <br>  |
+| **QuartzCore** | [rc](QuartzCore-iOS-xcode13.1-rc) **???** <br>  | [rc](QuartzCore-tvOS-xcode13.1-rc) **???** <br>  | - | [rc](QuartzCore-macOS-xcode13.1-rc) **???** <br>  |
+| **UIKit** | [rc](UIKit-iOS-xcode13.1-rc) **???** <br>  | [rc](UIKit-tvOS-xcode13.1-rc) **???** <br>  | [rc](UIKit-watchOS-xcode13.1-rc) **???** <br>  | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
