@@ -7,10 +7,10 @@
 | ~~AVFoundation~~ | [~~rc~~](AVFoundation-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-macOS-xcode13.1-rc) *nothing* <br>  |
 | **CoreLocation** | - | - | - | [rc](CoreLocation-macOS-xcode13.1-rc) **???** <br>  |
 | ~~CoreMedia~~ | [~~rc~~](CoreMedia-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-macOS-xcode13.1-rc) *nothing* <br>  |
-| **CoreMIDI** | - | - | - | [rc](CoreMIDI-macOS-xcode13.1-rc) **???** <br>  |
+| ~~CoreMIDI~~ | - | - | - | [~~rc~~](CoreMIDI-macOS-xcode13.1-rc) *nothing* <br>  |
 | **CoreML** | - | - | - | [rc](CoreML-macOS-xcode13.1-rc) **???** <br>  |
 | ~~CoreVideo~~ | [~~rc~~](CoreVideo-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreVideo-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreVideo-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreVideo-macOS-xcode13.1-rc) *nothing* <br>  |
-| **FileProvider** | - | - | - | [rc](FileProvider-macOS-xcode13.1-rc) **???** <br>  |
+| ~~FileProvider~~ | - | - | - | [~~rc~~](FileProvider-macOS-xcode13.1-rc) *nothing* <br>  |
 | ~~Foundation~~ | [~~rc~~](Foundation-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Foundation-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Foundation-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](Foundation-macOS-xcode13.1-rc) *nothing* <br>  |
 | ~~GameController~~ | [~~rc~~](GameController-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](GameController-tvOS-xcode13.1-rc) *nothing* <br>  | - | [~~rc~~](GameController-macOS-xcode13.1-rc) *nothing* <br>  |
 | ~~ImageIO~~ | [~~rc~~](ImageIO-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-macOS-xcode13.1-rc) *nothing* <br>  |
