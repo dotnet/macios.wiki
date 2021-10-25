@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **AppKit** | - | - | - | [rc](AppKit-macOS-xcode13.1-rc) **???** <br>  |
-| **AudioToolbox** | - | - | - | [rc](AudioToolbox-macOS-xcode13.1-rc) **???** <br>  |
+| ~~AudioToolbox~~ | - | - | - | [~~rc~~](AudioToolbox-macOS-xcode13.1-rc) *nothing* <br>  |
 | ~~AVFoundation~~ | [~~rc~~](AVFoundation-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](AVFoundation-macOS-xcode13.1-rc) *nothing* <br>  |
 | **CoreLocation** | - | - | - | [rc](CoreLocation-macOS-xcode13.1-rc) **???** <br>  |
 | ~~CoreMedia~~ | [~~rc~~](CoreMedia-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](CoreMedia-macOS-xcode13.1-rc) *nothing* <br>  |
