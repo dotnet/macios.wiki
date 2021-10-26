@@ -23,7 +23,7 @@
 | **OpenScripting** | - | - | - | [rc](OpenScripting-macOS-xcode13.1-rc) **???** <br>  |
 | PassKit | - | - | [~~rc~~](PassKit-watchOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](PassKit-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
 | **QuartzCore** | [rc](QuartzCore-iOS-xcode13.1-rc) **???** <br>  | [rc](QuartzCore-tvOS-xcode13.1-rc) **???** <br>  | - | [rc](QuartzCore-macOS-xcode13.1-rc) **???** <br>  |
-| **UIKit** | [rc](UIKit-iOS-xcode13.1-rc) **???** <br>  | [rc](UIKit-tvOS-xcode13.1-rc) **???** <br>  | [rc](UIKit-watchOS-xcode13.1-rc) **???** <br>  | - |
+| ~~UIKit~~ | [~~rc~~](UIKit-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](UIKit-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](UIKit-watchOS-xcode13.1-rc) *nothing* <br>  | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
