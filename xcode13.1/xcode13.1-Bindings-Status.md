@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | AppKit | - | - | - | [~~rc~~](AppKit-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
-| **AudioToolbox** | - | - | - | [rc](AudioToolbox-macOS-xcode13.1-rc) **???** <br>  |
+| ~~AudioToolbox~~ | - | - | - | [~~rc~~](AudioToolbox-macOS-xcode13.1-rc) *nothing* <br>  |
 | AVFoundation | [~~rc~~](AVFoundation-iOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](AVFoundation-tvOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](AVFoundation-watchOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](AVFoundation-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
 | CoreLocation | - | - | - | [~~rc~~](CoreLocation-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
 | CoreMedia | [~~rc~~](CoreMedia-iOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](CoreMedia-tvOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](CoreMedia-watchOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](CoreMedia-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
