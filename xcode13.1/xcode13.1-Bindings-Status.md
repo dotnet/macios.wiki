@@ -13,7 +13,7 @@
 | FileProvider | - | - | - | [~~rc~~](FileProvider-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
 | **Foundation** | [rc](Foundation-iOS-xcode13.1-rc) **???** <br>  | [rc](Foundation-tvOS-xcode13.1-rc) **???** <br>  | [rc](Foundation-watchOS-xcode13.1-rc) **???** <br>  | [rc](Foundation-macOS-xcode13.1-rc) **???** <br>  |
 | GameController | [~~rc~~](GameController-iOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](GameController-tvOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | - | [~~rc~~](GameController-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
-| **ImageIO** | [rc](ImageIO-iOS-xcode13.1-rc) **???** <br>  | [rc](ImageIO-tvOS-xcode13.1-rc) **???** <br>  | [rc](ImageIO-watchOS-xcode13.1-rc) **???** <br>  | [rc](ImageIO-macOS-xcode13.1-rc) **???** <br>  |
+| ~~ImageIO~~ | [~~rc~~](ImageIO-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-watchOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](ImageIO-macOS-xcode13.1-rc) *nothing* <br>  |
 | **Intents** | [rc](Intents-iOS-xcode13.1-rc) **???** <br>  | [rc](Intents-tvOS-xcode13.1-rc) **???** <br>  | [rc](Intents-watchOS-xcode13.1-rc) **???** <br>  | [rc](Intents-macOS-xcode13.1-rc) **???** <br>  |
 | MailKit | - | - | - | [~~rc~~](MailKit-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
 | Metal | [~~rc~~](Metal-iOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | - | - | - |
