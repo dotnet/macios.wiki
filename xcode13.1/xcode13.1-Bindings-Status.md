@@ -22,7 +22,7 @@
 | **NetworkExtension** | [rc](NetworkExtension-iOS-xcode13.1-rc) **???** <br>  | - | [rc](NetworkExtension-watchOS-xcode13.1-rc) **???** <br>  | [rc](NetworkExtension-macOS-xcode13.1-rc) **???** <br>  |
 | ~~OpenScripting~~ | - | - | - | [~~rc~~](OpenScripting-macOS-xcode13.1-rc) *nothing* <br>  |
 | PassKit | - | - | [~~rc~~](PassKit-watchOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  | [~~rc~~](PassKit-macOS-xcode13.1-rc) [PR13113](https://github.com/xamarin/xamarin-macios/pull/13113) <br>  |
-| **QuartzCore** | [rc](QuartzCore-iOS-xcode13.1-rc) **???** <br>  | [rc](QuartzCore-tvOS-xcode13.1-rc) **???** <br>  | - | [rc](QuartzCore-macOS-xcode13.1-rc) **???** <br>  |
+| QuartzCore | [~~rc~~](QuartzCore-iOS-xcode13.1-rc) [PR13227](https://github.com/xamarin/xamarin-macios/pull/13227) <br>  | [~~rc~~](QuartzCore-tvOS-xcode13.1-rc) [PR13227](https://github.com/xamarin/xamarin-macios/pull/13227) <br>  | - | [~~rc~~](QuartzCore-macOS-xcode13.1-rc) [PR13227](https://github.com/xamarin/xamarin-macios/pull/13227) <br>  |
 | ~~UIKit~~ | [~~rc~~](UIKit-iOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](UIKit-tvOS-xcode13.1-rc) *nothing* <br>  | [~~rc~~](UIKit-watchOS-xcode13.1-rc) *nothing* <br>  | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
