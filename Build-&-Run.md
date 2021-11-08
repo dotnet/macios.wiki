@@ -49,17 +49,18 @@ You can download from the [Visual Studio for Mac homepage](https://www.visualstu
 
 There is a configure script that can optionally be used to configure the build. By default, everything required for both Xamarin.iOS and Xamarin.Mac will be built. If you prefer to use the defaults, skip this section and go right to Build & Install.
 
-`--disable-mac`: Disable Mac-related parts.
-`--disable-ios`: Disable iOS-related parts.
+* `--disable-mac`: Disable Mac-related parts.
+* `--disable-ios`: Disable iOS-related parts.
+
 In both cases, the resulting build will contain both iOS and Mac bits because:
 
 - Parts of the iOS build depends on Mac parts (in particular mtouch uses Xamarin.Mac).
 - The class libraries build cannot be disabled because a very common error is to end up with code that only works/builds in either iOS or Mac.
 
-`--enable-ccache`: Enables cached builds with ccache (default if ccache is found in the path).
-`--disable-ccache`: Disables cached builds with ccache, even if it is present.
-`--disable-strip`: If executables should be stripped or not. This makes it easier to debug native executables using lldb.
-`--help`: Show the help.
+* `--enable-ccache`: Enables cached builds with ccache (default if ccache is found in the path).
+* `--disable-ccache`: Disables cached builds with ccache, even if it is present.
+* `--disable-strip`: If executables should be stripped or not. This makes it easier to debug native executables using lldb.
+* `--help`: Show the help.
 
 ## Build & Install
 
@@ -108,7 +109,7 @@ Don't use `make world` again to rebuild, because it resets dependencies and caus
 
     This will save downloaded files to `~/Library/Caches/xamarin-macios`, and use those copies instead of downloading them the next time they're needed. There is no automatic cache management, so you'll have to clean this directory out once in a while to avoid running out of disk space.
 
-    The best way to ensure that files are always cached is to set the `MACIOS_CACHE_DOWNLOADS` variable in `~/.zshrc` (if using zsh) or `~/.bashrc` (if using bash):
+    The best way to ensure that files are always cached is to set the `MACIOS_CACHE_DOWNLOADS` variable in `~/.zshrc` (if using zsh) or `~/.bashrc` (if using bash).
 
 ## Running Tests
 
