@@ -2,8 +2,9 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **AudioToolbox** | [b1](AudioToolbox-iOS-xcode13.2-b1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode13.2-b1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode13.2-b1) **???** <br>  |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode13.2-b1) **???** <br>  | [b1](AVFoundation-tvOS-xcode13.2-b1) **???** <br>  | [b1](AVFoundation-watchOS-xcode13.2-b1) **???** <br>  | [b1](AVFoundation-macOS-xcode13.2-b1) **???** <br>  |
+| **Accessibility** | [b2](Accessibility-iOS-xcode13.2-b2) **???** <br>  | [b2](Accessibility-tvOS-xcode13.2-b2) **???** <br>  | [b2](Accessibility-watchOS-xcode13.2-b2) **???** <br>  | [b2](Accessibility-macOS-xcode13.2-b2) **???** <br>  |
+| ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode13.2-b1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode13.2-b1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode13.2-b1) *nothing* <br>  |
+| **AVFoundation** | [b1](AVFoundation-iOS-xcode13.2-b1) **Alex** <br>  [b2](AVFoundation-iOS-xcode13.2-b2) **???** <br>  | [b1](AVFoundation-tvOS-xcode13.2-b1) **Alex** <br>  [b2](AVFoundation-tvOS-xcode13.2-b2) **???** <br>  | [b1](AVFoundation-watchOS-xcode13.2-b1) **Alex** <br>  [b2](AVFoundation-watchOS-xcode13.2-b2) **???** <br>  | [b1](AVFoundation-macOS-xcode13.2-b1) **Alex** <br>  [b2](AVFoundation-macOS-xcode13.2-b2) **???** <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode13.2-b1) **???** <br>  | - | - | [b1](CallKit-macOS-xcode13.2-b1) **???** <br>  |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode13.2-b1) **???** <br>  | [b1](CFNetwork-tvOS-xcode13.2-b1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode13.2-b1) **???** <br>  |
 | **CHIP** | [b1](CHIP-iOS-xcode13.2-b1) **???** <br>  | [b1](CHIP-tvOS-xcode13.2-b1) **???** <br>  | [b1](CHIP-watchOS-xcode13.2-b1) **???** <br>  | [b1](CHIP-macOS-xcode13.2-b1) **???** <br>  |
@@ -18,13 +19,15 @@
 | **Foundation** | [b1](Foundation-iOS-xcode13.2-b1) **???** <br>  | [b1](Foundation-tvOS-xcode13.2-b1) **???** <br>  | [b1](Foundation-watchOS-xcode13.2-b1) **???** <br>  | [b1](Foundation-macOS-xcode13.2-b1) **???** <br>  |
 | **HomeKit** | [b1](HomeKit-iOS-xcode13.2-b1) **???** <br>  | [b1](HomeKit-tvOS-xcode13.2-b1) **???** <br>  | [b1](HomeKit-watchOS-xcode13.2-b1) **???** <br>  | - |
 | **iAd** | [b1](iAd-iOS-xcode13.2-b1) **???** <br>  | - | - | - |
-| **Intents** | [b1](Intents-iOS-xcode13.2-b1) **???** <br>  | [b1](Intents-tvOS-xcode13.2-b1) **???** <br>  | [b1](Intents-watchOS-xcode13.2-b1) **???** <br>  | [b1](Intents-macOS-xcode13.2-b1) **???** <br>  |
-| **MetalPerformanceShadersGraph** | [b1](MetalPerformanceShadersGraph-iOS-xcode13.2-b1) **???** <br>  | [b1](MetalPerformanceShadersGraph-tvOS-xcode13.2-b1) **???** <br>  | - | [b1](MetalPerformanceShadersGraph-macOS-xcode13.2-b1) **???** <br>  |
+| **Intents** | [b1](Intents-iOS-xcode13.2-b1) **???** <br>  [b2](Intents-iOS-xcode13.2-b2) **???** <br>  | [b1](Intents-tvOS-xcode13.2-b1) **???** <br>  [b2](Intents-tvOS-xcode13.2-b2) **???** <br>  | [b1](Intents-watchOS-xcode13.2-b1) **???** <br>  [b2](Intents-watchOS-xcode13.2-b2) **???** <br>  | [b1](Intents-macOS-xcode13.2-b1) **???** <br>  [b2](Intents-macOS-xcode13.2-b2) **???** <br>  |
+| **MetalPerformanceShadersGraph** | [b1](MetalPerformanceShadersGraph-iOS-xcode13.2-b1) **???** <br>  [b2](MetalPerformanceShadersGraph-iOS-xcode13.2-b2) **???** <br>  | [b1](MetalPerformanceShadersGraph-tvOS-xcode13.2-b1) **???** <br>  [b2](MetalPerformanceShadersGraph-tvOS-xcode13.2-b2) **???** <br>  | - | [b1](MetalPerformanceShadersGraph-macOS-xcode13.2-b1) **???** <br>  [b2](MetalPerformanceShadersGraph-macOS-xcode13.2-b2) **???** <br>  |
+| **MetricKit** | [b2](MetricKit-iOS-xcode13.2-b2) **???** <br>  | [b2](MetricKit-tvOS-xcode13.2-b2) **???** <br>  | - | [b2](MetricKit-macOS-xcode13.2-b2) **???** <br>  |
 | **MPSCore** | [b1](MPSCore-iOS-xcode13.2-b1) **???** <br>  | [b1](MPSCore-tvOS-xcode13.2-b1) **???** <br>  | - | - |
 | **Network** | [b1](Network-iOS-xcode13.2-b1) **???** <br>  | [b1](Network-tvOS-xcode13.2-b1) **???** <br>  | [b1](Network-watchOS-xcode13.2-b1) **???** <br>  | [b1](Network-macOS-xcode13.2-b1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode13.2-b1) **???** <br>  | - | [b1](PassKit-watchOS-xcode13.2-b1) **???** <br>  | [b1](PassKit-macOS-xcode13.2-b1) **???** <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode13.2-b1) **???** <br>  | - | - | - |
 | **Security** | [b1](Security-iOS-xcode13.2-b1) **???** <br>  | [b1](Security-tvOS-xcode13.2-b1) **???** <br>  | [b1](Security-watchOS-xcode13.2-b1) **???** <br>  | [b1](Security-macOS-xcode13.2-b1) **???** <br>  |
+| **ThreadNetwork** | [b2](ThreadNetwork-iOS-xcode13.2-b2) **???** <br>  | - | - | - |
 | **UserNotifications** | [b1](UserNotifications-iOS-xcode13.2-b1) **???** <br>  | [b1](UserNotifications-tvOS-xcode13.2-b1) **???** <br>  | [b1](UserNotifications-watchOS-xcode13.2-b1) **???** <br>  | [b1](UserNotifications-macOS-xcode13.2-b1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode13.2-b1) **???** <br>  | [b1](Vision-tvOS-xcode13.2-b1) **???** <br>  | - | [b1](Vision-macOS-xcode13.2-b1) **???** <br>  |
 | **WebKit** | [b1](WebKit-iOS-xcode13.2-b1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode13.2-b1) **???** <br>  |
