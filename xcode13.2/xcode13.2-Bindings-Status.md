@@ -13,7 +13,7 @@
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode13.2-b1) **Alex** <br>  | [b1](CoreGraphics-tvOS-xcode13.2-b1) **Alex** <br>  | [b1](CoreGraphics-watchOS-xcode13.2-b1) **Alex** <br>  | [b1](CoreGraphics-macOS-xcode13.2-b1) **Alex** <br>  |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode13.2-b1) **Alex** <br>  | [b1](CoreLocation-tvOS-xcode13.2-b1) **Alex** <br>  | [b1](CoreLocation-watchOS-xcode13.2-b1) **Alex** <br>  | - |
 | ~~CoreMIDI~~ | [~~b1~~](CoreMIDI-iOS-xcode13.2-b1) *nothing* <br>  | [~~b1~~](CoreMIDI-tvOS-xcode13.2-b1) *nothing* <br>  | [~~b1~~](CoreMIDI-watchOS-xcode13.2-b1) *nothing* <br>  | - |
-| **CoreML** | [b1](CoreML-iOS-xcode13.2-b1) **Alex** <br>  | [b1](CoreML-tvOS-xcode13.2-b1) **ALex** <br>  | [b1](CoreML-watchOS-xcode13.2-b1) **Alex** <br>  | - |
+| **CoreML** | [b1](CoreML-iOS-xcode13.2-b1) **Alex** <br>  | [b1](CoreML-tvOS-xcode13.2-b1) **Alex** <br>  | [b1](CoreML-watchOS-xcode13.2-b1) **Alex** <br>  | - |
 | ~~ExposureNotification~~ | [~~b1~~](ExposureNotification-iOS-xcode13.2-b1) *nothing* <br>  | [~~b1~~](ExposureNotification-tvOS-xcode13.2-b1) *nothing* <br>  | - | [~~b1~~](ExposureNotification-macOS-xcode13.2-b1) *nothing* <br>  |
 | ~~FileProvider~~ | [~~b1~~](FileProvider-iOS-xcode13.2-b1) *nothing* <br>  | - | - | [~~b1~~](FileProvider-macOS-xcode13.2-b1) *nothing* <br>  |
 | ~~Foundation~~ | [~~b1~~](Foundation-iOS-xcode13.2-b1) *nothing* <br>  | [~~b1~~](Foundation-tvOS-xcode13.2-b1) *nothing* <br>  | [~~b1~~](Foundation-watchOS-xcode13.2-b1) *nothing* <br>  | [~~b1~~](Foundation-macOS-xcode13.2-b1) *nothing* <br>  |
