@@ -1,0 +1,19 @@
+#Intents.framework
+
+``` diff
+diff -ruN /Applications/Xcode_13.2.0-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaUserContext.h /Applications/Xcode_13.2.0-rc.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaUserContext.h
+--- /Applications/Xcode_13.2.0-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaUserContext.h	2021-11-11 23:13:38.000000000 -0500
++++ /Applications/Xcode_13.2.0-rc.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/Intents.framework/Headers/INMediaUserContext.h	2021-11-19 10:25:33.000000000 -0500
+@@ -15,9 +15,7 @@
+     /// The user is not a subscriber, but subscriptions are offered
+     INMediaUserContextSubscriptionStatusNotSubscribed,
+     /// The user is registered with a subscription (free, trial, or paid)
+-    INMediaUserContextSubscriptionStatusSubscribed,
+-    /// The user is registered with a Music Voice subscription
+-    INMediaUserContextSubscriptionStatusVoice API_AVAILABLE(ios(15.2), watchos(8.3), tvos(15.2)) API_UNAVAILABLE(macos)
++    INMediaUserContextSubscriptionStatusSubscribed
+ } API_AVAILABLE(ios(13.0), watchos(6.0), tvos(14.0)) API_UNAVAILABLE(macos) NS_SWIFT_NAME(INMediaUserContext.SubscriptionStatus);
+ 
+ API_AVAILABLE(ios(13.0), watchos(6.0), tvos(14.0)) API_UNAVAILABLE(macos)
+
+```
