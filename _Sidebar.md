@@ -20,6 +20,7 @@ Bindings
 - [xcode13.0 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode13.0-Bindings-Status)
 - [xcode13.1 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode13.1-Bindings-Status)
 - [xcode13.2 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode13.2-Bindings-Status)
+- [xcode13.3 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode13.3-Bindings-Status)
 
 Tips & tricks
 =============
