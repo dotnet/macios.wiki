@@ -96,6 +96,20 @@ Don't use `make world` again to rebuild, because it resets dependencies and caus
 
         $ make all -j8 && make install -j8
 
+During the build you may see a provisioning error:
+```
+Could not find any available provisioning profiles for Xamarin.PreBuilt.iOS on iOS.
+```
+To find the cause of this error, run this following build variant:
+
+        $ V=1 make -j8
+
+In the build output, it will show all the provisioning profiles that it's trying and why it's rejecting them. If the build is rejecting them all, try the following:
+- make a default iOS app in Xcode
+- set the bundle identifier to `com.xamarin.Xamarin-PreBuilt`
+- build and deploy the app
+Now re-make and it should get past this part of the build.
+
 ### Faster builds
 
 * Install ccache to make rebuilding native code faster
