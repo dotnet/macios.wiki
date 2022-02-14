@@ -37,3 +37,4 @@ git grep null-allowed *.ignore | grep ARKit
 * Use `ObjCRuntime.ThrowHelper.Throw``**ArgumentNullException**` instead of directly throwing
   * it’s a size saving optimization - but it also shows we reviewed the code for nullability
   * quick check: `git grep " ArgumentNullException" .` inside framework directory, e.g. `ARKit`. No output means nothing throw an `ArgumentNullException` manually (without the helper)
+* Replace `== null` and `!= null` with the newer `is null` and `is not null` to avoid using any == or != overrides.
