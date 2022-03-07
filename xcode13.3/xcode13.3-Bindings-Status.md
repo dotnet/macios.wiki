@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Accelerate** | [b1](Accelerate-iOS-xcode13.3-beta1) **???** <br>  | [b1](Accelerate-tvOS-xcode13.3-beta1) **???** <br>  | [b1](Accelerate-watchOS-xcode13.3-beta1) **???** <br>  | [b1](Accelerate-macOS-xcode13.3-beta1) **???** <br>  |
+| ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode13.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode13.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode13.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode13.3-beta1) *nothing* <br>  |
 | Accessibility | [~~b3~~](Accessibility-iOS-xcode13.3-beta3) [PR14325](https://github.com/xamarin/xamarin-macios/pull/14325) <br>  | [~~b3~~](Accessibility-tvOS-xcode13.3-beta3) [PR14325](https://github.com/xamarin/xamarin-macios/pull/14325) <br>  | [~~b3~~](Accessibility-watchOS-xcode13.3-beta3) [PR14325](https://github.com/xamarin/xamarin-macios/pull/14325) <br>  | [~~b3~~](Accessibility-macOS-xcode13.3-beta3) [PR14325](https://github.com/xamarin/xamarin-macios/pull/14325) <br>  |
 | **AppKit** | - | - | - | [b3](AppKit-macOS-xcode13.3-beta3) **???** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode13.3-beta1) **???** <br>  | - | - | - |
