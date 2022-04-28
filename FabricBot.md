@@ -10,7 +10,7 @@ There is a very helpful UI tool to manage tasks found [here](https://portal.fabr
 [[https://github.com/xamarin/xamarin-macios/wiki/Images/FabricBot/FabricBotUIOverview.png|alt=FabricBot UI Overview]]
 
 ### UI - Adding a new task
-[[https://github.com/xamarin/xamarin-macios/wiki/Images/FabricBot/FabricBotUIAddTask.png|alt=FabricBot UI Overview]]
+[[https://github.com/xamarin/xamarin-macios/wiki/Images/FabricBot/FabricBotUIAddTask.png|alt=FabricBot UI Add Task]]
 
 ## What is our FabricBot doing right now?
 
