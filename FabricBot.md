@@ -1,6 +1,4 @@
-# FabricBot
-
-## What is FabricBot?
+# What is FabricBot?
 
 FabricBot is an internal tool that allows us to add github automations to our Issues and Pull Requests. More info found [here](https://docs.opensource.microsoft.com/tools/fabricbot/) on their documentation.
 
@@ -12,7 +10,7 @@ There is a very helpful UI tool to manage tasks found [here](https://portal.fabr
 ### UI - Adding a new task
 [[https://github.com/xamarin/xamarin-macios/wiki/Images/FabricBot/FabricBotUIAddTask.png|alt=FabricBot UI Add Task]]
 
-## What is our FabricBot doing right now?
+# What is our FabricBot doing right now?
 
 ### 1. Add comment when 'need-info' is applied to issue 
 
@@ -50,7 +48,7 @@ If an issue has been closed for over 7 days and someone who does not have permis
 If an issue has been closed with no activity for over 30 days, lock the issue.
 
 
-## Things we are possibly looking to add in the future
+# Things we are possibly looking to add in the future
 
 * Automatically add the 'community' label for PR's created by someone outside of our organization.
 * When a 'resolved' label is added to an issue, FabricBot can leave a message and then auto close the PR if there is no response in 48 hours. If the issue author does leave a comment before the 48 hours, FabricBot will remove the 'resolved' label and add the 'need-attention' label.
