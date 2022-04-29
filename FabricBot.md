@@ -52,3 +52,4 @@ If an issue has been closed with no activity for over 30 days, lock the issue.
 
 * Automatically add the 'community' label for PR's created by someone outside of our organization.
 * When a 'resolved' label is added to an issue, FabricBot can leave a message and then auto close the PR if there is no response in 48 hours. If the issue author does leave a comment before the 48 hours, FabricBot will remove the 'resolved' label and add the 'need-attention' label.
+* Automatically add the 'need-attention' label when an issue is created.
