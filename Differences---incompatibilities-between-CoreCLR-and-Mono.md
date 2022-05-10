@@ -1,5 +1,3 @@
-# Differences / incompatibilities between CoreCLR and Mono.
-
 ##  Assembly.GetType works differently for nested types
 
 Mono accepts both `+` and `/` as the character that separates the declaring type and the nested type, while CoreCLR only accepts `/`.
