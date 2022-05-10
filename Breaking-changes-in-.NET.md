@@ -290,3 +290,18 @@ Environment.SpecialFolder.ProgramFiles maps to NSSearchPathDirectory.Application
 ## Reflection-only loads are not supported
 
 Ref: https://github.com/dotnet/runtime/issues/7273
+
+## Incompatible NuGets
+
+The following NuGets are incompatible with .NET 6:
+
+* [System.Data.SqlClient](https://www.nuget.org/packages/System.Data.SqlClient) (use [Microsoft.Data.SqlClient](https://www.nuget.org/packages/Microsoft.Data.SqlClient/) instaed)
+* [System.Json](https://www.nuget.org/packages/System.Json) (use [System.Text.Json](https://docs.microsoft.com/en-us/dotnet/standard/serialization/system-text-json-migrate-from-newtonsoft-how-to?pivots=dotnet-5-0) instead)
+* [System.Xml.XPath.XmlDocument](https://www.nuget.org/packages/System.Xml.XPath.XmlDocument)
+
+Ref: https://github.com/dotnet/designs/pull/222
+
+## CFNetworkHandler
+
+It's no longer possible to select `CFNetworkHandler` as the default http handler (it will still be possible to manually pass it to `HttpClient`).
+
