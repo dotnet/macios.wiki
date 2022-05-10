@@ -9,7 +9,11 @@ This will be fixed in a future version of MSBuild.
 Ref: https://github.com/xamarin/xamarin-macios/issues/14708.  
 Ref: https://github.com/dotnet/msbuild/issues/4584.
 
-## Ran out of trampolines of type 1 running on x64 simulator
+## "Ran out of trampolines of type 1" running in the x64 simulator.
 
 Ref: https://github.com/xamarin/xamarin-macios/issues/14887
 Ref: https://github.com/dotnet/runtime/issues/68808
+
+## Specifying both -f ... and -r ... to dotnet build fails to restore if multiple frameworks are present in the project file
+
+Ref: https://github.com/dotnet/sdk/issues/21877
