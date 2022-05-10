@@ -1,0 +1,15 @@
+## 'dotnet pack' doesn't work for projects with multiple target frameworks
+
+`dotnet pack` doesn't work for projects using `TargetFrameworks` (plural) instead of `TargetFramework` (singular).
+
+Workaround: use `TargetFramework` in the csproj.
+
+This will be fixed in a future version of MSBuild.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/14708.  
+Ref: https://github.com/dotnet/msbuild/issues/4584.
+
+## Ran out of trampolines of type 1 running on x64 simulator
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/14887
+Ref: https://github.com/dotnet/runtime/issues/68808
