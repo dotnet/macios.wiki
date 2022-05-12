@@ -273,7 +273,7 @@ Example:
 interface I {}
 
 Console.WriteLine (typeof (I).MakeByRefType ().IsInterface);
-````
+```
 
 This will return `False` now, when it used to return `True` in Xamarin.iOS and Xamarin.Mac
 
@@ -304,4 +304,3 @@ Ref: https://github.com/dotnet/designs/pull/222
 ## CFNetworkHandler
 
 It's no longer possible to select `CFNetworkHandler` as the default http handler (it will still be possible to manually pass it to `HttpClient`).
-

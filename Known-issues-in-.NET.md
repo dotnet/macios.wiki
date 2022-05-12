@@ -17,3 +17,17 @@ Ref: https://github.com/dotnet/runtime/issues/68808
 ## Specifying both -f ... and -r ... to dotnet build fails to restore if multiple frameworks are present in the project file
 
 Ref: https://github.com/dotnet/sdk/issues/21877
+
+## Thread.CurrentThread.CurrentCulture is invariant and does not follow the device culture
+
+This will be fixed in a future update of the .NET runtime (probably 6.0.400).
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/14740
+Ref: https://github.com/dotnet/runtime/issues/68321
+
+## Availability attributes might be wrong
+
+We got them done, but there migth be mistakes.
+
+## Launch from the command line is awkward
+
