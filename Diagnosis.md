@@ -70,3 +70,16 @@ If it's not possible to get a binary build log, a diagnostic (text) build log co
 [1]: https://msbuildlog.com
 [2]: https://lastexitcode.com/blog/2019/12/31/ProjectSystemToolsForVisualStudioMac/
 [3]: https://github.com/dotnet/project-system-tools
+
+## Crash reports
+
+Crash reports for macOS, Mac Catalyst and apps in the simulator can be found in the `~/Library/Logs/DiagnosticReports` directory.
+
+Crash reports for devices (iOS, tvOS, watchOS), can be downloaded from Xcode.
+
+Open the menu `Window -> Devices and Simulators`, select the device on the left, and click on `View Device Logs`:
+
+[[Images/CrashReportsXcode.png|alt=Crash reports in Xcode]]
+
+Then Xcode will download crash reports from that device (this may take a few seconds) and list them all.
+
