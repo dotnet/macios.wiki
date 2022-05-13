@@ -1,4 +1,4 @@
-Existing Xamarin.iOS and Xamarin.Mac code and assemblies are not compatible with .NET, and will have to be modified and recompiled.
+Existing Xamarin.iOS and Xamarin.Mac code and assemblies are not compatible with the .NET SDKs, and will have to be modified and recompiled.
 
 In particular:
 

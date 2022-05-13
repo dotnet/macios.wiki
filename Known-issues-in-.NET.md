@@ -1,26 +1,4 @@
-This document lists known issues in the 
-
-## 'dotnet pack' doesn't work for projects with multiple target frameworks
-
-`dotnet pack` doesn't work for projects using `TargetFrameworks` (plural) instead of `TargetFramework` (singular).
-
-Workaround: use `TargetFramework` (singular) in the csproj.
-
-This will be fixed in a future version of MSBuild.
-
-Ref: https://github.com/xamarin/xamarin-macios/issues/14708.  
-Ref: https://github.com/dotnet/msbuild/issues/4584.  
-
-## Application crash with "Ran out of trampolines of type ..." when running in the x64 simulator
-
-This may happen with more complex apps when the interpreter is enabled.
-
-Workaround: disable the interpreter.
-
-This will be fixed in a future version of the SDK.
-
-Ref: https://github.com/xamarin/xamarin-macios/issues/14887.  
-Ref: https://github.com/dotnet/runtime/issues/68808.  
+This document lists known issues in the SDKs.
 
 ## Specifying both -f ... and -r ... to 'dotnet build' fails to restore if multiple frameworks are present in the project file
 
@@ -28,7 +6,7 @@ This will manifest as a build error like this:
 
     error : The RuntimeIdentifier 'ios-arm64' is invalid.
 
-The cause is that by passing `-r <runtime identifier>` to 'dotnet build' that runtime identifier is used for all target frameworks in the project file when the project is restored, and it's only a valid runtime identifier for a single target framework.
+The cause is that by passing `-r <runtime identifier>` to 'dotnet build' that runtime identifier is used for all target frameworks in the project file when the project is restored, while it's only a valid runtime identifier for one of the target frameworks.
 
 Potential workaround is to restore manually, and build without restoring:
 
@@ -67,11 +45,7 @@ This will be fixed in a future update of the .NET runtime (probably 6.0.400).
 Ref: https://github.com/xamarin/xamarin-macios/issues/14740.  
 Ref: https://github.com/dotnet/runtime/issues/68321.  
 
-## Availability attributes might be wrong
-
-We got them done, but there migth be mistakes.
-
-## Launch from the command line is awkward
+## Launching from the command line is awkward
 
 ### Launching an app in the simulator (iOS, tvOS)
 
@@ -89,6 +63,22 @@ $ /Applications/Xcode.app/Contents/Developer/usr/bin/simctl list
 dotnet build -t:Run -p:_DeviceName=:v2:udid=<UDID>
 ```
 
+Note that a simulator runtime identifier must be used (either set in the project file, or passed to the command above like this: `/p:RuntimeIdentifier=iossimulator-x64`).
+
+### Launching an app on device (iOS, tvOS)
+
+1. Open Xcode, then the menu `Window -> Devices and Simulators`.
+
+2. Choose a device on the left, and copy the `Identifier` from the device info section.
+
+3. Set the `_DeviceName` property like this to select the device:
+
+```shell
+dotnet build -t:Run -p:_DeviceName=<IDENTIFIER>
+```
+
+Note that a device runtime identifier must be used (either set in the project file, or passed to the command above like this: `/p:RuntimeIdentifier=ios-arm64`).
+
 ### Launching an app on desktop (macOS, Mac Catalyst)
 
 Just `dotnet run` should work just fine.
@@ -102,4 +92,33 @@ $ ./bin/Debug/net6.0-maccatalyst/maccatalyst-x64/MySimpleApp.app/Contents/MacOS/
 [output]
 ```
 
+If the app is a universal app (built for both `x64` and `arm64`), the path to the app won't contain the runtime identifier:
+
+```shell
+$ ./bin/Debug/net6.0-maccatalyst/MySimpleApp.app/Contents/MacOS/MySimpleApp
+[output]
+```
+
 Ref: https://github.com/dotnet/xamarin/issues/26.  
+
+## 'dotnet pack' doesn't work for projects with multiple target frameworks
+
+`dotnet pack` doesn't work for projects using `TargetFrameworks` (plural) instead of `TargetFramework` (singular).
+
+Workaround: use `TargetFramework` (singular) in the csproj.
+
+This will be fixed in a future version of MSBuild.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/14708.  
+Ref: https://github.com/dotnet/msbuild/issues/4584.  
+
+## Application crash with "Ran out of trampolines of type ..." when running in the x64 simulator
+
+This may happen with more complex apps when the interpreter is enabled.
+
+Workaround: disable the interpreter.
+
+This will be fixed in a future version of the SDK.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/14887.  
+Ref: https://github.com/dotnet/runtime/issues/68808.  
