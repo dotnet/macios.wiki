@@ -1,4 +1,4 @@
-Existing Xamarin.iOS and Xamarin.Mac code and assemblies are not compatible with the .NET SDKs, and will have to be modified and recompiled.
+Existing Xamarin.iOS and Xamarin.Mac projects and assemblies are not compatible with the .NET SDKs, and will have to be modified and recompiled.
 
 In particular:
 
@@ -6,6 +6,22 @@ In particular:
 * Existing NuGets targeting the `xamarinios10`, `xamarinmac20` or `xamarintvos10` target frameworks will not work in .NET. These NuGets will have to be updated to (multi-)target `net6.0-ios`, `net6.0-macos` or `net6.0-tvos` instead.
 
 For a more in-depth discussion about why we chose to break the managed API in .NET, please refer to: https://github.com/xamarin/xamarin-macios/issues/13087.
+
+## Upgrading the project file
+
+The new project files are much simpler, and can easily be edited in a text editor. This is a very simple macOS project, which only contains a target framework property stating we're building using the macOS SDK, and the `OutputType` property to indicate that we're building an app bundle.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0-macos</TargetFramework> <!-- Other target frameworks: `net6.0-ios`, `net6.0-tvos` and `net6.0-maccatalyst` -->
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+</Project>
+```
+
+There's no need to list any source files, resources will be picked up automatically, and other configuration have default values that work for most cases. The typical upgrade path is to start with a bare bones project file like the above, and then copy over any specific customizations.
 
 ## The SDK assemblies have been renamed.
 

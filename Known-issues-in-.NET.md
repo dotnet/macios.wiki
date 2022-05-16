@@ -122,3 +122,15 @@ This will be fixed in a future version of the SDK.
 
 Ref: https://github.com/xamarin/xamarin-macios/issues/14887.  
 Ref: https://github.com/dotnet/runtime/issues/68808.  
+
+## The SDKs don't work with the .NET 7 previews
+
+Workaround: use a `global.json` to point to a .NET 6 installation:
+
+```json
+{
+  "sdk": {
+    "version": "6.0.300"
+  }
+}
+```
