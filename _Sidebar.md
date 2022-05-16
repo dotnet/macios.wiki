@@ -1,5 +1,5 @@
 - [HOME](https://github.com/xamarin/xamarin-macios/wiki)
-- [.NET 6](https://github.com/xamarin/xamarin-macios/wiki/.NET-6)
+- [.NET](https://github.com/xamarin/xamarin-macios/wiki/.NET)
 - [Diagnosis](https://github.com/xamarin/xamarin-macios/wiki/Diagnosis)
 
 Contributing
