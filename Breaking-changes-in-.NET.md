@@ -2,7 +2,7 @@ Existing Xamarin.iOS and Xamarin.Mac projects and assemblies are not compatible 
 
 In particular:
 
-* Existing code will most likely require a few changes to compile. This document lists some of the most imporant modifications to our public API, for a complete listing of the API difference look at ...
+* Existing code will most likely require a few changes to compile. This document lists some of the most imporant modifications to our public API, for a complete listing of the API difference look at the documents [here](.NET-release-notes-Xcode-13.3#api-changes--api-diff).
 * Existing NuGets targeting the `xamarinios10`, `xamarinmac20` or `xamarintvos10` target frameworks will not work in .NET. These NuGets will have to be updated to (multi-)target `net6.0-ios`, `net6.0-macos` or `net6.0-tvos` instead.
 
 For a more in-depth discussion about why we chose to break the managed API in .NET, please refer to: https://github.com/xamarin/xamarin-macios/issues/13087.
@@ -35,6 +35,8 @@ This will affect:
 
 * Code using reflection with a hardcoded assembly name.
 * [Custom linker configuration files](https://docs.microsoft.com/en-us/xamarin/cross-platform/deploy-test/linker), since they contain the assembly name.
+
+In any case when upgrading a project file manually, the reference to `Xamarin.iOS`, `Xamarin.Mac` or `Xamarin.TVOS` can just be removed, the corresponding .NET assembly is automatically referenced.
 
 ## Removed the `System.nint` and `System.nuint` types.
 
@@ -119,7 +121,7 @@ There are a few other source code incompatibilities:
 * The `nfloat.CopyArray` methods don't exist in `NFloat`. The code needs to be
   rewritten to use `Buffer.CopyMemory` instead.
 
-## System.NMath moved to ObjCRuntime.NMath
+## `System.NMath` moved to `ObjCRuntime.NMath`
 
 The [`NMath`](https://docs.microsoft.com/en-us/dotnet/api/system.nmath?view=xamarin-ios-sdk-12) type moved from the `System` namespace to the `ObjCRuntime` namespace.
 
@@ -141,7 +143,7 @@ The [`NMath`](https://docs.microsoft.com/en-us/dotnet/api/system.nmath?view=xama
         return NMath.Abs (value) + 42;
     }
 
-* Alternatively use the methods in the `System.Math` type instead, since there are now overloads that take `nint` and `nuint`:
+* Alternatively use the methods in the `System.Math` type instead, since are now overloads there that take `nint` and `nuint`:
 
     Fix:
 
@@ -237,19 +239,19 @@ namespace to the `NSFileProvider` namespace (this is reflecting that Apple
 originally added these types to `UIKit`, but then moved them to their own
 namespace, `NSFileExtension`).
 
-## The 'Foundation.MonoTouchException' and 'Foundation.ObjCException' types have been renamed/moved to 'ObjCRuntime.ObjCException'.
+## The `Foundation.MonoTouchException` and `Foundation.ObjCException` types have been renamed/moved to `ObjCRuntime.ObjCException`.
 
-The type `Foundation.MonoTouchException` (for iOS, tvOS and Mac Catalyst) and
+The type `Foundation.MonoTouchException` (for iOS and tvOS) and
 the type `Foundation.ObjCException` (for macOS) have been renamed/moved to
 `ObjCRuntime.ObjCException`. Both types had the exact same functionality: they
 were wrapping a native NSException, and were renamed so that we have identical
 API and behavior on all platforms.
 
-## The type 'CFNetwork.MessageHandler' has been removed.
+## The type `CFNetwork.MessageHandler` has been removed.
 
-The type 'CFNetwork.MessageHandler' has been removed. Please use
-'System.Net.Http.CFNetworkHandler' or the more recent
-'Foundation.NSUrlSessionHandler' instead.
+The type `CFNetwork.MessageHandler` has been removed. Please use
+`System.Net.Http.CFNetworkHandler` or the more recent
+`Foundation.NSUrlSessionHandler` instead.
 
 ## Changed name of the Info.plist entry with our version number.
 
@@ -267,14 +269,15 @@ The current directory at startup is different for macOS applications (it's now t
 
 Ref: https://github.com/xamarin/xamarin-macios/pull/12104.
 
-## iOS: ARMv7s
+## iOS: dropped suppor for ARMv7s
 
-Not sure if this even works.
+Support for the 32-bit ARMv7s architecture has been dropped. We still support the 32-bit ARMv7 architecture.
 
 ## Environment.OSVersion returns the actual OS version.
 
-Ref: https://github.com/dotnet/runtime/issues/34977.
+Environment.OSVersion now returns the public-facing OS version (for instance `12.3.1` for macOS), instead of the version of the kernel (which would be `21.4.0.0` for macOS 12.3.1).
 
+Ref: https://github.com/dotnet/runtime/issues/34977.
 
 ## MulticastDelegate.BeginInvoke throws a PlatformNotSupportedException.
 
@@ -297,13 +300,17 @@ Ref: https://github.com/dotnet/runtime/issues/39068
 
 ## The WeakAttribute is not supported.
 
+The `[Weak]` attribute is no longer supported. Code will have to be refactored to use either a `WeakReference` or a `GCHandle`.
+
 Ref: https://github.com/dotnet/runtime/issues/68702
 
 ## Environment.SpecialFolder.ProgramFiles maps to NSSearchPathDirectory.ApplicationDirectory
 
 Environment.SpecialFolder.ProgramFiles maps to NSSearchPathDirectory.ApplicationDirectory (as opposed to `/Applications` in Xamarin.iOS).
 
-## Reflection-only loads are not supported
+## Reflection-only assembly loads are not supported
+
+Reflection-only assembly loads are not supported in .NET 5+.
 
 Ref: https://github.com/dotnet/runtime/issues/7273
 
@@ -319,4 +326,4 @@ Ref: https://github.com/dotnet/designs/pull/222
 
 ## CFNetworkHandler
 
-It's no longer possible to select `CFNetworkHandler` as the default http handler (it will still be possible to manually pass it to `HttpClient`).
+It's no longer possible to select `CFNetworkHandler` as the default http handler (it's still be possible to manually pass it to `HttpClient`).

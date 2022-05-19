@@ -45,6 +45,19 @@ This will be fixed in a future update of the .NET runtime (probably 6.0.400).
 Ref: https://github.com/xamarin/xamarin-macios/issues/14740.  
 Ref: https://github.com/dotnet/runtime/issues/68321.  
 
+## DateTimeOffset.Local is always UTC on iOS and tvOS devices
+
+The `DateTimeOffset.Local` (and `TimeZone.CurrentTimeZone`) are always UTC, not the local time zone, when executing on an iOS or tvOS device.
+
+Workaround: set the `TZ` environment variable to the local time zone.
+
+```cs
+Environment.SetEnvironmentVariable ("TZ", "Europe/Paris");
+TimeZoneInfo.ClearCachedData ();
+```
+
+Ref: https://github.com/dotnet/runtime/issues/69492
+
 ## Launching from the command line is awkward
 
 ### Launching an app in the simulator (iOS, tvOS)
