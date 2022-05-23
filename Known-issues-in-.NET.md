@@ -147,3 +147,13 @@ Workaround: use a `global.json` to point to a .NET 6 installation:
   }
 }
 ```
+
+## Numerous SCNMatrix4 APIs are incorrect.
+
+We fixed SCNMatrix4 in .NET to be column-major instead of row-major (so that it matches the corresponding OS type), but missed that we should have modified numerous other API to be column-based instead of row-based.
+
+We'll probably fix the incorrect SCNMatrix4 APIs in an upcoming service update, which means we recommend that if you run into this problem, you should likely wait for the service release. We'll post more information on the corresponding [issue](https://github.com/xamarin/xamarin-macios/issues/15094) once we know more.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/4652
+Ref: https://github.com/xamarin/xamarin-macios/issues/15094
+

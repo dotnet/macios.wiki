@@ -186,6 +186,12 @@ In .NET, we've changed the managed SCNMatrix4 to be a column-major matrix, to
 match the native version. This means that any transposing that's currently
 done when accessing Apple APIs has to be undone.
 
+Note: last-minute we've discovered that numerous other SCNMatrix4 APIs are incorrect.
+We'll probably fix these in a service release (no decision has been made yet). Updates
+will be posted on the [issue](https://github.com/xamarin/xamarin-macios/issues/15094) in question.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/15094
+
 ## Some types were moved from the CoreServices namespace to the CFNetwork namespace.
 
 The following types:
