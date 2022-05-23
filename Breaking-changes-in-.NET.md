@@ -2,7 +2,7 @@ Existing Xamarin.iOS and Xamarin.Mac projects and assemblies are not compatible 
 
 In particular:
 
-* Existing code will most likely require a few changes to compile. This document lists some of the most imporant modifications to our public API, for a complete listing of the API difference look at the documents [here](.NET-release-notes-Xcode-13.3#api-changes--api-diff).
+* Existing code will most likely require a few changes to compile. This document lists some of the most important modifications to our public API, for a complete listing of the API difference look at the documents [here](.NET-release-notes-Xcode-13.3#api-changes--api-diff).
 * Existing NuGets targeting the `xamarinios10`, `xamarinmac20` or `xamarintvos10` target frameworks will not work in .NET. These NuGets will have to be updated to (multi-)target `net6.0-ios`, `net6.0-macos` or `net6.0-tvos` instead.
 
 For a more in-depth discussion about why we chose to break the managed API in .NET, please refer to: https://github.com/xamarin/xamarin-macios/issues/13087.
@@ -324,7 +324,7 @@ Ref: https://github.com/dotnet/runtime/issues/7273
 
 The following NuGets are incompatible with .NET 6:
 
-* [System.Data.SqlClient](https://www.nuget.org/packages/System.Data.SqlClient) (use [Microsoft.Data.SqlClient](https://www.nuget.org/packages/Microsoft.Data.SqlClient/) instaed)
+* [System.Data.SqlClient](https://www.nuget.org/packages/System.Data.SqlClient) (use [Microsoft.Data.SqlClient](https://www.nuget.org/packages/Microsoft.Data.SqlClient/) instead)
 * [System.Json](https://www.nuget.org/packages/System.Json) (use [System.Text.Json](https://docs.microsoft.com/en-us/dotnet/standard/serialization/system-text-json-migrate-from-newtonsoft-how-to?pivots=dotnet-5-0) instead)
 * [System.Xml.XPath.XmlDocument](https://www.nuget.org/packages/System.Xml.XPath.XmlDocument)
 
@@ -332,4 +332,4 @@ Ref: https://github.com/dotnet/designs/pull/222
 
 ## CFNetworkHandler
 
-It's no longer possible to select `CFNetworkHandler` as the default http handler (it's still be possible to manually pass it to `HttpClient`).
+It's no longer possible to select `CFNetworkHandler` as the default http handler (it's still possible to manually pass it to `HttpClient`).
