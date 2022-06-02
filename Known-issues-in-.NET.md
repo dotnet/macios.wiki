@@ -157,3 +157,25 @@ We'll probably fix the incorrect SCNMatrix4 APIs in an upcoming service update, 
 Ref: https://github.com/xamarin/xamarin-macios/issues/4652
 Ref: https://github.com/xamarin/xamarin-macios/issues/15094
 
+## Mac Catalyst app signed with a provisioning profile with configuration "Mac Catalyst" crashes at launch.
+
+A Mac Catalyst app with entitlements and signed with a macOS provisioning profile with configuration "Mac Catalyst" crashes at launch with "Security policy does not allow @ path expansion".
+
+There are two known workarounds:
+
+1. Add the following to the project file:
+
+    ```xml
+    <PropertyGroup>
+      <_LibMonoLinkMode>Static</_LibMonoLinkMode>
+      <_LibXamarinLinkMode>Static</_LibXamarinLinkMode>
+    </PropertyGroup>
+    ```
+
+    Ref: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1106418177
+
+2. Use a provisioning profile with configuration "Mac" instead of "Mac Catalyst"
+
+    See: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1109808007
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/14686
