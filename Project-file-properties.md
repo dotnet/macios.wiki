@@ -307,7 +307,7 @@ Only applicable to watchOS.
 
 ### IsWatchExtension
 
-If a projecft is a watch extension project.
+If a project is a watch extension project.
 
 Only applicable to watchOS.
 
