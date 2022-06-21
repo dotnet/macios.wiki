@@ -9,7 +9,7 @@ $ dotnet tool install --global dotnet-dsrouter
 $ dotnet tool install --global dotnet-trace
 ```
 
-### Simulator
+### Simulator
 
 Launch the tool that bridges the app and the .NET tracing tools:
 
@@ -31,7 +31,7 @@ Once that's printed, go ahead and start profiling:
 
 ```shell
 $ dotnet-trace collect --diagnostic-port ~/my-sim-port --format speedscope
-````
+```
 
 ### Device
 
@@ -46,7 +46,7 @@ $ dotnet-dsrouter client-server -ipcc ~/my-dev-port -tcps 127.0.0.1:9001 --forwa
 Compared to the simulator, this:
 
 * Adds `--forward-port iOS`
-* Changes the local ports, both client and server (it makes it easier to debug problems when using different ports).
+* Changes the local ports, both client (`~/my-dev-port` vs `~/my-sim-port`) and server (`:9001` vs `:9000`) - it's easier to debug any problems when using different ports.
 
 Install & launch the app and make it suspend upon launch (waiting for the .NET tooling to connect):
 
@@ -63,6 +63,10 @@ Once that's printed, go ahead and start profiling:
 
 ```shell
 $ dotnet-trace collect --diagnostic-port ~/my-dev-port,connect --format speedscope
-````
+```
 
+### References
 
+* https://speedscope.app
+* https://devblogs.microsoft.com/dotnet/performance-improvements-in-dotnet-maui/
+* https://github.com/dotnet/runtime/blob/main/docs/design/mono/diagnostics-tracing.md
