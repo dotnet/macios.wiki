@@ -20,7 +20,7 @@
 | **CalendarStore** | - | - | - | [b1](CalendarStore-macOS-xcode14.0-beta1) **???** <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode14.0-beta1) **???** <br>  | - | [b1](CallKit-watchOS-xcode14.0-beta1) **???** <br>  | [b1](CallKit-macOS-xcode14.0-beta1) **???** <br>  |
 | **Carbon** | - | - | - | [b1](Carbon-macOS-xcode14.0-beta1) **???** <br>  |
-| **CarPlay** | [b1](CarPlay-iOS-xcode14.0-beta1) **???** <br>  | - | - | - |
+| **CarPlay** | [b1](CarPlay-iOS-xcode14.0-beta1) **mandel** <br>  | - | - | - |
 | **CHIP** | [b1](CHIP-iOS-xcode14.0-beta1) **???** <br>  | [b1](CHIP-tvOS-xcode14.0-beta1) **???** <br>  | [b1](CHIP-watchOS-xcode14.0-beta1) **???** <br>  | [b1](CHIP-macOS-xcode14.0-beta1) **???** <br>  |
 | **ClockKit** | [b1](ClockKit-iOS-xcode14.0-beta1) **???** <br>  | - | [b1](ClockKit-watchOS-xcode14.0-beta1) **???** <br>  | - |
 | **CloudKit** | [b1](CloudKit-iOS-xcode14.0-beta1) **???** <br>  | [b1](CloudKit-tvOS-xcode14.0-beta1) **???** <br>  | [b1](CloudKit-watchOS-xcode14.0-beta1) **???** <br>  | [b1](CloudKit-macOS-xcode14.0-beta1) **???** <br>  |
