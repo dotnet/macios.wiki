@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | **_DeviceDiscoveryUI_SwiftUI** | - | [b1](_DeviceDiscoveryUI_SwiftUI-tvOS-xcode14.0-beta1) **???** <br>  | - | - |
 | ~~Accessibility~~ | [~~b1~~](Accessibility-iOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](Accessibility-tvOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](Accessibility-watchOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](Accessibility-macOS-xcode14.0-beta1) *nothing* <br>  |
-| **Accounts** | [b1](Accounts-iOS-xcode14.0-beta1) **???** <br>  | - | - | [b1](Accounts-macOS-xcode14.0-beta1) **???** <br>  |
+| ~~Accounts~~ | [~~b1~~](Accounts-iOS-xcode14.0-beta1) *nothing* <br>  | - | - | [~~b1~~](Accounts-macOS-xcode14.0-beta1) *nothing* <br>  |
 | **AddressBook** | - | - | - | [b1](AddressBook-macOS-xcode14.0-beta1) **???** <br>  |
 | **AppClip** | [b1](AppClip-iOS-xcode14.0-beta1) **???** <br>  | - | - | - |
 | **AppIntents** | [b1](AppIntents-iOS-xcode14.0-beta1) **???** <br>  | [b1](AppIntents-tvOS-xcode14.0-beta1) **???** <br>  | [b1](AppIntents-watchOS-xcode14.0-beta1) **???** <br>  | [b1](AppIntents-macOS-xcode14.0-beta1) **???** <br>  |
