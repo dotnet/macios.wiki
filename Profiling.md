@@ -35,6 +35,9 @@ $ dotnet-trace collect --diagnostic-port ~/my-sim-port --format speedscope
 
 ### Device
 
+> **Note**
+> This pull request is required for profiling on device to work: https://github.com/dotnet/diagnostics/pull/3134
+
 The process is very similar to the process for the simulator:
 
 Launch the tool that bridges the app and the .NET tracing tools:
