@@ -7,7 +7,7 @@
 | ~~Accounts~~ | [~~b1~~](Accounts-iOS-xcode14.0-beta1) *nothing* <br>  | - | - | [~~b1~~](Accounts-macOS-xcode14.0-beta1) *nothing* <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode14.0-beta1) *nothing* <br>  |
 | ~~AppClip~~ | [~~b1~~](AppClip-iOS-xcode14.0-beta1) *nothing* <br>  | - | - | - |
-| **AppIntents** | [b1](AppIntents-iOS-xcode14.0-beta1) **???** <br>  | [b1](AppIntents-tvOS-xcode14.0-beta1) **???** <br>  | [b1](AppIntents-watchOS-xcode14.0-beta1) **???** <br>  | [b1](AppIntents-macOS-xcode14.0-beta1) **???** <br>  |
+| ~~AppIntents~~ | [~~b1~~](AppIntents-iOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](AppIntents-tvOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](AppIntents-watchOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](AppIntents-macOS-xcode14.0-beta1) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode14.0-beta1) **???** <br>  |
 | **ARKit** | [b1](ARKit-iOS-xcode14.0-beta1) **???** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode14.0-beta1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode14.0-beta1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode14.0-beta1) **???** <br>  |
