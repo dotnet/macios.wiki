@@ -80,3 +80,4 @@ $ dotnet-trace collect --diagnostic-port ~/my-dev-port,connect --format speedsco
 * https://speedscope.app
 * https://devblogs.microsoft.com/dotnet/performance-improvements-in-dotnet-maui/
 * https://github.com/dotnet/runtime/blob/main/docs/design/mono/diagnostics-tracing.md
+* https://github.com/xamarin/xamarin-android/blob/main/Documentation/guides/tracing.md
