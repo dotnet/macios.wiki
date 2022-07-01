@@ -1,17 +1,3 @@
-# Version information
-
-How to get version information
-
-## Visual Studio for Mac
-
-Open menu `Visual Studio -> About Visual Studio > Show Details [button] > Copy Information [button]`.
-
-[[Images/AboutVSMac.png|alt=About VS Mac]]
-
-## Visual Studio (for Windows)
-
-Open menu `Help > About Microsoft Visual Studio > Copy Info [button]`.
-
 # Build logs
 
 The preferred way to provide a build log, is to get a [binary build log][1].
@@ -83,3 +69,16 @@ Open the menu `Window -> Devices and Simulators`, select the device on the left,
 
 Then Xcode will download crash reports from that device (this may take a few seconds) and list them all.
 
+# Version information
+
+How to get version information
+
+## Visual Studio for Mac
+
+Open menu `Visual Studio -> About Visual Studio > Show Details [button] > Copy Information [button]`.
+
+[[Images/AboutVSMac.png|alt=About VS Mac]]
+
+## Visual Studio (for Windows)
+
+Open menu `Help > About Microsoft Visual Studio > Copy Info [button]`.
