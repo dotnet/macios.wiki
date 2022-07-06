@@ -9,7 +9,7 @@
 | ~~AppClip~~ | [~~b1~~](AppClip-iOS-xcode14.0-beta1) *nothing* <br>  | - | - | - |
 | ~~AppIntents~~ | [~~b1~~](AppIntents-iOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](AppIntents-tvOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](AppIntents-watchOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](AppIntents-macOS-xcode14.0-beta1) *nothing* <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode14.0-beta1) **???** <br>  [b2](AppKit-macOS-xcode14.0-beta2) **???** <br>  |
-| **ARKit** | [b1](ARKit-iOS-xcode14.0-beta1) **???** <br>  | - | - | - |
+| **ARKit** | [b1](ARKit-iOS-xcode14.0-beta1) **mandel** <br>  | - | - | - |
 | **AudioToolbox** | [b1](AudioToolbox-iOS-xcode14.0-beta1) **TJ** <br>  [b2](AudioToolbox-iOS-xcode14.0-beta2) **TJ** <br>  | [b1](AudioToolbox-tvOS-xcode14.0-beta1) **TJ** <br>  [b2](AudioToolbox-tvOS-xcode14.0-beta2) **TJ** <br>  | - | [b1](AudioToolbox-macOS-xcode14.0-beta1) **TJ** <br>  [b2](AudioToolbox-macOS-xcode14.0-beta2) **TJ** <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode14.0-beta1) **TJ** <br>  [b2](AuthenticationServices-iOS-xcode14.0-beta2) **TJ** <br>  | [b1](AuthenticationServices-tvOS-xcode14.0-beta1) **TJ** <br>  [b2](AuthenticationServices-tvOS-xcode14.0-beta2) **TJ** <br>  | [b1](AuthenticationServices-watchOS-xcode14.0-beta1) **TJ** <br>  [b2](AuthenticationServices-watchOS-xcode14.0-beta2) **TJ** <br>  | [b1](AuthenticationServices-macOS-xcode14.0-beta1) **TJ** <br>  [b2](AuthenticationServices-macOS-xcode14.0-beta2) **TJ** <br>  |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode14.0-beta1) **???** <br>  [b2](AVFAudio-iOS-xcode14.0-beta2) **???** <br>  | [b1](AVFAudio-tvOS-xcode14.0-beta1) **???** <br>  [b2](AVFAudio-tvOS-xcode14.0-beta2) **???** <br>  | [b1](AVFAudio-watchOS-xcode14.0-beta1) **???** <br>  [b2](AVFAudio-watchOS-xcode14.0-beta2) **???** <br>  | [b1](AVFAudio-macOS-xcode14.0-beta1) **???** <br>  [b2](AVFAudio-macOS-xcode14.0-beta2) **???** <br>  |
@@ -18,9 +18,9 @@
 | **AVRouting** | [b1](AVRouting-iOS-xcode14.0-beta1) **???** <br>  [b2](AVRouting-iOS-xcode14.0-beta2) **???** <br>  | - | - | [b2](AVRouting-macOS-xcode14.0-beta2) **???** <br>  |
 | **BackgroundAssets** | [b1](BackgroundAssets-iOS-xcode14.0-beta1) **???** <br>  [b2](BackgroundAssets-iOS-xcode14.0-beta2) **???** <br>  | - | - | [b1](BackgroundAssets-macOS-xcode14.0-beta1) **???** <br>  [b2](BackgroundAssets-macOS-xcode14.0-beta2) **???** <br>  |
 | **CalendarStore** | - | - | - | [b1](CalendarStore-macOS-xcode14.0-beta1) **???** <br>  |
-| **CallKit** | [b1](CallKit-iOS-xcode14.0-beta1) **???** <br>  | - | [b1](CallKit-watchOS-xcode14.0-beta1) **???** <br>  | [b1](CallKit-macOS-xcode14.0-beta1) **???** <br>  |
+| **CallKit** | [b1](CallKit-iOS-xcode14.0-beta1) **mandel** <br>  | - | [b1](CallKit-watchOS-xcode14.0-beta1) **mandel** <br>  | [b1](CallKit-macOS-xcode14.0-beta1) **mandel** <br>  |
 | **Carbon** | - | - | - | [b1](Carbon-macOS-xcode14.0-beta1) **???** <br>  |
-| **CarPlay** | [b1](CarPlay-iOS-xcode14.0-beta1) **mandel** <br>  [b2](CarPlay-iOS-xcode14.0-beta2) **mandel** <br>  | - | - | - |
+| CarPlay | [~~b1~~](CarPlay-iOS-xcode14.0-beta1) [PR15403](https://github.com/xamarin/xamarin-macios/pull/15403) <br>  [~~b2~~](CarPlay-iOS-xcode14.0-beta2) [PR15403](https://github.com/xamarin/xamarin-macios/pull/15403) <br>  | - | - | - |
 | **CellularDataDiagnosticsSuite** | [b2](CellularDataDiagnosticsSuite-iOS-xcode14.0-beta2) **???** <br>  | - | - | - |
 | **CHIP** | [b1](CHIP-iOS-xcode14.0-beta1) **???** <br>  [b2](CHIP-iOS-xcode14.0-beta2) **???** <br>  | [b1](CHIP-tvOS-xcode14.0-beta1) **???** <br>  [b2](CHIP-tvOS-xcode14.0-beta2) **???** <br>  | [b1](CHIP-watchOS-xcode14.0-beta1) **???** <br>  [b2](CHIP-watchOS-xcode14.0-beta2) **???** <br>  | [b1](CHIP-macOS-xcode14.0-beta1) **???** <br>  [b2](CHIP-macOS-xcode14.0-beta2) **???** <br>  |
 | **ClockKit** | [b1](ClockKit-iOS-xcode14.0-beta1) **???** <br>  [b2](ClockKit-iOS-xcode14.0-beta2) **???** <br>  | - | [b1](ClockKit-watchOS-xcode14.0-beta1) **???** <br>  [b2](ClockKit-watchOS-xcode14.0-beta2) **???** <br>  | - |
