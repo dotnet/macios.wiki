@@ -126,7 +126,7 @@
 | **Vision** | [b1](Vision-iOS-xcode14.0-beta1) **???** <br>  | [b1](Vision-tvOS-xcode14.0-beta1) **???** <br>  [b2](Vision-tvOS-xcode14.0-beta2) **???** <br>  | - | [b1](Vision-macOS-xcode14.0-beta1) **???** <br>  |
 | **VisionKit** | [b1](VisionKit-iOS-xcode14.0-beta1) **???** <br>  | - | - | [b1](VisionKit-macOS-xcode14.0-beta1) **???** <br>  |
 | **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode14.0-beta1) **???** <br>  [b2](WatchKit-watchOS-xcode14.0-beta2) **???** <br>  | - |
-| **WebKit** | [b1](WebKit-iOS-xcode14.0-beta1) **issoto** <br>  [b2](WebKit-iOS-xcode14.0-beta2) **issoto** <br>  [b3](WebKit-iOS-xcode14.0-beta3) **issoto** <br>  | - | - | [b1](WebKit-macOS-xcode14.0-beta1) **issoto** <br>  [b3](WebKit-macOS-xcode14.0-beta3) **issoto** <br>  |
+| WebKit | [~~b1~~](WebKit-iOS-xcode14.0-beta1) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  [~~b2~~](WebKit-iOS-xcode14.0-beta2) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  [~~b3~~](WebKit-iOS-xcode14.0-beta3) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode14.0-beta1) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  [~~b3~~](WebKit-macOS-xcode14.0-beta3) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  |
 | ~~WidgetKit~~ | - | - | [~~b1~~](WidgetKit-watchOS-xcode14.0-beta1) *nothing* <br>  | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
