@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **_DeviceDiscoveryUI_SwiftUI** | - | [b1](_DeviceDiscoveryUI_SwiftUI-tvOS-xcode14.0-beta1) **???** <br>  | - | - |
+| ~~_DeviceDiscoveryUI_SwiftUI~~ | - | [~~b1~~](_DeviceDiscoveryUI_SwiftUI-tvOS-xcode14.0-beta1) *nothing* <br>  | - | - |
 | ~~Accessibility~~ | [~~b1~~](Accessibility-iOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](Accessibility-tvOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](Accessibility-watchOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](Accessibility-macOS-xcode14.0-beta1) *nothing* <br>  |
 | ~~Accounts~~ | [~~b1~~](Accounts-iOS-xcode14.0-beta1) *nothing* <br>  | - | - | [~~b1~~](Accounts-macOS-xcode14.0-beta1) *nothing* <br>  |
 | ~~AddressBook~~ | - | - | - | [~~b1~~](AddressBook-macOS-xcode14.0-beta1) *nothing* <br>  |
