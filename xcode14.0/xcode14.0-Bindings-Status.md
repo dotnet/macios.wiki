@@ -17,7 +17,7 @@
 | **AVKit** | [b1](AVKit-iOS-xcode14.0-beta1) **???** <br>  [b2](AVKit-iOS-xcode14.0-beta2) **???** <br>  [b3](AVKit-iOS-xcode14.0-beta3) **???** <br>  | [b1](AVKit-tvOS-xcode14.0-beta1) **???** <br>  [b2](AVKit-tvOS-xcode14.0-beta2) **???** <br>  | - | [b1](AVKit-macOS-xcode14.0-beta1) **???** <br>  [b2](AVKit-macOS-xcode14.0-beta2) **???** <br>  |
 | **AVRouting** | [b1](AVRouting-iOS-xcode14.0-beta1) **???** <br>  [b2](AVRouting-iOS-xcode14.0-beta2) **???** <br>  | - | - | [b2](AVRouting-macOS-xcode14.0-beta2) **???** <br>  |
 | **BackgroundAssets** | [b1](BackgroundAssets-iOS-xcode14.0-beta1) **mandel** <br>  [b2](BackgroundAssets-iOS-xcode14.0-beta2) **mandel** <br>  | - | - | [b1](BackgroundAssets-macOS-xcode14.0-beta1) **mandel** <br>  [b2](BackgroundAssets-macOS-xcode14.0-beta2) **mandel** <br>  |
-| **CalendarStore** | - | - | - | [b1](CalendarStore-macOS-xcode14.0-beta1) **???** <br>  |
+| ~~CalendarStore~~ | - | - | - | [~~b1~~](CalendarStore-macOS-xcode14.0-beta1) *nothing* <br>  |
 | CallKit | [~~b1~~](CallKit-iOS-xcode14.0-beta1) [PR15411](https://github.com/xamarin/xamarin-macios/pull/15411) <br>  | - | [~~b1~~](CallKit-watchOS-xcode14.0-beta1) [PR15411](https://github.com/xamarin/xamarin-macios/pull/15411) <br>  | [~~b1~~](CallKit-macOS-xcode14.0-beta1) [PR15411](https://github.com/xamarin/xamarin-macios/pull/15411) <br>  |
 | **Carbon** | - | - | - | [b1](Carbon-macOS-xcode14.0-beta1) **???** <br>  |
 | CarPlay | [~~b1~~](CarPlay-iOS-xcode14.0-beta1) [PR15403](https://github.com/xamarin/xamarin-macios/pull/15403) <br>  [~~b2~~](CarPlay-iOS-xcode14.0-beta2) [PR15403](https://github.com/xamarin/xamarin-macios/pull/15403) <br>  | - | - | - |
