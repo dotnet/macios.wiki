@@ -125,7 +125,7 @@
 | **vImage** | [b1](vImage-iOS-xcode14.0-beta1) **???** <br>  | [b1](vImage-tvOS-xcode14.0-beta1) **???** <br>  | [b1](vImage-watchOS-xcode14.0-beta1) **???** <br>  | [b1](vImage-macOS-xcode14.0-beta1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode14.0-beta1) **???** <br>  | [b1](Vision-tvOS-xcode14.0-beta1) **???** <br>  [b2](Vision-tvOS-xcode14.0-beta2) **???** <br>  | - | [b1](Vision-macOS-xcode14.0-beta1) **???** <br>  |
 | **VisionKit** | [b1](VisionKit-iOS-xcode14.0-beta1) **???** <br>  | - | - | [b1](VisionKit-macOS-xcode14.0-beta1) **???** <br>  |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode14.0-beta1) **???** <br>  [b2](WatchKit-watchOS-xcode14.0-beta2) **???** <br>  | - |
+| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode14.0-beta1) **mandel** <br>  [b2](WatchKit-watchOS-xcode14.0-beta2) **mandel** <br>  | - |
 | WebKit | [~~b1~~](WebKit-iOS-xcode14.0-beta1) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  [~~b2~~](WebKit-iOS-xcode14.0-beta2) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  [~~b3~~](WebKit-iOS-xcode14.0-beta3) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  | - | - | [~~b1~~](WebKit-macOS-xcode14.0-beta1) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  [~~b3~~](WebKit-macOS-xcode14.0-beta3) [PR15525](https://github.com/xamarin/xamarin-macios/pull/15525) <br>  |
 | ~~WidgetKit~~ | - | - | [~~b1~~](WidgetKit-watchOS-xcode14.0-beta1) *nothing* <br>  | - |
 ### ❓ HOWTO
