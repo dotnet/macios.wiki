@@ -68,7 +68,7 @@
 | ~~HomeKit~~ | [~~b1~~](HomeKit-iOS-xcode14.0-beta1) *nothing* <br>  [~~b2~~](HomeKit-iOS-xcode14.0-beta2) *nothing* <br>  | [~~b1~~](HomeKit-tvOS-xcode14.0-beta1) *nothing* <br>  [~~b2~~](HomeKit-tvOS-xcode14.0-beta2) *nothing* <br>  | [~~b1~~](HomeKit-watchOS-xcode14.0-beta1) *nothing* <br>  [~~b2~~](HomeKit-watchOS-xcode14.0-beta2) *nothing* <br>  | - |
 | **IdentityLookup** | [b1](IdentityLookup-iOS-xcode14.0-beta1) **???** <br>  | - | - | [b1](IdentityLookup-macOS-xcode14.0-beta1) **???** <br>  |
 | **ImageIO** | [b1](ImageIO-iOS-xcode14.0-beta1) **???** <br>  [b3](ImageIO-iOS-xcode14.0-beta3) **???** <br>  | [b1](ImageIO-tvOS-xcode14.0-beta1) **???** <br>  [b3](ImageIO-tvOS-xcode14.0-beta3) **???** <br>  | [b1](ImageIO-watchOS-xcode14.0-beta1) **???** <br>  [b3](ImageIO-watchOS-xcode14.0-beta3) **???** <br>  | [b1](ImageIO-macOS-xcode14.0-beta1) **???** <br>  [b3](ImageIO-macOS-xcode14.0-beta3) **???** <br>  |
-| **ImageKit** | - | - | - | [b1](ImageKit-macOS-xcode14.0-beta1) **???** <br>  |
+| **ImageKit** | - | - | - | [b1](ImageKit-macOS-xcode14.0-beta1) **issoto** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode14.0-beta1) **???** <br>  | [b1](Intents-tvOS-xcode14.0-beta1) **???** <br>  | [b1](Intents-watchOS-xcode14.0-beta1) **???** <br>  | [b1](Intents-macOS-xcode14.0-beta1) **???** <br>  |
 | **IntentsUI** | - | - | - | [b1](IntentsUI-macOS-xcode14.0-beta1) **???** <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode14.0-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode14.0-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode14.0-beta1) **???** <br>  |
