@@ -113,7 +113,7 @@
 | **Speech** | [b1](Speech-iOS-xcode14.0-beta1) **???** <br>  [b2](Speech-iOS-xcode14.0-beta2) **???** <br>  | - | - | [b1](Speech-macOS-xcode14.0-beta1) **???** <br>  [b2](Speech-macOS-xcode14.0-beta2) **???** <br>  |
 | **SpeechSynthesis** | - | - | - | [b1](SpeechSynthesis-macOS-xcode14.0-beta1) **???** <br>  |
 | **SpriteKit** | [b1](SpriteKit-iOS-xcode14.0-beta1) **???** <br>  | [b1](SpriteKit-tvOS-xcode14.0-beta1) **???** <br>  | [b1](SpriteKit-watchOS-xcode14.0-beta1) **???** <br>  | [b1](SpriteKit-macOS-xcode14.0-beta1) **???** <br>  |
-| **StoreKit** | [b1](StoreKit-iOS-xcode14.0-beta1) **???** <br>  | [b1](StoreKit-tvOS-xcode14.0-beta1) **???** <br>  | [b1](StoreKit-watchOS-xcode14.0-beta1) **???** <br>  | [b1](StoreKit-macOS-xcode14.0-beta1) **???** <br>  |
+| **StoreKit** | [b1](StoreKit-iOS-xcode14.0-beta1) **mandel** <br>  | [b1](StoreKit-tvOS-xcode14.0-beta1) **mandel** <br>  | [b1](StoreKit-watchOS-xcode14.0-beta1) **mandel** <br>  | [b1](StoreKit-macOS-xcode14.0-beta1) **mandel** <br>  |
 | ~~SystemConfiguration~~ | [~~b1~~](SystemConfiguration-iOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](SystemConfiguration-tvOS-xcode14.0-beta1) *nothing* <br>  | - | [~~b1~~](SystemConfiguration-macOS-xcode14.0-beta1) *nothing* <br>  |
 | ThreadNetwork | [~~b1~~](ThreadNetwork-iOS-xcode14.0-beta1) [PR15555](https://github.com/xamarin/xamarin-macios/pull/15555) <br>  | - | - | - |
 | TVServices | - | [~~b2~~](TVServices-tvOS-xcode14.0-beta2) [PR15553](https://github.com/xamarin/xamarin-macios/pull/15553) <br>  | - | - |
