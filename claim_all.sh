@@ -9,9 +9,9 @@ FRAMEWORK=Foundation
 RELEASE=xcode14.0
 
 # What person/URL should be put on the 2nd line
-OWNER=https://github.com/xamarin/xamarin-macios/pull/15579/
+OWNER=notaperson
 
 # Should clear claimed files of their diffs
-CLEAR=true
+CLEAR=false
 
 fd ^$FRAMEWORK $RELEASE -x ./support/claim.csharp $OWNER $CLEAR
