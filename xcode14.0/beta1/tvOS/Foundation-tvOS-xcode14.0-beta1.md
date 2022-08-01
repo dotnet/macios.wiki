@@ -1,5 +1,2 @@
 #Foundation.framework
-## chamons
-``` diff
-Diff is identical to iOS
-```
+https://github.com/xamarin/xamarin-macios/pull/15579/
