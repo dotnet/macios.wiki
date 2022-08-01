@@ -7,10 +7,18 @@ using System.Text;
 
 var args = Environment.GetCommandLineArgs ();
 var owner = args [2];
-var file = args [3];
+var clear = bool.Parse (args[3]);
+var file = args [4];
 
 var lines = File.ReadAllLines (file);
-lines[1] = owner.Contains ("http") ? owner : "## " + owner;
-File.WriteAllLines (file, lines);
+if (lines.Length > 2) {
+    lines[1] = owner.Contains ("http") ? owner : "## " + owner;
+
+    if (clear) {
+        lines = lines.Take (2).ToArray();
+    }
+
+    File.WriteAllLines (file, lines);
+}
 
 Environment.Exit (0);
