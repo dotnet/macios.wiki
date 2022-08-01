@@ -8,6 +8,6 @@ FRAMEWORK=Foundation
 # Could also be a specific beta: xcode13.0/beta2
 RELEASE=xcode13.0
 
-NAME=yourname
+OWNER=yourname
 
-fd ^$FRAMEWORK $RELEASE -X sed -i '' "2s/.*/## $NAME/"
+fd ^$FRAMEWORK $RELEASE -x ./claim.csharp $OWNER
