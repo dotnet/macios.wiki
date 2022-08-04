@@ -103,7 +103,7 @@
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode14.0-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode14.0-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode14.0-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode14.0-beta1) **???** <br>  | - | - | - |
 | **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode14.0-beta1) **???** <br>  |
-| **ReplayKit** | [b1](ReplayKit-iOS-xcode14.0-beta1) **???** <br>  | [b1](ReplayKit-tvOS-xcode14.0-beta1) **???** <br>  | - | [b1](ReplayKit-macOS-xcode14.0-beta1) **???** <br>  |
+| ~~ReplayKit~~ | [~~b1~~](ReplayKit-iOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](ReplayKit-tvOS-xcode14.0-beta1) *nothing* <br>  | - | [~~b1~~](ReplayKit-macOS-xcode14.0-beta1) *nothing* <br>  |
 | ~~RoomPlan~~ | [~~b1~~](RoomPlan-iOS-xcode14.0-beta1) *nothing* <br>  | - | - | - |
 | **SafariServices** | [b1](SafariServices-iOS-xcode14.0-beta1) **mandel** <br>  | - | - | - |
 | ~~SceneKit~~ | [~~b1~~](SceneKit-iOS-xcode14.0-beta1) *nothing* <br>  [~~b2~~](SceneKit-iOS-xcode14.0-beta2) *nothing* <br>  | [~~b1~~](SceneKit-tvOS-xcode14.0-beta1) *nothing* <br>  [~~b2~~](SceneKit-tvOS-xcode14.0-beta2) *nothing* <br>  | [~~b1~~](SceneKit-watchOS-xcode14.0-beta1) *nothing* <br>  [~~b2~~](SceneKit-watchOS-xcode14.0-beta2) *nothing* <br>  | [~~b1~~](SceneKit-macOS-xcode14.0-beta1) *nothing* <br>  [~~b2~~](SceneKit-macOS-xcode14.0-beta2) *nothing* <br>  |
