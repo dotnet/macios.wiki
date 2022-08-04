@@ -102,7 +102,7 @@
 | **PushToTalk** | [b1](PushToTalk-iOS-xcode14.0-beta1) **???** <br>  [b2](PushToTalk-iOS-xcode14.0-beta2) **???** <br>  [b4](PushToTalk-iOS-xcode14.0-beta4) **???** <br>  | - | [b1](PushToTalk-watchOS-xcode14.0-beta1) **???** <br>  [b2](PushToTalk-watchOS-xcode14.0-beta2) **???** <br>  | [b1](PushToTalk-macOS-xcode14.0-beta1) **???** <br>  [b2](PushToTalk-macOS-xcode14.0-beta2) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode14.0-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode14.0-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode14.0-beta1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode14.0-beta1) **???** <br>  | - | - | - |
-| **QuickLookUI** | - | - | - | [b1](QuickLookUI-macOS-xcode14.0-beta1) **???** <br>  |
+| ~~QuickLookUI~~ | - | - | - | [~~b1~~](QuickLookUI-macOS-xcode14.0-beta1) *nothing* <br>  |
 | ~~ReplayKit~~ | [~~b1~~](ReplayKit-iOS-xcode14.0-beta1) *nothing* <br>  | [~~b1~~](ReplayKit-tvOS-xcode14.0-beta1) *nothing* <br>  | - | [~~b1~~](ReplayKit-macOS-xcode14.0-beta1) *nothing* <br>  |
 | ~~RoomPlan~~ | [~~b1~~](RoomPlan-iOS-xcode14.0-beta1) *nothing* <br>  | - | - | - |
 | **SafariServices** | [b1](SafariServices-iOS-xcode14.0-beta1) **mandel** <br>  | - | - | - |
