@@ -26,25 +26,5 @@ diff -ruN /Applications/Xcode_14.0.0-beta4.app/Contents/Developer/Platforms/MacO
 +
  - (instancetype)initWithSize:(NSSize)size NS_DESIGNATED_INITIALIZER;
  - (instancetype)initWithCoder:(NSCoder *)coder NS_DESIGNATED_INITIALIZER;
- 
-diff -ruN /Applications/Xcode_14.0.0-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachmentCell.h /Applications/Xcode_14.0.0-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachmentCell.h
---- /Applications/Xcode_14.0.0-beta4.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachmentCell.h	2022-07-22 00:15:06.000000000 -0400
-+++ /Applications/Xcode_14.0.0-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachmentCell.h	2022-08-04 23:48:31.000000000 -0400
-@@ -13,6 +13,7 @@
- NS_ASSUME_NONNULL_BEGIN
- APPKIT_API_UNAVAILABLE_BEGIN_MACCATALYST
- 
-+#if !TARGET_OS_IPHONE
- // These are the only methods required of cells in text attachments... The default NSCell class implements most of these; the NSTextAttachmentCell class is a subclass which implements all and provides some additional functionality.
- API_UNAVAILABLE(macCatalyst)
- @protocol NSTextAttachmentCell <NSObject>
-@@ -36,6 +37,7 @@
- // Simple class to provide basic attachment cell functionality. By default this class causes NSTextView to send out delegate messages when the attachment is clicked on or dragged.
- @interface NSTextAttachmentCell : NSCell <NSTextAttachmentCell>
- @end
-+#endif // !TARGET_OS_IPHONE
- 
- API_UNAVAILABLE_END
- NS_ASSUME_NONNULL_END
 
 ```
