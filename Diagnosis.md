@@ -33,6 +33,10 @@ uploaded to issues.
 1. Install the [Project System Tools extension][3].
 2. Follow the instructions to save a `*.binlog` to disk.
 
+### View binary build logs
+
+If you want to have a look at the binary build log yourself, you can do so here: https://live.msbuildlog.com/
+
 ## Diagnostic build logs
 
 If it's not possible to get a binary build log, a diagnostic (text) build log could also be provided.
