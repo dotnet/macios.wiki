@@ -73,7 +73,7 @@
 | ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode14.0-beta1) *nothing* <br>  |
 | Intents | [~~b1~~](Intents-iOS-xcode14.0-beta1) [PR15703](https://github.com/xamarin/xamarin-macios/pull/15703) <br>  | [~~b1~~](Intents-tvOS-xcode14.0-beta1) [PR15703](https://github.com/xamarin/xamarin-macios/pull/15703) <br>  | [~~b1~~](Intents-watchOS-xcode14.0-beta1) [PR15703](https://github.com/xamarin/xamarin-macios/pull/15703) <br>  | [~~b1~~](Intents-macOS-xcode14.0-beta1) [PR15703](https://github.com/xamarin/xamarin-macios/pull/15703) <br>  |
 | IntentsUI | - | - | - | [~~b1~~](IntentsUI-macOS-xcode14.0-beta1) [PR15704](https://github.com/xamarin/xamarin-macios/pull/15704) <br>  |
-| **IOSurface** | [b1](IOSurface-iOS-xcode14.0-beta1) **mandel** <br>  | [b1](IOSurface-tvOS-xcode14.0-beta1) **mandel** <br>  | - | [b1](IOSurface-macOS-xcode14.0-beta1) **mandel** <br>  |
+| IOSurface | [~~b1~~](IOSurface-iOS-xcode14.0-beta1) [PR15706](https://github.com/xamarin/xamarin-macios/pull/15706) <br>  | [~~b1~~](IOSurface-tvOS-xcode14.0-beta1) [PR15706](https://github.com/xamarin/xamarin-macios/pull/15706) <br>  | - | [~~b1~~](IOSurface-macOS-xcode14.0-beta1) [PR15706](https://github.com/xamarin/xamarin-macios/pull/15706) <br>  |
 | **iTunesLibrary** | - | - | - | [b5](iTunesLibrary-macOS-xcode14.0-beta5) **???** <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode14.0-beta1) **???** <br>  [b2](LaunchServices-macOS-xcode14.0-beta2) **???** <br>  |
 | **LinkPresentation** | [b1](LinkPresentation-iOS-xcode14.0-beta1) **???** <br>  | [b1](LinkPresentation-tvOS-xcode14.0-beta1) **???** <br>  | - | [b1](LinkPresentation-macOS-xcode14.0-beta1) **???** <br>  |
