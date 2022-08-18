@@ -72,7 +72,7 @@
 | **ImageIO** | [b1](ImageIO-iOS-xcode14.0-beta1) **???** <br>  [b3](ImageIO-iOS-xcode14.0-beta3) **???** <br>  | [b1](ImageIO-tvOS-xcode14.0-beta1) **???** <br>  [b3](ImageIO-tvOS-xcode14.0-beta3) **???** <br>  | [b1](ImageIO-watchOS-xcode14.0-beta1) **???** <br>  [b3](ImageIO-watchOS-xcode14.0-beta3) **???** <br>  | [b1](ImageIO-macOS-xcode14.0-beta1) **???** <br>  [b3](ImageIO-macOS-xcode14.0-beta3) **???** <br>  |
 | ~~ImageKit~~ | - | - | - | [~~b1~~](ImageKit-macOS-xcode14.0-beta1) *nothing* <br>  |
 | Intents | [~~b1~~](Intents-iOS-xcode14.0-beta1) [PR15703](https://github.com/xamarin/xamarin-macios/pull/15703) <br>  | [~~b1~~](Intents-tvOS-xcode14.0-beta1) [PR15703](https://github.com/xamarin/xamarin-macios/pull/15703) <br>  | [~~b1~~](Intents-watchOS-xcode14.0-beta1) [PR15703](https://github.com/xamarin/xamarin-macios/pull/15703) <br>  | [~~b1~~](Intents-macOS-xcode14.0-beta1) [PR15703](https://github.com/xamarin/xamarin-macios/pull/15703) <br>  |
-| **IntentsUI** | - | - | - | [b1](IntentsUI-macOS-xcode14.0-beta1) **mandel** <br>  |
+| IntentsUI | - | - | - | [~~b1~~](IntentsUI-macOS-xcode14.0-beta1) [PR15704](https://github.com/xamarin/xamarin-macios/pull/15704) <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode14.0-beta1) **???** <br>  | [b1](IOSurface-tvOS-xcode14.0-beta1) **???** <br>  | - | [b1](IOSurface-macOS-xcode14.0-beta1) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b5](iTunesLibrary-macOS-xcode14.0-beta5) **???** <br>  |
 | **LaunchServices** | - | - | - | [b1](LaunchServices-macOS-xcode14.0-beta1) **???** <br>  [b2](LaunchServices-macOS-xcode14.0-beta2) **???** <br>  |
