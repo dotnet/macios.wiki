@@ -1,138 +1,8 @@
 #AppKit.framework
-##alexsoto
+https://github.com/xamarin/xamarin-macios/pull/15778
 
 ``` diff
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes	2022-02-17 00:00:59.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes	2022-05-28 21:39:42.000000000 -0400
-@@ -6089,6 +6089,11 @@
-   - Selector: "textLayoutFragmentForPosition:"
-     MethodKind: Instance
-     SwiftName: textLayoutFragment(for:)
-+- Name: NSTextListElement
-+  Methods:
-+  - Selector: "childElements"
-+    MethodKind: Instance
-+    SwiftName: children
- - Name: NSTextRange
-   Methods:
-   - Selector: "containsLocation:"
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h	2022-02-17 00:12:58.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h	2022-05-28 21:56:43.000000000 -0400
-@@ -12,6 +12,7 @@
- #import <AppKit/AppKitErrors.h>
- #import <AppKit/NSGraphicsContext.h>
- #import <AppKit/NSAccessibility.h>
-+#import <AppKit/NSAccessibilityColor.h>
- #import <AppKit/NSActionCell.h>
- #import <AppKit/NSAlert.h>
- #import <AppKit/NSAnimationContext.h>
-@@ -154,6 +155,7 @@
- #import <AppKit/NSRunningApplication.h>
- #import <AppKit/NSComboBox.h>
- #import <AppKit/NSComboBoxCell.h>
-+#import <AppKit/NSComboButton.h>
- #import <AppKit/NSTableCellView.h>
- #import <AppKit/NSTableColumn.h>
- #import <AppKit/NSTableHeaderCell.h>
-@@ -260,12 +262,14 @@
- #import <AppKit/NSStepperTouchBarItem.h>
- #import <AppKit/NSTintConfiguration.h>
- #import <AppKit/NSSearchToolbarItem.h>
-+#import <AppKit/NSPreviewRepresentingActivityItem.h>
- 
- #import <AppKit/NSTextRange.h>
- #import <AppKit/NSTextSelection.h>
- #import <AppKit/NSTextSelectionNavigation.h>
- #import <AppKit/NSTextContentManager.h>
- #import <AppKit/NSTextElement.h>
-+#import <AppKit/NSTextListElement.h>
- #import <AppKit/NSTextLayoutFragment.h>
- #import <AppKit/NSTextLayoutManager.h>
- #import <AppKit/NSTextLineFragment.h>
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBox.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBox.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBox.h	2022-02-23 10:56:57.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSBox.h	2022-05-31 15:03:15.000000000 -0400
-@@ -85,6 +85,5 @@
- 
- 
- 
--
- API_UNAVAILABLE_END
- NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionView.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionView.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionView.h	2022-02-23 10:57:04.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionView.h	2022-05-31 15:03:22.000000000 -0400
-@@ -91,7 +91,7 @@
- /* An NSCollectionViewItem associates a visual representation (view subtree) with a representedObject of arbitrary type.  It also tracks whether the representedObject is part of the enclosing NSCollectionView's current selection.  Note that NSCollectionViewItem inherits some useful properties -- in particular, "representedObject" and "view" -- from NSViewController.
- */
- 
--API_AVAILABLE(macos(10.5))
-+APPKIT_EXTERN API_AVAILABLE(macos(10.5))
- @interface NSCollectionViewItem : NSViewController <NSCopying, NSCollectionViewElement>
- 
- /* Non-retained backlink to the containing CollectionView.
-@@ -123,7 +123,7 @@
-     
- /* An NSCollectionView presents an ordered collection of items, with flexible, customizable appearance and layout.  The user may be permitted to select items, and/or drag items into and out of the CollectionView.
- */
--API_AVAILABLE(macos(10.5))
-+APPKIT_EXTERN API_AVAILABLE(macos(10.5))
- @interface NSCollectionView : NSView <NSDraggingSource, NSDraggingDestination>
- 
- #pragma mark *** Data Source / Model Objects ***
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewFlowLayout.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewFlowLayout.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewFlowLayout.h	2022-02-23 10:56:57.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewFlowLayout.h	2022-05-31 15:03:15.000000000 -0400
-@@ -40,7 +40,7 @@
- 
- @end
- 
--API_AVAILABLE(macos(10.11))
-+APPKIT_EXTERN API_AVAILABLE(macos(10.11))
- @interface NSCollectionViewFlowLayout : NSCollectionViewLayout
- 
- @property CGFloat minimumLineSpacing;
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewLayout.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewLayout.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewLayout.h	2022-02-23 10:57:03.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCollectionViewLayout.h	2022-05-31 15:03:21.000000000 -0400
-@@ -36,7 +36,7 @@
- @class NSCollectionView;
- @class NSNib;
- 
--API_AVAILABLE(macos(10.11))
-+APPKIT_EXTERN API_AVAILABLE(macos(10.11))
- @interface NSCollectionViewLayoutAttributes : NSObject <NSCopying>
- 
- @property NSRect frame;
-@@ -64,7 +64,7 @@
-     NSCollectionUpdateActionNone
- } API_AVAILABLE(macos(10.11));
- 
--API_AVAILABLE(macos(10.11))
-+APPKIT_EXTERN API_AVAILABLE(macos(10.11))
- @interface NSCollectionViewUpdateItem : NSObject
- 
- @property (nullable, readonly) NSIndexPath *indexPathBeforeUpdate; // nil for NSCollectionUpdateActionInsert
-@@ -73,7 +73,7 @@
- 
- @end
- 
--API_AVAILABLE(macos(10.11))
-+APPKIT_EXTERN API_AVAILABLE(macos(10.11))
- @interface NSCollectionViewLayoutInvalidationContext : NSObject
- 
- @property (readonly) BOOL invalidateEverything; // set to YES when invalidation occurs because the collection view is sent -reloadData
-@@ -93,7 +93,7 @@
- 
- /* The NSCollectionViewLayout class is provided as an abstract class for subclassing to define custom collection layouts.  Defining a custom layout is an advanced operation intended for applications with complex needs.
- */
--API_AVAILABLE(macos(10.11))
-+APPKIT_EXTERN API_AVAILABLE(macos(10.11))
- @interface NSCollectionViewLayout : NSObject <NSCoding>
- 
- /* Methods in this class are meant to be overridden and will be called by its collection view to gather layout information.  To get the truth on the current state of the collection view, call methods on NSCollectionView rather than these.
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorWell.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorWell.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorWell.h	2022-02-17 00:13:01.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSColorWell.h	2022-05-31 15:03:25.000000000 -0400
@@ -248,17 +118,7 @@ diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.pla
 +
 +API_UNAVAILABLE_END
 +NS_ASSUME_NONNULL_END
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFont.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFont.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFont.h	2022-02-23 10:56:54.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFont.h	2022-05-31 15:03:12.000000000 -0400
-@@ -21,7 +21,6 @@
- */
- APPKIT_EXTERN const CGFloat * NSFontIdentityMatrix;
- 
--NS_AUTOMATED_REFCOUNT_WEAK_UNAVAILABLE
- @interface NSFont : NSObject <NSCopying, NSSecureCoding>
- 
- /********* Factory *********/
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2022-02-23 10:57:04.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSImage.h	2022-05-31 15:03:21.000000000 -0400
@@ -404,22 +264,7 @@ diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.pla
 -*/
 -
 -#warning NSMovieView is deprecated, and does not exist on 64-bit architectures. This header will be removed from the framework in a future release.
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControl.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControl.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControl.h	2022-02-23 10:56:59.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPathControl.h	2022-05-31 15:03:17.000000000 -0400
-@@ -128,9 +128,9 @@
- 
- @interface NSPathControl (NSDeprecated)
- 
--- (nullable NSPathComponentCell *)clickedPathComponentCell API_DEPRECATED("Use -clickedPathItem instead", macos(10.0,10.14));
--- (NSArray<NSPathComponentCell *> *)pathComponentCells API_DEPRECATED("Use -pathItems instead", macos(10.0,10.14));
--- (void)setPathComponentCells:(NSArray<NSPathComponentCell *> *)cells API_DEPRECATED("Use -setPathItems: instead", macos(10.0,10.14));
-+- (nullable NSPathComponentCell *)clickedPathComponentCell API_DEPRECATED("Use the clickedPathItem property instead", macos(10.0,10.14));
-+- (NSArray<NSPathComponentCell *> *)pathComponentCells API_DEPRECATED("Use the pathItems property instead", macos(10.0,10.14));
-+- (void)setPathComponentCells:(NSArray<NSPathComponentCell *> *)cells API_DEPRECATED("Use the pathItems property instead", macos(10.0,10.14));
- 
- @end
- 
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPreviewRepresentingActivityItem.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPreviewRepresentingActivityItem.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPreviewRepresentingActivityItem.h	1969-12-31 19:00:00.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSPreviewRepresentingActivityItem.h	2022-05-31 15:03:25.000000000 -0400
@@ -510,73 +355,10 @@ diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.pla
 -*/
 -
 -#warning NSQuickDrawView is deprecated, and does not exist on 64-bit architectures. This header will be removed from the framework in a future release.
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSResponder.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSResponder.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSResponder.h	2022-02-23 10:56:55.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSResponder.h	2022-05-31 15:03:13.000000000 -0400
-@@ -112,6 +112,7 @@
- 
- /* This protocol contains a large number of methods intended for use as key binding commands.  NSResponder does not implement any of them.  NSTextView implements a certain subset of them (see the NSTextView.h header).  Your responder subclasses can implement any that make sense.  You can make up your own as well, but you should use these if the concepts map.  If your view is key and uses key binding and the user types a key sequence which is bound to a command which is not implemented in your class, it is OK, nothing will happen by default.
- */
-+NS_SWIFT_UI_ACTOR
- @protocol NSStandardKeyBindingResponding <NSObject>
- @optional
- 
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h	2022-02-23 10:56:55.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSScroller.h	2022-05-31 15:03:13.000000000 -0400
-@@ -1,7 +1,7 @@
- /*
- 	NSScroller.h
- 	Application Kit
--	Copyright (c) 1994-2021, Apple Inc.
-+	Copyright (c) 1994-2022, Apple Inc.
- 	All rights reserved.
- */
- 
-@@ -41,7 +41,7 @@
- 
- @interface NSScroller : NSControl
- 
--/* A subclass of NSScroller can override this method to certify that its customizations are compatible with 10.7's new iOS-like "Overlay" scroller style and behaviors.  By default, AppKit assumes that instances of NSScroller subclasses may not be compatible with the way that Overlay scrollers are presented, and falls back to the more compatible 10.6-like scroller metrics and behavior for subclassed scrollers.  The recommended override technique for a subclass "MyCustomScroller" that wants to delcare itself compatible with Overlay scroller presentation is:
-+/* A subclass of NSScroller can override this method to certify that its customizations are compatible with 10.7's new iOS-like "Overlay" scroller style and behaviors.  By default, AppKit assumes that instances of NSScroller subclasses may not be compatible with the way that Overlay scrollers are presented, and falls back to the more compatible 10.6-like scroller metrics and behavior for subclassed scrollers.  The recommended override technique for a subclass "MyCustomScroller" that wants to declare itself compatible with Overlay scroller presentation is:
- 
-     @implementation MyCustomScroller
-     ...
-@@ -59,11 +59,11 @@
- */
- @property (class, readonly, getter=isCompatibleWithOverlayScrollers) BOOL compatibleWithOverlayScrollers API_AVAILABLE(macos(10.7));
- 
--/* Returns the with for scrollers of the receiving class, given the specified controlSize and scrollerStyle.  This method should be used in preference to +scrollerWidthForControlSize:, which assumes a scrollerStyle of NSScrollerStyleLegacy, and +scrollerWidth:, which assumes that and a controlSize of NSRegularControlSize.
-+/* Returns the width for scrollers of the receiving class, given the specified controlSize and scrollerStyle.  This method should be used in preference to +scrollerWidthForControlSize:, which assumes a scrollerStyle of NSScrollerStyleLegacy, and +scrollerWidth:, which assumes that and a controlSize of NSRegularControlSize.
- */
- + (CGFloat)scrollerWidthForControlSize:(NSControlSize)controlSize scrollerStyle:(NSScrollerStyle)scrollerStyle API_AVAILABLE(macos(10.7));
- 
--/* Returns the style of scrollers that applications should use wherever possible.  This value is determined by the Appearance preference panel's "Show scroll bars" setting for the current user, and -- when the user's prefernce is set to "Automatically based on input device" -- by the set of built-in and connected pointing devices and the user's scroll capability preference settings for them.  The preferredScrollerStyle will therefore change over time, and applications should be prepared to adapt their user interfaces to the new scroller style if needed.  In most cases, the updating is automatic: When the preferredScrollerStyle changes, AppKit notifies all NSScrollView instances, sending -setScrollerStyle: to each with the new style, which causees each NSScrollView to automatically re-tile (update its layout) to adapt to the new scroller style.  Some NSScrollView instances may refuse the new scroller style setting if they cannot accommodate it for compatibility reasons (presence of accessory views or legacy scroller subclasses prevent use of Overlay scrollers), but most instances will switch to the specified new preferredScrollerStyle.  Clients that wish to be notified of changes to +preferredScrollerStyle's return value can subscribe to NSPreferredScrollerStyleDidChangeNotification (declared below).
-+/* Returns the style of scrollers that applications should use wherever possible.  This value is determined by the Appearance preference panel's "Show scroll bars" setting for the current user, and -- when the user's preference is set to "Automatically based on input device" -- by the set of built-in and connected pointing devices and the user's scroll capability preference settings for them.  The preferredScrollerStyle will therefore change over time, and applications should be prepared to adapt their user interfaces to the new scroller style if needed.  In most cases, the updating is automatic: When the preferredScrollerStyle changes, AppKit notifies all NSScrollView instances, sending -setScrollerStyle: to each with the new style, which causes each NSScrollView to automatically re-tile (update its layout) to adapt to the new scroller style.  Some NSScrollView instances may refuse the new scroller style setting if they cannot accommodate it for compatibility reasons (presence of accessory views or legacy scroller subclasses prevent use of Overlay scrollers), but most instances will switch to the specified new preferredScrollerStyle.  Clients that wish to be notified of changes to +preferredScrollerStyle's return value can subscribe to NSPreferredScrollerStyleDidChangeNotification (declared below).
- */
- @property (class, readonly) NSScrollerStyle preferredScrollerStyle API_AVAILABLE(macos(10.7));
- 
-@@ -110,7 +110,7 @@
- 
- @interface NSScroller(NSDeprecated)
- 
--/* Returns the with for scrollers of the receiving class, given the specified controlSize and assuming a scrollerStyle of NSScrollerStyleLegacy.
-+/* Returns the width for scrollers of the receiving class, given the specified controlSize and assuming a scrollerStyle of NSScrollerStyleLegacy.
-  */
- + (CGFloat)scrollerWidthForControlSize:(NSControlSize)controlSize API_DEPRECATED("Use +scrollerWidthForControlSize:scrollerStyle: instead", macos(10.0,10.7));
- 
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h	2022-02-23 10:57:00.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSharingService.h	2022-05-31 15:03:17.000000000 -0400
-@@ -12,7 +12,7 @@
- #import <Foundation/NSObject.h>
- #import <Foundation/NSArray.h>
- 
--@class NSString, NSImage, NSView, NSError, NSWindow;
-+@class NSString, NSImage, NSMenuItem, NSView, NSError, NSWindow;
- @class CKShare, CKContainer;
- 
- NS_ASSUME_NONNULL_BEGIN
 @@ -102,7 +102,7 @@
   Returns a list of NSSharingServices which could share all the provided items together. sharingServicesForItems can be used to build a custom UI, or to populate a contextual NSMenu.
   The items represent the objects to be shared and must conform to the <NSPasteboardWriting> protocol or be an NSItemProvider or an NSDocument. (e.g. NSString, NSImage, NSURL, etc.)
@@ -598,47 +380,7 @@ diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.pla
  @end
  
  
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitView.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitView.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitView.h	2022-02-23 10:56:59.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSSplitView.h	2022-05-31 15:03:17.000000000 -0400
-@@ -68,7 +68,7 @@
- - (BOOL)isSubviewCollapsed:(NSView *)subview;
- 
- 
--/* Divider indices are zero-based, with the topmost (in horizontal split views) or leftmost (vertical) divider having an index of 0.
-+/* Divider indices are zero-based, with the topmost (in horizontal split views) or leading most (vertical) divider having an index of 0.
- */
- 
- /* Get the minimum or maximum possible position of a divider. The position is "possible" in that it is dictated by the bounds of this view and the current position of other dividers. ("Allowable" positions are those that result from letting the delegate apply constraints to the possible positions.) You can invoke these methods to determine the range of values that can be usefully passed to -setPosition:ofDividerAtIndex:. You can also invoke them from delegate methods like -splitView:constrainSplitPosition:ofSubviewAt: to implement relatively complex behaviors that depend on the current state of the split view. The results of invoking these methods when -adjustSubviews has not been invoked recently enough for the subview frames to be valid are undefined.
-@@ -157,24 +157,24 @@
- */
- - (CGFloat)splitView:(NSSplitView *)splitView constrainSplitPosition:(CGFloat)proposedPosition ofSubviewAt:(NSInteger)dividerIndex;
- 
--/* Given that a split view has been resized but has not yet adjusted its subviews to accomodate the new size, and given the former size of the split view, adjust the subviews to accomodate the new size of the split view. If a split view has no delegate, or if its delegate does not respond to this message, the split view behaves as if it has a delegate that responds to this message by merely sending the split view an -adjustSubviews message.
-+/* Given that a split view has been resized but has not yet adjusted its subviews to accommodate the new size, and given the former size of the split view, adjust the subviews to accommodate the new size of the split view. If a split view has no delegate, or if its delegate does not respond to this message, the split view behaves as if it has a delegate that responds to this message by merely sending the split view an -adjustSubviews message.
- 
- Delegates that respond to this message should adjust the frames of the uncollapsed subviews so that they exactly fill the split view with room for dividers in between, taking its new size into consideration. The thickness of dividers can be determined by sending the split view a -dividerThickness message.
- */
- - (void)splitView:(NSSplitView *)splitView resizeSubviewsWithOldSize:(NSSize)oldSize;
- 
- 
--/* Given that a split view has been resized and is adjusting its subviews to accomodate the new size, return YES if -adjustSubviews can change the size of the indexed subview, NO otherwise. -adjustSubviews may change the origin of the indexed subview regardless of what this method returns. -adjustSubviews may also resize otherwise nonresizable subviews to prevent an invalid subview layout. If a split view has no delegate, or if its delegate does not respond to this message, the split view behaves as if it has a delegate that returns YES when sent this message.
-+/* Given that a split view has been resized and is adjusting its subviews to accommodate the new size, return YES if -adjustSubviews can change the size of the indexed subview, NO otherwise. -adjustSubviews may change the origin of the indexed subview regardless of what this method returns. -adjustSubviews may also resize otherwise nonresizable subviews to prevent an invalid subview layout. If a split view has no delegate, or if its delegate does not respond to this message, the split view behaves as if it has a delegate that returns YES when sent this message.
-  */
- - (BOOL)splitView:(NSSplitView *)splitView shouldAdjustSizeOfSubview:(NSView *)view API_AVAILABLE(macos(10.6));
- 
- 
- 
--/* Given that a split view has been resized and is adjusting its subviews to accomodate the new size, or that the user is dragging a divider, return YES to allow the divider to be dragged or adjusted off the edge of the split view where it will not be visible. If a split view has no delegate, or if its delegate does not respond to this message, the split view behaves as if it has a delegate that returns NO when sent this message.
-+/* Given that a split view has been resized and is adjusting its subviews to accommodate the new size, or that the user is dragging a divider, return YES to allow the divider to be dragged or adjusted off the edge of the split view where it will not be visible. If a split view has no delegate, or if its delegate does not respond to this message, the split view behaves as if it has a delegate that returns NO when sent this message.
- */
- - (BOOL)splitView:(NSSplitView *)splitView shouldHideDividerAtIndex:(NSInteger)dividerIndex API_AVAILABLE(macos(10.5));
- 
--/* Given the drawn frame of a divider (in the coordinate system established by the split view's bounds), return the frame in which mouse clicks should initiate divider dragging. If a split view has no delegate, or if its delegate does not respond to this message, the split view behaves as if it has a delegate that returns proposedEffectiveRect when sent this message. A split view with thick dividers proposes the drawn frame as the effective frame. A split view with thin dividers proposes an effective frame that's a litte larger than the drawn frame, to make it easier for the user to actually grab the divider.
-+/* Given the drawn frame of a divider (in the coordinate system established by the split view's bounds), return the frame in which mouse clicks should initiate divider dragging. If a split view has no delegate, or if its delegate does not respond to this message, the split view behaves as if it has a delegate that returns proposedEffectiveRect when sent this message. A split view with thick dividers proposes the drawn frame as the effective frame. A split view with thin dividers proposes an effective frame that's a little larger than the drawn frame, to make it easier for the user to actually grab the divider.
- */
- - (NSRect)splitView:(NSSplitView *)splitView effectiveRect:(NSRect)proposedEffectiveRect forDrawnRect:(NSRect)drawnRect ofDividerAtIndex:(NSInteger)dividerIndex API_AVAILABLE(macos(10.5));
- 
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableRowView.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableRowView.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableRowView.h	2022-02-23 10:56:56.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableRowView.h	2022-05-31 15:03:14.000000000 -0400
@@ -651,91 +393,10 @@ diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.pla
  
  /* Floating is a temporary attribute that is set when a particular group row is actually floating above other rows. The state may change dynamically based on the position of the group row. Drawing may be different for rows that are currently 'floating'. The TableView's delegate must implement tableView:isGroupRow: (or outlineView:isGroupItem:) to enable floating group rows.
   */
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h	2022-02-23 10:57:00.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTableView.h	2022-05-31 15:03:17.000000000 -0400
-@@ -417,6 +417,9 @@
- /*
-  * Persistence methods
-  */
-+
-+/* On Mac OS 13.0 and higher, changing the autosaveName property from one value to another will automatically persist autosave data for the old value before changing to the new value. Setting autosaveName to nil removes the persistence data for the previously set autosaveName.
-+ */
- @property (nullable, copy) NSTableViewAutosaveName autosaveName;
- 
- /* On Mac OS 10.4 and higher, the NSTableColumn width and location is saved. On Mac OS 10.5 and higher, the NSTableColumn 'isHidden' state is also saved. The 'autosaveName' must be set for 'autosaveTableColumns' to take effect.
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h	2022-02-23 10:57:00.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextAttachment.h	2022-05-31 15:03:18.000000000 -0400
-@@ -2,6 +2,8 @@
- #include <TargetConditionals.h>
- 
- #if !TARGET_OS_IPHONE
-+#import <AppKit/AppKitDefines.h>
-+
- /*
-         NSTextAttachment.h
-         Copyright (c) 1994-2021, Apple Inc.
-@@ -9,10 +11,9 @@
- */
- 
- #import <Foundation/NSAttributedString.h>
--#import <AppKit/AppKitDefines.h>
- #import <CoreGraphics/CGGeometry.h>
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- enum {
-     NSAttachmentCharacter API_AVAILABLE(macos(10.0), ios(7.0), tvos(9.0)) API_UNAVAILABLE(watchos) = 0xFFFC // Replacement character is used for attachments
-@@ -144,9 +145,7 @@
- 
- @end
- 
--
--
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextAttachment.h>
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContentManager.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContentManager.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContentManager.h	2022-02-23 10:57:08.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContentManager.h	2022-05-31 15:03:25.000000000 -0400
-@@ -23,7 +23,7 @@
- @protocol NSTextContentManagerDelegate;
- @protocol NSTextStorageObserving;
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- #pragma mark NSTextElementProvider
- typedef NS_OPTIONS(NSUInteger, NSTextContentManagerEnumerationOptions) {
-@@ -153,7 +153,7 @@
- // Posted by NSTextContentStorage when a text attribute unsupported by NSTextContentStorage is added to the underlying text storage.
- APPKIT_EXTERN NSNotificationName NSTextContentStorageUnsupportedAttributeAddedNotification API_AVAILABLE(macos(12.0), ios(15.0), tvos(15.0)) API_UNAVAILABLE(watchos);
- 
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextContentManager.h>
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextElement.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextElement.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextElement.h	2022-02-23 10:56:57.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextElement.h	2022-05-31 15:03:14.000000000 -0400
-@@ -10,12 +10,12 @@
- //
- 
- 
--#import <Foundation/NSObject.h>
-+#import <Foundation/NSArray.h>
- 
- @class NSTextRange;
- @class NSTextContentManager;
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
  // NSTextElement is an abstract base class for representing the smallest text layout unit typically paragraphs, tables, or attachments. A text element is associated with an NSTextContentManager.
  API_AVAILABLE(macos(12.0), ios(15.0), tvos(15.0)) API_UNAVAILABLE(watchos)
 @@ -29,6 +29,18 @@
@@ -757,78 +418,7 @@ diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.pla
  @end
  
  #pragma mark NSTextParagraph
-@@ -45,7 +57,7 @@
- @property (nullable, strong, readonly) NSTextRange *paragraphContentRange;
- @property (nullable, strong, readonly) NSTextRange *paragraphSeparatorRange;
- @end
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextElement.h>
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLayoutFragment.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLayoutFragment.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLayoutFragment.h	2022-02-23 10:56:57.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLayoutFragment.h	2022-05-31 15:03:15.000000000 -0400
-@@ -21,7 +21,7 @@
- @class NSTextAttachmentViewProvider;
- @protocol NSTextLocation;
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- // NSTextLayoutFragment represents the layout fragment typically corresponding to a rendering surface such as CALayer or UIView/NSView subclasses.
- 
-@@ -103,7 +103,7 @@
- // Returns the frame in the text layout fragment coordinate system for the attachment at location. It returns CGRectZero if location is not with any attachment or the state is not NSTextLayoutFragmentStateLayoutAvailable.
- - (CGRect)frameForTextAttachmentAtLocation:(id <NSTextLocation>)location;
- @end
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextLayoutFragment.h>
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLayoutManager.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLayoutManager.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLayoutManager.h	2022-02-23 10:56:55.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLayoutManager.h	2022-05-31 15:03:13.000000000 -0400
-@@ -25,7 +25,7 @@
- @protocol NSTextLayoutManagerDelegate;
- @protocol NSTextSelectionDataSource;
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- typedef NS_ENUM(NSInteger, NSTextLayoutManagerSegmentType) {
-     NSTextLayoutManagerSegmentTypeStandard = 0, // The standard segment matching the typographic bounds of range.
-@@ -162,7 +162,7 @@
- 
- @end
- 
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextLayoutManager.h>
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLineFragment.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLineFragment.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLineFragment.h	2022-02-23 10:57:03.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextLineFragment.h	2022-05-31 15:03:20.000000000 -0400
-@@ -13,7 +13,7 @@
- #import <Foundation/NSAttributedString.h>
- #import <CoreGraphics/CoreGraphics.h>
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- #pragma mark NSTextLineFragment
- // NSTextLineFragment represents a single textual layout and rendering unit inside NSTextLayoutFragment.
-@@ -54,7 +54,7 @@
- - (CGFloat)fractionOfDistanceThroughGlyphForPoint:(CGPoint)point;
- 
- @end
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextLineFragment.h>
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h	2022-02-23 10:57:02.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextList.h	2022-05-31 15:03:19.000000000 -0400
@@ -1002,69 +592,7 @@ diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.pla
 +#else
 +#import <UIFoundation/NSTextListElement.h>
 +#endif
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextRange.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextRange.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextRange.h	2022-02-23 10:56:56.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextRange.h	2022-05-31 15:03:13.000000000 -0400
-@@ -11,7 +11,7 @@
- 
- #import <Foundation/NSObject.h>
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- #pragma mark NSTextLocation
- // NSTextLocation represents an abstract location inside document contents. A concrete class conforming to the protocol should be associated with a particular document backing store type. The interpretation of a location in enumeration operations is depending on the logical direction. When enumerating forward, it should start with the item containing the location. The enumeration should start with an item preceding the location for reverse operations.
-@@ -56,7 +56,7 @@
- @end
- 
- 
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextRange.h>
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextSelection.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextSelection.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextSelection.h	2022-02-23 10:57:02.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextSelection.h	2022-05-31 15:03:20.000000000 -0400
-@@ -15,7 +15,7 @@
- @class NSTextRange;
- @protocol NSTextLocation;
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- // NSTextSelection represents a single logical selection context corresponding to an insertion point.
- #pragma mark NSTextSelection
-@@ -80,7 +80,7 @@
- 
- @end
- 
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- 
- #endif // !TARGET_OS_IPHONE
- #else
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextSelectionNavigation.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextSelectionNavigation.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextSelectionNavigation.h	2022-02-23 10:56:56.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextSelectionNavigation.h	2022-05-31 15:03:14.000000000 -0400
-@@ -13,7 +13,7 @@
- #import <CoreGraphics/CGGeometry.h>
- #import <AppKit/NSTextSelection.h>
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- @class NSTextSelection;
- @class NSTextRange;
-@@ -141,7 +141,7 @@
- // Returns the text layout orientation at location. If not implemented, NSTextSelectionNavigation assumes it is NSTextSelectionNavigationLayoutOrientationHorizontal.
- - (NSTextSelectionNavigationLayoutOrientation)textLayoutOrientationAtLocation:(id <NSTextLocation>)location;
- @end
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextSelectionNavigation.h>
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h	2022-02-23 10:57:00.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextView.h	2022-05-31 15:03:18.000000000 -0400
@@ -1079,27 +607,7 @@ diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.pla
  
  
  /* These constants are deprecated in favor of their NSTextFinder equivalents. */
-diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextViewportLayoutController.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextViewportLayoutController.h
---- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextViewportLayoutController.h	2022-02-23 10:57:08.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextViewportLayoutController.h	2022-05-31 15:03:25.000000000 -0400
-@@ -18,7 +18,7 @@
- @class NSTextViewportLayoutController;
- @protocol NSTextLocation;
- 
--NS_ASSUME_NONNULL_BEGIN
-+NS_HEADER_AUDIT_BEGIN(nullability, sendability)
- 
- // A viewport is a rectangular area within a flipped coordinate system expanding along the y-axis. With text contents, lines advance along the expanding direction typically. It defines the active area where text layout fragments laid out. The area corresponds to the user visible area with additional over-scroll region in most cases. NSTextViewportLayoutController manages the layout process inside the viewport interacting with its delegate.
- 
-@@ -85,7 +85,7 @@
- // This is used to artificially move the viewport without affecting viewport content, can be both positive/negative offset.
- - (void)adjustViewportByVerticalOffset:(CGFloat)verticalOffset;
- @end
--NS_ASSUME_NONNULL_END
-+NS_HEADER_AUDIT_END(nullability, sendability)
- #endif // !TARGET_OS_IPHONE
- #else
- #import <UIFoundation/NSTextViewportLayoutController.h>
+
 diff -ruN /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbar.h /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbar.h
 --- /Applications/Xcode_13.3.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbar.h	2022-02-23 10:56:55.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSToolbar.h	2022-05-31 15:03:13.000000000 -0400

@@ -1,61 +1,8 @@
 #AppKit.framework
-##alexsoto
+https://github.com/xamarin/xamarin-macios/pull/15778
 
 ``` diff
-diff -ruN /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes
---- /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes	2022-06-16 22:53:45.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.apinotes	2022-06-30 01:26:40.000000000 -0500
-@@ -7365,6 +7365,8 @@
-   SwiftName: NSFont.TextStyleOptionKey
- - Name: NSFontWeight
-   SwiftName: NSFont.Weight
-+- Name: NSFontWidth
-+  SwiftName: NSFont.Width
- - Name: NSGraphicsContextAttributeKey
-   SwiftName: NSGraphicsContext.AttributeKey
- - Name: NSGraphicsContextRepresentationFormatName
-@@ -9244,6 +9246,14 @@
-   SwiftName: weight
- - Name: NSFontWeightUltraLight
-   SwiftName: ultraLight
-+- Name: NSFontWidthCompressed
-+  SwiftName: compressed
-+- Name: NSFontWidthCondensed
-+  SwiftName: condensed
-+- Name: NSFontWidthExpanded
-+  SwiftName: expanded
-+- Name: NSFontWidthStandard
-+  SwiftName: standard
- - Name: NSFontWidthTrait
-   SwiftName: width
- - Name: NSForegroundColorAttributeName
-diff -ruN /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h
---- /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h	2022-06-17 10:25:48.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSCursor.h	2022-06-30 18:26:35.000000000 -0500
-@@ -20,15 +20,19 @@
- API_AVAILABLE(macos(10.0), ios(13.0))
- @interface NSCursor : NSObject <NSCoding>
- 
--/* Returns the application's current cursor. This is not necessarily the cursor that is currently being displayed on the system. If you need the currently displayed cursor, use currentSystemCursor.
-+/** Returns the application’s current cursor. This is not necessarily the cursor that is currently being displayed on the system. If you need the currently displayed cursor, use `NSCursor.currentSystemCursor`.
- */
- @property (class, readonly, strong) NSCursor *currentCursor;
- 
--/* Returns an NSCursor whose image and hot spot match those of the cursor that is currently being displayed on the system, regardless of which application set that cursor. For example, this allows an inactive application to examine the image and hot spot of a cursor set by the active application. This API doesn't care whether the cursor is hidden; it will return an NSCursor whose image matches the cursor you would see if it were visible.
-+/** Returns an `NSCursor` whose image and hot spot match those of the cursor that is currently being displayed on the system, regardless of which application set that cursor.
-  
-- Only the cursor image and hot spot are replicated in the returned NSCursor. Other properties (such as isSetOnMouseExited and isSetOnMouseEntered) will not necessarily be accurate.
-+ For example, this allows an inactive application to examine the image and hot spot of a cursor set by the active application.
-  
-- This method returns nil if the currently displayed cursor could not be fetched.
-+ In the case that the current system cursor is hidden, this property is an `NSCursor` whose image matches the cursor you would see if it were visible.
-+ 
-+ Only the cursor image and hot spot are replicated in the returned `NSCursor`. Other properties (such as `isSetOnMouseExited` and `isSetOnMouseEntered`) will not necessarily be accurate. The returned instance **cannot** be used for pointer (`==`) or object (`-isEqual:`) equality operations, since a new instance is created lazily on each access of this property.
-+ 
-+ This property is `nil` if the currently displayed cursor couldn’t be fetched.
-  */
- @property (class, readonly, nullable, strong) NSCursor *currentSystemCursor API_AVAILABLE(macos(10.6));
- 
+
 diff -ruN /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h
 --- /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h	2022-06-17 10:25:45.000000000 -0500
 +++ /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSFontDescriptor.h	2022-06-30 18:26:31.000000000 -0500
@@ -188,31 +135,5 @@ diff -ruN /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacO
 + Values defined by both configurations will use the provided configuration’s values.
   */
  - (instancetype)configurationByApplyingConfiguration:(NSImageSymbolConfiguration *)configuration API_AVAILABLE(macos(12.0));
- 
-diff -ruN /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContentManager.h /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContentManager.h
---- /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContentManager.h	2022-06-17 10:25:54.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSTextContentManager.h	2022-06-30 18:26:41.000000000 -0500
-@@ -82,7 +82,7 @@
- - (void)synchronizeTextLayoutManagers:(nullable void (^)(NSError * _Nullable error))completionHandler;
- 
- #pragma mark Element access
--// Returns an array of NSTextElement intersecting the specified range in sequence. It can return a set of elements not filling the entire range specified if the entire range is not synchronously available. Uses -enumerateTextElementsFromLocation:options:usingBlocK: to fill the array.
-+// Returns an array of NSTextElement intersecting the specified range in sequence. It can return a set of elements not filling the entire range specified if the entire range is not synchronously available. Uses -enumerateTextElementsFromLocation:options:usingBlock: to fill the array.
- - (NSArray<NSTextElement *> *)textElementsForRange:(NSTextRange *)range;
- 
- #pragma mark Transaction
-diff -ruN /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceCompression.h /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceCompression.h
---- /Applications/Xcode_14.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceCompression.h	2022-06-17 10:25:45.000000000 -0500
-+++ /Applications/Xcode_14.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/NSUserInterfaceCompression.h	2022-06-30 18:26:32.000000000 -0500
-@@ -88,7 +88,8 @@
- @end
- 
- /*
-- NSButton, NSSegmentedControl, and NSSliderTouchBarItem's view currently conform to this protocol
-+ NSButton, NSSegmentedControl, and NSSliderTouchBarItem's view currently conform to this protocol.
-+ This protocol is currently only applicable to views in the Touch Bar.
-  */
- @protocol NSUserInterfaceCompression
- @required
 
 ```
