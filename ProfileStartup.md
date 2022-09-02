@@ -43,11 +43,11 @@ This document will explain how to profile the startup of the .NET Podcasts app o
     * Hit the Record button in the top-left corner.
     * The app will now launch. Since we're only interested in the startup sequence, we can stop profiling (by hitting the stop button) once the app has launched.
 
-        [[Images/AppLaunchCStopped.png|alt=Profile completed]
+        [[Images/AppLaunchCStopped.png|alt=Profile completed]]
 
     * Selecting the third row (App Lifecycle) will show the lifecycle of the app. Usually the most interesting data point is when the app has completed launching, this is the last row in the table at the bottom ("Currently running in the foreground..."). For this particular launch it took the app 0.522s to complete launching.
 
-        [[Images/AppLaunchDLifecycle.png|alt=Lifecycle]
+        [[Images/AppLaunchDLifecycle.png|alt=Lifecycle]]
  
  5. Further reading
 
