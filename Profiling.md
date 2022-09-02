@@ -1,5 +1,7 @@
 # Profiling in .NET
 
+See [Profiling App Launch](Profiling-App-Launch) for information about how to profile the app's launch.
+
 ## Mobile apps
 
 ### Initial configuration
