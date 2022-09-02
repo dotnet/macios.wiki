@@ -1,5 +1,3 @@
-# Profile Startup
-
 This document will explain how to profile the startup of the .NET Podcasts app on an iOS device. It assumes you already have .NET and the mobile workloads installed.
 
 1. Clone the dotnet-podcasts repository:
