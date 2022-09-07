@@ -1,0 +1,797 @@
+#SharedWithYou.framework
+
+``` diff
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/NSItemProvider+SWCollaborationMetadata.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/NSItemProvider+SWCollaborationMetadata.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/NSItemProvider+SWCollaborationMetadata.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/NSItemProvider+SWCollaborationMetadata.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,20 +0,0 @@
+-#import <TargetConditionals.h>
+-#if !TARGET_OS_TV
+-//  Copyright (c) 2022 Apple. All rights reserved.
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYouCore/SWDefines.h>
+-#import <SharedWithYouCore/SWCollaborationMetadata.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-API_AVAILABLE(ios(16.0), macos(13.0))
+-SW_EXTERN @interface SWCollaborationMetadata (NSItemProvider) <NSItemProviderReading, NSItemProviderWriting>
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-SW_EXTERN NSString * const SWCollaborationMetadataTypeIdentifier API_AVAILABLE(ios(16.0), macos(13.0));
+-
+-#endif // !TARGET_OS_TV
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/NSPasteboardItem+SWCollaborationMetadata.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/NSPasteboardItem+SWCollaborationMetadata.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/NSPasteboardItem+SWCollaborationMetadata.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/NSPasteboardItem+SWCollaborationMetadata.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,27 +0,0 @@
+-//  Copyright (c) 2022 Apple. All rights reserved.
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYouCore/SWDefines.h>
+-#import <SharedWithYouCore/SWCollaborationMetadata.h>
+-
+-#import <AppKit/AppKit.h>
+-
+-#if TARGET_OS_OSX
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-API_AVAILABLE(macos(13.0))
+-@interface NSPasteboardItem (SWCollaborationMetadata)
+-
+-/*!
+- @abstract Sets the collaboration metadata on the pasteboard item.
+- */
+-@property (readwrite, copy, nullable) SWCollaborationMetadata *collaborationMetadata;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-SW_EXTERN NSPasteboardType const NSPasteboardTypeCollaborationMetadata;
+-
+-#endif
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWAttributionView.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWAttributionView.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWAttributionView.h	2022-08-06 02:28:43.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWAttributionView.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,137 +0,0 @@
+-//
+-//  SWAttributionView.h
+-//  SWAttributionView
+-//
+-//  Copyright (c) 2021 Apple. All rights reserved.
+-//
+-
+-#import <TargetConditionals.h>
+-
+-#if TARGET_OS_OSX
+-#import <AppKit/NSView.h>
+-#import <AppKit/NSMenu.h>
+-#else
+-#import <UIKit/UIView.h>
+-#import <UIKit/UIMenu.h>
+-#endif
+-
+-#import <SharedWithYouCore/SWDefines.h>
+-#import <SharedWithYou/SWHighlight.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-@class SWAttributionView;
+-@class SWHighlight;
+-
+-/*!
+-    @abstract The context for the content being displayed; influences future ranking of this view's SWHighlight
+-    @discussion Set the appropriate display context on SWAttributionView before it is added to a window. This informs the system about how the user is consuming the attributed content, and influences future relevancy ranking of the SWHighlight for this view.
+- */
+-typedef NS_ENUM(NSInteger, SWAttributionViewDisplayContext) {
+-    /// The default context. Indicates that the attributed content shown along with this view is being offered to the user for consumption
+-    SWAttributionViewDisplayContextSummary = 0,
+-    /// Indicates that the attributed content shown along with this view is being actively consumed by the user
+-    SWAttributionViewDisplayContextDetail,
+-} NS_SWIFT_NAME(SWAttributionView.DisplayContext) API_AVAILABLE(ios(16.0), macos(13.0), tvos(16.0));
+-
+-/*!
+-    @abstract The horizontal alignment of SWAttributionView's contents
+- */
+-typedef NS_ENUM(NSInteger, SWAttributionViewHorizontalAlignment) {
+-    /// The default horizontal alignment, to be chosen by SWAttributionView
+-    SWAttributionViewHorizontalAlignmentDefault = 0,
+-    /// Horizontally align with the leading edge of the view (depends on the user interface layout direction)
+-    SWAttributionViewHorizontalAlignmentLeading,
+-    /// Horizontally align with the center of the view
+-    SWAttributionViewHorizontalAlignmentCenter,
+-    /// Horizontally align with the trailing edge of the view (depends on the user interface layout direction)
+-    SWAttributionViewHorizontalAlignmentTrailing
+-} NS_SWIFT_NAME(SWAttributionView.HorizontalAlignment) API_AVAILABLE(ios(16.0), macos(13.0), tvos(16.0));
+-
+-/*!
+-    @abstract The background styling of SWAttributionView's contents
+- */
+-typedef NS_ENUM(NSInteger, SWAttributionViewBackgroundStyle) {
+-    /// The default background style, to be chosen by SWAttributionView
+-    SWAttributionViewBackgroundStyleDefault = 0,
+-    /// A non-material background color for the view's contents, best when placed over monochrome backgrounds
+-    SWAttributionViewBackgroundStyleColor,
+-    /// A material background blur for the view's contents, best when placed over multicolored backgrounds
+-    SWAttributionViewBackgroundStyleMaterial
+-} NS_SWIFT_NAME(SWAttributionView.BackgroundStyle) API_AVAILABLE(ios(16.0), macos(13.0), tvos(16.0));
+-
+-/*!
+-     @class SWAttributionView
+-     @abstract Displays the senders who shared a particular SWHighlight. Allows users to get back to the conversation about that content, and provides other related actions.
+-     @discussion Place an SWAttributionView next to the content represented by its SWHighlight. SWAttributionView displays the names/avatars within the provided horizontal space. Constrain this view's width anchor or set its frame width to control the maximum width of its contents after which truncation may occur. Do not constrain the view's height, as the height is dependent on the preferredContentSizeCategory, and the resulting font size. To provide enough vertical space around this view, reference its heightAnchor when using Auto Layout, or its intrinsicContentSize when using manual layout.
+- */
+-
+-#if TARGET_OS_OSX
+-API_AVAILABLE(macos(13.0))
+-SW_EXTERN @interface SWAttributionView : NSView
+-#else
+-API_AVAILABLE(ios(16.0), tvos(16.0))
+-SW_EXTERN @interface SWAttributionView : UIView
+-#endif
+-
+-/*!
+-    @abstract The SWHighlight to use for displaying this attribution. When this property is set to a new highlight, the contents of the view will be reloaded.
+- */
+-@property (nullable, strong, nonatomic, readwrite) SWHighlight *highlight;
+-
+-/*!
+-    @abstract The context for the content being displayed with this view. Set this prior to adding this view to your view hierarchy.
+- */
+-@property (assign, nonatomic, readwrite) SWAttributionViewDisplayContext displayContext;
+-
+-/*!
+-    @abstract The horizontal alignment of the view. You should specify a value, in case the internal default ever changes.
+-    @discussion This value specifies the horizontal anchor for the view's contents. This only has an effect when the width of the contents are less than the available width.
+- */
+-@property (assign, nonatomic, readwrite) SWAttributionViewHorizontalAlignment horizontalAlignment;
+-
+-/*!
+-    @abstract The background style of the inner view containing names and avatars.
+-    @discussion If you do not specify a background style, one will be chosen automatically. In general, .color looks best on monochrome backgrounds, while .material looks better on colored backgrounds.
+- */
+-@property (assign, nonatomic, readwrite) SWAttributionViewBackgroundStyle backgroundStyle;
+-
+-/*!
+-    @abstract For use when embedding this view in a SwiftUI view representable.
+-    @discussion When using this view in SwiftUI, this view will constrain its contents to this width. If you are not using SwiftUI this property should not be necessary, as SWAttributionView otherwise derives the maximum width from the frame or constraints you set.
+- */
+-@property (assign, nonatomic, readwrite) CGFloat preferredMaxLayoutWidth;
+-
+-/*!
+-    @abstract A menu with a list of system actions specific to this SWAttributionView's SWHighlight.
+-    @discussion Use this menu to augment an existing menu attached to the content represented by this SWAttributionView. This allows the user to easily reply to or hide the content. This menu should be added inline with (and at the end of) the menu elements it augments.
+- */
+-#if TARGET_OS_OSX
+-@property (strong, nonatomic, readonly) NSMenu *highlightMenu;
+-#else
+-@property (strong, nonatomic, readonly) UIMenu *highlightMenu;
+-#endif
+-
+-/*!
+-    @abstract A custom localized string to be used as the title for the "Hide" menu item title. A nil value will result in the default title.
+-    @discussion SWAttributionView manages a context menu which includes the option for the user to hide the content for the SWHighlight represented by this view. Set a title to be used as the title for that context menu. An app that displays articles, for example, might set @"Hide Article", localized to the current language. The string should include the word "Hide", localized correctly with the custom content type.
+- */
+-@property (nullable, strong, nonatomic, readwrite) NSString *menuTitleForHideAction;
+-
+-/*!
+-    @abstract Supplemental menu to augment SWAttributionView's existing menu. Use this when there are additional actions a user can take on content represented by this view's SWHighlight. A nil value results in no supplemental menu being used.
+- */
+-#if TARGET_OS_OSX
+-@property (nullable, strong, nonatomic, readwrite) NSMenuItem *supplementalMenu;
+-#else
+-@property (nullable, strong, nonatomic, readwrite) UIMenu *supplementalMenu;
+-#endif
+-
+-/*!
+-    @brief Automatically enables a marquee effect if the text contents extend past the bounds of the view (tvOS only)
+- */
+-@property (assign, nonatomic, readwrite) BOOL enablesMarquee API_UNAVAILABLE(ios, macos);
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWCollaborationHighlight.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWCollaborationHighlight.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWCollaborationHighlight.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWCollaborationHighlight.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,54 +0,0 @@
+-#import <TargetConditionals.h>
+-#if !TARGET_OS_TV
+-//
+-//  SWCollaborationHighlight.h
+-//  SWCollaborationHighlight
+-//
+-//  Copyright (c) 2021 Apple. All rights reserved.
+-//
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYouCore/SWDefines.h>
+-#import <SharedWithYou/SWHighlight.h>
+-
+-#import <UniformTypeIdentifiers/UniformTypeIdentifiers.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-@class SWPersonIdentity;
+-@class SWPersonIdentityProof;
+-
+-/*!
+-     @class SWCollaborationHighlight
+-     @abstract A SWHighlight object that represents an active collaboration
+- */
+-API_AVAILABLE(ios(16.0), macos(13.0))
+-SW_EXTERN @interface SWCollaborationHighlight : SWHighlight <NSSecureCoding, NSCopying>
+-
+-/*!
+-    @abstract Unique identifier as provided by the app hosting the collaboration
+-    @discussion This identifier is unique across platforms and shares
+- */
+-@property (copy, readonly, nonatomic) NSString *collaborationIdentifier;
+-
+-/*!
+-    @abstract Title of the collaboration highlight
+-    @discussion Title of the collaboration if provided by the app hosting the collaboration
+- */
+-@property (nullable, copy, readonly, nonatomic) NSString *title;
+-
+-/*!
+-    @abstract Date when the file was created
+- */
+-@property (copy, readonly, nonatomic) NSDate *creationDate;
+-
+-/*!
+-    @abstract UTI type for this collaboration highlight
+- */
+-@property (copy, readonly, nonatomic) UTType *contentType;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-#endif // !TARGET_OS_TV
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWCollaborationView.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWCollaborationView.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWCollaborationView.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWCollaborationView.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,97 +0,0 @@
+-#import <TargetConditionals.h>
+-#if !TARGET_OS_TV
+-//
+-//  SWCollaborationView.h
+-//  SocialLayer
+-//
+-//  Copyright (c) 2022 Apple. All rights reserved.
+-//
+-
+-#import <SharedWithYouCore/SWDefines.h>
+-
+-#if TARGET_OS_OSX
+-#import <AppKit/AppKit.h>
+-#else
+-#import <UIKit/UIKit.h>
+-#endif
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-@class SWCollaborationView;
+-
+-API_AVAILABLE(ios(16.0), macos(13.0))
+-@protocol SWCollaborationViewDelegate <NSObject>
+-
+-@optional
+-- (BOOL)collaborationViewShouldPresentPopover:(SWCollaborationView *)collaborationView;
+-- (void)collaborationViewWillPresentPopover:(SWCollaborationView *)collaborationView;
+-- (void)collaborationViewDidDismissPopover:(SWCollaborationView *)collaborationView;
+-
+-@end
+-
+-
+-#if TARGET_OS_OSX
+-API_AVAILABLE(macos(13.0))
+-@interface SWCollaborationView : NSView
+-@property (nullable, weak) id <NSCloudSharingServiceDelegate> cloudSharingDelegate;
+-
+-- (void)setContentView:(NSView *)detailViewListContentView;
+-#else
+-API_AVAILABLE(ios(16.0))
+-@interface SWCollaborationView : UIView
+-
+-#if !TARGET_OS_TV
+-@property (nonatomic, weak) id<UICloudSharingControllerDelegate> cloudSharingDelegate;
+-#endif
+-
+-- (void)setContentView:(UIView *)detailViewListContentView;
+-#endif
+-
+-- (instancetype)initWithItemProvider:(NSItemProvider *)itemProvider;
+-
+-@property (nonatomic, assign) NSUInteger activeParticipantCount;
+-
+-@property (nonatomic, weak) id<SWCollaborationViewDelegate> delegate;
+-
+-@property (nonatomic, copy) NSString *headerTitle;
+-@property (nonatomic, copy) NSString *headerSubtitle;
+-#if TARGET_OS_OSX
+-@property (nonatomic, strong) NSImage *headerImage;
+-#else
+-@property (nonatomic, strong) UIImage *headerImage;
+-#endif
+-
+-#if TARGET_OS_OSX
+-/*!
+-     @abstract If you are using the built in manage share button, this delegate property will be forwarded along to the NSCloudSharingService that button presents. If you have your own and suppress the provided one via setShowManageButton, this does nothing.
+-*/
+-@property (nonatomic, weak) id<NSCloudSharingServiceDelegate> cloudSharingServiceDelegate;
+-#elif !TARGET_OS_TV
+-/*!
+-     @abstract If you are using the built in manage share button, this delegate property will be forwarded along to the UICloudSharingController that button presents. If you have your own and suppress the provided one via setShowManageButton, this does nothing.
+-*/
+-@property (nonatomic, weak) id<UICloudSharingControllerDelegate> cloudSharingControllerDelegate;
+-#endif
+-
+-/*!
+-     @abstract Dismisses the popover, if presented.
+-     @param completion Called when the popover dismissal finishes.
+-*/
+-- (void)dismissPopover:(nullable void (^)(void))completion;
+-
+-/*!
+-     @abstract sets the title of the manage participants button in the collaboration popover to the given string, defaults to "Manage Share"
+-*/
+-@property (nonatomic, copy) NSString *manageButtonTitle;
+-
+-/*!
+-     @abstract whether the collaboration popover should show the default manage participants button in the popover, defaults to YES
+-     @param showManageButton whether the button should be hidden
+-*/
+-- (void)setShowManageButton:(BOOL)showManageButton;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-#endif // !TARGET_OS_TV
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWErrors.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWErrors.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWErrors.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWErrors.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,16 +0,0 @@
+-//
+-//  SWErrors.h
+-//  SWErrorDomains
+-//
+-//  Copyright (c) 2021 Apple. All rights reserved.
+-//
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYouCore/SWDefines.h>
+-
+-typedef NS_ENUM(NSInteger, SWHighlightCenterErrorCode) {
+-    SWHighlightCenterErrorCodeNoError = 0,
+-    SWHighlightCenterErrorCodeInternalError,
+-    SWHighlightCenterErrorCodeInvalidURL,
+-    SWHighlightCenterErrorCodeAccessDenied,
+-} API_AVAILABLE(ios(16.0), macos(13.0), tvos(16.0));
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlight.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlight.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlight.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlight.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,35 +0,0 @@
+-//
+-//  SWHighlight.h
+-//  SWHighlight
+-//
+-//  Copyright (c) 2021 Apple. All rights reserved.
+-//
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYouCore/SWDefines.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-/*!
+-     @class SWHighlight
+-     @abstract A model object representing a universal link shared by any number of contacts, in any number of conversations. The identities of the contacts are not exposed to the application.
+-     @discussion The system tracks universal links shared with the current user, and decides which links to elevate for consumption in an app. When the system deems a link to be useful, it surfaces that link to the hosting app in the form of an `SWHighlight` object. Only universal links can be surfaced in this way.
+- */
+-API_AVAILABLE(ios(16.0), macos(13.0), tvos(16.0))
+-SW_EXTERN @interface SWHighlight : NSObject <NSSecureCoding, NSCopying>
+-
+-/*!
+-    @abstract The unique identifier for this highlight
+- */
+-@property (copy, readonly, nonatomic) id <NSSecureCoding, NSCopying> identifier;
+-
+-/*!
+-    @abstract The surfaced content URL
+- */
+-@property (copy, readonly, nonatomic) NSURL *URL;
+-
+-- (instancetype)init NS_UNAVAILABLE;
+-+ (instancetype)new NS_UNAVAILABLE;
+-@end
+-
+-NS_ASSUME_NONNULL_END
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightCenter.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightCenter.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightCenter.h	2022-08-06 02:26:53.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightCenter.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,101 +0,0 @@
+-//
+-//  SWHighlightCenter.h
+-//  SWHighlightCenter
+-//
+-//  Copyright (c) 2021 Apple. All rights reserved.
+-//
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYouCore/SWDefines.h>
+-#import <SharedWithYou/SWHighlight.h>
+-#import <SharedWithYou/SWHighlightEvent.h>
+-#import <SharedWithYouCore/SWCollaborationMetadata.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-@class SWCollaborationHighlight;
+-@class SWHighlight;
+-@class SWHighlightCenter;
+-@class SWSignedPersonIdentityProof;
+-
+-/*!
+-     @protocol SWHighlightCenterDelegate
+-     @abstract The delegate is notified when there are changes to the list of surfaced highlights, or when the enablement settings change.
+- */
+-@protocol SWHighlightCenterDelegate <NSObject>
+-
+-@required
+-/*!
+-    @abstract Notifies the delegate that the list, or rank order of surfaced highlights has changed.
+-    @discussion When this method is called, it is the app's responsibility to update any displayed highlights to match the updated list. Only the highlights provided should have an indication of having been shared. If no highlights are provided in the list, any links previously indicated as shared should be removed. The array is a priority-ordered list, where the first element in the array is deemed to be most relevant to the user at the time this method is called. The list of provided highlights will be empty if there are no highlights, or when the user has not given permission for a particular app to display highlights.
+- */
+-- (void)highlightCenterHighlightsDidChange:(SWHighlightCenter *)highlightCenter;
+-
+-@end
+-
+-/*!
+-     @class SWHighlightCenter
+-     @abstract Provides the application with a priority-ordered list of universal links which have been shared with the current user.
+-     @discussion The system decides which links should be surfaced. The app is responsible for updating its UI to reflect the latest provided list.
+- */
+-API_AVAILABLE(ios(16.0), macos(13.0), tvos(16.0))
+-SW_EXTERN @interface SWHighlightCenter : NSObject
+-
+-/*!
+-    @abstract The highlight center's delegate
+- */
+-@property (nullable, weak, nonatomic, readwrite) id<SWHighlightCenterDelegate> delegate;
+-
+-@property (copy, nonatomic, readonly) NSArray<SWHighlight *> *highlights;
+-
+-/*!
+-    @abstract Localized title to display with a collection of highlights
+-    @discussion Use this string as the title for a collection of shared highlight links displayed to the user.
+- */
+-@property (class, nonatomic, readonly) NSString *highlightCollectionTitle;
+-
+-/*!
+-    @abstract Whether the current software version has full support for Messages collaboration features.
+-    @discussion Use this property at runtime to conditionally enable Messages collaboration features in your app. This property will be permantently set to YES on a software version with full support for these features.
+- */
+-@property (class, nonatomic, readonly, getter=isSystemCollaborationSupportAvailable) BOOL systemCollaborationSupportAvailable;
+-
+-/*!
+- @abstract A convenience method to get a SWHighlight for a given URL
+- @param URL The URL used to find the SWHighlight
+- @param completionHandler an SWHighlight if it  was fetched. The completion handler will always be invoked on the main queue
+- */
+-- (void)getHighlightForURL:(NSURL *)URL completionHandler:(void (^)(SWHighlight * _Nullable highlight, NSError * _Nullable fetchError))completionHandler;
+-
+-/*!
+-    @abstract A convience method to get a SWCollaborationHighlight for a given collaboration Identifier
+-    @param collaborationIdentifier The unique identifier used to find the SWCollaborationHighlight
+-    @param error The error describing the failure.
+-*/
+-#if !TARGET_OS_TV
+-- (SWCollaborationHighlight * __nullable)collaborationHighlightForIdentifier:(SWCollaborationIdentifier)collaborationIdentifier error:(NSError **)error;
+-
+-/*!
+- @abstract A convience method to get an SWCollaborationHighlight for a given URL
+- @param URL The URL used to find the SWCollaborationHighlight
+- @param completionHandler  an SWCollaborationHighlight if it was fetched. The completion handler will always be invoked on the main queue
+- */
+-- (void)getCollaborationHighlightForURL:(NSURL *)URL completionHandler:(void (^)(SWCollaborationHighlight * _Nullable highlight, NSError * _Nullable fetchError))completionHandler API_AVAILABLE(ios(16.0), macos(13.0));
+-
+-/*!
+-    @abstract Post a given event to the highlight center for display in Messages.
+-    @param event The event to add for a specific highlight
+- */
+-- (void)postNoticeForHighlightEvent:(id<SWHighlightEvent>)event API_AVAILABLE(ios(16.0), macos(13.0));
+-
+-/*!
+-    @abstract Method to sign passed in data with local device's private key
+-    @param data NSData that needs to be signed
+-    @param collaborationHighlight The corresponding collaboration highlight.
+-    @param completionHandler Signed data along with proof of inclusion for merkle if signing succeeded, otherwise an error. The completion handler will always be invoked on main queue
+- */
+-- (void)getSignedIdentityProofForCollaborationHighlight:(SWCollaborationHighlight *)collaborationHighlight usingData:(NSData *)data completionHandler:(void (^)(SWSignedPersonIdentityProof * _Nullable, NSError * _Nullable))completionHandler NS_SWIFT_ASYNC_NAME(signedIdentityProof(for:using:)) API_AVAILABLE(ios(16.0), macos(13.0));
+-#endif // !TARGET_OS_TV
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightChangeEvent.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightChangeEvent.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightChangeEvent.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightChangeEvent.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,40 +0,0 @@
+-#import <TargetConditionals.h>
+-#if !TARGET_OS_TV
+-//  Copyright (c) 2022 Apple. All rights reserved.
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYou/SWHighlight.h>
+-#import <SharedWithYou/SWHighlightEvent.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-typedef NS_ENUM(NSInteger, SWHighlightChangeEventTrigger) {
+-    SWHighlightChangeEventTriggerEdit = 1,
+-    SWHighlightChangeEventTriggerComment = 2,
+-} API_AVAILABLE(ios(16.0), macos(13.0));
+-
+-/*!
+- @class SWHighlightChangeEvent
+- @abstract A model object representing activity that has happened on some content.
+- */
+-API_AVAILABLE(ios(16.0), macos(13.0))
+-SW_EXTERN @interface SWHighlightChangeEvent : NSObject <SWHighlightEvent>
+-
+-// The type of change event for the highlight.
+-@property (nonatomic, readonly, assign) SWHighlightChangeEventTrigger changeEventTrigger;
+-
+-/// Initializes a highlight change event object to represent changes to a highlight.
+-/// @param highlight The object on which the event occurred.
+-/// @param trigger The trigger change event for the highlight.
+-- (instancetype)initWithHighlight:(SWHighlight *)highlight trigger:(SWHighlightChangeEventTrigger)trigger;
+-
+-- (instancetype)init NS_UNAVAILABLE;
+-+ (instancetype)new NS_UNAVAILABLE;
+-
+-@property (nonatomic, readonly, copy) NSURL *highlightURL;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-#endif // !TARGET_OS_TV
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightEvent.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightEvent.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightEvent.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightEvent.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,23 +0,0 @@
+-#import <TargetConditionals.h>
+-#if !TARGET_OS_TV
+-//  Copyright (c) 2022 Apple. All rights reserved.
+-
+-#import <Foundation/Foundation.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-/*!
+- @protocol SWHighlightEvent
+- @abstract A protocol defining an activity that can be posted in response to a user action on some content.
+- */
+-API_AVAILABLE(ios(16.0), macos(13.0))
+-@protocol SWHighlightEvent <NSObject, NSSecureCoding, NSCopying>
+-
+-@required
+-@property (nonatomic, readonly, copy) NSURL *highlightURL;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-#endif // !TARGET_OS_TV
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightMembershipEvent.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightMembershipEvent.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightMembershipEvent.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightMembershipEvent.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,38 +0,0 @@
+-#import <TargetConditionals.h>
+-#if !TARGET_OS_TV
+-//  Copyright (c) 2022 Apple. All rights reserved.
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYou/SWHighlight.h>
+-#import <SharedWithYou/SWHighlightEvent.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-typedef NS_ENUM(NSInteger, SWHighlightMembershipEventTrigger) {
+-    SWHighlightMembershipEventTriggerAddedCollaborator = 1,
+-    SWHighlightMembershipEventTriggerRemovedCollaborator = 2,
+-} API_AVAILABLE(ios(16.0), macos(13.0));
+-
+-/*!
+- @class SWHighlightMembershipEvent
+- @abstract A model object representing a membership event that has happened on some content.
+- */
+-API_AVAILABLE(ios(16.0), macos(13.0))
+-SW_EXTERN @interface SWHighlightMembershipEvent : NSObject <SWHighlightEvent>
+-
+-/// The type of membership event for the highlight.
+-@property (nonatomic, readonly, assign) SWHighlightMembershipEventTrigger membershipEventTrigger;
+-
+-/// Initializes a highlight membership event object to represent changes to a highlight membership.
+-/// @param highlight The object on which the event occurred.
+-/// @param trigger The trigger membership event for the highlight.
+-- (instancetype)initWithHighlight:(SWHighlight *)highlight trigger:(SWHighlightMembershipEventTrigger)trigger;
+-
+-- (instancetype)init NS_UNAVAILABLE;
+-+ (instancetype)new NS_UNAVAILABLE;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-#endif // !TARGET_OS_TV
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightMentionEvent.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightMentionEvent.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightMentionEvent.h	2022-08-05 12:40:54.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightMentionEvent.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,46 +0,0 @@
+-#import <TargetConditionals.h>
+-#if !TARGET_OS_TV
+-//
+-//  SWHighlightMentionEvent_Private.h
+-//  SocialLayer
+-//
+-//  Created by Elliot Barer on 2/7/22.
+-//
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYou/SWHighlight.h>
+-#import <SharedWithYou/SWHighlightEvent.h>
+-
+-@class SWHighlight;
+-@class SWPersonIdentity;
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-/*!
+- @class _SWHighlightMentionEvent
+- @abstract A model object representing a mention event that has happened on some content.
+- */
+-API_AVAILABLE(ios(16.0), macos(13.0))
+-SW_EXTERN @interface SWHighlightMentionEvent : NSObject <SWHighlightEvent>
+-
+-/// The person being mentioned by the sender.
+-@property (nonatomic, readonly, strong) NSString *mentionedPersonHandle;
+-
+-/// Initializes a highlight mention event object when the sender mentions another participant.
+-/// @param highlight The object on which the event occurred.
+-/// @param handle The CloudKit handle of the person being mentioned by the sender.
+-- (instancetype)initWithHighlight:(SWHighlight *)highlight mentionedPersonCloudKitShareHandle:(NSString *)handle;
+-
+-/// Initializes a highlight mention event object when the sender mentions another participant.
+-/// @param highlight The object on which the event occurred.
+-/// @param identity The identity of the person being mentioned by the sender.
+-- (instancetype)initWithHighlight:(SWHighlight *)highlight mentionedPersonIdentity:(SWPersonIdentity *)identity;
+-
+-- (instancetype)init NS_UNAVAILABLE;
+-+ (instancetype)new NS_UNAVAILABLE;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-#endif // !TARGET_OS_TV
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightPersistenceEvent.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightPersistenceEvent.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightPersistenceEvent.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWHighlightPersistenceEvent.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,41 +0,0 @@
+-#import <TargetConditionals.h>
+-#if !TARGET_OS_TV
+-//  Copyright (c) 2022 Apple. All rights reserved.
+-
+-
+-#import <Foundation/Foundation.h>
+-#import <SharedWithYou/SWHighlight.h>
+-#import <SharedWithYou/SWHighlightEvent.h>
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-typedef NS_ENUM(NSInteger, SWHighlightPersistenceEventTrigger) {
+-    SWHighlightPersistenceEventTriggerCreated = 1,
+-    SWHighlightPersistenceEventTriggerDeleted = 2,
+-    SWHighlightPersistenceEventTriggerRenamed = 3,
+-    SWHighlightPersistenceEventTriggerMoved = 4,
+-} API_AVAILABLE(ios(16.0), macos(13.0));
+-
+-/*!
+- @class SWHighlightPersistenceEvent
+- @abstract A model object representing a persistence event that has happened on some content.
+- */
+-API_AVAILABLE(ios(16.0), macos(13.0))
+-SW_EXTERN @interface SWHighlightPersistenceEvent : NSObject <SWHighlightEvent>
+-
+-// The type of persistence event for the highlight.
+-@property (nonatomic, readonly, assign) SWHighlightPersistenceEventTrigger persistenceEventTrigger;
+-
+-/// Initializes a highlight persistence event object when the highlight persistence is changed.
+-/// @param highlight The object on which the event occurred.
+-/// @param trigger The trigger persistence event for the highlight.
+-- (instancetype)initWithHighlight:(SWHighlight *)highlight trigger:(SWHighlightPersistenceEventTrigger)trigger;
+-
+-- (instancetype)init NS_UNAVAILABLE;
+-+ (instancetype)new NS_UNAVAILABLE;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+-
+-#endif // !TARGET_OS_TV
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWRemoveParticipantAlert.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWRemoveParticipantAlert.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWRemoveParticipantAlert.h	2022-08-05 12:40:55.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SWRemoveParticipantAlert.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,26 +0,0 @@
+-//
+-//  SWRemoveParticipantAlert.h
+-//  SWRemoveParticipantAlert
+-//
+-//  Copyright (c) 2022 Apple. All rights reserved.
+-//
+-
+-#import <AppKit/AppKit.h>
+-#import <SharedWithYouCore/SWDefines.h>
+-
+-@class SWCollaborationHighlight;
+-@class SWPerson;
+-
+-NS_ASSUME_NONNULL_BEGIN
+-
+-API_AVAILABLE(macos(13.0))
+-SW_EXTERN @interface SWRemoveParticipantAlert : NSObject
+-
+-+ (void)alertWithParticipant:(SWPerson *)participant highlight:(SWCollaborationHighlight *)highlight inWindow:(nullable NSWindow *)window;
+-
+-- (instancetype)init NS_UNAVAILABLE;
+-+ (instancetype)new NS_UNAVAILABLE;
+-
+-@end
+-
+-NS_ASSUME_NONNULL_END
+diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SharedWithYou.h /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SharedWithYou.h
+--- /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SharedWithYou.h	2022-08-01 10:51:07.000000000 -0500
++++ /Applications/Xcode_14.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SharedWithYou.framework/Headers/SharedWithYou.h	1969-12-31 18:00:00.000000000 -0600
+@@ -1,31 +0,0 @@
+-//
+-//  SharedWithYou.h
+-//  SharedWithYou
+-//
+-//  Copyright (c) 2021 Apple. All rights reserved.
+-//
+-
+-#import <SharedWithYouCore/SharedWithYouCore.h>
+-
+-#import <SharedWithYou/SWErrors.h>
+-#import <SharedWithYou/SWCollaborationHighlight.h>
+-#import <SharedWithYou/SWHighlight.h>
+-#import <SharedWithYou/SWHighlightCenter.h>
+-#import <SharedWithYou/SWHighlightChangeEvent.h>
+-#import <SharedWithYou/SWHighlightEvent.h>
+-#import <SharedWithYou/SWHighlightMembershipEvent.h>
+-#import <SharedWithYou/SWHighlightMentionEvent.h>
+-#import <SharedWithYou/SWHighlightPersistenceEvent.h>
+-#import <SharedWithYou/SWAttributionView.h>
+-#import <SharedWithYou/SWCollaborationView.h>
+-#import <SharedWithYou/NSItemProvider+SWCollaborationMetadata.h>
+-
+-#if TARGET_OS_IPHONE
+-#import <SharedWithYou/SWRemoveParticipantAlertController.h>
+-#else
+-#import <SharedWithYou/SWRemoveParticipantAlert.h>
+-#endif
+-
+-#if TARGET_OS_OSX
+-#import <SharedWithYou/NSPasteboardItem+SWCollaborationMetadata.h>
+-#endif
+
+```
