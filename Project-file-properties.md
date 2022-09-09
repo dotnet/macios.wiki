@@ -745,7 +745,10 @@ Applicable to all platforms.
 
 The path to the entitlements file that specifies the entitlements the app requires.
 
-Typically "Entitlements.plist"
+Typically "Entitlements.plist".
+
+In .NET 7+ we'll automatically set this to "Entitlements.plist" if such a file exists in the project root directory.
+This can be prevented by setting the `EnableDefaultCodesignEntitlements` property to `false`.
 
 Applicable to all platforms.
 
@@ -758,6 +761,10 @@ Extra arguments passed to the 'codesign' tool when signing the app bundle.
 Applicable to all platforms.
 
 .NET: the same.
+
+### EnableDefaultCodesignEntitlements
+
+See [CodesignEntitlements](#codesignentitlements).
 
 ### PackageSigningKey
 
