@@ -741,6 +741,19 @@ Applicable to all platforms.
 
 .NET: the same.
 
+### CodesignRequireProvisioningProfile
+
+Specifies whether a provisioning profile is required when signing the app bundle.
+
+By default we require a provisioning profile if:
+
+* macOS, Mac Catalyst: a provisioning profile has been specified (with the [CodesignProvision](#codesignprovision) property).
+* iOS, tvOS, watchOS: building for device or an entitlements file has been specified (with the [CodesignEntitlements](#codesignentitlements) property).
+
+Setting this property to `true` or `false` will override the default logic.
+
+.NET: the same
+
 ### CodesignEntitlements
 
 The path to the entitlements file that specifies the entitlements the app requires.
