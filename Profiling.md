@@ -152,7 +152,7 @@ The process is very similar to the process for the simulator:
 1. Launch the tool that bridges the app and the .NET tracing tools:
 
     ```shell
-    $ dotnet-dsrouter client-server -ipcc ~/my-dev-port -tcps 127.0.0.1:9001 --forward-port iOS
+    $ dotnet-dsrouter server-client -ipcs ~/my-dev-port -tcpc 127.0.0.1:9001 --forward-port iOS
     ```
 
     Compared to the simulator, this:
