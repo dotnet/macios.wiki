@@ -25,7 +25,7 @@
 | **SharedWithYouCore** | [b1](SharedWithYouCore-iOS-xcode14.1-b1) **???** <br>  | [b1](SharedWithYouCore-tvOS-xcode14.1-b1) **???** <br>  | - | [b1](SharedWithYouCore-macOS-xcode14.1-b1) **???** <br>  |
 | **StoreKit** | [b1](StoreKit-iOS-xcode14.1-b1) **???** <br>  | [b1](StoreKit-tvOS-xcode14.1-b1) **???** <br>  | [b1](StoreKit-watchOS-xcode14.1-b1) **???** <br>  | [b1](StoreKit-macOS-xcode14.1-b1) **???** <br>  |
 | **UIKit** | [b1](UIKit-iOS-xcode14.1-b1) **???** <br>  | [b1](UIKit-tvOS-xcode14.1-b1) **???** <br>  | - | - |
-| **VideoToolbox** | [b1](VideoToolbox-iOS-xcode14.1-b1) **???** <br>  | [b1](VideoToolbox-tvOS-xcode14.1-b1) **???** <br>  | - | - |
+| ~~VideoToolbox~~ | [~~b1~~](VideoToolbox-iOS-xcode14.1-b1) *nothing* <br>  | [~~b1~~](VideoToolbox-tvOS-xcode14.1-b1) *nothing* <br>  | - | - |
 | **vImage** | [b1](vImage-iOS-xcode14.1-b1) **???** <br>  | [b1](vImage-tvOS-xcode14.1-b1) **???** <br>  | [b1](vImage-watchOS-xcode14.1-b1) **???** <br>  | [b1](vImage-macOS-xcode14.1-b1) **???** <br>  |
 | **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode14.1-b1) **???** <br>  | - |
 ### ❓ HOWTO
