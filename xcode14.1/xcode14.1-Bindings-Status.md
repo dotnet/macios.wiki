@@ -22,7 +22,7 @@
 | **MPSCore** | [b1](MPSCore-iOS-xcode14.1-b1) **???** <br>  | [b1](MPSCore-tvOS-xcode14.1-b1) **???** <br>  | - | - |
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode14.1-b1) **???** <br>  | - | [b1](NetworkExtension-watchOS-xcode14.1-b1) **???** <br>  | [b1](NetworkExtension-macOS-xcode14.1-b1) **???** <br>  |
 | **SafetyKit** | [b1](SafetyKit-iOS-xcode14.1-b1) **???** <br>  | - | - | - |
-| **SharedWithYouCore** | [b1](SharedWithYouCore-iOS-xcode14.1-b1) **???** <br>  | [b1](SharedWithYouCore-tvOS-xcode14.1-b1) **???** <br>  | - | [b1](SharedWithYouCore-macOS-xcode14.1-b1) **???** <br>  |
+| ~~SharedWithYouCore~~ | [~~b1~~](SharedWithYouCore-iOS-xcode14.1-b1) *nothing* <br>  | [~~b1~~](SharedWithYouCore-tvOS-xcode14.1-b1) *nothing* <br>  | - | [~~b1~~](SharedWithYouCore-macOS-xcode14.1-b1) *nothing* <br>  |
 | StoreKit | [~~b1~~](StoreKit-iOS-xcode14.1-b1) [PR16026](https://github.com/xamarin/xamarin-macios/pull/16026) <br>  | [~~b1~~](StoreKit-tvOS-xcode14.1-b1) [PR16026](https://github.com/xamarin/xamarin-macios/pull/16026) <br>  | [~~b1~~](StoreKit-watchOS-xcode14.1-b1) [PR16026](https://github.com/xamarin/xamarin-macios/pull/16026) <br>  | [~~b1~~](StoreKit-macOS-xcode14.1-b1) [PR16026](https://github.com/xamarin/xamarin-macios/pull/16026) <br>  |
 | **UIKit** | [b1](UIKit-iOS-xcode14.1-b1) **???** <br>  | [b1](UIKit-tvOS-xcode14.1-b1) **???** <br>  | - | - |
 | ~~VideoToolbox~~ | [~~b1~~](VideoToolbox-iOS-xcode14.1-b1) *nothing* <br>  | [~~b1~~](VideoToolbox-tvOS-xcode14.1-b1) *nothing* <br>  | - | - |
