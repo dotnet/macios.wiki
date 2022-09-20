@@ -1,5 +1,5 @@
 #SafetyKit.framework
-##issoto
+https://github.com/xamarin/xamarin-macios/pull/15907
 
 ``` diff
 diff -ruN /Applications/Xcode_14.0.0-beta6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SafetyKit.framework/Headers/SAAuthorizationStatus.h /Applications/Xcode_14.1.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/SafetyKit.framework/Headers/SAAuthorizationStatus.h
