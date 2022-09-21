@@ -27,7 +27,7 @@
 | **UIKit** | [b1](UIKit-iOS-xcode14.1-b1) **???** <br>  | [b1](UIKit-tvOS-xcode14.1-b1) **???** <br>  | - | - |
 | ~~VideoToolbox~~ | [~~b1~~](VideoToolbox-iOS-xcode14.1-b1) *nothing* <br>  | [~~b1~~](VideoToolbox-tvOS-xcode14.1-b1) *nothing* <br>  | - | - |
 | **vImage** | [b1](vImage-iOS-xcode14.1-b1) **???** <br>  | [b1](vImage-tvOS-xcode14.1-b1) **???** <br>  | [b1](vImage-watchOS-xcode14.1-b1) **???** <br>  | [b1](vImage-macOS-xcode14.1-b1) **???** <br>  |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode14.1-b1) **???** <br>  | - |
+| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode14.1-b1) **issoto** <br>  | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
