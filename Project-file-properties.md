@@ -944,6 +944,49 @@ Applicable to all platforms.
 
 .NET: the same
 
+### CodesignBundle
+
+Additional bundles inside the final app that should be signed.
+
+The purpose is to include in the app signing any other bundles that are copied manually (for instance through custom MSBuild targets during the build) to the app bundle.
+
+The path to include is the path to the app bundle to sign inside the main app bundle, including the app bundle name itself.
+
+Example:
+
+```xml
+<ItemGroup>
+    <CodesignBundle Include="$(AssemblyName).app/Contents/SharedSupport/MyCustomBundle.app" />
+</ItemGroup>
+```
+
+There are several metadata that can be set on the `CodesignBundle` item to direct how signing occurs:
+
+* [CodesignAllocate](#CodesignAllocate)
+* [CodesignEntitlements](#CodesignEntitlements)
+* [CodesignExtraArgs](#CodesignExtraArgs)
+* [CodesignKeychain](#CodesignKeychain)
+* [CodesignResourceRules](#CodesignResourceRules)
+* [CodesignSigningKey](#CodesignKey)
+* [CodesignUseHardenedRuntime](#UseHardenedRuntime)
+* [CodesignUseSecureTimestamp](#UseHardenedRuntime)
+
+Example:
+
+```xml
+<ItemGroup>
+    <CodesignBundle Include="$(AssemblyName).app/Contents/SharedSupport/MyCustomBundle.app">
+        <CodesignEntitlements>path/to/Entitlements.plist</CodesignEntitlements>
+    </CodesignBundle>
+</ItemGroup>
+```
+
+Any metadata not set will use the corresponding property instead (for instance if the `CodesignSigningKey` metadata is not set, the value of the `CodesignSigningKey` property will be used instead.)
+
+Introduced in .NET 7.
+
+Applicable to all platforms.
+
 ### Collada
 
 An item group that contains atlas assets.
@@ -1112,6 +1155,25 @@ Applicable to all platforms.
 ### SceneKitAsset
 
 An item group that contains SceneKit assets.
+
+Applicable to all platforms.
+
+.NET: the same.
+
+### SkipCodesignItems
+
+An item group that specifies files or directories in the app bundle that should not be signed.
+
+The purpose is to exclude from signing files and directories that are copied manually (for instance through custom MSBuild targets in the project file) to the app bundle, and which are already signed.
+
+The path to include is the path to the file or directory relative to the root of the app bundle.
+
+Example:
+
+```xml
+<ItemGroup>
+    <SkipCodesignItems Include="Contents/SharedSupport/mysignedlibrary.dylib" />
+</ItemGroup>
 
 Applicable to all platforms.
 
