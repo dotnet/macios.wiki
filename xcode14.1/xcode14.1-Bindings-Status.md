@@ -12,7 +12,7 @@
 | **CoreSpotlight** | - | [b1](CoreSpotlight-tvOS-xcode14.1-b1) **???** <br>  | - | - |
 | **FileProvider** | [b1](FileProvider-iOS-xcode14.1-b1) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode14.1-b1) **???** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode14.1-b1) **???** <br>  | [b1](Foundation-tvOS-xcode14.1-b1) **???** <br>  | [b1](Foundation-watchOS-xcode14.1-b1) **???** <br>  | [b1](Foundation-macOS-xcode14.1-b1) **???** <br>  |
-| **GameController** | [b1](GameController-iOS-xcode14.1-b1) **issoto** <br>  | [b1](GameController-tvOS-xcode14.1-b1) **issoto** <br>  | - | [b1](GameController-macOS-xcode14.1-b1) **issoto** <br>  |
+| GameController | [~~b1~~](GameController-iOS-xcode14.1-b1) [PR16094](https://github.com/xamarin/xamarin-macios/pull/16094) <br>  | [~~b1~~](GameController-tvOS-xcode14.1-b1) [PR16094](https://github.com/xamarin/xamarin-macios/pull/16094) <br>  | - | [~~b1~~](GameController-macOS-xcode14.1-b1) [PR16094](https://github.com/xamarin/xamarin-macios/pull/16094) <br>  |
 | **HealthKit** | [b1](HealthKit-iOS-xcode14.1-b1) **???** <br>  | - | [b1](HealthKit-watchOS-xcode14.1-b1) **???** <br>  | - |
 | HomeKit | [~~b1~~](HomeKit-iOS-xcode14.1-b1) [PR16069](https://github.com/xamarin/xamarin-macios/pull/16069) <br>  | [~~b1~~](HomeKit-tvOS-xcode14.1-b1) [PR16069](https://github.com/xamarin/xamarin-macios/pull/16069) <br>  | [~~b1~~](HomeKit-watchOS-xcode14.1-b1) [PR16069](https://github.com/xamarin/xamarin-macios/pull/16069) <br>  | - |
 | **Matter** | [b1](Matter-iOS-xcode14.1-b1) **???** <br>  | [b1](Matter-tvOS-xcode14.1-b1) **???** <br>  | [b1](Matter-watchOS-xcode14.1-b1) **???** <br>  | [b1](Matter-macOS-xcode14.1-b1) **???** <br>  |
