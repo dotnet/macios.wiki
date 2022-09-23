@@ -9,7 +9,7 @@
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode14.1-b1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode14.1-b1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode14.1-b1) **???** <br>  | - |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode14.1-b1) **???** <br>  | [b1](CoreLocation-tvOS-xcode14.1-b1) **???** <br>  | [b1](CoreLocation-watchOS-xcode14.1-b1) **???** <br>  | - |
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode14.1-b1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode14.1-b1) **???** <br>  | - |
-| **CoreSpotlight** | - | [b1](CoreSpotlight-tvOS-xcode14.1-b1) **issoto** <br>  | - | - |
+| CoreSpotlight | - | [~~b1~~](CoreSpotlight-tvOS-xcode14.1-b1) [PR16116](https://github.com/xamarin/xamarin-macios/pull/16116) <br>  | - | - |
 | ~~FileProvider~~ | [~~b1~~](FileProvider-iOS-xcode14.1-b1) *nothing* <br>  | - | - | [~~b1~~](FileProvider-macOS-xcode14.1-b1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode14.1-b1) **???** <br>  | [b1](Foundation-tvOS-xcode14.1-b1) **???** <br>  | [b1](Foundation-watchOS-xcode14.1-b1) **???** <br>  | [b1](Foundation-macOS-xcode14.1-b1) **???** <br>  |
 | GameController | [~~b1~~](GameController-iOS-xcode14.1-b1) [PR16094](https://github.com/xamarin/xamarin-macios/pull/16094) <br>  | [~~b1~~](GameController-tvOS-xcode14.1-b1) [PR16094](https://github.com/xamarin/xamarin-macios/pull/16094) <br>  | - | [~~b1~~](GameController-macOS-xcode14.1-b1) [PR16094](https://github.com/xamarin/xamarin-macios/pull/16094) <br>  |
