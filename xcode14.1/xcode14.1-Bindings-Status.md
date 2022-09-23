@@ -7,7 +7,7 @@
 | **BackgroundAssets** | [b1](BackgroundAssets-iOS-xcode14.1-b1) **???** <br>  | - | - | [b1](BackgroundAssets-macOS-xcode14.1-b1) **???** <br>  |
 | **CHIP** | - | - | - | [b1](CHIP-macOS-xcode14.1-b1) **???** <br>  |
 | **CoreGraphics** | [b1](CoreGraphics-iOS-xcode14.1-b1) **???** <br>  | [b1](CoreGraphics-tvOS-xcode14.1-b1) **???** <br>  | [b1](CoreGraphics-watchOS-xcode14.1-b1) **???** <br>  | - |
-| **CoreLocation** | [b1](CoreLocation-iOS-xcode14.1-b1) **issoto** <br>  | [b1](CoreLocation-tvOS-xcode14.1-b1) **issoto** <br>  | [b1](CoreLocation-watchOS-xcode14.1-b1) **issoto** <br>  | - |
+| CoreLocation | [~~b1~~](CoreLocation-iOS-xcode14.1-b1) [PR16119](https://github.com/xamarin/xamarin-macios/pull/16119) <br>  | [~~b1~~](CoreLocation-tvOS-xcode14.1-b1) [PR16119](https://github.com/xamarin/xamarin-macios/pull/16119) <br>  | [~~b1~~](CoreLocation-watchOS-xcode14.1-b1) [PR16119](https://github.com/xamarin/xamarin-macios/pull/16119) <br>  | - |
 | CoreMotion | [~~b1~~](CoreMotion-iOS-xcode14.1-b1) [PR16118](https://github.com/xamarin/xamarin-macios/pull/16118) <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode14.1-b1) [PR16118](https://github.com/xamarin/xamarin-macios/pull/16118) <br>  | - |
 | CoreSpotlight | - | [~~b1~~](CoreSpotlight-tvOS-xcode14.1-b1) [PR16116](https://github.com/xamarin/xamarin-macios/pull/16116) <br>  | - | - |
 | ~~FileProvider~~ | [~~b1~~](FileProvider-iOS-xcode14.1-b1) *nothing* <br>  | - | - | [~~b1~~](FileProvider-macOS-xcode14.1-b1) *nothing* <br>  |
