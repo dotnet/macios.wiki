@@ -27,7 +27,7 @@
 | **MPSCore** | [b1](MPSCore-iOS-xcode14.1-b1) **???** <br>  | [b1](MPSCore-tvOS-xcode14.1-b1) **???** <br>  | - | [b3](MPSCore-macOS-xcode14.1-b3) **???** <br>  |
 | **NearbyInteraction** | [b3](NearbyInteraction-iOS-xcode14.1-b3) **???** <br>  | - | [b3](NearbyInteraction-watchOS-xcode14.1-b3) **???** <br>  | [b3](NearbyInteraction-macOS-xcode14.1-b3) **???** <br>  |
 | NetworkExtension | [~~b1~~](NetworkExtension-iOS-xcode14.1-b1) [PR16066](https://github.com/xamarin/xamarin-macios/pull/16066) <br>  | - | [~~b1~~](NetworkExtension-watchOS-xcode14.1-b1) [PR16066](https://github.com/xamarin/xamarin-macios/pull/16066) <br>  | [~~b1~~](NetworkExtension-macOS-xcode14.1-b1) [PR16066](https://github.com/xamarin/xamarin-macios/pull/16066) <br>  |
-| **PrintCore** | - | - | - | [b3](PrintCore-macOS-xcode14.1-b3) **???** <br>  |
+| ~~PrintCore~~ | - | - | - | [~~b3~~](PrintCore-macOS-xcode14.1-b3) *nothing* <br>  |
 | SafetyKit | [~~b1~~](SafetyKit-iOS-xcode14.1-b1) [PR15907](https://github.com/xamarin/xamarin-macios/pull/15907) <br>  | - | [~~b3~~](SafetyKit-watchOS-xcode14.1-b3) [PR15907](https://github.com/xamarin/xamarin-macios/pull/15907) <br>  | - |
 | **Security** | - | - | - | [b3](Security-macOS-xcode14.1-b3) **???** <br>  |
 | SharedWithYou | [~~b3~~](SharedWithYou-iOS-xcode14.1-b3) [PR16199](https://github.com/xamarin/xamarin-macios/pull/16199) <br>  | [~~b3~~](SharedWithYou-tvOS-xcode14.1-b3) [PR16199](https://github.com/xamarin/xamarin-macios/pull/16199) <br>  | - | [~~b3~~](SharedWithYou-macOS-xcode14.1-b3) [PR16199](https://github.com/xamarin/xamarin-macios/pull/16199) <br>  |
