@@ -1,5 +1,5 @@
 #NearbyInteraction.framework
-##mandel
+https://github.com/xamarin/xamarin-macios/pull/16338
 
 ``` diff
 diff -ruN /Applications/Xcode_14.1.0-beta2.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NearbyInteraction.framework/Headers/NISession.h /Applications/Xcode_14.1.0-beta3.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NearbyInteraction.framework/Headers/NISession.h
