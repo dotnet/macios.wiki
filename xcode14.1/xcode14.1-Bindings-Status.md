@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | AppKit | - | - | - | [~~b1~~](AppKit-macOS-xcode14.1-b1) [PR16255](https://github.com/xamarin/xamarin-macios/pull/16255) <br>  [~~b3~~](AppKit-macOS-xcode14.1-b3) [PR16255](https://github.com/xamarin/xamarin-macios/pull/16255) <br>  |
 | AudioToolbox | [~~b3~~](AudioToolbox-iOS-xcode14.1-b3) [PR16351](https://github.com/xamarin/xamarin-macios/pull/16351) <br>  | [~~b3~~](AudioToolbox-tvOS-xcode14.1-b3) [PR16351](https://github.com/xamarin/xamarin-macios/pull/16351) <br>  | - | [~~b3~~](AudioToolbox-macOS-xcode14.1-b3) [PR16351](https://github.com/xamarin/xamarin-macios/pull/16351) <br>  |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode14.1-b1) **???** <br>  | [b1](AVFoundation-tvOS-xcode14.1-b1) **???** <br>  | [b1](AVFoundation-watchOS-xcode14.1-b1) **???** <br>  | [b1](AVFoundation-macOS-xcode14.1-b1) **???** <br>  |
+| **AVFoundation** | [b1](AVFoundation-iOS-xcode14.1-b1) **mandel** <br>  | [b1](AVFoundation-tvOS-xcode14.1-b1) **mandel** <br>  | [b1](AVFoundation-watchOS-xcode14.1-b1) **mandel** <br>  | [b1](AVFoundation-macOS-xcode14.1-b1) **mandel** <br>  |
 | **AVRouting** | [b3](AVRouting-iOS-xcode14.1-b3) **???** <br>  | - | - | [b3](AVRouting-macOS-xcode14.1-b3) **???** <br>  |
 | BackgroundAssets | [~~b1~~](BackgroundAssets-iOS-xcode14.1-b1) [PR16350](https://github.com/xamarin/xamarin-macios/pull/16350) <br>  | - | - | [~~b1~~](BackgroundAssets-macOS-xcode14.1-b1) [PR16350](https://github.com/xamarin/xamarin-macios/pull/16350) <br>  [~~b3~~](BackgroundAssets-macOS-xcode14.1-b3) [PR16350](https://github.com/xamarin/xamarin-macios/pull/16350) <br>  |
 | **CHIP** | - | - | - | [b1](CHIP-macOS-xcode14.1-b1) **???** <br>  |
