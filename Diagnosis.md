@@ -33,6 +33,10 @@ uploaded to issues.
 1. Install the [Project System Tools extension][3].
 2. Follow the instructions to save a `*.binlog` to disk.
 
+Unfortunately the resulting binlog is not as detailed as when building from the command line, so we recommend getting a binlog from a command-line build if possible.
+
+Here's how to build a project from the command line on Windows: https://learn.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/#build-ios-apps-from-the-windows-command-line
+
 ### View binary build logs
 
 If you want to have a look at the binary build log yourself, you can do so here: https://live.msbuildlog.com/
