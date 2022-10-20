@@ -30,7 +30,7 @@
 | **MPSCore** | [b1](MPSCore-iOS-xcode14.1-b1) **???** <br>  | [b1](MPSCore-tvOS-xcode14.1-b1) **???** <br>  | - | [b3](MPSCore-macOS-xcode14.1-b3) **???** <br>  [rc](MPSCore-macOS-xcode14.1-rc) **???** <br>  |
 | NearbyInteraction | [~~b3~~](NearbyInteraction-iOS-xcode14.1-b3) [PR16338](https://github.com/xamarin/xamarin-macios/pull/16338) <br>  | - | [~~b3~~](NearbyInteraction-watchOS-xcode14.1-b3) [PR16338](https://github.com/xamarin/xamarin-macios/pull/16338) <br>  | [~~b3~~](NearbyInteraction-macOS-xcode14.1-b3) [PR16338](https://github.com/xamarin/xamarin-macios/pull/16338) <br>  |
 | NetworkExtension | [~~b1~~](NetworkExtension-iOS-xcode14.1-b1) [PR16066](https://github.com/xamarin/xamarin-macios/pull/16066) <br>  | - | [~~b1~~](NetworkExtension-watchOS-xcode14.1-b1) [PR16066](https://github.com/xamarin/xamarin-macios/pull/16066) <br>  | [~~b1~~](NetworkExtension-macOS-xcode14.1-b1) [PR16066](https://github.com/xamarin/xamarin-macios/pull/16066) <br>  |
-| **PDFKit** | [rc](PDFKit-iOS-xcode14.1-rc) **???** <br>  | - | - | [rc](PDFKit-macOS-xcode14.1-rc) **???** <br>  |
+| ~~PDFKit~~ | [~~rc~~](PDFKit-iOS-xcode14.1-rc) *nothing* <br>  | - | - | [~~rc~~](PDFKit-macOS-xcode14.1-rc) *nothing* <br>  |
 | ~~PrintCore~~ | - | - | - | [~~b3~~](PrintCore-macOS-xcode14.1-b3) *nothing* <br>  |
 | **SafetyKit** | [~~b1~~](SafetyKit-iOS-xcode14.1-b1) [PR15907](https://github.com/xamarin/xamarin-macios/pull/15907) <br>  | - | [~~b3~~](SafetyKit-watchOS-xcode14.1-b3) [PR15907](https://github.com/xamarin/xamarin-macios/pull/15907) <br>  | [rc](SafetyKit-macOS-xcode14.1-rc) **???** <br>  |
 | **ScreenCaptureKit** | - | - | - | [rc](ScreenCaptureKit-macOS-xcode14.1-rc) **???** <br>  |
