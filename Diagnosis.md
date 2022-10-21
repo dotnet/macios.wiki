@@ -32,6 +32,9 @@ uploaded to issues.
 
 1. Install the [Project System Tools extension][3].
 2. Follow the instructions to save a `*.binlog` to disk.
+3. Go to "Tools -> Options", navigate to the "Projects and Solutions/Build and Run" options, and set both `MSBuild project build output verbosity` and `MSBuild project build log file verbosity` to "Diagnostic":
+
+[[Images/BuildVerbosity.png|alt=Build verbosity in Visual Studio]]
 
 Unfortunately the resulting binlog is not as detailed as when building from the command line, so we recommend getting a binlog from a command-line build if possible.
 
