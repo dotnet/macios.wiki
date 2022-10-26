@@ -46,7 +46,7 @@ extension:
 
 [[Images/BuildVerbosity.png|alt=Build verbosity in Visual Studio]]
 
-A third alernative is to build from the command line (which will get as detailed
+A third alternative is to build from the command line (which will get as detailed
 build log as the first option). Here's how to build a project from the command
 line on Windows:
 https://learn.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/#build-ios-apps-from-the-windows-command-line.
