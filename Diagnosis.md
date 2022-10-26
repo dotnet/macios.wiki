@@ -30,15 +30,28 @@ uploaded to issues.
 
 ### Visual Studio (for Windows)
 
+There are two ways to get binary build logs from Visual Studio on Windows. The
+preferred way is to set the `MSBuildDebugEngine` environment variable to `1` and
+then launch Visual Studio with this variable set. This approach is explained
+more in detail here:
+https://github.com/dotnet/msbuild/blob/main/documentation/wiki/Building-Testing-and-Debugging-on-Full-Framework-MSBuild.md#logs.
+
+The second option, which might be somewhat easier to do, but unfortunately
+produces worse build logs (not as complete) is to install a Visual Studio
+extension:
+
 1. Install the [Project System Tools extension][3].
 2. Follow the instructions to save a `*.binlog` to disk.
 3. Go to "Tools -> Options", navigate to the "Projects and Solutions/Build and Run" options, and set both `MSBuild project build output verbosity` and `MSBuild project build log file verbosity` to "Diagnostic":
 
 [[Images/BuildVerbosity.png|alt=Build verbosity in Visual Studio]]
 
-Unfortunately the resulting binlog is not as detailed as when building from the command line, so we recommend getting a binlog from a command-line build if possible.
-
-Here's how to build a project from the command line on Windows: https://learn.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/#build-ios-apps-from-the-windows-command-line
+A third alernative is to build from the command line (which will get as detailed
+build log as the first option). Here's how to build a project from the command
+line on Windows:
+https://learn.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/#build-ios-apps-from-the-windows-command-line.
+The downside of this approach is that there are some issues that only occur from
+within Visual Studio, and thus won't reproduce from the command line.
 
 ### View binary build logs
 
