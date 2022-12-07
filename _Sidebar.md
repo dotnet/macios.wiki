@@ -25,6 +25,7 @@ Bindings
 - [xcode13.4 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode13.4-Bindings-Status)
 - [xcode14.0 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode14.0-Bindings-Status)
 - [xcode14.1 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode14.1-Bindings-Status)
+- [xcode14.2 Binding Status](https://github.com/xamarin/xamarin-macios/wiki/xcode14.2-Bindings-Status)
 
 Tips & tricks
 =============
