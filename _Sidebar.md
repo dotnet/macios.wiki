@@ -31,5 +31,6 @@ Tips & tricks
 =============
 
 - [Continuous Integration](https://github.com/xamarin/xamarin-macios/wiki/Continuous-Integration)
+- [Debugging hints](https://github.com/xamarin/xamarin-macios/wiki/Debugging-Hints)
 - [Https debugging with Charles](https://github.com/xamarin/xamarin-macios/wiki/Debugging-Https-bugs-using-Charles)
 - [Debugging on watchOS devices](https://github.com/xamarin/xamarin-macios/wiki/Debugging-on-watchOS-device)
