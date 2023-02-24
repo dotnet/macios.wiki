@@ -1,5 +1,26 @@
 This document lists known issues in the SDKs.
 
+# Preview 1
+
+## Permission denied during dotnet build for net8.0-ios and net8.0-maccatalyst.
+
+Due to a problem when authoring the packs for the AOT compiler, the AOT compiler is incorrectly not marked as an executable. This means the build will fail whenever the AOT compiler is executed.
+
+The workaround is to manually make the AOT compiler (and other related tools) executable:
+
+```shell
+$ sudo chmod +x /usr/local/share/dotnet/packs/Microsoft.NETCore.App.Runtime.AOT.*.Cross.**/8.0.0-preview.1.*/tools/mono-aot-cross
+$ sudo chmod +x /usr/local/share/dotnet/packs/Microsoft.NETCore.App.Runtime.AOT.*.Cross.**/8.0.0-preview.1.*/tools/opt
+$ sudo chmod +x /usr/local/share/dotnet/packs/Microsoft.NETCore.App.Runtime.AOT.*.Cross.**/8.0.0-preview.1.*/tools/llc
+```
+
+References:
+
+* https://github.com/xamarin/xamarin-macios/issues/17616
+* https://github.com/dotnet/runtime/issues/82201
+
+# All versions
+
 ## Launching from the command line is awkward
 
 ### Launching an app in the simulator (iOS, tvOS)
