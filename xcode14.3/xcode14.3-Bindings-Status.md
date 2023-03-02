@@ -3,7 +3,7 @@
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode14.3-beta1) *nothing* <br>  |
-| **AdServices** | [b1](AdServices-iOS-xcode14.3-beta1) **???** <br>  | - | - | [b1](AdServices-macOS-xcode14.3-beta1) **???** <br>  |
+| ~~AdServices~~ | [~~b1~~](AdServices-iOS-xcode14.3-beta1) *nothing* <br>  | - | - | [~~b1~~](AdServices-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **AdSupport** | [b1](AdSupport-iOS-xcode14.3-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](AdSupport-macOS-xcode14.3-beta1) **???** <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode14.3-beta1) **???** <br>  |
 | **AppTrackingTransparency** | [b1](AppTrackingTransparency-iOS-xcode14.3-beta1) **???** <br>  | [b1](AppTrackingTransparency-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](AppTrackingTransparency-macOS-xcode14.3-beta1) **???** <br>  |
