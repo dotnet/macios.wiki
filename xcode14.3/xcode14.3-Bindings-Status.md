@@ -2,7 +2,7 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **Accelerate** | [b1](Accelerate-iOS-xcode14.3-beta1) **???** <br>  | [b1](Accelerate-tvOS-xcode14.3-beta1) **???** <br>  | [b1](Accelerate-watchOS-xcode14.3-beta1) **???** <br>  | [b1](Accelerate-macOS-xcode14.3-beta1) **???** <br>  |
+| ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **AdServices** | [b1](AdServices-iOS-xcode14.3-beta1) **???** <br>  | - | - | [b1](AdServices-macOS-xcode14.3-beta1) **???** <br>  |
 | **AdSupport** | [b1](AdSupport-iOS-xcode14.3-beta1) **???** <br>  | [b1](AdSupport-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](AdSupport-macOS-xcode14.3-beta1) **???** <br>  |
 | **AppKit** | - | - | - | [b1](AppKit-macOS-xcode14.3-beta1) **???** <br>  |
@@ -33,9 +33,7 @@
 | **HomeKit** | [b1](HomeKit-iOS-xcode14.3-beta1) **???** <br>  | [b1](HomeKit-tvOS-xcode14.3-beta1) **???** <br>  | [b1](HomeKit-watchOS-xcode14.3-beta1) **???** <br>  | - |
 | **ImageIO** | [b1](ImageIO-iOS-xcode14.3-beta1) **???** <br>  | [b2](ImageIO-tvOS-xcode14.3-beta2) **???** <br>  | [b1](ImageIO-watchOS-xcode14.3-beta1) **???** <br>  | [b1](ImageIO-macOS-xcode14.3-beta1) **???** <br>  |
 | **Intents** | [b1](Intents-iOS-xcode14.3-beta1) **???** <br>  | [b1](Intents-tvOS-xcode14.3-beta1) **???** <br>  | [b1](Intents-watchOS-xcode14.3-beta1) **???** <br>  | [b1](Intents-macOS-xcode14.3-beta1) **???** <br>  |
-| **IOKit** | - | - | - | [b2](IOKit-macOS-xcode14.3-beta2) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode14.3-beta1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode14.3-beta1) **???** <br>  [b2](JavaScriptCore-tvOS-xcode14.3-beta2) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode14.3-beta1) **???** <br>  |
-| **Kernel** | - | - | - | [b2](Kernel-macOS-xcode14.3-beta2) **???** <br>  |
 | **LinkPresentation** | [b1](LinkPresentation-iOS-xcode14.3-beta1) **???** <br>  | [b1](LinkPresentation-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](LinkPresentation-macOS-xcode14.3-beta1) **???** <br>  |
 | **Matter** | [b1](Matter-iOS-xcode14.3-beta1) **???** <br>  [b2](Matter-iOS-xcode14.3-beta2) **???** <br>  | [b1](Matter-tvOS-xcode14.3-beta1) **???** <br>  [b2](Matter-tvOS-xcode14.3-beta2) **???** <br>  | [b1](Matter-watchOS-xcode14.3-beta1) **???** <br>  [b2](Matter-watchOS-xcode14.3-beta2) **???** <br>  | [b1](Matter-macOS-xcode14.3-beta1) **???** <br>  [b2](Matter-macOS-xcode14.3-beta2) **???** <br>  |
 | **MediaAccessibility** | [b1](MediaAccessibility-iOS-xcode14.3-beta1) **???** <br>  | [b1](MediaAccessibility-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](MediaAccessibility-macOS-xcode14.3-beta1) **???** <br>  |
