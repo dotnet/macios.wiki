@@ -14,7 +14,7 @@
 | ~~BackgroundTasks~~ | [~~b1~~](BackgroundTasks-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](BackgroundTasks-tvOS-xcode14.3-beta1) *nothing* <br>  | - | [~~b1~~](BackgroundTasks-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **CarPlay** | [b1](CarPlay-iOS-xcode14.3-beta1) **???** <br>  | - | - | - |
 | ~~CloudKit~~ | [~~b1~~](CloudKit-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CloudKit-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CloudKit-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CloudKit-macOS-xcode14.3-beta1) *nothing* <br>  |
-| **CoreData** | [b1](CoreData-iOS-xcode14.3-beta1) **???** <br>  | [b1](CoreData-tvOS-xcode14.3-beta1) **???** <br>  | [b1](CoreData-watchOS-xcode14.3-beta1) **???** <br>  | [b1](CoreData-macOS-xcode14.3-beta1) **???** <br>  |
+| ~~CoreData~~ | [~~b1~~](CoreData-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreData-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreData-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreData-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode14.3-beta1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode14.3-beta1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode14.3-beta1) **???** <br>  | [b1](CoreFoundation-macOS-xcode14.3-beta1) **???** <br>  |
 | **CoreGraphics** | - | - | - | [b1](CoreGraphics-macOS-xcode14.3-beta1) **???** <br>  |
 | **CoreImage** | [b1](CoreImage-iOS-xcode14.3-beta1) **???** <br>  | [b1](CoreImage-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](CoreImage-macOS-xcode14.3-beta1) **???** <br>  |
