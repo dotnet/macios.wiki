@@ -47,7 +47,7 @@
 | **NetworkExtension** | [b1](NetworkExtension-iOS-xcode14.3-beta1) **???** <br>  | - | [b1](NetworkExtension-watchOS-xcode14.3-beta1) **???** <br>  | [b1](NetworkExtension-macOS-xcode14.3-beta1) **???** <br>  |
 | **PassKit** | [b1](PassKit-iOS-xcode14.3-beta1) **???** <br>  | - | [b1](PassKit-watchOS-xcode14.3-beta1) **???** <br>  | [b1](PassKit-macOS-xcode14.3-beta1) **???** <br>  |
 | **PencilKit** | [b1](PencilKit-iOS-xcode14.3-beta1) **???** <br>  | - | - | [b1](PencilKit-macOS-xcode14.3-beta1) **???** <br>  |
-| **Photos** | [b1](Photos-iOS-xcode14.3-beta1) **???** <br>  | [b1](Photos-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](Photos-macOS-xcode14.3-beta1) **???** <br>  |
+| ~~Photos~~ | [~~b1~~](Photos-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](Photos-tvOS-xcode14.3-beta1) *nothing* <br>  | - | [~~b1~~](Photos-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **PushKit** | [b1](PushKit-iOS-xcode14.3-beta1) **???** <br>  | - | [b1](PushKit-watchOS-xcode14.3-beta1) **???** <br>  | [b1](PushKit-macOS-xcode14.3-beta1) **???** <br>  |
 | **QuartzCore** | [b1](QuartzCore-iOS-xcode14.3-beta1) **???** <br>  | [b1](QuartzCore-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](QuartzCore-macOS-xcode14.3-beta1) **???** <br>  |
 | **QuickLookThumbnailing** | [b1](QuickLookThumbnailing-iOS-xcode14.3-beta1) **???** <br>  | - | - | [b1](QuickLookThumbnailing-macOS-xcode14.3-beta1) **???** <br>  |
