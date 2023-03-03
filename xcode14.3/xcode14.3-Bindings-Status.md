@@ -25,7 +25,7 @@
 | ~~DeviceCheck~~ | [~~b1~~](DeviceCheck-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DeviceCheck-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DeviceCheck-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DeviceCheck-macOS-xcode14.3-beta1) *nothing* <br>  |
 | ~~ExecutionPolicy~~ | - | - | - | [~~b1~~](ExecutionPolicy-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode14.3-beta1) **???** <br>  [b2](FileProvider-iOS-xcode14.3-beta2) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode14.3-beta1) **???** <br>  [b2](FileProvider-macOS-xcode14.3-beta2) **???** <br>  |
-| **FinderSync** | - | - | - | [b1](FinderSync-macOS-xcode14.3-beta1) **???** <br>  |
+| ~~FinderSync~~ | - | - | - | [~~b1~~](FinderSync-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode14.3-beta1) **???** <br>  | [b1](Foundation-tvOS-xcode14.3-beta1) **???** <br>  | [b1](Foundation-watchOS-xcode14.3-beta1) **???** <br>  | [b1](Foundation-macOS-xcode14.3-beta1) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode14.3-beta1) **???** <br>  | [b1](GameController-tvOS-xcode14.3-beta1) **???** <br>  | - | [b1](GameController-macOS-xcode14.3-beta1) **???** <br>  |
 | **GameKit** | [b1](GameKit-iOS-xcode14.3-beta1) **???** <br>  [b2](GameKit-iOS-xcode14.3-beta2) **???** <br>  | [b1](GameKit-tvOS-xcode14.3-beta1) **???** <br>  [b2](GameKit-tvOS-xcode14.3-beta2) **???** <br>  | [b1](GameKit-watchOS-xcode14.3-beta1) **???** <br>  [b2](GameKit-watchOS-xcode14.3-beta2) **???** <br>  | [b1](GameKit-macOS-xcode14.3-beta1) **???** <br>  [b2](GameKit-macOS-xcode14.3-beta2) **???** <br>  |
