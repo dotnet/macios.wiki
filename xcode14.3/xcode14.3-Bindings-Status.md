@@ -53,7 +53,7 @@
 | ~~QuickLookThumbnailing~~ | [~~b1~~](QuickLookThumbnailing-iOS-xcode14.3-beta1) *nothing* <br>  | - | - | [~~b1~~](QuickLookThumbnailing-macOS-xcode14.3-beta1) *nothing* <br>  |
 | ~~SafariServices~~ | [~~b1~~](SafariServices-iOS-xcode14.3-beta1) *nothing* <br>  | - | - | - |
 | ~~SceneKit~~ | - | [~~b1~~](SceneKit-tvOS-xcode14.3-beta1) *nothing* <br>  | - | - |
-| **ScreenTime** | [b1](ScreenTime-iOS-xcode14.3-beta1) **???** <br>  [b2](ScreenTime-iOS-xcode14.3-beta2) **???** <br>  | - | - | [b1](ScreenTime-macOS-xcode14.3-beta1) **???** <br>  [b2](ScreenTime-macOS-xcode14.3-beta2) **???** <br>  |
+| ~~ScreenTime~~ | [~~b1~~](ScreenTime-iOS-xcode14.3-beta1) *nothing* <br>  [~~b2~~](ScreenTime-iOS-xcode14.3-beta2) *nothing* <br>  | - | - | [~~b1~~](ScreenTime-macOS-xcode14.3-beta1) *nothing* <br>  [~~b2~~](ScreenTime-macOS-xcode14.3-beta2) *nothing* <br>  |
 | **Security** | [b1](Security-iOS-xcode14.3-beta1) **???** <br>  | [b1](Security-tvOS-xcode14.3-beta1) **???** <br>  | [b1](Security-watchOS-xcode14.3-beta1) **???** <br>  | [b1](Security-macOS-xcode14.3-beta1) **???** <br>  |
 | **SensorKit** | [b1](SensorKit-iOS-xcode14.3-beta1) **???** <br>  [b2](SensorKit-iOS-xcode14.3-beta2) **???** <br>  | - | - | [b1](SensorKit-macOS-xcode14.3-beta1) **???** <br>  [b2](SensorKit-macOS-xcode14.3-beta2) **???** <br>  |
 | **SharedWithYou** | - | [b1](SharedWithYou-tvOS-xcode14.3-beta1) **???** <br>  | - | - |
