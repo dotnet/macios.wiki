@@ -16,7 +16,7 @@
 | ~~CloudKit~~ | [~~b1~~](CloudKit-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CloudKit-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CloudKit-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CloudKit-macOS-xcode14.3-beta1) *nothing* <br>  |
 | ~~CoreData~~ | [~~b1~~](CoreData-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreData-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreData-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreData-macOS-xcode14.3-beta1) *nothing* <br>  |
 | ~~CoreFoundation~~ | [~~b1~~](CoreFoundation-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreFoundation-macOS-xcode14.3-beta1) *nothing* <br>  |
-| **CoreGraphics** | - | - | - | [b1](CoreGraphics-macOS-xcode14.3-beta1) **???** <br>  |
+| ~~CoreGraphics~~ | - | - | - | [~~b1~~](CoreGraphics-macOS-xcode14.3-beta1) *nothing* <br>  |
 | ~~CoreImage~~ | [~~b1~~](CoreImage-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](CoreImage-tvOS-xcode14.3-beta1) *nothing* <br>  | - | [~~b1~~](CoreImage-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode14.3-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode14.3-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode14.3-beta1) **???** <br>  | [b1](CoreLocation-macOS-xcode14.3-beta1) **???** <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode14.3-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode14.3-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode14.3-beta1) **???** <br>  | [b1](CoreML-macOS-xcode14.3-beta1) **???** <br>  |
