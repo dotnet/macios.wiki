@@ -21,7 +21,7 @@
 | **CoreLocation** | [b1](CoreLocation-iOS-xcode14.3-beta1) **???** <br>  | [b1](CoreLocation-tvOS-xcode14.3-beta1) **???** <br>  | [b1](CoreLocation-watchOS-xcode14.3-beta1) **???** <br>  | [b1](CoreLocation-macOS-xcode14.3-beta1) **???** <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode14.3-beta1) **???** <br>  | [b1](CoreML-tvOS-xcode14.3-beta1) **???** <br>  | [b1](CoreML-watchOS-xcode14.3-beta1) **???** <br>  | [b1](CoreML-macOS-xcode14.3-beta1) **???** <br>  |
 | **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode14.3-beta1) **???** <br>  |
-| **DataDetection** | [b1](DataDetection-iOS-xcode14.3-beta1) **???** <br>  | [b1](DataDetection-tvOS-xcode14.3-beta1) **???** <br>  | [b1](DataDetection-watchOS-xcode14.3-beta1) **???** <br>  | [b1](DataDetection-macOS-xcode14.3-beta1) **???** <br>  |
+| ~~DataDetection~~ | [~~b1~~](DataDetection-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DataDetection-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DataDetection-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DataDetection-macOS-xcode14.3-beta1) *nothing* <br>  |
 | ~~DeviceCheck~~ | [~~b1~~](DeviceCheck-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DeviceCheck-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DeviceCheck-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](DeviceCheck-macOS-xcode14.3-beta1) *nothing* <br>  |
 | ~~ExecutionPolicy~~ | - | - | - | [~~b1~~](ExecutionPolicy-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **FileProvider** | [b1](FileProvider-iOS-xcode14.3-beta1) **???** <br>  [b2](FileProvider-iOS-xcode14.3-beta2) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode14.3-beta1) **???** <br>  [b2](FileProvider-macOS-xcode14.3-beta2) **???** <br>  |
