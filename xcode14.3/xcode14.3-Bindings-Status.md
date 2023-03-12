@@ -67,7 +67,7 @@
 | ~~UserNotificationsUI~~ | [~~b1~~](UserNotificationsUI-iOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](UserNotificationsUI-tvOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](UserNotificationsUI-watchOS-xcode14.3-beta1) *nothing* <br>  | [~~b1~~](UserNotificationsUI-macOS-xcode14.3-beta1) *nothing* <br>  |
 | **VideoSubscriberAccount** | [~~b1~~](VideoSubscriberAccount-iOS-xcode14.3-beta1) *nothing* <br>  [b2](VideoSubscriberAccount-iOS-xcode14.3-beta2) **???** <br>  | [~~b1~~](VideoSubscriberAccount-tvOS-xcode14.3-beta1) *nothing* <br>  [b2](VideoSubscriberAccount-tvOS-xcode14.3-beta2) **???** <br>  | - | [~~b1~~](VideoSubscriberAccount-macOS-xcode14.3-beta1) *nothing* <br>  [b2](VideoSubscriberAccount-macOS-xcode14.3-beta2) **???** <br>  |
 | **WebKit** | [b1](WebKit-iOS-xcode14.3-beta1) **???** <br>  | - | - | [b1](WebKit-macOS-xcode14.3-beta1) **???** <br>  |
-| **WidgetKit** | - | - | [b1](WidgetKit-watchOS-xcode14.3-beta1) **???** <br>  | - |
+| ~~WidgetKit~~ | - | - | [~~b1~~](WidgetKit-watchOS-xcode14.3-beta1) *nothing* <br>  | - |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
