@@ -31,10 +31,9 @@ uploaded to issues.
 ### Visual Studio (for Windows)
 
 There are two ways to get binary build logs from Visual Studio on Windows. The
-preferred way is to set the `MSBuildDebugEngine` environment variable to `1` and
+preferred way is to set the `MSBUILDDEBUGENGINE` environment variable to `1` and
 then launch Visual Studio with this variable set. This approach is explained
-more in detail here:
-https://github.com/dotnet/msbuild/blob/main/documentation/wiki/Building-Testing-and-Debugging-on-Full-Framework-MSBuild.md#logs.
+more in detail here: https://aka.ms/binlog#capturing-binary-logs-through-visual-studio.
 
 The second option, which might be somewhat easier to do, but unfortunately
 produces worse build logs (not as complete) is to install a Visual Studio
