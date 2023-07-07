@@ -2,7 +2,6 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **_DeviceDiscoveryUI_SwiftUI** | - | [b1](_DeviceDiscoveryUI_SwiftUI-tvOS-xcode15.0-b1) **???** <br>  [b2](_DeviceDiscoveryUI_SwiftUI-tvOS-xcode15.0-b2) **???** <br>  | - | - |
 | **Accelerate** | [b1](Accelerate-iOS-xcode15.0-b1) **???** <br>  | [b1](Accelerate-tvOS-xcode15.0-b1) **???** <br>  | [b1](Accelerate-watchOS-xcode15.0-b1) **???** <br>  | [b1](Accelerate-macOS-xcode15.0-b1) **???** <br>  |
 | **Accessibility** | [b1](Accessibility-iOS-xcode15.0-b1) **???** <br>  [b2](Accessibility-iOS-xcode15.0-b2) **???** <br>  | [b1](Accessibility-tvOS-xcode15.0-b1) **???** <br>  [b2](Accessibility-tvOS-xcode15.0-b2) **???** <br>  | [b1](Accessibility-watchOS-xcode15.0-b1) **???** <br>  [b2](Accessibility-watchOS-xcode15.0-b2) **???** <br>  | [b1](Accessibility-macOS-xcode15.0-b1) **???** <br>  [b2](Accessibility-macOS-xcode15.0-b2) **???** <br>  |
 | **AdServices** | [b1](AdServices-iOS-xcode15.0-b1) **???** <br>  | - | - | [b1](AdServices-macOS-xcode15.0-b1) **???** <br>  |
