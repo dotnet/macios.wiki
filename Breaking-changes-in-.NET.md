@@ -23,6 +23,15 @@ The new project files are much simpler, and can easily be edited in a text edito
 
 There's no need to list any source files, resources will be picked up automatically, and other configuration have default values that work for most cases. The typical upgrade path is to start with a bare bones project file like the above, and then copy over any specific customizations.
 
+### The '{ProjectDir}' variable is no longer supported in project files.
+
+It was possible to use the variable `{ProjectDir}` in project files to refer
+to the full path of the directory where the project file was located.
+
+This is no longer supported: use the standard MSBuild property
+`$(MSBuildProjectDirectory)` instead (note that MSBuild properties uses
+parenthesis, not curly brackets like in `{ProjectDir}`).
+
 ## The SDK assemblies have been renamed.
 
 We've renamed the SDK assemblies like this:
@@ -275,7 +284,7 @@ The current directory at startup is different for macOS applications (it's now t
 
 Ref: https://github.com/xamarin/xamarin-macios/pull/12104.
 
-## iOS: dropped suppor for ARMv7s
+## iOS: dropped support for ARMv7s
 
 Support for the 32-bit ARMv7s architecture has been dropped. We still support the 32-bit ARMv7 architecture.
 
