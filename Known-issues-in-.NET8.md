@@ -1,26 +1,5 @@
 This document lists known issues in the SDKs.
 
-# Preview 1
-
-## Permission denied during dotnet build for net8.0-ios and net8.0-maccatalyst.
-
-Due to a problem when authoring the packs for the AOT compiler, the AOT compiler is incorrectly not marked as an executable. This means the build will fail whenever the AOT compiler is executed.
-
-The workaround is to manually make the AOT compiler (and other related tools) executable:
-
-```shell
-$ sudo chmod +x /usr/local/share/dotnet/packs/Microsoft.NETCore.App.Runtime.AOT.*.Cross.**/8.0.0-preview.1.*/tools/mono-aot-cross
-$ sudo chmod +x /usr/local/share/dotnet/packs/Microsoft.NETCore.App.Runtime.AOT.*.Cross.**/8.0.0-preview.1.*/tools/opt
-$ sudo chmod +x /usr/local/share/dotnet/packs/Microsoft.NETCore.App.Runtime.AOT.*.Cross.**/8.0.0-preview.1.*/tools/llc
-```
-
-References:
-
-* https://github.com/xamarin/xamarin-macios/issues/17616
-* https://github.com/dotnet/runtime/issues/82201
-
-# All versions
-
 ## Launching from the command line is awkward
 
 ### Launching an app in the simulator (iOS, tvOS)
@@ -99,3 +78,23 @@ There are two known workarounds:
     See: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1109808007
 
 Ref: https://github.com/xamarin/xamarin-macios/issues/14686
+
+## Selecting the simulator architecture remotely from Windows
+
+When:
+
+* Building remotely from Visual Studio (on Windows).
+* Building for the simulator.
+* The remote mac is an ARM64 machine.
+
+Visual Studio will build using the `iossimulator-arm64` RuntimeIdentifier.
+
+For some projects this may not work correctly (in particular projects that depend on third-party native libraries that don't provide an `iossimulator-arm64` version of their library), and for those cases it's possible to make Visual Studio build using `iossimulator-x64` instead, by setting the following property in the project file:
+
+```xml
+<PropertyGroup>
+  <ForceSimulatorX64ArchitectureInIDE>true</ForceSimulatorX64ArchitectureInIDE>
+</PropertyGroup>
+```
+
+This is supported starting in Visual Studio 17.7 preview 3.
