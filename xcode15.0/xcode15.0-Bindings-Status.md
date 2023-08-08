@@ -18,7 +18,7 @@
 | **BackgroundAssets** | [b6](BackgroundAssets-iOS-xcode15.0-b6) **???** <br>  | - | - | [b6](BackgroundAssets-macOS-xcode15.0-b6) **???** <br>  |
 | BackgroundTasks | [~~b1~~](BackgroundTasks-iOS-xcode15.0-b1) [PR18670](https://github.com/xamarin/xamarin-macios/pull/18670) <br>  | [~~b1~~](BackgroundTasks-tvOS-xcode15.0-b1) [PR18670](https://github.com/xamarin/xamarin-macios/pull/18670) <br>  | - | [~~b1~~](BackgroundTasks-macOS-xcode15.0-b1) [PR18670](https://github.com/xamarin/xamarin-macios/pull/18670) <br>  |
 | **CallKit** | [b1](CallKit-iOS-xcode15.0-b1) **???** <br>  [b6](CallKit-iOS-xcode15.0-b6) **???** <br>  | - | [b1](CallKit-watchOS-xcode15.0-b1) **???** <br>  [b6](CallKit-watchOS-xcode15.0-b6) **???** <br>  | [b1](CallKit-macOS-xcode15.0-b1) **???** <br>  [b6](CallKit-macOS-xcode15.0-b6) **???** <br>  |
-| **CarPlay** | [b1](CarPlay-iOS-xcode15.0-b1) **???** <br>  [b2](CarPlay-iOS-xcode15.0-b2) **???** <br>  | - | - | - |
+| **CarPlay** | [b1](CarPlay-iOS-xcode15.0-b1) **mandel** <br>  [b2](CarPlay-iOS-xcode15.0-b2) **mandel** <br>  | - | - | - |
 | **CFNetwork** | [b1](CFNetwork-iOS-xcode15.0-b1) **???** <br>  | [b1](CFNetwork-tvOS-xcode15.0-b1) **???** <br>  | - | [b1](CFNetwork-macOS-xcode15.0-b1) **???** <br>  |
 | **Cinematic** | [b1](Cinematic-iOS-xcode15.0-b1) **???** <br>  [b3](Cinematic-iOS-xcode15.0-b3) **???** <br>  | [b1](Cinematic-tvOS-xcode15.0-b1) **???** <br>  [b3](Cinematic-tvOS-xcode15.0-b3) **???** <br>  | - | [b1](Cinematic-macOS-xcode15.0-b1) **???** <br>  [b3](Cinematic-macOS-xcode15.0-b3) **???** <br>  |
 | **ClassKit** | [b1](ClassKit-iOS-xcode15.0-b1) **???** <br>  | - | - | [b1](ClassKit-macOS-xcode15.0-b1) **???** <br>  |
