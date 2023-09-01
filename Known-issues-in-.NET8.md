@@ -1,5 +1,16 @@
 This document lists known issues in the SDKs.
 
+## The simplified output path format is not supported when building remotely from Windows.
+
+The simplified output path format (which can be opted into by setting the
+`ArtifactsPath` property to a path, or by setting `UseArtifactsOutput=true`) is
+not supported when building remotely from Windows.
+
+References:
+
+* https://github.com/dotnet/core/issues/8135#issuecomment-1483357684
+* https://github.com/xamarin/xamarin-macios/issues/18510
+
 ## Launching from the command line is awkward
 
 ### Launching an app in the simulator (iOS, tvOS)
@@ -55,29 +66,6 @@ $ ./bin/Debug/net6.0-maccatalyst/MySimpleApp.app/Contents/MacOS/MySimpleApp
 ```
 
 Ref: https://github.com/dotnet/xamarin/issues/26.  
-
-## Mac Catalyst app signed with a provisioning profile with configuration "Mac Catalyst" crashes at launch.
-
-A Mac Catalyst app with entitlements and signed with a macOS provisioning profile with configuration "Mac Catalyst" crashes at launch with "Security policy does not allow @ path expansion".
-
-There are two known workarounds:
-
-1. Add the following to the project file:
-
-    ```xml
-    <PropertyGroup>
-      <_LibMonoLinkMode>Static</_LibMonoLinkMode>
-      <_LibXamarinLinkMode>Static</_LibXamarinLinkMode>
-    </PropertyGroup>
-    ```
-
-    Ref: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1106418177
-
-2. Use a provisioning profile with configuration "Mac" instead of "Mac Catalyst"
-
-    See: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1109808007
-
-Ref: https://github.com/xamarin/xamarin-macios/issues/14686
 
 ## Selecting the simulator architecture remotely from Windows
 
