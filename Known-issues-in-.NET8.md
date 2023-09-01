@@ -1,5 +1,16 @@
 This document lists known issues in the SDKs.
 
+## The simplified output path format is not supported when building remotely from Windows.
+
+The simplified output path format (which can be opted into by setting the
+`ArtifactsPath` property to a path, or by setting `UseArtifactsOutput=true`) is
+not supported when building remotely from Windows.
+
+References:
+
+* https://github.com/dotnet/core/issues/8135#issuecomment-1483357684
+* https://github.com/xamarin/xamarin-macios/issues/18510
+
 ## Launching from the command line is awkward
 
 ### Launching an app in the simulator (iOS, tvOS)
