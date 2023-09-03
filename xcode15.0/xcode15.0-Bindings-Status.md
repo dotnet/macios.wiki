@@ -45,7 +45,7 @@
 | CoreTelephony | [~~b1~~](CoreTelephony-iOS-xcode15.0-b1) [PR18920](https://github.com/xamarin/xamarin-macios/pull/18920) <br>  | - | - | [~~b1~~](CoreTelephony-macOS-xcode15.0-b1) [PR18920](https://github.com/xamarin/xamarin-macios/pull/18920) <br>  |
 | ~~CoreText~~ | [~~b1~~](CoreText-iOS-xcode15.0-b1) *nothing* <br>  | [~~b1~~](CoreText-tvOS-xcode15.0-b1) *nothing* <br>  | [~~b1~~](CoreText-watchOS-xcode15.0-b1) *nothing* <br>  | [~~b1~~](CoreText-macOS-xcode15.0-b1) *nothing* <br>  |
 | **CoreVideo** | [b1](CoreVideo-iOS-xcode15.0-b1) **mandel** <br>  [b5](CoreVideo-iOS-xcode15.0-b5) **mandel** <br>  | [b1](CoreVideo-tvOS-xcode15.0-b1) **mandel** <br>  [b5](CoreVideo-tvOS-xcode15.0-b5) **mandel** <br>  | [b1](CoreVideo-watchOS-xcode15.0-b1) **mandel** <br>  [b5](CoreVideo-watchOS-xcode15.0-b5) **mandel** <br>  | [b1](CoreVideo-macOS-xcode15.0-b1) **mandel** <br>  [b5](CoreVideo-macOS-xcode15.0-b5) **mandel** <br>  |
-| **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode15.0-b1) **???** <br>  |
+| **CoreWLAN** | - | - | - | [b1](CoreWLAN-macOS-xcode15.0-b1) **mandel** <br>  |
 | **DeviceDiscoveryExtension** | [b1](DeviceDiscoveryExtension-iOS-xcode15.0-b1) **???** <br>  [b2](DeviceDiscoveryExtension-iOS-xcode15.0-b2) **???** <br>  | - | - | - |
 | **DeviceDiscoveryUI** | - | [b1](DeviceDiscoveryUI-tvOS-xcode15.0-b1) **???** <br>  | - | - |
 | **DockKit** | [b1](DockKit-iOS-xcode15.0-b1) **???** <br>  | - | - | [b1](DockKit-macOS-xcode15.0-b1) **???** <br>  |
