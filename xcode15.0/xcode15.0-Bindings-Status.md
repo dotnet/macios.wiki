@@ -68,7 +68,7 @@
 | **ImageIO** | [b1](ImageIO-iOS-xcode15.0-b1) **haritha** <br>  [b3](ImageIO-iOS-xcode15.0-b3) **haritha** <br>  | [b1](ImageIO-tvOS-xcode15.0-b1) **haritha** <br>  [b3](ImageIO-tvOS-xcode15.0-b3) **haritha** <br>  | [b1](ImageIO-watchOS-xcode15.0-b1) **haritha** <br>  [b3](ImageIO-watchOS-xcode15.0-b3) **haritha** <br>  | [b1](ImageIO-macOS-xcode15.0-b1) **haritha** <br>  [b3](ImageIO-macOS-xcode15.0-b3) **haritha** <br>  |
 | ~~IMServicePlugIn~~ | - | - | - | [~~b1~~](IMServicePlugIn-macOS-xcode15.0-b1) *nothing* <br>  |
 | ~~IMServicePlugInSupport~~ | - | - | - | [~~b1~~](IMServicePlugInSupport-macOS-xcode15.0-b1) *nothing* <br>  |
-| **InstallerPlugins** | - | - | - | [b1](InstallerPlugins-macOS-xcode15.0-b1) **???** <br>  |
+| ~~InstallerPlugins~~ | - | - | - | [~~b1~~](InstallerPlugins-macOS-xcode15.0-b1) *nothing* <br>  |
 | **Intents** | [b1](Intents-iOS-xcode15.0-b1) **???** <br>  [b5](Intents-iOS-xcode15.0-b5) **???** <br>  | [b1](Intents-tvOS-xcode15.0-b1) **???** <br>  [b5](Intents-tvOS-xcode15.0-b5) **???** <br>  | [b1](Intents-watchOS-xcode15.0-b1) **???** <br>  [b5](Intents-watchOS-xcode15.0-b5) **???** <br>  | [b1](Intents-macOS-xcode15.0-b1) **???** <br>  [b5](Intents-macOS-xcode15.0-b5) **???** <br>  |
 | **iTunesLibrary** | - | - | - | [b1](iTunesLibrary-macOS-xcode15.0-b1) **???** <br>  [b5](iTunesLibrary-macOS-xcode15.0-b5) **???** <br>  [b6](iTunesLibrary-macOS-xcode15.0-b6) **???** <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode15.0-b1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode15.0-b1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode15.0-b1) *nothing* <br>  |
