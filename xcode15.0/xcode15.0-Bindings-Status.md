@@ -135,7 +135,7 @@
 | **vImage** | [b1](vImage-iOS-xcode15.0-b1) **???** <br>  | [b1](vImage-tvOS-xcode15.0-b1) **???** <br>  | [b1](vImage-watchOS-xcode15.0-b1) **???** <br>  | [b1](vImage-macOS-xcode15.0-b1) **???** <br>  |
 | **Vision** | [b1](Vision-iOS-xcode15.0-b1) **???** <br>  [b2](Vision-iOS-xcode15.0-b2) **???** <br>  [b5](Vision-iOS-xcode15.0-b5) **???** <br>  | [b1](Vision-tvOS-xcode15.0-b1) **???** <br>  [b2](Vision-tvOS-xcode15.0-b2) **???** <br>  [b5](Vision-tvOS-xcode15.0-b5) **???** <br>  | - | [b1](Vision-macOS-xcode15.0-b1) **???** <br>  [b2](Vision-macOS-xcode15.0-b2) **???** <br>  [b5](Vision-macOS-xcode15.0-b5) **???** <br>  |
 | **VisionKit** | [b1](VisionKit-iOS-xcode15.0-b1) **???** <br>  | - | - | - |
-| **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode15.0-b1) **???** <br>  | - |
+| ~~WatchKit~~ | - | - | [~~b1~~](WatchKit-watchOS-xcode15.0-b1) *nothing* <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode15.0-b1) **???** <br>  [b2](WebKit-iOS-xcode15.0-b2) **???** <br>  [b3](WebKit-iOS-xcode15.0-b3) **???** <br>  [b5](WebKit-iOS-xcode15.0-b5) **???** <br>  [b6](WebKit-iOS-xcode15.0-b6) **???** <br>  | - | - | [b1](WebKit-macOS-xcode15.0-b1) **???** <br>  [b2](WebKit-macOS-xcode15.0-b2) **???** <br>  [b3](WebKit-macOS-xcode15.0-b3) **???** <br>  [b5](WebKit-macOS-xcode15.0-b5) **???** <br>  [b6](WebKit-macOS-xcode15.0-b6) **???** <br>  |
 | ~~WidgetKit~~ | [~~b1~~](WidgetKit-iOS-xcode15.0-b1) *nothing* <br>  | - | [~~b1~~](WidgetKit-watchOS-xcode15.0-b1) *nothing* <br>  | [~~b1~~](WidgetKit-macOS-xcode15.0-b1) *nothing* <br>  |
 ### ❓ HOWTO
