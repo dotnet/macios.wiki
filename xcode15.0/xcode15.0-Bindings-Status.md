@@ -137,7 +137,7 @@
 | **VisionKit** | [b1](VisionKit-iOS-xcode15.0-b1) **???** <br>  | - | - | - |
 | **WatchKit** | - | - | [b1](WatchKit-watchOS-xcode15.0-b1) **???** <br>  | - |
 | **WebKit** | [b1](WebKit-iOS-xcode15.0-b1) **???** <br>  [b2](WebKit-iOS-xcode15.0-b2) **???** <br>  [b3](WebKit-iOS-xcode15.0-b3) **???** <br>  [b5](WebKit-iOS-xcode15.0-b5) **???** <br>  [b6](WebKit-iOS-xcode15.0-b6) **???** <br>  | - | - | [b1](WebKit-macOS-xcode15.0-b1) **???** <br>  [b2](WebKit-macOS-xcode15.0-b2) **???** <br>  [b3](WebKit-macOS-xcode15.0-b3) **???** <br>  [b5](WebKit-macOS-xcode15.0-b5) **???** <br>  [b6](WebKit-macOS-xcode15.0-b6) **???** <br>  |
-| **WidgetKit** | [b1](WidgetKit-iOS-xcode15.0-b1) **???** <br>  | - | [b1](WidgetKit-watchOS-xcode15.0-b1) **???** <br>  | [b1](WidgetKit-macOS-xcode15.0-b1) **???** <br>  |
+| ~~WidgetKit~~ | [~~b1~~](WidgetKit-iOS-xcode15.0-b1) *nothing* <br>  | - | [~~b1~~](WidgetKit-watchOS-xcode15.0-b1) *nothing* <br>  | [~~b1~~](WidgetKit-macOS-xcode15.0-b1) *nothing* <br>  |
 ### ❓ HOWTO
 * When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.
 * When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.
