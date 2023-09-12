@@ -92,6 +92,10 @@ Open the menu `Window -> Devices and Simulators`, select the device on the left,
 
 Then Xcode will download crash reports from that device (this may take a few seconds) and list them all.
 
+## Device logs
+
+The device log for devices can be viewed in the Console app: https://support.apple.com/en-in/guide/console/cnsl1012/mac.
+
 # Version information
 
 How to get version information
