@@ -1,12 +1,12 @@
 TOP?=../xamarin-macios
 include $(TOP)/Make.config
 
-XCODE_OLD?=/Applications/Xcode_15.0.0-beta7.app
-XCODE_NEW?=/Applications/Xcode_15.0.0-beta8.app
+XCODE_OLD?=/Applications/Xcode_15.0.0-beta8.app
+XCODE_NEW?=/Applications/Xcode_15.0.0-rc.app
 
 BRANCH?=xcode15.0
 WIKI=.
-SUFFIX?=b8
+SUFFIX?=rc
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
