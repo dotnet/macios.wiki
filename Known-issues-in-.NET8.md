@@ -8,7 +8,7 @@ not supported when building remotely from Windows.
 
 References:
 
-* https://github.com/dotnet/core/issues/8135#issuecomment-1483357684
+* https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-8#simplified-output-paths
 * https://github.com/xamarin/xamarin-macios/issues/18510
 
 ## Launching from the command line is awkward
