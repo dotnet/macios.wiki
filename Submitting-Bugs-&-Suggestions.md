@@ -31,13 +31,18 @@ Please include the following with each issue.
 - A [minimal, complete, and verifiable example](https://stackoverflow.com/help/mcve) that demonstrates the issue or a link to a code repository we can easily pull down onto our machine to recreate the issue. 
 
 
-> **Note:** Because we need to copy and paste the code snippet, including a code snippet as a media file (i.e. .gif) is not sufficient.
+    > **Note:** Because we need to copy and paste the code snippet, including a code snippet as a media file (i.e. .gif) is not sufficient.
 
 
 - [Diagnostic Build Output](https://developer.xamarin.com/guides/cross-platform/troubleshooting/questions/version-logs/#verbose-build-output-logs)
 - [Application Output](https://developer.xamarin.com/guides/cross-platform/troubleshooting/questions/version-logs/#debug-logs-for-xamarin-apps)
 - [Crash Logs](https://jmillerdev.net/symbolicating-ios-crash-files-xamarin-ios/)
 - [Device Logs](https://developer.xamarin.com/guides/cross-platform/troubleshooting/questions/version-logs/#iOS_simulator_logs_on_Mac)
+- If building remotely from Windows, zip up and attach the `~/Library/Logs/Xamarin.Messaging*` directories on the Mac: :
+
+  ```shell
+  zip -9r Xamarin.Messaging.logs.zip ~/Library/Logs/Xamarin.Messaging*
+  ```
 
 Please remember to do the following:
 
