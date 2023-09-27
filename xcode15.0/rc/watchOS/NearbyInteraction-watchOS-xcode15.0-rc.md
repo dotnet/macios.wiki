@@ -1,4 +1,5 @@
 #NearbyInteraction.framework
+##mandel
 
 ``` diff
 diff -ruN /Applications/Xcode_15.0.0-beta8.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NearbyInteraction.framework/Headers/NIConfiguration.h /Applications/Xcode_15.0.0-rc.app/Contents/Developer/Platforms/WatchOS.platform/Developer/SDKs/WatchOS.sdk/System/Library/Frameworks/NearbyInteraction.framework/Headers/NIConfiguration.h
