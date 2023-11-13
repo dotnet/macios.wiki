@@ -1,5 +1,73 @@
 This document lists known issues in the SDKs.
 
+## Binding libraries with a static library from Windows
+
+If a binding project or NuGet contains a native library in the form of a static
+library (as opposed to a framework or xcframework), the static library might be
+included twice in any referencing executable projects. This is innouous when
+building from Mac (the duplicated arguments are ignored), but when building
+remotely from Windows, those duplicated libraries might actually be from
+different locations on disk, and the duplicated libraries won't be ignored. This
+leads to a build error like "Clang++ exited with code 1" with numerous mentions
+in the build log about duplicate symbols.
+
+There are two workarounds:
+
+1. Create an [XCFramework][5] for the static library instead. This is recommended anyways, because it's required in order to support both an arm64 slice for the simulator + an arm64 slice for the device.
+2. Change the binding project to embed the static library in the managed assembly. This can be done by setting the following property in the binding project:
+
+```xml
+<PropertyGroup>
+    <NoBindingEmbedding>false</NoBindingEmbedding>
+</PropertyGroup>
+```
+
+We'll fix this in a service release.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/19378
+
+## The launch screen isn't displayed in the simulator.
+
+Starting with the iOS 16.4 simulator, apps must be signed for the iOS simulator to load and show the launch screen.
+
+By default apps aren't signed when building for the simulator, which means the launch screen won't show up on iOS 16.4+ simulators.
+
+The workaround is to enable codesigning for the simulator:
+
+```xml
+<PropertyGroup Condition="$(RuntimeIdentifier.Contains('simulator'))">
+    <EnableCodeSigning>true</EnableCodeSigning>
+    <CodesignRequireProvisioningProfile>true</CodesignRequireProvisioningProfile>
+    <DisableCodesignVerification>true</DisableCodesignVerification>
+</PropertyGroup>
+```
+
+References:
+
+* https://github.com/xamarin/xamarin-macios/issues/19430
+* https://github.com/xamarin/xamarin-macios/issues/18469
+
+## Apps built with NativeAOT will show warning ITMS-90999 when published to the App Store
+
+Apps built with NativeAOT will show the following warning when published to the App Store:
+
+```
+We identified one or more issues with a recent delivery for your app, "MyApp" 1.0.0 (1.0.0). Your delivery was successful, but you may wish to correct the following issues in your next delivery: 
+ITMS-90999: Invalid executable - The executable in “MyApp.iOS.app” contains multiple segments with the executable permission bit set when it should only contain one. 
+```
+
+There is currently no workaround, but since it's a warning it doesn't block app submission.
+
+Ref: https://github.com/dotnet/runtime/issues/94655
+
+## Can't run mobile app from the command line on Windows
+
+It's currently not possible to run a mobile app (iOS, tvOS) on Windows using
+the command line. Please use an IDE to launch apps from Windows.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/16609
+
+
 ## The simplified output path format is not supported when building remotely from Windows.
 
 The simplified output path format (which can be opted into by setting the
