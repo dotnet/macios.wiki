@@ -60,6 +60,13 @@ There is currently no workaround, but since it's a warning it doesn't block app 
 
 Ref: https://github.com/dotnet/runtime/issues/94655
 
+## Not able to debug extensions on device in iOS 17+
+
+Apple rewrote their internal code to interact with devices in iOS 17 / Xcode 15,
+and we haven't been able to update our code accordingly to make debugging extensions work yet.
+
+Ref: https://github.com/xamarin/xamarin-macios/issues/19484
+
 ## Can't run mobile app from the command line on Windows
 
 It's currently not possible to run a mobile app (iOS, tvOS) on Windows using
