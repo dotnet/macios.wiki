@@ -342,3 +342,12 @@ Ref: https://github.com/dotnet/designs/pull/222
 ## CFNetworkHandler
 
 It's no longer possible to select `CFNetworkHandler` as the default http handler (it's still possible to manually pass it to `HttpClient`).
+
+## Remapping P/Invoke to a different native library using a config file (dllmap) is no longer supported.
+
+Remapping P/Invoke to a different native library using a config file (dllmap) is not supported in .NET.
+
+There are two potential solutions:
+
+* Use the correct name for the native library in the P/Invoke.
+* Use a custom DllImport resolver at runtime: https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.nativelibrary.setdllimportresolver?view=netcore-3.0
