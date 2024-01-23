@@ -351,3 +351,31 @@ There are two potential solutions:
 
 * Use the correct name for the native library in the P/Invoke.
 * Use a custom DllImport resolver at runtime: https://learn.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.nativelibrary.setdllimportresolver?view=netcore-3.0
+
+## Files are locked by default in .NET
+
+Files are locked by default when they're opened in .NET (using advisory
+locks), while legacy Xamarin did not acquire any kind of file locks.
+
+This has a potential effects if an app has open files, and is then minimized /
+backgrounded, because iOS will terminate backgrounded apps if the app has a
+file lock (crash reports will show that the app was killed with termination
+reason 0xdead10cc, and the device log will show which file is locked).
+
+There are two possible workarounds:
+
+1. Disable file locking (i.e. get Xamarin's behavior in .NET) by adding the following to the project file:
+
+    ```xml
+    <ItemGroup>
+        <RuntimeHostConfigurationOption Include="System.IO.DisableFileLocking" Value="true" />
+    </ItemGroup>
+    ```
+
+2. Close the files in question when the app is backgrounded.
+
+References:
+
+* https://developer.apple.com/documentation/xcode/understanding-the-exception-types-in-a-crash-report#EXCCRASH-SIGKILL
+* https://github.com/dotnet/runtime/blob/3b25c6fda1f794f8619f5c922f9f5a83ad1a9a57/src/libraries/System.Private.CoreLib/src/Microsoft/Win32/SafeHandles/SafeFileHandle.Unix.cs#L356-L360
+* https://github.com/xamarin/xamarin-macios/issues/19858
