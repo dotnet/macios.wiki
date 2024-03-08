@@ -40,13 +40,14 @@
 | **Intents** | [b1](Intents-iOS-xcode15.3-b1) **???** <br>  [b3](Intents-iOS-xcode15.3-b3) **???** <br>  | [b1](Intents-tvOS-xcode15.3-b1) **???** <br>  [b3](Intents-tvOS-xcode15.3-b3) **???** <br>  | [b1](Intents-watchOS-xcode15.3-b1) **???** <br>  [b3](Intents-watchOS-xcode15.3-b3) **???** <br>  | [b1](Intents-macOS-xcode15.3-b1) **???** <br>  [b3](Intents-macOS-xcode15.3-b3) **???** <br>  |
 | **IOSurface** | [b1](IOSurface-iOS-xcode15.3-b1) **???** <br>  | [b1](IOSurface-tvOS-xcode15.3-b1) **???** <br>  | - | [b1](IOSurface-macOS-xcode15.3-b1) **???** <br>  |
 | **JavaScriptCore** | [b1](JavaScriptCore-iOS-xcode15.3-b1) **???** <br>  | [b1](JavaScriptCore-tvOS-xcode15.3-b1) **???** <br>  | - | [b1](JavaScriptCore-macOS-xcode15.3-b1) **???** <br>  |
-| **LiveCommunicationKit** | [b1](LiveCommunicationKit-iOS-xcode15.3-b1) **???** <br>  | - | [b1](LiveCommunicationKit-watchOS-xcode15.3-b1) **???** <br>  | - |
+| **LiveCommunicationKit** | [b1](LiveCommunicationKit-iOS-xcode15.3-b1) **???** <br>  [rc1](LiveCommunicationKit-iOS-xcode15.3-rc1) **???** <br>  | - | [b1](LiveCommunicationKit-watchOS-xcode15.3-b1) **???** <br>  | - |
 | **LocalAuthenticationEmbeddedUI** | [b2](LocalAuthenticationEmbeddedUI-iOS-xcode15.3-b2) **???** <br>  | - | - | [b1](LocalAuthenticationEmbeddedUI-macOS-xcode15.3-b1) **???** <br>  |
 | **ManagedAppDistribution** | [b1](ManagedAppDistribution-iOS-xcode15.3-b1) **???** <br>  | - | - | [b1](ManagedAppDistribution-macOS-xcode15.3-b1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode15.3-b1) **???** <br>  | [b1](MapKit-tvOS-xcode15.3-b1) **???** <br>  | [b1](MapKit-watchOS-xcode15.3-b1) **???** <br>  | [b1](MapKit-macOS-xcode15.3-b1) **???** <br>  |
 | **Matter** | [b1](Matter-iOS-xcode15.3-b1) **???** <br>  | [b1](Matter-tvOS-xcode15.3-b1) **???** <br>  | [b1](Matter-watchOS-xcode15.3-b1) **???** <br>  | [b1](Matter-macOS-xcode15.3-b1) **???** <br>  |
 | **MediaPlayer** | [b1](MediaPlayer-iOS-xcode15.3-b1) **???** <br>  [b2](MediaPlayer-iOS-xcode15.3-b2) **???** <br>  | [b1](MediaPlayer-tvOS-xcode15.3-b1) **???** <br>  [b2](MediaPlayer-tvOS-xcode15.3-b2) **???** <br>  | [b1](MediaPlayer-watchOS-xcode15.3-b1) **???** <br>  [b2](MediaPlayer-watchOS-xcode15.3-b2) **???** <br>  | [b1](MediaPlayer-macOS-xcode15.3-b1) **???** <br>  [b2](MediaPlayer-macOS-xcode15.3-b2) **???** <br>  |
 | **Metal** | [b1](Metal-iOS-xcode15.3-b1) **???** <br>  | [b1](Metal-tvOS-xcode15.3-b1) **???** <br>  | - | [b1](Metal-macOS-xcode15.3-b1) **???** <br>  |
+| **MetalFX** | [rc1](MetalFX-iOS-xcode15.3-rc1) **???** <br>  | - | - | - |
 | **MetalPerformanceShadersGraph** | [b1](MetalPerformanceShadersGraph-iOS-xcode15.3-b1) **???** <br>  [b2](MetalPerformanceShadersGraph-iOS-xcode15.3-b2) **???** <br>  | [b1](MetalPerformanceShadersGraph-tvOS-xcode15.3-b1) **???** <br>  [b2](MetalPerformanceShadersGraph-tvOS-xcode15.3-b2) **???** <br>  | - | [b1](MetalPerformanceShadersGraph-macOS-xcode15.3-b1) **???** <br>  [b2](MetalPerformanceShadersGraph-macOS-xcode15.3-b2) **???** <br>  |
 | **MLCompute** | [b1](MLCompute-iOS-xcode15.3-b1) **???** <br>  | [b1](MLCompute-tvOS-xcode15.3-b1) **???** <br>  | - | [b1](MLCompute-macOS-xcode15.3-b1) **???** <br>  |
 | **MPSCore** | [b1](MPSCore-iOS-xcode15.3-b1) **???** <br>  | [b1](MPSCore-tvOS-xcode15.3-b1) **???** <br>  | - | [b1](MPSCore-macOS-xcode15.3-b1) **???** <br>  |
@@ -58,7 +59,7 @@
 | **PHASE** | [b1](PHASE-iOS-xcode15.3-b1) **???** <br>  | [b1](PHASE-tvOS-xcode15.3-b1) **???** <br>  | - | [b1](PHASE-macOS-xcode15.3-b1) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode15.3-b1) **???** <br>  | [b1](PhotosUI-tvOS-xcode15.3-b1) **???** <br>  | [b1](PhotosUI-watchOS-xcode15.3-b1) **???** <br>  | [b1](PhotosUI-macOS-xcode15.3-b1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
-| **SafariServices** | [b1](SafariServices-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
+| **SafariServices** | [b1](SafariServices-iOS-xcode15.3-b1) **???** <br>  [rc1](SafariServices-iOS-xcode15.3-rc1) **???** <br>  | - | - | - |
 | **ScreenCaptureKit** | - | - | - | [b2](ScreenCaptureKit-macOS-xcode15.3-b2) **???** <br>  [b3](ScreenCaptureKit-macOS-xcode15.3-b3) **???** <br>  |
 | **ScreenTime** | [b1](ScreenTime-iOS-xcode15.3-b1) **???** <br>  | - | - | [b1](ScreenTime-macOS-xcode15.3-b1) **???** <br>  |
 | **Security** | [b1](Security-iOS-xcode15.3-b1) **???** <br>  | [b1](Security-tvOS-xcode15.3-b1) **???** <br>  | [b1](Security-watchOS-xcode15.3-b1) **???** <br>  | [b1](Security-macOS-xcode15.3-b1) **???** <br>  |
