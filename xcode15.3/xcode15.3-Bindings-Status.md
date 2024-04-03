@@ -2,8 +2,8 @@
 
 | framework | iOS | tvOS | watchOS | macOS |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| **_CoreNFC_UIKit** | [b1](_CoreNFC_UIKit-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
-| **Accelerate** | [b1](Accelerate-iOS-xcode15.3-b1) **???** <br>  [b3](Accelerate-iOS-xcode15.3-b3) **???** <br>  | [b1](Accelerate-tvOS-xcode15.3-b1) **???** <br>  [b3](Accelerate-tvOS-xcode15.3-b3) **???** <br>  | [b1](Accelerate-watchOS-xcode15.3-b1) **???** <br>  [b3](Accelerate-watchOS-xcode15.3-b3) **???** <br>  | [b1](Accelerate-macOS-xcode15.3-b1) **???** <br>  [b3](Accelerate-macOS-xcode15.3-b3) **???** <br>  |
+| ~~_CoreNFC_UIKit~~ | [~~b1~~](_CoreNFC_UIKit-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
+| ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode15.3-b1) *nothing* <br>  [~~b3~~](Accelerate-iOS-xcode15.3-b3) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode15.3-b1) *nothing* <br>  [~~b3~~](Accelerate-tvOS-xcode15.3-b3) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode15.3-b1) *nothing* <br>  [~~b3~~](Accelerate-watchOS-xcode15.3-b3) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode15.3-b1) *nothing* <br>  [~~b3~~](Accelerate-macOS-xcode15.3-b3) *nothing* <br>  |
 | **AdAttributionKit** | [b1](AdAttributionKit-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
 | **AssetsLibrary** | [b1](AssetsLibrary-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
 | **Assignables** | [b1](Assignables-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
@@ -22,7 +22,6 @@
 | **CoreFoundation** | [b1](CoreFoundation-iOS-xcode15.3-b1) **???** <br>  | [b1](CoreFoundation-tvOS-xcode15.3-b1) **???** <br>  | [b1](CoreFoundation-watchOS-xcode15.3-b1) **???** <br>  | [b1](CoreFoundation-macOS-xcode15.3-b1) **???** <br>  |
 | **CoreGraphics** | - | - | - | [b2](CoreGraphics-macOS-xcode15.3-b2) **???** <br>  |
 | **CoreLocationUI** | [b1](CoreLocationUI-iOS-xcode15.3-b1) **???** <br>  | - | [b1](CoreLocationUI-watchOS-xcode15.3-b1) **???** <br>  | - |
-| **CoreMediaIO** | - | - | - | [rc2](CoreMediaIO-macOS-xcode15.3-rc2) **???** <br>  |
 | **CoreML** | [b1](CoreML-iOS-xcode15.3-b1) **???** <br>  [b2](CoreML-iOS-xcode15.3-b2) **???** <br>  | [b1](CoreML-tvOS-xcode15.3-b1) **???** <br>  [b2](CoreML-tvOS-xcode15.3-b2) **???** <br>  | [b1](CoreML-watchOS-xcode15.3-b1) **???** <br>  [b2](CoreML-watchOS-xcode15.3-b2) **???** <br>  | [b1](CoreML-macOS-xcode15.3-b1) **???** <br>  [b2](CoreML-macOS-xcode15.3-b2) **???** <br>  |
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode15.3-b1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode15.3-b1) **???** <br>  | [b1](CoreMotion-macOS-xcode15.3-b1) **???** <br>  |
 | **CoreNFC** | [b1](CoreNFC-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
@@ -60,7 +59,6 @@
 | **PHASE** | [b1](PHASE-iOS-xcode15.3-b1) **???** <br>  | [b1](PHASE-tvOS-xcode15.3-b1) **???** <br>  | - | [b1](PHASE-macOS-xcode15.3-b1) **???** <br>  |
 | **PhotosUI** | [b1](PhotosUI-iOS-xcode15.3-b1) **???** <br>  | [b1](PhotosUI-tvOS-xcode15.3-b1) **???** <br>  | [b1](PhotosUI-watchOS-xcode15.3-b1) **???** <br>  | [b1](PhotosUI-macOS-xcode15.3-b1) **???** <br>  |
 | **QuickLook** | [b1](QuickLook-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
-| **Ruby** | - | - | - | [rc2](Ruby-macOS-xcode15.3-rc2) **???** <br>  |
 | **SafariServices** | [b1](SafariServices-iOS-xcode15.3-b1) **???** <br>  [rc1](SafariServices-iOS-xcode15.3-rc1) **???** <br>  | - | - | - |
 | **ScreenCaptureKit** | - | - | - | [b2](ScreenCaptureKit-macOS-xcode15.3-b2) **???** <br>  [b3](ScreenCaptureKit-macOS-xcode15.3-b3) **???** <br>  |
 | **ScreenTime** | [b1](ScreenTime-iOS-xcode15.3-b1) **???** <br>  | - | - | [b1](ScreenTime-macOS-xcode15.3-b1) **???** <br>  |
