@@ -4,10 +4,10 @@
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | ~~_CoreNFC_UIKit~~ | [~~b1~~](_CoreNFC_UIKit-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
 | ~~Accelerate~~ | [~~b1~~](Accelerate-iOS-xcode15.3-b1) *nothing* <br>  [~~b3~~](Accelerate-iOS-xcode15.3-b3) *nothing* <br>  | [~~b1~~](Accelerate-tvOS-xcode15.3-b1) *nothing* <br>  [~~b3~~](Accelerate-tvOS-xcode15.3-b3) *nothing* <br>  | [~~b1~~](Accelerate-watchOS-xcode15.3-b1) *nothing* <br>  [~~b3~~](Accelerate-watchOS-xcode15.3-b3) *nothing* <br>  | [~~b1~~](Accelerate-macOS-xcode15.3-b1) *nothing* <br>  [~~b3~~](Accelerate-macOS-xcode15.3-b3) *nothing* <br>  |
-| **AdAttributionKit** | [b1](AdAttributionKit-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
-| **AssetsLibrary** | [b1](AssetsLibrary-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
-| **Assignables** | [b1](Assignables-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
-| **AudioToolbox** | [b1](AudioToolbox-iOS-xcode15.3-b1) **???** <br>  | [b1](AudioToolbox-tvOS-xcode15.3-b1) **???** <br>  | - | [b1](AudioToolbox-macOS-xcode15.3-b1) **???** <br>  |
+| ~~AdAttributionKit~~ | [~~b1~~](AdAttributionKit-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
+| ~~AssetsLibrary~~ | [~~b1~~](AssetsLibrary-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
+| ~~Assignables~~ | [~~b1~~](Assignables-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
+| ~~AudioToolbox~~ | [~~b1~~](AudioToolbox-iOS-xcode15.3-b1) *nothing* <br>  | [~~b1~~](AudioToolbox-tvOS-xcode15.3-b1) *nothing* <br>  | - | [~~b1~~](AudioToolbox-macOS-xcode15.3-b1) *nothing* <br>  |
 | **AuthenticationServices** | [b1](AuthenticationServices-iOS-xcode15.3-b1) **???** <br>  [b3](AuthenticationServices-iOS-xcode15.3-b3) **???** <br>  | [b1](AuthenticationServices-tvOS-xcode15.3-b1) **???** <br>  [rc2](AuthenticationServices-tvOS-xcode15.3-rc2) **???** <br>  | [b1](AuthenticationServices-watchOS-xcode15.3-b1) **???** <br>  [rc2](AuthenticationServices-watchOS-xcode15.3-rc2) **???** <br>  | [b1](AuthenticationServices-macOS-xcode15.3-b1) **???** <br>  [b3](AuthenticationServices-macOS-xcode15.3-b3) **???** <br>  |
 | **AutomaticAssessmentConfiguration** | [b2](AutomaticAssessmentConfiguration-iOS-xcode15.3-b2) **???** <br>  | - | - | [b2](AutomaticAssessmentConfiguration-macOS-xcode15.3-b2) **???** <br>  |
 | **AVFAudio** | [b1](AVFAudio-iOS-xcode15.3-b1) **???** <br>  | [b1](AVFAudio-tvOS-xcode15.3-b1) **???** <br>  | [b1](AVFAudio-watchOS-xcode15.3-b1) **???** <br>  | [b1](AVFAudio-macOS-xcode15.3-b1) **???** <br>  |
