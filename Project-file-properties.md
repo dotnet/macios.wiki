@@ -329,6 +329,20 @@ Applicable to macOS projects.
 
 See also [MtouchLink](#MtouchLink).
 
+### LinkWithSwiftSystemLibraries
+
+If set to `true`, the build will tell the native linker where to find Swift's system libraries.
+
+This is useful when a native library uses Swift somehow, in which case the
+native linker needs to know where to find Swift's system libraries.
+
+Currently this means these arguments will be passed to the native linker:
+
+* -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/[platform]
+* -L/Applications/Xcode.app/Contents/Developer/Platforms/[platform].platform/Developer/SDKs/[platform].sdk/usr/lib/swift
+
+Other arguments may be added in the future.
+
 ### MacOSXSdkVersion
 
 The macOS SDK version to use for the build.
