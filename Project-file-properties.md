@@ -34,7 +34,7 @@ Applicable to all platforms.
 
 If set, specifies the `CFBundleShortVersionString` value in the app manifest (Info.plist).
 
-This is a property that support .NET "Single Project".
+This is a property that supports .NET "Single Project".
 
 See [OneDotNetSingleProject](https://github.com/xamarin/xamarin-android/blob/da5b904e188e848180ab603d2f75b34deb2bd485/Documentation/guides/OneDotNetSingleProject.md) for more information.
 
@@ -44,7 +44,7 @@ Applicable to .NET projects (for all platforms).
 
 If set, specifies the `CFBundleIdentifier` value in the app manifest (Info.plist).
 
-This is a property that support .NET "Single Project".
+This is a property that supports .NET "Single Project".
 
 See [OneDotNetSingleProject](https://github.com/xamarin/xamarin-android/blob/da5b904e188e848180ab603d2f75b34deb2bd485/Documentation/guides/OneDotNetSingleProject.md) for more information.
 
@@ -54,7 +54,7 @@ Applicable to .NET projects (for all platforms).
 
 If set, specifies the `CFBundleDisplayName` in the app manifest (Info.plist).
 
-This is a property that support .NET "Single Project".
+This is a property that supports .NET "Single Project".
 
 See [OneDotNetSingleProject](https://github.com/xamarin/xamarin-android/blob/da5b904e188e848180ab603d2f75b34deb2bd485/Documentation/guides/OneDotNetSingleProject.md) for more information.
 
@@ -64,7 +64,7 @@ Applicable to .NET projects (for all platforms).
 
 If set, specifies the `CFBundleVersion` in the app manifest (Info.plist).
 
-This is a property that support .NET "Single Project".
+This is a property that supports .NET "Single Project".
 
 See [OneDotNetSingleProject](https://github.com/xamarin/xamarin-android/blob/da5b904e188e848180ab603d2f75b34deb2bd485/Documentation/guides/OneDotNetSingleProject.md) for more information.
 
