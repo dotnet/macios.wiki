@@ -1188,6 +1188,7 @@ Example:
 <ItemGroup>
     <SkipCodesignItems Include="Contents/SharedSupport/mysignedlibrary.dylib" />
 </ItemGroup>
+```
 
 Applicable to all platforms.
 
