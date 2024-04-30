@@ -343,6 +343,64 @@ Currently this means these arguments will be passed to the native linker:
 
 Other arguments may be added in the future.
 
+### ReferenceNativeSymbol
+
+The item group `ReferenceNativeSymbol` can be used to specify how we should
+handle a given native symbol: either ignore it, or ask the native linker to
+keep it (by passing the symbol as `-u ...` or in a symbol file to the native
+linker).
+
+There are two supported types of metadata:
+
+* `SymbolType`: either `ObjectiveCClass`, `Function` or `Field`. Used to
+  compute the complete native name of a symbol (for instance, the native
+  symbol for the Objective-C class `MyClass` is `_OBJC_CLASS_$_MyClass`,
+  while for a function `MyFunction` it's just `_MyFunction`.
+* `SymbolMode`: either `Ignore` or not set. `Ignore` means to not pass the given
+  symbol to the native linker, the default is to do so.
+
+`SymbolType` is required, while `SymbolMode` isn't.
+
+Example symbol to keep:
+
+```xml
+<ItemGroup>
+    <ReferenceNativeSymbol Include="MyClass" SymbolType="ObjectiveCClass" />
+</ItemGroup>
+```
+
+Example symbol to ignore:
+
+```xml
+<ItemGroup>
+    <ReferenceNativeSymbol Include="MyClass" SymbolType="ObjectiveCClass" SymbolMode="Ignore" />
+</ItemGroup>
+```
+
+### RequireLinkWithAttributeForObjectiveCClassSearch
+
+We will automatically scan all libraries for managed classes that map to
+existing Objective-C classes, and then create a native reference at build time
+for those Objective-C classes.
+
+This way the native linker won't remove these Objective-C classes, thinking
+they're not used.
+
+However, this can cause a problem if a managed class references an Objective-C
+class that doesn't exist. The proper fix for this is to remove such managed
+classes from the build, but this may be cumbersome, in particular if the
+managed class comes from a binary reference (such as NuGet).
+
+In these cases, it's possible to set the property
+`RequireLinkWithAttributeForObjectiveCClassSearch` to `true` so that we'll
+only scan libraries with the `[LinkWith]` attribute for Objective-C classes:
+
+```xml
+<PropertyGroup>
+	<RequireLinkWithAttributeForObjectiveCClassSearch>true</RequireLinkWithAttributeForObjectiveCClassSearch>
+</PropertyGroup>
+```
+
 ### MacOSXSdkVersion
 
 The macOS SDK version to use for the build.
@@ -1193,3 +1251,4 @@ Example:
 Applicable to all platforms.
 
 .NET: the same.
+
