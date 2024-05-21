@@ -20,7 +20,7 @@
 | CarPlay | [~~b1~~](CarPlay-iOS-xcode15.3-b1) [PR20097](https://github.com/xamarin/xamarin-macios/pull/20097) <br>  [~~b2~~](CarPlay-iOS-xcode15.3-b2) [PR20097](https://github.com/xamarin/xamarin-macios/pull/20097) <br>  | - | - | - |
 | ~~CoreAudio~~ | - | - | - | [~~b3~~](CoreAudio-macOS-xcode15.3-b3) *nothing* <br>  |
 | ~~CoreFoundation~~ | [~~b1~~](CoreFoundation-iOS-xcode15.3-b1) *nothing* <br>  | [~~b1~~](CoreFoundation-tvOS-xcode15.3-b1) *nothing* <br>  | [~~b1~~](CoreFoundation-watchOS-xcode15.3-b1) *nothing* <br>  | [~~b1~~](CoreFoundation-macOS-xcode15.3-b1) *nothing* <br>  |
-| **CoreGraphics** | - | - | - | [b2](CoreGraphics-macOS-xcode15.3-b2) **???** <br>  |
+| ~~CoreGraphics~~ | - | - | - | [~~b2~~](CoreGraphics-macOS-xcode15.3-b2) *nothing* <br>  |
 | **CoreLocationUI** | [b1](CoreLocationUI-iOS-xcode15.3-b1) **???** <br>  | - | [b1](CoreLocationUI-watchOS-xcode15.3-b1) **???** <br>  | - |
 | **CoreML** | [b1](CoreML-iOS-xcode15.3-b1) **???** <br>  [b2](CoreML-iOS-xcode15.3-b2) **???** <br>  | [b1](CoreML-tvOS-xcode15.3-b1) **???** <br>  [b2](CoreML-tvOS-xcode15.3-b2) **???** <br>  | [b1](CoreML-watchOS-xcode15.3-b1) **???** <br>  [b2](CoreML-watchOS-xcode15.3-b2) **???** <br>  | [b1](CoreML-macOS-xcode15.3-b1) **???** <br>  [b2](CoreML-macOS-xcode15.3-b2) **???** <br>  |
 | **CoreMotion** | [b1](CoreMotion-iOS-xcode15.3-b1) **???** <br>  | - | [b1](CoreMotion-watchOS-xcode15.3-b1) **???** <br>  | [b1](CoreMotion-macOS-xcode15.3-b1) **???** <br>  |
