@@ -26,9 +26,9 @@
 | ~~CoreMotion~~ | [~~b1~~](CoreMotion-iOS-xcode15.3-b1) *nothing* <br>  | - | [~~b1~~](CoreMotion-watchOS-xcode15.3-b1) *nothing* <br>  | [~~b1~~](CoreMotion-macOS-xcode15.3-b1) *nothing* <br>  |
 | ~~CoreNFC~~ | [~~b1~~](CoreNFC-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
 | ~~CoreSpotlight~~ | [~~b1~~](CoreSpotlight-iOS-xcode15.3-b1) *nothing* <br>  | [~~b1~~](CoreSpotlight-tvOS-xcode15.3-b1) *nothing* <br>  | - | [~~b1~~](CoreSpotlight-macOS-xcode15.3-b1) *nothing* <br>  |
-| **FactoryOTALogger** | [b1](FactoryOTALogger-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
-| **FactoryOTANetworkUtils** | [b1](FactoryOTANetworkUtils-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
-| **FactoryOTAWifiUtils** | [b1](FactoryOTAWifiUtils-iOS-xcode15.3-b1) **???** <br>  | - | - | - |
+| ~~FactoryOTALogger~~ | [~~b1~~](FactoryOTALogger-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
+| ~~FactoryOTANetworkUtils~~ | [~~b1~~](FactoryOTANetworkUtils-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
+| ~~FactoryOTAWifiUtils~~ | [~~b1~~](FactoryOTAWifiUtils-iOS-xcode15.3-b1) *nothing* <br>  | - | - | - |
 | **FileProvider** | [b1](FileProvider-iOS-xcode15.3-b1) **???** <br>  [b2](FileProvider-iOS-xcode15.3-b2) **???** <br>  | - | - | [b1](FileProvider-macOS-xcode15.3-b1) **???** <br>  [b2](FileProvider-macOS-xcode15.3-b2) **???** <br>  |
 | **Foundation** | [b1](Foundation-iOS-xcode15.3-b1) **???** <br>  | [b1](Foundation-tvOS-xcode15.3-b1) **???** <br>  | [b1](Foundation-watchOS-xcode15.3-b1) **???** <br>  | [b1](Foundation-macOS-xcode15.3-b1) **???** <br>  |
 | **GameController** | [b1](GameController-iOS-xcode15.3-b1) **???** <br>  [b2](GameController-iOS-xcode15.3-b2) **???** <br>  | [b1](GameController-tvOS-xcode15.3-b1) **???** <br>  [b2](GameController-tvOS-xcode15.3-b2) **???** <br>  | - | [b1](GameController-macOS-xcode15.3-b1) **???** <br>  [b2](GameController-macOS-xcode15.3-b2) **???** <br>  |
