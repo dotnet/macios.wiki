@@ -41,7 +41,7 @@
 | ~~IOSurface~~ | [~~b1~~](IOSurface-iOS-xcode15.3-b1) *nothing* <br>  | [~~b1~~](IOSurface-tvOS-xcode15.3-b1) *nothing* <br>  | - | [~~b1~~](IOSurface-macOS-xcode15.3-b1) *nothing* <br>  |
 | ~~JavaScriptCore~~ | [~~b1~~](JavaScriptCore-iOS-xcode15.3-b1) *nothing* <br>  | [~~b1~~](JavaScriptCore-tvOS-xcode15.3-b1) *nothing* <br>  | - | [~~b1~~](JavaScriptCore-macOS-xcode15.3-b1) *nothing* <br>  |
 | ~~LiveCommunicationKit~~ | [~~b1~~](LiveCommunicationKit-iOS-xcode15.3-b1) *nothing* <br>  [~~rc1~~](LiveCommunicationKit-iOS-xcode15.3-rc1) *nothing* <br>  | - | [~~b1~~](LiveCommunicationKit-watchOS-xcode15.3-b1) *nothing* <br>  [~~rc2~~](LiveCommunicationKit-watchOS-xcode15.3-rc2) *nothing* <br>  | - |
-| **LocalAuthenticationEmbeddedUI** | [b2](LocalAuthenticationEmbeddedUI-iOS-xcode15.3-b2) **???** <br>  | - | - | [b1](LocalAuthenticationEmbeddedUI-macOS-xcode15.3-b1) **???** <br>  |
+| ~~LocalAuthenticationEmbeddedUI~~ | [~~b2~~](LocalAuthenticationEmbeddedUI-iOS-xcode15.3-b2) *nothing* <br>  | - | - | [~~b1~~](LocalAuthenticationEmbeddedUI-macOS-xcode15.3-b1) *nothing* <br>  |
 | **ManagedAppDistribution** | [b1](ManagedAppDistribution-iOS-xcode15.3-b1) **???** <br>  | - | - | [b1](ManagedAppDistribution-macOS-xcode15.3-b1) **???** <br>  |
 | **MapKit** | [b1](MapKit-iOS-xcode15.3-b1) **???** <br>  | [b1](MapKit-tvOS-xcode15.3-b1) **???** <br>  | [b1](MapKit-watchOS-xcode15.3-b1) **???** <br>  | [b1](MapKit-macOS-xcode15.3-b1) **???** <br>  |
 | **Matter** | [b1](Matter-iOS-xcode15.3-b1) **???** <br>  | [b1](Matter-tvOS-xcode15.3-b1) **???** <br>  | [b1](Matter-watchOS-xcode15.3-b1) **???** <br>  | [b1](Matter-macOS-xcode15.3-b1) **???** <br>  |
