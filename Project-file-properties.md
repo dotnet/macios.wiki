@@ -1104,6 +1104,26 @@ Applicable to all platforms.
 
 .NET: the same.
 
+### CustomEntitlements
+
+An item group that contains custom entitlements to add to the app.
+
+These entitlements are processed last, and will override any other
+entitlements, either from the file specified with the Entitlements property,
+or from the provisioning profile in use (if any).
+
+This is the format:
+
+```xml
+<ItemGroup>
+    <CustomEntitlements Include="name.of.entitlement" Type="Boolean" Value="true" /> <!-- value can be 'false' too (case doesn't matter) -->
+    <CustomEntitlements Include="name.of.entitlement" Type="String" Value="stringvalue" />
+    <CustomEntitlements Include="name.of.entitlement" Type="StringArray" Value="a;b" /> <!-- array of strings, separated by semicolon -->
+    <CustomEntitlements Include="name.of.entitlement" Type="StringArray" Value="a😁b" ArraySeparator="😁" /> <!-- array of strings, separated by 😁 -->
+    <CustomEntitlements Include="name.of.entitlement" Type="Remove" /> <!-- This will remove the corresponding entitlement  -->
+</ItemGroup>
+```
+
 ### ITunesArtwork
 
 An item group that contains iTunes artwork for IPAs.
