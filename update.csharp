@@ -38,24 +38,25 @@ StringBuilder table = new StringBuilder ();
 table.AppendLine ("**Do not directly modify the following table (it's generated) or the script (without discussions)**");
 table.AppendLine ();
 
-table.Append ("| framework |");
-foreach (var platform in platforms)
-	table.Append ($" {platform} |");
-table.AppendLine ();
-
-table.Append ("|");
+var rows = new List<List<string>> ();
+var headerRow = new List<string> ();
+headerRow.Add ("framework");
+headerRow.AddRange (platforms);
+rows.Add (headerRow);
+var separatorRow = new List<string> ();
 for (int i = 0; i < platforms.Length + 1; i++)
-	table.Append (" ------------- |");
-table.AppendLine ();
+	separatorRow.Add ("-------------");
+rows.Add (separatorRow);
 
 foreach (var framework in frameworks) {
 	bool complete = true;
 	bool warning = false;
-	StringBuilder sb = new StringBuilder ();
+	var cells = new List<string> ();
 
 	var fx_empty = true;
 	foreach (var platform in platforms) {
 		bool present = false;
+		var cell = new StringBuilder ();
 		foreach (var beta in betas) {
 			var name = $"{framework}-{platform}-{xcode}-{beta}";
 			var file = Path.Combine (xcode, beta, platform, name + ".md");
@@ -73,14 +74,14 @@ foreach (var framework in frameworks) {
 					// check for a PR
 					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
 						var pr = line.Substring (line.LastIndexOf ('/') + 1);
-						sb.Append ($" [~~{beta_name}~~]({name}) [PR{pr}]({line}) <br> ");
+						cell.Append ($"[~~{beta_name}~~]({name}) [PR{pr}]({line})");
 						break;
 					}
 					complete = false;
 					// check for an issue
 					if (line.StartsWith ("https://github.com/", StringComparison.Ordinal) && line.Contains ("/issues/")) {
 						var issue = line.Substring (line.LastIndexOf ('/') + 1);
-						sb.Append ($" [{beta_name}]({name}) [Issue #{issue}]({line}) <br> ");
+						cell.Append ($"[{beta_name}]({name}) [Issue #{issue}]({line})");
 						warning = true;
 					}
 					break;
@@ -89,48 +90,73 @@ foreach (var framework in frameworks) {
 				if (line.StartsWith ("##", StringComparison.Ordinal)) {
 					fx_empty = empty = false;
 					complete = false;
-					sb.Append ($" [{beta_name}]({name}) **{line.Substring (2).Trim ()}** <br> ");
+					cell.Append ($"[{beta_name}]({name}) **{line.Substring (2).Trim ()}**");
 					break;
 				}
 				// we have not found any marker so this is an unassigned binding
 				if (n++ > 3) {
 					fx_empty = empty = false;
 					complete = false;
-					sb.Append ($" [{beta_name}]({name}) **???** <br> ");
+					cell.Append ($"[{beta_name}]({name}) **???**");
 					break;
 				}
 			}
 			if (empty)
-				sb.Append ($" [~~{beta_name}~~]({name}) *nothing* <br> ");
+				cell.Append ($"[~~{beta_name}~~]({name}) *nothing*");
 		}
 
 		if (!present)
-			sb.Append (" -");
+			cell.Append ("-");
 
-		sb.Append (" |");
+		cells.Add (cell.ToString ());
 	}
-	if (fx_empty)
-		table.Append ($"| ~~{framework}~~ |");
-	else if (complete)
-		table.Append ($"| {framework} |");
-	else if (warning)
-		table.Append ($"| :warning: **{framework}** |");
-	else
-		table.Append ($"| **{framework}** |");
-	table.AppendLine (sb.ToString ());
+
+	string frameworkCell;
+	if (fx_empty) {
+		frameworkCell = $"~~{framework}~~";
+	} else if (complete) {
+		frameworkCell = $"{framework}";
+	} else if (warning) {
+		frameworkCell = $":warning: **{framework}**";
+	} else {
+		frameworkCell = $"**{framework}**";
+	}
+	cells.Insert (0, frameworkCell);
+	rows.Add (cells);
 }
 
+var maxCellsInRow = rows.Max (v => v.Count);
+for (var i = 0; i < maxCellsInRow; i++) {
+	var maxColumnWidth = rows.Max (v => v.Count >= i ? v [i].Length : 0);
+	for (var c = 0; c < rows.Count; c++) {
+		var lst = rows [c];
+		if (lst.Count < i)
+			continue;
+		var padRight = maxColumnWidth - lst [i].Length;
+		lst [i] = " " + lst [i] + new string (' ', padRight) + " ";
+	}
+}
+
+foreach (var row in rows)
+	table.AppendLine ("|" + string.Join ("|", row) + "|");
+table.AppendLine ();
+
 table.AppendLine ("### ❓ HOWTO");
+table.AppendLine ();
 table.AppendLine ("* When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.");
 table.AppendLine ("* When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.");
 table.AppendLine ("* Finally run `make` to regenerate the table, `git add xcode11/` and `git commit` (substitute `xcode11` with the current binding season).");
+table.AppendLine ();
 
 table.AppendLine ("### ⚠️ Warnings");
+table.AppendLine ();
 table.AppendLine ("* Please **never** remove content, except for noise, from the diffs files (needed by reviewers).");
 table.AppendLine ("* Never update the `Bindings-Status.md` file directly, always update the diffs files and do `make`.");
 table.AppendLine ("* A PR URL in the bindings file shows the work done/being-done and not what the current packages ship.");
+table.AppendLine ();
 
 table.AppendLine ("### ℹ️ Legend");
+table.AppendLine ();
 table.AppendLine ("* `*nothing*` **means there is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers).");
 table.AppendLine ("* The bindings are not complete for frameworks in **bold**.");
 table.AppendLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations.")
