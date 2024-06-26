@@ -28,6 +28,8 @@ if (new_xcode.IndexOf (".platform", StringComparison.Ordinal) < 0) {
 
 var output_dir = args [4];
 
+var unsupportedFrameworks = args.Skip (5).ToHashSet ();
+
 // unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
 var split = output_dir.Split (new char [] { '/' }, StringSplitOptions.RemoveEmptyEntries);
 var l = split.Length;
@@ -45,6 +47,9 @@ var collect = new Func<string,SortedList<string,string>> ((directory) => {
 		if (!Directory.Exists (headers))
 			continue;
 		var name = Path.GetFileName (fx);
+		var nameOnly = Path.GetFileNameWithoutExtension (name);
+		if (unsupportedFrameworks.Contains (nameOnly))
+			continue;
 		// of course macOS use symlinks to duplicate :(
 		if (list.ContainsKey (name))
 			continue;
