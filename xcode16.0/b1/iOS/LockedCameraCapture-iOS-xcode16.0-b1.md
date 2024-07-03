@@ -1,5 +1,5 @@
 #LockedCameraCapture.framework
-## [Swift only](https://github.com/xamarin/xamarin-macios/issues/20752)
+## [Requires Swift](https://github.com/xamarin/xamarin-macios/issues/20752)
 
 ``` diff
 diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LockedCameraCapture.framework/Headers/LCCDefines.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/LockedCameraCapture.framework/Headers/LCCDefines.h
