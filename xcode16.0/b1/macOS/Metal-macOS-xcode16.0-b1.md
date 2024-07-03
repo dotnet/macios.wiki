@@ -1,4 +1,5 @@
 #Metal.framework
+## Rolf
 
 ``` diff
 diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLAccelerationStructure.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLAccelerationStructure.h
@@ -271,22 +272,6 @@ diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.pla
 diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandBuffer.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandBuffer.h
 --- /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandBuffer.h	2024-04-19 08:23:51
 +++ /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandBuffer.h	2024-05-30 10:43:32
-@@ -20,6 +20,7 @@
- @protocol MTLCommandBuffer;
- @protocol MTLEvent;
- @protocol MTLLogContainer;
-+@protocol MTLLogState;
- @protocol MTLResourceStateCommandEncoder;
- @protocol MTLAccelerationStructureCommandEncoder;
- @class MTLRenderPassDescriptor;
-@@ -27,6 +28,7 @@
- @class MTLBlitPassDescriptor;
- @class MTLResourceStatePassDescriptor;
- @class MTLAccelerationStructurePassDescriptor;
-+@protocol MTLResidencySet;
- 
- /*!
-  @enum MTLCommandBufferStatus
 @@ -183,6 +185,13 @@
  */
  @property (readwrite, nonatomic) MTLCommandBufferErrorOption errorOptions;
@@ -324,14 +309,6 @@ diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.pla
 diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandQueue.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandQueue.h
 --- /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandQueue.h	2024-04-19 08:23:51
 +++ /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLCommandQueue.h	2024-05-30 10:43:33
-@@ -11,6 +11,7 @@
- NS_ASSUME_NONNULL_BEGIN
- @protocol MTLDevice;
- @protocol MTLCommandBuffer;
-+@protocol MTLResidencySet;
- 
- /*!
-  @protocol MTLCommandQueue
 @@ -53,6 +54,49 @@
   */
  - (void)insertDebugCaptureBoundary API_DEPRECATED("Use MTLCaptureScope instead", macos(10.11, 10.13), ios(8.0, 11.0));
@@ -414,26 +391,6 @@ diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.pla
 diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDevice.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDevice.h
 --- /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDevice.h	2024-04-19 08:23:50
 +++ /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLDevice.h	2024-05-30 10:43:32
-@@ -69,7 +69,11 @@
- @protocol MTLIntersectionFunctionTable;
- @class MTLIntersectionFunctionTableDescriptor;
- @class MTLStitchedLibraryDescriptor;
-+@protocol MTLLogState;
-+@class MTLLogStateDescriptor;
- @protocol MTLArgumentEncoder;
-+@class MTLResidencySetDescriptor;
-+@protocol MTLResidencySet;
- 
- @protocol MTLIOFileHandle;
- @protocol MTLIOCommandQueue;
-@@ -85,7 +89,6 @@
- };
- 
- 
--
- /*!
-  @brief Returns a reference to the preferred system default Metal device.
-  @discussion On Mac OS X systems that support automatic graphics switching, calling
 @@ -97,11 +100,10 @@
  
  /*!
@@ -626,14 +583,6 @@ diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.pla
 diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLHeap.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLHeap.h
 --- /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLHeap.h	2024-04-08 11:21:58
 +++ /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLHeap.h	2024-05-30 10:43:33
-@@ -7,6 +7,7 @@
- 
- #import <Foundation/Foundation.h>
- #import <Metal/MTLDefines.h>
-+#import <Metal/MTLAllocation.h>
- #import <Metal/MTLResource.h>
- #import <Metal/MTLBuffer.h>
- #import <Metal/MTLTexture.h>
 @@ -105,7 +106,7 @@
   @protocol MTLHeap
   */
@@ -1067,14 +1016,6 @@ diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.pla
 diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLResource.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLResource.h
 --- /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLResource.h	2024-04-08 11:21:59
 +++ /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/MTLResource.h	2024-05-30 12:28:41
-@@ -7,6 +7,7 @@
- 
- #import <Foundation/Foundation.h>
- #import <Metal/MTLDefines.h>
-+#import <Metal/MTLAllocation.h>
- #import <mach/mach.h>
- 
- NS_ASSUME_NONNULL_BEGIN
 @@ -195,7 +196,7 @@
   @abstract Common APIs available for MTLBuffer and MTLTexture instances
   */
@@ -1084,210 +1025,4 @@ diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.pla
  
  /*!
   @property label
-diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes
---- /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes	2024-04-10 02:18:59
-+++ /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes	2024-05-24 21:37:50
-@@ -18,11 +18,15 @@
-   SwiftName: removalRequested
- - Name: MTLDeviceWasRemovedNotification
-   SwiftName: wasRemoved
-+- Name: NSDeviceCertificationiPhonePerformanceGaming
-+  SwiftName: iPhonePerformanceGaming
- Functions:
- - Name: MTLCopyAllDevicesWithObserver
-   SwiftPrivate: true
- - Name: MTLIOCreateCompressionContext
-   SwiftPrivate: true
-+- Name: MTLPackedFloatQuaternionMake
-+  Availability: nonswift
- Enumerators:
- - Name: MTLArgumentAccessReadOnly
-   SwiftPrivate: true
-@@ -472,6 +476,11 @@
-   - Selector: 'setObject:atIndexedSubscript:'
-     MethodKind: Instance
-     SwiftPrivate: true
-+- Name: NSProcessInfo
-+  Methods:
-+  - Selector: 'isDeviceCertifiedFor:'
-+    SwiftName: isDeviceCertified(for:)
-+    MethodKind: Instance
- 
- Protocols:
- - Name: MTLIOScratchBufferAllocator
-@@ -597,6 +606,13 @@
-   - Selector: 'encodeSignalEvent:value:'
-     SwiftName: encodeSignalEvent(_:value:)
-     MethodKind: Instance
-+  - Selector: 'useResidencySet:'
-+    SwiftName: useResidencySet(_:)
-+    MethodKind: Instance
-+  - Selector: 'useResidencySets:count:'
-+    SwiftName: __useResidencySets(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
-   Properties:
-   - Name: logs
-     SwiftName: __logs
-@@ -613,6 +629,20 @@
-   - Selector: 'commandBufferWithDescriptor:'
-     SwiftName: makeCommandBuffer(descriptor:)
-     MethodKind: Instance
-+  - Selector: 'addResidencySet:'
-+    SwiftName: addResidencySet(_:)
-+    MethodKind: Instance
-+  - Selector: 'addResidencySets:count:'
-+    SwiftName: __addResidencySets(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'removeResidencySet:'
-+    SwiftName: removeResidencySet(_:)
-+    MethodKind: Instance
-+  - Selector: 'removeResidencySets:count:'
-+    SwiftName: __removeResidencySets(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
- - Name: MTLIOCommandQueue
-   Methods:
-   - Selector: 'commandBuffer'
-@@ -831,6 +861,9 @@
-   - Selector: 'newCommandQueueWithMaxCommandBufferCount:'
-     SwiftName: makeCommandQueue(maxCommandBufferCount:)
-     MethodKind: Instance
-+  - Selector: 'newCommandQueueWithDescriptor:'
-+    SwiftName: makeCommandQueue(descriptor:)
-+    MethodKind: Instance
-   - Selector: 'newBufferWithLength:options:'
-     SwiftName: makeBuffer(length:options:)
-     MethodKind: Instance
-@@ -843,6 +876,9 @@
-   - Selector: 'newDepthStencilStateWithDescriptor:'
-     SwiftName: makeDepthStencilState(descriptor:)
-     MethodKind: Instance
-+  - Selector: 'newLogStateWithDescriptor:error:'
-+    SwiftName: makeLogState(descriptor:)
-+    MethodKind: Instance
-   - Selector: 'newTextureWithDescriptor:'
-     SwiftName: makeTexture(descriptor:)
-     MethodKind: Instance
-@@ -948,6 +984,10 @@
-   - Selector: 'sparseTileSizeWithTextureType:pixelFormat:sampleCount:sparsePageSize:'
-     SwiftName: sparseTileSize(textureType:pixelFormat:sampleCount:sparsePageSize:)
-     MethodKind: Instance
-+  - Selector: 'newResidencySetWithDescriptor:error:'
-+    SwiftName: makeResidencySet(descriptor:)
-+    MethodKind: Instance
-+
- - Name: MTLDrawable
-   Methods:
-   - Selector: 'presentAtTime:'
-@@ -1438,6 +1478,59 @@
-   - Selector: 'setOwnerWithIdentity:'
-     MethodKind: Instance
-     SwiftPrivate: true
-+- Name: MTLResidencySet
-+  Methods:
-+  - Selector: 'addAllocations:count:'
-+    SwiftName: __addAllocations(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'removeAllocations:count:'
-+    SwiftName: __removeAllocations(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'addAllocation:'
-+    SwiftName: addAllocation(_:)
-+    MethodKind: Instance
-+  - Selector: 'removeAllocation:'
-+    SwiftName: removeAllocation(_:)
-+    MethodKind: Instance
-+  - Selector: 'containsAllocation:'
-+    SwiftName: containsAllocation(_:)
-+    MethodKind: Instance
-+  - Selector: 'addResources:count:'
-+    SwiftName: __addResources(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'removeResources:count:'
-+    SwiftName: __removeResources(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'addResource:'
-+    SwiftName: addResource(_:)
-+    MethodKind: Instance
-+  - Selector: 'removeResource:'
-+    SwiftName: removeResource(_:)
-+    MethodKind: Instance
-+  - Selector: 'addHeaps:count:'
-+    SwiftName: __addHeaps(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'removeHeaps:count:'
-+    SwiftName: __removeHeaps(_:count:)
-+    MethodKind: Instance
-+    SwiftPrivate: true
-+  - Selector: 'addHeap:'
-+    SwiftName: addHeap(_:)
-+    MethodKind: Instance
-+  - Selector: 'removeHeap:'
-+    SwiftName: removeHeap(_:)
-+    MethodKind: Instance
-+  - Selector: 'containsResource:'
-+    SwiftName: containsResource(_:)
-+    MethodKind: Instance
-+  - Selector: 'containsHeap:'
-+    SwiftName: containsHeap(_:)
-+    MethodKind: Instance
- - Name: MTLSharedEvent
-   Methods:
-   - Selector: 'newSharedEventHandle'
-@@ -1608,8 +1701,14 @@
-   - Selector: 'addTileRenderPipelineFunctionsWithDescriptor:error:'
-     SwiftName: addTileRenderPipelineFunctions(descriptor:)
-     MethodKind: Instance
-+  - Selector: 'addMeshRenderPipelineFunctionsWithDescriptor:error:'
-+    SwiftName: addMeshRenderPipelineFunctions(descriptor:)
-+    MethodKind: Instance
-   - Selector: 'addFunctionWithDescriptor:library:error:'
-     SwiftName: addFunction(descriptor:library:)
-+    MethodKind: Instance
-+  - Selector: 'addLibraryWithDescriptor:error:'
-+    SwiftName: addLibrary(descriptor:)
-     MethodKind: Instance
- 
- SwiftVersions:
-diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.h
---- /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.h	2024-04-19 08:23:49
-+++ /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.h	2024-05-30 10:43:31
-@@ -8,12 +8,15 @@
- #import <Metal/MTLDefines.h>
- #import <Metal/MTLTypes.h>
- #import <Metal/MTLBlitCommandEncoder.h>
-+#import <Metal/MTLAllocation.h>
-+#import <Metal/MTLResource.h>
- #import <Metal/MTLBuffer.h>
- #import <Metal/MTLCommandBuffer.h>
- #import <Metal/MTLComputeCommandEncoder.h>
- #import <Metal/MTLCommandQueue.h>
- #import <Metal/MTLCounters.h>
- #import <Metal/MTLDevice.h>
-+#import <Metal/MTLDeviceCertification.h>
- #import <Metal/MTLDepthStencil.h>
- #import <Metal/MTLDrawable.h>
- #import <Metal/MTLRenderPass.h>
-@@ -44,6 +47,7 @@
- #import <Metal/MTLDynamicLibrary.h>
- #import <Metal/MTLFunctionDescriptor.h>
- #import <Metal/MTLLinkedFunctions.h>
-+#import <Metal/MTLLogState.h>
- #import <Metal/MTLFunctionHandle.h>
- #import <Metal/MTLVisibleFunctionTable.h>
- #import <Metal/MTLBinaryArchive.h>
-@@ -52,3 +56,5 @@
- #import <Metal/MTLIOCommandQueue.h>
- #import <Metal/MTLIOCommandBuffer.h>
- #import <Metal/MTLIOCompressor.h>
-+#import <Metal/MTLResidencySet.h>
-+
-
 ```
