@@ -56,7 +56,7 @@ foreach (var framework in frameworks) {
 	var fx_empty = true;
 	foreach (var platform in platforms) {
 		bool present = false;
-		var cell = new StringBuilder ();
+		var cellLines = new List<string> ();
 		foreach (var beta in betas) {
 			var name = $"{framework}-{platform}-{xcode}-{beta}";
 			var file = Path.Combine (xcode, beta, platform, name + ".md");
@@ -74,14 +74,14 @@ foreach (var framework in frameworks) {
 					// check for a PR
 					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
 						var pr = line.Substring (line.LastIndexOf ('/') + 1);
-						cell.Append ($"[~~{beta_name}~~]({name}) [PR{pr}]({line})");
+						cellLines.Add ($"[~~{beta_name}~~]({name}) [PR{pr}]({line})");
 						break;
 					}
 					complete = false;
 					// check for an issue
 					if (line.StartsWith ("https://github.com/", StringComparison.Ordinal) && line.Contains ("/issues/")) {
 						var issue = line.Substring (line.LastIndexOf ('/') + 1);
-						cell.Append ($"[{beta_name}]({name}) [Issue #{issue}]({line})");
+						cellLines.Add ($"[{beta_name}]({name}) [Issue #{issue}]({line})");
 						warning = true;
 					}
 					break;
@@ -90,25 +90,25 @@ foreach (var framework in frameworks) {
 				if (line.StartsWith ("##", StringComparison.Ordinal)) {
 					fx_empty = empty = false;
 					complete = false;
-					cell.Append ($"[{beta_name}]({name}) **{line.Substring (2).Trim ()}**");
+					cellLines.Add ($"[{beta_name}]({name}) **{line.Substring (2).Trim ()}**");
 					break;
 				}
 				// we have not found any marker so this is an unassigned binding
 				if (n++ > 3) {
 					fx_empty = empty = false;
 					complete = false;
-					cell.Append ($"[{beta_name}]({name}) **???**");
+					cellLines.Add ($"[{beta_name}]({name}) **???**");
 					break;
 				}
 			}
 			if (empty)
-				cell.Append ($"[~~{beta_name}~~]({name}) *nothing*");
+				cellLines.Add ($"[~~{beta_name}~~]({name}) *nothing*");
 		}
 
-		if (!present)
-			cell.Append ("-");
+		if (cellLines.Count == 0)
+			cellLines.Add ("-");
 
-		cells.Add (cell.ToString ());
+		cells.Add (string.Join ("<br />", cellLines));
 	}
 
 	string frameworkCell;
