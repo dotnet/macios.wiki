@@ -1,17 +1,6 @@
 #PencilKit.framework
 
 ``` diff
-diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKTool.h /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKTool.h
---- /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKTool.h	2024-06-21 04:47:45
-+++ /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKTool.h	2024-06-30 21:59:52
-@@ -15,7 +15,6 @@
- API_AVAILABLE(ios(13.0), macos(10.15))
- @interface PKTool : NSObject <NSCopying>
- 
--+ (instancetype)new NS_UNAVAILABLE;
- - (instancetype)init NS_UNAVAILABLE;
- 
- @end
 diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPicker.h /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPicker.h
 --- /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPicker.h	2024-06-15 11:04:28
 +++ /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPicker.h	2024-06-30 21:59:52
@@ -108,23 +97,6 @@ diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/iPho
  /// A configuration that specifies the appearance and behavior of a item and its contents.
  NS_REFINED_FOR_SWIFT
  API_AVAILABLE(ios(18.0), visionos(2.0))
-@@ -26,7 +40,6 @@
- - (instancetype)initWithIdentifier:(NSString *)identifier name:(NSString *)name;
- 
- - (instancetype)init NS_UNAVAILABLE;
--+ (instancetype)new NS_UNAVAILABLE;
- 
- /// A string that identifies the item in the picker.
- /// For example, com.example.myapp.toolpicker.pencil.
-@@ -38,6 +51,8 @@
- 
- /// A block to provide an image representing the given tool item.
- /// Return an image at least 150 points tall to avoid the bottom of the item showing during animations.
-+/// By default, PencilKit uses `name` to label the tool item for accessibility.
-+/// To override this, set the `accessibilityLabel` of the image returned from this block.
- @property (nonatomic, copy, nullable) UIImage *(^imageProvider)(PKToolPickerCustomItem *toolPickerItem);
- 
- /// A block to provide a view controller above the system controls in the tool attributes popover.
 @@ -58,8 +73,15 @@
  @property (nonatomic, strong) UIColor *defaultColor;
  
@@ -186,17 +158,4 @@ diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/iPho
 +@property (nonatomic, assign) BOOL allowsColorSelection;
  
  @end
- 
-diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPickerItem.h /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPickerItem.h
---- /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPickerItem.h	2024-06-21 04:47:45
-+++ /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/PencilKit.framework/Headers/PKToolPickerItem.h	2024-06-30 21:59:52
-@@ -14,7 +14,6 @@
- @interface PKToolPickerItem : NSObject <NSCopying>
-  
- - (instancetype)init NS_UNAVAILABLE;
--+ (instancetype)new NS_UNAVAILABLE;
- 
- /// A string that identifies the item in the picker.
- /// For example, com.example.myapp.toolpicker.pencil.
-
-```
+ ```

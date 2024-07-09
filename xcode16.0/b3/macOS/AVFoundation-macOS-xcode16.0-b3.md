@@ -1,36 +1,6 @@
 #AVFoundation.framework
 
 ``` diff
-diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h
---- /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h	2024-06-15 20:27:05
-+++ /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVContentKeySession.h	2024-06-28 22:10:48
-@@ -312,6 +312,8 @@
-  @param         keyRequest
-                 An instance of AVContentKeyRequest.
-  @discussion    Will be invoked by an AVContentKeySession as a result of a call to -processContentKeyRequestWithIdentifier:initializationData:options:. Can be invoked during playback or other processing of an AVURLAsset added to the AVContentKeySession.
-+
-+ Note that `AVContentKeyRequest` objects provided by this method are strongly tied to the lifetime of their managing `AVContentKeySession`. Attempting to use `AVContentKeyRequest` objects after their corresponding `AVContentKeySession` has been released may result in an exception.
- */
- @required
- - (void)contentKeySession:(AVContentKeySession *)session didProvideContentKeyRequest:(AVContentKeyRequest *)keyRequest;
-@@ -324,6 +326,8 @@
-  @param         keyRequest
-                 An instance of AVContentKeyRequest representing renewal of a previous content key.
-  @discussion    Will be invoked by an AVContentKeySession as the result of a call to -renewExpiringResponseDataForContentKeyRequest:.
-+
-+ Note that `AVContentKeyRequest` objects provided by this method are strongly tied to the lifetime of their managing `AVContentKeySession`. Attempting to use `AVContentKeyRequest` objects after their corresponding `AVContentKeySession` has been released may result in an exception.
- */
- @optional
- - (void)contentKeySession:(AVContentKeySession *)session didProvideRenewingContentKeyRequest:(AVContentKeyRequest *)keyRequest;
-@@ -336,6 +340,8 @@
-  @param         keyRequest
-                 An instance of AVPersistableContentKeyRequest.
-  @discussion    Will be invoked by an AVContentKeyRequest as the result of a call to -respondByRequestingPersistableContentKeyRequest.
-+
-+ Note that `AVPersistableContentKeyRequest` objects provided by this method are strongly tied to the lifetime of their managing `AVContentKeySession`. Attempting to use `AVPersistableContentKeyRequest` objects after their corresponding `AVContentKeySession` has been released may result in an exception.
-  */
- @optional
- - (void)contentKeySession:(AVContentKeySession *)session didProvidePersistableContentKeyRequest:(AVPersistableContentKeyRequest *)keyRequest;
 diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h
 --- /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h	2024-06-15 11:52:05
 +++ /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h	2024-06-28 23:34:19
@@ -65,15 +35,6 @@ diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacO
   @property mediaResourceRequestEvent
   @abstract Returns the media resource request event which was used to satisfy the media segment.
   */
-@@ -476,7 +482,7 @@
- 
- /*!
-  @class AVMetricPlayerItemVariantSwitchEvent
-- @abstract Represents a metric event when variant switch was attempted.
-+ @abstract Represents a metric event when variant switch was completed.
-  @discussion Subclasses of this type that are used from Swift must fulfill the requirements of a Sendable type.
-  */
- NS_SWIFT_SENDABLE
 @@ -508,6 +514,38 @@
   @abstract Returns if the switch did succeed.
   */
@@ -113,113 +74,4 @@ diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacO
  @end
  
  #pragma mark - Summary Event -
-diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVRenderedCaptionImage.h /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVRenderedCaptionImage.h
---- /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVRenderedCaptionImage.h	2024-06-15 03:02:35
-+++ /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVRenderedCaptionImage.h	2024-06-29 07:51:36
-@@ -6,12 +6,6 @@
- 
- 	Copyright 2024 Apple Inc. All rights reserved.
- 
--	$Log$
--	15mar2024 sdhir
--	<rdar://124167266> Use CGPoint for position in AVRenderedCaptionImage <asonnanst, flick>
--
--	12feb2024 sdhir
--	<rdar://115562147> First time <jbailey, flick>
-  */
- 
- #ifndef AV_RENDERED_CAPTION_IMAGE_H
-diff -ruN /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoPerformanceMetrics.h /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoPerformanceMetrics.h
---- /Applications/Xcode_16.0.0-beta2.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoPerformanceMetrics.h	2024-06-15 21:00:58
-+++ /Applications/Xcode_16.0.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVVideoPerformanceMetrics.h	2024-06-28 22:26:35
-@@ -17,7 +17,7 @@
- 
- /*!
-  @class			AVVideoPerformanceMetrics
-- @abstract		An instance of AVVideoPerformanceMetrics provides current performance metrics.
-+ @abstract		[SPI] An instance of AVVideoPerformanceMetrics provides current performance metrics.
-  @discussion	An instance of AVVideoPerformanceMetrics provides named properties for accessing the video playback quality metrics.
- 				Subclasses of this type that are used from Swift must fulfill the requirements of a Sendable type.
-  */
-@@ -33,68 +33,68 @@
- 
- /*!
-  @property		totalNumberOfFrames
-- @abstract		The total number of frames that would have been displayed if no frames are dropped.
-+ @abstract		[SPI] The total number of frames that would have been displayed if no frames are dropped.
-  */
- @property (nonatomic, readonly) NSInteger totalNumberOfFrames;
- 
- /*!
-  @property		numberOfDroppedFrames
-- @abstract		The total number of frames dropped prior to decoding or dropped because a frame missed its display deadline.
-+ @abstract		[SPI] The total number of frames dropped prior to decoding or dropped because a frame missed its display deadline.
-  */
- @property (nonatomic, readonly) NSInteger numberOfDroppedFrames;
- 
- /*!
-  @property		numberOfCorruptedFrames
-- @abstract		The total number of corrupted frames that have been detected.
-+ @abstract		[SPI] The total number of corrupted frames that have been detected.
-  */
- @property (nonatomic, readonly) NSInteger numberOfCorruptedFrames;
- 
- /*!
-  @property		numberOfFramesDisplayedUsingOptimizedCompositing
-- @abstract		The total number of full screen frames that were rendered in a special power-efficient mode that didn't require the frame to be composited with other UI elements.
-+ @abstract		[SPI] The total number of full screen frames that were rendered in a special power-efficient mode that didn't require the frame to be composited with other UI elements.
-  */
- @property (nonatomic, readonly) NSInteger numberOfFramesDisplayedUsingOptimizedCompositing;
- 
- /*!
-  @property		totalAccumulatedFrameDelay
-- @abstract		The accumulated amount of time between the prescribed presentation times of displayed video frames and the actual time at which they were displayed.
-+ @abstract		[SPI] The accumulated amount of time between the prescribed presentation times of displayed video frames and the actual time at which they were displayed.
-  @discussion	This delay is always greater than or equal to zero since frames must never be displayed before their presentation time. Non-zero delays are a sign of playback jitter and possible loss of A/V sync.
-  */
- @property (nonatomic, readonly) NSTimeInterval totalAccumulatedFrameDelay;
- 
- /*!
-  @property		totalNumberOfVideoFrames
-- @abstract		The total number of frames that would have been displayed if no frames are dropped. Same as totalNumberOfFrames.
-+ @abstract		[SPI] The total number of frames that would have been displayed if no frames are dropped. Same as totalNumberOfFrames.
-  */
- @property (nonatomic, readonly) unsigned long totalNumberOfVideoFrames API_UNAVAILABLE(macos, ios, tvos, visionos) API_UNAVAILABLE(watchos);
- 
- /*!
-  @property		numberOfDroppedVideoFrames
-- @abstract		The total number of frames dropped prior to decoding or dropped because a frame missed its display deadline. Same as numberOfDroppedFrames.
-+ @abstract		[SPI] The total number of frames dropped prior to decoding or dropped because a frame missed its display deadline. Same as numberOfDroppedFrames.
-  */
- @property (nonatomic, readonly) unsigned long numberOfDroppedVideoFrames API_UNAVAILABLE(macos, ios, tvos, visionos) API_UNAVAILABLE(watchos);
- 
- /*!
-  @property		numberOfCorruptedVideoFrames
-- @abstract		The total number of corrupted frames that have been detected. Same as numberOfCorruptedFrames.
-+ @abstract		[SPI] The total number of corrupted frames that have been detected. Same as numberOfCorruptedFrames.
-  */
- @property (nonatomic, readonly) unsigned long numberOfCorruptedVideoFrames API_UNAVAILABLE(macos, ios, tvos, visionos) API_UNAVAILABLE(watchos);
- 
- /*!
-  @property		numberOfDisplayCompositedFrames
-- @abstract		The total number of frames that were composited in detached mode.  Same as numberOfFramesDisplayedUsingOptimizedCompositing.
-+ @abstract		[SPI] The total number of frames that were composited in detached mode.  Same as numberOfFramesDisplayedUsingOptimizedCompositing.
-  */
- @property (nonatomic, readonly) unsigned long numberOfDisplayCompositedVideoFrames API_UNAVAILABLE(macos, ios, tvos, visionos) API_UNAVAILABLE(watchos);
- 
- /*!
-  @property		numberOfNonDisplayCompositedFrames
-- @abstract		The total number of frames that were composited in undetached mode.
-+ @abstract		[SPI] The total number of frames that were composited in undetached mode.
-  */
- @property (nonatomic, readonly) unsigned long numberOfNonDisplayCompositedVideoFrames API_UNAVAILABLE(macos, ios, tvos, visionos) API_UNAVAILABLE(watchos);
- 
- /*!
-  @property		totalFrameDelay
-- @abstract		The accumulated amount of time, in microseconds, between the prescribed presentation times of displayed video frames and the actual time at which they were displayed.
-+ @abstract		[SPI] The accumulated amount of time, in microseconds, between the prescribed presentation times of displayed video frames and the actual time at which they were displayed.
-  @discussion	This delay is always greater than or equal to zero since frames must never be displayed before their presentation time. Non-zero delays are a sign of playback jitter and possible loss of A/V sync. Same as totalAccumulatedFrameDelay.
-  */
- @property (nonatomic, readonly) double totalFrameDelay API_UNAVAILABLE(macos, ios, tvos, visionos) API_UNAVAILABLE(watchos);
-
 ```
