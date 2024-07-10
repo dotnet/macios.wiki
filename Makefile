@@ -22,6 +22,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	_SceneKit_SwiftUI		\
 	_SpriteKit_SwiftUI		\
 	_StoreKit_SwiftUI		\
+	_SwiftUICore			\
 	_WatchKit_SwiftUI		\
 	AE						\
 	AppKitScripting			\
@@ -81,6 +82,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	ServiceManagement		\
 	SharedFileList			\
 	ScreenSaver				\
+	SwiftUICore				\
 	SyncServices			\
 	SystemExtensions		\
 	Tk						\
