@@ -1,5 +1,5 @@
 #CoreSpotlight.framework
-https://github.com/xamarin/xamarin-macios/pull/20866/files
+https://github.com/xamarin/xamarin-macios/pull/20866
 
 ``` diff
 diff -ruN /Applications/Xcode_15.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreSpotlight.framework/Headers/CSSearchQuery.h /Applications/Xcode_16.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/CoreSpotlight.framework/Headers/CSSearchQuery.h
