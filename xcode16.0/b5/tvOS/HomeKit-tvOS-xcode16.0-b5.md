@@ -1,23 +1,10 @@
 #HomeKit.framework
+## Rolf
 
 ``` diff
 diff -ruN /Applications/Xcode_16.0.0-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessory.h /Applications/Xcode_16.0.0-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessory.h
 --- /Applications/Xcode_16.0.0-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessory.h	2024-07-13 14:08:05
 +++ /Applications/Xcode_16.0.0-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessory.h	2024-07-29 01:12:37
-@@ -25,8 +25,11 @@
-  *             one relationship between a physical accessory and an object of this
-  *             class. An accessory is composed of one or more services.
-  */
--HM_EXTERN NS_SWIFT_SENDABLE API_AVAILABLE(ios(8.0), watchos(2.0), tvos(10.0), macCatalyst(14.0)) API_UNAVAILABLE(macos)
--    @interface HMAccessory : NSObject
-+HM_EXTERN
-+NS_SWIFT_SENDABLE
-+API_AVAILABLE(ios(8.0), watchos(2.0), tvos(10.0), macCatalyst(14.0))
-+API_UNAVAILABLE(macos)
-+@interface HMAccessory : NSObject
- 
- /*!
-  * @brief The name of the accessory.
 @@ -162,6 +165,8 @@
   */
  - (void)identifyWithCompletionHandler:(void (^)(NSError *__nullable error))completion;
@@ -26,20 +13,6 @@ diff -ruN /Applications/Xcode_16.0.0-beta4.app/Contents/Developer/Platforms/Appl
 +
  @end
  
- 
-@@ -169,8 +174,11 @@
-  * @brief This defines the protocol for a delegate to receive updates about
-  *        different aspects of an accessory
-  */
--HM_EXTERN NS_SWIFT_SENDABLE API_AVAILABLE(ios(8.0), watchos(2.0), tvos(10.0), macCatalyst(14.0)) API_UNAVAILABLE(macos)
--    @protocol HMAccessoryDelegate<NSObject>
-+HM_EXTERN
-+NS_SWIFT_SENDABLE
-+API_AVAILABLE(ios(8.0), watchos(2.0), tvos(10.0), macCatalyst(14.0))
-+API_UNAVAILABLE(macos)
-+@protocol HMAccessoryDelegate <NSObject>
- 
- @optional
  
 diff -ruN /Applications/Xcode_16.0.0-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryBrowser.h /Applications/Xcode_16.0.0-beta5.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryBrowser.h
 --- /Applications/Xcode_16.0.0-beta4.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/HomeKit.framework/Headers/HMAccessoryBrowser.h	2024-07-12 08:56:39
