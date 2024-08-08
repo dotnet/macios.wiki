@@ -33,10 +33,11 @@ foreach (var beta_dir in Directory.GetDirectories (xcode)) {
 	}
 }
 
-StringBuilder table = new StringBuilder ();
+var statusPath = Path.Combine (xcode, $"{xcode}-Bindings-Status.md");
+var table = new StreamWriter (statusPath);
 
-table.AppendLine ("**Do not directly modify the following table (it's generated) or the script (without discussions)**");
-table.AppendLine ();
+table.WriteLine ("**Do not directly modify the following table (it's generated) or the script (without discussions)**");
+table.WriteLine ();
 
 var rows = new List<List<string>> ();
 var headerRow = new List<string> ();
@@ -55,7 +56,6 @@ foreach (var framework in frameworks) {
 
 	var fx_empty = true;
 	foreach (var platform in platforms) {
-		bool present = false;
 		var cellLines = new List<string> ();
 		foreach (var beta in betas) {
 			var name = $"{framework}-{platform}-{xcode}-{beta}";
@@ -63,7 +63,6 @@ foreach (var framework in frameworks) {
 			// check if the file exists
 			if (!File.Exists (file))
 				continue;
-			present = true;
 			var empty = true;
 			int n = 0;
 			var beta_name = beta.Replace ("beta", "b");
@@ -138,28 +137,29 @@ for (var i = 0; i < maxCellsInRow; i++) {
 }
 
 foreach (var row in rows)
-	table.AppendLine ("|" + string.Join ("|", row) + "|");
-table.AppendLine ();
+	table.WriteLine ("|" + string.Join ("|", row) + "|");
+table.WriteLine ();
 
-table.AppendLine ("### ❓ HOWTO");
-table.AppendLine ();
-table.AppendLine ("* When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.");
-table.AppendLine ("* When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.");
-table.AppendLine ("* Finally run `make` to regenerate the table, `git add xcode11/` and `git commit` (substitute `xcode11` with the current binding season).");
-table.AppendLine ();
+table.WriteLine ("### ❓ HOWTO");
+table.WriteLine ();
+table.WriteLine ("* When picking a framework: add your name to the API diff itself, below the framework name. E.g: `## Sebastien`.");
+table.WriteLine ("* When you create a PR for a given framework, please add the PR URL instead of your name. E.g: `https://github.com/link/to/PR`.");
+table.WriteLine ("* Finally run `make` to regenerate the table, `git add xcode11/` and `git commit` (substitute `xcode11` with the current binding season).");
+table.WriteLine ();
 
-table.AppendLine ("### ⚠️ Warnings");
-table.AppendLine ();
-table.AppendLine ("* Please **never** remove content, except for noise, from the diffs files (needed by reviewers).");
-table.AppendLine ("* Never update the `Bindings-Status.md` file directly, always update the diffs files and do `make`.");
-table.AppendLine ("* A PR URL in the bindings file shows the work done/being-done and not what the current packages ship.");
-table.AppendLine ();
+table.WriteLine ("### ⚠️ Warnings");
+table.WriteLine ();
+table.WriteLine ("* Please **never** remove content, except for noise, from the diffs files (needed by reviewers).");
+table.WriteLine ("* Never update the `Bindings-Status.md` file directly, always update the diffs files and do `make`.");
+table.WriteLine ("* A PR URL in the bindings file shows the work done/being-done and not what the current packages ship.");
+table.WriteLine ();
 
-table.AppendLine ("### ℹ️ Legend");
-table.AppendLine ();
-table.AppendLine ("* `*nothing*` **means there is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers).");
-table.AppendLine ("* The bindings are not complete for frameworks in **bold**.");
-table.AppendLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations.")
+table.WriteLine ("### ℹ️ Legend");
+table.WriteLine ();
+table.WriteLine ("* `*nothing*` **means there is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers).");
+table.WriteLine ("* The bindings are not complete for frameworks in **bold**.");
+table.WriteLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations.")
 
-File.WriteAllText (Path.Combine (xcode, $"{xcode}-Bindings-Status.md"), table.ToString ());
+table.Flush ();
+Console.WriteLine ($"Created: {statusPath}");
 Environment.Exit (0);
