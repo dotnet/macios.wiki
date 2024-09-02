@@ -6,11 +6,8 @@ The preferred way to provide a build log, is to get a [binary build log][1].
 
 ### Command line
 
-For a Xamarin.iOS or a Xamarin.Mac project, build the project (or solution) with `msbuild`, and pass the `/bl` argument:
 
-    msbuild myproject.csproj /bl:msbuild.binlog
-
-For a .NET project, build using `dotnet build` instead, but the arguments are just the same:
+Build using `dotnet build` like this:
 
     dotnet build myproject.csproj /bl:msbuild.binlog
 
@@ -19,14 +16,6 @@ This will produce a `msbuild.binlog` file we can use to diagnose build problems.
 Note that GitHub doesn't allow uploading `*.binlog` files directly, so they
 will have to be zipped first (don't just change the extension) before they're
 uploaded to issues.
-
-### Visual Studio for Mac
-
-1. Install the [Project System Tools for Visual Studio for Mac extension][2] (the installation instructions are at the very bottom of the page).
-2. Open the `Build Logging` pad.
-3. Start recording by clicking the play button in the `Build Logging` pad.
-4. Build the project.
-5. Right-click the build log in the `Build Logging` pad, select `Open Binary Log File`. This will open the binary log in Visual Studio for Mac, and the path to the binary log will be at the very top (a temporary path, `/var/folders/...).
 
 ### Visual Studio (for Windows)
 
@@ -52,6 +41,11 @@ https://learn.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/c
 The downside of this approach is that there are some issues that only occur from
 within Visual Studio, and thus won't reproduce from the command line.
 
+### VSCode
+
+1. Upvote this issue: https://github.com/microsoft/vscode-dotnettools/issues/1026
+2. Build from the [command line](#Command_line) instead.
+
 ### View binary build logs
 
 If you want to have a look at the binary build log yourself, you can do so here: https://live.msbuildlog.com/
@@ -59,14 +53,6 @@ If you want to have a look at the binary build log yourself, you can do so here:
 ## Diagnostic build logs
 
 If it's not possible to get a binary build log, a diagnostic (text) build log could also be provided.
-
-### Visual Studio for Mac
-
-1. Add `-v -v -v -v` to the additional mtouch arguments in the project's iOS Build options.
-2. Set the log verbosity to diagnostic in `Preferences > Projects > Build`.
-3. Build the project.
-4. Select all the output in the `Build Output` pad, and save it to disk.
-5. Upload the build log as a file (do not paste the text into an issue).
 
 ### Visual Studio
 
