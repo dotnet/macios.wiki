@@ -161,3 +161,24 @@ For some projects this may not work correctly (in particular projects that depen
 ```
 
 This is supported starting in Visual Studio 17.7 preview 3.
+
+## The build fails with "No simulator runtime version from ..."
+
+
+If the build fails with an error like this:
+
+> No simulator runtime version from [<DVTBuildVersion 21C62>, <DVTBuildVersion 21E213>, <DVTBuildVersion 21F79>] available to use with iphonesimulator SDK version <DVTBuildVersion 22A3362> 
+
+or:
+
+> The operation couldn't be completed. Failed to locate any simulator runtime matching options: { ... }
+
+Then the problem is that the necessary iOS platform support isn't installed on the macOS machine.
+
+The fix is to open Xcode, go to the menu "Xcode (top left) -> Settings -> Components", and make sure the platform component for the latest iOS version is installed (iOS 18 in this case, in Xcode 16.0):
+
+[[Images/Xcode16PlatformComponents.png|Xcode Platform Components]]
+
+References:
+
+* https://github.com/xamarin/xamarin-macios/issues/21379
