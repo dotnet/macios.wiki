@@ -1,4 +1,5 @@
 #TVServices.framework
+https://github.com/xamarin/xamarin-macios/pull/21520
 
 ``` diff
 diff -ruN /Applications/Xcode_16.0.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/NSUserActivity+TVServices.h /Applications/Xcode_16.1.0-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/TVServices.framework/Headers/NSUserActivity+TVServices.h
