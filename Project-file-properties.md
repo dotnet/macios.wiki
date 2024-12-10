@@ -1,5 +1,15 @@
 # Properties and item groups in project files
 
+> [!IMPORTANT]
+> This document outdated, and has been migrated to:
+> 
+> * https://learn.microsoft.com/en-us/dotnet/ios/building-apps/build-properties (for properties)
+> * https://learn.microsoft.com/en-us/dotnet/ios/building-apps/build-items (for item groups)
+> 
+> Any new documentation about build properties or item groups should go here:
+> https://github.com/xamarin/xamarin-macios/tree/main/docs/building-apps
+> (which will then be copied to the website regularly).
+
 See also: [Project-file-properties-dotnet-migration](https://github.com/xamarin/xamarin-macios/wiki/Project-file-properties-dotnet-migration)
 
 ## Build Properties
