@@ -97,13 +97,27 @@ UNSUPPORTED_FRAMEWORKS =	\
 
 # unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
 
-diff:
-	csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/   $(XCODE_NEW)/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/   $(DIFF_DIR)/iOS   $(UNSUPPORTED_FRAMEWORKS)
-	csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/       $(XCODE_NEW)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/       $(DIFF_DIR)/macOS $(UNSUPPORTED_FRAMEWORKS)
-	csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ $(XCODE_NEW)/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ $(DIFF_DIR)/tvOS  $(UNSUPPORTED_FRAMEWORKS)
+diff-iOS:
+	@echo "Comparing iOS headers..."
+	@csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/   $(XCODE_NEW)/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/   $(DIFF_DIR)/iOS   $(UNSUPPORTED_FRAMEWORKS)
+
+diff-tvOS:
+	@echo "Comparing tvOS headers..."
+	@csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ $(XCODE_NEW)/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ $(DIFF_DIR)/tvOS  $(UNSUPPORTED_FRAMEWORKS)
+
+diff-macOS:
+	@echo "Comparing macOS headers..."
+	@csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/       $(XCODE_NEW)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/       $(DIFF_DIR)/macOS $(UNSUPPORTED_FRAMEWORKS)
+
+diff-MacCatalyst:
+	@echo "Comparing Mac Catalyst headers..."
+	@csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/iOSSupport/System/Library/Frameworks $(XCODE_NEW)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/iOSSupport/System/Library/Frameworks/ $(DIFF_DIR)/MacCatalyst $(UNSUPPORTED_FRAMEWORKS)
+
+diff: diff-iOS diff-tvOS diff-macOS diff-MacCatalyst
+	@echo "Completed"
 
 all:
-	csharp update.csharp $(BRANCH)
-	for fx in $(UNSUPPORTED_FRAMEWORKS); do \
+	@csharp update.csharp $(BRANCH)
+	@for fx in $(UNSUPPORTED_FRAMEWORKS); do \
 		find $(BRANCH) -name $$fx* -delete;	\
 	done
