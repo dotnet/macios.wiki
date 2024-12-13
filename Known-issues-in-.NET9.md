@@ -103,3 +103,13 @@ The fix is to open Xcode, go to the menu "Xcode (top left) -> Settings -> Compon
 References:
 
 * https://github.com/xamarin/xamarin-macios/issues/21379
+
+## Can't build using NativeAOT on Windows
+
+It's currently not possible to build using NativeAOT on Windows.
+
+Workaround: build directly on macOS instead.
+
+References:
+
+* https://github.com/xamarin/xamarin-macios/issues/21808
