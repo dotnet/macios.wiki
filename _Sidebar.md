@@ -36,4 +36,3 @@ Tips & tricks
 - [Continuous Integration](https://github.com/dotnet/macios/wiki/Continuous-Integration)
 - [Debugging hints](https://github.com/dotnet/macios/wiki/Debugging-Hints)
 - [Https debugging with Charles](https://github.com/dotnet/macios/wiki/Debugging-Https-bugs-using-Charles)
-- [Debugging on watchOS devices](https://github.com/dotnet/macios/wiki/Debugging-on-watchOS-device)
