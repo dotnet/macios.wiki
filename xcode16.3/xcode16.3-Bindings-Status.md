@@ -24,7 +24,7 @@
 | **FSKit**                  | -                                                           | -                                                            | [b1](FSKit-macOS-xcode16.3-b1) **???**                  |
 | **GameController**         | [b1](GameController-iOS-xcode16.3-b1) **???**               | [b1](GameController-tvOS-xcode16.3-b1) **???**               | [b1](GameController-macOS-xcode16.3-b1) **???**         |
 | **GameKit**                | [b1](GameKit-iOS-xcode16.3-b1) **???**                      | [b1](GameKit-tvOS-xcode16.3-b1) **???**                      | [b1](GameKit-macOS-xcode16.3-b1) **???**                |
-| **GameplayKit**            | [b1](GameplayKit-iOS-xcode16.3-b1) **???**                  | [b1](GameplayKit-tvOS-xcode16.3-b1) **???**                  | [b1](GameplayKit-macOS-xcode16.3-b1) **???**            |
+| ~~GameplayKit~~            | [~~b1~~](GameplayKit-iOS-xcode16.3-b1) *nothing*            | [~~b1~~](GameplayKit-tvOS-xcode16.3-b1) *nothing*            | [~~b1~~](GameplayKit-macOS-xcode16.3-b1) *nothing*      |
 | **HealthKit**              | [b1](HealthKit-iOS-xcode16.3-b1) **???**                    | -                                                            | [b1](HealthKit-macOS-xcode16.3-b1) **???**              |
 | **ImagePlayground**        | [b1](ImagePlayground-iOS-xcode16.3-b1) **???**              | -                                                            | [b1](ImagePlayground-macOS-xcode16.3-b1) **???**        |
 | **LocalAuthentication**    | [b1](LocalAuthentication-iOS-xcode16.3-b1) **???**          | -                                                            | [b1](LocalAuthentication-macOS-xcode16.3-b1) **???**    |
