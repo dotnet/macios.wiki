@@ -2,7 +2,7 @@
 
 | framework                  | iOS                                                   | tvOS                                                   | macOS                                                   |
 | -------------              | -------------                                         | -------------                                          | -------------                                           |
-| **Accelerate**             | [b1](Accelerate-iOS-xcode16.3-b1) **???**             | [b1](Accelerate-tvOS-xcode16.3-b1) **???**             | [b1](Accelerate-macOS-xcode16.3-b1) **???**             |
+| ~~Accelerate~~             | [~~b1~~](Accelerate-iOS-xcode16.3-b1) *nothing*       | [~~b1~~](Accelerate-tvOS-xcode16.3-b1) *nothing*       | [~~b1~~](Accelerate-macOS-xcode16.3-b1) *nothing*       |
 | **Accessibility**          | [b1](Accessibility-iOS-xcode16.3-b1) **???**          | [b1](Accessibility-tvOS-xcode16.3-b1) **???**          | [b1](Accessibility-macOS-xcode16.3-b1) **???**          |
 | **AccessorySetupKit**      | [b1](AccessorySetupKit-iOS-xcode16.3-b1) **???**      | -                                                      | [b1](AccessorySetupKit-macOS-xcode16.3-b1) **???**      |
 | **AppKit**                 | -                                                     | -                                                      | [b1](AppKit-macOS-xcode16.3-b1) **???**                 |
