@@ -71,7 +71,7 @@ foreach (var framework in frameworks) {
 				if (line.StartsWith ("https://", StringComparison.Ordinal)) {
 					fx_empty = empty = false;
 					// check for a PR
-					if (line.StartsWith ("https://github.com/xamarin/xamarin-macios/pull/", StringComparison.Ordinal)) {
+					if (line.StartsWith ("https://github.com/", StringComparison.Ordinal) && line.Contains ("/pull/")) {
 						var pr = line.Substring (line.LastIndexOf ('/') + 1);
 						cellLines.Add ($"[~~{beta_name}~~]({name}) [PR{pr}]({line})");
 						break;
