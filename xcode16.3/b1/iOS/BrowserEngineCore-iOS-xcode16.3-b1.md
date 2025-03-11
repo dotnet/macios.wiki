@@ -1,35 +1,7 @@
 #BrowserEngineCore.framework
+https://github.com/dotnet/macios/pull/22364
 
 ``` diff
-diff -ruN /Applications/Xcode_16.2.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/BrowserEngineCore.framework/Headers/BEMemory.h /Applications/Xcode_16.3.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/BrowserEngineCore.framework/Headers/BEMemory.h
---- /Applications/Xcode_16.2.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/BrowserEngineCore.framework/Headers/BEMemory.h	2024-11-15 08:04:25
-+++ /Applications/Xcode_16.3.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/BrowserEngineCore.framework/Headers/BEMemory.h	2025-02-07 19:27:01
-@@ -121,7 +121,7 @@
- #ifdef __arm64e__
-     ".arch_extension pauth" "\n"
- #endif
--    "adr x0, %=f" "\n"
-+    "adr x0, %=2f" "\n"
- 
-     "movz x1, #" _BE_STRINGIZE_VALUE_OF(((BE_JIT_WRITE_PROTECT_TAG >>  0) & 0xFFFF)) ", lsl #0 \n"
-     "movk x1, #" _BE_STRINGIZE_VALUE_OF(((BE_JIT_WRITE_PROTECT_TAG >> 16) & 0xFFFF)) ", lsl #16\n"
-@@ -132,13 +132,13 @@
-     "mov x30, x1" "\n"
-     _BE_INST_PACIBZ "\n"
-     "cmp x30, x1" "\n"
--    "beq 1f" "\n"
-+    "beq %=1f" "\n"
-     _BE_INST_PACIB_X0_X1 "\n"
--    "1:" "\n"
-+    "%=1:" "\n"
- #endif // !__arm64e__
- 
-     "bl " _BE_SYMBOL_STRING(be_memory_inline_jit_restrict_rwx_to_rw_with_witness_impl) "\n"
--    "%=:" "\n"
-+    "%=2:" "\n"
-     "nop" "\n"
-     : /* no output */
-     : /* no input */
 diff -ruN /Applications/Xcode_16.2.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/BrowserEngineCore.framework/Headers/BEkevent.h /Applications/Xcode_16.3.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/BrowserEngineCore.framework/Headers/BEkevent.h
 --- /Applications/Xcode_16.2.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/BrowserEngineCore.framework/Headers/BEkevent.h	1970-01-01 01:00:00
 +++ /Applications/Xcode_16.3.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/BrowserEngineCore.framework/Headers/BEkevent.h	2025-02-11 06:01:05
