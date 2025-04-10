@@ -243,6 +243,6 @@ See https://github.com/dotnet/macios/tree/master/CODEOWNERS.
 
 This list is not exclusive *owners* and is based on who worked recently on the domain. Feel free to add yourself to any item (but ping your manager before removing yourself).
 
-[GitHubAllNewBugs]: https://github.com/issues?q=is:open+is:issue+no:milestone+repo:dotnet/macios+repo:dotnet/macios-samples+-label:move-to-vs-feedback+sort:updated-desc+
+[GitHubAllNewBugs]: https://github.com/search?q=repo%3Adotnet%2Fmacios+repo%3Adotnet%2Fmacios-samples+state%3Aopen+no%3Amilestone+-label%3Amove-to-vs-feedback&type=issues&ref=advsearch&s=created&o=asc
 [VSTSAllNewBugs]: https://devdiv.visualstudio.com/DevDiv/_dashboards/dashboard/bb4edd7b-c5cf-4abd-a945-b907d6c410c3
-[GitHubAllNeedAttentionBugs]: https://github.com/issues?q=is:issue+repo:dotnet/macios+repo:dotnet/macios-samples+sort:updated-desc+label:need-attention+is:open
+[GitHubAllNeedAttentionBugs]: https://github.com/search?q=repo%3Adotnet%2Fmacios+repo%3Adotnet%2Fmacios-samples+state%3Aopen+label%3Aneed-attention&type=issues&ref=advsearch&s=created&o=asc
