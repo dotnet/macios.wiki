@@ -7,26 +7,23 @@ See [Profiling App Launch](Profiling-App-Launch) for information about how to pr
 
 ### mlaunch
 
-This document references the `mlaunch` tool, the easiest way to get it is to
-install Xamarin.iOS if you don't have it installed already. Latest package as
-of this writing: [xamarin.ios-15.10.0.5.pkg][1].
+This document references the `mlaunch` tool, this tool is located within the
+iOS or tvOS workload and as such the exact path changes depending on the
+version of the workload that is installed.
 
-Once installed, the `mlaunch` tool can be found here:
-
-> /Library/Frameworks/Xamarin.iOS.framework/Versions/Current/bin/mlaunch
-
-The `mlaunch` tool is also installed with the iOS workload for .NET, but the
-location on disk depends on the actual version installed, so it's a bit harder
-to find.
-
-In any case, creating an alias will allow the instructions below to work:
+It's possible to determine the path to the `mlaunch` tool by executing this command in the directory where the project file is located:
 
 ```shell
-alias mlaunch=/Library/Frameworks/Xamarin.iOS.framework/Versions/Current/bin/mlaunch
+$ dotnet build -getProperty:MlaunchPath *.csproj
+/usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net9.0_18.4/18.4.9288/tools/bin/mlaunch
 ```
 
-Otherwise replace `mlaunch` with the full path according to the location on
-disk on your system.
+For the instructions below to work, either replace "mlaunch" with the full
+path on your system, or create an alias like this:
+
+```shell
+$ alias mlaunch=$(dotnet build -getProperty:MlaunchPath *.csproj)
+```
 
 ## Mobile apps
 
