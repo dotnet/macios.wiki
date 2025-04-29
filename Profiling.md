@@ -22,7 +22,7 @@ For the instructions below to work, either replace "mlaunch" with the full
 path on your system, or create an alias like this:
 
 ```shell
-$ alias mlaunch=$(dotnet build -getProperty:MlaunchPath *.csproj)
+$ alias mlaunch=$(dotnet build -getProperty:MlaunchPath *.csproj -f net9.0-ios)
 ```
 
 ## Mobile apps
