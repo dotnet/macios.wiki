@@ -14,7 +14,7 @@ version of the workload that is installed.
 It's possible to determine the path to the `mlaunch` tool by executing this command in the directory where the project file is located:
 
 ```shell
-$ dotnet build -getProperty:MlaunchPath *.csproj
+$ dotnet build -getProperty:MlaunchPath *.csproj -f net9.0-ios
 /usr/local/share/dotnet/packs/Microsoft.iOS.Sdk.net9.0_18.4/18.4.9288/tools/bin/mlaunch
 ```
 
