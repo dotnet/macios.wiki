@@ -7,62 +7,6 @@ the command line. Please use an IDE to launch apps from Windows.
 
 Ref: https://github.com/xamarin/xamarin-macios/issues/16609
 
-## Launching from the command line is awkward
-
-### Launching an app in the simulator (iOS, tvOS)
-
-1. Use the following command to get a list of all the simulators:
-
-```shell
-$ /Applications/Xcode.app/Contents/Developer/usr/bin/simctl list
-```
-
-2. Choose one, and copy the corresponding UDID.
-
-3. Set the `_DeviceName` property like this to select the simulator:
-
-```shell
-dotnet build -t:Run -p:_DeviceName=:v2:udid=<UDID>
-```
-
-Note that a simulator runtime identifier must be used (either set in the project file, or passed to the command above like this: `/p:RuntimeIdentifier=iossimulator-x64`).
-
-### Launching an app on device (iOS, tvOS)
-
-1. Open Xcode, then the menu `Window -> Devices and Simulators`.
-
-2. Choose a device on the left, and copy the `Identifier` from the device info section.
-
-3. Set the `_DeviceName` property like this to select the device:
-
-```shell
-dotnet build -t:Run -p:_DeviceName=<IDENTIFIER>
-```
-
-Note that a device runtime identifier must be used (either set in the project file, or passed to the command above like this: `/p:RuntimeIdentifier=ios-arm64`).
-
-### Launching an app on desktop (macOS, Mac Catalyst)
-
-Just `dotnet run` should work just fine.
-
-If something goes wrong (the app crashes, etc.), it's often useful to see stdout and stderr (Console.Out / Console.Error) from the app (this can even be useful as a debugging mechanism in certain cases). In order to see this output, it's necessary to execute the actual macOS executable directly from the terminal. The executable can be found inside the `Contents/MacOS` directory of the app, which can be found in the output directory.
-
-An example path for a Mac Catalyst app built for x86_64 (relative to the project directory):
-
-```shell
-$ ./bin/Debug/net6.0-maccatalyst/maccatalyst-x64/MySimpleApp.app/Contents/MacOS/MySimpleApp
-[output]
-```
-
-If the app is a universal app (built for both `x64` and `arm64`), the path to the app won't contain the runtime identifier:
-
-```shell
-$ ./bin/Debug/net6.0-maccatalyst/MySimpleApp.app/Contents/MacOS/MySimpleApp
-[output]
-```
-
-Ref: https://github.com/dotnet/xamarin/issues/26.  
-
 ## Selecting the simulator architecture remotely from Windows
 
 When:
