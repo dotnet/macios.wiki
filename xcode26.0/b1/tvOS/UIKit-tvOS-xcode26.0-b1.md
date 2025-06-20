@@ -1321,27 +1321,6 @@ diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.
  // System colors
  
  @interface UIColor (UIColorSystemColors)
-diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes
---- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes	2025-04-19 03:41:12
-+++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.apinotes	2025-06-03 23:59:12
-@@ -2447,8 +2447,6 @@
-   Availability: nonswift
- - Name: UISceneWillConnectNotification
-   SwiftName: UIScene.willConnectNotification
--- Name: UISceneWillDisconnectNotification
--  SwiftName: UIScene.willDisconnectNotification
- - Name: UISceneDidDisconnectNotification
-   SwiftName: UIScene.didDisconnectNotification
- - Name: UISceneDidActivateNotification
-@@ -2471,6 +2469,8 @@
-   SwiftName: windowExternalDisplayNonInteractive
- - Name: UIWindowSceneSessionRoleVolumetricApplication
-   SwiftName: windowApplicationVolumetric
-+- Name: UIWindowSceneSessionRoleAssistiveAccessApplication
-+  SwiftName: windowAssistiveAccessApplication
- - Name: UISheetPresentationControllerDetentInactive
-   SwiftPrivate: true
- - Name: UISheetPresentationControllerAutomaticDimension
 diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitCore.h /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitCore.h
 --- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitCore.h	2025-04-19 04:11:32
 +++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKitCore.h	2025-05-31 00:52:33

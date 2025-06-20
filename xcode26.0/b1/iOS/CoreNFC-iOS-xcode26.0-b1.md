@@ -1,31 +1,6 @@
 #CoreNFC.framework
 
 ``` diff
-diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes
---- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes	2025-04-19 00:45:18
-+++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.apinotes	2025-05-24 06:55:38
-@@ -203,6 +203,21 @@
-         SwiftPrivate: true
-   - Name: NFCISO15693ReaderSession
-     SwiftPrivate: true
-+  - Name: NFCPaymentTagReaderSession
-+    Methods:
-+      - Selector: "connectToTag:completionHandler:"
-+        MethodKind: Instance
-+        SwiftPrivate: true
-+      - Selector: "initWithPollingOption:delegate:queue:"
-+        MethodKind: Instance
-+        SwiftPrivate: true
-+      - Selector: "initWithDelegate:queue:"
-+        MethodKind: Instance
-+        SwiftPrivate: true
-+    Properties:
-+      - Name: connectedTag
-+        PropertyKind: Instance
-+        SwiftPrivate: true
- 
- Tags:
-   - Name: NFCVASMode
 diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h
 --- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h	2025-04-19 04:30:32
 +++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreNFC.framework/Headers/CoreNFC.h	2025-05-24 06:14:40

@@ -361,49 +361,6 @@ diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.pla
 +
 +@end
 +NS_HEADER_AUDIT_END(nullability, sendability)
-diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SensorKit.framework/Headers/SensorKit.apinotes /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SensorKit.framework/Headers/SensorKit.apinotes
---- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SensorKit.framework/Headers/SensorKit.apinotes	2025-04-19 02:59:28
-+++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SensorKit.framework/Headers/SensorKit.apinotes	2025-05-25 03:39:38
-@@ -18,6 +18,18 @@
-   SwiftName: SRDeviceUsageReport.WebUsage
- - Name: SREmpiricalCharacteristicFunctionValue
-   SwiftName: SRKeyboardMetrics.EmpiricalCharacteristicFunctionValue
-+- Name: SRAcousticSettingsMusicEQ
-+  SwiftName: SRAcousticSettings.MusicEQ
-+- Name: SRAcousticSettingsAccessibility
-+  SwiftName: SRAcousticSettings.Accessibility
-+- Name: SRAcousticSettingsAccessibilityBackgroundSounds
-+  SwiftName: SRAcousticSettingsAccessibility.BackgroundSounds
-+- Name: SRAcousticSettingsAccessibilityHeadphoneAccommodations
-+  SwiftName: SRAcousticSettingsAccessibility.HeadphoneAccommodations
-+- Name: SRAcousticSettings
-+  Properties:
-+    - Name: headphoneSafetyAudioLevel
-+      SwiftPrivate: true
- Typedefs:
- - Name: SRAbsoluteTime
-   SwiftWrapper: struct
-@@ -75,6 +87,20 @@
-   SwiftName: SRPhotoplethysmogramOpticalSample.Flags
- - Name: SRPhotoplethysmogramUsage
-   SwiftName: SRPhotoplethysmogramSample.Usage
-+- Name: SRAcousticSettingsSampleLifetime
-+  SwiftName: SRAcousticSettings.SampleLifetime
-+- Name: SRAcousticSettingsAccessibilityBackgroundSoundsName
-+  SwiftName: SRAcousticSettingsAccessibilityBackgroundSounds.Name
-+- Name: SRAcousticSettingsAccessibilityHeadphoneAccommodationsMediaEnhanceTuning
-+  SwiftName: SRAcousticSettingsAccessibilityHeadphoneAccommodations.MediaEnhanceTuning
-+- Name: SRAcousticSettingsAccessibilityHeadphoneAccommodationsMediaEnhanceBoosting
-+  SwiftName: SRAcousticSettingsAccessibilityHeadphoneAccommodations.MediaEnhanceBoosting
-+- Name: SRAcousticSettingsAccessibilityHeadphoneAccommodationsMediaEnhanceApplication
-+  SwiftName: SRAcousticSettingsAccessibilityHeadphoneAccommodations.MediaEnhanceApplication
-+- Name: SRSleepSessionStartReason
-+  SwiftName: SRSleepSession.StartReason
-+- Name: SRSleepSessionEndReason
-+  SwiftName: SRSleepSession.EndReason
- # Local Variables:
- # mode: yaml
- # End:
 diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SensorKit.framework/Headers/SensorKit.h /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SensorKit.framework/Headers/SensorKit.h
 --- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SensorKit.framework/Headers/SensorKit.h	2025-04-19 03:05:31
 +++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/SensorKit.framework/Headers/SensorKit.h	2025-05-24 05:31:00

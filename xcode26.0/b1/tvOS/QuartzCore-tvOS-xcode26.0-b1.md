@@ -1404,27 +1404,6 @@ diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.
 +#import <QuartzCore/CAEDRMetadata.h>
  
  #endif /* COREANIMATION_H */
-diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes
---- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes	2025-04-19 03:03:26
-+++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes	2025-05-30 00:37:11
-@@ -109,6 +109,8 @@
-       SwiftName: kCAContentsFormatRGBA16Float
-     - Name: kCAContentsFormatGray8Uint
-       SwiftName: kCAContentsFormatGray8Uint
-+    - Name: kCAContentsFormatAutomatic
-+      SwiftName: kCAContentsFormatAutomatic
- #
- # CAMediaTimingFillMode
- #
-@@ -219,6 +221,8 @@
-   SwiftName: RGBA16Float
- - Name: kCAContentsFormatGray8Uint
-   SwiftName: gray8Uint
-+- Name: kCAContentsFormatAutomatic
-+  SwiftName: automatic
- #
- #CAMediaTimingFillMode
- - Name: kCAFillModeForwards
 diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.h /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.h
 --- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.h	2025-04-19 03:35:27
 +++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.h	2025-06-02 23:01:47

@@ -116,6 +116,16 @@ diff-MacCatalyst:
 diff: diff-iOS diff-tvOS diff-macOS diff-MacCatalyst
 	@echo "Completed"
 
+# Simplify diffs:
+# * Remove *.apinotes.
+filterdiff:
+	if ! /usr/bin/which -s filterdiff; then echo "You must install 'filterdiff': brew install patchutils"; exit 1; fi
+	for md in $(DIFF_DIR)/*/*.md; do \
+		echo "Filtering $$md..."; \
+		filterdiff -x *.apinotes $$md > $$md.tmp; \
+		mv $$md.tmp $$md; \
+	done
+
 all:
 	@csharp update.csharp $(BRANCH)
 	@for fx in $(UNSUPPORTED_FRAMEWORKS); do \

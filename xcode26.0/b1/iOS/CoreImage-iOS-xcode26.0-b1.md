@@ -6357,49 +6357,5 @@ diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.p
  @property (readonly) NSString *stringRepresentation;
  
  @end
-diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CoreImage.apinotes /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CoreImage.apinotes
---- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CoreImage.apinotes	2025-04-19 03:36:57
-+++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CoreImage.apinotes	2025-05-24 06:25:22
-@@ -151,6 +151,10 @@
-   SwiftName: auxiliaryHDRGainMap
- - Name: kCIImageContentHeadroom
-   SwiftName: contentHeadroom
-+- Name: kCIImageContentAverageLightLevel
-+  SwiftName: contentAverageLightLevel
-+- Name: kCIImageApplyCleanAperture
-+  SwiftName: applyCleanAperture
- 
- # CIImageRepresentationOption
- - Name: kCIImageRepresentationHDRGainMapImage
-@@ -452,9 +456,18 @@
-   - Selector: "imageByInsertingIntermediate:"
-     MethodKind: Instance
-     SwiftName: "insertingIntermediate(cache:)"
-+  - Selector: "imageByInsertingTiledIntermediate"
-+    MethodKind: Instance
-+    SwiftName: "insertingTiledIntermediate()"
-   - Selector: "imageByTaggingWithColorSpace:"
-     MethodKind: Instance
-     SwiftName: "tagged(with:)"
-+  - Selector: "imageBySettingContentHeadroom:"
-+    MethodKind: Instance
-+    SwiftName: "settingContentHeadroom(_:)"
-+  - Selector: "imageBySettingContentAverageLightLevel:"
-+    MethodKind: Instance
-+    SwiftName: "settingContentAverageLightLevel(_:)"
- - Name: CIKernel
-   Methods:
-   - Selector: "kernelsWithString:"
-@@ -651,6 +664,10 @@
-     SwiftName: kCIFormatRGBA16
-   - Name: kCIFormatRGBAf
-     SwiftName: kCIFormatRGBAf
-+  - Name: kCIFormatRGBXh
-+    SwiftName: kCIFormatRGBXh
-+  - Name: kCIFormatRGBXf
-+    SwiftName: kCIFormatRGBXf
-   - Name: kCIFormatA8
-     SwiftName: kCIFormatA8
-   - Name: kCIFormatA16
 
 ```

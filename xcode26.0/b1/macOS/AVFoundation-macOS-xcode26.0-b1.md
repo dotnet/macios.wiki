@@ -8059,28 +8059,6 @@ diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.pla
  #import <AVFoundation/AVPlayer.h>
  #import <AVFoundation/AVPlayerOutput.h>
  #import <AVFoundation/AVPlayerItem.h>
-diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.apinotes /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.apinotes
---- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.apinotes	2025-04-19 03:43:20
-+++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.apinotes	2025-05-31 00:00:38
-@@ -1011,6 +1011,8 @@
-   SwiftName: tif
- - Name: AVFileTypeWAVE
-   SwiftName: wav
-+- Name: AVFileTypeDICOM
-+  SwiftName: dcm
- 
- # AVMetadataExtraAttributeKey
- - Name: AVMetadataExtraAttributeValueURIKey
-@@ -2323,6 +2325,9 @@
-     SwiftName: AVFileTypeTIFF
-   - Name: AVFileTypeWAVE
-     SwiftName: AVFileTypeWAVE
-+  - Name: AVFileTypeDICOM
-+    SwiftName: AVFileTypeDICOM
-+
- 
-   # AVMetadataExtraAttributeKey
-   - Name: AVMetadataExtraAttributeValueURIKey
 diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h
 --- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h	2025-04-19 04:45:46
 +++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVMediaFormat.h	2025-05-31 21:42:10

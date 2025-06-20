@@ -242,26 +242,6 @@ diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.pla
  
  /*!
   * @property enableRevocationCheck
-diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.apinotes /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.apinotes
---- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.apinotes	2025-04-19 03:35:25
-+++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.apinotes	2025-05-24 04:36:07
-@@ -178,6 +178,16 @@
-     - Name: defaultPath
-       PropertyKind: Instance
-       SwiftPrivate: true
-+- Name: NEVPNIKEv2SecurityAssociationParameters
-+  Properties:
-+    - Name: postQuantumKeyExchangeMethods
-+      PropertyKind: Instance
-+      SwiftPrivate: true
-+- Name: NEURLFilter
-+  Methods:
-+    - Selector: "verdictForURL:completionHandler:"
-+      MethodKind: Class
-+      SwiftPrivate: true
- - Name: NWPath
-   SwiftPrivate: true
- - Name: NWEndpoint
 diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h
 --- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h	2025-04-27 21:39:46
 +++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/NetworkExtension.framework/Headers/NetworkExtension.h	2025-05-24 04:48:35

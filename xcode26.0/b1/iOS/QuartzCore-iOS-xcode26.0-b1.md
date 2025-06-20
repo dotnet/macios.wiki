@@ -1300,27 +1300,6 @@ diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.p
 -
  
  #endif /* COREANIMATION_H */
-diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes
---- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes	2025-04-19 03:03:26
-+++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.apinotes	2025-05-30 00:37:11
-@@ -109,6 +109,8 @@
-       SwiftName: kCAContentsFormatRGBA16Float
-     - Name: kCAContentsFormatGray8Uint
-       SwiftName: kCAContentsFormatGray8Uint
-+    - Name: kCAContentsFormatAutomatic
-+      SwiftName: kCAContentsFormatAutomatic
- #
- # CAMediaTimingFillMode
- #
-@@ -219,6 +221,8 @@
-   SwiftName: RGBA16Float
- - Name: kCAContentsFormatGray8Uint
-   SwiftName: gray8Uint
-+- Name: kCAContentsFormatAutomatic
-+  SwiftName: automatic
- #
- #CAMediaTimingFillMode
- - Name: kCAFillModeForwards
 diff -ruN /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.h /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.h
 --- /Applications/Xcode_16.4.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.h	2025-04-21 00:31:03
 +++ /Applications/Xcode_26.0.0-beta.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/QuartzCore.framework/Headers/QuartzCore.h	2025-06-01 23:52:04
