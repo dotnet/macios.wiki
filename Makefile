@@ -32,6 +32,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	CarbonCore				\
 	CarbonSound				\
 	CFOpenDirectory			\
+	ClockKit                \
 	ColorSync				\
 	CoreMediaIO				\
 	CryptoTokenKit			\
