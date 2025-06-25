@@ -1,4 +1,4 @@
-If you want to submit confidential / private information, typically for a public bug report, do the following:
+If you want to provide confidential / private information, typically for a public bug report, do the following:
 
 1. Report a new problem here: https://developercommunity.microsoft.com/dotnet/report. Briefly explain that you just want to provide private information to a public bug (add a link to the public bug).
 2. Once the report has been opened, you can add private attachments to it.
