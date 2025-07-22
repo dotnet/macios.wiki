@@ -62,6 +62,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	Kernel					\
 	LangAnalysis			\
 	LatentSemanticMapping	\
+	MapKitSwiftBridge		\
 	Metadata				\
 	NavigationServices		\
 	NetFS					\
