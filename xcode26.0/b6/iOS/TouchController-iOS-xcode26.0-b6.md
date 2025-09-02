@@ -1,4 +1,5 @@
 #TouchController.framework
+https://github.com/dotnet/macios/pull/23691
 
 ``` diff
 diff -ruN /Applications/Xcode_26.0.0-beta5.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/TouchController.framework/Headers/TCButton.h /Applications/Xcode_26.0.0-beta6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/TouchController.framework/Headers/TCButton.h
