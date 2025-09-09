@@ -1,0 +1,16 @@
+#VideoToolbox.framework
+
+``` diff
+diff -ruN /Applications/Xcode_26.0.0-beta7.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTErrors.h /Applications/Xcode_26.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTErrors.h
+--- /Applications/Xcode_26.0.0-beta7.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTErrors.h	2025-08-08 01:08:32
++++ /Applications/Xcode_26.0.0-rc.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/VideoToolbox.framework/Headers/VTErrors.h	2025-08-18 23:07:58
+@@ -69,6 +69,7 @@
+ 	kVTCouldNotOutputTaggedBufferGroupErr	= -17699,
+ 	kVTCouldNotFindExtensionErr				= -19510,
+ 	kVTExtensionConflictErr					= -19511,
++	kVTVideoEncoderAutoWhiteBalanceNotLockedErr = -19512,
+ };
+ 
+ /*!
+
+```
