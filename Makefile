@@ -1,12 +1,12 @@
 TOP?=../macios
 include $(TOP)/Make.config
 
-XCODE_OLD?=/Applications/Xcode_26.0.0.app
-XCODE_NEW?=/Applications/Xcode_26.0.1.app
+XCODE_OLD?=/Applications/Xcode_26.0.1.app
+XCODE_NEW?=/Applications/Xcode_26.1.0-beta.app
 
-BRANCH?=xcode26.0
+BRANCH?=xcode26.1
 WIKI=.
-SUFFIX?=sr1
+SUFFIX?=b1
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
