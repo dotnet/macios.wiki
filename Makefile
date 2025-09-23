@@ -25,6 +25,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	_SwiftUICore			\
 	_WatchKit_SwiftUI		\
 	AE						\
+	AppMigrationKit         \
 	AppKitScripting			\
 	ATS						\
 	AudioVideoBridging		\
