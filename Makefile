@@ -1,5 +1,23 @@
-TOP?=../macios
-include $(TOP)/Make.config
+# How to update the binding status with a new version of Xcode:
+#
+# 1. Update XCODE_OLD and XCODE_NEW (move XCODE_NEW to XCODE_OLD, and set XCODE_NEW to the new Xcode version - and yes, you need both installed locally).
+# 2. Update BRANCH
+# 3. Update SUFFIX (starts at b1, b2, ..., rc, etc.). You can always look at the git history to see how it's been done in the past.
+# 4. Run:
+#
+#    make diff -j
+#    make all -j
+#
+# 5. Commit and push all the new/updated files.
+#
+# How to update the binding status after binding a framework:
+#
+# 1. Read the instructions at the bottom of the binding status wiki page.
+# 2. Follow said instructions.
+# 3. Regenerate the bindings wiki page by running:
+#
+#    make all -j
+#
 
 XCODE_OLD?=/Applications/Xcode_26.1.0-beta.app
 XCODE_NEW?=/Applications/Xcode_26.1.0-beta2.app
