@@ -45,7 +45,7 @@ within Visual Studio, and thus won't reproduce from the command line.
 
 1. Change the .NET MAUI `Debug Verbosity` to `diagnostic` from `Settings -> Extensions -> .NET MAUI`
 2. Try to start with/without debugging your project with an iOS debug target selected
-3. A binlog will be generated alonside your solution file after the build finished
+3. A binlog will be generated alongside your solution file after the build finished
 
 ### View binary build logs
 
