@@ -4,9 +4,7 @@ The **macios** wiki is where we keep our documents (release notes, Xcode diff, e
 
 You already reached our wiki! So you might already know that these SDK are open sourced and that you can contribute to them. Some useful resources to help you are:
 
-* our [Discord channel](https://discord.gg/Gw6cvsq)
-
-[![Discord](https://img.shields.io/discord/732297728826277939.svg?label=Join%20chat&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/Gw6cvsq)
+* our [Discord channel](https://discord.gg/Gw6cvsq) [![Discord](https://img.shields.io/discord/732297728826277939.svg?label=Join%20chat&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://discord.gg/Gw6cvsq)
 
 Those resources are exclusively available to help you contributing to the our SDKs.
 
