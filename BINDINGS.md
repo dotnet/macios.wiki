@@ -56,7 +56,7 @@ The simplest one is a *bug report/request for a missing API*.
 
 In this case we can refer to a **stable** and **public** API, i.e. an API that is _generally_ documented and part of the current SDK shipping with Xcode.
 
-Simple (single API) can be added to `xamarin-macios/master` or a personal branch with a **pull-request**. Without extra steps they will become available in the next cycle releases.
+Simple (single API) can be added to our `main` branch or a personal branch with a **pull-request**. Without extra steps they will become available in the next cycle releases.
 
 The other case happens when **Apple releases a new SDK** (e.g. Xcode 8.0 added the iOS 10.0 SDK). In this case we **must** use a branch because:  
 
@@ -70,13 +70,13 @@ Minor versions (e.g. iOS 10.1) tends to be small but major versions (like iOS 10
 
 ### Generator
 
-`btouch` and `bmac` (both sharing the code in `generator*.cs`) are the tools that generate C# _final_ code from the interface definitions.
+`bgen` (both sharing the code in `src/bgen/*.cs`) are the tools that generate C# _final_ code from the interface definitions.
 
 So code is compiled twice, once to created a temporary assembly (dll) with the contract. The generator processes this file and then a second compilation gives us a working assembly.
 
 ## Tests
 
-*See https://github.com/xamarin/xamarin-macios/blob/master/tests/README.md*
+*See https://github.com/dotnet/macios/blob/main/tests/README.md*
 
 ## Objective-C Bindings
 
@@ -89,7 +89,7 @@ But there are some scenarios where we have have to do some manual work in order 
 
 ### Naming Guidelines
 
-When contributing to [xamarin-macios](https://github.com/xamarin/xamarin-macios) project we follow the [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/) but when something is not covered by it we fallback to [Framework Design Guidelines](http://msdn.microsoft.com/en-us/library/ms229042.aspx) however, the Mono Coding Guidelines take precedent if there is a conflict between them.
+When contributing to [macios](https://github.com/dotnet/macios) project we follow the [Mono Coding Guidelines](http://www.mono-project.com/community/contributing/coding-guidelines/) but when something is not covered by it we fallback to [Framework Design Guidelines](http://msdn.microsoft.com/en-us/library/ms229042.aspx) however, the Mono Coding Guidelines take precedent if there is a conflict between them.
 
 There is one catch when it comes to [Naming Guidelines](https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/naming-guidelines) for **name capitalization rules**. We keep the Apple's Framework prefix as is (uppercase), take the following example:
 
@@ -114,24 +114,7 @@ Often you will be wondering if a change you're making is a breaking change and i
 
 Here is a good document regrouping all the [breaking change rules](https://github.com/dotnet/corefx/blob/master/Documentation/coding-guidelines/breaking-change-rules.md).
 
-#### Protocols breaking changes
-
-Adding `[Abstract]` to a **new or existing** protocol member is a **breaking change** (because users implementing the interface will suddenly have to use this method).
-
-`required` and `optional` are encoded in the Objective-C “metadata" but not enforced by the compiler. Therefore, in Objective-C, making a protocol member required will only result in compiler warnings, not compiler errors. That’s why Apple can add new `@required` methods or even move an `@optional` to become `@required`.
-What it means is that they want *you* to add it – but they still must check if it exists (and deal with missing case) since older code (your app from last SDK) still needs to run fine.
-
-We could call these protocol members that are moving from `optional` to `required`: "fake required".
-
-Therefore the "binding rule" is the following:
-
-Add `#if XAMCORE_X_X` to `[Abstract]` for all the **new required methods** of an existing protocol (add that info in xtro `*.pending`) and don’t `[Abstract]` an **old optional method** that’s moving to required (add that info in xtro `*.ignore`, fake required).
-
 ### Availability attributes
-
-#### General rules
-
-- Any API in **tvOS** without an attribute is **implicitly 9,0**. Similarly, any **watchOS** API without an attribute is **implicitly 2,0**. Therefore we try not to include `TV (9,0), Watch (2,0)` in our binding files because it's redundant.
 
 #### Messages
 
