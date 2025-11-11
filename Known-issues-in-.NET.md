@@ -42,7 +42,7 @@ static void Main ()
 
 This will be fixed in a future update of the .NET runtime (probably 6.0.400).
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/14740.  
+Ref: https://github.com/dotnet/macios/issues/14740.  
 Ref: https://github.com/dotnet/runtime/issues/68321.  
 
 ## DateTimeOffset.Local is always UTC on iOS and tvOS devices
@@ -122,7 +122,7 @@ Workaround: use `TargetFramework` (singular) in the csproj.
 
 This will be fixed in a future version of MSBuild.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/14708.  
+Ref: https://github.com/dotnet/macios/issues/14708.  
 Ref: https://github.com/dotnet/msbuild/issues/4584.  
 
 ## Application crash with "Ran out of trampolines of type ..." when running in the x64 simulator
@@ -133,7 +133,7 @@ Workaround: disable the interpreter.
 
 This will be fixed in a future version of the SDK.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/14887.  
+Ref: https://github.com/dotnet/macios/issues/14887.  
 Ref: https://github.com/dotnet/runtime/issues/68808.  
 
 ## The SDKs don't work with the .NET 7 previews
@@ -152,10 +152,10 @@ Workaround: use a `global.json` to point to a .NET 6 installation:
 
 We fixed SCNMatrix4 in .NET to be column-major instead of row-major (so that it matches the corresponding OS type), but missed that we should have modified numerous other API to be column-based instead of row-based.
 
-We've fixed the incorrect SCNMatrix4 APIs in a service release (https://github.com/xamarin/xamarin-macios/releases/tag/dotnet-6.0.3xx-315), which means we recommend that if you run into this problem, you should update to the service release.
+We've fixed the incorrect SCNMatrix4 APIs in a service release (https://github.com/dotnet/macios/releases/tag/dotnet-6.0.3xx-315), which means we recommend that if you run into this problem, you should update to the service release.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/4652
-Ref: https://github.com/xamarin/xamarin-macios/issues/15094
+Ref: https://github.com/dotnet/macios/issues/4652
+Ref: https://github.com/dotnet/macios/issues/15094
 
 ## Mac Catalyst app signed with a provisioning profile with configuration "Mac Catalyst" crashes at launch.
 
@@ -172,10 +172,10 @@ There are two known workarounds:
     </PropertyGroup>
     ```
 
-    Ref: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1106418177
+    Ref: https://github.com/dotnet/macios/issues/14686#issuecomment-1106418177
 
 2. Use a provisioning profile with configuration "Mac" instead of "Mac Catalyst"
 
-    See: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1109808007
+    See: https://github.com/dotnet/macios/issues/14686#issuecomment-1109808007
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/14686
+Ref: https://github.com/dotnet/macios/issues/14686

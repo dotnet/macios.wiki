@@ -71,13 +71,13 @@ There are two known workarounds:
     </PropertyGroup>
     ```
 
-    Ref: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1106418177
+    Ref: https://github.com/dotnet/macios/issues/14686#issuecomment-1106418177
 
 2. Use a provisioning profile with configuration "Mac" instead of "Mac Catalyst"
 
-    See: https://github.com/xamarin/xamarin-macios/issues/14686#issuecomment-1109808007
+    See: https://github.com/dotnet/macios/issues/14686#issuecomment-1109808007
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/14686
+Ref: https://github.com/dotnet/macios/issues/14686
 
 ## Selecting the simulator architecture remotely from Windows
 

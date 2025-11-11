@@ -4,8 +4,8 @@ This document details how to map items and properties in legacy Xamarin project 
 
 See also:
 
-* [Project-file-properties](https://github.com/xamarin/xamarin-macios/wiki/Project-file-properties)
-* [#11863](https://github.com/xamarin/xamarin-macios/issues/11863)
+* [Project-file-properties](https://github.com/dotnet/macios/wiki/Project-file-properties)
+* [#11863](https://github.com/dotnet/macios/issues/11863)
 
 ## Properties
 
@@ -82,10 +82,10 @@ Some values have moved from the Info.plist to the project file.
 
 Equivalent project file property: `SupportedOSPlatformVersion`.
 
-Ref: [#12336](https://github.com/xamarin/xamarin-macios/issues/12336).
+Ref: [#12336](https://github.com/dotnet/macios/issues/12336).
 
 ### LSMinimumSystemVersion
 
 Equivalent project file property: `SupportedOSPlatformVersion`.
 
-Ref: [#12336](https://github.com/xamarin/xamarin-macios/issues/12336).
+Ref: [#12336](https://github.com/dotnet/macios/issues/12336).

@@ -5,7 +5,7 @@ In particular:
 * Existing code will most likely require a few changes to compile. This document lists some of the most important modifications to our public API, for a complete listing of the API difference look at the documents [here](.NET-release-notes-Xcode-13.3#api-changes--api-diff).
 * Existing NuGets targeting the `xamarinios10`, `xamarinmac20` or `xamarintvos10` target frameworks will not work in .NET. These NuGets will have to be updated to (multi-)target `net6.0-ios`, `net6.0-macos` or `net6.0-tvos` instead.
 
-For a more in-depth discussion about why we chose to break the managed API in .NET, please refer to: https://github.com/xamarin/xamarin-macios/issues/13087.
+For a more in-depth discussion about why we chose to break the managed API in .NET, please refer to: https://github.com/dotnet/macios/issues/13087.
 
 ## Upgrading the project file
 
@@ -79,7 +79,7 @@ favor of the C# 9 `nint` and `nuint` types (these map to `System.IntPtr` and
 
     Fix: one of the overloads must be either renamed or removed.
 
-Reference: https://github.com/xamarin/xamarin-macios/issues/10508
+Reference: https://github.com/dotnet/macios/issues/10508
 
 ## Removed the `System.nfloat` type.
 
@@ -197,9 +197,9 @@ done when accessing Apple APIs has to be undone.
 
 Note: last-minute we've discovered that numerous other SCNMatrix4 APIs are incorrect.
 We'll probably fix these in a service release (no decision has been made yet). Updates
-will be posted on the [issue](https://github.com/xamarin/xamarin-macios/issues/15094) in question.
+will be posted on the [issue](https://github.com/dotnet/macios/issues/15094) in question.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/15094
+Ref: https://github.com/dotnet/macios/issues/15094
 
 ## Some types were moved from the CoreServices namespace to the CFNetwork namespace.
 
@@ -282,7 +282,7 @@ semantic versioning we use for .NET: "X.Y.Z-`branch`+sha.`hash`".
 
 The current directory at startup is different for macOS applications (it's now the root directory in the app bundle, instead of the `Contents/Resources` subdirectory), to get the same behavior between all our platforms.
 
-Ref: https://github.com/xamarin/xamarin-macios/pull/12104.
+Ref: https://github.com/dotnet/macios/pull/12104.
 
 ## iOS: dropped support for ARMv7s
 
@@ -378,4 +378,4 @@ References:
 
 * https://developer.apple.com/documentation/xcode/understanding-the-exception-types-in-a-crash-report#EXCCRASH-SIGKILL
 * https://github.com/dotnet/runtime/blob/3b25c6fda1f794f8619f5c922f9f5a83ad1a9a57/src/libraries/System.Private.CoreLib/src/Microsoft/Win32/SafeHandles/SafeFileHandle.Unix.cs#L356-L360
-* https://github.com/xamarin/xamarin-macios/issues/19858
+* https://github.com/dotnet/macios/issues/19858

@@ -1,6 +1,6 @@
 # Labels and when to use them
 
-List of [all the labels](https://github.com/xamarin/xamarin-macios/labels).
+List of [all the labels](https://github.com/dotnet/macios/labels).
 
 ## Release notes
 

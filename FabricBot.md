@@ -5,10 +5,10 @@ FabricBot is an internal tool that allows us to add github automations to our Is
 There is a very helpful UI tool to manage tasks found [here](https://portal.fabricbot.ms/bot/). Members of the xamarin-macios team can sign in and find our repo's fabricbot.json file directly, but anyone can download our json file (found at `xamarin-macios/.github/fabricbot.json`) and import the configuration. Here, you can see a more clear explanation of what the tasks are doing, have the ability to easily add new tasks by clicking 'Add task', and configure existing tasks. You can then export the json file by clicking 'Export configuration'.
 
 ### UI - Overview
-[[https://github.com/xamarin/xamarin-macios/wiki/Images/FabricBot/FabricBotUIOverview.png|alt=FabricBot UI Overview]]
+[[https://github.com/dotnet/macios/wiki/Images/FabricBot/FabricBotUIOverview.png|alt=FabricBot UI Overview]]
 
 ### UI - Adding a new task
-[[https://github.com/xamarin/xamarin-macios/wiki/Images/FabricBot/FabricBotUIAddTask.png|alt=FabricBot UI Add Task]]
+[[https://github.com/dotnet/macios/wiki/Images/FabricBot/FabricBotUIAddTask.png|alt=FabricBot UI Add Task]]
 
 # What is our FabricBot doing right now?
 

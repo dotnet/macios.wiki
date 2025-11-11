@@ -81,4 +81,4 @@ For Objective-C entry points, Xamarin will catch managed exceptions and convert 
 
 As a result, the `UnwindNativeCode` and `UnwindManagedCode` values for [exception marshaling](https://docs.microsoft.com/en-us/xamarin/ios/platform/exception-marshaling) are not valid when using CoreCLR.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/11344
+Ref: https://github.com/dotnet/macios/issues/11344

@@ -24,7 +24,7 @@ There are two workarounds:
 
 We'll fix this in a service release.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/19378
+Ref: https://github.com/dotnet/macios/issues/19378
 
 ## The launch screen isn't displayed in the simulator.
 
@@ -44,8 +44,8 @@ The workaround is to enable codesigning for the simulator:
 
 References:
 
-* https://github.com/xamarin/xamarin-macios/issues/19430
-* https://github.com/xamarin/xamarin-macios/issues/18469
+* https://github.com/dotnet/macios/issues/19430
+* https://github.com/dotnet/macios/issues/18469
 
 ## Apps built with NativeAOT will show warning ITMS-90999 when published to the App Store
 
@@ -65,14 +65,14 @@ Ref: https://github.com/dotnet/runtime/issues/94655
 Apple rewrote their internal code to interact with devices in iOS 17 / Xcode 15,
 and we haven't been able to update our code accordingly to make debugging extensions work yet.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/19484
+Ref: https://github.com/dotnet/macios/issues/19484
 
 ## Can't run mobile app from the command line on Windows
 
 It's currently not possible to run a mobile app (iOS, tvOS) on Windows using
 the command line. Please use an IDE to launch apps from Windows.
 
-Ref: https://github.com/xamarin/xamarin-macios/issues/16609
+Ref: https://github.com/dotnet/macios/issues/16609
 
 
 ## The simplified output path format is not supported when building remotely from Windows.
@@ -84,7 +84,7 @@ not supported when building remotely from Windows.
 References:
 
 * https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-8#simplified-output-paths
-* https://github.com/xamarin/xamarin-macios/issues/18510
+* https://github.com/dotnet/macios/issues/18510
 
 ## Launching from the command line is awkward
 
@@ -181,4 +181,4 @@ The fix is to open Xcode, go to the menu "Xcode (top left) -> Settings -> Compon
 
 References:
 
-* https://github.com/xamarin/xamarin-macios/issues/21379
+* https://github.com/dotnet/macios/issues/21379

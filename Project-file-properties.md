@@ -7,10 +7,10 @@
 > * https://learn.microsoft.com/en-us/dotnet/ios/building-apps/build-items (for item groups)
 > 
 > Any new documentation about build properties or item groups should go here:
-> https://github.com/xamarin/xamarin-macios/tree/main/docs/building-apps
+> https://github.com/dotnet/macios/tree/main/docs/building-apps
 > (which will then be copied to the website regularly).
 
-See also: [Project-file-properties-dotnet-migration](https://github.com/xamarin/xamarin-macios/wiki/Project-file-properties-dotnet-migration)
+See also: [Project-file-properties-dotnet-migration](https://github.com/dotnet/macios/wiki/Project-file-properties-dotnet-migration)
 
 ## Build Properties
 
