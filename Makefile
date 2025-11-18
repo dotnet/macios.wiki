@@ -19,7 +19,7 @@
 #    make all -j
 #
 
-XCODE_OLD?=/Applications/Xcode_26.1.0.app
+XCODE_OLD?=/Applications/Xcode_26.1.1.app
 XCODE_NEW?=/Applications/Xcode_26.2.0-beta.app
 
 BRANCH?=xcode26.2
