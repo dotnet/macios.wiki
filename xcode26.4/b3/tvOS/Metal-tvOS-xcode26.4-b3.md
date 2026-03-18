@@ -51,17 +51,5 @@ diff -ruN /Applications/Xcode_26.4.0-beta2.app/Contents/Developer/Platforms/Appl
  @property (readwrite, nonatomic, copy, nullable) MTLTensorExtents *strides;
  
  /// A data format for the tensors you create with this descriptor.
-diff -ruN /Applications/Xcode_26.4.0-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes /Applications/Xcode_26.4.0-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes
---- /Applications/Xcode_26.4.0-beta2.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes	2026-02-12 10:23:01
-+++ /Applications/Xcode_26.4.0-beta3.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/Metal.framework/Headers/Metal.apinotes	2026-02-26 20:00:33
-@@ -417,6 +417,8 @@
-   SwiftName: uint16
- - Name: MTLTensorDataTypeUInt32
-   SwiftName: uint32
-+- Name: MTLTensorDataTypeUInt4
-+  SwiftName: uint4
- 
- Classes:
- - Name: MTLCaptureManager
 
 ```
