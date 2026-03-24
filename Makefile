@@ -19,12 +19,12 @@
 #    make all -j
 #
 
-XCODE_OLD?=/Applications/Xcode_26.4.0-beta3.app
-XCODE_NEW?=/Applications/Xcode_26.4.0-rc.app
+XCODE_OLD?=/Applications/Xcode_26.4.0-rc.app
+XCODE_NEW?=/Applications/Xcode_26.4.0.app
 
 BRANCH?=xcode26.4
 WIKI=.
-SUFFIX?=rc
+SUFFIX?=ga
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
