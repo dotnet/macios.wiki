@@ -6,7 +6,7 @@ There are many ways to contribute to our SDKs: logging bugs, submitting pull req
 
 This [document](https://github.com/dotnet/macios/wiki/BINDINGS) regroups different advice that are useful when writing bindings and explain our release process and tools.
 
-When a new version of Xcode comes out, we run a [diff tool](https://github.com/dotnet/macios/wiki/xcode-diff.csharp) to see the changes. The results then becomes *wiki pages* and these are the documents we use to add or update our bindings. As changes can be pretty massive, we need to **split the work** between members and our lovely contributors.
+When a new version of Xcode comes out, we run a [diff tool](https://github.com/dotnet/macios/wiki/xcode-diff.cs) to see the changes. The results then becomes *wiki pages* and these are the documents we use to add or update our bindings. As changes can be pretty massive, we need to **split the work** between members and our lovely contributors.
 
 ## Work Branches
 

@@ -27,8 +27,8 @@ Knowledge skill for triaging Xcode SDK header diffs in the macios.wiki repo. Hel
 ```
 macios.wiki/
 ├── Makefile                        # Drives diff generation and status table updates
-├── xcode-diff.csharp               # Script that diffs SDK framework headers
-├── update.csharp                   # Script that regenerates the Bindings-Status table
+├── xcode-diff.cs                   # Script that diffs SDK framework headers
+├── update.cs                       # Script that regenerates the Bindings-Status table
 ├── xcode{version}/
 │   ├── xcode{version}-Bindings-Status.md   # Auto-generated status table (NEVER edit directly)
 │   ├── b1/ b2/ b3/ rc/            # Per-beta/release diff directories

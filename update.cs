@@ -1,19 +1,11 @@
-#!/usr/bin/env /Library/Frameworks/Mono.framework/Commands/csharp
-
-using System.IO;
-using System.Text;
+#!/usr/bin/env dotnet
 
 // They does not change often;
 // I want them always listed in the same order;
 // I want them listed even if there's no change
 string [] platforms = { "iOS", "tvOS", "macOS", "MacCatalyst" };
 
-var args = Environment.GetCommandLineArgs ();
-// first arg is "/Library/Frameworks/Mono.framework/Versions/4.8.0/lib/mono/4.5/csharp.exe"
-// second arg the script itself
-// then comes the ones we care about: the date and the number of weeks
-
-var xcode = args [2];
+var xcode = args [0];
 
 var betas = new SortedSet<string> ();
 var frameworks = new SortedSet<string> ();
@@ -158,7 +150,7 @@ table.WriteLine ("### ℹ️ Legend");
 table.WriteLine ();
 table.WriteLine ("* `*nothing*` **means there is no new bindings in the frameworks in ~~strikeout~~ (e.g. noise in the headers).");
 table.WriteLine ("* The bindings are not complete for frameworks in **bold**.");
-table.WriteLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations.")
+table.WriteLine ("* Bindings are done (does not mean tested or final) for frameworks without text decorations.");
 
 table.Flush ();
 Console.WriteLine ($"Created: {statusPath}");

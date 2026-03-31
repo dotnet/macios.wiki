@@ -14,4 +14,4 @@ OWNER=notaperson
 # Should clear claimed files of their diffs
 CLEAR=false
 
-fd ^$FRAMEWORK $RELEASE -x ./support/claim.csharp $OWNER $CLEAR
+fd ^$FRAMEWORK $RELEASE -x dotnet run ./support/claim.cs -- $OWNER $CLEAR

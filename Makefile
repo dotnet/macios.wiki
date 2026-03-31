@@ -19,12 +19,12 @@
 #    make all -j
 #
 
-XCODE_OLD?=/Applications/Xcode_26.4.0-rc.app
-XCODE_NEW?=/Applications/Xcode_26.4.0.app
+XCODE_OLD?=/Applications/Xcode_26.4.0.app
+XCODE_NEW?=/Applications/Xcode_26.5.0-beta.app
 
-BRANCH?=xcode26.4
+BRANCH?=xcode26.5
 WIKI=.
-SUFFIX?=ga
+SUFFIX?=b1
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
@@ -120,19 +120,19 @@ UNSUPPORTED_FRAMEWORKS =	\
 
 diff-iOS:
 	@echo "Comparing iOS headers..."
-	@csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/   $(XCODE_NEW)/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/   $(DIFF_DIR)/iOS   $(UNSUPPORTED_FRAMEWORKS)
+	@dotnet run xcode-diff.cs -- $(XCODE_OLD)/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/   $(XCODE_NEW)/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/   $(DIFF_DIR)/iOS   $(UNSUPPORTED_FRAMEWORKS)
 
 diff-tvOS:
 	@echo "Comparing tvOS headers..."
-	@csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ $(XCODE_NEW)/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ $(DIFF_DIR)/tvOS  $(UNSUPPORTED_FRAMEWORKS)
+	@dotnet run xcode-diff.cs -- $(XCODE_OLD)/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ $(XCODE_NEW)/Contents/Developer/Platforms/AppleTVOS.platform/Developer/SDKs/AppleTVOS.sdk/System/Library/Frameworks/ $(DIFF_DIR)/tvOS  $(UNSUPPORTED_FRAMEWORKS)
 
 diff-macOS:
 	@echo "Comparing macOS headers..."
-	@csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/       $(XCODE_NEW)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/       $(DIFF_DIR)/macOS $(UNSUPPORTED_FRAMEWORKS)
+	@dotnet run xcode-diff.cs -- $(XCODE_OLD)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/       $(XCODE_NEW)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/       $(DIFF_DIR)/macOS $(UNSUPPORTED_FRAMEWORKS)
 
 diff-MacCatalyst:
 	@echo "Comparing Mac Catalyst headers..."
-	@csharp xcode-diff.csharp $(XCODE_OLD)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/iOSSupport/System/Library/Frameworks $(XCODE_NEW)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/iOSSupport/System/Library/Frameworks/ $(DIFF_DIR)/MacCatalyst $(UNSUPPORTED_FRAMEWORKS)
+	@dotnet run xcode-diff.cs -- $(XCODE_OLD)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/iOSSupport/System/Library/Frameworks $(XCODE_NEW)/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/iOSSupport/System/Library/Frameworks/ $(DIFF_DIR)/MacCatalyst $(UNSUPPORTED_FRAMEWORKS)
 
 diff: diff-iOS diff-tvOS diff-macOS diff-MacCatalyst
 	@echo "Completed"
@@ -148,7 +148,7 @@ filterdiff:
 	done
 
 all:
-	@csharp update.csharp $(BRANCH)
+	@dotnet run update.cs -- $(BRANCH)
 	@for fx in $(UNSUPPORTED_FRAMEWORKS); do \
 		find $(BRANCH) -name $$fx* -delete;	\
 	done

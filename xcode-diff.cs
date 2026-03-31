@@ -1,34 +1,28 @@
-#!/usr/bin/env /Library/Frameworks/Mono.framework/Commands/csharp
+#!/usr/bin/env dotnet
 
 using System.Diagnostics;
-using System.IO;
 
-var args = Environment.GetCommandLineArgs ();
-// first arg is "/Library/Frameworks/Mono.framework/Versions/4.8.0/lib/mono/4.5/csharp.exe"
-// second arg the script itself
-// then comes the ones we care about: the date and the number of weeks
-
-if (args.Length < 5) {
-	Console.WriteLine ("Usage: ./xcode-diff.csharp /path/to/base/xcode.app /path/to/new/xcode.app output-subdirectory");
+if (args.Length < 3) {
+	Console.WriteLine ("Usage: dotnet run xcode-diff.cs -- /path/to/base/xcode.app /path/to/new/xcode.app output-subdirectory");
 	Environment.Exit (1);
 }
 
 // old Xcode did not have a symlink to the latest SDK and could have multiple SDK for simulator
-var old_xcode = args [2];
+var old_xcode = args [0];
 if (!Directory.Exists (old_xcode)) {
 	Console.WriteLine ("Cannot find {0}", old_xcode);
 	Environment.Exit (1);
 }
 
-var new_xcode = args [3];
+var new_xcode = args [1];
 if (new_xcode.IndexOf (".platform", StringComparison.Ordinal) < 0) {
 	Console.WriteLine ("Directory precision mismatch, either provide Xcode paths (for iOS) or specific Frameworks directories for both Xcode targets");
 	Environment.Exit (1);
 }
 
-var output_dir = args [4];
+var output_dir = args [2];
 
-var unsupportedFrameworks = args.Skip (5).ToHashSet ();
+var unsupportedFrameworks = args.Skip (3).ToHashSet ();
 
 // unique name: {xcode}/{beta}/{platform}/{framework}-{platform}-{xcode}-{beta}.md
 var split = output_dir.Split (new char [] { '/' }, StringSplitOptions.RemoveEmptyEntries);
@@ -64,7 +58,7 @@ var differ = new Action<string,string,string> ((fx_name, old_headers, new_header
 	var info = new ProcessStartInfo ("diff", $"-ruN {old_headers} {new_headers}");
 	info.RedirectStandardOutput = true;
 	info.UseShellExecute = false;
-	var p = Process.Start (info);
+	var p = Process.Start (info)!;
 	var output = p.StandardOutput.ReadToEnd ();
 	diff += output;
 	p.WaitForExit ();
@@ -73,7 +67,7 @@ var differ = new Action<string,string,string> ((fx_name, old_headers, new_header
 	diff += "\n```";
 	var fx_short_name = fx_name.Remove (fx_name.IndexOf ('.'));
 	var file = new FileInfo (Path.Combine (output_dir, $"{fx_short_name}{fileSuffix}"));
-	file.Directory.Create ();
+	file.Directory!.Create ();
 	File.WriteAllText (file.FullName, diff);
 });
 
