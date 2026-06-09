@@ -17,6 +17,7 @@ Bindings
 - [xcode26.2 Binding Status](https://github.com/dotnet/macios/wiki/xcode26.2-Bindings-Status)
 - [xcode26.4 Binding Status](https://github.com/dotnet/macios/wiki/xcode26.4-Bindings-Status)
 - [xcode26.5 Binding Status](https://github.com/dotnet/macios/wiki/xcode26.5-Bindings-Status)
+- [xcode27.0 Binding Status](https://github.com/dotnet/macios/wiki/xcode27.0-Bindings-Status)
 
 Tips & tricks
 =============
