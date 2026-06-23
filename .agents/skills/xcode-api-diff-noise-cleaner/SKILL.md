@@ -67,9 +67,17 @@ To claim a binding: add your PR link to the diff file following the existing for
 
 When reviewing a diff, classify it into one of these categories:
 
+> 🔍 **Read each `+`/`-` line in its real header context first.** A changed line can sit inside a block comment, a multi-line HeaderDoc tag, or a `\`-continued macro — you often can't tell from the diff hunk alone. When in doubt, open the actual installed SDK header at the line numbers in the `@@` hunk and reconstruct the surrounding context. Misreading a comment line as code (or code as comment) is the most common triage error.
+
 ### ✅ Actionable — Real API Changes
 
 New or modified: classes, protocols, methods, properties, enums, typedefs, constants, or delegate methods. These need C# bindings.
+
+**Availability & deprecation changes are also actionable** — even when they ride on an attribute or macro rather than a brand-new declaration. A change to *when* or *where* an API exists is real binding work (it maps to `[SupportedOSPlatform]` / `[ObsoletedOSPlatform]` / `[UnsupportedOSPlatform]`). Treat as actionable:
+- `API_AVAILABLE` / `API_DEPRECATED` / `API_UNAVAILABLE` / `API_DEPRECATED_WITH_REPLACEMENT`, and the `NS_AVAILABLE*` / `NS_DEPRECATED*` / `__attribute__((availability(...)))` families
+- An existing API that gains, tightens, or loses a platform/version (e.g. a property that newly carries `API_AVAILABLE(ios(27.0))`)
+
+> ❌ **The macro-redefinition trap.** A `#define` change is **not** automatically noise. If the macro *expands to* an availability/deprecation/attribute and is applied to public API, redefining it rewrites that whole API surface — **actionable**. Real case (xcode27.0 b1): `ExposureNotification` redefined `EN_API_AVAILABLE` from `API_AVAILABLE( ios( 12.5 ) )` to `API_DEPRECATED( "No longer supported.", ios( 12.5, 27.0 ) )` — one line that deprecated ~75 public symbols framework-wide. Before dismissing any `#define` edit, check what it expands to and whether public API uses it.
 
 ### ❌ Noise — Mark as "Nothing"
 
@@ -78,21 +86,32 @@ New or modified: classes, protocols, methods, properties, enums, typedefs, const
 - Typo fixes in comments (e.g. "labelling" → "labeling")
 - `@c`/`@p` → backtick formatting changes
 - Reformatted multi-line doc comments
+- Copyright-year / license-header rewrites
 
 **Category 2: Internal/build-system changes**
 - Preprocessor guard reordering (`#ifdef`, `#elif`, `#endif`)
-- Macro renames that don't affect public API (e.g. `TARGET_OS_LINUX_CLOUD` → internal name)
+- Macro renames/edits whose **expansion does not change public API** (internal-only names, e.g. `TARGET_OS_LINUX_CLOUD` → internal name). ⚠️ A macro that expands to availability/deprecation/attributes IS public API — see "The macro-redefinition trap" above.
+- Version / build-number `#define` bumps (e.g. `SPRITEKIT_VERSION 40000` → `41000`)
 - Swift sendability macros (`NS_SWIFT_SENDABLE`, `NS_SWIFT_UNAVAILABLE`)
 - Header audit pragmas (`#pragma clang assume_nonnull`)
 - `extern "C"` guard shuffling
 - `#include`/`#import` reordering
 
-**Category 3: Truly empty**
+**Category 3: Empty or boilerplate-only**
 - Diff file has no content below the framework header. Already marked correctly.
+- A brand-new header/framework whose diff is only `#import`/`#include` lines, include-guard boilerplate, or an empty umbrella with no public declarations — nothing to bind yet (real cases: AppIntentsTypeSupport, MediaDevice, MetalPerformanceShaders, SpatialPreview, AppManagedFeatures).
 
 > ⚠️ **Mixed diffs**: If a diff contains both noise AND real API changes, it is **actionable**. NEVER clean out the noise portions — the binding author WILL HANDLE everything.
 
 > ❌ **NEVER** mark a diff as "nothing" if it contains any new method signatures, property declarations, enum values, class/protocol declarations, or typedef changes — even if surrounded by comment noise.
+
+### Borderline Calls
+
+Only for genuinely hard cases — availability/deprecation shifts, macro redefinitions, brand-new frameworks. Don't apply this to obvious noise or obvious new API.
+
+1. **Check prior-season precedent.** See how the same or a similar framework was triaged in an earlier season (`xcode26.x/`) and stay consistent. Real calls kept ExposureNotification consistent with MetricKit, and treated a boilerplate-only new framework per the AlarmKit-26.0 precedent.
+2. **Validate your rule against prior decisions before bulk-marking.** Replay your classification over a previous season's already-triaged diffs; if it would mark any real API as "nothing", the rule is too aggressive. (Validating against 233 prior-season files caught zero false negatives in xcode27.0 b1.)
+3. **Rubber-duck the borderline ones with a second model** before committing a "nothing".
 
 ## Makefile Workflow
 
