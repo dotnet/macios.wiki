@@ -38,6 +38,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	_HomeKit_SwiftUI		\
 	_QuickLook_SwiftUI		\
 	_SceneKit_SwiftUI		\
+	_ScreenCaptureKit_SwiftUI \
 	_SpriteKit_SwiftUI		\
 	_StoreKit_SwiftUI		\
 	_SwiftUICore			\
