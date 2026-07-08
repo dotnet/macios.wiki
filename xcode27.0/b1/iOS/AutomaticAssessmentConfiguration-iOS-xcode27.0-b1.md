@@ -1,4 +1,5 @@
 #AutomaticAssessmentConfiguration.framework
+https://github.com/dotnet/macios/pull/25985
 https://github.com/dotnet/macios/pull/25824
 
 ``` diff

@@ -1,4 +1,5 @@
 #AppKit.framework
+https://github.com/dotnet/macios/pull/25983
 https://github.com/dotnet/macios/pull/25777
 
 ``` diff
