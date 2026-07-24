@@ -1,7 +1,5 @@
 #AppKit.framework
 https://github.com/dotnet/macios/pull/25983
-https://github.com/dotnet/macios/pull/25777
-https://github.com/dotnet/macios/pull/25777
 
 ``` diff
 diff -ruN /Applications/Xcode_26.5.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h /Applications/Xcode_27.0.0-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AppKit.framework/Headers/AppKit.h
