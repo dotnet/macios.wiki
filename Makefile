@@ -19,12 +19,12 @@
 #    make all -j
 #
 
-XCODE_OLD?=/Applications/Xcode_27.0.0-beta6.app
-XCODE_NEW?=/Applications/Xcode_27.0.0-rc.1.app
+XCODE_OLD?=/Applications/Xcode_27.0.0.app
+XCODE_NEW?=/Applications/Xcode_27.1.0-beta.app
 
-BRANCH?=xcode27.0
+BRANCH?=xcode27.1
 WIKI=.
-SUFFIX?=rc
+SUFFIX?=b1
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
@@ -148,8 +148,11 @@ filterdiff:
 		mv $$md.tmp $$md; \
 	done
 
-all:
+all: | $(BRANCH)
 	@dotnet run update.cs -- $(BRANCH)
 	@for fx in $(UNSUPPORTED_FRAMEWORKS); do \
 		find $(BRANCH) -name $$fx* -delete;	\
 	done
+
+$(BRANCH):
+	mkdir -p "$(BRANCH)"
