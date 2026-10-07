@@ -25,7 +25,7 @@ Use `brew` to install these tools. To install brew and all the tool dependencies
 
     $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
     $ brew update
-    $ brew install libtool autoconf automake bison flex p7zip
+    $ brew install libtool autoconf automake bison flex p7zip yamllint shellcheck
 
 **CMake**
 
