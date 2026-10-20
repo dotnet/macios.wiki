@@ -19,12 +19,12 @@
 #    make all -j
 #
 
-XCODE_OLD?=/Applications/Xcode_27.1.0.app
-XCODE_NEW?=/Applications/Xcode_27.2.0-beta3.app
+XCODE_OLD?=/Applications/Xcode_27.2.0-beta3.app
+XCODE_NEW?=/Applications/Xcode_27.2.0-rc.1.app
 
 BRANCH?=xcode27.2
 WIKI=.
-SUFFIX?=b3
+SUFFIX?=rc1
 DIFF_DIR=$(WIKI)/$(BRANCH)/$(SUFFIX)
 
 # remove frameworks that we do not support (e.g. macOS) since bindings cannnot be done using the diffs
