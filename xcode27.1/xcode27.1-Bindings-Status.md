@@ -1,10 +1,10 @@
 **Do not directly modify the following table (it's generated) or the script (without discussions)**
 
-| framework        | iOS                                         | tvOS          | macOS         | MacCatalyst   |
-| -------------    | -------------                               | ------------- | ------------- | ------------- |
-| **AVFoundation** | [b1](AVFoundation-iOS-xcode27.1-b1) **???** | -             | -             | -             |
-| **AVKit**        | [b1](AVKit-iOS-xcode27.1-b1) **???**        | -             | -             | -             |
-| **UIKit**        | [b1](UIKit-iOS-xcode27.1-b1) **???**        | -             | -             | -             |
+| framework     | iOS                                                                                            | tvOS          | macOS         | MacCatalyst   |
+| ------------- | -------------                                                                                  | ------------- | ------------- | ------------- |
+| AVFoundation  | [~~b1~~](AVFoundation-iOS-xcode27.1-b1) [PR26705](https://github.com/dotnet/macios/pull/26705) | -             | -             | -             |
+| AVKit         | [~~b1~~](AVKit-iOS-xcode27.1-b1) [PR26705](https://github.com/dotnet/macios/pull/26705)        | -             | -             | -             |
+| UIKit         | [~~b1~~](UIKit-iOS-xcode27.1-b1) [PR26705](https://github.com/dotnet/macios/pull/26705)        | -             | -             | -             |
 
 ### ❓ HOWTO
 
