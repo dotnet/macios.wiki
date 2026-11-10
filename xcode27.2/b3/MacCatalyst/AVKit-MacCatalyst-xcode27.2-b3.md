@@ -1,5 +1,7 @@
 #AVKit.framework
-https://github.com/dotnet/macios/pull/26947
+## [PR26947 (availability review)](https://github.com/dotnet/macios/pull/26947)
+
+The SDK marks the new capture-device direction types available on Mac Catalyst 27.1; the PR uses 27.2.
 
 ``` diff
 diff -ruN /Applications/Xcode_27.1.0.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/iOSSupport/System/Library/Frameworks/AVKit.framework/Headers/AVCaptureDeviceDirectionCoordinator.h /Applications/Xcode_27.2.0-beta3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/iOSSupport/System/Library/Frameworks/AVKit.framework/Headers/AVCaptureDeviceDirectionCoordinator.h

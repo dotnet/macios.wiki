@@ -1,5 +1,7 @@
 #AVFoundation.framework
-https://github.com/dotnet/macios/pull/26947
+## [PR26947 (availability review)](https://github.com/dotnet/macios/pull/26947)
+
+The SDK deprecates `detectsCustomRoutes` in iOS 27.0; the PR marks it deprecated in iOS 27.2.
 
 ``` diff
 diff -ruN /Applications/Xcode_27.1.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetDownloadTask.h /Applications/Xcode_27.2.0-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAssetDownloadTask.h

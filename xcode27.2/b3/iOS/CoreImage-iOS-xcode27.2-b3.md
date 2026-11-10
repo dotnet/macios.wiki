@@ -1,5 +1,7 @@
 #CoreImage.framework
-https://github.com/dotnet/macios/pull/26947
+## [PR26947 (availability review)](https://github.com/dotnet/macios/pull/26947)
+
+The SDK marks `CIRAWDecoderVersion9` and `CIRAWDecoderVersion9DNG` available from 27.0; the PR leaves their existing 26.0 binding annotations unchanged.
 
 ``` diff
 diff -ruN /Applications/Xcode_27.1.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRAWFilter.h /Applications/Xcode_27.2.0-beta3.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/CoreImage.framework/Headers/CIRAWFilter.h

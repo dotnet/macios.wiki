@@ -1,5 +1,7 @@
 #AVFoundation.framework
-https://github.com/dotnet/macios/pull/27247
+## [PR27247 (availability review)](https://github.com/dotnet/macios/pull/27247)
+
+The SDK moves `AVMediaCharacteristicSignLanguageInterpretationForAccessibility` availability from 27.2 to 27.1; the PR leaves the existing 27.2 binding annotation unchanged.
 
 ``` diff
 diff -ruN /Applications/Xcode_27.2.0.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAsset.h /Applications/Xcode_27.3.0-beta1.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVAsset.h
