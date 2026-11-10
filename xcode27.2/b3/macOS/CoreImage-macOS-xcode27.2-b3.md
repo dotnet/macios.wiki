@@ -1,5 +1,5 @@
 #CoreImage.framework
-## [PR26947 (availability review)](https://github.com/dotnet/macios/pull/26947)
+## [PR26947](https://github.com/dotnet/macios/pull/26947)
 
 The SDK marks `CIRAWDecoderVersion9` and `CIRAWDecoderVersion9DNG` available from 27.0; the PR leaves their existing 26.0 binding annotations unchanged.
 

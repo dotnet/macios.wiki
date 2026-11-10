@@ -1,5 +1,5 @@
 #AVFoundation.framework
-## [PR27247 (availability review)](https://github.com/dotnet/macios/pull/27247)
+## [PR27247](https://github.com/dotnet/macios/pull/27247)
 
 The SDK moves `AVMediaCharacteristicSignLanguageInterpretationForAccessibility` availability from 27.2 to 27.1; the PR leaves the existing 27.2 binding annotation unchanged.
 
