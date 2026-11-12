@@ -1,4 +1,5 @@
 #AutomaticAssessmentConfiguration.framework
+https://github.com/dotnet/macios/pull/26504
 
 ``` diff
 diff -ruN /Applications/Xcode_27.0.0-beta5.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AutomaticAssessmentConfiguration.framework/Headers/AEAppleMenuItem.h /Applications/Xcode_27.0.0-beta6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/AutomaticAssessmentConfiguration.framework/Headers/AEAppleMenuItem.h
