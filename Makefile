@@ -54,6 +54,7 @@ UNSUPPORTED_FRAMEWORKS =	\
 	CFOpenDirectory			\
 	ClockKit                \
 	ColorSync				\
+	ComputeGraph			\
 	CoreMediaIO				\
 	CryptoTokenKit			\
 	DeveloperToolsSupport	\
